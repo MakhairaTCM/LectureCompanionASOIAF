@@ -1,0 +1,86 @@
+{
+ "id": "B1C12",
+ "book": 1,
+ "chapter": 12,
+ "pov": "Eddard",
+ "pov_label": "Eddard",
+ "summary_short": "En route vers le sud, Robert entraîne Ned loin du camp pour lui apprendre, par un rapport de Varys, le mariage de Daenerys Targaryen avec un khal dothrak. Ned découvre aussi que Robert a promis à Jaime Lannister le titre de gouverneur de l'Est.",
+ "summary": "Le cortège royal a quitté Winterfell et voyage vers le sud. Avant l'aube, Robert emmène Ned au galop loin du camp pour parler librement. Il évoque la mère du bâtard de Ned, que celui-ci nomme Wylla avant de refuser d'en dire plus. Puis il lui montre un message de lord Varys : ser Jorah Mormont, exilé à Pentos et devenu informateur, rapporte que Daenerys Targaryen a épousé un seigneur dothrak. Robert, qui hait les Targaryens, voudrait la faire tuer ; Ned s'y oppose et rappelle le massacre de la famille de Rhaegar, qui les avait brouillés autrefois. Robert craint qu'une horde dothrak ne ramène Viserys et ne soulève les maisons restées fidèles aux Targaryens. Ned apprend que Robert a promis le titre de gouverneur de l'Est à Jaime Lannister. Il raconte comment, lors de la prise de Port-Réal par trahison, il a trouvé Jaime assis sur le Trône de Fer près du corps d'Aerys qu'il venait de tuer. Robert en rit, et Ned se sent impuissant à le raisonner.",
+ "locations": [
+  {"place_id": "tertres-premiers-hommes-route", "name": "les tertres des Premiers Hommes", "role": "principal", "precision": "zone", "note": "plaine à quelques milles au sud du camp royal, sur la route du sud", "quote": "Les tertres des Premiers Hommes, dit Nec en les désignant."},
+  {"place_id": "port-real", "name": "Port-Réal", "role": "destination", "precision": "exacte", "note": "aussi lieu du souvenir de la prise de la ville", "quote": "Les débris de l’armée de Rhaegar regagnaient précipitamment Port-Réal."},
+  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Alors que de tout son être il aspirait à Winterfell."},
+  {"place_id": "pentos", "name": "Pentos", "role": "mentionné", "precision": "exacte", "quote": "Il se trouve actuellement à Pentos"},
+  {"place_id": "ile-aux-ours", "name": "l'île aux Ours", "role": "souvenir", "precision": "zone", "note": "Ned s'y rendit pour juger Jorah Mormont", "quote": "Ned partit pour l’île aux Ours"},
+  {"place_id": "tyrosh", "name": "Tyrosh", "role": "mentionné", "precision": "exacte", "quote": "ser Jorah s’était acoquiné avec un marchand d’esclaves de Tyrosh"},
+  {"place_id": "accalmie", "name": "Accalmie", "role": "souvenir", "precision": "exacte", "quote": "Lors du siège d’Accalmie, Stannis a fait ses preuves."},
+  {"place_id": "gue-du-trident", "name": "le Trident", "role": "souvenir", "precision": "zone", "quote": "Votre Majesté se rappelle-t-elle le Trident ?"},
+  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Quant aux puissants Lannister de Castral Roc, gouverneurs de l’Ouest"}
+ ],
+ "movement": {"character": "eddard-stark", "from": "winterfell", "to": "port-real", "note": "en route vers le sud avec le cortège royal, quelques jours après le départ"},
+ "characters": [
+  {"id": "eddard-stark", "name": "Ned", "present": true, "role": "POV, Main du Roi en route vers le sud"},
+  {"id": "robert-baratheon", "name": "Robert", "present": true, "role": "roi"},
+  {"id": "alyn", "name": "Alyn", "present": true, "role": "réveille Ned"},
+  {"id": "boros", "name": "ser Boros", "present": true, "role": "escorte du roi"},
+  {"id": "meryn", "name": "ser Meryn", "present": true, "role": "escorte du roi"},
+  {"id": "varys", "name": "lord Varys", "present": false, "role": "chef des espions du roi"},
+  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": false, "role": "exilé, informateur de Varys"},
+  {"id": "daenerys-targaryen", "name": "Daenerys Targaryen", "present": false, "role": "mariée à un seigneur dothrak"},
+  {"id": "viserys-targaryen", "name": "le prince gueux", "present": false, "role": "frère de Daenerys"},
+  {"id": "khal-drogo", "name": "Khal Drogo", "present": false, "role": "chef de la horde"},
+  {"id": "wylla", "name": "Wylla", "present": false, "role": "mère de Jon selon Ned"},
+  {"id": "jon-snow", "name": "ton bâtard", "present": false, "role": "fils de Ned"},
+  {"id": "catelyn-stark", "name": "Catelyn", "present": false, "role": "restée à Winterfell"},
+  {"id": "bran-stark", "name": "Bran", "present": false, "role": "blessé, à Winterfell"},
+  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "reine, voyage en carrosse"},
+  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "promis au titre de gouverneur de l'Est"},
+  {"id": "tywin-lannister", "name": "lord Tywin Lannister", "present": false, "role": "gouverneur de l'Ouest"},
+  {"id": "aerys-targaryen", "name": "Aerys le Dément", "present": false, "role": "ancien roi, tué par Jaime"},
+  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "a blessé Robert au Trident"},
+  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "sœur morte de Ned"},
+  {"id": "brandon-stark", "name": "Brandon", "present": false, "role": "frère mort de Ned"},
+  {"id": "richard-stark", "name": "ton père", "present": false, "role": "père mort de Ned"},
+  {"id": "jon-arryn", "name": "Jon", "present": false, "role": "ancienne Main"},
+  {"id": "robert-arryn", "name": "Robert Arryn", "present": false, "role": "fils de Jon Arryn, neveu de Ned"},
+  {"id": "stannis", "name": "Stannis", "present": false, "role": "frère du roi, proposé par Ned"},
+  {"id": "l-usurpateur", "name": "l'Usurpateur", "present": false, "role": "surnom donné à Robert par ses ennemis"}
+ ],
+ "facts": [
+  {"subject": "eddard-stark", "type": "trait", "text": "Refuse de parler de la mère de Jon et se reproche d'avoir déshonoré Catelyn, alors enceinte, à la face des dieux et des hommes.", "quote": "Non content de me déshonorer, j’ai déshonoré Catelyn à la face des dieux et des hommes."},
+  {"subject": "eddard-stark", "type": "événement", "text": "Après la prise de Port-Réal, il est entré dans la salle du trône et a trouvé Jaime Lannister assis sur le Trône de Fer près du corps d'Aerys.", "quote": "Assis sur le Trône de Fer et coiffé d’un heaume à mufle de lion, il dominait ses chevaliers de haut."},
+  {"subject": "eddard-stark", "type": "relation", "text": "S'était brouillé avec Robert quand Tywin Lannister lui avait offert les corps de la femme et des enfants de Rhaegar ; seule la mort de Lyanna les avait réconciliés.", "quote": "Lui-même disant « meurtre » et Robert « guerre »."},
+  {"subject": "eddard-stark", "type": "statut", "text": "Se sent impuissant à raisonner Robert comme le faisait Jon Arryn et regrette Winterfell.", "quote": "Il n’était pas Jon Arryn, n’avait pas le talent nécessaire pour gourmer le tempérament primitif du roi"},
+  {"subject": "robert-baratheon", "type": "trait", "text": "Hait les Targaryens et voudrait faire assassiner Daenerys ; il regrette de ne pas avoir tué les enfants Targaryen quand Jon Arryn l'en avait dissuadé.", "quote": "Je tuerai tous les Targaryens qu’il me sera possible d’attraper !"},
+  {"subject": "robert-baratheon", "type": "statut", "text": "Craint que Viserys ne revienne avec une horde dothrak et que les maisons restées fidèles aux Targaryens ne se rallient à lui.", "quote": "Si le prince gueux passe la mer à la tête d’une horde dothrak, ces traîtres se rallieront à lui."},
+  {"subject": "robert-baratheon", "type": "événement", "text": "A promis le titre de gouverneur de l'Est à Jaime Lannister et refuse de le donner au fils de Jon Arryn.", "quote": "Il s’agit de Jaime Lannister, n’est-ce pas ?"},
+  {"subject": "robert-baratheon", "type": "trait", "text": "Avait été blessé par Rhaegar au Trident ; il dit que la couronne lui importe moins que Lyanna, qu'il n'a pu sauver.", "quote": "Tu y fus également blessé par Rhaegar, lui rappela Ned."},
+  {"subject": "wylla", "type": "rumeur", "text": "Selon Ned, la mère de son bâtard s'appelait Wylla ; il refuse d'en dire davantage.", "quote": "Elle se nommait Wylla, répondit Ned d’un ton froidement poli."},
+  {"subject": "varys", "type": "trait", "text": "Eunuque, chef des espions du roi ; il servait déjà Aerys le Dément. Il utilise ser Jorah comme informateur.", "quote": "Chef des chuchoteurs du roi, Varys l’eunuque servait Robert comme il avait servi Aerys le Dément."},
+  {"subject": "jorah-mormont", "type": "trait", "text": "A vendu des braconniers à un marchand d'esclaves de Tyrosh pour renflouer sa famille ; il a fui l'île aux Ours avant que Ned n'arrive pour le juger, il y a cinq ans. À Pentos, il renseigne Varys en espérant un pardon.", "quote": "il désire obtenir son pardon pour rentrer d’exil. Lord Varys l’utilise au mieux."},
+  {"subject": "daenerys-targaryen", "type": "statut", "text": "La cour de Robert apprend son mariage avec un seigneur dothrak.", "quote": "Daenerys Targaryen a épousé un quelconque seigneur du cheval dothrak."},
+  {"subject": "khal-drogo", "type": "rumeur", "text": "Selon ce qu'on rapporte à Robert, sa horde compterait cent mille hommes.", "quote": "On prétend que la horde de ce Khal Drogo comprend cent mille hommes."},
+  {"subject": "jaime-lannister", "type": "événement", "text": "Frère juré de la garde royale, il a tué le roi Aerys qu'il avait juré de protéger, à dix-sept ans, puis s'est assis sur le Trône de Fer.", "quote": "Après s’être engagé sous serment à périr pour préserver les jours de son roi, il a dégainé pour lui trancher la gorge."},
+  {"subject": "jaime-lannister", "type": "relation", "text": "Fils et héritier de Tywin Lannister.", "quote": "son père est déjà gouverneur de l’Ouest. Ser Jaime est appelé à lui succéder"},
+  {"subject": "tywin-lannister", "type": "événement", "text": "Neutre pendant la guerre, il s'est présenté devant Port-Réal avec douze mille hommes ; Aerys lui a ouvert les portes et la ville a été prise par trahison.", "quote": "Aussi le roi fou commit-il sa dernière folie en ouvrant ses portes aux lions."},
+  {"subject": "tywin-lannister", "type": "rumeur", "text": "A offert à Robert les corps de la femme et des enfants de Rhaegar ; selon ce qu'on racontait, ses hommes ont tué les deux enfants sans pitié.", "quote": "les cadavres de la femme et des enfants de Rhaegar"},
+  {"subject": "aerys-targaryen", "type": "événement", "text": "A fait périr le père de Ned ; il est mort dans la salle du trône, tué par Jaime.", "quote": "La façon dont périt ton père était inqualifiable."},
+  {"subject": "robert-arryn", "type": "relation", "text": "Fils de Jon Arryn et neveu de Ned ; Robert refuse d'en faire le gouverneur de l'Est.", "quote": "Si Robert Arryn ne te convient pas, nomme un de tes frères."},
+  {"subject": "stannis", "type": "trait", "text": "A fait ses preuves lors du siège d'Accalmie, selon Ned.", "quote": "Lors du siège d’Accalmie, Stannis a fait ses preuves."}
+ ],
+ "houses": [
+  {"id": "lannister", "fact": "Gouverneurs de l'Ouest ; restés neutres pendant la guerre jusqu'à la prise de Port-Réal.", "quote": "Quant aux puissants Lannister de Castral Roc, gouverneurs de l’Ouest", "seat": "castral-roc"},
+  {"id": "mormont", "fact": "Maison ancienne mais pauvre, vassale des Stark.", "quote": "Si les Mormont s’enorgueillissaient de leur ancienneté"}
+ ],
+ "control": [
+  {"region": "ouest", "house": "lannister", "holder": "tywin-lannister", "text": "Tywin Lannister est gouverneur de l'Ouest.", "quote": "son père est déjà gouverneur de l’Ouest"}
+ ],
+ "omens": [],
+ "reader_inferences": [
+  {"text": "Deux noms sont associés à la mère de Jon : Ashara Dayne selon les ragots de Winterfell, Wylla selon Ned lui-même.", "subjects": ["jon-snow", "wylla", "ashara-dayne"], "evidence": ["B1C06", "B1C12"], "note": "Le texte ne tranche pas."}
+ ],
+ "identity_links": [
+  {"from": "l-usurpateur", "to": "robert-baratheon", "text": "Robert dit qu'on l'appelle l'Usurpateur dans les Sept Couronnes.", "quote": "Il y a toujours, dans les Sept Couronnes, des gens qui m’appellent l’Usurpateur."},
+  {"from": "fils-jon-arryn", "to": "robert-arryn", "text": "Le fils de Jon Arryn s'appelle Robert Arryn.", "quote": "Si Robert Arryn ne te convient pas, nomme un de tes frères."}
+ ]
+}

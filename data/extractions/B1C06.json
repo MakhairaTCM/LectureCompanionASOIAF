@@ -1,0 +1,370 @@
+{
+ "id": "B1C06",
+ "book": 1,
+ "chapter": 6,
+ "pov": "Catelyn",
+ "pov_label": "Catelyn",
+ "summary_short": "Ned veut refuser la charge de Main du Roi, mais une lettre chiffrée de Lysa accuse les Lannister d'avoir assassiné Jon Arryn. Ned accepte de partir dans le sud avec Sansa, Arya et Bran ; Catelyn restera à Winterfell, et l'on envisage d'envoyer Jon à la Garde de Nuit.",
+ "summary": "La nuit, dans ses appartements chauffés par les sources de Winterfell, Catelyn presse Ned d'accepter l'offre du roi, qu'il veut refuser. Mestre Luwin les interrompt : un coffret contenant une lentille de Myr a été déposé chez lui, sans doute par quelqu'un de l'escorte royale, avec une lettre cachée pour Catelyn. Écrite par Lysa dans leur langue secrète d'enfance, elle affirme que Jon Arryn a été assassiné par les Lannister et la reine. Catelyn la brûle et convainc Ned d'aller dans le sud pour découvrir la vérité et protéger Robert. Ned décide que Catelyn gouvernera le Nord avec Robb et gardera Rickon, tandis qu'il emmènera Sansa, Arya et Bran. Luwin demande ce qu'il adviendra de Jon ; Catelyn, qui ne l'a jamais accepté, exige qu'il parte. Elle se souvient des rumeurs sur la mère de Jon, que Ned a fait taire. Luwin rapporte que Jon veut entrer dans la Garde de Nuit, et Ned finit par y consentir, se réservant de l'annoncer lui-même à Jon.",
+ "locations": [
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell, appartements de Catelyn",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "De tous les appartements de Winterfell, ceux de Catelyn étaient les plus douillets."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Cette ambiance douce lui rappelait Vivesaigues"
+  },
+  {
+   "place_id": "myr",
+   "name": "Myr",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "origine de la lentille",
+   "quote": "Une merveille, manifestement fabriquée à Myr."
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "J’en avais huit lorsque mon père m’expédia aux Eyrié"
+  },
+  {
+   "place_id": "meteores",
+   "name": "les Météores",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "forteresse au bord de la mer d'Été, selon des rumeurs",
+   "quote": "dans la forteresse des Météores, au bord de la mer d’Eté"
+  },
+  {
+   "place_id": "dorne",
+   "name": "les pics de Dorne",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "du Mur aux pics de Dorne"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Mais c’est un grand honneur, dit Luwin, que de servir au Mur, messire."
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, reçoit la lettre de Lysa"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": true,
+   "role": "décide d'accepter la charge de Main"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "apporte la lettre cachée"
+  },
+  {
+   "id": "desmond",
+   "name": "Desmond",
+   "present": true,
+   "role": "annonce mestre Luwin"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "auteure de la lettre chiffrée"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "John Arryn",
+   "present": false,
+   "role": "mort, assassiné selon Lysa"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine",
+   "present": false,
+   "role": "accusée par Lysa"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon",
+   "present": false,
+   "role": "frère mort de Ned, ancien promis de Catelyn"
+  },
+  {
+   "id": "richard-stark",
+   "name": "mon père",
+   "present": false,
+   "role": "père de Ned"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "restera à Winterfell"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "restera à Winterfell"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "partira dans le sud"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "partira dans le sud"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "partira dans le sud"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "héritier du Trône de Fer, promis à Sansa"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": false,
+   "role": "bâtard de Ned, destiné à la Garde de Nuit"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen",
+   "present": false,
+   "role": "a parlé de Jon à Luwin"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": false,
+   "role": "a averti Ned de l'inimitié entre Robb et Joffrey"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": false,
+   "role": "souvenir de Vivesaigues"
+  },
+  {
+   "id": "arthur-dayne",
+   "name": "ser Arthur Dayne",
+   "present": false,
+   "role": "chevalier d'Aerys, mort"
+  },
+  {
+   "id": "ashara-dayne",
+   "name": "lady Ashara Dayne",
+   "present": false,
+   "role": "sœur d'Arthur Dayne, objet de rumeurs"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys le Dément",
+   "present": false,
+   "role": "ancien roi"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Fiancée à douze ans à Brandon Stark ; Ned l'a épousée à sa place, selon la coutume.",
+   "quote": "Moi, j’avais douze ans quand mon père m’engagea à ton frère."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Reçoit une lettre chiffrée de Lysa, la lit, puis la brûle ; elle pousse Ned à accepter l'offre du roi pour découvrir la vérité.",
+   "quote": "Il te faut accepter l’offre de Robert et l’accompagner dans le sud afin de connaître la vérité."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Ned la charge de gouverner le Nord à sa place, à Winterfell, avec Rickon.",
+   "quote": "Tu dois gouverner le nord à ma place"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "N'a jamais accepté Jon, qui ressemble à Ned plus que ses enfants légitimes ; elle exige qu'il quitte Winterfell.",
+   "quote": "Il est ton fils, non le mien. Je ne veux pas de lui."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Après la lettre de Lysa, il se résout à devenir Main du Roi et à partir dans le sud dans une quinzaine de jours, avec Sansa, Arya et Bran.",
+   "quote": "Vu son âge, tu garderas aussi Rickon. Les autres, je les emmène."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Accepte désormais les fiançailles de Sansa et Joffrey, pour ne pas éveiller les soupçons.",
+   "quote": "Sansa épousera Joffrey, voilà qui est clair, désormais, sans quoi nous leur deviendrions suspects."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Envoyé aux Eyrié par son père à huit ans.",
+   "quote": "J’en avais huit lorsque mon père m’expédia aux Eyrié"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "A ramené Jon à Winterfell et l'appelle « mon fils » ; il interdit toute question sur sa mère.",
+   "quote": "Ne me questionnez jamais sur Jon, trancha-t-il, glacial. Il est de mon sang, voilà qui doit vous suffire."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Consent à ce que Jon entre dans la Garde de Nuit et compte le lui annoncer lui-même plus tard.",
+   "quote": "je suppose que l’on ne saurait trouver mieux. J’en toucherai deux mots à Ben."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "trait",
+   "text": "Petit homme gris aux yeux gris, à la chaîne de mestre faite de métaux différents ; il a mis au monde les cinq enfants de Catelyn.",
+   "quote": "Notre hôte a mis au monde mes cinq enfants"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Trouve dans son observatoire un coffret contenant une lentille de Myr et, dans un double fond, une lettre pour Catelyn ; selon lui, seul un membre de l'escorte royale a pu le déposer.",
+   "quote": "seul un membre de l’escorte royale a pu opérer"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Propose d'envoyer Jon dans la Garde de Nuit ; Ned le charge de seconder Catelyn et d'instruire Robb.",
+   "quote": "Secondez ma femme en toutes choses, petites et grandes. Apprenez à mon fils ce qu’il doit savoir."
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Écrit secrètement à Catelyn dans la langue qu'elles avaient inventée enfants, sous le sceau des Arryn.",
+   "quote": "Elle m’écrit dans la langue qu’enfants nous nous étions inventée"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "rumeur",
+   "text": "Selon la lettre de Lysa, Jon Arryn a été assassiné par les Lannister et la reine.",
+   "quote": "John Arryn est mort assassiné."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon la lettre de Lysa, la reine est responsable de l'assassinat de Jon Arryn. Selon Ned, elle veille à ce que les bâtards de Robert ne paraissent pas à la Cour.",
+   "quote": "Les Lannister. La reine."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon ce qu'on dit, Robert aurait une douzaine de bâtards.",
+   "quote": "On assure pourtant que ton ami Robert a une bonne douzaine de bâtards à son palmarès."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Quatorze ans ; il restera à Winterfell et devra apprendre à gouverner.",
+   "quote": "Robb a quatorze ans, mais il ne tardera guère, hélas, à être un homme fait."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "relation",
+   "text": "Ser Rodrik a signalé à Ned une aversion entre Robb et Joffrey.",
+   "quote": "ser Rodrik m’a mis en garde contre l’aversion que se portent Robb et Joffrey"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Partira dans le sud avec Ned pour se lier aux princes ; Catelyn le sait casse-cou et grimpeur.",
+   "quote": "tu l’empêcheras de grimper partout, supplia-t-elle bravement, tu sais comme il est casse-cou"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Partira dans le sud pour s'initier aux manières de la cour.",
+   "quote": "Il est d’ailleurs largement temps qu’Arya s’initie aux manières d’une cour du sud."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Ned l'a eu pendant la guerre, la première année de son mariage ; Jon et sa nourrice vivaient déjà à Winterfell à l'arrivée de Catelyn.",
+   "quote": "Jon et sa nourrice y étaient déjà établis à demeure"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Ned et Luwin envisagent de l'envoyer dans la Garde de Nuit auprès de Benjen.",
+   "quote": "A ce qu’il semble, ce dernier aspire à la tenue noire."
+  },
+  {
+   "subject": "richard-stark",
+   "type": "événement",
+   "text": "N'est allé qu'une fois dans le sud, convoqué par un roi, et n'en est jamais revenu.",
+   "quote": "Mon père ne se rendit qu’une fois dans le sud, et parce qu’un roi l’y convoquait. Sa maison ne le revit jamais."
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "rumeur",
+   "text": "Selon les ragots de soldats, ser Arthur Dayne, l'Épée du Matin, le plus redoutable des sept chevaliers de la garde d'Aerys, est mort en combat singulier contre Ned, qui a rapporté son épée à sa sœur.",
+   "quote": "ser Arthur Dayne, l’Epée du Matin, le plus redoutable des sept chevaliers"
+  },
+  {
+   "subject": "ashara-dayne",
+   "type": "rumeur",
+   "text": "Les ragots sur la mère de Jon, rapportés à Catelyn, évoquaient lady Ashara Dayne, sœur d'Arthur, jeune et belle aux yeux violets ; Ned a fait cesser ces rumeurs.",
+   "quote": "les murs de Winterfell n’ouïrent prononcer le nom d’Ashara Dayne"
+  }
+ ],
+ "houses": [
+  {
+   "id": "lannister",
+   "fact": "Accusés par Lysa du meurtre de Jon Arryn.",
+   "quote": "Les Lannister. La reine."
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Le souvenir de la louve morte, l'andouiller dans la gorge, hante Catelyn.",
+   "quote": "L’idée de la louve morte dans la neige, un andouiller fiché en travers de la gorge, la hantait."
+  }
+ ],
+ "reader_inferences": []
+}

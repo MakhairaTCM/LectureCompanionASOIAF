@@ -97,5 +97,141 @@
   "map": "Vaes Dothrak",
   "region": "essos",
   "kind": "ville"
+ },
+ "hautjardin": {
+  "name": "Hautjardin",
+  "map": "Highgarden",
+  "region": "bief",
+  "kind": "chateau"
+ },
+ "accalmie": {
+  "name": "Accalmie",
+  "map": "Storm's End",
+  "region": "terres-orage",
+  "kind": "chateau"
+ },
+ "le-neck": {
+  "name": "Le Neck",
+  "lonlat": [
+   14.8,
+   18.5
+  ],
+  "r": 1.5,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "iles-de-fer": {
+  "name": "Îles de Fer",
+  "lonlat": [
+   7.2,
+   11.3
+  ],
+  "r": 1.5,
+  "region": "iles-de-fer",
+  "kind": "zone"
+ },
+ "gue-du-trident": {
+  "name": "Gué du Trident",
+  "lonlat": [
+   17.2,
+   10.0
+  ],
+  "r": 0.6,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "dorne": {
+  "name": "Dorne",
+  "lonlat": [
+   19.0,
+   -8.0
+  ],
+  "r": 3.5,
+  "region": "dorne",
+  "kind": "zone"
+ },
+ "myr": {
+  "name": "Myr",
+  "map": "Myr",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "meteores": {
+  "name": "Les Météores",
+  "map": "Starfall",
+  "region": "dorne",
+  "kind": "chateau"
+ },
+ "rhoyne": {
+  "name": "La Rhoyne",
+  "lonlat": [
+   41.5,
+   -3.0
+  ],
+  "r": 3.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "lys": {
+  "name": "Lys",
+  "map": "Lys",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "contrees-de-l-ombre": {
+  "name": "Contrées de l'Ombre, par-delà Asshai",
+  "lonlat": [
+   100.0,
+   -30.0
+  ],
+  "r": 5.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "tertres-premiers-hommes-route": {
+  "name": "Tertres des Premiers Hommes, au sud du camp royal",
+  "lonlat": [
+   14.6,
+   24.0
+  ],
+  "r": 1.2,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "ile-aux-ours": {
+  "name": "Île aux Ours",
+  "lonlat": [
+   9.3,
+   30.6
+  ],
+  "r": 0.6,
+  "region": "nord",
+  "kind": "ile"
+ },
+ "tyrosh": {
+  "name": "Tyrosh",
+  "map": "Tyrosh",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "bois-aux-loups": {
+  "name": "Bois-aux-Loups",
+  "lonlat": [
+   16.3,
+   31.0
+  ],
+  "r": 1.5,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "champ-de-feu": {
+  "name": "Champ de Feu",
+  "lonlat": [
+   11.5,
+   -1.2
+  ],
+  "r": 1.0,
+  "region": "bief",
+  "kind": "zone"
  }
 }

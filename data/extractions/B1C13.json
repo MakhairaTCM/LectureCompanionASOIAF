@@ -1,0 +1,63 @@
+{
+ "id": "B1C13",
+ "book": 1,
+ "chapter": 13,
+ "pov": "Tyrion",
+ "pov_label": "Tyrion",
+ "summary_short": "En route vers le Mur avec Benjen et Jon, Tyrion lit sur les dragons et explique à Jon pourquoi il lit tant. Il lui dit crûment ce qu'est la Garde de Nuit ; Fantôme le renverse, puis les deux finissent par se comprendre.",
+ "summary": "Tyrion a quitté Winterfell le même jour que le roi, mais vers le nord, avec Benjen Stark, Jon Snow et deux de ses hommes. La route traverse des terres de plus en plus sauvages jusqu'au Bois-aux-Loups, où se joint à eux Yoren, frère noir rugueux qui amène deux recrues condamnées. Benjen, qui n'aime pas les Lannister, fait tout pour décourager Tyrion, qui ne se plaint jamais. Le dix-huitième soir, Tyrion lit un traité sur les dragons et se souvient des dix-neuf crânes de dragons qu'il a découverts dans une cave de Port-Réal, ainsi que du Champ de Feu, où Aegon et ses sœurs ont vaincu deux rois. Jon lui demande pourquoi il lit autant ; Tyrion explique que son esprit est sa seule arme. Il dépeint ensuite la Garde de Nuit comme le dépotoir du royaume ; Jon s'emporte et Fantôme renverse le nain. Jon l'aide finalement à se relever et admet la dure vérité, ce que Tyrion approuve. Au camp, Jon prend la première veille.",
+ "locations": [
+  {"place_id": "bois-aux-loups", "name": "le Bois-aux-Loups", "role": "principal", "precision": "zone", "note": "forêt sur la route royale au nord de Winterfell, selon le récit", "quote": "Dans ce « Bois-aux-Loups », comme l’appelait Ben Stark"},
+  {"place_id": "le-mur", "name": "le Mur", "role": "destination", "precision": "exacte", "quote": "vous ne trouverez pas d’hostelleries au Mur"},
+  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Quittant Winterfell le même jour que le roi"},
+  {"place_id": "port-real", "name": "Port-Réal", "role": "souvenir", "precision": "exacte", "note": "les crânes de dragons dans une cave du château", "quote": "Lors de sa première visite à Port-Réal"},
+  {"place_id": "peyredragon", "name": "l'île de Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "s’incarnait l’ultime couvée éclose dans l’île de Peyredragon"},
+  {"place_id": "champ-de-feu", "name": "le Champ de Feu", "role": "mentionné", "precision": "zone", "note": "bataille de la conquête, dans les plaines du Bief", "quote": "La rencontre eut lieu dans les vastes plaines du Bief"},
+  {"place_id": "castral-roc", "name": "Castral Roc", "role": "souvenir", "precision": "exacte", "quote": "je suis né Lannister, à Castral Roc"}
+ ],
+ "movement": {"character": "tyrion-lannister", "from": "winterfell", "to": "bois-aux-loups", "note": "en route vers le Mur, dix-huitième soir de voyage"},
+ "characters": [
+  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": true, "role": "POV, voyage vers le Mur"},
+  {"id": "jon-snow", "name": "Jon Snow", "present": true, "role": "voyage vers le Mur"},
+  {"id": "fantome", "name": "Fantôme", "present": true, "role": "renverse Tyrion"},
+  {"id": "benjen-stark", "name": "Benjen Stark", "present": true, "role": "mène le groupe vers le Mur"},
+  {"id": "yoren", "name": "Yoren", "present": true, "role": "frère de la Garde de Nuit"},
+  {"id": "recrues-de-yoren", "name": "deux rustres des Quatre-Doigts", "present": true, "role": "recrues de Yoren", "kind": "groupe"},
+  {"id": "morrec", "name": "Morrec", "present": true, "role": "homme de Tyrion"},
+  {"id": "mestre-luwin", "name": "mestre Luwin", "present": false, "role": "a offert des corbeaux à Benjen"},
+  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "a prêté des livres à Tyrion"},
+  {"id": "tywin-lannister", "name": "mon père", "present": false, "role": "père de Tyrion"},
+  {"id": "jaime-lannister", "name": "mon frère", "present": false, "role": "a tué le roi"},
+  {"id": "cersei-lannister", "name": "ma sœur", "present": false, "role": "épouse du roi Robert"},
+  {"id": "robert-baratheon", "name": "Robert Baratheon", "present": false, "role": "roi"},
+  {"id": "joffrey", "name": "mon répugnant neveu", "present": false, "role": "héritier du trône"},
+  {"id": "aegon-le-conquerant", "name": "Aegon Targaryen", "present": false, "role": "conquérant, maître de dragons"},
+  {"id": "loren-du-roc", "name": "le roi Loren du Roc", "present": false, "role": "ancêtre de Tyrion"},
+  {"id": "mern-du-bief", "name": "le roi Mern du Bief", "present": false, "role": "mort au Champ de Feu"},
+  {"id": "les-autres", "name": "les Autres", "present": false, "role": "évoqués par Benjen"}
+ ],
+ "facts": [
+  {"subject": "tyrion-lannister", "type": "trait", "text": "Ne se plaint jamais devant Benjen et accepte la vieille peau d'ours qu'il lui propose : les Lannister ne refusent jamais ce qu'on leur offre.", "quote": "Les Lannister prenaient ce qu’on leur offrait."},
+  {"subject": "tyrion-lannister", "type": "trait", "text": "Fasciné par les dragons ; lors du mariage de sa sœur avec Robert, il a retrouvé dans une cave de Port-Réal les dix-neuf crânes de dragons de la salle du trône.", "quote": "Tyrion éprouvait une fascination quasiment morbide pour les dragons."},
+  {"subject": "tyrion-lannister", "type": "trait", "text": "Monte avec une selle qu'il a dessinée lui-même ; il considère son esprit comme sa seule arme et le nourrit de livres.", "quote": "Mon frère a son épée, le roi Robert sa masse d’armes, moi mon esprit"},
+  {"subject": "tyrion-lannister", "type": "événement", "text": "Décrit crûment la Garde de Nuit à Jon ; Fantôme le renverse, puis Jon l'aide à se relever et ils se réconcilient.", "quote": "La Garde de Nuit est le tas de fumier sur lequel échouent les déchets de tout le royaume."},
+  {"subject": "jon-snow", "type": "événement", "text": "Découvre avec malaise ce que sont certaines recrues de la Garde ; il finit par accepter la vérité dite par Tyrion.", "quote": "S’il en est ainsi, il en est ainsi."},
+  {"subject": "fantome", "type": "événement", "text": "Renverse Tyrion sans un bruit quand celui-ci s'avance vers Jon, puis le tient en respect.", "quote": "Aussitôt, le loup fut entre eux. Il ne grondait pas."},
+  {"subject": "benjen-stark", "type": "relation", "text": "Partage l'aversion de Ned pour les Lannister et tente de décourager Tyrion de venir au Mur.", "quote": "Cette virée va vous rebuter. Garanti."},
+  {"subject": "benjen-stark", "type": "statut", "text": "Ramène au Mur Jon, des chevaux frais et une cage de corbeaux offerte par mestre Luwin.", "quote": "la cage de grands corbeaux offerts à Benjen par mestre Luwin"},
+  {"subject": "yoren", "type": "trait", "text": "Frère noir contrefait à la barbe noire, sale mais très endurant ; il rejoint le groupe à l'orée du Bois-aux-Loups avec deux recrues.", "quote": "un autre frère noir, un certain Yoren"},
+  {"subject": "recrues-de-yoren", "type": "statut", "text": "Deux jeunes condamnés originaires des Quatre-Doigts, envoyés au Mur plutôt que punis.", "quote": "Deux petits rustres en loques, originaires des Quatre-Doigts, l’accompagnaient."},
+  {"subject": "morrec", "type": "trait", "text": "Un des deux hommes d'escorte de Tyrion ; il prépare le repas.", "quote": "l’un de ses hommes, Morrec, surveillait la marmite"},
+  {"subject": "tywin-lannister", "type": "trait", "text": "Père de Tyrion ; il fut vingt ans Main du Roi du roi que Jaime tua ensuite.", "quote": "Mon père fut vingt ans durant Main du Roi."},
+  {"subject": "aegon-le-conquerant", "type": "événement", "text": "Avec ses sœurs, il lâcha ses trois dragons, Balerion, Meraxès et Vhaghar, sur les armées des rois Loren et Mern lors du Champ de Feu, il y a près de trois siècles.", "quote": "Et de lâcher simultanément – ce fut la seule fois – Vhaghar, Meraxès et Balerion"},
+  {"subject": "loren-du-roc", "type": "événement", "text": "Lointain ancêtre de Tyrion ; il survécut au Champ de Feu, se rendit et jura fidélité aux Targaryens.", "quote": "Loren du Roc avait réussi à s’enfuir, qui vécut assez pour opérer sa reddition"},
+  {"subject": "mern-du-bief", "type": "événement", "text": "Allié de Loren contre Aegon, il périt brûlé au Champ de Feu avec près de quatre mille hommes.", "quote": "Près de quatre mille hommes, dont Mern du Bief, périrent brûlés ce jour-là"}
+ ],
+ "houses": [
+  {"id": "lannister", "fact": "Descendent du roi Loren du Roc, qui se soumit aux Targaryens lors de la conquête.", "quote": "L’un de ses lointains ancêtres personnels, le roi Loren du Roc"},
+  {"id": "targaryen", "fact": "Leurs dragons se sont éteints il y a environ un siècle et demi ; la dernière couvée, chétive, était née à Peyredragon.", "quote": "Avec eux s’étaient éteints les dragons targaryens, peut-être même l’espèce entière"}
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": []
+}

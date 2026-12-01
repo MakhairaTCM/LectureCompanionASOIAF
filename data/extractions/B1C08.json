@@ -1,0 +1,412 @@
+{
+ "id": "B1C08",
+ "book": 1,
+ "chapter": 8,
+ "pov": "Bran",
+ "pov_label": "Bran",
+ "summary_short": "Le jour de la dernière chasse, Bran grimpe une dernière fois vers la tour en ruine et surprend la reine avec un homme qui lui ressemble. L'homme le pousse dans le vide.",
+ "summary": "Le roi et la plupart des hommes partent chasser le sanglier ; Bran reste à Winterfell, partagé entre l'impatience de partir pour Port-Réal et la tristesse de quitter son château. Il rêve d'entrer dans la garde royale et d'y rencontrer ser Barristan Selmy. Faute d'avoir pu dire adieu à tous, il décide d'escalader une dernière fois la tour en ruine, malgré les hurlements de son loup, qui n'a toujours pas de nom. En passant par le premier donjon, il surprend la conversation d'une femme et d'un homme qui parlent de son père, nouvelle Main du Roi, de lady Arryn et de Joffrey. La femme craint que Ned ne complote contre eux et que le roi ne la répudie. Bran se penche à la fenêtre et reconnaît la reine. Il manque de tomber ; l'homme, qui ressemble à la reine comme un reflet, le hisse sur le rebord, lui demande son âge, puis le pousse dans le vide.",
+ "locations": [
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell, le premier donjon et la tour en ruine",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Son repaire favori était la tour."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal, le Donjon Rouge",
+   "role": "destination",
+   "precision": "exacte",
+   "note": "où Bran doit partir avec son père",
+   "quote": "le Donjon Rouge qu’à Port-Réal s’étaient jadis bâti les seigneurs du dragon"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il allait partir pour le Mur avec Oncle Ben"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "à ce qui se passait au sud du Neck"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans le nid d’aigle des Eyrié"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, surprend la reine et tombe"
+  },
+  {
+   "id": "loup-de-bran",
+   "name": "son loup",
+   "present": true,
+   "role": "louveteau de Bran, encore sans nom"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine",
+   "present": true,
+   "role": "surprise par Bran"
+  },
+  {
+   "id": "homme-de-la-tour",
+   "name": "l'homme",
+   "present": true,
+   "role": "avec la reine, pousse Bran ; non nommé"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "Main du Roi"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Mère",
+   "present": false,
+   "role": "craint les escalades de Bran"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "le roi",
+   "present": false,
+   "role": "à la chasse"
+  },
+  {
+   "id": "joffrey",
+   "name": "le prince Joffrey",
+   "present": false,
+   "role": "à la chasse"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "à la chasse"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "doit partir pour le Mur"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Oncle Ben",
+   "present": false,
+   "role": "à la chasse, repartira au Mur avec Jon"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "resté au château"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "a tenté de dissuader Bran de grimper"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": false,
+   "role": "palefrenier"
+  },
+  {
+   "id": "gage",
+   "name": "Gage",
+   "present": false,
+   "role": "cuisinier"
+  },
+  {
+   "id": "mikken",
+   "name": "Mikken",
+   "present": false,
+   "role": "forgeron"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan Selmy",
+   "present": false,
+   "role": "Grand Maître de la garde royale"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros",
+   "present": false,
+   "role": "garde royale"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn",
+   "present": false,
+   "role": "garde royale"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime Lannister",
+   "present": false,
+   "role": "membre de la garde royale"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "frère du roi"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "frère du roi"
+  },
+  {
+   "id": "littlefinger",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "évoqué comme ambitieux"
+  },
+  {
+   "id": "lysa",
+   "name": "lady Arryn",
+   "present": false,
+   "role": "évoquée par la reine"
+  },
+  {
+   "id": "fils-jon-arryn",
+   "name": "son avorton",
+   "present": false,
+   "role": "à l'abri aux Eyrié"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "évoquée par la reine"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": false,
+   "role": "loup de Robb"
+  },
+  {
+   "id": "broussaille",
+   "name": "Broussaille",
+   "present": false,
+   "role": "loup de Rickon"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Rêve de devenir chevalier de la garde royale.",
+   "quote": "Lui-même, un jour, serait chevalier. Chevalier de la garde royale."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Grimpe partout depuis toujours et connaît les toits de Winterfell mieux que quiconque ; son père l'appelle « écureuil » et le laisse grimper malgré la peur de sa mère.",
+   "quote": "Tu n’es pas mon fils, lui dit-il quand on l’eut descendu de son perchoir, mais un écureuil."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Surprend la reine avec un homme dans le premier donjon et entend leur conversation sur son père.",
+   "quote": "Mais c’est de Père qu’on parlait !"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Après l'avoir hissé sur le rebord de la fenêtre, l'homme le pousse dans le vide.",
+   "quote": "Puis il poussa Bran."
+  },
+  {
+   "subject": "loup-de-bran",
+   "type": "trait",
+   "text": "Louveteau aux yeux jaunes, plus vif que tous les chiens ; Bran ne lui a pas encore trouvé de nom. Il hurle quand Bran se met à grimper.",
+   "quote": "son loup se dressa et se mit à hurler"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Est désormais Main du Roi ; il emmènera Bran à Port-Réal.",
+   "quote": "la promotion de Père à la Main du Roi"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Va partir pour le Mur avec Benjen pour entrer dans la Garde de Nuit ; il semble en vouloir à tout le monde.",
+   "quote": "Il allait partir pour le Mur avec Oncle Ben et entrer dans la Garde de Nuit."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "A nommé son loup Vent Gris ; il restera seul à Winterfell.",
+   "quote": "Robb l’avait appelé Vent Gris"
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "trait",
+   "text": "A nommé son loup Broussaille.",
+   "quote": "petit Rickon avait choisi Broussaille"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Bran la reconnaît par la fenêtre, en compagnie secrète de cet homme.",
+   "quote": "La reine !"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Aurait voulu que l'homme soit Main du Roi ; elle soupçonne Stark de comploter contre eux et souhaite voir Joffrey monter au plus tôt sur le trône.",
+   "quote": "et le plus tôt sera le mieux pour notre sécurité à tous"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "relation",
+   "text": "Dit que le roi ne l'aime pas et craint qu'il ne la répudie pour une nouvelle Lyanna.",
+   "quote": "Combien de temps mettra-t-il pour se décider à me congédier en faveur de quelque nouvelle Lyanna ?"
+  },
+  {
+   "subject": "homme-de-la-tour",
+   "type": "trait",
+   "text": "Homme aux cheveux d'or, très fort, qui ressemble à la reine comme un reflet ; il l'appelle « ma sœur ».",
+   "quote": "Aussi semblable à elle que le reflet dans le miroir."
+  },
+  {
+   "subject": "homme-de-la-tour",
+   "type": "événement",
+   "text": "Ne veut pas être Main du Roi ; découvert par Bran, il le hisse sur la fenêtre, lui demande son âge, puis le pousse.",
+   "quote": "Quel âge as-tu, mon garçon ?"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "relation",
+   "text": "A deux frères, Stannis et Renly ; selon l'homme de la tour, il les supporte à peine.",
+   "quote": "Robert peut à peine gober ses véritables frères."
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon la reine, lady Arryn pourrait les accuser maintenant que son fils est à l'abri aux Eyrié ; l'homme répond qu'elle n'a pas de preuve.",
+   "quote": "Maintenant qu’il est à l’abri dans le nid d’aigle des Eyrié, libre à elle de s’enhardir."
+  },
+  {
+   "subject": "littlefinger",
+   "type": "rumeur",
+   "text": "Selon l'homme de la tour, Littlefinger serait un ambitieux, pire choix comme Main que Stark.",
+   "quote": "Le roi aurait pu désigner l’un de ses frères ou, pire encore, Littlefinger"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "trait",
+   "text": "Ser Barristan Selmy, dit Barristan le Hardi, Grand Maître de la garde royale ; Ned a promis de le présenter à ses enfants.",
+   "quote": "ser Barristan Selmy, Barristan le Hardi, Grand Maître de la Garde"
+  },
+  {
+   "subject": "boros",
+   "type": "trait",
+   "text": "Chevalier de la garde royale, joufflu et chauve, qui escorte le roi.",
+   "quote": "Ser Boros était un joufflu chauve"
+  },
+  {
+   "subject": "meryn",
+   "type": "trait",
+   "text": "Chevalier de la garde royale aux yeux languides et à la barbe rousse, qui escorte le roi.",
+   "quote": "ser Meryn avait des yeux languides et une barbe rouille"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Membre de la garde royale ; selon Robb, son régicide l'a discrédité.",
+   "quote": "il avait beau faire également partie du fameux cénacle, le régicide l’avait, à en croire Robb, totalement discrédité"
+  },
+  {
+   "subject": "hodor",
+   "type": "trait",
+   "text": "Palefrenier qui ne sait dire que « Hodor ».",
+   "quote": "ne savait que répéter « Hodor »"
+  },
+  {
+   "subject": "vieille-nan",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, le Donjon Rouge est peuplé de spectres et tapissé de crânes de dragons.",
+   "quote": "Vieille Nan l’affirmait peuplé de spectres, creusé d’oubliettes abominables, tapissé de crânes de dragons."
+  }
+ ],
+ "houses": [
+  {
+   "id": "targaryen",
+   "fact": "Les seigneurs du dragon ont bâti le Donjon Rouge à Port-Réal.",
+   "quote": "le Donjon Rouge qu’à Port-Réal s’étaient jadis bâti les seigneurs du dragon"
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Le loup de Bran hurle chaque fois que Bran grimpe vers la tour.",
+   "quote": "Aussitôt, le loup se remit à hurler."
+  },
+  {
+   "text": "Vieille Nan raconte l'histoire d'un enfant qui grimpait trop haut et à qui les corneilles crevèrent les yeux.",
+   "quote": "les corneilles n’eurent qu’à lui caver les yeux"
+  },
+  {
+   "text": "Pendant la chute de Bran, un loup hurle au loin et les corneilles tournent au-dessus de la tour.",
+   "quote": "Quelque part, au loin, un loup hurlait."
+  }
+ ],
+ "reader_inferences": [
+  {
+   "text": "L'homme de la tour, aux cheveux d'or, qui ressemble à la reine comme un reflet et l'appelle « ma sœur », correspond à ser Jaime, présenté comme le jumeau de la reine.",
+   "subjects": [
+    "homme-de-la-tour",
+    "jaime-lannister"
+   ],
+   "evidence": [
+    "B1C05",
+    "B1C08"
+   ],
+   "note": "Le chapitre ne le nomme pas."
+  },
+  {
+   "text": "La reine redoute précisément des accusations de lady Arryn, alors que la lettre de Lysa accusait la reine de la mort de Jon Arryn.",
+   "subjects": [
+    "cersei-lannister",
+    "lysa"
+   ],
+   "evidence": [
+    "B1C06",
+    "B1C08"
+   ],
+   "note": "Rapprochement du lecteur ; rien n'est avoué dans la conversation."
+  }
+ ]
+}
