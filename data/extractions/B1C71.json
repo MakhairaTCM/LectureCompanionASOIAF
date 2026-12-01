@@ -1,0 +1,501 @@
+{
+ "id": "B1C71",
+ "book": 1,
+ "chapter": 71,
+ "pov": "Catelyn",
+ "pov_label": "Catelyn",
+ "summary_short": "Catelyn retrouve Vivesaigues libérée et son père lord Hoster mourant. Au conseil, elle plaide pour la paix, mais les seigneurs du Nord et du Conflans proclament Robb roi du Nord.",
+ "summary": "Catelyn arrive à Vivesaigues avec Robb, Theon et Brynden, accueillie par son frère Edmure et par Tytos Nerbosc, qui l'a libéré. Edmure lui apprend que lord Hoster est mourant et qu'on lui a caché la gravité de son état. Elle trouve son père amaigri, souffrant et nostalgique ; il demande des nouvelles de Lysa, qui n'est pas venue, et de son frère Brynden, qu'il réprimande encore pour son célibat. Robb prie dans le bois sacré, puis réclame un conseil de guerre ; on y apprend que Renly revendique la couronne et que Tywin marche vers Harrenhal. Les seigneurs se divisent sur les décisions à prendre. Robb refuse de reconnaître Renly, tout en jugeant Joffrey illégitime à venger. Catelyn plaide pour la paix, le retour de ses filles et la sécurité de Robb. Les autres lords refusent tout compromis, et Greatjon Omble s'agenouille pour proclamer Robb roi du Nord, suivi par les seigneurs du Nord et des rivières.",
+ "locations": [
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Au bas de l’escalier d’eau les attendaient les gardes de Père, en compagnie de ser Edmure Tully."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pour quitter Vivesaigues à destination de Winterfell, au nord"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "Les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Elle est aux Eyrié. Avec son fils."
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "Le Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "avec les merveilleux carnages du Bois-aux-Murmures"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Les troupes de lord Tywin avaient franchi le Trident en direction de Harrenhal."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pour frapper un grand coup en attaquant Castral Roc, à l’ouest"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Hautjardin et Accalmie l’appuient"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Hautjardin et Accalmie l’appuient"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "Les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ser Helman Tallhart et Walder Frey tenaient les Jumeaux."
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, fille de lord Hoster"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "fils de Catelyn, proclamé roi du Nord"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": true,
+   "role": "compagnon de Robb"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "ser Brynden",
+   "present": true,
+   "role": "oncle de Catelyn, le Silure"
+  },
+  {
+   "id": "edmure",
+   "name": "ser Edmure Tully",
+   "present": true,
+   "role": "frère de Catelyn, préside le conseil"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": true,
+   "role": "père de Catelyn, mourant"
+  },
+  {
+   "id": "lord-nerbosc",
+   "name": "lord Tytos Nerbosc",
+   "present": true,
+   "role": "a libéré Edmure, appuie la proclamation"
+  },
+  {
+   "id": "lord-omble",
+   "name": "Lard-Jon Omble",
+   "present": true,
+   "role": "proclame Robb roi du Nord"
+  },
+  {
+   "id": "rickard-karstark",
+   "name": "lord Karstark",
+   "present": true,
+   "role": "a perdu deux fils, appuie la proclamation"
+  },
+  {
+   "id": "galbart-glover",
+   "name": "Galbart Glover",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "maege-mormont",
+   "name": "lady Mormont",
+   "present": true,
+   "role": "banneret de Robb, proclame le roi de l'Hiver"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "Jason Mallister",
+   "present": true,
+   "role": "conseille la patience"
+  },
+  {
+   "id": "marq-piper",
+   "name": "ser Marq Piper",
+   "present": true,
+   "role": "veut attaquer Castral Roc"
+  },
+  {
+   "id": "jonos-bracken",
+   "name": "lord Jonos Bracken",
+   "present": true,
+   "role": "veut jurer allégeance à Renly"
+  },
+  {
+   "id": "karyl-vance",
+   "name": "Karyl Vance",
+   "present": true,
+   "role": "nouveau lord, présent au conseil"
+  },
+  {
+   "id": "stevron-frey",
+   "name": "ser Stevron",
+   "present": true,
+   "role": "héritier de lord Walder, propose de négocier"
+  },
+  {
+   "id": "fils-de-raymun-darry",
+   "name": "le petit Darry",
+   "present": true,
+   "role": "fils de ser Raymun, jeune banneret"
+  },
+  {
+   "id": "intendant-de-vivesaigues",
+   "name": "l'intendant",
+   "present": true,
+   "role": "intendant de lord Hoster"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": true,
+   "role": "loup de Robb"
+  },
+  {
+   "id": "mestre-vyman",
+   "name": "mestre Vyman",
+   "present": false,
+   "role": "soigne lord Hoster"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn, aux Eyrié"
+  },
+  {
+   "id": "robert-arryn",
+   "name": "lord Robert",
+   "present": false,
+   "role": "fils de Lysa"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "époux de Catelyn, mort"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Petyr",
+   "present": false,
+   "role": "souvenir de jeunesse de Catelyn"
+  },
+  {
+   "id": "bethany-redwyne",
+   "name": "Bethany Redwyne",
+   "present": false,
+   "role": "ancienne prétendue épouse de Brynden"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "prisonnier amené à Vivesaigues"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "revendique la couronne"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "frère aîné de Robert, évoqué"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, ordonne la mort d'Eddard"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "marche vers Harrenhal"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "a reformé l'armée"
+  },
+  {
+   "id": "walder-frey",
+   "name": "Walder Frey",
+   "present": false,
+   "role": "tient les Jumeaux"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "ser Helman Tallhart",
+   "present": false,
+   "role": "tient les Jumeaux"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine Cersei",
+   "present": false,
+   "role": "détient les filles de Catelyn"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Catelyn est en deuil de son époux Eddard et ne veut pas y penser pour garder ses forces ; elle revient chez elle avec Robb.",
+   "quote": "Penser à Ned lui était impossible, pour l’heure, intolérable."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Catelyn se reproche en son for intérieur la capture de Tyrion, qu'elle juge cause de la guerre.",
+   "quote": "Si tu n’avais pas commis la folie de t’emparer du nain..."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Au conseil, Catelyn plaide pour la paix, la restitution de ses filles contre les prisonniers lannister et le retour de Robb à Winterfell.",
+   "quote": "Je veux qu’on me rende mes filles, et elles sont toujours aux mains de la reine."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Les seigneurs rejettent sa voix au motif qu'elle est une femme ; son plaidoyer est repoussé.",
+   "quote": "Vous êtes femme, madame, gronda la voix orageuse du Lard-Jon"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "statut",
+   "text": "Lord Hoster est mourant, cloué au lit, amaigri et souffrant de douleurs atroces au ventre ; il dort grâce aux décoctions de mestre Vyman.",
+   "quote": "Des crabes dans mes entrailles..., et qui pincent, pincent sans répit."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "événement",
+   "text": "Lord Hoster avait interdit qu'on avertisse Catelyn pour ne pas révéler sa faiblesse à l'ennemi ; il a observé la victoire de la nuit depuis la conciergerie.",
+   "quote": "Il ne voulait pas que ses ennemis le sachent à toute extrémité."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "relation",
+   "text": "Lord Hoster regrette que son frère Brynden ne se soit pas marié et lui reproche toujours d'avoir refusé les partis qu'il lui proposait, dont une Redwyne, une fille de lord Bracken et trois filles de Walder Frey.",
+   "quote": "La fille de lord Bracken. Les trois de Walder Frey..."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "relation",
+   "text": "Lord Hoster demande de voir Lysa et son frère Brynden ; il accepte de recevoir Robb, dont il se rappelle les yeux.",
+   "quote": "Il avait mes yeux, je me rappelle..."
+  },
+  {
+   "subject": "edmure",
+   "type": "statut",
+   "text": "Edmure, libéré, porte un pansement au cou, une toison auburn hirsute et une barbe ; il siège à la place de son père au conseil.",
+   "quote": "Un pansement trahissait sa blessure au col."
+  },
+  {
+   "subject": "edmure",
+   "type": "relation",
+   "text": "Edmure promet de venger Eddard et rapporte que Hoster a refusé qu'on prévienne Catelyn.",
+   "quote": "Les Lannister le paieront, je le jure, tu seras vengée."
+  },
+  {
+   "subject": "lord-nerbosc",
+   "type": "trait",
+   "text": "Tytos Nerbosc est un homme sec au profil crochu, en armure jaune sertie de jais, avec un manteau de plumes de corbeau ; il est le libérateur d'Edmure.",
+   "quote": "son libérateur, lord Tytos Nerbosc"
+  },
+  {
+   "subject": "lord-nerbosc",
+   "type": "relation",
+   "text": "Nerbosc s'oppose à Bracken, juge qu'il faut marcher sur Harrenhal avec Roose Bolton, et craint de passer pour traître envers Renly si l'on traite avec Joffrey.",
+   "quote": "il fallait achever la besogne entamée au Bois-aux-Murmures"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "trait",
+   "text": "Brynden est surnommé le Silure ; il a combattu pour revenir à Vivesaigues et plaisante des réprimandes de son frère au sujet de la petite Redwyne.",
+   "quote": "Jusque sur son bûcher funèbre, ce sacré Hoster persistera à me bassiner avec la petite Redwyne."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Robb s'agenouille devant l'arbre-cœur du bois sacré avec son épée plantée en terre avant le conseil.",
+   "quote": "agenouillé devant l’arbre-cœur"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "relation",
+   "text": "Robb refuse de reconnaître Renly, jugeant que Joffrey est le roi légitime et que Stannis précède Renly ; il rejette toute paix avec les Lannister et pose son épée sur la table.",
+   "quote": "Renly n’est pas le roi"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Robb est fiancé à une fille de Walder Frey.",
+   "quote": "Il s’était engagé à épouser une fille de Walder Frey"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Robb est proclamé roi du Nord par Lard-Jon Omble puis par les seigneurs du Nord et des rivières, qui jettent leurs épées à ses pieds.",
+   "quote": "le roi du Nord !"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Theon raconte aux soldats de Vivesaigues le carnage du Bois-aux-Murmures, et dit avoir vu le loup de Robb arracher le bras d'un homme.",
+   "quote": "arracher le bras d’un type à hauteur de l’épaule"
+  },
+  {
+   "subject": "lord-omble",
+   "type": "événement",
+   "text": "Lard-Jon refuse de reconnaître Renly ou Stannis et proclame que Robb est le seul roi à qui il ploie le genou.",
+   "quote": "Ce sont les dragons que nous avions épousés, et les dragons sont morts !"
+  },
+  {
+   "subject": "rickard-karstark",
+   "type": "statut",
+   "text": "Lord Karstark est émacié et en deuil de ses deux fils tués au Bois-aux-Murmures ; il est sans nouvelles de l'aîné qui commandait les piques Karstark sur la Verfurque.",
+   "quote": "Emacié, creusé par le chagrin de ses deux fils tués dans le Bois-aux-Murmures"
+  },
+  {
+   "subject": "maege-mormont",
+   "type": "événement",
+   "text": "Lady Mormont soutient que Stannis précède Renly, refuse toute trêve, puis proclame Robb roi de l'Hiver en jetant sa masse aux pieds de Robb.",
+   "quote": "Le roi de l’Hiver ! »"
+  },
+  {
+   "subject": "marq-piper",
+   "type": "relation",
+   "text": "Marq Piper veut attaquer Castral Roc et se rallier à Renly, qui a l'appui de Hautjardin, d'Accalmie et bientôt de Dorne.",
+   "quote": "Mais Renly est déjà couronné, insista Piper."
+  },
+  {
+   "subject": "jonos-bracken",
+   "type": "relation",
+   "text": "Lord Bracken veut jurer allégeance à Renly ; sa Haye-Pierre a été détruite par Gregor Clegane.",
+   "quote": "Gregor Clegane a dévasté mes terres, massacré mes gens, réduit la Haye-Pierre en un tas de décombres fumants."
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "relation",
+   "text": "Jason Mallister conseille d'attendre, car Vivesaigues coupe les lignes d'approvisionnement lannister.",
+   "quote": "il suffisait d’attendre le moment propice"
+  },
+  {
+   "subject": "stevron-frey",
+   "type": "relation",
+   "text": "Ser Stevron Frey propose de négocier une trêve et le retour de Jaime, en laissant Renly et Joffrey s'affronter avant de se soumettre au vainqueur ; on rejette sa suggestion.",
+   "quote": "Temporisons, laissons ces deux rois jouer leur partie de trônes"
+  },
+  {
+   "subject": "karyl-vance",
+   "type": "statut",
+   "text": "Karyl Vance est devenu lord à la mort de son père sous la Dent d'Or.",
+   "quote": "Devenu lord par la mort de son père sous la Dent d’Or"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Roose Bolton a reformé les lambeaux de la seconde armée ; Helman Tallhart et Walder Frey tiennent les Jumeaux, et l'armée de Tywin a franchi le Trident vers Harrenhal.",
+   "quote": "Roose Bolton avait reformé les lambeaux de la seconde armée"
+  },
+  {
+   "subject": "lysa",
+   "type": "relation",
+   "text": "Lysa n'est pas venue à Vivesaigues par peur ; elle se croit en sécurité aux Eyrié avec son fils.",
+   "quote": "Aux Eyrié, elle se sent en sécurité."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Dans le bois sacré de Vivesaigues, Catelyn se souvient d'avoir embrassé enfant Petyr, comme sa sœur Lysa, et que Brandon Stark et lui avaient jadis croisé le fer pour elle.",
+   "quote": "Brandon Stark et Petyr Baelish avaient croisé le fer"
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Renly revendique la couronne ; la nouvelle arrive à Vivesaigues et surprend Catelyn, qui attendait Stannis.",
+   "quote": "Renly Baratheon a revendiqué la couronne."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Les troupes de Tywin ont franchi le Trident en direction de Harrenhal.",
+   "quote": "Les troupes de lord Tywin avaient franchi le Trident en direction de Harrenhal."
+  }
+ ],
+ "houses": [
+  {
+   "id": "tully",
+   "fact": "L'étendard Tully est une truite d'argent bondissante sur champ mouvant de gueules et d'azur.",
+   "quote": "la truite au bond, d’argent sur champ mouvant de gueules et d’azur",
+   "seat": "vivesaigues"
+  },
+  {
+   "id": "tully",
+   "fact": "Le château de Vivesaigues est triangulaire, avec un donjon triangulaire et une loggia en grès qui domine le confluent.",
+   "quote": "A l’instar du château lui-même, triangulaire était le donjon"
+  }
+ ],
+ "control": [
+  {
+   "region": "nord",
+   "house": "stark",
+   "holder": "robb-stark",
+   "text": "Robb est proclamé roi du Nord par les seigneurs du Nord et des rivières.",
+   "quote": "Le voici, le seul roi devant qui je consens à ployer mon genou, messires, tonitrua-t-il : le roi du Nord !"
+  }
+ ],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": [
+  {
+   "from": "le-silure",
+   "to": "brynden-tully",
+   "text": "Le Silure, qui a conduit l'avant-garde de Robb, est Brynden Tully, oncle de Catelyn.",
+   "quote": "Brynden le Silure"
+  }
+ ]
+}

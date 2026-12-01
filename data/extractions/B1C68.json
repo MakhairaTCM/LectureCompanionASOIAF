@@ -1,0 +1,72 @@
+{
+ "id": "B1C68",
+ "book": 1,
+ "chapter": 68,
+ "pov": "Daenerys",
+ "pov_label": "Daenerys",
+ "summary_short": "Daenerys se réveille après plusieurs jours de fièvre : son fils est mort-né, le khalasar s'est dispersé et Khal Drogo, vivant mais sans réaction, ne guérira pas. Elle jure vengeance, fait lier Mirri Maz Duur, puis presse un coussin sur le visage de Drogo.",
+ "summary": "Daenerys, fiévreuse, traverse des rêves de dragons, de salles de pierre et de sa famille, avant de se réveiller dans sa tente, soignée par ses servantes et par Mirri Maz Duur. Elle apprend que son fils Rhaego n'a pas vécu ; Mirri Maz Duur le décrit contrefait et déjà pourri. Jorah, amaigri et boiteux, ne contredit pas la maegi. Daenerys découvre que presque tout le khalasar est parti : des ko se sont proclamés khals, ont emporté les troupeaux et la plupart des esclaves. Eroeh a été violée puis égorgée par des sang-coureurs, et Daenerys jure de punir Mago et Ko Jhaqo. Elle retrouve Drogo, aveugle et sans volonté, mais vivant ; Mirri Maz Duur lui répond qu'il ne lui sera rendu qu'à des conditions impossibles et qu'elle a payé le prix qu'elle connaissait. La Lhazaréenne explique sa haine après la chute de sa ville. Daenerys la fait lier, baigne Drogo et tente de le ramener auprès d'elle, sans succès. À l'aube, elle prend un coussin et le presse sur son visage.",
+ "locations": [
+  {"place_id": "camp-collines-brunes", "name": "Le campement du khalasar", "role": "principal", "precision": "zone", "note": "Le texte ne nomme pas le lieu ; il s'agit du même terrain où le khalasar s'était arrêté.", "quote": "En ces lieux où quarante mille autres avaient dressé le camp, la seule animation, désormais, venait du vent et de la poussière."},
+  {"place_id": "mer-dothrak", "name": "La mer Dothrak", "role": "mentionné", "precision": "zone", "quote": "Sur la mer Dothrak, où Drogo naguère n’en menait qu’un seul, errent désormais une bonne douzaine de khalasars."},
+  {"place_id": "asshai", "name": "Asshai", "role": "souvenir", "precision": "exacte", "quote": "aucun de ceux auxquels la maegi s’était initiée à Asshai"},
+  {"place_id": "ville-lhazareenne", "name": "La ville de Mirri Maz Duur", "role": "souvenir", "precision": "zone", "quote": "J’ai vu s’embraser la demeure divine où j’avais soigné plus de braves gens que je ne saurais dire."},
+  {"place_id": "valyria", "name": "L’antique Valyria", "role": "mentionné", "precision": "zone", "quote": "du sang d’Aegon le Conquérant, de Maegor le Cruel et, avant eux, de l’antique Valyria"}
+ ],
+ "movement": null,
+ "characters": [
+  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, vient d'accoucher d'un enfant mort-né"},
+  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "aveugle et sans réaction après la sang-magie"},
+  {"id": "jorah-mormont", "name": "ser Jorah", "present": true, "role": "amaigri et boiteux, reste auprès de Daenerys"},
+  {"id": "mirri-maz-duur", "name": "Mirri Maz Duur", "present": true, "role": "épouse divine lhazaréenne, liée sur ordre de Daenerys"},
+  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante de Daenerys"},
+  {"id": "irri", "name": "Irri", "present": true, "role": "servante de Daenerys"},
+  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante lysienne de Daenerys"},
+  {"id": "jhogo", "name": "Jhogo", "present": true, "role": "membre du khas, resté fidèle"},
+  {"id": "aggo", "name": "Aggo", "present": true, "role": "membre du khas, resté fidèle"},
+  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "membre du khas, resté fidèle"},
+  {"id": "rhaego", "name": "Rhaego", "present": false, "role": "fils de Daenerys et Drogo, mort-né"},
+  {"id": "pono", "name": "Pono", "present": false, "role": "ko devenu Khal Pono"},
+  {"id": "jhaqo", "name": "Jhaqo", "present": false, "role": "ko devenu khal"},
+  {"id": "mago", "name": "Mago", "present": false, "role": "sang-coureur de Jhaqo, a pris Eroeh"},
+  {"id": "eroeh", "name": "Eroeh", "present": false, "role": "tuée par des sang-coureurs"},
+  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "apparaît dans un rêve de Daenerys"},
+  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "apparaît dans un rêve de Daenerys"}
+ ],
+ "facts": [
+  {"subject": "daenerys-targaryen", "type": "statut", "text": "Daenerys a été malade plusieurs jours, la fièvre a cessé ; elle a des douleurs et une faiblesse persistantes après l'accouchement.", "quote": "Elle se palpa le front et, malgré son imperceptible moiteur, le trouva frais, la fièvre avait cessé."},
+  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys apprend que son fils n'a pas vécu ; elle ne parvient pas à pleurer.", "quote": "Il n’a pas vécu, Khaleesi."},
+  {"subject": "daenerys-targaryen", "type": "relation", "text": "Daenerys tient Jorah pour responsable de la mort de son fils, mais reconnaît que son amour et sa loyauté l'ont dicté.", "quote": "Son fils, ser Jorah l’avait tué, Daenerys le savait."},
+  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle jure de faire mourir en hurlant Mago et Ko Jhaqo en se présentant comme Daenerys du Typhon, du sang d'Aegon le Conquérant et de Maegor le Cruel, fille du dragon.", "quote": "Je suis la fille du dragon et, j’en fais serment devant vous, ces hommes mourront en hurlant."},
+  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle fait lier Mirri Maz Duur, baigne Drogo, tente de le ramener à elle toute la nuit, puis presse un coussin sur son visage.", "quote": "Elle se mit à genoux et, après l’avoir baisé aux lèvres, pressa le coussin sur le visage de Drogo."},
+  {"subject": "daenerys-targaryen", "type": "trait", "text": "Daenerys dort avec un œuf de dragon, le pâle veiné de bronze et d'or, et sent une chaleur qui ne l'effraie pas ; elle conserve deux autres œufs dans un coffre.", "quote": "Celui, le pâle, dont des volutes de bronze et d’or veinaient les écailles crémeuses"},
+  {"subject": "khal-drogo", "type": "statut", "text": "Drogo est vivant mais aveugle, ne réagit pas et ne mange ni ne boit sans aide ; sa plaie est cicatrisée en une marque gris-violet.", "quote": "Il mangera si vous lui donnez la becquée, boira si vous le faites biberonner."},
+  {"subject": "khal-drogo", "type": "statut", "text": "Les Dothrakis ne suivent plus Drogo : un khal qui ne peut monter n'est plus khal, et son khalasar s'est dispersé.", "quote": "Khal n’est pas khal qui ne peut monter, rappela Jhogo."},
+  {"subject": "jorah-mormont", "type": "statut", "text": "Jorah est amaigri, gris, les orbites creuses, et boite.", "quote": "il n’avait plus guère que la peau sur les os, clopinait au moindre mouvement"},
+  {"subject": "jorah-mormont", "type": "relation", "text": "Jorah avoue que les Dothrakis ne suivent que la force et qu'il n'a pas pu retenir le khalasar.", "quote": "Les Dothrakis ne suivent que la force, ajouta ser Jorah."},
+  {"subject": "mirri-maz-duur", "type": "rumeur", "text": "Selon Mirri Maz Duur, qui l'a mis au monde, l'enfant était contrefait, couvert d'écailles, aveugle, avec un moignon de queue et de petites ailes, déjà décomposé.", "quote": "Couvert d’écailles comme un lézard, aveugle, avec un tronçon de queue et de petites ailes de cuir"},
+  {"subject": "rhaego", "type": "rumeur", "text": "Daenerys affirme que son fils était vivant et vigoureux quand Jorah l'a portée dans la tente ; Mirri Maz Duur le conteste.", "quote": "Mon fils était en vie et vigoureux lorsque ser Jorah m’a portée dans la tente"},
+  {"subject": "mirri-maz-duur", "type": "relation", "text": "Mirri Maz Duur dit à Daenerys qu'elle connaissait le prix de la sang-magie et que Drogo ne lui sera rendu que dans des conditions impossibles.", "quote": "Quand le soleil se lèvera à l’ouest pour se coucher à l’est"},
+  {"subject": "mirri-maz-duur", "type": "relation", "text": "Mirri Maz Duur reproche à Daenerys de ne pas l'avoir sauvée : elle a été violée par trois cavaliers, a vu sa ville brûler et son temple incendié, et ne se soucie plus de la vie.", "quote": "Ils ont eu tort d’incendier mon temple"},
+  {"subject": "mirri-maz-duur", "type": "événement", "text": "Mirri Maz Duur dit que l'étalon qui devait monter le monde ne brûlera plus de villes et que son khalasar ne foulera pas de nations.", "quote": "Son khalasar ne foulera pas de nations."},
+  {"subject": "pono", "type": "événement", "text": "Ko Pono s'est proclamé Khal Pono et a quitté le premier le camp, suivi de nombreux hommes.", "quote": "Ko Pono s’est mis en route le premier, sous le nom de Khal Pono"},
+  {"subject": "jhaqo", "type": "statut", "text": "Jhaqo est devenu khal avec vingt mille cavaliers derrière lui.", "quote": "Jhaqo est khal, à présent, et vingt mille cavaliers l’appuient."},
+  {"subject": "mago", "type": "événement", "text": "Mago, sang-coureur de Jhaqo, s'est emparé d'Eroeh puis l'a donnée au khal, qui l'a offerte à ses six autres sang-coureurs ; ils l'ont égorgée.", "quote": "Ils en ont usé à leur guise puis l’ont égorgée."},
+  {"subject": "aggo", "type": "relation", "text": "Aggo reste fidèle à Daenerys, avec Jhogo et Rakharo, car ils avaient juré ; les autres partis ont emmené troupeaux et esclaves, ne laissant que vieillards, malades et peureux.", "quote": "Ainsi que nous, qui l’avions juré. Nous vous demeurons."},
+  {"subject": "rakharo", "type": "événement", "text": "Rakharo explique que les troupeaux de Drogo et la plupart des esclaves ont été emmenés par les autres, trop nombreux pour qu'ils s'y opposent.", "quote": "Nous étions trop peu pour nous y opposer."},
+  {"subject": "irri", "type": "relation", "text": "Irri et les servantes évitent d'annoncer à Daenerys le sort de son fils et de Drogo.", "quote": "En vie, oui », répondit Irri d’un ton placide"},
+  {"subject": "doreah", "type": "relation", "text": "Doreah, de Lys, avait enseigné à Daenerys d'autres moyens de plaire à Drogo.", "quote": "Doreah lui avait appris bien d’autres recours."},
+  {"subject": "eroeh", "type": "événement", "text": "Eroeh, secourue par Daenerys à la chute de la ville, est morte violée et égorgée.", "quote": "Eroeh ? »"}
+ ],
+ "houses": [
+  {"id": "targaryen", "fact": "Daenerys se réclame du sang d'Aegon le Conquérant et de Maegor le Cruel, et de l'antique Valyria.", "quote": "du sang d’Aegon le Conquérant, de Maegor le Cruel et, avant eux, de l’antique Valyria"}
+ ],
+ "control": [],
+ "omens": [
+  {"text": "Daenerys rêve d'une porte rouge au bout d'une salle, de rois spectres aux épées de feu, du feu dans le ventre, de Viserys en or fondu, et de Rhaegar, « le dernier dragon », sous le casque duquel elle voit son propre visage.", "quote": "« Le dernier dragon, chuchota tout bas, quelque part, la voix de ser Jorah. Le dernier, le dernier. »"},
+  {"text": "Daenerys rêve de son fils aux yeux violets dont la bouche crache du feu et dont le cœur se consume.", "quote": "Et il lui souriait, levait la main vers elle mais, lorsque s’ouvrait sa bouche, il en sortait des flots de feu."},
+  {"text": "Elle voit comme un présage la nuit sans lune parsemée d'étoiles, où elle emmène Drogo au dehors.", "quote": "D’encre et sans lune était la nuit, mais des myriades d’étoiles y scintillaient. Un présage..."}
+ ],
+ "reader_inferences": [],
+ "identity_links": []
+}

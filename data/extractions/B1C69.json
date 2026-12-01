@@ -1,0 +1,542 @@
+{
+ "id": "B1C69",
+ "book": 1,
+ "chapter": 69,
+ "pov": "Tyrion",
+ "pov_label": "Tyrion",
+ "summary_short": "Tywin Lannister apprend la défaite de Jaime devant Vivesaigues et la prétention de Renly à la couronne. Il décide de marcher sur Harrenhal et envoie Tyrion gouverner à Port-Réal.",
+ "summary": "Dans une auberge, Tyrion assiste au conseil de son père, lord Tywin, auquel un messager rapporte la défaite du camp lannister devant Vivesaigues : le siège est rompu et Jaime est prisonnier. Les capitaines se disputent entre demander la paix, négocier un échange ou frapper les premiers. Tyrion fait remarquer que la mort de lord Eddard a rendu la paix presque impossible. Tywin renvoie les capitaines et ne garde que Tyrion et ser Kevan. Il leur apprend que Renly s'est marié avec Margaery Tyrell et revendique la couronne, que Cersei réclame des renforts à Port-Réal et qu'elle cache à Joffrey la situation. Il expose ses ennemis sur la carte, puis ordonne de marcher sur Harrenhal et d'y envoyer des troupes ravager la région avec Gregor Clegane et d'autres chefs. Il charge Tyrion d'aller à la Cour gouverner à la place de Cersei, de limiter l'influence des conseillers de Joffrey et de contenir ses propres hommes des montagnes. Tyrion comprend que son père le choisit parce que Jaime est pris. Tywin lui interdit d'emmener Shae, mais Tyrion annonce à celle-ci qu'il compte l'emmener.",
+ "locations": [
+  {
+   "place_id": "auberge-carrefour",
+   "name": "L'auberge où le conseil se tient",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Le texte ne nomme pas l'auberge, seulement qu'elle est « trop pleine de souvenirs » pour Tyrion.",
+   "quote": "encore qu’il eût préféré toute autre à celle-ci, décidément trop pleine de souvenirs"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le château se dresse exactement au confluent de la Culbute et de la Ruffurque."
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "Le Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "à l’accompagner dans le Bois-aux-Murmures"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "partirons-nous demain pour Harrenhal"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "De Port-Réal. Je t’envoie à la Cour."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Renly Baratheon a épousé Margaery Tyrell à Hautjardin"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Stannis à Peyredragon"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Nos ennemis tiennent les Jumeaux et Moat Cailin."
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "Les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Nos ennemis tiennent les Jumeaux et Moat Cailin."
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Robb Stark nous interdit de battre en retraite vers Port-Lannis et le Roc"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pour tout l’or de Castral Roc"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, chargé d'aller gouverner à Port-Réal"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "père de Tyrion, chef de l'armée lannister"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": true,
+   "role": "oncle de Tyrion, frère de Tywin"
+  },
+  {
+   "id": "harys-swyft",
+   "name": "ser Harys Swyft",
+   "present": true,
+   "role": "capitaine pessimiste, beau-frère de ser Kevan"
+  },
+  {
+   "id": "messager-crakehall",
+   "name": "le messager",
+   "present": true,
+   "role": "survivant du camp de Vivesaigues, surcot Crakehall"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor Clegane",
+   "present": true,
+   "role": "la Montagne, capitaine de Tywin"
+  },
+  {
+   "id": "flement-brax",
+   "name": "ser Flement Brax",
+   "present": true,
+   "role": "fils de lord Brax, qui vient de mourir"
+  },
+  {
+   "id": "ser-addam",
+   "name": "ser Addam Marpheux",
+   "present": true,
+   "role": "commande les éclaireurs"
+  },
+  {
+   "id": "lord-lefford",
+   "name": "lord Lefford",
+   "present": true,
+   "role": "propose rançon ou échange"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": true,
+   "role": "compagne de Tyrion"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime",
+   "present": false,
+   "role": "frère de Tyrion, prisonnier"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "vainqueur devant Vivesaigues"
+  },
+  {
+   "id": "lord-brax",
+   "name": "lord Brax",
+   "present": false,
+   "role": "noyé lors de la traversée en radeau"
+  },
+  {
+   "id": "forley-prester",
+   "name": "ser Forley Prester",
+   "present": false,
+   "role": "a commandé le camp du sud"
+  },
+  {
+   "id": "edmure",
+   "name": "ser Edmure Tully",
+   "present": false,
+   "role": "libéré de sa captivité"
+  },
+  {
+   "id": "lord-nerbosc",
+   "name": "Tytos Nerbosc",
+   "present": false,
+   "role": "a mené la sortie depuis Vivesaigues"
+  },
+  {
+   "id": "lord-omble",
+   "name": "lord Omble",
+   "present": false,
+   "role": "participe à l'attaque"
+  },
+  {
+   "id": "marq-piper",
+   "name": "Marq Piper",
+   "present": false,
+   "role": "harcèle les convois lannister"
+  },
+  {
+   "id": "le-silure",
+   "name": "le Silure",
+   "present": false,
+   "role": "mène l'avant-garde ennemie"
+  },
+  {
+   "id": "reitre-tyroshi",
+   "name": "le reître tyroshi",
+   "present": false,
+   "role": "capitaine de francs-coureurs passé à l'ennemi"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "ordonne depuis Port-Réal que l'armée vienne protéger la ville"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, veut marcher en personne"
+  },
+  {
+   "id": "renly",
+   "name": "Renly Baratheon",
+   "present": false,
+   "role": "revendique la couronne"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery Tyrell",
+   "present": false,
+   "role": "épouse de Renly"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "le chevalier des Fleurs",
+   "present": false,
+   "role": "beau-frère de Renly"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "aîné de Renly, à Peyredragon"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "au nord de l'armée lannister"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "Janos Slynt",
+   "present": false,
+   "role": "nouveau lord de Harrenhal"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "Barristan Selmy",
+   "present": false,
+   "role": "congédié du service du roi"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "jugé indigne par Tywin"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "membre du Conseil, source de rumeurs"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Petyr",
+   "present": false,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre",
+   "present": false,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "vargo-hoat",
+   "name": "Vargo Hoat",
+   "present": false,
+   "role": "chef de francs-coureurs"
+  },
+  {
+   "id": "amory-lorch",
+   "name": "ser Amory Lorch",
+   "present": false,
+   "role": "capitaine lannister"
+  },
+  {
+   "id": "timett",
+   "name": "Timett",
+   "present": false,
+   "role": "guerrier des montagnes de Tyrion"
+  },
+  {
+   "id": "shagga",
+   "name": "Shagga",
+   "present": false,
+   "role": "guerrier des montagnes de Tyrion"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tywin apprend que Jaime est prisonnier et que le siège de Vivesaigues est brisé ; il répète que les Stark tiennent son fils.",
+   "quote": "Ils tiennent mon fils..."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Tywin est silencieux, impassible, les traits figés, mais perle de sueur sur le crâne rasé ; il ne touche pas à son vin.",
+   "quote": "Et il n’avait pas seulement touché son vin..."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin juge que la mort d'Eddard est une démence : vivant, il aurait servi à négocier une paix.",
+   "quote": "Lui vivant, nous aurions pu l’utiliser pour négocier une paix avec Winterfell et Vivesaigues"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tywin ordonne de marcher sur Harrenhal et d'envoyer devant ser Gregor, Vargo Hoat et ser Amory Lorch avec trois cents chevaux chacun brûler la région de la Ruffurque jusqu'à l'Œildieu.",
+   "quote": "Je veux voir flamber la région de la Ruffurque jusqu’à l’Œildieu, dis-le-leur."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tywin envoie Tyrion gouverner à Port-Réal pour remettre le roi Joffrey sous contrôle, et lui interdit d'y emmener sa « pute ».",
+   "quote": "Tu n’emmènes pas ta pute à la Cour."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin dit à Tyrion qu'il le croyait tout juste bon pour une livrée de bouffon mais qu'il s'est trompé.",
+   "quote": "Je t’avais cru tout juste bon pour une livrée de bouffon, Tyrion"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Tywin tient Stannis pour son adversaire le plus dangereux, sans comprendre pourquoi il reste inactif.",
+   "quote": "un adversaire plus dangereux que tous les autres réunis"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tywin, les rumeurs rapportées par Varys disent que Stannis construit une flotte, recrute à prix d'or et fait venir d'Asshai un ensorceleur d'ombres, sans qu'on sache si c'est fondé.",
+   "quote": "Stannis fait venir d’Asshai un ensorceleur d’ombres"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Tyrion a une blessure au coude de sa récente bataille, et se montre attaché à son frère Jaime.",
+   "quote": "Quand il le levait, son coude ne manquait pas de lui rappeler l’arrière-goût de sa brève bataille personnelle."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Tyrion garde auprès de lui ses hommes des montagnes, en qui il a davantage confiance qu'en les hommes de son père.",
+   "quote": "il les considérait comme siens néanmoins, leur faisait plus volontiers confiance qu’à aucun des hommes de son père"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, son père le choisit parce que Jaime est tenu pour perdu : Tywin n'aurait plus que lui.",
+   "quote": "Maintenant que Jaime est à tes yeux autant dire mort, tu n’as plus que moi..."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion annonce à Shae qu'il envisage de l'emmener à Port-Réal, malgré l'interdiction de son père.",
+   "quote": "Je mijote, ma toute douce, murmura-t-il, de t’emmener à Port-Réal."
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "trait",
+   "text": "Ser Kevan est l'oncle de Tyrion ; il juge que Jaime n'avait pas le choix en divisant son armée en trois camps autour de Vivesaigues.",
+   "quote": "J’aurais agi de même, répondit l’oncle"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "relation",
+   "text": "Ser Kevan a épousé la sœur de ser Harys Swyft ; il avait averti Jaime de se méfier des mercenaires tyroshis.",
+   "quote": "J’avais prévenu Jaime de s’en défier."
+  },
+  {
+   "subject": "harys-swyft",
+   "type": "trait",
+   "text": "Ser Harys Swyft, lâche et geignard, a marié sa sœur à ser Kevan ; il veut que l'on demande la paix.",
+   "quote": "Nous sommes battus, messires. Nous devons demander la paix."
+  },
+  {
+   "subject": "ser-addam",
+   "type": "relation",
+   "text": "Ser Addam Marpheux refuse la trêve, la jugeant aveu de faiblesse, et veut attaquer.",
+   "quote": "Il faudrait être le dernier des sots pour échanger Jaime Lannister contre deux fillettes."
+  },
+  {
+   "subject": "lord-lefford",
+   "type": "relation",
+   "text": "Lord Lefford propose une trêve, un échange de prisonniers, ou de rendre les filles d'Eddard aux Stark, ou de payer rançon.",
+   "quote": "J’ai ouï dire que ses filles sont au pouvoir de la reine Cersei"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "trait",
+   "text": "Ser Gregor, au visage de pierre, propose d'arracher les yeux aux patrouilleurs qui n'ont rien vu.",
+   "quote": "Un type qui ne voit rien n’a que faire de ses yeux, gronda la Montagne."
+  },
+  {
+   "subject": "messager-crakehall",
+   "type": "événement",
+   "text": "Le messager rapporte que l'ennemi a attaqué de nuit, que le camp du nord est tombé, que les radeaux ont été emportés, que Robb en personne a mené une charge avec un loup monstrueux, que Vivesaigues a ouvert ses portes et que Jaime a été capturé.",
+   "quote": "Ils ont fondu d’abord sur le camp du nord. Personne ne s’y attendait."
+  },
+  {
+   "subject": "lord-brax",
+   "type": "événement",
+   "text": "Lord Brax s'est noyé en cherchant à franchir la rivière sur un radeau, en armure.",
+   "quote": "Lord Brax portait plate et maille quand s’est retourné son radeau."
+  },
+  {
+   "subject": "flement-brax",
+   "type": "relation",
+   "text": "Ser Flement Brax apprend la mort de son père, lord Brax.",
+   "quote": "Le seigneur mon père..."
+  },
+  {
+   "subject": "lord-nerbosc",
+   "type": "événement",
+   "text": "Tytos Nerbosc, à la tête d'une sortie de Vivesaigues, prend les lanciers à revers et délivre ser Edmure Tully et les autres prisonniers.",
+   "quote": "lord Nerbosc délivrait ser Edmure Tully et tous les autres prisonniers"
+  },
+  {
+   "subject": "forley-prester",
+   "type": "événement",
+   "text": "Ser Forley Prester a commandé le camp du sud et a retraité en bon ordre avec deux mille piques et autant d'archers.",
+   "quote": "ser Forley Prester, qui commandait le camp du sud, retraita en bon ordre"
+  },
+  {
+   "subject": "reitre-tyroshi",
+   "type": "événement",
+   "text": "Le reître tyroshi qui conduisait les francs-coureurs de Jaime est passé à l'ennemi avec ses bannières.",
+   "quote": "le reître tyroshi qui conduisait ses francs-coureurs amena ses bannières et passa à l’ennemi"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Robb Stark mène une charge de cavalerie lourde sur le camp lannister, flanqué d'un loup, après avoir été rejoint par les Mallister et lord Omble.",
+   "quote": "c’est le garçon en personne qui les conduisait, flanqué d’un loup monstrueux"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Jaime est prisonnier des Stark et son armée est détruite, prise ou en fuite.",
+   "quote": "Jaime est prisonnier, son armée détruite, en tout état de cause."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Cersei ordonne à Tywin, au nom du roi et du Conseil, de gagner Port-Réal pour protéger le Donjon Rouge ; elle n'informe pas Joffrey de l'état des choses.",
+   "quote": "Jusqu’ici, Cersei n’a pas jugé utile de l’en informer."
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon Tywin, Joffrey parle d'emmener le guet de la ville contre Renly, au risque de laisser la ville sans défense.",
+   "quote": "Il parle d’emmener le guet..."
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Renly Baratheon a épousé Margaery Tyrell à Hautjardin il y a deux semaines et revendique la couronne ; les Tyrell lui ont juré fidélité.",
+   "quote": "il revendique la couronne, maintenant."
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Janos Slynt a été fait lord de Harrenhal par Joffrey et a pris pour blason une lance sanglante ; Tywin le méprise, fils d'un maquignon.",
+   "quote": "Il a eu un maquignon pour père, et on nous le fieffe de Harrenhal"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Ser Barristan Selmy a été congédié par Joffrey, ce que Tywin juge insensé.",
+   "quote": "Et congédier Selmy, n’était-ce pas insensé ?"
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Varys, qualifié d'eunuque, siège au Conseil de Joffrey avec Petyr et le Grand Mestre ; il a rapporté les rumeurs du sud à Tywin.",
+   "quote": "l’eunuque a perçu des rumeurs dans le sud"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Roose Bolton et les restes de son armée se trouvent au nord de l'armée de Tywin.",
+   "quote": "Roose Bolton et les restes de son armée sont à notre nord."
+  },
+  {
+   "subject": "marq-piper",
+   "type": "événement",
+   "text": "Marq Piper a lancé des raids contre les convois lannister avec cinquante hommes au plus.",
+   "quote": "Marq Piper avait bien lancé des raids contre notre train, mais avec cinquante hommes au plus."
+  },
+  {
+   "subject": "shae",
+   "type": "relation",
+   "text": "Shae partage le lit de Tyrion à l'auberge et l'appelle « m'sire ».",
+   "quote": "M’sire », dit-elle avec un sourire assoupi."
+  }
+ ],
+ "houses": [
+  {
+   "id": "crakehall",
+   "fact": "Le surcot du messager porte le sanglier moucheté des Crakehall.",
+   "quote": "on y discernait le sanglier moucheté Crakehall"
+  },
+  {
+   "id": "brax",
+   "fact": "Ser Flement Brax porte un tabard violine-et-argent.",
+   "quote": "Dans son tabard violine-et-argent, ser Flement Brax affichait la mine ahurie"
+  }
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}
