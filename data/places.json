@@ -1557,5 +1557,73 @@
   "r": 0.6,
   "region": "nord",
   "kind": "chateau"
+ },
+ "septuaire-du-donjon-rouge": {
+  "name": "Le septuaire du château",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "tours-de-l-embouchure-de-la-nera": {
+  "name": "Les tours de l'embouchure de la Néra",
+  "lonlat": [
+   19.2,
+   4.0
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "porte-du-roi": {
+  "name": "La porte du Roi",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "lices-de-port-real": {
+  "name": "Les lices de Port-Réal",
+  "lonlat": [
+   19.12,
+   3.93
+  ],
+  "r": 0.04,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "porte-de-fer": {
+  "name": "La porte de Fer",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "port-de-qarth": {
+  "name": "Le front de mer de Qarth",
+  "lonlat": [
+   88.0,
+   -34.62
+  ],
+  "r": 0.08,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "tour-des-spectres": {
+  "name": "La tour des Spectres",
+  "lonlat": [
+   16.92,
+   8.37
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "sombreval": {
+  "name": "Sombreval",
+  "lonlat": [
+   18.0,
+   9.4
+  ],
+  "r": 0.8,
+  "region": "conflans",
+  "kind": "zone"
  }
 }
