@@ -1,0 +1,238 @@
+{
+ "id": "B2C53",
+ "book": 2,
+ "chapter": 53,
+ "pov": "Jon",
+ "pov_label": "Jon",
+ "summary_short": "Dans le col Museux, Qhorin interroge Jon sur la sauvageonne épargnée, puis Jon rêve par les yeux de Fantôme d'une armée de sauvageons ; un aigle est repéré et Sieur Dalpont reste en arrière.",
+ "summary": "La patrouille de Qhorin Mimain fait halte au sommet du col Museux, à l'abri d'une arche de pierre. Jon demande à Qhorin ce qu'il pense de la fille qu'il a laissée vivre, et celui-ci explique qu'il l'avait laissé seul juge de ce qu'il fallait faire, afin de mieux connaître l'homme qu'il avait en face de lui. Qhorin évoque aussi Mance Rayder, qu'il a connu comme frère de la Garde de Nuit. Jon s'endort et rêve qu'il est Fantôme : un arbre au visage de son frère le touche, puis il voit en contrebas une vallée où campent des milliers de sauvageons, avec des géants et des mammouths. Un aigle fond sur lui et il s'éveille en criant. Qhorin se fait raconter le rêve en détail, et les frères admettent que les morts marchent et que les arbres ont de nouveau des yeux. Fantôme a disparu ; Jon le retrouve plus tard blessé à la nuque, et Qhorin le fait soigner. Un aigle les observe depuis un piton, et Qhorin ordonne de rebrousser chemin dans la nuit, sans feu. Avant l'aube, Sieur Dalpont s'offre à rester pour tenir le chemin, et la patrouille entend bientôt un cor de chasse derrière elle.",
+ "locations": [
+  {
+   "place_id": "col-museux",
+   "name": "le col Museux",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il faisait sombre, dans le col Museux."
+  },
+  {
+   "place_id": "vallee-de-la-laiteuse",
+   "name": "la vallée de la Laiteuse",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "La route, au-delà, s’élargissait pour amorcer sa longue descente vers la vallée de la Laiteuse."
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "En quittant Tour Ombreuse, il ne faisait que rentrer chez lui."
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "il s’était, voilà tout, rêvé de retour à Châteaunoir"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, patrouilleur"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": true,
+   "role": "chef de la patrouille"
+  },
+  {
+   "id": "ebben",
+   "name": "Ebben",
+   "present": true,
+   "role": "patrouilleur"
+  },
+  {
+   "id": "sieur-dalpont",
+   "name": "Sieur Dalpont",
+   "present": true,
+   "role": "archer, reste en arrière"
+  },
+  {
+   "id": "vipre",
+   "name": "Vipre",
+   "present": true,
+   "role": "patrouilleur, détient le cor d'Ygrid"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon, blessé"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": false,
+   "role": "sauvageonne épargnée par Jon"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "ancien frère noir, évoqué par Qhorin"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "Petibois",
+   "present": false,
+   "role": "cité par Qhorin"
+  },
+  {
+   "id": "craster",
+   "name": "Craster",
+   "present": false,
+   "role": "cité pour ses dires sur les sauvageons"
+  },
+  {
+   "id": "mormont",
+   "name": "Mormont",
+   "present": false,
+   "role": "redoutait les vents froids, selon Qhorin"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen Stark",
+   "present": false,
+   "role": "pressentait les vents froids, selon Qhorin"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "le père de Jon",
+   "present": false,
+   "role": "évoqué pour sa manière d'exécuter"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "ses contes évoqués"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "A laissé partir Ygrid désarmée, à pied, plutôt que de la tuer, en expliquant à Qhorin qu'il n'a pas vu en elle l'esprit du mal.",
+   "quote": "Elle était une ennemie, je sais, mais l’esprit du mal ne l’habitait pas."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Dit ne pas savoir obéir, comme Mance.",
+   "quote": "Moi non plus"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Rêve qu'il est Fantôme, voit un arbre barral au visage de son frère et une vallée où campent des milliers de sauvageons avec des géants montés sur des mammouths ; un aigle l'attaque et il s'éveille en sentant encore les serres.",
+   "quote": "Il sentait encore les serres acérées, la douleur."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "trait",
+   "text": "Dit ne pas être noble et refuse le « messire » ; il reste sobre et perspicace, et devine seul que Jon a laissé filer la sauvageonne.",
+   "quote": "Pas de \"messire\" avec moi, Jon Snow, je ne suis pas noble."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "événement",
+   "text": "Explique n'avoir pas ordonné la mort d'Ygrid mais avoir dit à Jon de faire le nécessaire, le laissant seul juge, pour mieux le connaître ; il dit connaître Jon mieux qu'avant.",
+   "quote": "Je t’ai simplement dit de faire le nécessaire, te laissant seul juge de ce qu’il serait."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "relation",
+   "text": "A connu Mance Rayder comme frère de la Garde, l'appelle le meilleur patrouilleur de l'ordre et aussi le pire ; sa voix trahit de la tristesse.",
+   "quote": "Le meilleur de nous, dit Qhorin, et le pire aussi."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "statut",
+   "text": "Décide de rebrousser chemin parce que l'aigle les a repérés, interdit tout feu et se couvre le visage d'une écharpe noire.",
+   "quote": "Les aigles ont des yeux plus perçants que les hommes. On est repérés."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Qhorin, on dit que Mance a déserté pour une fille ou pour une couronne ; Qhorin estime surtout qu'il préférait la sauvagerie au Mur, étant né sauvageon et capturé tout gosse.",
+   "quote": "Pour une fille, selon certains. Pour une couronne, selon d’autres."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "trait",
+   "text": "Chantait la musique sauvageonne au retour des patrouilles et aimait les femmes sauvageonnes, d'après Qhorin ; il n'a jamais su apprendre à obéir.",
+   "quote": "Il n’a jamais pu apprendre à obéir."
+  },
+  {
+   "subject": "sieur-dalpont",
+   "type": "trait",
+   "text": "Passe pour avoir les yeux les plus perçants de la Garde de Nuit ; son arc est son arme et il aime plaisanter.",
+   "quote": "Il passait pour avoir les yeux les plus perçants de la Garde de Nuit."
+  },
+  {
+   "subject": "sieur-dalpont",
+   "type": "événement",
+   "text": "Se porte volontaire pour rester seul au point de passage avec le plus de flèches possible ; il monte sur le sentier et Jon ne le revoit plus.",
+   "quote": "Laissez-moi seulement autant de flèches que vous pourrez, frères."
+  },
+  {
+   "subject": "sieur-dalpont",
+   "type": "statut",
+   "text": "Ancien écuyer royal.",
+   "quote": "l’ancien écuyer royal"
+  },
+  {
+   "subject": "fantome",
+   "type": "événement",
+   "text": "Est retrouvé blessé à la nuque par des serres, mais vivant ; Qhorin et les autres lui nettoient les plaies avec de l'eau et du vin et le bandent avec un lé du manteau de Jon.",
+   "quote": "A travers la fourrure, les serres avaient labouré des sillons sanglants jusque dans la chair"
+  },
+  {
+   "subject": "ygrid",
+   "type": "statut",
+   "text": "Désarmée et laissée à pied derrière la patrouille ; la hache et le poignard ont été pris, et le cor est maintenant chez Vipre.",
+   "quote": "Tandis que le cor se trouve, maintenant, entre les mains de Vipre"
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Qhorin, Craster a dit que les sauvageons se regroupent aux sources de la Laiteuse.",
+   "quote": "A en croire Craster, les sauvageons se regroupaient aux sources de la Laiteuse."
+  },
+  {
+   "subject": "mormont",
+   "type": "rumeur",
+   "text": "Qhorin dit que Mormont et Benjen Stark pressentaient la menace des vents froids ; il ajoute que les morts marchent et que les arbres ont à nouveau des yeux.",
+   "quote": "Mormont le redoutait assez. Benjen Stark le pressentait aussi."
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [
+  {
+   "text": "Jon rêve qu'il est Fantôme, seul et incomplet, au milieu d'une forêt où il flaire un barral qui exhale la mort, avec le visage de son frère et trois yeux ; il voit ensuite un camp de milliers de sauvageons et un aigle l'attaque. Qhorin parle d'un rêve de loup.",
+   "quote": "Un rêve de loup, insista Mimain."
+  },
+  {
+   "text": "Le barral au visage de son frère lui dit qu'il n'avait pas toujours trois yeux, pas avant la corneille.",
+   "quote": "Pas toujours , cria le silence. Pas avant la corneille."
+  }
+ ],
+ "reader_inferences": [],
+ "identity_links": []
+}

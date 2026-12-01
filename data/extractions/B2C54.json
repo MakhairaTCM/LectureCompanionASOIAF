@@ -1,0 +1,360 @@
+{
+ "id": "B2C54",
+ "book": 2,
+ "chapter": 54,
+ "pov": "Tyrion",
+ "pov_label": "Tyrion",
+ "summary_short": "Tyrion, informé d'une nouvelle venue du Nord, soupe chez Cersei, qui lui présente Alayaya, prise pour Shae, comme otage contre Tommen ; il tient tête à sa sœur puis retrouve Shae dans sa chambre.",
+ "summary": "Varys remet à Tyrion une lettre du Nord annonçant la mort de deux enfants, et Tyrion décide de l'apprendre lui-même à Cersei. Au souper, elle assure que son frère Jaime a précipité le petit Stark dans le vide et rejette le nouveau crime sur Greyjoy. Ils parlent des défenses de la ville, de Joffrey qui veut combattre, de Littlefinger, des Épois et de Varys, dont elle se méfie. Cersei affirme alors qu'elle tient sa putain et fait amener Alayaya, battue, ligotée et bâillonnée par les frères Potaunoir. Elle croit tenir Shae, et lie la vie de la captive à celle de Joffrey et de Tommen. Tyrion répond en menaçant de faire subir à Tommen ce que subira la captive, saisit le poignet de Cersei et exige qu'on la détache. Il promet à Alayaya de la libérer, puis déclare à sa sœur qu'il lui revaudra ce qu'elle a fait ce soir. Dans sa chambre, il trouve Shae dans son lit, arrivée par un passage secret que Varys lui a fait emprunter. Il cherche l'entrée du passage sans la trouver, ne parvient pas à faire l'amour et la regarde dormir.",
+ "locations": [
+  {
+   "place_id": "tour-de-la-main",
+   "name": "la tour de la Main",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il regagna la tour de la Main le crâne martelé par le piétinement de mille poulaines d’acier."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Port-Réal va tomber ?"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "je le fais sur-le-champ reconduire au Donjon Rouge par son escorte"
+  },
+  {
+   "place_id": "rosby",
+   "name": "Rosby",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Que ser Boros continue de croupir à Rosby, dit-elle, mais Tommen..."
+  },
+  {
+   "place_id": "castelfoyer",
+   "name": "Castelfoyer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dis-lui de faire venir sa garnison de Castelfoyer"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "le Bois-du-Roi",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Ils se sont déjà montrés plus efficaces dans le Bois-du-Roi"
+  },
+  {
+   "place_id": "pont-l-amer",
+   "name": "Pont-l'Amer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Toujours rien de Pont-l’Amer ?"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "De Vivesaigues ? Ça fait une fichue sortie."
+  },
+  {
+   "place_id": "bordel-de-chataya",
+   "name": "la maison de Chataya",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "dès la première fois où je me suis glissé dans l’armoire de Chataya"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, Main du roi"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine, retient Alayaya"
+  },
+  {
+   "id": "varys",
+   "name": "lord Varys",
+   "present": true,
+   "role": "remet la lettre, conduit Shae"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Pod",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "alayaya",
+   "name": "Alayaya",
+   "present": true,
+   "role": "captive prise pour la maîtresse de Tyrion"
+  },
+  {
+   "id": "osney-potaunoir",
+   "name": "Osney Potaunoir",
+   "present": true,
+   "role": "garde la captive"
+  },
+  {
+   "id": "osfryd-potaunoir",
+   "name": "Osfryd Potaunoir",
+   "present": true,
+   "role": "garde la captive"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": true,
+   "role": "attend Tyrion dans sa chambre"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, veut combattre"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": false,
+   "role": "à Rosby"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Cersei et Tyrion"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "pourrait se venger"
+  },
+  {
+   "id": "littlefinger",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "attendu à Pont-l'Amer"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Clegane (le Limier)",
+   "present": false,
+   "role": "à employer en sorties"
+  },
+  {
+   "id": "balon-swann",
+   "name": "Balon Swann",
+   "present": false,
+   "role": "à employer en sorties"
+  },
+  {
+   "id": "meryn",
+   "name": "Meryn Trant",
+   "present": false,
+   "role": "garde du roi"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund",
+   "present": false,
+   "role": "garde du roi, frère d'Osney et d'Osfryd"
+  },
+  {
+   "id": "lady-tanda",
+   "name": "lady Tanda",
+   "present": false,
+   "role": "souhaite se retirer dans ses terres"
+  },
+  {
+   "id": "lollys",
+   "name": "Lollys",
+   "present": false,
+   "role": "fille de lady Tanda, enceinte selon Shae"
+  },
+  {
+   "id": "lord-gyles",
+   "name": "lord Gyles",
+   "present": false,
+   "role": "prisonnier que Tyrion relâche"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": false,
+   "role": "à Rosby, que Tyrion offre de rendre"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": false,
+   "role": "chef des mercenaires"
+  },
+  {
+   "id": "epois",
+   "name": "les Épois",
+   "present": false,
+   "role": "conspirateurs démasqués"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père, évoqué"
+  },
+  {
+   "id": "chataya",
+   "name": "Chataya",
+   "present": false,
+   "role": "souvenir d'une armoire"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis Baratheon",
+   "present": false,
+   "role": "arrive d'un jour à l'autre"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "otage, évoquée"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Reçoit de Varys une lettre venue du Nord annonçant que deux enfants sont morts, et décide de l'annoncer lui-même à Cersei pour voir sa réaction.",
+   "quote": "J’aviserai moi-même ma sœur."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Laisse sa chaîne de Main du roi dans sa chambre pour ne pas irriter sa sœur.",
+   "quote": "Sa sœur détestait se voir rappeler qu’il était la Main du roi"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Décide de relâcher lord Gyles et propose de rendre ser Boros Blount, mais refuse de renvoyer Tommen, qui reste sous la protection de lord Jacelyn.",
+   "quote": "J’ai décidé de relâcher lord Gyles."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Menace de faire subir à Tommen tout ce que subira la captive, puis tord le poignet de Cersei, la jette à terre et exige qu'on détache la prisonnière.",
+   "quote": "Plus jamais tu ne me frapperas."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Promet à Cersei de lui revaudre le mal qu'elle a fait ce soir, un jour où elle se croira heureuse et en sûreté.",
+   "quote": "Le mal que tu as fait ce soir, je te le revaudrai."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Explique avoir envoyé ses sauvages dans le Bois-du-Roi car ce sont des guerriers redoutables mais pas des soldats, et veut que Joffrey se montre à la bataille, escorté d'une douzaine de manteaux d'or.",
+   "quote": "Ils sont des guerriers redoutables mais pas des soldats."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Cherche dans sa chambre la porte secrète par laquelle Shae est venue, essaie une applique, son armoire et une pierre près de la fenêtre, sans succès ; il ne parvient pas à faire l'amour avec Shae et la regarde dormir.",
+   "quote": "Contente-toi de dormir, ma douce"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Dit que Jaime a précipité le petit Stark dans le vide, par amour pour elle, parce que l'enfant les avait surpris ; elle attribue le nouveau crime à Greyjoy.",
+   "quote": "C’est Jaime qui l’a précipité dans le vide, pas moi."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Se méfie de Varys, dont elle dit qu'il distille à chacun la dose de secrets qui lui fait croire qu'il est indispensable ; elle dit avoir ses propres sources.",
+   "quote": "J’ai des moyens à moi pour découvrir les choses"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Fait amener Alayaya, battue, ligotée et bâillonnée par les Potaunoir, qu'elle prend pour la maîtresse de Tyrion, et menace de la faire mourir si Joffrey périt ou si Tommen tombe aux mains des ennemis.",
+   "quote": "que Joff périsse, ou que Tommen tombe aux mains de nos ennemis, alors, ta petite cramouille mourra"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "relation",
+   "text": "Accuse Tyrion de comploter contre elle depuis son arrivée à Port-Réal et de préparer la mort de Joffrey pour régner au nom de Tommen.",
+   "quote": "tu me mijotes la mort de Joffrey"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Dit que lady Tanda a offert un cochon en échange de la permission de se retirer dans ses terres, et qu'elle tient Sansa avec Tyrion.",
+   "quote": "Je tiens toujours sa Sansa !"
+  },
+  {
+   "subject": "alayaya",
+   "type": "statut",
+   "text": "Alayaya, lèvre fendue, couverte d'ecchymoses, est prise par Cersei pour la maîtresse de Tyrion ; elle dit savoir qu'il la libérera.",
+   "quote": "Je sais que vous me libérerez, messire."
+  },
+  {
+   "subject": "osney-potaunoir",
+   "type": "trait",
+   "text": "Seul rasé de ses frères, il porte des égratignures aux joues que la captive lui a laissées.",
+   "quote": "Contrairement à ses frères, Osney Potaunoir était proprement rasé."
+  },
+  {
+   "subject": "shae",
+   "type": "statut",
+   "text": "Attend Tyrion nue dans sa chambre, avec une chaîne d'or dont chaque maillon est une main refermée sur la suivante, et dit que Lollys est enceinte.",
+   "quote": "Y a qu’elle est pleine, et puis c’est tout."
+  },
+  {
+   "subject": "shae",
+   "type": "événement",
+   "text": "Raconte être venue par un passage secret avec Varys, cagoulée, par une mosaïque de dragon rouge et noir au sol, des échelles, une porte en fer et un tunnel bas.",
+   "quote": "Lord Varys m’a mis une cagoule."
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Remet à Tyrion la lettre du Nord ; il dit n'en avoir encore informé personne d'autre.",
+   "quote": "Pas encore, mais je vais devoir, naturellement."
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Cersei, Varys lui a dit que Tyrion comptait éloigner le Limier de Joffrey.",
+   "quote": "Il prétend que tu comptes éloigner le Limier de Joffrey."
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Treize ans ; Tyrion veut qu'il arbore une armure somptueuse à la bataille et, si la ville risque de tomber, il serait reconduit au Donjon Rouge.",
+   "quote": "Il a treize ans, Tyrion..."
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}

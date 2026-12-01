@@ -1,0 +1,544 @@
+{
+ "id": "B2C55",
+ "book": 2,
+ "chapter": 55,
+ "pov": "Catelyn",
+ "pov_label": "Catelyn",
+ "summary_short": "Catelyn apprend à Brienne la mort de Bran et de Rickon, veille son père, puis descend interroger Jaime dans les oubliettes de Vivesaigues avant de demander l'épée de Brienne.",
+ "summary": "Dans la grande salle presque vide de Vivesaigues, Catelyn dîne seule avec Brienne pendant que la cour fête les victoires d'Edmure et de Robb. Elle lui annonce qu'un oiseau de ser Rodrik a apporté la nouvelle de la mort de Bran et de Rickon et lui dit qu'elle veut la mort de tous ceux qui ont fait du mal à sa famille. Elle monte ensuite veiller son père endormi et lui parle de sa peine. À minuit, Brienne la conduit aux oubliettes, où le geôlier ne cède qu'à ses menaces. Jaime, enchaîné et ivre à mesure qu'il boit le vin qu'elle lui a apporté, répond à ses questions en échange de siennes. Il admet être le père des enfants de Cersei, avoir précipité Bran, mais nie avoir payé l'assassin. Il raconte la mort de lord Rickard et de Brandon Stark, puis l'assassinat d'Aerys. Il termine en évoquant le bâtard de Ned par le nom de Snow. Catelyn appelle Brienne et lui demande son épée.",
+ "locations": [
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "La grande salle de Vivesaigues était un désert, lorsqu’on n’y dînait qu’à deux."
+  },
+  {
+   "place_id": "castel-cerwyn",
+   "name": "Castel-Cerwyn",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "L’oiseau venait de Castel-Cerwyn, avec un message de ser Rodrik"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Theon Greyjoy a fiché leurs têtes sur les remparts de Winterfell."
+  },
+  {
+   "place_id": "moulin-de-la-gland",
+   "name": "le moulin sur la Gland",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "on les a rattrapés dans un moulin sur la Gland"
+  },
+  {
+   "place_id": "falaise",
+   "name": "Falaise",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la conquête par Robb de Falaise"
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "le Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Depuis la nuit de sa capture, au Bois-aux-Murmures"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il s’en trouve, sous Castral Roc, qui apparentent celle-ci à un jardin ensoleillé."
+  },
+  {
+   "place_id": "croixboeuf",
+   "name": "Croixbœuf",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ser Stafford Lannister passe pour avoir péri à Croixbœuf."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Renly est mort, assassiné par lui devant Accalmie"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Stannis marche sur Port-Réal"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Il pénétra au Donjon Rouge à cheval"
+  },
+  {
+   "place_id": "salle-du-trone",
+   "name": "la salle du Trône",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "il fut emmené dans la salle du Trône et suspendu à ses poutres"
+  },
+  {
+   "place_id": "salvemer",
+   "name": "Salvemer",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "la fois où Lysa et moi nous nous égarâmes en revenant de Salvemer"
+  },
+  {
+   "place_id": "montagnes-de-la-lune",
+   "name": "les montagnes de la Lune",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "leur équipée dans les montagnes de la Lune"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, dame de Vivesaigues"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "chevalière, garde la porte"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "prisonnier, le Régicide"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": true,
+   "role": "père de Catelyn, endormi"
+  },
+  {
+   "id": "mestre-vyman",
+   "name": "mestre Vyman",
+   "present": true,
+   "role": "mestre de Vivesaigues"
+  },
+  {
+   "id": "geolier-nez-couperose",
+   "name": "le geôlier",
+   "present": true,
+   "role": "geôlier ivre aux oubliettes"
+  },
+  {
+   "id": "rymond-rimeur",
+   "name": "Rymond",
+   "present": false,
+   "role": "chanteur, joue dans la cour"
+  },
+  {
+   "id": "desmond-grell",
+   "name": "ser Desmond",
+   "present": false,
+   "role": "a fait monter vingt barils de bière"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": false,
+   "role": "célébré dans la cour"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "roi du Nord, a pris Falaise"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": false,
+   "role": "auteur du message de Castel-Cerwyn"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "fils de Catelyn, mort selon ce message"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "fils de Catelyn, mort selon ce message"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "tient Winterfell, accusé"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "fille de Catelyn, à Port-Réal"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "fille de Catelyn, présumée morte"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "défunt époux de Catelyn"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "sœur et amante de Jaime"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "frère de Jaime, soupçonné"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Jaime"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "fils de Jaime selon Jaime"
+  },
+  {
+   "id": "stafford-lannister",
+   "name": "ser Stafford",
+   "present": false,
+   "role": "oncle de Jaime, dit mort à Croixbœuf"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "marche sur Port-Réal"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "mort selon Catelyn"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "défunt roi, évoqué par Jaime"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Petyr",
+   "present": false,
+   "role": "ancien prétendant de Catelyn"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn, souvenir"
+  },
+  {
+   "id": "rickard-karstark",
+   "name": "Rickard Karstark",
+   "present": false,
+   "role": "banneret qui réclame la mort de Jaime"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon",
+   "present": false,
+   "role": "premier fiancé de Catelyn, mort"
+  },
+  {
+   "id": "rickard-stark",
+   "name": "lord Rickard",
+   "present": false,
+   "role": "père de Brandon, mort par le feu"
+  },
+  {
+   "id": "ethan-glover",
+   "name": "Ethan Glover",
+   "present": false,
+   "role": "écuyer de Brandon, seul survivant"
+  },
+  {
+   "id": "jeffroy-mallister",
+   "name": "Jeffroy Mallister",
+   "present": false,
+   "role": "compagnon de Brandon, mort"
+  },
+  {
+   "id": "kyle-royce",
+   "name": "Kyle Royce",
+   "present": false,
+   "role": "compagnon de Brandon, mort"
+  },
+  {
+   "id": "elbert-arryn",
+   "name": "Elbert Arryn",
+   "present": false,
+   "role": "héritier de Jon Arryn, mort"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys Targaryen, second du nom",
+   "present": false,
+   "role": "roi tué par Jaime"
+  },
+  {
+   "id": "gerold-hightower",
+   "name": "Gerold Hightower",
+   "present": false,
+   "role": "le Taureau Blanc, souvenir"
+  },
+  {
+   "id": "rhaegar",
+   "name": "le prince Rhaegar",
+   "present": false,
+   "role": "absent lorsque Brandon arrive"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "cause du départ de Brandon pour Port-Réal"
+  },
+  {
+   "id": "pyromants-d-aerys",
+   "name": "les pyromants royaux",
+   "present": false,
+   "role": "ont brûlé lord Rickard"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": false,
+   "role": "a désarçonné Jaime au tournoi"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": false,
+   "role": "gracié avec Jaime"
+  },
+  {
+   "id": "varys",
+   "name": "Varys l'eunuque",
+   "present": false,
+   "role": "gracié avec Jaime"
+  },
+  {
+   "id": "cleos-frey",
+   "name": "Cleos Frey",
+   "present": false,
+   "role": "souvenir de la ruse du vin"
+  },
+  {
+   "id": "jon-snow",
+   "name": "le bâtard de Ned",
+   "present": false,
+   "role": "nommé « Snow » par Jaime"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Révèle à Brienne que ser Rodrik lui a écrit que Bran et Rickon, qui avaient tenté de fuir, ont été rattrapés dans un moulin sur la Gland et que Theon Greyjoy a fait fixer leurs têtes sur les remparts de Winterfell.",
+   "quote": "Theon Greyjoy a fiché leurs têtes sur les remparts de Winterfell."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Dit vouloir la mort de Theon Greyjoy, de Jaime, de Cersei et du Lutin, et craint pour ses filles ; elle estime que Robb se vengera.",
+   "quote": "Je veux qu’ils meurent tous, Brienne."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Veille son père endormi sous vinsonge, lui avoue sa solitude et son désir de voir revenir ses enfants, de voir Robb déposer l'épée et de retrouver ses filles.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Contraint le geôlier, qui invoquait l'ordre d'Edmure, à lui ouvrir la cellule de Jaime, en menaçant de le conduire devant lord Hoster.",
+   "quote": "Alors, tu vas m’ouvrir, ou bien je t’emmène à la loggia de lord Hoster"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Avait envoyé du vin à Jaime, qui l'a laissé intact ; elle l'interroge sur Joffrey, sur la chute de Bran, sur le poignard et sur les parents de Jaime.",
+   "quote": "Je vois que vous avez dédaigné mon vin."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Porte des cicatrices aux mains reçues de l'assassin venu tuer Bran.",
+   "quote": "Je tiens cela de l’homme qui se présenta pour assassiner Bran."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Dit à Jaime que Robb a seize ans depuis peu, qu'il a remporté chacune de ses batailles et qu'aux dernières nouvelles, il avait pris Falaise aux Ouestrelin.",
+   "quote": "il avait pris Falaise aux Ouestrelin"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Enchaîné aux poignets et aux chevilles, barbu, privé de rasoir depuis sa capture au Bois-aux-Murmures, ivre au fur et à mesure du flacon.",
+   "quote": "Depuis la nuit de sa capture, au Bois-aux-Murmures, on l’avait privé de rasoir"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Reconnaît être le père de Joffrey et, selon lui, des autres enfants de Cersei, et dit avoir toujours aimé sa sœur.",
+   "quote": "Joffrey est de moi."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Admet avoir précipité Bran d'une fenêtre parce que l'enfant les espionnait, tout en niant avoir payé l'assassin ; il dit qu'il l'aurait fait lui-même.",
+   "quote": "C’est moi qui l’ai précipité du haut d’une fenêtre."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon Jaime, Cersei et Tyrion n'ont pas envoyé l'assassin ; il dit se rappeler que le poignard est passé aux mains de Tyrion lors d'un tournoi où il fut démonté par ser Loras.",
+   "quote": "Tyrion est aussi innocent que votre Bran."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Dit n'avoir couché qu'avec Cersei, que les Stark ne lui étaient de rien et que son geste contre Aerys fut son plus bel exploit.",
+   "quote": "Je n’ai jamais couché avec une autre que Cersei."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Raconte que lord Rickard fut suspendu dans la salle du Trône au-dessus d'un brasier, que Brandon, le cou pris dans un garrot de cuir, se tua en tentant de le sauver, et que Gerold Hightower lui rappela son serment de garder le roi.",
+   "quote": "Tu as prêté serment de garder le roi, pas de le juger."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Se dit Régicide pour avoir tranché la gorge d'Aerys Targaryen, puis dit avoir été contraint de s'agenouiller avec Pycelle et Varys au couronnement de Robert.",
+   "quote": "A Aerys Targaryen, second du nom, suzerain des Sept Couronnes et Protecteur du royaume."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Se dit le plus jeune de l'histoire à avoir revêtu le manteau blanc.",
+   "quote": "Je fus le plus jeune de toute l’histoire à revêtir le manteau blanc."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Apprend à Jaime que ser Stafford passe pour mort à Croixbœuf et que Cersei, Tyrion et lord Tywin sont vivants.",
+   "quote": "Vivants, tous trois."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "statut",
+   "text": "Gravement malade, endormi sous vinsonge administré par mestre Vyman.",
+   "quote": "Je lui ai donné tout à l’heure du vinsonge, madame, dit mestre Vyman."
+  },
+  {
+   "subject": "brandon-stark",
+   "type": "événement",
+   "text": "Fiancé de Catelyn, apprenant pour Lyanna, il se dérouta sur Port-Réal et fut arrêté au Donjon Rouge avec des compagnons, puis mourut étranglé par son garrot sous les yeux de son père.",
+   "quote": "il apprit, pour Lyanna, et se dérouta sur Port-Réal"
+  },
+  {
+   "subject": "rickard-stark",
+   "type": "événement",
+   "text": "Réclama un duel judiciaire et fut brûlé vif dans la salle du Trône par les pyromants d'Aerys.",
+   "quote": "Lord Rickard réclama un duel judiciaire, et le roi le lui accorda."
+  },
+  {
+   "subject": "ethan-glover",
+   "type": "statut",
+   "text": "Écuyer de Brandon, seul survivant des compagnons arrêtés.",
+   "quote": "Lui seul survécut."
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "trait",
+   "text": "Selon Catelyn, le royaume entier savait Aerys dément ; il aurait fait assassiner les pères des compagnons de Brandon venus à la Cour.",
+   "quote": "Aerys était dément, le royaume entier le savait"
+  },
+  {
+   "subject": "rickard-karstark",
+   "type": "statut",
+   "text": "A perdu deux fils tués par Jaime au Bois-aux-Murmures, selon Catelyn ; Jaime dit les avoir abattus en combat loyal.",
+   "quote": "Vous lui avez tué deux fils au Bois-aux-Murmures."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Stannis marche sur Port-Réal et aurait assassiné Renly devant Accalmie par des maléfices qu'elle ne comprend pas.",
+   "quote": "Renly est mort, assassiné par lui devant Accalmie, grâce à des maléfices auxquels je ne comprends rien."
+  },
+  {
+   "subject": "geolier-nez-couperose",
+   "type": "trait",
+   "text": "Petit homme furtif au nez couperosé, ivre, qui garde la clef de la cellule de Jaime.",
+   "quote": "Le geôlier était un petit homme aux allures furtives et au nez violacé par la couperose."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "relation",
+   "text": "Garde la porte de la cellule pendant l'entretien et répond à l'appel de Catelyn qui lui demande son épée.",
+   "quote": "Votre épée, s’il vous plaît"
+  }
+ ],
+ "houses": [
+  {
+   "id": "karstark",
+   "fact": "Rickard Karstark, banneret de Robb, réclame la mort de Jaime.",
+   "quote": "Rickard Karstark en particulier."
+  },
+  {
+   "id": "westerling",
+   "fact": "Falaise, aux Ouestrelin, a été prise par Robb.",
+   "quote": "il avait pris Falaise aux Ouestrelin"
+  }
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}

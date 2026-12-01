@@ -1403,5 +1403,159 @@
   "map": "Evenfall Hall",
   "region": "terres-orage",
   "kind": "chateau"
+ },
+ "falaise": {
+  "name": "Falaise",
+  "map": "The Crag",
+  "region": "ouest",
+  "kind": "chateau"
+ },
+ "moulin-de-pierre": {
+  "name": "Le Moulin-de-Pierre",
+  "map": "Stone Mill",
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "piquesel": {
+  "name": "La Piquesel",
+  "lonlat": [
+   13.3,
+   20.3
+  ],
+  "r": 1.0,
+  "region": "nord",
+  "kind": "riviere"
+ },
+ "lorath": {
+  "name": "Lorath",
+  "map": "Lorath",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "bois-sacre-de-harrenhal": {
+  "name": "Le bois sacré d’Harrenhal",
+  "lonlat": [
+   16.895,
+   8.365
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "palais-des-poussieres": {
+  "name": "L’hôtel des Nonmourants",
+  "lonlat": [
+   87.96,
+   -34.55
+  ],
+  "r": 0.05,
+  "region": "essos",
+  "kind": "edifice"
+ },
+ "porte-de-la-gadoue": {
+  "name": "La porte de la Gadoue",
+  "lonlat": [
+   19.13,
+   3.97
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "fossedragon": {
+  "name": "Fossedragon",
+  "lonlat": [
+   19.03,
+   3.99
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "vieille-porte": {
+  "name": "La Vieille Porte",
+  "lonlat": [
+   19.0,
+   4.02
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "porte-du-veneur": {
+  "name": "La porte du Veneur",
+  "map": "Winterfell",
+  "region": "nord",
+  "kind": "edifice"
+ },
+ "ville-d-hiver": {
+  "name": "La ville d’hiver",
+  "lonlat": [
+   14.6,
+   26.5
+  ],
+  "r": 0.15,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "moulin-de-la-gland": {
+  "name": "Le vieux moulin de la Gland",
+  "lonlat": [
+   14.2,
+   27.4
+  ],
+  "r": 0.4,
+  "region": "nord",
+  "kind": "edifice"
+ },
+ "col-museux": {
+  "name": "Le col Museux",
+  "lonlat": [
+   14.2,
+   40.0
+  ],
+  "r": 0.8,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "gue-gele": {
+  "name": "Le Gué Gelé",
+  "lonlat": [
+   15.0,
+   33.5
+  ],
+  "r": 1.5,
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "baie-de-la-nera": {
+  "name": "La baie de la Néra",
+  "lonlat": [
+   19.7,
+   4.0
+  ],
+  "r": 0.5,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "vallee-de-la-laiteuse": {
+  "name": "La vallée de la Laiteuse",
+  "lonlat": [
+   13.2,
+   41.5
+  ],
+  "r": 1.2,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "castel-cerwyn": {
+  "name": "Castel-Cerwyn",
+  "lonlat": [
+   15.6,
+   27.2
+  ],
+  "r": 0.6,
+  "region": "nord",
+  "kind": "chateau"
  }
 }
