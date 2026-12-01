@@ -347,5 +347,79 @@
   "r": 2.0,
   "region": "essos",
   "kind": "zone"
+ },
+ "pyk": {
+  "name": "Pyk",
+  "map": "Pyke",
+  "region": "iles-de-fer",
+  "kind": "chateau"
+ },
+ "valyria": {
+  "name": "Valyria",
+  "map": "Valyria",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "corcolline": {
+  "name": "Corcolline",
+  "map": "Horn Hill",
+  "region": "bief",
+  "kind": "chateau"
+ },
+ "qarth": {
+  "name": "Qarth",
+  "map": "Qarth",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "boisdore": {
+  "name": "Boisdoré",
+  "map": "Goldengrove",
+  "region": "bief",
+  "kind": "chateau"
+ },
+ "qohor": {
+  "name": "Qohor",
+  "map": "Qohor",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "auberge-carrefour": {
+  "name": "Auberge du carrefour",
+  "map": "Crossroads Inn",
+  "region": "conflans",
+  "kind": "auberge"
+ },
+ "harrenhal": {
+  "name": "Harrenhal",
+  "map": "Harrenhal",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "salvemer": {
+  "name": "Salvemer",
+  "map": "Seagard",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "iles-d-ete": {
+  "name": "Îles d'Été",
+  "lonlat": [
+   10.0,
+   -16.0
+  ],
+  "r": 2.5,
+  "region": "essos",
+  "kind": "ile"
+ },
+ "montagnes-de-la-lune": {
+  "name": "Route de l'est, dans les montagnes",
+  "lonlat": [
+   18.8,
+   11.0
+  ],
+  "r": 1.2,
+  "region": "val",
+  "kind": "zone"
  }
 }
