@@ -421,5 +421,86 @@
   "r": 1.2,
   "region": "val",
   "kind": "zone"
+ },
+ "porte-sanglante": {
+  "name": "Porte Sanglante",
+  "map": "The Bloody Gate",
+  "region": "val",
+  "kind": "chateau"
+ },
+ "val-d-arryn": {
+  "name": "Val d’Arryn",
+  "lonlat": [
+   21.8,
+   11.9
+  ],
+  "r": 1.6,
+  "region": "val",
+  "kind": "zone"
+ },
+ "portes-de-la-lune": {
+  "name": "Portes-de-la-Lune",
+  "lonlat": [
+   20.0,
+   12.1
+  ],
+  "region": "val",
+  "kind": "chateau"
+ },
+ "mere-des-montagnes": {
+  "name": "Mère des Montagnes",
+  "lonlat": [
+   65.3,
+   -0.9
+  ],
+  "r": 0.4,
+  "region": "essos",
+  "kind": "montagne"
+ },
+ "tour-de-la-joie": {
+  "name": "Tour de la Joie",
+  "map": "Tower of Joy",
+  "region": "dorne",
+  "kind": "tour"
+ },
+ "bois-du-roi": {
+  "name": "Bois-du-Roi",
+  "lonlat": [
+   21.2,
+   1.4
+  ],
+  "r": 1.0,
+  "region": "terres-orage",
+  "kind": "zone"
+ },
+ "dent-d-or": {
+  "name": "Dent d’Or",
+  "map": "Golden Tooth",
+  "region": "ouest",
+  "kind": "chateau"
+ },
+ "goeville": {
+  "name": "Goëville",
+  "map": "Gulltown",
+  "region": "val",
+  "kind": "ville"
+ },
+ "sherrer": {
+  "name": "Sherrer",
+  "map": "Sherrer",
+  "region": "conflans",
+  "kind": "village"
+ },
+ "warbourg": {
+  "name": "Warbourg",
+  "map": "Wendish Town",
+  "region": "conflans",
+  "kind": "village"
+ },
+ "gue-cabot": {
+  "name": "Gué-Cabot",
+  "map": "Mummer's Ford",
+  "region": "conflans",
+  "kind": "village"
  }
 }

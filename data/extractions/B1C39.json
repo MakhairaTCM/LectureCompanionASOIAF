@@ -1,0 +1,79 @@
+{
+ "id": "B1C39", "book": 1, "chapter": 39, "pov": "Eddard", "pov_label": "Eddard",
+ "summary_short": "Ned se réveille après six jours et reçoit le roi et la reine. Robert exige la libération de Tyrion, refuse de poursuivre Jaime, frappe Cersei, puis impose à Ned de redevenir sa Main.",
+ "summary": "Inconscient depuis six jours, Ned rêve d'un combat ancien, livré avec six compagnons contre trois chevaliers de la Garde devant une tour de Dorne, dont lui et Howland Reed furent les seuls survivants. À son réveil, Alyn lui apprend que Jaime a quitté la ville, que ses filles le veillent et que les corps de Jory et des autres sont renvoyés à Winterfell. Robert vient le voir avec Cersei. Le roi exige que Catelyn libère Tyrion et que Ned fasse la paix avec Jaime ; Ned assume l'enlèvement et révèle qu'il revenait de voir une fille bâtarde de Robert. Robert refuse de poursuivre Jaime et considère l'affaire close. Comme Cersei l'humilie devant Ned, il la gifle et la fait reconduire par ser Meryn Trant. Resté seul avec Ned, il exprime ses regrets et son amertume envers Rhaegar, qu'il a tué mais qui garde Lyanna. Il annonce une chasse au Bois-du-Roi, puis rend à Ned l'insigne de Main en lui interdisant de partir.",
+ "locations": [
+  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "note": "Tour de la Main", "quote": "A travers les baies de la Tour de la Main filtrait la clarté lunaire."},
+  {"place_id": "tour-de-la-joie", "name": "la tour de la Joie", "role": "souvenir", "precision": "exacte", "note": "tour ronde dans les montagnes de Dorne, abattue après le combat", "quote": "A ce qu’on prétendait, Rhaegar nommait tour de la Joie l’édifice abattu."},
+  {"place_id": "accalmie", "name": "Accalmie", "role": "souvenir", "precision": "exacte", "quote": "De là, j’ai gagné Accalmie pour en faire lever le siège, reprenait Ned."},
+  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Le bruit court qu’il est allé d’une seule traite rejoindre son père à Castral Roc."},
+  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "J’ai chargé les sœurs du Silence de les convoyer jusqu’à Winterfell."},
+  {"place_id": "bois-du-roi", "name": "le Bois-du-Roi", "role": "mentionné", "precision": "zone", "quote": "Dès demain, je pars chasser dans le Bois-du-Roi."}
+ ],
+ "movement": null,
+ "characters": [
+  {"id": "eddard-stark", "name": "Eddard Stark", "present": true, "role": "POV, se réveille, redevient Main"},
+  {"id": "poole", "name": "Vayon Poole", "present": true, "role": "intendant"},
+  {"id": "alyn", "name": "Alyn", "present": true, "role": "remplace Jory à la tête de la garde"},
+  {"id": "robert-baratheon", "name": "Robert", "present": true, "role": "roi, rend à Ned sa charge"},
+  {"id": "cersei-lannister", "name": "Cersei Lannister", "present": true, "role": "reine, frappée par Robert"},
+  {"id": "meryn", "name": "ser Meryn Trant", "present": true, "role": "reconduit la reine"},
+  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "dans le rêve de Ned"},
+  {"id": "martyn-cassel", "name": "Martyn Cassel", "present": false, "role": "père de Jory, mort à la tour"},
+  {"id": "theo-wull", "name": "Théo Wull", "present": false, "role": "compagnon de Ned à la tour"},
+  {"id": "ethan-glover", "name": "Ethan Glover", "present": false, "role": "écuyer de Brandon Stark, compagnon de Ned à la tour"},
+  {"id": "mark-ryswell", "name": "ser Mark Ryswell", "present": false, "role": "compagnon de Ned à la tour"},
+  {"id": "howland-reed", "name": "Howland Reed", "present": false, "role": "survivant du combat de la tour"},
+  {"id": "lord-dustin", "name": "lord Dustin", "present": false, "role": "compagnon de Ned à la tour"},
+  {"id": "arthur-dayne", "name": "ser Arthur Dayne", "present": false, "role": "chevalier de la Garde à la tour"},
+  {"id": "oswell-whent", "name": "Oswell Whent", "present": false, "role": "chevalier de la Garde à la tour"},
+  {"id": "gerold-hightower", "name": "ser Gerold Hightower", "present": false, "role": "grand maître de la Garde, à la tour"},
+  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "tué par Robert"},
+  {"id": "jaime-lannister", "name": "le Régicide", "present": false, "role": "a quitté Port-Réal"},
+  {"id": "tregar", "name": "Tregar", "present": false, "role": "mort de sa blessure"},
+  {"id": "arya-stark", "name": "Arya", "present": false, "role": "veille son père"},
+  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "veille son père"},
+  {"id": "jory-cassel", "name": "Jory", "present": false, "role": "mort, renvoyé à Winterfell"},
+  {"id": "mere-de-barra", "name": "Sa mère", "present": false, "role": "mère de Barra"},
+  {"id": "petyr-baelish", "name": "lord Baelish", "present": false, "role": "témoin interrogé par Robert"}
+ ],
+ "facts": [
+  {"subject": "eddard-stark", "type": "statut", "text": "Est resté inconscient six jours et sept nuits ; sa jambe est plâtrée.", "quote": "Six jours et sept nuits."},
+  {"subject": "eddard-stark", "type": "événement", "text": "A combattu jadis à sept contre trois devant une tour de Dorne ; seuls lui et Howland Reed ont survécu, et il a élevé huit cairns avec les pierres de la tour.", "quote": "Pour s’être battus à sept contre trois, il n’y avait eu que deux survivants, lui-même et le petit pontonnier, Howland Reed."},
+  {"subject": "eddard-stark", "type": "événement", "text": "Après la chute de Port-Réal, il a fait lever le siège d'Accalmie ; les Tyrell et les Redwyne se sont alors soumis.", "quote": "Messires Tyrell et Redwyne ont abaissé leurs bannières"},
+  {"subject": "eddard-stark", "type": "événement", "text": "Assume devant le roi l'enlèvement de Tyrion : Catelyn n'a fait qu'exécuter ses ordres.", "quote": "Elle a tout bonnement exécuté mes ordres."},
+  {"subject": "eddard-stark", "type": "statut", "text": "Robert lui rend l'insigne de Main et lui interdit de partir.", "quote": "Que ça te plaise ou non, tu es ma Main, maudit sois-tu. Je t’interdis de partir."},
+  {"subject": "robert-baratheon", "type": "événement", "text": "Exige que Catelyn relâche Tyrion et que Ned fasse la paix avec Jaime ; il refuse de poursuivre Jaime.", "quote": "Tu vas lui commander de relâcher le nain sur-le-champ et faire la paix avec Jaime."},
+  {"subject": "robert-baratheon", "type": "événement", "text": "Frappe Cersei qui l'humilie devant Ned, puis le regrette.", "quote": "Je n’aurais pas dû la frapper. Ce n’était pas... – ce n’était pas royal."},
+  {"subject": "robert-baratheon", "type": "événement", "text": "A tué Rhaegar d'un coup de masse ; il estime pourtant que Rhaegar l'a emporté, puisqu'il a Lyanna dans la mort.", "quote": "j’ai eu beau l’achever en lui enfonçant ma masse, au travers de sa maudite armure noire, dans son maudit cœur noir"},
+  {"subject": "robert-baratheon", "type": "statut", "text": "Part chasser au Bois-du-Roi dès le lendemain.", "quote": "Dès demain, je pars chasser dans le Bois-du-Roi."},
+  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Ned était ivre et ses gens ont attaqué Jaime.", "quote": "Au sortir d’un bordel, lord Stark était soûl."},
+  {"subject": "jaime-lannister", "type": "rumeur", "text": "A quitté Port-Réal ; on dit qu'il a rejoint son père à Castral Roc.", "quote": "Le bruit court qu’il est allé d’une seule traite rejoindre son père à Castral Roc."},
+  {"subject": "tregar", "type": "événement", "text": "Mort de la blessure reçue de Ned.", "quote": "Tregar a succombé ce matin à la blessure reçue de la main de lord Stark."},
+  {"subject": "alyn", "type": "statut", "text": "Fait office de capitaine de la garde de Ned ; il a doublé les gardes et renvoyé les morts à Winterfell avec les sœurs du Silence.", "quote": "J’ai chargé les sœurs du Silence de les convoyer jusqu’à Winterfell."},
+  {"subject": "arya-stark", "type": "trait", "text": "N'a pas dit un mot depuis le retour de son père blessé ; elle est pleine de colère.", "quote": "Elle n’a pas prononcé un mot depuis qu’on vous a rapporté."},
+  {"subject": "sansa-stark", "type": "trait", "text": "Prie au chevet de son père.", "quote": "Sansa se contente de prier"},
+  {"subject": "martyn-cassel", "type": "relation", "text": "Père de Jory ; mort et enterré dans le sud lors du combat de la tour.", "quote": "Le fier Martyn Cassel, père de Jory"},
+  {"subject": "ethan-glover", "type": "relation", "text": "Écuyer de Brandon Stark.", "quote": "l’écuyer de feu Brandon Stark, Ethan Glover"},
+  {"subject": "howland-reed", "type": "trait", "text": "Pontonnier, seul survivant avec Ned du combat de la tour.", "quote": "le petit pontonnier, Howland Reed"},
+  {"subject": "arthur-dayne", "type": "trait", "text": "Surnommé l'Épée du Matin, porte l'épée Aube ; chevalier de la Garde.", "quote": "Ser Arthur Dayne, l’Epée du Matin"},
+  {"subject": "oswell-whent", "type": "trait", "text": "Chevalier de la Garde, à l'emblème familial de la chauve-souris.", "quote": "les ailes noires de la chauve-souris familiale"},
+  {"subject": "gerold-hightower", "type": "trait", "text": "Surnommé le Taureau Blanc, grand maître de la Garde.", "quote": "le vieux ser Gerold Hightower, le Taureau Blanc, grand maître de la Garde"},
+  {"subject": "rhaegar", "type": "rumeur", "text": "On dit qu'il appelait la tour « tour de la Joie ».", "quote": "A ce qu’on prétendait, Rhaegar nommait tour de la Joie l’édifice abattu."},
+  {"subject": "mere-de-barra", "type": "trait", "text": "A quinze ans tout au plus, selon Ned.", "quote": "Quinze ans tout au plus et putain"},
+  {"subject": "meryn", "type": "événement", "text": "Ser Meryn Trant reconduit la reine à ses appartements.", "quote": "longue silhouette sombre dans son armure immaculée, ser Meryn Trant"}
+ ],
+ "houses": [
+  {"id": "baratheon", "fact": "Emblème : le cerf couronné.", "quote": "au cerf couronné des Baratheon"},
+  {"id": "whent", "fact": "Emblème : une chauve-souris noire.", "quote": "les ailes noires de la chauve-souris familiale"}
+ ],
+ "control": [],
+ "omens": [
+  {"text": "Ned rêve du combat de la tour et de la voix de Lyanna ; il lui murmure qu'il a promis.", "quote": "Promis, murmurait-il, ma Lya, promis..."},
+  {"text": "Dans le rêve, une pluie de pétales roses traverse un ciel de sang.", "quote": "Une rafale de pétales roses traversait un ciel sillonné de sang et bleu du bleu des yeux de la mort."},
+  {"text": "Les chevaliers de la Garde du rêve affirment que la Garde ne s'enfuit pas.", "quote": "La Garde ne s’enfuit pas."}
+ ],
+ "reader_inferences": [
+  {"text": "Le rêve de Ned associe la couche sanglante de Lyanna et la tour ; le « promis » qu'il murmure fait écho aux promesses arrachées par Lyanna sur son lit de mort (B1C35).", "subjects": ["eddard-stark", "lyanna-stark"], "evidence": ["B1C35", "B1C39"], "note": "Le texte ne dit pas ce que Ned a promis."}
+ ]
+}

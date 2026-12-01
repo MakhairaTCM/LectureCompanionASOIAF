@@ -18,7 +18,7 @@ OUT = ROOT / "site" / "data" / "geo.json"
 random.seed(7); np.random.seed(7)
 
 # Fenêtre : Westeros + Essos (on coupe le sud de Sothoryos)
-LON0, LON1, LAT0, LAT1 = 0.0, 92.0, -22.0, 49.5
+LON0, LON1, LAT0, LAT1 = 0.0, 92.0, -38.0, 49.5
 K = 40.0                                   # pixels par degré
 COSL = math.cos(math.radians(20))
 

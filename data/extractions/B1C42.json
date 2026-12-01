@@ -1,0 +1,57 @@
+{
+ "id": "B1C42", "book": 1, "chapter": 42, "pov": "Tyrion", "pov_label": "Tyrion",
+ "summary_short": "Chassé du Val avec Bronn, Tyrion achète la fidélité du reître et allume un feu pour attirer les clans des montagnes. Encerclé par la tribu des Freux, il leur propose des armes et le Val d'Arryn.",
+ "summary": "Expulsés par la Porte Sanglante, Tyrion et Bronn campent près de la grand-route des montagnes. Contre l'avis de Bronn, Tyrion tient à faire du feu et à cuire un chevreau. Il explique à Bronn pourquoi il a parié sur lui lors du jugement : un reître suit l'or, et les Lannister n'en manquent pas. Bronn accepte de lui louer son épée, sans prétendre à l'amitié. Tyrion dit vouloir, une fois sorti des montagnes, poser des questions au sujet d'un certain poignard. Il raconte ensuite comment, à treize ans, il avait épousé en secret une jeune fille, et comment son père a brisé ce mariage avec une grande cruauté, après avoir fait dire par Jaime qu'il s'agissait d'une prostituée payée. Dans la nuit, une dizaine d'hommes de la tribu des Freux encerclent le camp. Leur chef, Gunthor fils de Gurn, veut tuer Bronn et garder Tyrion comme esclave. Tyrion les provoque, puis leur offre de l'acier, et même le Val d'Arryn, en échange de leur aide.",
+ "locations": [
+  {"place_id": "montagnes-de-la-lune", "name": "les montagnes", "role": "principal", "precision": "zone", "note": "campement près de la grand-route", "quote": "Moins nous lambinerons dans ces montagnes, plus nous pourrons présumer atteindre le Trident."},
+  {"place_id": "porte-sanglante", "name": "la Porte Sanglante", "role": "souvenir", "precision": "exacte", "quote": "ser Lyn Corbray les avait expulsés par la Porte Sanglante"},
+  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "souvenir", "precision": "exacte", "quote": "Jaime et moi rentrions de Port-Lannis quand retentirent soudain des cris"},
+  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Puis me rendre à Castral Roc ou à Port-Réal."},
+  {"place_id": "val-d-arryn", "name": "le Val d’Arryn", "role": "mentionné", "precision": "zone", "quote": "Car je vous donnerai en outre le Val d’Arryn."}
+ ],
+ "movement": {"character": "tyrion-lannister", "from": "porte-sanglante", "to": "montagnes-de-la-lune", "note": "en route vers le Trident"},
+ "characters": [
+  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, libéré, cherche à traverser les montagnes"},
+  {"id": "bronn", "name": "Bronn", "present": true, "role": "se met au service de Tyrion"},
+  {"id": "gunthor", "name": "Gunthor, fils de Gurn", "present": true, "role": "chef de la tribu des Freux"},
+  {"id": "shagga", "name": "Shagga, fils de Dolf", "present": true, "role": "guerrier des Freux"},
+  {"id": "conn", "name": "Conn", "present": true, "role": "guerrier des Freux"},
+  {"id": "jaggot", "name": "Jaggot", "present": true, "role": "guerrier des Freux"},
+  {"id": "torrek", "name": "Torrek", "present": true, "role": "guerrier des Freux"},
+  {"id": "freux", "name": "la tribu des Freux", "present": true, "role": "clan des montagnes", "kind": "groupe"},
+  {"id": "lyn-corbray", "name": "ser Lyn Corbray", "present": false, "role": "a expulsé Tyrion du Val"},
+  {"id": "mord", "name": "Mord", "present": false, "role": "geôlier payé par Tyrion"},
+  {"id": "chiggen", "name": "Chiggen", "present": false, "role": "achevé par Bronn"},
+  {"id": "epouse-de-tyrion", "name": "la fille", "present": false, "role": "épouse de Tyrion à treize ans (souvenir)"},
+  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "souvenir de Tyrion"},
+  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "souvenir de Tyrion"}
+ ],
+ "facts": [
+  {"subject": "tyrion-lannister", "type": "événement", "text": "Chassé du Val avec Bronn, il allume délibérément un feu dans les montagnes, malgré l'avis de Bronn.", "quote": "Alors, autant que j’aie mes aises pour mourir, rétorqua Tyrion. Vivement du feu."},
+  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Tyrion, le poignard dont on l'accuse ne lui appartenait pas ; il veut poser des questions à ce sujet à Castral Roc ou à Port-Réal.", "quote": "Il m’y faut absolument poser un petit nombre de questions qui ne sauraient demeurer sans réponse. A propos de certain poignard."},
+  {"subject": "tyrion-lannister", "type": "événement", "text": "À treize ans, il a secrètement épousé une jeune fille rencontrée sur la route ; son père a fait cesser ce mariage au bout de quinze jours et a humilié la jeune femme devant lui.", "quote": "Et je l’épousai, confessa-t-il enfin."},
+  {"subject": "tyrion-lannister", "type": "événement", "text": "Encerclé par les Freux, il leur propose des armes et le Val d'Arryn en échange de leur protection.", "quote": "Car je vous donnerai en outre le Val d’Arryn."},
+  {"subject": "bronn", "type": "relation", "text": "Accepte de servir Tyrion contre de l'or, sans amitié ; Tyrion promet de surenchérir sur toute offre.", "quote": "Marché correct, dit-il. Vous pouvez compter sur mon épée..."},
+  {"subject": "bronn", "type": "événement", "text": "A perdu une dent dans le combat contre ser Vardis.", "quote": "A la place de l’incisive cassée net par le bouclier de ser Vardis Egen"},
+  {"subject": "chiggen", "type": "événement", "text": "Blessé d'une flèche au ventre pendant la traversée, il a été achevé par Bronn pour qu'il cesse de crier.", "quote": "Quand ton copain Chiggen a pris sa flèche en plein ventre, tu n’as guère barguigné pour le faire taire."},
+  {"subject": "lyn-corbray", "type": "événement", "text": "A expulsé Tyrion et Bronn par la Porte Sanglante, en leur ordonnant d'éviter le Val.", "quote": "ser Lyn Corbray les avait expulsés par la Porte Sanglante"},
+  {"subject": "mord", "type": "événement", "text": "A reçu de Tyrion l'or promis.", "quote": "Il avait estomaqué Mord lui-même en lui lançant la bourse de cuir."},
+  {"subject": "epouse-de-tyrion", "type": "relation", "text": "Jeune fille aux cheveux sombres, que Tyrion a épousée à treize ans et avec qui il a vécu quinze jours dans un cottage.", "quote": "nous jouâmes à petite femme et petit mari"},
+  {"subject": "jaime-lannister", "type": "rumeur", "text": "Sur l'ordre de leur père, Jaime a dit à Tyrion que la rencontre avait été arrangée et que la jeune fille était une prostituée.", "quote": "D’abord, il obligea mon frère à me dire la vérité."},
+  {"subject": "tywin-lannister", "type": "événement", "text": "Informé du mariage par le septon, il a fait livrer la jeune femme à ses gardes sous les yeux de Tyrion.", "quote": "Après les aveux de Jaime, lord Tywin jugea bon d’édifier toute sa maisonnée."},
+  {"subject": "gunthor", "type": "trait", "text": "Chef de la tribu des Freux, maigre, coiffé d'un heaume à cornes ; il veut d'abord tuer Bronn et réduire Tyrion en esclavage.", "quote": "dis-leur que c’est Gunthor, fils de Gurn, de la tribu des Freux, qui t’envoie !"},
+  {"subject": "shagga", "type": "trait", "text": "Guerrier massif des Freux, vêtu de peaux, armé d'un gourdin et d'une hache ; les répliques de Tyrion le font rire.", "quote": "Et Shagga, fils de Dolf."},
+  {"subject": "conn", "type": "statut", "text": "Guerrier des Freux.", "quote": "Conn et Torrek et Jaggot"},
+  {"subject": "torrek", "type": "statut", "text": "Guerrier des Freux.", "quote": "Conn et Torrek et Jaggot"},
+  {"subject": "jaggot", "type": "statut", "text": "Guerrier des Freux armé d'une pique durcie au feu.", "quote": "Jaggot darda sous le nez de l’insolent la pointe de sa pique durcie au feu."},
+  {"subject": "freux", "type": "trait", "text": "Clan des montagnes, pauvrement armé ; selon Gunthor, leurs mères ont faim.", "quote": "Les mères ont faim, et l’acier nourrit plus de bouches que l’or."}
+ ],
+ "houses": [
+  {"id": "lannister", "fact": "Dicton : un Lannister paie toujours ses dettes.", "quote": "Un Lannister paie toujours ses dettes."}
+ ],
+ "control": [],
+ "omens": [
+  {"text": "Tyrion rêve qu'il est le geôlier de la cellule céleste et pousse son père vers l'abîme.", "quote": "un fouet au poing il cinglait son père et, pied à pied, le forçait à reculer, pied à pied, vers l’abîme"}
+ ],
+ "reader_inferences": []
+}
