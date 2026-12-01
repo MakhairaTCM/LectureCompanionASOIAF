@@ -64,5 +64,38 @@
   "map": "Casterly Rock",
   "region": "ouest",
   "kind": "chateau"
+ },
+ "pentos": {
+  "name": "Pentos",
+  "map": "Pentos",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "peyredragon": {
+  "name": "Peyredragon",
+  "lonlat": [
+   24.49,
+   7.08
+  ],
+  "region": "terres-couronne",
+  "kind": "ile"
+ },
+ "braavos": {
+  "name": "Braavos",
+  "map": "Braavos",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "port-real": {
+  "name": "Port-Réal",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "ville"
+ },
+ "vaes-dothrak": {
+  "name": "Vaes Dothrak",
+  "map": "Vaes Dothrak",
+  "region": "essos",
+  "kind": "ville"
  }
 }

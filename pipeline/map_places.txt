@@ -1,0 +1,239 @@
+Lieux disponibles dans data/raw/got_locations.geojson (nom anglais, à utiliser dans "map"), plus « Casterly Rock » et « Isle of Faces » ajoutés à la main :
+Acorn Hall
+Antlers
+Ar Noy
+Ashemark
+Ashford
+Astapor
+BWB hideout
+Baelish Keep
+Bandallon
+Banefort
+Barrowton
+Bhorash
+Bitterbridge
+Blackcrown
+Blackhaven
+Blackmont
+Braavos
+Brightwater Keep
+Brindlewood
+Bronzegate
+Castamere
+Castle Black
+Castle Goodbrother
+Cerwyn
+Cider Hall
+Clegane Hall
+Coldwater
+Cornfield
+Crakehall
+Craster's Keep
+Crofters' Village
+Crossroads Inn
+Crow's Nest
+Darry
+Deep Den
+Deep Lake
+Deepwood Motte
+Dragonstone
+Duskendale
+Dyre Den
+Eastwatch-by-the-Sea
+Elyria
+Evenfall Hall
+Faircastle
+Fairmarket
+Fawnton
+Feastfires
+Felwood
+Fishing Village
+Fist of the First Men
+Flint's Finger
+Ghaston Grey
+Ghost Hill
+Ghoyan Drohe
+Ghozai
+Godsgrace
+Gogossos
+Golden Tooth
+Goldengrove
+Grandview
+Grassy Vale
+Greenguard
+Greenstone
+Greyguard
+Greywater Watch
+Griffin's Roost
+Gulltown
+Hammerhorn
+Harrenhal
+Hayford Castle
+Haystack Hall
+Heart's Home
+Hellholt
+High Heart
+High Hermitage
+Highgarden
+Hoarfrost Hill
+Holdfast
+Hollow Hill
+Honeyholt
+Horn Hill
+Hornvale
+Hornwood
+Icemark
+Inn (They Ley with Lions)
+Inn of the Kneeling Man
+Ironoaks
+Ivy Inn
+Karhold
+Kayce
+King's Landing
+Kingsgrave
+Lady of the Leaves
+Lannisport
+Last Hearth
+Lemonwood
+Lhazarene Village
+Long Barrow
+Longbow Hall
+Longtable
+Lorath
+Lord Goodbrook's Village
+Lord Hewett's Town
+Lord Lychester's Keep
+Lort Harroway's Town
+Lys
+Maidenpool
+Mantarys
+Meereen
+Mistwood
+Moat Cailin
+Mole's Town
+Mummer's Ford
+Myr
+Nagga's Ribs
+New Ghis
+Nightfort
+Nightsong
+Norvos
+Nunn's Deep
+Ny Sar
+Oakensheild
+Old Anchor
+Old Ghis
+Old Oak
+Old Stone Bridge Inn
+Oldcastle
+Oldstones
+Oldtown
+Oros
+Oxcross
+Palisade Village
+Parchments
+Pebbleton
+Pendric Hills
+Pennytree
+Pentos
+Pinkmaiden
+Planky Town
+Pyke
+Qarth
+Qohor
+Queenscrown
+Queensgate
+Quiet Isle
+Rain House
+Ramsgate
+Raventree Hall
+Red Lake
+Redfort
+Rimegate
+Riverrun
+Rook's Rest
+Rosby
+Runestone
+Rushing Falls
+Sable Hall
+Sallydance
+Salt Shore
+Saltpans
+Sandstone
+Sar Mell
+Sarsfield
+Seagard
+Selhorys
+Sentinel Stand
+Sept
+Shadow Tower
+Shandystone
+Sharp Point
+Sherrer
+Silverhill
+Sisterton
+Skyreach
+Snakewood
+Sow's Horn
+Starfall
+Stokeworth
+Stone Hedge
+Stone Mill
+Stonedance
+Stonedoor
+Stonehelm
+Stoney Sept
+Storm's End
+Strongsong
+Summerhall
+Sunflower Hall
+Sunspear
+Tall Trees Town
+Tarbeck Hall
+Ten Towers
+The Bloody Gate
+The Crag
+The Dreadfort
+The Eyrie
+The Sorrows (Chroyane)
+The Tor
+The Twins
+The Whispers
+Three Towers
+Tolos
+Torches
+Torrhen's Square
+Tower
+Tower of Joy
+Tumbledown Tower
+Tumblers Falls
+Tumbleton
+Tyria
+Tyrosh
+Unnamed Village
+Uplands
+Vaes Dothrak
+Vaith
+Valyria
+Valysar
+Velos
+Village
+Volantis
+Volon Therys
+Vulture's Roost
+Water Gardens
+Wayfarer's Rest
+Weeping Tower
+Wendish Town
+Westwatch-by-the-Bridge
+White Harbor
+Whitetree
+Wickenden
+Widow's Watch
+Winterfell
+Woodswatch-by-the-Pool
+Wyl
+Yeen
+Yronwood
+Yunkai
+Zamettar
