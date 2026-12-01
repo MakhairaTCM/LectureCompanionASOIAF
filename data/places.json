@@ -806,5 +806,238 @@
   "r": 0.3,
   "region": "conflans",
   "kind": "zone"
+ },
+ "lordsport": {
+  "name": "Lordsport",
+  "lonlat": [
+   7.75,
+   10.95
+  ],
+  "region": "iles-de-fer",
+  "kind": "ville"
+ },
+ "vieux-wyk": {
+  "name": "Vieux Wyk",
+  "lonlat": [
+   6.4,
+   11.8
+  ],
+  "r": 0.4,
+  "region": "iles-de-fer",
+  "kind": "ile"
+ },
+ "grand-wyk": {
+  "name": "Grand Wyk",
+  "lonlat": [
+   6.8,
+   12.2
+  ],
+  "r": 0.5,
+  "region": "iles-de-fer",
+  "kind": "ile"
+ },
+ "harloi": {
+  "name": "Harloi",
+  "lonlat": [
+   8.8,
+   12.0
+  ],
+  "r": 0.5,
+  "region": "iles-de-fer",
+  "kind": "ile"
+ },
+ "desert-rouge": {
+  "name": "Le désert rouge",
+  "lonlat": [
+   76.0,
+   -20.0
+  ],
+  "r": 8.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "vaes-tolorro": {
+  "name": "Vaes Tolorro",
+  "lonlat": [
+   78.0,
+   -22.0
+  ],
+  "r": 1.5,
+  "region": "essos",
+  "kind": "ville"
+ },
+ "terres-des-agnelets": {
+  "name": "Terres des Agnelets",
+  "lonlat": [
+   70.0,
+   -7.0
+  ],
+  "r": 3.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "yukai": {
+  "name": "Yukai",
+  "map": "Yunkai",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "astapor": {
+  "name": "Astapor",
+  "map": "Astapor",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "yi-ti": {
+  "name": "Yi Ti",
+  "lonlat": [
+   105.0,
+   -10.0
+  ],
+  "r": 5.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "motte-la-foret": {
+  "name": "Motte-la-Forêt",
+  "map": "Deepwood Motte",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "l-arbre-blanc": {
+  "name": "L’Arbre blanc",
+  "map": "Whitetree",
+  "region": "au-dela-du-mur",
+  "kind": "village"
+ },
+ "ville-fortifiee-oeildieu": {
+  "name": "La ville au fort de pierre (Œildieu)",
+  "lonlat": [
+   17.2,
+   7.25
+  ],
+  "r": 0.15,
+  "region": "conflans",
+  "kind": "ville"
+ },
+ "ville-harren": {
+  "name": "Ville-Harren",
+  "lonlat": [
+   17.05,
+   8.15
+  ],
+  "r": 0.15,
+  "region": "conflans",
+  "kind": "ville"
+ },
+ "rue-de-l-acier": {
+  "name": "La rue de l’Acier",
+  "lonlat": [
+   19.06,
+   3.93
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "quartier"
+ },
+ "colline-de-rhaenys": {
+  "name": "La colline de Rhaenys",
+  "lonlat": [
+   19.03,
+   3.99
+  ],
+  "r": 0.05,
+  "region": "terres-couronne",
+  "kind": "quartier"
+ },
+ "bordel-de-chataya": {
+  "name": "La maison de Chataya",
+  "lonlat": [
+   19.02,
+   3.97
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "demeure-de-shae": {
+  "name": "La demeure de Shae",
+  "lonlat": [
+   19.12,
+   4.0
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "castelfoyer": {
+  "name": "Castelfoyer",
+  "map": "Last Hearth",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "quart-torrhen": {
+  "name": "Quart-Torrhen",
+  "map": "Torrhen's Square",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "baie-des-phoques": {
+  "name": "La baie des Phoques",
+  "lonlat": [
+   10.0,
+   33.5
+  ],
+  "r": 1.5,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "rosby": {
+  "name": "Rosby",
+  "map": "Rosby",
+  "region": "terres-couronne",
+  "kind": "chateau"
+ },
+ "route-de-la-rose": {
+  "name": "La route de la Rose",
+  "lonlat": [
+   15.0,
+   0.6
+  ],
+  "r": 3.0,
+  "region": "terres-orage",
+  "kind": "zone"
+ },
+ "quatre-doigts": {
+  "name": "Les Quatre Doigts",
+  "lonlat": [
+   25.0,
+   12.8
+  ],
+  "r": 1.2,
+  "region": "val",
+  "kind": "zone"
+ },
+ "citadelle-de-maegor": {
+  "name": "La citadelle de Maegor",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "bois-sacre-du-donjon-rouge": {
+  "name": "Le bois sacré du Donjon Rouge",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "village-de-pecheurs-oeildieu": {
+  "name": "Le village de pêcheurs de l’Œildieu",
+  "lonlat": [
+   17.0,
+   8.2
+  ],
+  "r": 0.2,
+  "region": "conflans",
+  "kind": "zone"
  }
 }
