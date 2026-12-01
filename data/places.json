@@ -1970,5 +1970,245 @@
   "r": 0.8,
   "region": "conflans",
   "kind": "edifice"
+ },
+ "fortin-de-lychester": {
+  "name": "Le petit fort du vieux chevalier",
+  "map": "Lord Lychester's Keep",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "hameau-de-la-dame-des-feuilles": {
+  "name": "Hameau de la Dame des Feuilles",
+  "map": "Lady of the Leaves",
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "forlane": {
+  "name": "Forlane",
+  "lonlat": [
+   14.8,
+   8.8
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "village"
+ },
+ "noblecoeur": {
+  "name": "Noblecœur",
+  "lonlat": [
+   14.4,
+   8.3
+  ],
+  "r": 0.5,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "la-glandee": {
+  "name": "La Glandée",
+  "map": "Acorn Hall",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "plaza-d-orgueil": {
+  "name": "La plaza d'Orgueil",
+  "lonlat": [
+   64.9,
+   -15.2
+  ],
+  "r": 0.1,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "vieille-ghis": {
+  "name": "La Ghis ancienne",
+  "map": "Old Ghis",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "montagnes-au-nord-de-winterfell": {
+  "name": "Les montagnes au nord de Winterfell",
+  "lonlat": [
+   13.0,
+   32.5
+  ],
+  "r": 1.8,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "grotte-de-la-montagne": {
+  "name": "Une grotte dans la montagne",
+  "lonlat": [
+   13.2,
+   32.2
+  ],
+  "r": 0.3,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "route-royale-du-nord": {
+  "name": "La route Royale (vers le Mur)",
+  "lonlat": [
+   16.5,
+   31.0
+  ],
+  "r": 4.0,
+  "region": "nord",
+  "kind": "route"
+ },
+ "atre-les-confins": {
+  "name": "Atre-lès-Confins",
+  "map": "Last Hearth",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "rubriant": {
+  "name": "Rubriant",
+  "map": "Brightwater Keep",
+  "region": "bief",
+  "kind": "chateau"
+ },
+ "lestival": {
+  "name": "Lestival",
+  "map": "Summerhall",
+  "region": "terres-orage",
+  "kind": "chateau"
+ },
+ "caverne-du-peuple-libre": {
+  "name": "La caverne du peuple libre",
+  "lonlat": [
+   16.9,
+   35.7
+  ],
+  "r": 0.5,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "passage-a-gorne": {
+  "name": "Le Passage à Gorne",
+  "lonlat": [
+   16.9,
+   35.2
+  ],
+  "r": 1.0,
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "plaza-du-chatiment": {
+  "name": "La plaza du Châtiment",
+  "lonlat": [
+   64.9,
+   -15.25
+  ],
+  "r": 0.1,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "fleuve-ver": {
+  "name": "Le Ver",
+  "lonlat": [
+   64.9,
+   -15.2
+  ],
+  "r": 0.4,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "petite-galerie": {
+  "name": "La Petite Galerie",
+  "lonlat": [
+   19.07,
+   3.96
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "pierremoutier": {
+  "name": "Pierremoûtier",
+  "map": "Stoney Sept",
+  "region": "conflans",
+  "kind": "ville"
+ },
+ "place-du-marche-de-pierremoutier": {
+  "name": "La place du marché de Pierremoûtier",
+  "map": "Stoney Sept",
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "auberge-la-peche": {
+  "name": "L'auberge La Pêche",
+  "map": "Stoney Sept",
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "sauts-perilleux": {
+  "name": "Les Sauts Périlleux",
+  "lonlat": [
+   14.8,
+   9.0
+  ],
+  "r": 1.0,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "mur-a-l-ouest-de-chateaunoir": {
+  "name": "Le Mur, à l'ouest de Châteaunoir",
+  "lonlat": [
+   14.8,
+   35.05
+  ],
+  "r": 0.5,
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "gorges-pres-de-tour-ombreuse": {
+  "name": "Les Gorges",
+  "lonlat": [
+   13.5,
+   35.1
+  ],
+  "r": 0.8,
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "route-vers-harrenhal": {
+  "name": "La route vers Harrenhal",
+  "lonlat": [
+   14.0,
+   12.5
+  ],
+  "r": 0.8,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "trois-putes-de-port-real": {
+  "name": "Les Trois Putes",
+  "lonlat": [
+   19.07,
+   3.97
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "debit-de-vin-de-port-real": {
+  "name": "Le débit de vin de la ruelle",
+  "lonlat": [
+   19.08,
+   3.96
+  ],
+  "r": 0.04,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "loggia-de-la-tour-de-la-main": {
+  "name": "La loggia de la tour de la Main",
+  "lonlat": [
+   19.07,
+   3.95
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
  }
 }

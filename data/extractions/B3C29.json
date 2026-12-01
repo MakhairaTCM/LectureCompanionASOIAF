@@ -1,0 +1,587 @@
+{
+ "id": "B3C29",
+ "book": 3,
+ "chapter": 29,
+ "pov": "Arya",
+ "pov_label": "Arya",
+ "summary_short": "Arya arrive à Pierremoûtier avec la bande, y voit des hommes du Nord mourir en cage et leur donne à boire avant qu'Anguy ne les achève. La bande loge à La Pêche, auberge où Arya est lavée et habillée de force, puis le lendemain arrive un prisonnier Lannister.",
+ "summary": "Arya arrive à Pierremoûtier avec la bande, et Harwin lui raconte la bataille livrée là jadis par son père. À la porte, un capitaine leur apprend que lord Hoster est mort ou mourant, que Jaime Lannister s'est échappé et que le Veneur le traque avec ses chiens. Sur la place du marché, Arya découvre des hommes du Nord enfermés dans des cages de fer, accusés d'avoir massacré huit personnes aux Sauts Périlleux. Elle leur apporte de l'eau avec l'aide d'Harwin et de Gendry, puis Anguy les achève à coups de flèche. La bande s'arrête à l'auberge La Pêche, où la tenancière fait laver Arya et l'habille en fille. Arya comprend que l'auberge est un bordel, et Gendry la défend d'un ivrogne en se disant son frère avant de se brouiller avec elle. Elle récite sa liste de noms, puis rêve qu'elle court avec une meute de loups. Le lendemain, le Veneur revient avec une meute de chiens et un nouveau captif Lannister destiné aux cages.",
+ "locations": [
+  {
+   "place_id": "pierremoutier",
+   "name": "Pierremoûtier",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Pierremoûtier se révéla la plus grande ville qu'elle eût vue depuis Port-Réal"
+  },
+  {
+   "place_id": "place-du-marche-de-pierremoutier",
+   "name": "la place du marché",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Sur la place du marché, le cœur de la ville, une fontaine en forme de truite au bond"
+  },
+  {
+   "place_id": "auberge-la-peche",
+   "name": "La Pêche",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Au-dessus de la porte ballait une enseigne de bois représentant une pêche entamée"
+  },
+  {
+   "place_id": "sauts-perilleux",
+   "name": "les Sauts Périlleux",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Massacré huit personnes aux Sauts Périlleux"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "sur l'autre bord de la Néra"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la distance qui séparait Pierremoûtier de Vivesaigues"
+  },
+  {
+   "place_id": "la-glandee",
+   "name": "La Glandée",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "on l'avait déjà baignée deux fois à La Glandée"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "gagner Port-Réal"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, voyageuse sous une identité cachée"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "membre de la bande, conte la bataille de Pierremoûtier"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "compagnon d'Arya, apprenti armurier"
+  },
+  {
+   "id": "tom-sept-cordes",
+   "name": "Tom Sept-cordes",
+   "present": true,
+   "role": "chanteur de la bande"
+  },
+  {
+   "id": "lim-limonbure",
+   "name": "Lim",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "anguy-l-archer",
+   "name": "Anguy",
+   "present": true,
+   "role": "archer de la bande"
+  },
+  {
+   "id": "tyroshi-barbe-verte",
+   "name": "Barbeverte",
+   "present": true,
+   "role": "chef de la bande, vieux client de La Pêche"
+  },
+  {
+   "id": "jack-bonne-chance",
+   "name": "Jack-bonne-chance",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "chanvrine-de-la-peche",
+   "name": "Chanvrine",
+   "present": true,
+   "role": "tenancière de La Pêche, cheveux de feu"
+  },
+  {
+   "id": "campanule",
+   "name": "Campanule",
+   "present": true,
+   "role": "fille de La Pêche"
+  },
+  {
+   "id": "capitaine-de-la-porte-de-pierremoutier",
+   "name": "le capitaine de la porte",
+   "present": true,
+   "role": "garde de la porte de Pierremoûtier"
+  },
+  {
+   "id": "ricaneur-de-pierremoutier",
+   "name": "le ricaneur",
+   "present": true,
+   "role": "habitant qui garde les cages"
+  },
+  {
+   "id": "obese-en-cage",
+   "name": "l'obèse en cage",
+   "present": true,
+   "role": "prisonnier en cage, mourant"
+  },
+  {
+   "id": "vieux-en-cage",
+   "name": "le vieux en cage",
+   "present": true,
+   "role": "prisonnier en cage, mourant"
+  },
+  {
+   "id": "prisonniers-en-cage",
+   "name": "les gens du Nord en cage",
+   "present": true,
+   "role": "prisonniers dans les cages",
+   "kind": "groupe"
+  },
+  {
+   "id": "ivrogne-de-la-peche",
+   "name": "un vieil ivrogne",
+   "present": true,
+   "role": "importune Arya à La Pêche"
+  },
+  {
+   "id": "le-veneur",
+   "name": "le Veneur",
+   "present": true,
+   "role": "arrive avec ses chiens et un captif, craint à Pierremoûtier"
+  },
+  {
+   "id": "captif-lannister",
+   "name": "le captif Lannister",
+   "present": true,
+   "role": "prisonnier lapidé, destiné aux cages"
+  },
+  {
+   "id": "cavalier-moqueur",
+   "name": "le cavalier qui apostrophe le captif",
+   "present": true,
+   "role": "cavalier qui accompagne le captif"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime",
+   "present": false,
+   "role": "le Régicide, évoqué, qui se serait échappé"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": false,
+   "role": "dit mort ou mourant"
+  },
+  {
+   "id": "edmure",
+   "name": "lord Edmure",
+   "present": false,
+   "role": "évoqué par le capitaine de la porte"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "accusée d'avoir libéré Jaime"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi défunt, évoqué"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "père d'Arya, évoqué"
+  },
+  {
+   "id": "lord-connington-main-d-alors",
+   "name": "lord Connington",
+   "present": false,
+   "role": "Main d'alors, évoqué dans la bataille"
+  },
+  {
+   "id": "myles-mouton",
+   "name": "Myles Mouton",
+   "present": false,
+   "role": "tué à la bataille des Cloches, selon Harwin"
+  },
+  {
+   "id": "denys-arryn",
+   "name": "ser Denys Arryn",
+   "present": false,
+   "role": "tué à la bataille, selon Harwin"
+  },
+  {
+   "id": "ser-wilbert",
+   "name": "ser Wilbert",
+   "present": false,
+   "role": "mort depuis un an, évoqué"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric",
+   "present": false,
+   "role": "refuse les hommes en cage, selon Lim"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros",
+   "present": false,
+   "role": "évoqué par Campanule"
+  },
+  {
+   "id": "lady-petibois",
+   "name": "lady Petibois",
+   "present": false,
+   "role": "a donné des effets à Arya"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio Forel",
+   "present": false,
+   "role": "ancien maître d'Arya, évoqué"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine Cersei",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "joffrey",
+   "name": "le roi Joffrey",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "dunsen",
+   "name": "Dunsen",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "raff",
+   "name": "Raff",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "polliver",
+   "name": "Polliver",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "titilleur",
+   "name": "Titilleur",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor la Montagne",
+   "present": false,
+   "role": "dans la liste d'Arya"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "le Jeune Loup, évoqué"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle évite de dire qui elle est à La Pêche et ne veut pas révéler qu'elle est Arya Stark.",
+   "quote": "il n'était pas question d'être Arya Stark non plus, dans un lieu pareil"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle porte de l'eau aux prisonniers en cage sur la place du marché, avec l'aide d'Harwin et de Gendry.",
+   "quote": "Harwin et Gendry s'offrirent pour faire la courte échelle."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle récite chaque soir une liste de noms, en bouleversant l'ordre, pour se rappeler qui ils sont et ce qu'ils ont fait.",
+   "quote": "Ça l'aidait à se rappeler qui ils étaient et ce qu'ils avaient fait."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle est lavée, déshabillée et habillée en fille par des servantes de La Pêche.",
+   "quote": "elles la fagotèrent dans des dentelles et des chiffons comme une poupée de Sansa"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle ne s'enfuit pas, jugeant qu'elle n'atteindrait pas les portes de la ville.",
+   "quote": "Jamais le capitaine ne consentirait à me laisser passer"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle comprend que La Pêche est un bordel, et le dit à Gendry.",
+   "quote": "Je te parie qu'on est dans un bordel"
+  },
+  {
+   "subject": "harwin",
+   "type": "relation",
+   "text": "Il lui apprend que son père a remporté une bataille à Pierremoûtier.",
+   "quote": "Harwin lui apprit que Père y avait remporté une bataille illustre."
+  },
+  {
+   "subject": "harwin",
+   "type": "statut",
+   "text": "Il défend Arya contre le ricaneur en rappelant qu'elle est une fille.",
+   "quote": "C'est une fille, intervint Harwin."
+  },
+  {
+   "subject": "gendry",
+   "type": "événement",
+   "text": "Il se dit le frère d'Arya pour éloigner un ivrogne, puis se met en colère et affirme être né trop bas pour être son parent.",
+   "quote": "Je suis né foutrement trop bas pour être un parent à Sa Hauteur, m'dame."
+  },
+  {
+   "subject": "gendry",
+   "type": "trait",
+   "text": "Il rougit aux avances des filles et refuse Campanule.",
+   "quote": "Non, j'ai dit."
+  },
+  {
+   "subject": "anguy-l-archer",
+   "type": "événement",
+   "text": "Il achève les trois prisonniers en cage à coups de flèche.",
+   "quote": "Deux flèches supplémentaires, et c'en fut fait des gens du Nord."
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "statut",
+   "text": "Il est connu de la tenancière, qui lui prête un fils parti avec le Veneur.",
+   "quote": "Ce fils à toi que tu viens voir ?"
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "rumeur",
+   "text": "Selon la tenancière, son fils a son pif et ses autres traits ; Tom le dément assez mollement.",
+   "quote": "Il n'a pas ma voix, protesta Tom assez mollement."
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "statut",
+   "text": "Il dit que lord Béric n'admet pas qu'on mette des hommes en cage à mourir de soif.",
+   "quote": "Lord Béric admet pas qu'on foute des hommes en cage à crever de soif."
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "trait",
+   "text": "Il porte un manteau mité qu'il ne lave jamais.",
+   "quote": "Toujours avec ce manteau mité, n'est-ce pas ?"
+  },
+  {
+   "subject": "tyroshi-barbe-verte",
+   "type": "trait",
+   "text": "La tenancière se moque de sa barbe devenue grise et de ses puces vertes.",
+   "quote": "Barbeverte, hein ? Barbegrise, non ?"
+  },
+  {
+   "subject": "chanvrine-de-la-peche",
+   "type": "trait",
+   "text": "Tenancière plantureuse aux cheveux de feu, elle connaît la bande depuis longtemps.",
+   "quote": "Plantureuse sous une crinière de feu, la tenancière hurla de plaisir en les voyant"
+  },
+  {
+   "subject": "chanvrine-de-la-peche",
+   "type": "rumeur",
+   "text": "Elle raconte à Harwin et Lim que Jaime aurait passé la nuit dans un cachot avec deux femmes, dont celle qui aurait assassiné Renly, et que lady Catelyn lui aurait coupé ses fers au matin.",
+   "quote": "au matin, lady Catelyn y a coupé ses fers et vous l'a relâché"
+  },
+  {
+   "subject": "campanule",
+   "type": "rumeur",
+   "text": "Elle dit être une des filles du roi, sa mère ayant été préférée à d'autres par Robert quand il se cachait à La Pêche.",
+   "quote": "Paraît que le roi Robert a baisé ma mère quand y se cachait ici"
+  },
+  {
+   "subject": "campanule",
+   "type": "trait",
+   "text": "Elle a les cheveux noirs, épais et drus, comme le feu roi.",
+   "quote": "Elle avait effectivement les cheveux du feu roi"
+  },
+  {
+   "subject": "campanule",
+   "type": "relation",
+   "text": "Elle dit offrir ses services gratuitement aux amis de Thoros et du seigneur la Foudre.",
+   "quote": "Je coûte rien, pour les potes à Thoros et au seigneur la Foudre."
+  },
+  {
+   "subject": "capitaine-de-la-porte-de-pierremoutier",
+   "type": "rumeur",
+   "text": "Il dit que lord Hoster est mort ou presque, que lord Edmure aurait laissé filer le Régicide, et que le Veneur le traque avec ses chiens.",
+   "quote": "Mort ou pas loin."
+  },
+  {
+   "subject": "ricaneur-de-pierremoutier",
+   "type": "rumeur",
+   "text": "Il dit que ser Wilbert est mort depuis un an, tué par les lions, que ses fils sont partis avec le Jeune Loup, et que le Veneur a capturé les hommes en cage.",
+   "quote": "Y a un an qu'il est mort, ser Wilbert."
+  },
+  {
+   "subject": "ricaneur-de-pierremoutier",
+   "type": "rumeur",
+   "text": "Il accuse les hommes en cage d'avoir massacré huit personnes aux Sauts Périlleux, et l'un d'eux de viol.",
+   "quote": "Massacré huit personnes aux Sauts Périlleux"
+  },
+  {
+   "subject": "prisonniers-en-cage",
+   "type": "trait",
+   "text": "Ils sont nus, debout, exposés, et trois d'entre eux sont déjà morts.",
+   "quote": "Les trois premières cages renfermaient des morts."
+  },
+  {
+   "subject": "obese-en-cage",
+   "type": "événement",
+   "text": "Il boit l'eau qu'Arya lui apporte puis est tué d'une flèche par Anguy.",
+   "quote": "L'obèse tressaillit quand le trait se ficha dans son triple menton"
+  },
+  {
+   "subject": "vieux-en-cage",
+   "type": "statut",
+   "text": "Un vieillard chauve à barbe grise réclame de l'eau.",
+   "quote": "Un vieux, c'était ; il avait la barbe grise"
+  },
+  {
+   "subject": "ivrogne-de-la-peche",
+   "type": "événement",
+   "text": "Il importune Arya, puis s'éloigne quand Gendry intervient.",
+   "quote": "La main de Gendry s'abattit pesamment sur l'épaule du type et serra."
+  },
+  {
+   "subject": "le-veneur",
+   "type": "statut",
+   "text": "Les habitants le craignent et l'appellent le Veneur dingue ; il a capturé des hommes du Nord pour les cages.",
+   "quote": "Le Veneur dingue est de retour, avec un nouveau pour les cages."
+  },
+  {
+   "subject": "le-veneur",
+   "type": "rumeur",
+   "text": "Selon le capitaine de la porte, les hommes de l'ouest lui ont violé sa femme et sa sœur, brûlé ses moissons et tué ses chiens et ses moutons.",
+   "quote": "y t'y ont violé sa femme et sa sœur, à Veneur"
+  },
+  {
+   "subject": "captif-lannister",
+   "type": "statut",
+   "text": "Il est lié par les poignets, couvert d'immondices par la foule, et son cavalier l'insulte en lui annonçant qu'il finira en cage.",
+   "quote": "Et voilà ton nouveau château, putain d'bâtard Lannister !"
+  },
+  {
+   "subject": "captif-lannister",
+   "type": "trait",
+   "text": "Arya constate que ce n'est pas le Régicide.",
+   "quote": "Pas le Régicide , songea Arya"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "On dit qu'il a échappé aux doigts de lord Edmure et qu'il tenterait d'atteindre la Néra pour regagner Port-Réal.",
+   "quote": "Entre les doigts de lord Edmure qu'il a glissé, çui-là, paraît."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "rumeur",
+   "text": "Selon un garde, il serait mort ou mourant.",
+   "quote": "Lord Hoster est mort, alors ?"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Selon Harwin, blessé et caché à Pierremoûtier, il en sortit au tocsin pour combattre et aurait tué six hommes.",
+   "quote": "Il tua, dit-on, six hommes, ce jour-là."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il a remporté une bataille à Pierremoûtier avec son père, surgissant pour submerger les remparts.",
+   "quote": "votre père et votre grand-père surgirent à leur tour et submergèrent les remparts"
+  },
+  {
+   "subject": "lord-connington-main-d-alors",
+   "type": "événement",
+   "text": "Alors Main, il avait pris la ville et la faisait fouiller maison par maison, résista farouchement, blessa grièvement lord Tully et tua ser Denys Arryn, puis s'enfuit après sa défaite.",
+   "quote": "Lord Connington résista farouchement."
+  },
+  {
+   "subject": "myles-mouton",
+   "type": "événement",
+   "text": "Il est dit tué par Robert, qui l'a abattu pendant la bataille.",
+   "quote": "Notamment Myles Mouton, chevalier célèbre et ancien écuyer du prince Rhaegar."
+  },
+  {
+   "subject": "denys-arryn",
+   "type": "événement",
+   "text": "Il aurait été tué par Connington pendant la bataille.",
+   "quote": "tua les délices du Val, ser Denys Arryn"
+  },
+  {
+   "subject": "ser-wilbert",
+   "type": "statut",
+   "text": "Mort depuis un an, tué par les lions ; ses fils sont partis avec le Jeune Loup.",
+   "quote": "Ses fils sont tous partis avec le Jeune Loup."
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [
+  {
+   "text": "Arya rêve qu'elle court avec une meute de loups, abat un cheval et hurle à la lune.",
+   "quote": "Elle rêva de loups, cette nuit-là"
+  }
+ ],
+ "reader_inferences": [],
+ "identity_links": []
+}

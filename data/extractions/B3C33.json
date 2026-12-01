@@ -1,0 +1,591 @@
+{
+ "id": "B3C33",
+ "book": 3,
+ "chapter": 33,
+ "pov": "Samwell",
+ "pov_label": "Samwell",
+ "summary_short": "Chez Craster, les frères de la Garde survivants s'affaiblissent. Après un repas d'adieu, une dispute éclate, Craster est tué, le lord Commandant Mormont est mortellement blessé et Sam reçoit sa mission avant de se voir confier Vère et son enfant.",
+ "summary": "Chez Craster, Sam veille Bannen, un blessé mourant, pendant que Vère accouche à l'étage. Les frères noirs survivants manquent de vivres et de soins, et l'humeur se dégrade. Sam retrouve le lord Commandant Mormont, qui lui explique que la Garde a oublié sa véritable mission et qu'il veut davantage de verredragon. Craster annonce qu'il a eu un fils et exige que les frères partent le lendemain. Bannen meurt et on le brûle, et Mormont prononce quelques mots sur lui. Au festin d'adieu, une dispute éclate à propos de vivres que Craster cacherait, et la querelle tourne à la bataille. Craster est tué, puis Mormont est poignardé, et plusieurs frères meurent dans la confusion. Mormont charge Sam de rejoindre le Mur et de tout rapporter, et de dire à son fils Jorah de prendre le noir. Il meurt, et les vieilles femmes de Craster demandent à Sam d'emmener Vère et son fils avant l'arrivée des fils de Craster.",
+ "locations": [
+  {
+   "place_id": "fortin-de-craster",
+   "name": "le manoir de Craster",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "pour se réfugier chez Craster"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Bernarr-le-brun avait péri sur le Poing"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Lorsqu'on avait quitté Châteaunoir"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Le Mur. Pars pour le Mur."
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "De quelque part du côté de Blancport"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "samwell-tarly",
+   "name": "Sam",
+   "present": true,
+   "role": "POV, frère de la Garde, surnommé l'Égorgeur"
+  },
+  {
+   "id": "craster",
+   "name": "Craster",
+   "present": true,
+   "role": "sauvageon, hôte de la Garde"
+  },
+  {
+   "id": "vere",
+   "name": "Vère",
+   "present": true,
+   "role": "fille et épouse de Craster, accouche d'un garçon"
+  },
+  {
+   "id": "mormont",
+   "name": "lord Mormont",
+   "present": true,
+   "role": "lord Commandant, le Vieil Ours"
+  },
+  {
+   "id": "corbeau-de-mormont",
+   "name": "le corbeau de Mormont",
+   "present": true,
+   "role": "oiseau parlant de Mormont"
+  },
+  {
+   "id": "bannen",
+   "name": "Bannen",
+   "present": true,
+   "role": "patrouilleur mourant"
+  },
+  {
+   "id": "bedwyck-geant",
+   "name": "Géant",
+   "present": true,
+   "role": "frère de la Garde, de son vrai nom Bedwyck"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "frère de la Garde, ami de Sam"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Edd-la-Douleur",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "surin",
+   "name": "Surin",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "ollo-le-manchot",
+   "name": "Ollo le Manchot",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "pied-bot-karl",
+   "name": "Pied-bot Karl",
+   "present": true,
+   "role": "frère de la Garde qui provoque Craster"
+  },
+  {
+   "id": "garth-de-verpasse",
+   "name": "le Garth de Verpassé",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "garth-de-villevieille",
+   "name": "le Garth de Villevieille",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "gentil-mont-donnel",
+   "name": "Gentil Mont-Donnel",
+   "present": true,
+   "role": "jeune archer blond de la Garde"
+  },
+  {
+   "id": "alan-de-rosby",
+   "name": "Alan de Rosby",
+   "present": true,
+   "role": "archer d'élite de la Garde"
+  },
+  {
+   "id": "ulmer",
+   "name": "Ulmer",
+   "present": true,
+   "role": "vieil archer, ancien hors-la-loi"
+  },
+  {
+   "id": "ronnel-harclay",
+   "name": "Ronnel Harclay",
+   "present": true,
+   "role": "patrouilleur, successeur désigné de Thoren Petibois"
+  },
+  {
+   "id": "ser-byam",
+   "name": "ser Byam",
+   "present": true,
+   "role": "chevalier blessé"
+  },
+  {
+   "id": "fornio",
+   "name": "Fornio",
+   "present": true,
+   "role": "frère délirant"
+  },
+  {
+   "id": "tim-stone",
+   "name": "Tim Stone",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "oss-l-orphelin",
+   "name": "Oss l'Orphelin",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "rolli-de-sortonne",
+   "name": "Rolli de Sortonne",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "dywen",
+   "name": "Dywen",
+   "present": true,
+   "role": "forestier de la Garde"
+  },
+  {
+   "id": "femmes-de-craster",
+   "name": "les femmes de Craster",
+   "present": true,
+   "role": "dix-neuf épouses et filles de Craster",
+   "kind": "groupe"
+  },
+  {
+   "id": "ferny",
+   "name": "Ferny",
+   "present": true,
+   "role": "vieille femme de Craster, mère de Vère"
+  },
+  {
+   "id": "freres-noirs-survivants",
+   "name": "les survivants de la Garde",
+   "present": true,
+   "role": "frères réfugiés chez Craster",
+   "kind": "groupe"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": false,
+   "role": "parti avec Qhorin Mimain, sans nouvelles"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "parti avec Jon"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "Jorah",
+   "present": false,
+   "role": "fils de Mormont, évoqué"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "venu chez Craster, selon lui"
+  },
+  {
+   "id": "kedge-oeilblanc",
+   "name": "Kedge Œilblanc",
+   "present": false,
+   "role": "a amputé Bannen"
+  },
+  {
+   "id": "p-tit-paul",
+   "name": "P'tit Paul",
+   "present": false,
+   "role": "a porté Sam, mort"
+  },
+  {
+   "id": "bernarr-le-brun",
+   "name": "Bernarr-le-brun",
+   "present": false,
+   "role": "mort sur le Poing"
+  },
+  {
+   "id": "hake",
+   "name": "Hake",
+   "present": false,
+   "role": "cuisinier disparu"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "Thoren Petibois",
+   "present": false,
+   "role": "décrivait Craster comme ami de la Garde"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "ses drogues sont perdues"
+  },
+  {
+   "id": "nella",
+   "name": "Nella",
+   "present": false,
+   "role": "femme de Craster, évoquée"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": false,
+   "role": "a trouvé la cache de verredragon"
+  },
+  {
+   "id": "alliser-thorne",
+   "name": "ser Alliser",
+   "present": false,
+   "role": "évoqué par Grenn"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": false,
+   "role": "évoqué"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "Les frères le surnomment l'Égorgeur parce qu'il a tué un Autre, ce dont il ne s'attribue pas le mérite.",
+   "quote": "C'est le verredragon qui l'a eu. Le verredragon, pas moi."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Il aimerait être traité comme Samwell Tarly et n'aime pas qu'on se moque de lui.",
+   "quote": "Pourquoi ne serais-je pas tout simplement Samwell Tarly ?"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "relation",
+   "text": "Il avait prêté son manteau noir à Vère pour qu'elle puisse aller voir Jon Snow en cachant sa grossesse.",
+   "quote": "il lui avait prêté son manteau noir pour dissimuler sa grossesse"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Il dit à Vère qu'il avait seulement promis que Jon l'aiderait, et refuse d'abandonner Mormont.",
+   "quote": "J'ai simplement dit que Jon vous aiderait."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Il propose de prendre l'enfant de Craster, ce que Mormont lui reproche vivement.",
+   "quote": "Nous pourrions l'emmener"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Mormont le charge de gagner le Mur et de rapporter tout ce qui s'est passé, du Poing aux sauvageons et au verredragon.",
+   "quote": "Le Mur. Pars pour le Mur. Tout de suite."
+  },
+  {
+   "subject": "craster",
+   "type": "trait",
+   "text": "Il porte des peaux de mouton, a un gros nez camus, la bouche de travers et une oreille en moins.",
+   "quote": "il lui manquait une oreille"
+  },
+  {
+   "subject": "craster",
+   "type": "statut",
+   "text": "Il a dix-neuf femmes et ne souffre aucune intervention dans la maison.",
+   "quote": "des dix-neuf femmes que possédait Craster"
+  },
+  {
+   "subject": "craster",
+   "type": "statut",
+   "text": "Il est le seul homme de sa maisonnée et élève ses filles pour en faire ses épouses.",
+   "quote": "Craster élevait ses filles en vue d'en faire ses épouses."
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Vère, rapportée par Sam, il offre ses fils aux dieux.",
+   "quote": "ses fils, Craster les offrait aux dieux"
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon les patrouilleurs, il serait le rejeton d'une sauvageonne et d'un corbeau mort depuis longtemps.",
+   "quote": "rejeton d'une sauvageonne et d'un corbeau mort depuis des lustres"
+  },
+  {
+   "subject": "craster",
+   "type": "trait",
+   "text": "Il déclare qu'un homme pieux n'a rien à craindre des créatures et dit avoir répété cela à Mance Rayder, qui n'a pas voulu l'entendre.",
+   "quote": "Un homme pieux a rien à craindre de leurs pareils."
+  },
+  {
+   "subject": "craster",
+   "type": "événement",
+   "text": "Il annonce avoir un fils et exige le départ des frères noirs.",
+   "quote": "J'ai un fils."
+  },
+  {
+   "subject": "craster",
+   "type": "événement",
+   "text": "Lors du festin, il se jette sur Karl avec sa hache puis est tué par Surin d'un coup à la gorge.",
+   "quote": "lui ouvrait la gorge d'une oreille à l'autre"
+  },
+  {
+   "subject": "vere",
+   "type": "événement",
+   "text": "Elle accouche d'un garçon, le fils de Craster.",
+   "quote": "C'est un garçon, juste comme Nella disait qu'y s'rait."
+  },
+  {
+   "subject": "vere",
+   "type": "relation",
+   "text": "Elle supplie Sam de l'aider à partir avec son enfant et propose d'être sa femme.",
+   "quote": "Je s'rai vot'femme, comme j'étais la femme à Craster."
+  },
+  {
+   "subject": "vere",
+   "type": "statut",
+   "text": "Elle est à la fois la fille et l'épouse de Craster.",
+   "quote": "Elle est sa fille, elle est sa femme."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il dit que la Garde a oublié que le Mur protège contre un ennemi véritable, et veut davantage de verredragon.",
+   "quote": "La Garde de Nuit a oublié sa véritable destination, Tarly."
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Il ordonne à Karl de rester assis, puis est poignardé par Ollo le Manchot.",
+   "quote": "lui plongea son couteau dans le ventre"
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il demande à Sam de dire à son fils Jorah de prendre le noir et de lui pardonner.",
+   "quote": "Dis à mon fils. Jorah. Dis-lui, prendre le noir."
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Il meurt dans les bras de Sam.",
+   "quote": "ses yeux grands ouverts fixaient le vide, et ses lèvres ne bougeaient plus"
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il a offert à Craster une hache d'acier noir pour prix de son hospitalité.",
+   "quote": "La grande hache d'acier noir que Mormont lui avait offerte pour prix de son hospitalité."
+  },
+  {
+   "subject": "bannen",
+   "type": "événement",
+   "text": "Il meurt de ses blessures et du froid, puis est brûlé au crépuscule.",
+   "quote": "On brûla le corps du patrouilleur au crépuscule"
+  },
+  {
+   "subject": "kedge-oeilblanc",
+   "type": "événement",
+   "text": "Il avait amputé le pied broyé de Bannen neuf jours plus tôt.",
+   "quote": "Kedge Œilblanc avait bien amputé Bannen de son pied broyé"
+  },
+  {
+   "subject": "bedwyck-geant",
+   "type": "trait",
+   "text": "Il fait cinq pieds au plus et est surnommé Géant.",
+   "quote": "Géant – Bedwyck, de son vrai nom"
+  },
+  {
+   "subject": "grenn",
+   "type": "trait",
+   "text": "Il dit avoir peur comme n'importe qui et que faire semblant d'être brave aide peut-être à le devenir.",
+   "quote": "Je sais avoir peur autant que n'importe qui."
+  },
+  {
+   "subject": "grenn",
+   "type": "événement",
+   "text": "Pendant la bagarre, il gifle Sam puis part avec Géant, Edd-la-Douleur et quelques autres.",
+   "quote": "il avait fini par prendre le large avec Géant, Edd-la-Douleur et quelques autres"
+  },
+  {
+   "subject": "surin",
+   "type": "événement",
+   "text": "Il tue Craster puis menace une femme de Craster pour qu'elle montre les vivres.",
+   "quote": "Y a pas de lois, au-delà du Mur, ma vieille, t'oublies ça ?"
+  },
+  {
+   "subject": "surin",
+   "type": "statut",
+   "text": "Il affirme que Craster n'a jamais été un ami de la Garde.",
+   "quote": "Pas un seul d'eux qu'est ami de la Garde."
+  },
+  {
+   "subject": "ollo-le-manchot",
+   "type": "événement",
+   "text": "Il retient Mormont avec le Garth de Verpassé et le poignarde.",
+   "quote": "Il se libéra de l'étreinte du Vieil Ours, lui plongea son couteau dans le ventre"
+  },
+  {
+   "subject": "pied-bot-karl",
+   "type": "événement",
+   "text": "Il défie Mormont, traite Craster d'avare et de menteur, et déclenche la querelle.",
+   "quote": "T'es qu'un avare, coupa Karl, et qu'un menteur."
+  },
+  {
+   "subject": "garth-de-verpasse",
+   "type": "événement",
+   "text": "Il tue le Garth de Villevieille pendant la confusion, sans que Sam sache pourquoi.",
+   "quote": "Que le Garth de Verpassé avait tué le Garth de Villevieille"
+  },
+  {
+   "subject": "rolli-de-sortonne",
+   "type": "événement",
+   "text": "Il meurt en tombant du grenier.",
+   "quote": "Rolli de Sortonne s'était rompu le col en tombant du grenier"
+  },
+  {
+   "subject": "ser-byam",
+   "type": "statut",
+   "text": "Il est grièvement blessé à l'épaule.",
+   "quote": "un pus jaunâtre et fétide suintait de l'épaule de ser Byam"
+  },
+  {
+   "subject": "fornio",
+   "type": "statut",
+   "text": "Il délire depuis plusieurs jours.",
+   "quote": "Cela faisait des jours et des jours que Fornio délirait"
+  },
+  {
+   "subject": "bernarr-le-brun",
+   "type": "événement",
+   "text": "Il est mort sur le Poing, emportant avec lui les drogues de mestre Aemon qu'il transportait.",
+   "quote": "Bernarr-le-brun avait péri sur le Poing"
+  },
+  {
+   "subject": "ulmer",
+   "type": "trait",
+   "text": "Vieil archer, hors-la-loi dans sa jeunesse, qui a appartenu à la Fraternité Bois-du-Roi.",
+   "quote": "la tristement célèbre Fraternité Bois-du-Roi"
+  },
+  {
+   "subject": "ronnel-harclay",
+   "type": "statut",
+   "text": "Patrouilleur désigné pour succéder à Thoren Petibois, il rappelle la loi de l'hospitalité de Craster.",
+   "quote": "successeur désigné de Thoren Petibois"
+  },
+  {
+   "subject": "freres-noirs-survivants",
+   "type": "statut",
+   "text": "Quarante-quatre hommes sont sortis de la tempête sur une soixantaine échappés du Poing ; quarante et un restent, dont neuf trop blessés pour se battre.",
+   "quote": "quarante-quatre seulement avaient émergé de la tempête"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Sam le croit probablement mort, parti avec Qhorin Mimain sans nouvelles.",
+   "quote": "Jon était parti avec Qhorin Mimain"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il avait rapporté du Poing seulement trois dagues, un fer de pique, quelques têtes de flèches et un vieux cor.",
+   "quote": "Jon n'avait monté que trois dagues"
+  },
+  {
+   "subject": "fantome",
+   "type": "événement",
+   "text": "Il avait permis de découvrir la cache de verredragon sur le Poing.",
+   "quote": "découvertes, grâce à Fantôme, enterrées sur le versant du Poing"
+  },
+  {
+   "subject": "p-tit-paul",
+   "type": "événement",
+   "text": "Il a porté Sam dans ses bras quand celui-ci aurait sinon péri dans la forêt.",
+   "quote": "si P'tit Paul n'était survenu l'emporter dans ses bras"
+  },
+  {
+   "subject": "femmes-de-craster",
+   "type": "statut",
+   "text": "Elles servent le festin sans parler aux frères noirs.",
+   "quote": "sans jamais adresser la parole aux hommes en noir"
+  },
+  {
+   "subject": "ferny",
+   "type": "relation",
+   "text": "Une vieille femme de Craster dit que Vère est sa petite et pousse Sam à l'emmener avec son enfant.",
+   "quote": "Elle est ma p'tiote"
+  },
+  {
+   "subject": "femmes-de-craster",
+   "type": "rumeur",
+   "text": "Les vieilles disent que le froid blanc se lève et que les fils de Craster viendront chercher le nouveau-né.",
+   "quote": "L'froid blanc s'lève là-d'hors, corbac."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "statut",
+   "text": "Ses drogues de mestre ont été perdues sur le Poing.",
+   "quote": "sans que personne songe à récupérer les drogues de mestre Aemon"
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [
+  {
+   "text": "Sam croit voir Bannen se redresser dans les flammes du bûcher, vision qui ne dure qu'un instant.",
+   "quote": "il eut l'impression que Bannen se redressait sur son séant"
+  }
+ ],
+ "reader_inferences": [],
+ "identity_links": []
+}
