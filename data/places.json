@@ -1039,5 +1039,183 @@
   "r": 0.2,
   "region": "conflans",
   "kind": "zone"
+ },
+ "guilde-des-alchimistes": {
+  "name": "La Guilde des Alchimistes",
+  "lonlat": [
+   19.05,
+   3.97
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "porte-des-dieux": {
+  "name": "La porte des Dieux",
+  "lonlat": [
+   19.03,
+   3.94
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "lancehelion": {
+  "name": "Lancehélion",
+  "map": "Sunspear",
+  "region": "dorne",
+  "kind": "chateau"
+ },
+ "pont-l-amer": {
+  "name": "Pont-l’Amer",
+  "map": "Bitterbridge",
+  "region": "terres-orage",
+  "kind": "ville"
+ },
+ "la-mander": {
+  "name": "La Mander",
+  "lonlat": [
+   14.4,
+   0.75
+  ],
+  "r": 0.6,
+  "region": "bief",
+  "kind": "zone"
+ },
+ "chateau-caswell": {
+  "name": "Le château de lord Caswell",
+  "lonlat": [
+   14.55,
+   0.8
+  ],
+  "r": 0.3,
+  "region": "bief",
+  "kind": "chateau"
+ },
+ "fortin-de-craster": {
+  "name": "Le fortin de Craster",
+  "map": "Craster's Keep",
+  "region": "au-dela-du-mur",
+  "kind": "chateau"
+ },
+ "crocgivre": {
+  "name": "Les Crocgivre",
+  "lonlat": [
+   14.5,
+   40.5
+  ],
+  "r": 2.0,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "tour-de-mer": {
+  "name": "La tour de Mer",
+  "lonlat": [
+   7.5,
+   11.05
+  ],
+  "r": 0.03,
+  "region": "iles-de-fer",
+  "kind": "edifice"
+ },
+ "salle-du-trone": {
+  "name": "La salle du trône",
+  "lonlat": [
+   19.075,
+   3.955
+  ],
+  "r": 0.01,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "tour-plaintive": {
+  "name": "La tour Plaintive",
+  "lonlat": [
+   16.9,
+   8.38
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "palais-de-xaro": {
+  "name": "Le palais de Xaro Xhoan Daxos",
+  "lonlat": [
+   87.98,
+   -34.58
+  ],
+  "r": 0.05,
+  "region": "essos",
+  "kind": "edifice"
+ },
+ "rue-pourciere": {
+  "name": "La rue Pourcière",
+  "lonlat": [
+   19.06,
+   3.99
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "quartier"
+ },
+ "tour-buche-du-roi": {
+  "name": "La tour Bûcher-du-Roi",
+  "lonlat": [
+   16.91,
+   8.39
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "tour-de-l-horreur": {
+  "name": "La tour de l’Horreur",
+  "lonlat": [
+   16.89,
+   8.37
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "tour-de-la-veuve": {
+  "name": "La tour de la Veuve",
+  "lonlat": [
+   16.9,
+   8.37
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "salle-des-garnisaires": {
+  "name": "La salle des Garnisaires",
+  "lonlat": [
+   16.9,
+   8.385
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "salle-aux-cent-cheminees": {
+  "name": "La salle aux Cent Cheminées",
+  "lonlat": [
+   16.905,
+   8.38
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "cour-aux-laves": {
+  "name": "La cour aux Laves",
+  "lonlat": [
+   16.9,
+   8.375
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
  }
 }

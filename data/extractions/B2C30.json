@@ -1,0 +1,429 @@
+{
+ "id": "B2C30",
+ "book": 2,
+ "chapter": 30,
+ "pov": "arya-stark",
+ "pov_label": "Arya",
+ "summary_short": "Arya survit à Harrenhal sous le nom de Belette, écoute les rumeurs du château et voit revenir Jaqen H’ghar, qui lui offre trois morts.",
+ "summary": "Arya est installée dans les caves de la tour Plaintive et travaille comme servante sous les ordres de Weese, qu’elle craint. Elle décrit l’immensité délabrée d’Harrenhal et se fait aussi discrète qu’une souris pour écouter les secrets du château. Elle y recueille des rumeurs sur la guerre des rois, sur Joffrey et sur les mouvements de lord Tywin. Une compagnie de mercenaires, les Pitres sanglants, passe brièvement au château, et une rixe avec des Lannister se solde par des pendaisons. Arya observe les prisonniers du Nord et espère l’aide de lord Cerwyn, mais elle apprend sa mort. Ser Amory Lorch revient avec Rorge, Mordeur et Jaqen H’ghar, qui ne semblent pas la reconnaître. Jaqen la rejoint de nuit, lui dit qu’il doit trois vies au dieu Rouge et lui demande de nommer celles qu’elle veut. Après avoir entendu Chiswyck raconter avec fierté un crime ignoble, elle murmure son nom à Jaqen, et Chiswyck est trouvé mort peu après.",
+ "locations": [
+  {
+   "place_id": "tour-plaintive",
+   "name": "tour Plaintive",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Arya couchait, dans les caves caverneuses de la tour Plaintive"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Victime de son gigantisme même, Harrenhal se révélait gravement délabré."
+  },
+  {
+   "place_id": "tour-buche-du-roi",
+   "name": "tour Bûcher-du-Roi",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dont les appartements se trouvaient dans la tour Bûcher-du-Roi"
+  },
+  {
+   "place_id": "tour-de-l-horreur",
+   "name": "tour de l’Horreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "au sommet de la tour de l’Horreur étaient détenus une quarantaine d’hommes"
+  },
+  {
+   "place_id": "tour-de-la-veuve",
+   "name": "tour de la Veuve",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les Braves Compaings cantonnaient dans la tour de la Veuve"
+  },
+  {
+   "place_id": "salle-des-garnisaires",
+   "name": "salle des Garnisaires",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans la salle des Garnisaires qui, juste au-dessus de l’armurerie"
+  },
+  {
+   "place_id": "salle-aux-cent-cheminees",
+   "name": "salle aux Cent Cheminées",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pompeusement nommée « salle aux Cent Cheminées »"
+  },
+  {
+   "place_id": "cour-aux-laves",
+   "name": "cour aux Laves",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "s’entraînaient chaque jour ensemble dans la cour aux Laves"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Vivesaigues était beaucoup moins loin que Winterfell"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Elle couvrait trois fois plus de terrain que Winterfell"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ils se trouvaient tous à Port-Réal, à cent lieues d’Harrenhal"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, servante sous le nom de Belette"
+  },
+  {
+   "id": "weese",
+   "name": "Weese",
+   "present": true,
+   "role": "chef des servantes, maltraite Arya"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte",
+   "present": true,
+   "role": "marmiton aux cuisines"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": false,
+   "role": "envoyé à la forge"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "seigneur d’Harrenhal, aperçu de loin"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor",
+   "present": true,
+   "role": "chevalier, de retour au château"
+  },
+  {
+   "id": "amory-lorch",
+   "name": "ser Amory Lorch",
+   "present": true,
+   "role": "chevalier de retour d’une expédition"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "Varshé Hèvre",
+   "present": true,
+   "role": "capitaine des Braves Compaings"
+  },
+  {
+   "id": "pitres-sanglants",
+   "name": "les Pitres sanglants",
+   "present": true,
+   "role": "compagnie de mercenaires",
+   "kind": "groupe"
+  },
+  {
+   "id": "harys-swyft",
+   "name": "ser Harys Swyft",
+   "present": true,
+   "role": "chevalier Lannister"
+  },
+  {
+   "id": "lord-cerwyn",
+   "name": "lord Cerwyn",
+   "present": false,
+   "role": "prisonnier blessé, meurt"
+  },
+  {
+   "id": "jaqen-h-ghar",
+   "name": "Jaqen H’ghar",
+   "present": true,
+   "role": "homme de la suite de ser Amory"
+  },
+  {
+   "id": "rorge",
+   "name": "Rorge",
+   "present": true,
+   "role": "homme de la suite de ser Amory"
+  },
+  {
+   "id": "mordeur",
+   "name": "Mordeur",
+   "present": true,
+   "role": "homme de la suite de ser Amory"
+  },
+  {
+   "id": "chiswyck",
+   "name": "Chiswyck",
+   "present": true,
+   "role": "soldat de ser Gregor, haï par Arya"
+  },
+  {
+   "id": "raff-tout-miel",
+   "name": "Raff Tout-miel",
+   "present": true,
+   "role": "soldat de ser Gregor, haï par Arya"
+  },
+  {
+   "id": "lady-whent",
+   "name": "lady Whent",
+   "present": false,
+   "role": "ancienne détentrice du château, en fuite"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "commande une armée du Nord"
+  },
+  {
+   "id": "beric",
+   "name": "Béric Dondarrion",
+   "present": false,
+   "role": "rebelle traqué"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère d’Arya, à Vivesaigues selon la rumeur"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Arya travaille à Harrenhal sous le nom de Belette ; elle dort dans les caves de la tour Plaintive, mange à la table de Weese et fait surtout le ménage.",
+   "quote": "Weese utilisait Arya pour porter des messages, aller chercher les plats, tirer de l’eau"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Arya évite de connaître les noms de ceux qui travaillent avec elle, car leur mort serait plus pénible.",
+   "quote": "Connaître les gens ne servait qu’à vous rendre leur mort encore plus pénible."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Arya récite chaque soir une liste de noms de personnes qu’elle veut tuer.",
+   "quote": "comment le retrouverait-elle pour le tuer ?"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Arya se compare à une souris et espionne les conversations des puissants, qui ne la remarquent pas.",
+   "quote": "Arya n’avait, tout en vaquant à ses obligations, qu’à ouvrir grandes ses oreilles pour surprendre toutes sortes de secrets."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Arya songe à révéler son nom à lord Cerwyn, qu’elle connaît, pour obtenir son aide, mais il meurt avant qu’elle puisse l’approcher.",
+   "quote": "En la reconnaissant, il serait tenu d’honneur de l’aider."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Arya murmure à Jaqen H’ghar le nom de Chiswyck, qui est trouvé mort trois jours plus tard.",
+   "quote": "Elle avait tué Chiswyck d’un souffle"
+  },
+  {
+   "subject": "weese",
+   "type": "trait",
+   "text": "Weese est violent, très attentif à ce que font ses subordonnés, et possède une chienne qu’il lance contre ceux qui lui déplaisent.",
+   "quote": "Weese, lui, savait toujours que vous étiez là"
+  },
+  {
+   "subject": "weese",
+   "type": "événement",
+   "text": "Weese bat Arya à coups de bâton parce qu’elle n’a pas accompli la mission dont il l’avait chargée.",
+   "quote": "Weese lui arracha ses braies et lui administra une bastonnade"
+  },
+  {
+   "subject": "tourte-chaude",
+   "type": "trait",
+   "text": "Tourte travaille aux cuisines et continue d’appeler Arya « Arry » malgré son nouveau nom.",
+   "quote": "il persistait, tout en sachant qu’elle était une fille, à l’appeler Arry"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Lord Tywin occupe Harrenhal et loge dans la tour Bûcher-du-Roi ; il a donné l’ordre de rendre habitables les étages supérieurs de la tour Plaintive.",
+   "quote": "sur ordre exprès de lord Tywin, recouvrer leur destination première d’habitation"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon la rumeur du château, lord Tywin voudrait rétablir Harrenhal dans sa gloire pour en faire sa résidence après la guerre.",
+   "quote": "La rumeur lui attribuait le projet de rétablir Harrenhal dans toute sa gloire"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon les bavardages, lord Tywin aurait écrit à lady Stark pour faire la paix, et le Régicide serait bientôt libéré.",
+   "quote": "Il était en train d’écrire à lady Stark pour faire la paix"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon les bavardages, lord Tywin aurait envoyé des corbeaux aux Eyrié et voudrait épouser lady Lysa pour gagner le Val.",
+   "quote": "il voulait épouser la lady Lysa pour se gagner le Val"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Lord Tywin passe l’essentiel de son temps en conseil de guerre ; il a la réputation d’aimer l’or par-dessus tout, et Arya ne l’imagine pas en train de rire.",
+   "quote": "Il passait pour aimer l’or par-dessus tout."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Lord Tywin fait pendre aux créneaux de la porte deux Pitres sanglants et un archer de lord Lydden après une bagarre meurtrière.",
+   "quote": "lord Tywin les fit pendre aux créneaux de la porte"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Une servante rapporte qu’un message annonçait que Joffrey était un bâtard et non le roi légitime, et que lord Tywin a ordonné de brûler la lettre.",
+   "quote": "certain message annonçait que Joffrey n’était qu’un bâtard"
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "statut",
+   "text": "Varshé Hèvre, dit lord Varshé, est le capitaine des Braves Compaings, surnommés les Pitres sanglants ; il porte un heaume en forme de tête de chèvre et zézaie.",
+   "quote": "Le heaume à la chèvre est leur capitaine."
+  },
+  {
+   "subject": "pitres-sanglants",
+   "type": "relation",
+   "text": "Les Pitres sanglants sont des mercenaires au service de lord Tywin ; ils cantonnent dans la tour de la Veuve et ne restent guère à Harrenhal.",
+   "quote": "C’est des mercenaires, Brin-de-belette."
+  },
+  {
+   "subject": "pitres-sanglants",
+   "type": "rumeur",
+   "text": "Des soldats disent que lord Tywin a envoyé ser Gregor et Varshé Hèvre écraser Roose Bolton.",
+   "quote": "Il avait expédié Gregor et Varshé démolir Roose Bolton"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Un arbalétrier rapporte que Roose Bolton, à la tête d’une armée du Nord, a occupé le gué aux rubis du Trident.",
+   "quote": "une armée du Nord commandée par Roose Bolton avait occupé le gué aux rubis du Trident"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Des soldats Lannister évoquent Robb à Vivesaigues avec ses hommes et ses loups, mais Arya ne sait pas dans quelle direction se trouve Vivesaigues par rapport à Harrenhal.",
+   "quote": "Elle ignorait que son frère se trouvât si près."
+  },
+  {
+   "subject": "lord-cerwyn",
+   "type": "événement",
+   "text": "Lord Cerwyn, prisonnier blessé, succombe à ses blessures ; son corps est emporté par des sœurs du Silence.",
+   "quote": "lord Cerwyn avait succombé"
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Les soldats disent que Béric Dondarrion est revenu de la mort plusieurs fois et continue de lancer des raids nocturnes contre les hommes de lord Tywin.",
+   "quote": "Béric Dondarrion défrayait toujours la chronique."
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "événement",
+   "text": "Ser Amory revient d’une expédition contre Béric Dondarrion avec des hommes blessés ; selon une commère, il y a massacré des rebelles.",
+   "quote": "lui et ses hommes avaient massacré des rebelles"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Ser Gregor repart pour de nouvelles expéditions peu après son arrivée, puis revient avec ses hommes, qui s’installent au deuxième étage de la tour Plaintive.",
+   "quote": "ser Gregor était reparti vers de nouvelles prouesses au bout de quelques jours"
+  },
+  {
+   "subject": "chiswyck",
+   "type": "trait",
+   "text": "Chiswyck raconte avec jubilation à ses compagnons un crime commis par ser Gregor et ses hommes dans une auberge, ce qui révolte Arya.",
+   "quote": "si égayé par sa propre histoire que la morve lui dégoulinait"
+  },
+  {
+   "subject": "chiswyck",
+   "type": "événement",
+   "text": "Chiswyck est trouvé mort, le cou rompu après une chute du chemin de ronde ; certains accusent le fantôme d’Harren.",
+   "quote": "s’est rompu le col"
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "relation",
+   "text": "Jaqen H’ghar affirme devoir trois vies à Arya, qu’il paiera au dieu Rouge ; elle doit lui en donner les noms.",
+   "quote": "Un homme paie ses dettes. Un homme en doit trois."
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "trait",
+   "text": "Jaqen H’ghar reconnaît Arya pour une fille malgré son déguisement ; il lui dit qu’un homme voit et sait.",
+   "quote": "Un homme voit. Un homme sait."
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "statut",
+   "text": "Jaqen H’ghar est arrivé au château avec ser Amory, en compagnie de Rorge et de Mordeur.",
+   "quote": "Jaqen H’ghar persistait à sourire, lui."
+  },
+  {
+   "subject": "rorge",
+   "type": "trait",
+   "text": "Rorge n’a plus de nez et porte un demi-heaume noir à nasal.",
+   "quote": "empêchait de voir que Rorge n’avait plus de nez"
+  },
+  {
+   "subject": "mordeur",
+   "type": "trait",
+   "text": "Mordeur est couvert de brûlures encroûtées.",
+   "quote": "les brûlures encroûtées qui le tapissaient parfaisaient sa hideur première"
+  },
+  {
+   "subject": "lady-whent",
+   "type": "statut",
+   "text": "Lady Whent, banneret des Tully, tenait Harrenhal et n’en occupait que le tiers inférieur de deux tours avant de fuir.",
+   "quote": "lady Whent avait occupé les seuls tiers inférieurs de deux des cinq tours"
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "Gendry a été envoyé à la forge d’Harrenhal et Arya le voit rarement.",
+   "quote": "Comme on avait envoyé Gendry à la forge, Arya le voyait rarement."
+  }
+ ],
+ "houses": [
+  {
+   "id": "whent",
+   "fact": "La maison Whent a pour armoiries des chauves-souris.",
+   "quote": "les énormes chauves-souris que la maison Whent avait adoptées pour armoiries"
+  }
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}

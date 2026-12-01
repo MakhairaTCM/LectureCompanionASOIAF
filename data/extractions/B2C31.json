@@ -1,0 +1,494 @@
+{
+ "id": "B2C31",
+ "book": 2,
+ "chapter": 31,
+ "pov": "catelyn-stark",
+ "pov_label": "Catelyn",
+ "summary_short": "Catelyn assiste à la rencontre manquée de Stannis et Renly devant Accalmie ; Renly décide de livrer bataille à l’aube et lui interdit de partir.",
+ "summary": "Catelyn attend avec son escorte, sur une prairie entre les deux armées, la rencontre qu’elle a organisée devant Accalmie. Stannis arrive le premier, accompagné d’une prêtresse rouge qui porte sa bannière, puis Renly. Catelyn tente de les amener à s’allier contre les Lannister, mais les deux frères échangent menaces et sarcasmes. Stannis affirme que Joffrey, Tommen et leur sœur sont des bâtards nés d’un inceste et dit avoir averti Jon Arryn, tandis que Renly réclame des preuves. Stannis tire une épée au rayonnement étrange, puis offre à Renly un délai d’une nuit pour se soumettre, faute de quoi il l’attaquera. Au camp de Renly, ses seigneurs approuvent son choix de combattre dès l’aube, malgré quelques réserves. Renly refuse que Catelyn rentre à Vivesaigues et exige qu’elle assiste à la bataille. Il confie l’avant-garde à ser Loras et accorde à Brienne l’honneur de l’armer. Catelyn obtient d’aller prier dans un septuaire, escortée par ser Robar Royce.",
+ "locations": [
+  {
+   "place_id": "accalmie",
+   "name": "prairie devant Accalmie",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Champignons grisâtres et troncs d’arbres couchés parsemaient la prairie où devait se tenir la rencontre."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Par-delà crêtes rocheuses et champs détrempés s’apercevait, cabrée contre le ciel et le dos à la mer, la puissante silhouette grise d’Accalmie."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ma place est à Vivesaigues, au chevet de Père"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "et à Winterfell, auprès de mes fils"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Si l’on découvre vos enfants, lorsque je prendrai Port-Réal"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Port-Réal n’est guère éloigné de Peyredragon"
+  },
+  {
+   "place_id": "pont-l-amer",
+   "name": "Pont-l’Amer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "laissant à Pont-l’Amer avec sa jeune reine sa cohue de fantassins"
+  },
+  {
+   "place_id": "corcolline",
+   "name": "Corcolline",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Je campais à Corcolline quand lord Tarly en reçut la révélation"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lord Tywin occupe Harrenhal avec vingt mille épées."
+  },
+  {
+   "place_id": "dent-d-or",
+   "name": "Dent d’Or",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "s’est regroupé à la Dent d’Or"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "une nouvelle armée Lannister se forme à l’ombre de Castral Roc"
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Je me trouvais au Bois-aux-Murmures, messire."
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "un peu comme Robb aux Jumeaux, divisé ses forces"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, émissaire de Robb"
+  },
+  {
+   "id": "hallis-mollen",
+   "name": "Mollen",
+   "present": true,
+   "role": "porte la bannière de l’escorte"
+  },
+  {
+   "id": "wendel-manderly",
+   "name": "ser Wendel Manderly",
+   "present": false,
+   "role": "membre de l’escorte, déconseille la démarche"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis Baratheon",
+   "present": true,
+   "role": "se proclame roi, frère aîné de Renly"
+  },
+  {
+   "id": "pretresse-rouge",
+   "name": "la prêtresse rouge",
+   "present": true,
+   "role": "porte-enseigne de Stannis"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": true,
+   "role": "se proclame roi, frère cadet de Stannis"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "porte-enseigne de Renly, l’une de ses sept gardes"
+  },
+  {
+   "id": "lord-rowan",
+   "name": "lord Mathis Rowan",
+   "present": true,
+   "role": "seigneur du camp de Renly"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Randyll Tarly",
+   "present": true,
+   "role": "seigneur du camp de Renly"
+  },
+  {
+   "id": "lord-estremont",
+   "name": "lord Estremont",
+   "present": true,
+   "role": "seigneur du camp de Renly, commande la réserve"
+  },
+  {
+   "id": "bryce-caron",
+   "name": "Bryce",
+   "present": true,
+   "role": "seigneur du camp de Renly, commande la gauche"
+  },
+  {
+   "id": "jon-fossovoie",
+   "name": "ser Jon Fossovoie",
+   "present": true,
+   "role": "chevalier de Renly, réclame l’avant-garde"
+  },
+  {
+   "id": "guyard-le-vert",
+   "name": "ser Guyard le Vert",
+   "present": true,
+   "role": "chevalier de Renly, l’un des sept"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": true,
+   "role": "chevalier des Fleurs, commande l’avant-garde"
+  },
+  {
+   "id": "robar-royce",
+   "name": "ser Robar Royce",
+   "present": true,
+   "role": "chevalier de Renly, escorte Catelyn"
+  },
+  {
+   "id": "shadd",
+   "name": "Shadd",
+   "present": true,
+   "role": "homme de l’escorte de Catelyn"
+  },
+  {
+   "id": "lucas-nerbosc",
+   "name": "Lucas Nerbosc",
+   "present": true,
+   "role": "homme de l’escorte de Catelyn"
+  },
+  {
+   "id": "cortnay-penrose",
+   "name": "ser Cortnay Penrose",
+   "present": false,
+   "role": "gouverneur d’Accalmie"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery",
+   "present": false,
+   "role": "épouse de Renly"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "mari défunt de Catelyn"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "ancienne Main, mort"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "reine à Port-Réal"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi à Port-Réal"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "roi du Nord, fils de Catelyn"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "Père",
+   "present": false,
+   "role": "père de Catelyn, mourant"
+  },
+  {
+   "id": "durran-dieux-deuil",
+   "name": "Durran Dieux-deuil",
+   "present": false,
+   "role": "bâtisseur légendaire d’Accalmie"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Catelyn est venue à Accalmie envoyée par Robb pour représenter le roi du Nord et tenter une paix entre les deux frères Baratheon.",
+   "quote": "Robb m’a envoyée le représenter dans le sud, et je l’y représenterai."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Catelyn voudrait être à Vivesaigues auprès de son père et à Winterfell auprès de ses fils.",
+   "quote": "Ma place est à Vivesaigues, au chevet de Père"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Catelyn n’a pas de nouvelles d’Arya depuis la disparition de Robert, et Sansa est encore aux mains de Cersei.",
+   "quote": "je n’ai pas eu la moindre nouvelle d’Arya depuis la disparition de Robert"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Renly interdit à Catelyn de repartir pour Vivesaigues et exige qu’elle assiste à la bataille.",
+   "quote": "Je vous l’interdis."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Catelyn a vingt-deux hommes avec elle.",
+   "quote": "vos vingt-deux hommes"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Stannis se proclame roi, porte une couronne d’or rouge aux fleurons en forme de flammes et assiège Accalmie.",
+   "quote": "une couronne d’or rouge aux fleurons en forme de flammes"
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Stannis est sévère, ne s’embarrasse pas de politesse et refuse tout compromis.",
+   "quote": "Pas homme à sacrifier aux convenances de la politesse."
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Stannis estime que la Main du roi aurait dû lui revenir, et que lord Eddard Stark n’a fait que son devoir en brisant le siège d’Accalmie sur l’ordre de Robert.",
+   "quote": "C’est moi qui aurais dû être la Main de Robert."
+  },
+  {
+   "subject": "stannis",
+   "type": "relation",
+   "text": "Stannis a pour emblème un cœur ardent, en place de l’écusson Baratheon, sur un champ jaune ; sa bannière est portée par une prêtresse rouge.",
+   "quote": "Le roi a pris pour emblème le cœur ardent du Maître de la Lumière."
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Stannis dit avoir besoin des seigneurs du Sud qui suivent Renly pour prendre Port-Réal.",
+   "quote": "les forces de ces seigneurs du Sud que j’aperçois là-bas, dans la campagne, me sont indispensables"
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Stannis affirme que Joffrey, Tommen et leur sœur sont des bâtards nés de l’inceste de Cersei avec son frère, mais il n’en fournit aucune preuve.",
+   "quote": "Tous trois sont d’exécrables rejetons d’inceste."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Stannis affirme avoir informé Jon Arryn de ses soupçons et que Cersei a fait empoisonner Arryn pour l’empêcher de la dénoncer.",
+   "quote": "j’ai informé Jon Arryn de mes soupçons"
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Stannis tire son épée, dont l’acier rayonne d’un éclat changeant, puis accorde à Renly jusqu’à l’aube pour le rejoindre, sous peine d’être anéanti.",
+   "quote": "Amène tes bannières et viens me trouver d’ici l’aube"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Stannis aurait moins de quatre cents chevaux et environ cinq mille hommes selon Renly.",
+   "quote": "Tu possèdes moins de quatre cents chevaux, je le tiens de mes éclaireurs"
+  },
+  {
+   "subject": "pretresse-rouge",
+   "type": "relation",
+   "text": "Une prêtresse rouge, entièrement vêtue de rouge, porte la bannière de Stannis et lance à Renly de méditer ses péchés.",
+   "quote": "Méditez vos péchés, lord Renly"
+  },
+  {
+   "subject": "renly",
+   "type": "statut",
+   "text": "Renly se proclame roi, porte une couronne de roses d’or ornée d’un cerf de jade et dit avoir cent mille hommes d’infanterie derrière sa chevalerie.",
+   "quote": "Mon infanterie suit, cent mille épées, piques et lances."
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Renly traite la rencontre avec légèreté, plaisante et raille Stannis, tout en se disant désolé de devoir en venir à la bataille.",
+   "quote": "Etre forcé d’en venir là me chagrine."
+  },
+  {
+   "subject": "renly",
+   "type": "relation",
+   "text": "Renly propose à Stannis de lui donner Accalmie en cadeau ou de lui jurer allégeance, et Stannis refuse.",
+   "quote": "si c’est Accalmie que tu veux, prends-le"
+  },
+  {
+   "subject": "renly",
+   "type": "relation",
+   "text": "Renly a épousé Margaery, qu’il dit vierge, et espère un fils dans l’année.",
+   "quote": "Le sanglier a eu Robert et moi Margaery"
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Renly décide de livrer bataille à Stannis dès l’aube, malgré les conseils de prudence de lord Mathis Rowan.",
+   "quote": "Alors, nous nous battrons."
+  },
+  {
+   "subject": "renly",
+   "type": "statut",
+   "text": "Renly a laissé son infanterie, ses fourgons et ses machines de siège à Pont-l’Amer avec sa reine ; ses vivres traînent à des journées de là, ce qui l’oblige à combattre vite.",
+   "quote": "Aussi lui fallait- il combattre au plus vite ou crever famine."
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Renly se juge un meilleur roi que Robert et que Stannis, et trouve absurde que la couronne revienne à l’aîné.",
+   "quote": "La couronne m’ira bien mieux qu’elle n’allait à Robert"
+  },
+  {
+   "subject": "renly",
+   "type": "statut",
+   "text": "Renly dit avoir appris de lord Tarly à Corcolline l’accusation d’inceste portée contre les enfants de Cersei.",
+   "quote": "Je campais à Corcolline quand lord Tarly en reçut la révélation"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "relation",
+   "text": "Brienne porte la bannière de Renly et se dit son bouclier lige, l’un de ses sept gardes ; Catelyn pense qu’elle l’aime.",
+   "quote": "Je suis votre bouclier lige..."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "événement",
+   "text": "Renly accorde à Brienne l’honneur de l’armer avant la bataille.",
+   "quote": "Accordé, dit Renly."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Renly confie l’avant-garde à ser Loras, qui s’agenouille pour le remercier.",
+   "quote": "Ser Loras frappera le premier."
+  },
+  {
+   "subject": "randyll-tarly",
+   "type": "trait",
+   "text": "Lord Randyll Tarly juge Stannis dangereux et conseille à Renly de l’attaquer sans attendre.",
+   "quote": "Laissez-le intact, et il ne fera que se renforcer"
+  },
+  {
+   "subject": "lord-rowan",
+   "type": "trait",
+   "text": "Lord Mathis Rowan conseille de laisser Stannis assiéger Accalmie et de prendre Port-Réal.",
+   "quote": "Laissez lord Stannis s’en offrir le siège."
+  },
+  {
+   "subject": "cortnay-penrose",
+   "type": "statut",
+   "text": "Ser Cortnay Penrose gouverne Accalmie, qui possède une solide garnison et beaucoup de vivres.",
+   "quote": "ser Cortnay Penrose n’a plus à prouver ses mérites de gouverneur"
+  },
+  {
+   "subject": "robar-royce",
+   "type": "statut",
+   "text": "Ser Robar Royce, fils cadet de Yohn le Bronzé, est l’un des sept de Renly et escorte Catelyn au septuaire.",
+   "quote": "l’un des fils de Yohn le Bronzé"
+  },
+  {
+   "subject": "robar-royce",
+   "type": "relation",
+   "text": "Ser Robar Royce a fait de Renly son roi, bien que son père doive fidélité à lady Lysa.",
+   "quote": "Je l’ai faite mienne en faisant de Renly mon roi."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Catelyn rapporte que sa sœur a d’abord accusé la reine du meurtre de Jon Arryn, puis Tyrion.",
+   "quote": "c’est au frère de Cersei, Tyrion, qu’elle l’imputa"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Cersei et son fils tiennent Port-Réal et le trône de Fer.",
+   "quote": "Cersei et son fils tiennent Port-Réal"
+  },
+  {
+   "subject": "durran-dieux-deuil",
+   "type": "événement",
+   "text": "Selon les chansons, Durran, premier roi de l’Orage, a bâti Accalmie, après six châteaux détruits par les tempêtes envoyées par les parents de sa femme Elenei, et y a vécu en paix.",
+   "quote": "la forteresse avait été jadis édifiée par Durran, premier roi de l’Orage"
+  },
+  {
+   "subject": "lucas-nerbosc",
+   "type": "trait",
+   "text": "Lucas Nerbosc aiguise son poignard et demande si l’on va combattre ou fuir.",
+   "quote": "Lucas Nerbosc aiguisait posément son poignard"
+  }
+ ],
+ "houses": [
+  {
+   "id": "baratheon",
+   "fact": "Renly porte le cerf couronné noir sur or, tandis que Stannis a une bannière jaune au cœur sanglant où le cerf couronné est ratatiné.",
+   "quote": "noir sur or, le cerf couronné"
+  },
+  {
+   "id": "royce",
+   "fact": "Les Royce sont bannerets de la maison Arryn.",
+   "quote": "Les Royce sont bannerets de la maison Arryn."
+  },
+  {
+   "id": "florent",
+   "fact": "Les Florent sont parmi les seigneurs qui ont choisi Renly, bien qu’apparentés à la femme de Stannis.",
+   "quote": "y compris la maison Florent, les propres oncles et frères de ta femme"
+  }
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}
