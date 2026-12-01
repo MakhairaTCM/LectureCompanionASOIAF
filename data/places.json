@@ -502,5 +502,37 @@
   "map": "Mummer's Ford",
   "region": "conflans",
   "kind": "village"
+ },
+ "nombril-du-monde": {
+  "name": "Le Nombril du Monde",
+  "lonlat": [
+   64.7,
+   -1.0
+  ],
+  "r": 0.3,
+  "region": "essos",
+  "kind": "lac"
+ },
+ "bosquet-de-barrals": {
+  "name": "Le bosquet de barrals",
+  "lonlat": [
+   18.8,
+   35.6
+  ],
+  "r": 0.3,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "karhold": {
+  "name": "Karhold",
+  "map": "Karhold",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "fort-terreur": {
+  "name": "Fort-Terreur",
+  "map": "The Dreadfort",
+  "region": "nord",
+  "kind": "chateau"
  }
 }

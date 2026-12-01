@@ -1,0 +1,60 @@
+{
+ "id": "B1C50",
+ "book": 1,
+ "chapter": 50,
+ "pov": "Arya",
+ "pov_label": "Arya",
+ "summary_short": "Pendant sa leçon avec Syrio, Arya est réclamée par des hommes de Cersei. Syrio les affronte pendant qu'elle s'enfuit, trouve la maison de son père ravagée et tue un palefrenier, puis descend dans les cachots des crânes de dragons.",
+ "summary": "Syrio Forel donne à Arya une dernière leçon et lui raconte comment il est devenu première épée du Grand Amiral de Braavos : en voyant ce qu'est vraiment la chose, plutôt que ce qu'on s'attend à voir. Ser Meryn Trant et cinq hommes en manteaux rouges viennent la chercher en disant que son père la demande. Arya refuse de les suivre et Syrio s'interpose avec son bâton d'entraînement, blesse plusieurs hommes et lui ordonne de partir. Elle quitte la galerie pendant que Syrio affronte ser Meryn. Arya trouve la tour de la Main forcée, des hommes de son père morts et Hullen mourant aux écuries, qui lui demande d'avertir son père. Elle récupère Aiguille dans un coffre brisé et tue un palefrenier qui veut la livrer à la reine. Elle traverse seule la cour et le septuaire, prend un cierge et s'engage dans le caveau des crânes de dragons. Dans le noir, elle se rappelle une farce de Jon dans les cryptes de Winterfell et avance vers le fond.",
+ "locations": [
+  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "Jamais le Donjon Rouge n’était désert."},
+  {"place_id": "braavos", "name": "Braavos", "role": "mentionné", "precision": "exacte", "quote": "première épée du Grand Amiral de Braavos"},
+  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "quote": "il lui suffirait de suivre la grand-route pour aboutir à Winterfell"}
+ ],
+ "movement": null,
+ "characters": [
+  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, fille d'Eddard, fuit le Donjon Rouge"},
+  {"id": "syrio-forel", "name": "Syrio Forel", "present": true, "role": "maître à danser d'Arya, ancien première épée de Braavos"},
+  {"id": "meryn", "name": "ser Meryn Trant", "present": true, "role": "chevalier de la Garde, vient chercher Arya"},
+  {"id": "gardes-lannister", "name": "les hommes en manteaux rouges", "present": true, "role": "gardes Lannister de ser Meryn", "kind": "groupe"},
+  {"id": "hullen", "name": "Hullen", "present": true, "role": "grand écuyer de Winterfell, grièvement blessé"},
+  {"id": "desmond", "name": "Desmond", "present": true, "role": "garde d'Eddard, retrouvé mort"},
+  {"id": "jeune-palefrenier", "name": "un jeune palefrenier", "present": true, "role": "veut livrer Arya à la reine"},
+  {"id": "manteaux-d-or", "name": "les manteaux d’or", "present": true, "role": "gardent les remparts", "kind": "groupe"},
+  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "père d'Arya, dont le sort est incertain"},
+  {"id": "jon-snow", "name": "Jon", "present": false, "role": "frère d'Arya, souvenir de farce"},
+  {"id": "robb-stark", "name": "Robb", "present": false, "role": "souvenir de la visite des cryptes"},
+  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "souvenir de la visite des cryptes"},
+  {"id": "bran-stark", "name": "Bran", "present": false, "role": "souvenir de la visite des cryptes"},
+  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "conteuse mentionnée dans le souvenir"}
+ ],
+ "facts": [
+  {"subject": "arya-stark", "type": "trait", "text": "Elle se répète la leçon de Syrio : la peur est plus tranchante qu'aucune épée.", "quote": "La peur est plus tranchante qu’aucune épée"},
+  {"subject": "arya-stark", "type": "événement", "text": "Elle refuse de suivre ser Meryn, ne croyant pas que son père l'envoie, puis s'enfuit quand Syrio l'ordonne.", "quote": "Ce n’est pas vous qu’enverrait mon père"},
+  {"subject": "arya-stark", "type": "événement", "text": "Elle récupère Aiguille cachée au fond d'un coffre tombé dans l'écurie.", "quote": "tâtonna dans le coffre en quête d’Aiguille"},
+  {"subject": "arya-stark", "type": "événement", "text": "Elle tue un palefrenier qui l'avait saisie par le bras, en le transperçant d'Aiguille.", "quote": "Avec une force hystérique, elle frappa d’estoc, de bas en haut."},
+  {"subject": "arya-stark", "type": "événement", "text": "Elle traverse la cour en évitant le regard des sentinelles, puis gagne le caveau des crânes de dragons où elle se cache.", "quote": "Des dragons », chuchota-t-elle"},
+  {"subject": "arya-stark", "type": "relation", "text": "Elle se souvient d'une farce de Jon dans les cryptes de Winterfell : il y jouait le spectre, barbouillé de farine.", "quote": "tout bonnement Jon, barbouillé de farine"},
+  {"subject": "jon-snow", "type": "relation", "text": "Sa leçon d'épée est la première qu'Arya met en pratique quand elle tue pour se défendre.", "quote": "la terreur n’en suscita qu’une, celle de Jon Snow, la toute première"},
+  {"subject": "robb-stark", "type": "relation", "text": "Il avait guidé Arya, Sansa et Bran dans les cryptes de Winterfell.", "quote": "Robb les menait, elle et Sansa et Bran"},
+  {"subject": "syrio-forel", "type": "rumeur", "text": "Selon Syrio, il fut première épée du Grand Amiral de Braavos grâce à son coup d'œil.", "quote": "première épée du Grand Amiral de Braavos"},
+  {"subject": "syrio-forel", "type": "événement", "text": "Il affronte seul les hommes de ser Meryn avec un bâton d'entraînement, blesse ou met hors de combat cinq d'entre eux, puis fait face à ser Meryn.", "quote": "La première épée de Braavos ne fuit pas"},
+  {"subject": "syrio-forel", "type": "rumeur", "text": "Selon Arya, ser Meryn l'a probablement tué.", "quote": "le chevalier blanc l’avait probablement tué"},
+  {"subject": "meryn", "type": "trait", "text": "Chevalier de la Garde, il a les favoris rouges et l'œil flasque ; il se déclare frère juré de la Blanche-Épée et ordonne de s'emparer d'Arya.", "quote": "Je suis frère juré de la Blanche-Epée."},
+  {"subject": "meryn", "type": "événement", "text": "Il se présente avec cinq hommes de Cersei et affirme que le père d'Arya la demande.", "quote": "Arya Stark, dit Trant, viens avec nous, petite."},
+  {"subject": "gardes-lannister", "type": "événement", "text": "Cinq des hommes de ser Meryn sont mis hors de combat par Syrio.", "quote": "Des ennemis, cinq gisaient, blessés ou morts ou moribonds"},
+  {"subject": "hullen", "type": "événement", "text": "Grand écuyer de Winterfell, il est retrouvé gravement blessé dans les écuries et demande à Arya d'avertir son père.", "quote": "avertir ton... le seigneur ton père"},
+  {"subject": "desmond", "type": "événement", "text": "Arya le retrouve mort aux écuries.", "quote": "Couché sur le dos, il fixait le plafond d’un regard aveugle"},
+  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon un palefrenier, lord Eddard est mort.", "quote": "Ton père ? ’l est mort"},
+  {"subject": "jeune-palefrenier", "type": "événement", "text": "Il reconnaît Arya comme la fille au loup et veut la livrer à la reine ; elle le tue.", "quote": "La fille au loup."},
+  {"subject": "manteaux-d-or", "type": "statut", "text": "Les remparts sont couverts de manteaux d'or armés de piques.", "quote": "Des manteaux d’or, pour la plupart, équipés de piques."}
+ ],
+ "houses": [
+  {"id": "stark", "fact": "Les hommes de Winterfell portent des manteaux de laine grise bordés de satin blanc.", "quote": "Un manteau de laine grise à bordure de satin blanc"},
+  {"id": "lannister", "fact": "Les hommes de Cersei portent des manteaux rouges et des heaumes à mufle de lion.", "quote": "manteaux rouges à morions d’acier léonins"}
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}
