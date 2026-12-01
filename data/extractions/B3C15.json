@@ -1,0 +1,505 @@
+{
+ "id": "B3C15",
+ "book": 3,
+ "chapter": 15,
+ "pov": "Jon",
+ "pov_label": "Jon",
+ "summary_short": "Jon marche avec l'armée sauvageonne, voit passer des géants et mammouths, puis est griffé par l'aigle d'Orell. Mance l'interroge au Poing des Premiers Hommes, où il révèle les effectifs de la Garde, avant de l'envoyer de l'autre côté du Mur avec Ygrid.",
+ "summary": "Jon chevauche avec la bande de Tormund le long de la Laiteuse et voit défiler des centaines de géants montés sur des mammouths. Tormund lui raconte des histoires douteuses sur ses surnoms et le presse de coucher avec Ygrid, que Jon repousse au nom de ses vœux. Jon observe l'armée de Mance Rayder et se dit qu'il le tuera si nécessaire pour protéger le Nord. Une attaque de l'aigle d'Orell le blesse au visage, et Clinquefrac l'emmène voir Mance. Au Poing des Premiers Hommes, il trouve un camp jonché de chevaux morts, et Mance l'interroge : Jon avoue que trois cents frères noirs s'y trouvaient et que le Vieil Ours les commandait. Mance affirme qu'on ne peut combattre les morts et ordonne de doubler les patrouilles. Ygrid prétend que Jon et elle sont amants, et Mance, satisfait, les envoie le lendemain avec Jarl et Styr de l'autre côté du Mur. Jon et Ygrid repartent avec Fantôme, qui fait reculer Clinquefrac.",
+ "locations": [
+  {
+   "place_id": "vallee-de-la-laiteuse",
+   "name": "la Laiteuse",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "les berges de la Laiteuse"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Le Poing des Premiers Hommes. Jon entendit l'aigle glatir quelque part, là-haut."
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "la forêt hantée",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "s'enfonçait au plus fort de la forêt hantée"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "L'autre côté du Mur."
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "le désert lugubre des Crocgivre"
+  },
+  {
+   "place_id": "col-museux",
+   "name": "le col Museux",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Lors de sa capture, au col Museux"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Deux cents de Châteaunoir et une centaine de Tour Ombreuse."
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "une centaine de Tour Ombreuse"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "menacer Winterfell et le Nord"
+  },
+  {
+   "place_id": "cramoisi",
+   "name": "Cramoisi",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "J'étais dans ma demeure de Cramoisi"
+  }
+ ],
+ "movement": {
+  "character": "jon-snow",
+  "from": "vallee-de-la-laiteuse",
+  "to": "poing-des-premiers-hommes",
+  "note": "Escorté par Clinquefrac, traverse la Laiteuse jusqu'au Poing, puis redescend avec Ygrid."
+ },
+ "characters": [
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, infiltré chez les sauvageons"
+  },
+  {
+   "id": "tormund",
+   "name": "Tormund",
+   "present": true,
+   "role": "chef de la bande de Jon"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": true,
+   "role": "sauvageonne qui s'attache à Jon"
+  },
+  {
+   "id": "echalas-ryk",
+   "name": "Echalas Ryk",
+   "present": true,
+   "role": "compagnon de bande de Jon"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": true,
+   "role": "roi d'au-delà du Mur"
+  },
+  {
+   "id": "clinquefrac",
+   "name": "Clinquefrac",
+   "present": true,
+   "role": "seigneur des Os, hostile à Jon"
+  },
+  {
+   "id": "harma-la-truffe",
+   "name": "Harma la Truffe",
+   "present": true,
+   "role": "chef de l'avant-garde sauvageonne"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "Styr",
+   "present": true,
+   "role": "magnar de Thenn"
+  },
+  {
+   "id": "varamyr-sixpeaux",
+   "name": "Varamyr Sixpeaux",
+   "present": true,
+   "role": "homme aux bêtes, avec un lynx et trois loups"
+  },
+  {
+   "id": "jarl",
+   "name": "Jarl",
+   "present": true,
+   "role": "chef sauvageon qui accompagne Jon"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon"
+  },
+  {
+   "id": "mag-le-puissant",
+   "name": "Mag Mar Tun Doh Weg",
+   "present": true,
+   "role": "géant, dit Mag le Puissant"
+  },
+  {
+   "id": "geants",
+   "name": "les géants",
+   "present": true,
+   "role": "centaines de géants à dos de mammouth",
+   "kind": "groupe"
+  },
+  {
+   "id": "aigle-d-orell",
+   "name": "l'aigle d'Orell",
+   "present": true,
+   "role": "aigle qui attaque Jon"
+  },
+  {
+   "id": "toregg",
+   "name": "Toregg",
+   "present": true,
+   "role": "fils de Tormund"
+  },
+  {
+   "id": "dormund",
+   "name": "Dormund",
+   "present": true,
+   "role": "fils de Tormund"
+  },
+  {
+   "id": "munda",
+   "name": "Munda",
+   "present": true,
+   "role": "fille de Tormund"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "tué par Jon, souvenir de ses ordres"
+  },
+  {
+   "id": "mormont",
+   "name": "le Vieil Ours",
+   "present": false,
+   "role": "lord Commandant, désigné comme chef du Poing"
+  },
+  {
+   "id": "bowen-marsh",
+   "name": "Bowen Marsh",
+   "present": false,
+   "role": "commande à Châteaunoir, selon Jon"
+  },
+  {
+   "id": "jarman-buckwell",
+   "name": "Jarman Buckwell",
+   "present": false,
+   "role": "éclaireur évoqué"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "Thoren Petibois",
+   "present": false,
+   "role": "éclaireur évoqué"
+  },
+  {
+   "id": "ottyn-wythers",
+   "name": "Wythers",
+   "present": false,
+   "role": "jugé pusillanime par Mance"
+  },
+  {
+   "id": "orell",
+   "name": "Orell",
+   "present": false,
+   "role": "sauvageon mort, dont l'aigle conserve quelque chose"
+  },
+  {
+   "id": "vipre",
+   "name": "Vipre",
+   "present": false,
+   "role": "a capturé Ygrid au col Museux"
+  },
+  {
+   "id": "joramun",
+   "name": "Joramun",
+   "present": false,
+   "role": "héros de la chanson du Cor de l'Hiver"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "frère de Jon, qu'il croit à Winterfell"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "frère de Jon, qu'il croit à Winterfell"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il porte un manteau de peaux de mouton à la mode sauvageonne mais garde son manteau noir plié sous sa selle ; il a rejoint les sauvageons sur l'ordre de Qhorin Mimain.",
+   "quote": "plié sous sa selle, son manteau noir"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il voyage avec la bande de Tormund, avec Echalas Ryk et Ygrid, après avoir quitté celle de Clinquefrac.",
+   "quote": "Echalas Ryk et Ygrid abandonnaient leur ancienne bande pour se joindre à lui"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il se sent attiré par Ygrid mais se retient à cause de ses vœux de la Garde ; il utilise Fantôme pour se protéger la nuit.",
+   "quote": "Mais il était de la Garde de Nuit, il avait prononcé des vœux."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il refuse d'engendrer un bâtard.",
+   "quote": "Jamais je n'engendrerai de bâtard."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il se jure de tuer Mance Rayder s'il le faut pour protéger le Nord, malgré une certaine admiration pour lui.",
+   "quote": "Je le tuerai, si je le dois."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "rumeur",
+   "text": "Selon Jon, Bran, Rickon, mestre Luwin, ser Rodrik et les autres de Winterfell s'y trouvent toujours ; il ignore ce qui s'y est passé.",
+   "quote": "Bran et Rickon se trouvent encore à Winterfell."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il est attaqué et griffé au visage par l'aigle d'Orell, qui lui écorche la joue sans lui crever l'œil.",
+   "quote": "Il a raté l'œil, juste écorché ta peau pas mal."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Interrogé par Mance sous la menace, il révèle que trois cents hommes de la Garde, deux cents de Châteaunoir et cent de Tour Ombreuse, tenaient le Poing, commandés par le Vieil Ours.",
+   "quote": "Deux cents de Châteaunoir et une centaine de Tour Ombreuse."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il dit à Mance que Bowen Marsh commande à Châteaunoir ; il avait menti auparavant sur les effectifs.",
+   "quote": "Bowen Marsh."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il confirme devant Mance qu'Ygrid et lui sont amants, ce qui est faux, pour obtenir sa confiance, et l'on décide de l'envoyer de l'autre côté du Mur avec elle, Jarl et Styr.",
+   "quote": "Elle et toi ?"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Mance lui ordonne de prouver sa loyauté par des actes, en accompagnant Jarl et Styr de l'autre côté du Mur.",
+   "quote": "Il n'est que temps de prouver ta loyauté par autre chose que des mots, Jon Snow."
+  },
+  {
+   "subject": "tormund",
+   "type": "trait",
+   "text": "Chef de bande sauvageon, appelé Poing-la-Foudre, Fléau-d'Ogre, Cor-Souffleur ou Époux-d'Ours ; il parle la vieille langue et raconte des histoires invraisemblables sur ses surnoms.",
+   "quote": "Tormund Poing-la-Foudre grimaça un sourire ébréché."
+  },
+  {
+   "subject": "tormund",
+   "type": "rumeur",
+   "text": "Selon Tormund, il aurait survécu à une tempête dans le ventre d'une géante endormie, qui l'aurait pris pour son petit et allaité pendant trois lunes.",
+   "quote": "Trois pleines lunes qu'elle me force y téter les miches"
+  },
+  {
+   "subject": "tormund",
+   "type": "rumeur",
+   "text": "Selon Tormund, une ourse lui aurait tranché la moitié de son membre en hiver, et il en a eu des enfants.",
+   "quote": "Y a pas jamais eu de femme que j'ai dû tant me battre avec"
+  },
+  {
+   "subject": "tormund",
+   "type": "statut",
+   "text": "Il a une demeure à Cramoisi et trois enfants dans la bande : Toregg, Dormund et Munda.",
+   "quote": "les basses profondes des fils de Tormund, Toregg et Dormund, ainsi que Munda, sa fille"
+  },
+  {
+   "subject": "tormund",
+   "type": "relation",
+   "text": "Il presse Jon d'accepter Ygrid et le raille sur ses scrupules ; selon lui, Jon l'a prise de force en la capturant.",
+   "quote": "Pourquoi t'as enlevé la fille, si t'en veux pas ?"
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Jeune femme aux cheveux rouges hirsutes, nez camus, dents de guingois et yeux gris-bleu très écartés ; elle se dit plus âgée de trois ans que Jon et manie un petit arc courbe.",
+   "quote": "elle lui rendait un bon demi-pied"
+  },
+  {
+   "subject": "ygrid",
+   "type": "relation",
+   "text": "Elle a pris la défense de Jon quand Clinquefrac voulait le tuer et dort contre lui depuis, cherchant à le séduire.",
+   "quote": "Elle a pris ma défense quand Clinquefrac voulait qu'on me tue."
+  },
+  {
+   "subject": "ygrid",
+   "type": "événement",
+   "text": "Devant Mance, elle affirme qu'ils sont amants depuis longtemps, tout en omettant quand cela a commencé ; elle dit à Jon que ses actes comptent plus que ses mots.",
+   "quote": "J'ai jamais menti, dit-elle. Y a qu'un truc que j'ai écarté, c'est tout."
+  },
+  {
+   "subject": "echalas-ryk",
+   "type": "statut",
+   "text": "Il a quitté la bande de Clinquefrac pour rejoindre celle de Jon et Tormund.",
+   "quote": "Echalas Ryk et Ygrid abandonnaient leur ancienne bande pour se joindre à lui"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "trait",
+   "text": "Il parle et chante la vieille langue en s'accompagnant d'un luth ; il porte un manteau de laine noire estafilé de soie rouge, de la maille noire et un heaume de bronze et de fer à ailes de corbeau.",
+   "quote": "un grand heaume de bronze et de fer flanqué d'ailes de corbeau le coiffait"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "statut",
+   "text": "Il a mis des années à unir clans et peuples sauvageons en une seule armée pour frapper les Sept Couronnes ; sans sceptre ni couronne, il règne réellement.",
+   "quote": "Mance ne régnait pas de façon purement nominale, Mance était roi."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Il menace Jon de le livrer au seigneur des Os s'il ment, puis lui dit qu'il avait menti sous sa tente ; il juge la place du Poing imprenable mais dit qu'on ne peut combattre les morts.",
+   "quote": "On ne peut combattre les morts, Jon Snow."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Il fait doubler les patrouilles, demande aux hommes de torches et briquets, et ordonne de marcher vers le Mur : s'il l'atteint avant Mormont, il aura gagné.",
+   "quote": "Si nous atteignons le Mur avant Mormont, nous aurons gagné."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Mance, Bowen Marsh sait mieux compter les épées que les utiliser.",
+   "quote": "Bowen a toujours infiniment mieux su compter les épées que les utiliser."
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "trait",
+   "text": "Il porte un heaume en crâne de géant et un corselet d'os, et déteste Jon ; il est surnommé Ballot d'Os et appelé seigneur des Os.",
+   "quote": "Le corselet d'os de Clinquefrac cliqueta."
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "événement",
+   "text": "Il ramène Jon à Mance et réclame ses os ; il recule quand Fantôme le menace.",
+   "quote": "Le seigneur des Os éloigna lentement la main de son épée"
+  },
+  {
+   "subject": "harma-la-truffe",
+   "type": "trait",
+   "text": "Énorme femme qui tue un chien tous les quinze jours pour se faire une bannière avec son museau.",
+   "quote": "en tuait un tous les quinze jours pour se faire une bannière fraîche de son museau"
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "trait",
+   "text": "Magnar de Thenn, essorillé, traité en dieu par ses gens ; il propose de crever un œil à Jon.",
+   "quote": "Et Styr l'essorillé, magnar de Thenn"
+  },
+  {
+   "subject": "varamyr-sixpeaux",
+   "type": "trait",
+   "text": "Petit homme qui monte un ours blanc de treize pieds de haut, suivi d'un lynx et de trois loups ; sa vue hérisse Jon et Fantôme.",
+   "quote": "Varamyr Sixpeaux, souriceau d'homme"
+  },
+  {
+   "subject": "geants",
+   "type": "trait",
+   "text": "Centaines de géants de dix à quatorze pieds, velus et sans cou, à gros pieds cornés, montés sur des mammouths et armés de gourdins ; ils parlent une langue rude.",
+   "quote": "Ils doivent être des centaines."
+  },
+  {
+   "subject": "mag-le-puissant",
+   "type": "trait",
+   "text": "Géant gris et blanc, plus âgé que ses congénères, monté sur un mammouth plus grand qu'aucun autre ; Tormund dit que les géants n'ont pas de rois.",
+   "quote": "Les géants ont pas de rois"
+  },
+  {
+   "subject": "aigle-d-orell",
+   "type": "trait",
+   "text": "Aigle gris-bleu aux prunelles d'or qui attaque Jon avec une hostilité qui rappelle celle d'Orell.",
+   "quote": "l'aigle conservait quelque chose de celui-ci"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "événement",
+   "text": "Avant de mourir, il a ordonné à Jon de marcher avec les sauvageons, de manger avec eux et de regarder de tous ses yeux ; il aurait soupçonné qu'ils cherchaient une arme pour briser le Mur.",
+   "quote": "Marche avec eux, mange avec eux, bats-toi dans leurs rangs, et regarde de tous tes yeux"
+  },
+  {
+   "subject": "mormont",
+   "type": "rumeur",
+   "text": "Jon pense que le Vieil Ours ne se défilera pas et frappera, et qu'il avait fortifié le Poing de pieux et de chausse-trapes.",
+   "quote": "Mormont ne se défilera pas"
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "statut",
+   "text": "Selon Jon, Bowen Marsh commande à Châteaunoir.",
+   "quote": "Bowen Marsh."
+  }
+ ],
+ "houses": [
+  {
+   "id": "stark",
+   "fact": "Les hommes de la maison Stark protègent le Nord contre les pillards depuis huit mille ans, et Jon se sent lié à ce sang.",
+   "quote": "Cela faisait huit mille ans que les hommes de la maison Stark vivaient et mouraient pour protéger leurs gens"
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Chanson évoquant Joramun qui éveilla les géants au Cor de l'Hiver ; Jon se demande si le cor peut les renvoyer dormir.",
+   "quote": "Et Joramun, sonnant le Cor de l'Hiver, éveilla les géants dans les profondeurs de la terre."
+  }
+ ],
+ "reader_inferences": [
+  {
+   "text": "Mance a peut-être trouvé le cor de Joramun, que Tormund aurait pour tâche de sonner, ce qui expliquerait la présence des géants.",
+   "subjects": [
+    "mance-rayder",
+    "tormund",
+    "joramun"
+   ],
+   "evidence": [
+    "B3C15"
+   ],
+   "note": "Hypothèse de Jon, sans confirmation dans le texte."
+  }
+ ],
+ "identity_links": []
+}

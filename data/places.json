@@ -1731,5 +1731,244 @@
   "r": 0.3,
   "region": "nord",
   "kind": "zone"
+ },
+ "port-de-peyredragon": {
+  "name": "Le port de Peyredragon",
+  "lonlat": [
+   24.42,
+   7.02
+  ],
+  "region": "terres-couronne",
+  "kind": "ville"
+ },
+ "chateau-de-peyredragon": {
+  "name": "Le château de Peyredragon",
+  "map": "Dragonstone",
+  "region": "terres-couronne",
+  "kind": "chateau"
+ },
+ "jardin-d-aegon": {
+  "name": "Le jardin d'Aegon",
+  "lonlat": [
+   24.33,
+   7.06
+  ],
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "tour-tambour": {
+  "name": "La tour Tambour",
+  "lonlat": [
+   24.35,
+   7.05
+  ],
+  "region": "terres-couronne",
+  "kind": "chateau"
+ },
+ "bec-de-massey": {
+  "name": "Le Bec de Massey",
+  "lonlat": [
+   21.0,
+   4.3
+  ],
+  "r": 0.4,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "lamarck": {
+  "name": "Lamarck",
+  "lonlat": [
+   22.6,
+   5.0
+  ],
+  "r": 0.3,
+  "region": "terres-couronne",
+  "kind": "ile"
+ },
+ "cap-de-l-ire": {
+  "name": "Le cap de l'Ire",
+  "lonlat": [
+   22.0,
+   -1.2
+  ],
+  "r": 0.5,
+  "region": "terres-orage",
+  "kind": "zone"
+ },
+ "auberge-de-l-homme-a-genoux": {
+  "name": "L'auberge de l'Homme à genoux",
+  "map": "Inn of the Kneeling Man",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "viergetang": {
+  "name": "Viergétang",
+  "lonlat": [
+   18.3,
+   7.3
+  ],
+  "r": 0.3,
+  "region": "conflans",
+  "kind": "ville"
+ },
+ "roches-au-saut": {
+  "name": "Les Roches-au-Saut",
+  "lonlat": [
+   17.8,
+   8.4
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "chatelet-de-ser-warren": {
+  "name": "Le châtelet de ser Warren",
+  "lonlat": [
+   16.0,
+   9.0
+  ],
+  "r": 0.3,
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "village-incendie-ruffurque-sud": {
+  "name": "Un village incendié sur la Ruffurque",
+  "lonlat": [
+   15.6,
+   9.4
+  ],
+  "r": 0.2,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "passage-anguille": {
+  "name": "Le passage Anguille",
+  "lonlat": [
+   19.07,
+   3.95
+  ],
+  "r": 0.05,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "appartements-de-varys": {
+  "name": "Les appartements de Varys",
+  "lonlat": [
+   19.08,
+   3.97
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "bibliotheque-du-donjon-rouge": {
+  "name": "La bibliothèque du Donjon Rouge",
+  "lonlat": [
+   19.07,
+   3.95
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "chenils-du-donjon-rouge": {
+  "name": "Les chenils du Donjon Rouge",
+  "lonlat": [
+   19.08,
+   3.94
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "chaumiere-de-vieux-pat": {
+  "name": "La chaumière de Vieux Pat",
+  "lonlat": [
+   16.9,
+   9.9
+  ],
+  "r": 0.1,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "plan-d-agne": {
+  "name": "Plan-d'Agne",
+  "lonlat": [
+   16.6,
+   9.9
+  ],
+  "r": 0.2,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "grande-salle-de-vivesaigues": {
+  "name": "La grande salle de Vivesaigues",
+  "lonlat": [
+   13.31,
+   9.49
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "chambre-des-audiences-de-vivesaigues": {
+  "name": "La chambre des audiences privées de Vivesaigues",
+  "lonlat": [
+   13.32,
+   9.5
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "cramoisi": {
+  "name": "Cramoisi",
+  "lonlat": [
+   16.0,
+   40.0
+  ],
+  "r": 2.0,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "village-abandonne-des-hors-la-loi": {
+  "name": "Un village abandonné",
+  "lonlat": [
+   16.0,
+   8.8
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "loggia-de-lord-hoster": {
+  "name": "La loggia de lord Hoster à Vivesaigues",
+  "lonlat": [
+   13.32,
+   9.49
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "route-royale-viergetang-sombreval": {
+  "name": "La route royale entre Viergétang et Sombreval",
+  "lonlat": [
+   18.2,
+   8.3
+  ],
+  "r": 0.8,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "septuaire-pille-des-braves-compaings": {
+  "name": "Le petit septuaire pillé par les Braves Compaings",
+  "lonlat": [
+   18.1,
+   8.8
+  ],
+  "r": 0.8,
+  "region": "conflans",
+  "kind": "edifice"
  }
 }
