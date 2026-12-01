@@ -7,84 +7,428 @@
  "summary_short": "À la cour, Joffrey nomme Tywin Main du roi, récompense les héros de la Néra et rompt ses fiançailles avec Sansa au profit de Margaery Tyrell. Le soir, ser Dontos révèle à Sansa que son départ est prévu la nuit des noces du roi.",
  "summary": "Dans la salle du Trône, Joffrey proclame lord Tywin Sauveur de la Ville et lui confie la gouvernance du royaume, avec la chaîne de la Main. Mace Tyrell et ses fils sont honorés ; ser Loras entre dans la Garde, lord Tyrell obtient une place au Conseil, et ser Garlan demande la main de sa sœur Margaery. Cersei et le Grand Septon déclarent nulles les fiançailles avec Sansa, et Joffrey consent à épouser Margaery. Sansa, délivrée mais obligée de feindre la désolation, reste à la Cour comme otage. Suivent les récompenses : Philip Pièdre reçoit les terres de la maison Caron, Lancel celles de Darry, Hallyne devient lord et Petyr Baelish reçoit Harrenhal avec la suzeraineté du Trident. Les prisonniers défilent ; un chevalier fidèle à Stannis clame que Joffrey est le fruit d'un inceste et est tué sur un signe de Tywin, tandis que Joffrey s'égratigne le bras sur le trône. Le soir, au bois sacré, ser Dontos avertit Sansa que la reine ne la laissera pas partir. Il lui promet de la ramener chez elle pendant la nuit des noces de Joffrey et lui remet une résille d'argent ornée d'améthystes noires.",
  "locations": [
-  {"place_id": "salle-du-trone", "name": "salle du Trône", "role": "principal", "precision": "exacte", "quote": "Les dames et les seigneurs qui emplissaient le fond de la salle du Trône"},
-  {"place_id": "bois-sacre-du-donjon-rouge", "name": "bois sacré", "role": "destination", "precision": "exacte", "quote": "elle s’emmitoufla dans un manteau pour se rendre au bois sacré"},
-  {"place_id": "grand-septuaire-de-baelor", "name": "Grand Septuaire de Baelor", "role": "mentionné", "precision": "exacte", "quote": "Après avoir veillé toute la nuit dans le Grand Septuaire de Baelor"},
-  {"place_id": "donjon-rouge", "name": "Donjon Rouge", "role": "mentionné", "precision": "exacte", "quote": "Le Donjon Rouge pullulera d’étrangers."},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "le château d’Harrenhal pour en faire sa résidence"},
-  {"place_id": "darry", "name": "château des Darry", "role": "mentionné", "precision": "exacte", "quote": "les château, droits et propriétés de la maison Darry"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "comme la puissance de Hautjardin soutient le royaume"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "ses fils seront admis à Castral Roc auprès de la maison Lannister"}
+  {
+   "place_id": "salle-du-trone",
+   "name": "salle du Trône",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Les dames et les seigneurs qui emplissaient le fond de la salle du Trône"
+  },
+  {
+   "place_id": "bois-sacre-du-donjon-rouge",
+   "name": "bois sacré",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "elle s’emmitoufla dans un manteau pour se rendre au bois sacré"
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "Grand Septuaire de Baelor",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Après avoir veillé toute la nuit dans le Grand Septuaire de Baelor"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "Donjon Rouge",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le Donjon Rouge pullulera d’étrangers."
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le château d’Harrenhal pour en faire sa résidence"
+  },
+  {
+   "place_id": "darry",
+   "name": "château des Darry",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les château, droits et propriétés de la maison Darry"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "comme la puissance de Hautjardin soutient le royaume"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ses fils seront admis à Castral Roc auprès de la maison Lannister"
+  }
  ],
- "movement": {"character": "sansa-stark", "from": "salle-du-trone", "to": "bois-sacre-du-donjon-rouge", "note": "Après la cour, Sansa rejoint ser Dontos au bois sacré."},
+ "movement": {
+  "character": "sansa-stark",
+  "from": "salle-du-trone",
+  "to": "bois-sacre-du-donjon-rouge",
+  "note": "Après la cour, Sansa rejoint ser Dontos au bois sacré."
+ },
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, fiancée répudiée de Joffrey"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "roi, préside la cour"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "nommé Main du roi"},
-  {"id": "cersei-lannister", "name": "la reine Cersei", "present": true, "role": "demande la rupture des fiançailles"},
-  {"id": "grand-septon", "name": "le Grand Septon", "present": true, "role": "déclare nul le contrat de mariage"},
-  {"id": "mace-tyrell", "name": "Mace Tyrell", "present": true, "role": "seigneur de Hautjardin, entre au Conseil"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": true, "role": "entre dans la Garde"},
-  {"id": "garlan-tyrell", "name": "ser Garlan le Preux", "present": true, "role": "frère aîné de Loras, demande la main de Margaery pour Joffrey"},
-  {"id": "margaery-tyrell", "name": "Margaery", "present": false, "role": "sœur des Tyrell, promise à Joffrey"},
-  {"id": "kevan-lannister", "name": "ser Kevan", "present": true, "role": "porte-parole du décret royal"},
-  {"id": "petyr-baelish", "name": "lord Petyr Baelish", "present": true, "role": "reçoit Harrenhal et la suzeraineté du Trident"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "membre du Conseil"},
-  {"id": "lancel", "name": "ser Lancel", "present": false, "role": "reçoit le château de Darry, gravement blessé"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "dit agoniser d'une plaie au crâne"},
-  {"id": "hallyne", "name": "Hallyne", "present": true, "role": "pyromant anobli sans terre"},
-  {"id": "philip-piedre", "name": "ser Philip Pièdre", "present": true, "role": "tue lord Bryce Caron, devient lord"},
-  {"id": "lothor-brune", "name": "Lothor Brune", "present": true, "role": "franc-coureur fait chevalier"},
-  {"id": "willit", "name": "Willit", "present": true, "role": "homme d'armes de ser Harys Swyft, grièvement blessé"},
-  {"id": "josmyn-dombecq", "name": "Josmyn Dombecq", "present": true, "role": "écuyer de quatorze ans, futur chevalier"},
-  {"id": "bryce-caron", "name": "lord Bryce Caron", "present": false, "role": "tué en combat singulier"},
-  {"id": "chevalier-du-coeur-ardent", "name": "le chevalier au surcot du cœur ardent", "present": true, "role": "prisonnier qui proclame Stannis roi, tué"},
-  {"id": "dontos", "name": "ser Dontos", "present": true, "role": "organise la fuite de Sansa"},
-  {"id": "meryn", "name": "ser Meryn Trant", "present": true, "role": "tue le chevalier"},
-  {"id": "ilyn-payne", "name": "ser Ilyn Payne", "present": true, "role": "emmène un prisonnier pour l'exécuter"},
-  {"id": "osmund-potaunoir", "name": "ser Osmund", "present": true, "role": "garde le pont-levis"},
-  {"id": "balon-swann", "name": "ser Balon Swann", "present": true, "role": "un des trois Frères de la Garde"},
-  {"id": "paxter-redwyne", "name": "Paxter Redwyne", "present": true, "role": "sire de La Treille, honoré"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère de Sansa, retient Jaime prisonnier"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "prisonnier de Robb"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, fiancée répudiée de Joffrey"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "roi, préside la cour"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "nommé Main du roi"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine Cersei",
+   "present": true,
+   "role": "demande la rupture des fiançailles"
+  },
+  {
+   "id": "grand-septon",
+   "name": "le Grand Septon",
+   "present": true,
+   "role": "déclare nul le contrat de mariage"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "Mace Tyrell",
+   "present": true,
+   "role": "seigneur de Hautjardin, entre au Conseil"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": true,
+   "role": "entre dans la Garde"
+  },
+  {
+   "id": "garlan-tyrell",
+   "name": "ser Garlan le Preux",
+   "present": true,
+   "role": "frère aîné de Loras, demande la main de Margaery pour Joffrey"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery",
+   "present": false,
+   "role": "sœur des Tyrell, promise à Joffrey"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": true,
+   "role": "porte-parole du décret royal"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "lord Petyr Baelish",
+   "present": true,
+   "role": "reçoit Harrenhal et la suzeraineté du Trident"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "lancel",
+   "name": "ser Lancel",
+   "present": false,
+   "role": "reçoit le château de Darry, gravement blessé"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "dit agoniser d'une plaie au crâne"
+  },
+  {
+   "id": "hallyne",
+   "name": "Hallyne",
+   "present": true,
+   "role": "pyromant anobli sans terre"
+  },
+  {
+   "id": "philip-piedre",
+   "name": "ser Philip Pièdre",
+   "present": true,
+   "role": "tue lord Bryce Caron, devient lord"
+  },
+  {
+   "id": "lothor-brune",
+   "name": "Lothor Brune",
+   "present": true,
+   "role": "franc-coureur fait chevalier"
+  },
+  {
+   "id": "willit",
+   "name": "Willit",
+   "present": true,
+   "role": "homme d'armes de ser Harys Swyft, grièvement blessé"
+  },
+  {
+   "id": "josmyn-dombecq",
+   "name": "Josmyn Dombecq",
+   "present": true,
+   "role": "écuyer de quatorze ans, futur chevalier"
+  },
+  {
+   "id": "bryce-caron",
+   "name": "lord Bryce Caron",
+   "present": false,
+   "role": "tué en combat singulier"
+  },
+  {
+   "id": "chevalier-du-coeur-ardent",
+   "name": "le chevalier au surcot du cœur ardent",
+   "present": true,
+   "role": "prisonnier qui proclame Stannis roi, tué"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos",
+   "present": true,
+   "role": "organise la fuite de Sansa"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn Trant",
+   "present": true,
+   "role": "tue le chevalier"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn Payne",
+   "present": true,
+   "role": "emmène un prisonnier pour l'exécuter"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund",
+   "present": true,
+   "role": "garde le pont-levis"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": true,
+   "role": "un des trois Frères de la Garde"
+  },
+  {
+   "id": "paxter-redwyne",
+   "name": "Paxter Redwyne",
+   "present": true,
+   "role": "sire de La Treille, honoré"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère de Sansa, retient Jaime prisonnier"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "prisonnier de Robb"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "statut", "text": "Joffrey rompt publiquement ses fiançailles avec elle ; Cersei l'avertit de ne pas humilier le roi et de rester à la Cour comme gage.", "quote": "Pour l’heure, vous resterez à la Cour comme notre gage."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Soulagée d'être libérée de Joffrey, elle doit feindre la désolation d'une répudiée.", "quote": "Je suis délivrée de Joffrey."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Ser Dontos lui promet de la ramener chez elle la nuit des noces de Joffrey, pendant le banquet, et lui remet une résille d'argent aux améthystes noires.", "quote": "La nuit des noces de Joffrey. Après le banquet."},
-  {"subject": "joffrey", "type": "événement", "text": "Il se déclare lié à Sansa pour la forme, puis, après la rupture déclarée par le Grand Septon, accepte avec ostentation d'épouser Margaery Tyrell.", "quote": "J’épouserai votre chère sœur, et de grand gré, ser."},
-  {"subject": "joffrey", "type": "événement", "text": "Il remet à lord Tywin la gouvernance du royaume et la chaîne de la Main, et l'appelle Sauveur de la Ville.", "quote": "le proclamer Sauveur de la Ville"},
-  {"subject": "joffrey", "type": "événement", "text": "Il s'écorche le bras sur les pointes du trône de Fer en ordonnant la mort d'un prisonnier et est emporté par trois mestres.", "quote": "Il venait de s’écorcher le bras sur l’un des crocs acérés qui l’environnaient."},
-  {"subject": "joffrey", "type": "rumeur", "text": "Un chevalier fidèle à Stannis l'accuse d'être le fruit d'un inceste, de ne pas être le roi et de ronger le royaume.", "quote": "Sur le trône de Fer est assis l’abominable fruit d’un monstrueux inceste !"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Vêtu d'une armure d'acier rouge bruni à lion rugissant, il accepte la gouvernance du royaume jusqu'à la majorité du roi et siège à la table du Conseil à côté de Cersei.", "quote": "jusqu’à la majorité de Votre Majesté"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il fait taire la salle et ordonne d'un geste l'exécution du chevalier insolent, puis exige que les prisonniers se repentent sans scandale.", "quote": "Nous ne tolérerons plus de scandale."},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle demande au nom du Conseil que Joffrey renonce à Sansa, fille d'un homme exécuté pour forfaiture et sœur d'un rebelle, au profit de Margaery Tyrell.", "quote": "la fille d’un homme exécuté pour forfaiture mais la sœur d’un homme toujours en rébellion ouverte"},
-  {"subject": "grand-septon", "type": "événement", "text": "Il déclare nul le contrat de mariage avec Sansa : les crimes des Stark ont délié le roi de ses engagements.", "quote": "le contrat de mariage entre votre auguste personne et Sansa Stark est d’évidence nul et non avenu"},
-  {"subject": "mace-tyrell", "type": "statut", "text": "Sire de Hautjardin, il est fait membre du Conseil du roi et reçoit une chaîne de roses d'or.", "quote": "Votre désir est exaucé."},
-  {"subject": "loras-tyrell", "type": "statut", "text": "Il demande et obtient d'entrer dans la Garde du roi.", "quote": "daignez m’accorder l’honneur de servir dans votre Garde"},
-  {"subject": "garlan-tyrell", "type": "trait", "text": "Frère aîné de Loras de cinq ans, barbu, plus carré et moins fin ; il offre la main de sa sœur Margaery, dont le mariage avec Renly n'a pas été consommé.", "quote": "elle a conservé son innocence"},
-  {"subject": "margaery-tyrell", "type": "statut", "text": "Ancienne épouse de Renly Baratheon, elle est restée à Hautjardin et vient d'être mandée pour épouser Joffrey.", "quote": "Margaery Tyrell se trouve encore à Hautjardin"},
-  {"subject": "petyr-baelish", "type": "statut", "text": "Il reçoit Harrenhal avec la suzeraineté du Trident, pour lui et ses descendants ; Sansa juge le titre creux, les seigneurs riverains étant vassaux des Tully.", "quote": "exercer pleine et entière suzeraineté sur tout le Trident"},
-  {"subject": "philip-piedre", "type": "statut", "text": "Il devient lord Philip Pièdre et reçoit les terres de la maison Caron pour avoir tué lord Bryce Caron en combat singulier.", "quote": "ser Philip Pièdre, en tuant en combat singulier lord Bryce Caron"},
-  {"subject": "bryce-caron", "type": "événement", "text": "Il a été tué en combat singulier par ser Philip Pièdre.", "quote": "ser Philip Pièdre, en tuant en combat singulier lord Bryce Caron"},
-  {"subject": "lothor-brune", "type": "statut", "text": "Franc-coureur surnommé Croque-pomme, il est fait chevalier et recevra un domaine dans le Conflans.", "quote": "s’était acquis le sobriquet de Croque-pomme"},
-  {"subject": "josmyn-dombecq", "type": "statut", "text": "Écuyer d'au plus quatorze ans, il a abattu deux chevaliers et en a capturé deux autres ; il sera fait chevalier à l'âge requis.", "quote": "accédera à la chevalerie sitôt atteint l’âge requis"},
-  {"subject": "lancel", "type": "statut", "text": "Il reçoit le château et les droits de la maison Darry, éteinte ; sa blessure le menace de perdre le bras, voire la vie.", "quote": "sa blessure, à ce qu’on disait, le menaçait de perdre le bras, voire même la vie"},
-  {"subject": "hallyne", "type": "statut", "text": "Fait lord sans terres ni château, tout comme Varys.", "quote": "lordifia Hallyne le Pyromant mais sans le doter, nota-t-elle, ni de terres ni d’un castel"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "On dit que Tyrion agonise d'une plaie au crâne.", "quote": "Le Lutin lui-même passait pour agoniser d’une formidable plaie au crâne."},
-  {"subject": "dontos", "type": "relation", "text": "Il affirme que la reine ne laissera jamais partir Sansa, otage trop précieux, et que Joffrey pourrait la faire sienne ; il prétend que la résille est la vengeance de son père.", "quote": "C’est la justice que vous tenez là. C’est la vengeance de votre père."},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Jaime est prisonnier de Robb.", "quote": "Jaime Lannister était prisonnier de Robb"},
-  {"subject": "chevalier-du-coeur-ardent", "type": "événement", "text": "Prisonnier fidèle à Stannis, il proclame que Joffrey n'est pas le roi ; il est maîtrisé par les manteaux d'or et tué par ser Meryn sur un signe de Tywin.", "quote": "l’épée de ser Meryn lui perça la poitrine"}
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Joffrey rompt publiquement ses fiançailles avec elle ; Cersei l'avertit de ne pas humilier le roi et de rester à la Cour comme gage.",
+   "quote": "Pour l’heure, vous resterez à la Cour comme notre gage."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Soulagée d'être libérée de Joffrey, elle doit feindre la désolation d'une répudiée.",
+   "quote": "Je suis délivrée de Joffrey."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Ser Dontos lui promet de la ramener chez elle la nuit des noces de Joffrey, pendant le banquet, et lui remet une résille d'argent aux améthystes noires.",
+   "quote": "La nuit des noces de Joffrey. Après le banquet."
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il se déclare lié à Sansa pour la forme, puis, après la rupture déclarée par le Grand Septon, accepte avec ostentation d'épouser Margaery Tyrell.",
+   "quote": "J’épouserai votre chère sœur, et de grand gré, ser."
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il remet à lord Tywin la gouvernance du royaume et la chaîne de la Main, et l'appelle Sauveur de la Ville.",
+   "quote": "le proclamer Sauveur de la Ville"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il s'écorche le bras sur les pointes du trône de Fer en ordonnant la mort d'un prisonnier et est emporté par trois mestres.",
+   "quote": "Il venait de s’écorcher le bras sur l’un des crocs acérés qui l’environnaient."
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Un chevalier fidèle à Stannis l'accuse d'être le fruit d'un inceste, de ne pas être le roi et de ronger le royaume.",
+   "quote": "Sur le trône de Fer est assis l’abominable fruit d’un monstrueux inceste !"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Vêtu d'une armure d'acier rouge bruni à lion rugissant, il accepte la gouvernance du royaume jusqu'à la majorité du roi et siège à la table du Conseil à côté de Cersei.",
+   "quote": "jusqu’à la majorité de Votre Majesté"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il fait taire la salle et ordonne d'un geste l'exécution du chevalier insolent, puis exige que les prisonniers se repentent sans scandale.",
+   "quote": "Nous ne tolérerons plus de scandale."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle demande au nom du Conseil que Joffrey renonce à Sansa, fille d'un homme exécuté pour forfaiture et sœur d'un rebelle, au profit de Margaery Tyrell.",
+   "quote": "la fille d’un homme exécuté pour forfaiture mais la sœur d’un homme toujours en rébellion ouverte"
+  },
+  {
+   "subject": "grand-septon",
+   "type": "événement",
+   "text": "Il déclare nul le contrat de mariage avec Sansa : les crimes des Stark ont délié le roi de ses engagements.",
+   "quote": "le contrat de mariage entre votre auguste personne et Sansa Stark est d’évidence nul et non avenu"
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "statut",
+   "text": "Sire de Hautjardin, il est fait membre du Conseil du roi et reçoit une chaîne de roses d'or.",
+   "quote": "Votre désir est exaucé."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "statut",
+   "text": "Il demande et obtient d'entrer dans la Garde du roi.",
+   "quote": "daignez m’accorder l’honneur de servir dans votre Garde"
+  },
+  {
+   "subject": "garlan-tyrell",
+   "type": "trait",
+   "text": "Frère aîné de Loras de cinq ans, barbu, plus carré et moins fin ; il offre la main de sa sœur Margaery, dont le mariage avec Renly n'a pas été consommé.",
+   "quote": "elle a conservé son innocence"
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "statut",
+   "text": "Ancienne épouse de Renly Baratheon, elle est restée à Hautjardin et vient d'être mandée pour épouser Joffrey.",
+   "quote": "Margaery Tyrell se trouve encore à Hautjardin"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Il reçoit Harrenhal avec la suzeraineté du Trident, pour lui et ses descendants ; Sansa juge le titre creux, les seigneurs riverains étant vassaux des Tully.",
+   "quote": "exercer pleine et entière suzeraineté sur tout le Trident"
+  },
+  {
+   "subject": "philip-piedre",
+   "type": "statut",
+   "text": "Il devient lord Philip Pièdre et reçoit les terres de la maison Caron pour avoir tué lord Bryce Caron en combat singulier.",
+   "quote": "ser Philip Pièdre, en tuant en combat singulier lord Bryce Caron"
+  },
+  {
+   "subject": "bryce-caron",
+   "type": "événement",
+   "text": "Il a été tué en combat singulier par ser Philip Pièdre.",
+   "quote": "ser Philip Pièdre, en tuant en combat singulier lord Bryce Caron"
+  },
+  {
+   "subject": "lothor-brune",
+   "type": "statut",
+   "text": "Franc-coureur surnommé Croque-pomme, il est fait chevalier et recevra un domaine dans le Conflans.",
+   "quote": "s’était acquis le sobriquet de Croque-pomme"
+  },
+  {
+   "subject": "josmyn-dombecq",
+   "type": "statut",
+   "text": "Écuyer d'au plus quatorze ans, il a abattu deux chevaliers et en a capturé deux autres ; il sera fait chevalier à l'âge requis.",
+   "quote": "accédera à la chevalerie sitôt atteint l’âge requis"
+  },
+  {
+   "subject": "lancel",
+   "type": "statut",
+   "text": "Il reçoit le château et les droits de la maison Darry, éteinte ; sa blessure le menace de perdre le bras, voire la vie.",
+   "quote": "sa blessure, à ce qu’on disait, le menaçait de perdre le bras, voire même la vie"
+  },
+  {
+   "subject": "hallyne",
+   "type": "statut",
+   "text": "Fait lord sans terres ni château, tout comme Varys.",
+   "quote": "lordifia Hallyne le Pyromant mais sans le doter, nota-t-elle, ni de terres ni d’un castel"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "On dit que Tyrion agonise d'une plaie au crâne.",
+   "quote": "Le Lutin lui-même passait pour agoniser d’une formidable plaie au crâne."
+  },
+  {
+   "subject": "dontos",
+   "type": "relation",
+   "text": "Il affirme que la reine ne laissera jamais partir Sansa, otage trop précieux, et que Joffrey pourrait la faire sienne ; il prétend que la résille est la vengeance de son père.",
+   "quote": "C’est la justice que vous tenez là. C’est la vengeance de votre père."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Jaime est prisonnier de Robb.",
+   "quote": "Jaime Lannister était prisonnier de Robb"
+  },
+  {
+   "subject": "chevalier-du-coeur-ardent",
+   "type": "événement",
+   "text": "Prisonnier fidèle à Stannis, il proclame que Joffrey n'est pas le roi ; il est maîtrisé par les manteaux d'or et tué par ser Meryn sur un signe de Tywin.",
+   "quote": "l’épée de ser Meryn lui perça la poitrine"
+  }
  ],
  "houses": [
-  {"id": "tyrell", "fact": "Joffrey remet aux Tyrell une chaîne de roses d'or portant le lion Lannister en pendentif.", "quote": "Les roses, soutien du lion, déclara Joffrey", "seat": "hautjardin"},
-  {"id": "baelish", "fact": "Lord Baelish et ses descendants reçoivent Harrenhal et la suzeraineté du Trident.", "quote": "Lui-même et ses fils et petits-fils étant appelés à conserver cette dignité", "seat": "harrenhal"},
-  {"id": "darry", "fact": "La maison Darry est éteinte avec la mort d'un enfant ; ses château et droits passent à ser Lancel Lannister.", "quote": "éteinte en la personne d’un bambin qui avait péri au cours des affrontements"},
-  {"id": "caron", "fact": "Les terres, privilèges et revenus de la maison Caron passent à la maison Pièdre.", "quote": "à sa maison écherront les terres, privilèges et revenus de la maison Caron"}
+  {
+   "id": "tyrell",
+   "fact": "Joffrey remet aux Tyrell une chaîne de roses d'or portant le lion Lannister en pendentif.",
+   "quote": "Les roses, soutien du lion, déclara Joffrey",
+   "seat": "hautjardin"
+  },
+  {
+   "id": "baelish",
+   "fact": "Lord Baelish et ses descendants reçoivent Harrenhal et la suzeraineté du Trident.",
+   "quote": "Lui-même et ses fils et petits-fils étant appelés à conserver cette dignité",
+   "seat": "harrenhal"
+  },
+  {
+   "id": "darry",
+   "fact": "La maison Darry est éteinte avec la mort d'un enfant ; ses château et droits passent à ser Lancel Lannister.",
+   "quote": "éteinte en la personne d’un bambin qui avait péri au cours des affrontements"
+  },
+  {
+   "id": "caron",
+   "fact": "Les terres, privilèges et revenus de la maison Caron passent à la maison Pièdre.",
+   "quote": "à sa maison écherront les terres, privilèges et revenus de la maison Caron"
+  }
  ],
- "control": [
-  {"region": "royaume", "house": "lannister", "holder": "tywin-lannister", "text": "Joffrey confie à lord Tywin la gouvernance du royaume jusqu'à sa majorité ; il reste roi.", "quote": "d’assumer la gouvernance du royaume"}
- ],
+ "control": [],
  "omens": [],
  "reader_inferences": [],
  "identity_links": []

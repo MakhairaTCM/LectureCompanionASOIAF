@@ -1,0 +1,422 @@
+{
+ "id": "B3C09",
+ "book": 3,
+ "chapter": 9,
+ "pov": "Bran",
+ "pov_label": "Bran",
+ "summary_short": "Bran, réfugié avec Hodor et les Reed dans les ruines de la tour Éparse, revient d'un rêve de loup où il a vaincu une meute. Jojen veut gagner le Nord à pied pour trouver la corneille à trois yeux, et Bran, laissé libre de choisir, décide d'y aller.",
+ "summary": "Dans un rêve de loup, Bran gravit, sous la forme d'Été, une crête du Bois-aux-Loups, défait le chef d'une meute et s'apprête à dévorer la biche qu'elle avait abattue. Hodor le secoue et le ramène dans les caves de la tour Éparse. Jojen lui reproche d'être resté trop longtemps loup, d'avoir oublié de marquer un arbre, et lui fait redire qui il est. Meera rapporte grenouilles et truites, et les quatre compagnons mangent un ragoût. Jojen veut repartir dès le lendemain, à pied, vers la corneille à trois yeux, tandis que Meera juge le lieu sûr et préférerait se procurer des chevaux. Ils rappellent les dernières nouvelles de mestre Luwin sur la guerre dans le Nord. Bran propose de voler des chevaux ou un bateau pour rejoindre Robb, et personne ne suit son plan. Jojen lui explique son rêve du loup ailé retenu au sol et son impuissance à lui apprendre à voler. Meera rappelle leur serment de fidélité et lui laisse le choix. Bran pèse les refuges possibles puis demande qu'on l'emmène vers la corneille.",
+ "locations": [
+  {
+   "place_id": "tour-eparse",
+   "name": "La tour Éparse",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Tour Éparse est un bon refuge."
+  },
+  {
+   "place_id": "crete-du-bois-aux-loups",
+   "name": "Une crête du Bois-aux-Loups",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "La crête émergeait de la terre avec l'acuité d'une griffe"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "Bois-aux-Loups",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Prince du vert, prince du Bois-aux-Loups."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "De Winterfell en ruine, incendié, jonché de cadavres et déserté, ses gens épars aux quatre vents."
+  },
+  {
+   "place_id": "cryptes-de-winterfell",
+   "name": "Les cryptes de Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "emportées des cryptes funéraires de Winterfell"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "Le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "deux paludiers à mille lieues du Neck"
+  },
+  {
+   "place_id": "griseaux",
+   "name": "Griseaux",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Le trajet de Griseaux à Winterfell nous a paru interminable"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Tu veux gagner le Mur et y retrouver ta corneille à trois yeux."
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "Au-delà du Mur",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Au-delà du Mur, dis-tu."
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "voler un bateau et descendre la Blanchedague jusqu'à Blancport"
+  },
+  {
+   "place_id": "blanchedague",
+   "name": "La Blanchedague",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "voler un bateau et descendre la Blanchedague jusqu'à Blancport"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Cela nous permettrait de gagner Vivesaigues"
+  },
+  {
+   "place_id": "karhold",
+   "name": "Karhold",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Karhold était un château puissant"
+  },
+  {
+   "place_id": "castel-cerwyn",
+   "name": "Castel-Cerwyn",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Castel-Cerwyn était plus proche que Blancport"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tombés, Moat Cailin et Motte-la-Forêt"
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tombés, Moat Cailin et Motte-la-Forêt"
+  },
+  {
+   "place_id": "quart-torrhen",
+   "name": "Quart-Torrhen",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le gouverneur de Quart-Torrhen"
+  },
+  {
+   "place_id": "les-roches",
+   "name": "Les Roches",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Fer-nés du côté des Roches"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, caché avec ses compagnons, zoman"
+  },
+  {
+   "id": "ete",
+   "name": "Été",
+   "present": true,
+   "role": "loup-garou de Bran"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": true,
+   "role": "colosse simple d'esprit qui porte Bran"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen Reed",
+   "present": true,
+   "role": "paludier, rêveur vert"
+  },
+  {
+   "id": "meera-reed",
+   "name": "Meera Reed",
+   "present": true,
+   "role": "paludière, chasseuse"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "mort, ses dernières paroles sont rappelées"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère de Bran, évoqué"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "a tenu Winterfell avec ses Fer-nés"
+  },
+  {
+   "id": "batard-de-bolton",
+   "name": "le bâtard Bolton",
+   "present": false,
+   "role": "évoqué à l'est par Luwin"
+  },
+  {
+   "id": "cley-cerwyn",
+   "name": "Cley Cerwyn",
+   "present": false,
+   "role": "mort annoncé par Luwin"
+  },
+  {
+   "id": "lord-manderly",
+   "name": "lord Manderly",
+   "present": false,
+   "role": "seigneur de Blancport, évoqué"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Oncle Brandon",
+   "present": false,
+   "role": "dont l'épée est dans les cryptes"
+  },
+  {
+   "id": "rickard-stark",
+   "name": "lord Rickard",
+   "present": false,
+   "role": "grand-père de Bran, dont l'épée est dans les cryptes"
+  },
+  {
+   "id": "corneille-a-trois-yeux",
+   "name": "la corneille à trois yeux",
+   "present": false,
+   "role": "figure des rêves, attendue au nord"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "évoquée, a surnommé Jojen"
+  },
+  {
+   "id": "petits-fils-walder-frey",
+   "name": "les Walder",
+   "present": false,
+   "role": "pupilles évoqués par Bran"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Il passe pour mort, ce qui le protège tant que cela dure.",
+   "quote": "Aussi longtemps que Bran continue de passer pour mort, il ne risque rien."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il préfère la peau d'Été à la sienne et oublie, une fois loup, les consignes de Jojen.",
+   "quote": "Il préférait la peau d'Été à la sienne propre."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Il a neuf ans et ne se déplace que porté par Hodor.",
+   "quote": "Bran n'a qu'Hodor pour jambes."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Winterfell a été pris, incendié et déserté ; Bran et ses compagnons s'en sont éloignés.",
+   "quote": "De Winterfell en ruine, incendié, jonché de cadavres et déserté, ses gens épars aux quatre vents."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Il choisit de partir vers la corneille à trois yeux pour apprendre à voler.",
+   "quote": "S'il vous plaît, emmenez-moi vers la corneille."
+  },
+  {
+   "subject": "ete",
+   "type": "trait",
+   "text": "Plus grand que les loups ordinaires, il obtient en rêve de Bran la soumission du chef d'une meute.",
+   "quote": "Il se soumettait."
+  },
+  {
+   "subject": "ete",
+   "type": "trait",
+   "text": "Il s'éloigne longuement et ne rentre qu'à l'aube.",
+   "quote": "Été ne serait de retour qu'à l'aube."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "trait",
+   "text": "Il a treize ans, paraît plus âgé et fait des rêves verts qui se réalisent toujours.",
+   "quote": "Des rêves qui se réalisaient invariablement."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "événement",
+   "text": "Il est venu à Winterfell après un rêve de loup ailé enchaîné par la pierre.",
+   "quote": "J'ai rêvé d'un loup ailé qu'attachaient à la terre des chaînes de pierre, et je suis venu à Winterfell pour le libérer."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "statut",
+   "text": "Il se dit simple garçon qui rêve, non vervoyant.",
+   "quote": "Juste un garçon qui rêve."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "trait",
+   "text": "Il décrit les vervoyants comme zomans capables d'emprunter les yeux des arbres-cœurs.",
+   "quote": "emprunter les yeux des arbres-cœurs pour déchiffrer la vérité cachée sous les dehors du monde"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "événement",
+   "text": "Il veut repartir vers le Nord à pied, car la corneille à trois yeux y attend.",
+   "quote": "Quelque part au nord, la corneille à trois yeux nous attend."
+  },
+  {
+   "subject": "meera-reed",
+   "type": "trait",
+   "text": "Elle a seize ans, est petite et chasse au trident à grenouilles et au filet.",
+   "quote": "ses armes de combat favorites étaient le mince trident à grenouilles"
+  },
+  {
+   "subject": "meera-reed",
+   "type": "relation",
+   "text": "Elle rappelle que les Reed ont juré fidélité à Bran, héritier de leur roi.",
+   "quote": "Nous vous avons juré notre foi par la terre et par l'eau, par le bronze et le fer, par la glace et le feu."
+  },
+  {
+   "subject": "meera-reed",
+   "type": "événement",
+   "text": "Elle propose de laisser à Bran le choix du chemin.",
+   "quote": "Ordonnez, et vos serviteurs vous obéiront."
+  },
+  {
+   "subject": "hodor",
+   "type": "trait",
+   "text": "Colosse de sept pieds, il ignore sa force et répète son nom.",
+   "quote": "il avait sept pieds de haut, il ne savait rien de sa force"
+  },
+  {
+   "subject": "hodor",
+   "type": "événement",
+   "text": "Il tire Bran de son rêve de loup en le secouant.",
+   "quote": "fredonnait Hodor tout en le secouant tendrement par les épaules"
+  },
+  {
+   "subject": "hodor",
+   "type": "statut",
+   "text": "Il manie une vieille épée de fer prise aux cryptes de Winterfell.",
+   "quote": "Beaucoup plus ancienne et en fer, énorme et pesant des tonnes, celle d'Hodor était émoussée par des siècles de rouille"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Avant de mourir, il a annoncé la chute de Moat Cailin et de Motte-la-Forêt et la mort de l'héritier Cerwyn et du gouverneur de Quart-Torrhen.",
+   "quote": "Tombés, Moat Cailin et Motte-la-Forêt, morts, l'héritier Cerwyn et le gouverneur de Quart-Torrhen."
+  },
+  {
+   "subject": "cley-cerwyn",
+   "type": "événement",
+   "text": "Mestre Luwin a annoncé sa mort.",
+   "quote": "mestre Luwin leur avait annoncé la mort de Cley Cerwyn."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Bran et ses compagnons se sont cachés dans les cryptes pour échapper à son pouvoir et à celui de ses Fer-nés.",
+   "quote": "leur cachette pour se soustraire au pouvoir de Theon Greyjoy et de ses Fer-nés"
+  },
+  {
+   "subject": "batard-de-bolton",
+   "type": "rumeur",
+   "text": "Selon Luwin mourant, il est à l'est.",
+   "quote": "à l'est, le bâtard Bolton"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Bran croit que Robb reviendra bientôt du sud et chassera les Fer-nés.",
+   "quote": "Robb reviendra bientôt du sud, je le sais."
+  },
+  {
+   "subject": "lord-manderly",
+   "type": "trait",
+   "text": "Bran se souvient de lui comme d'un seigneur amical lors de la fête des moissons.",
+   "quote": "Il s'est montré fort amical, lors de la fête des moissons."
+  }
+ ],
+ "houses": [
+  {
+   "id": "karstark",
+   "fact": "Bran pense que les Karstark seraient loyaux et que Karhold est un château puissant.",
+   "quote": "Karhold était un château puissant",
+   "seat": "karhold"
+  },
+  {
+   "id": "manderly",
+   "fact": "Le siège de lord Manderly est Blancport.",
+   "quote": "C'est là que siège ce gras-double de lord Manderly.",
+   "seat": "blancport"
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Jojen a rêvé de la mort de Bran, qui n'est pas mort, du moins au sens où l'entend Bran.",
+   "quote": "À part qu'il a rêvé ma mort, et que je ne suis pas mort."
+  },
+  {
+   "text": "Une corneille à trois yeux hante les rêves de Bran et lui ordonne de voler.",
+   "quote": "la corneille à trois yeux qui hantait certains de ses rêves"
+  }
+ ],
+ "reader_inferences": [
+  {
+   "text": "Les rêves de Jojen (un loup ailé) et ceux de Bran (une corneille qui lui dit de voler) convergent vers la même figure, au nord.",
+   "subjects": [
+    "bran-stark",
+    "jojen-reed",
+    "corneille-a-trois-yeux"
+   ],
+   "evidence": [
+    "B3C09"
+   ],
+   "note": "Jojen dit que la corneille attend au nord ; Bran la voit dans ses rêves."
+  }
+ ],
+ "identity_links": []
+}

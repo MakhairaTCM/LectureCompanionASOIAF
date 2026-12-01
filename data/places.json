@@ -1625,5 +1625,111 @@
   "r": 0.8,
   "region": "conflans",
   "kind": "zone"
+ },
+ "caverne-de-la-cascade": {
+  "name": "La caverne derrière la cascade",
+  "lonlat": [
+   14.0,
+   40.9
+  ],
+  "r": 0.15,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "la-ruffurque": {
+  "name": "La Ruffurque",
+  "lonlat": [
+   14.8,
+   9.8
+  ],
+  "r": 0.6,
+  "region": "conflans",
+  "kind": "riviere"
+ },
+ "auberge-incendiee-ruffurque": {
+  "name": "L'auberge incendiée de la Ruffurque",
+  "lonlat": [
+   14.6,
+   9.7
+  ],
+  "r": 0.08,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "collines-nord-harrenhal": {
+  "name": "Les collines au nord d'Harrenhal",
+  "lonlat": [
+   16.9,
+   9.2
+  ],
+  "r": 0.5,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "trident": {
+  "name": "Le Trident",
+  "lonlat": [
+   17.2,
+   10.0
+  ],
+  "r": 1.0,
+  "region": "conflans",
+  "kind": "riviere"
+ },
+ "piques-du-roi-triton": {
+  "name": "Les piques du roi triton",
+  "lonlat": [
+   20.4,
+   3.6
+  ],
+  "r": 0.4,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "crypte-aux-vierges": {
+  "name": "La Crypte-aux-Vierges",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "longtertre": {
+  "name": "Longtertre",
+  "lonlat": [
+   15.0,
+   35.0
+  ],
+  "r": 0.5,
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "mer-entre-qarth-et-pentos": {
+  "name": "La mer, entre Qarth et Pentos",
+  "lonlat": [
+   62.0,
+   -22.0
+  ],
+  "r": 14.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "tour-eparse": {
+  "name": "La tour Éparse",
+  "lonlat": [
+   16.0,
+   30.5
+  ],
+  "r": 0.4,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "crete-du-bois-aux-loups": {
+  "name": "Une crête du Bois-aux-Loups",
+  "lonlat": [
+   16.6,
+   31.2
+  ],
+  "r": 0.3,
+  "region": "nord",
+  "kind": "zone"
  }
 }

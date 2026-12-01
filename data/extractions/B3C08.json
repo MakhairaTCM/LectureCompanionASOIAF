@@ -1,0 +1,670 @@
+{
+ "id": "B3C08",
+ "book": 3,
+ "chapter": 8,
+ "pov": "Daenerys",
+ "pov_label": "Daenerys",
+ "summary_short": "Encalminée sur le Balerion en route de Qarth vers Pentos, Daenerys écoute Arstan parler de ses ancêtres, puis Jorah lui dit se méfier d'Illyrio et de ses hommes et lui propose de se détourner vers Astapor pour acheter des Immaculés. Il l'embrasse et lui explique à sa manière le dragon à trois têtes.",
+ "summary": "Le Balerion et deux galères d'Illyrio, encalminés depuis six jours, avancent à la rame vers Pentos tandis que Daenerys regarde ses trois dragons voler, plus heureuse qu'elle ne l'a jamais été. Elle se remémore sa naissance pendant une tempête à Peyredragon et son frère Viserys. Sur le gaillard d'avant, Jorah et Arstan Barbe-Blanche parlent de la longévité des dragons, et Arstan évoque Fossedragon, où les dragons royaux captifs n'atteignirent jamais la taille de leurs aïeux. Interrogé sur le roi Aerys et le prince Rhaegar, Arstan répond avec prudence, sous les rebuffades de Jorah qui le prend en aversion. Une fois Arstan parti, Jorah prévient Daenerys qu'il est trop beau discoureur pour un écuyer, et Daenerys passe en revue ses ennemis, des Dothrakis à Quaithe. Le vent revient et les voiles se gonflent. Le soir, Jorah lui dit se méfier de Belwas, d'Arstan et d'Illyrio, en rappelant les trois trahisons prédites à Qarth. Il lui propose de détourner la flotte vers la baie des Serfs, d'acheter des Immaculés à Astapor avec les marchandises des navires, et lui conte l'histoire des Trois Mille de Qohor. Daenerys décide d'ordonner au capitaine de cingler vers Astapor. Jorah l'embrasse alors, interprète le dragon à trois têtes comme trois dragons et trois cavaliers, et se propose comme époux.",
+ "locations": [
+  {
+   "place_id": "mer-entre-qarth-et-pentos",
+   "name": "La mer, à bord du Balerion",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "debout sur le gaillard d'avant d'où elle contemplait ses dragons s'ébattre"
+  },
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "le jour où l'on avait appareillé de Qarth"
+  },
+  {
+   "place_id": "pentos",
+   "name": "Pentos",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "c'était à destination de l'enfer et non de Pentos que les trois navires les emportaient"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "elle était venue hurlante au monde à Peyredragon"
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Au cours d'un voyage à Braavos, un jour"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "À Port-Réal, vos ancêtres avaient bâti pour leurs dragons une forteresse surmontée d'un dôme."
+  },
+  {
+   "place_id": "fossedragon",
+   "name": "Fossedragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Fossedragon, tel est son nom, se dresse toujours au sommet de la colline de Rhaenys, mais à l'état de ruines."
+  },
+  {
+   "place_id": "colline-de-rhaenys",
+   "name": "La colline de Rhaenys",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Fossedragon, tel est son nom, se dresse toujours au sommet de la colline de Rhaenys, mais à l'état de ruines."
+  },
+  {
+   "place_id": "salle-du-trone",
+   "name": "La salle du trône",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "j'ai déambulé sous les crânes de dragons qui vous toisaient alors sur les parois de la salle du Trône"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Arstan avait vu ser Jorah combattre à Port-Lannis"
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "on avait déjà tenté de l'empoisonner, à Vaes Dothrak"
+  },
+  {
+   "place_id": "palais-des-poussieres",
+   "name": "L'hôtel des Nonmourants",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "les Nonmourants brûlés dans leur palais des Poussières"
+  },
+  {
+   "place_id": "meeren",
+   "name": "Meeren",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dressé pour la lutte dans les arènes de Meeren"
+  },
+  {
+   "place_id": "astapor",
+   "name": "Astapor",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Astapor vous vendra des Immaculés."
+  },
+  {
+   "place_id": "baie-des-serfs",
+   "name": "La baie des Serfs",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Commandez à Groleo de se détourner vers la baie des Serfs."
+  },
+  {
+   "place_id": "qohor",
+   "name": "Qohor",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Connaissez-vous l'histoire des Trois Mille de Qohor ?"
+  },
+  {
+   "place_id": "desert-rouge",
+   "name": "Le désert rouge",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "J'aurais dû vous embrasser dans le désert rouge, chaque nuit, chaque jour."
+  },
+  {
+   "place_id": "vaes-tolorro",
+   "name": "Vaes Tolorro",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "J'aurais dû vous embrasser à Qarth, à Vaes Tolorru."
+  }
+ ],
+ "movement": {
+  "character": "daenerys-targaryen",
+  "from": "qarth",
+  "to": "pentos",
+  "note": "Daenerys navigue de Qarth vers Pentos sur le Balerion et ses deux galères d'escorte ; elle décide en fin de chapitre de se détourner vers Astapor."
+ },
+ "characters": [
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, voyage vers Pentos avec ses dragons"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "chevalier exilé, conseiller de Daenerys"
+  },
+  {
+   "id": "arstan-barbe-blanche",
+   "name": "Arstan Barbe-Blanche",
+   "present": true,
+   "role": "vieil écuyer de Belwas"
+  },
+  {
+   "id": "belwas-le-fort",
+   "name": "Belwas le Fort",
+   "present": true,
+   "role": "eunuque, ancien esclave de combat, garde du corps"
+  },
+  {
+   "id": "groleo",
+   "name": "Groleo",
+   "present": true,
+   "role": "capitaine pentoshi du Balerion"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "chambrière de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "chambrière de Daenerys"
+  },
+  {
+   "id": "drogon",
+   "name": "Drogon",
+   "present": true,
+   "role": "dragon noir"
+  },
+  {
+   "id": "rhaegal",
+   "name": "Rhaegal",
+   "present": true,
+   "role": "dragon vert et bronze"
+  },
+  {
+   "id": "viserion",
+   "name": "Viserion",
+   "present": true,
+   "role": "dragon crème et or"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère défunt de Daenerys, souvenir"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "maître Illyrio",
+   "present": false,
+   "role": "marchand de Pentos, propriétaire des navires"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère aîné de Daenerys, évoqué par Arstan"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "le roi Aerys",
+   "present": false,
+   "role": "père de Daenerys, évoqué"
+  },
+  {
+   "id": "reine-rhaella",
+   "name": "la reine Rhaella",
+   "present": false,
+   "role": "mère de Rhaegar, évoquée"
+  },
+  {
+   "id": "willem-darry",
+   "name": "ser Willem Darry",
+   "present": false,
+   "role": "maître d'armes cité dans l'histoire de Rhaegar"
+  },
+  {
+   "id": "myles-mouton",
+   "name": "Myles Mouton",
+   "present": false,
+   "role": "premier écuyer de Rhaegar"
+  },
+  {
+   "id": "richard-lonbec",
+   "name": "Richard Lonbec",
+   "present": false,
+   "role": "écuyer de Rhaegar"
+  },
+  {
+   "id": "lord-connington",
+   "name": "le jeune lord Connington",
+   "present": false,
+   "role": "proche de Rhaegar"
+  },
+  {
+   "id": "arthur-dayne",
+   "name": "ser Arthur Dayne",
+   "present": false,
+   "role": "plus vieil ami de Rhaegar, l'Épée du Matin"
+  },
+  {
+   "id": "balerion",
+   "name": "Balerion la Terreur Noire",
+   "present": false,
+   "role": "dragon d'Aegon, évoqué"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon le Conquérant",
+   "present": false,
+   "role": "ancêtre de Daenerys, évoqué"
+  },
+  {
+   "id": "rhaenys",
+   "name": "Rhaenys",
+   "present": false,
+   "role": "sœur et épouse d'Aegon, évoquée"
+  },
+  {
+   "id": "visenya",
+   "name": "Visenya",
+   "present": false,
+   "role": "sœur et épouse d'Aegon, évoquée"
+  },
+  {
+   "id": "lynce",
+   "name": "Lynce Hightower",
+   "present": false,
+   "role": "seconde épouse de Jorah, souvenir"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "name": "Mirri Maz Duur",
+   "present": false,
+   "role": "maegi, première des trahisons prédites"
+  },
+  {
+   "id": "pyat-pree",
+   "name": "Pyat Pree",
+   "present": false,
+   "role": "conjurateur de Qarth, ennemi"
+  },
+  {
+   "id": "xaro-xhoan-daxos",
+   "name": "Xaro Xhoan Daxos",
+   "present": false,
+   "role": "marchand de Qarth, évoqué"
+  },
+  {
+   "id": "quaithe",
+   "name": "Quaithe de l'Ombre",
+   "present": false,
+   "role": "femme masquée, évoquée"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "l'Usurpateur",
+   "present": false,
+   "role": "roi défunt, évoqué"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, fils de l'Usurpateur, évoqué"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": false,
+   "role": "époux défunt de Daenerys, évoqué"
+  },
+  {
+   "id": "khal-temmo",
+   "name": "Khal Temmo",
+   "present": false,
+   "role": "khal tué devant Qohor, histoire racontée par Jorah"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle aime la mer, les dauphins et les marins, alors que ses Dothrakis la craignent.",
+   "quote": "Elle adorait la mer, enfin."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle porte le surnom de Daenerys du Typhon, car elle est née à Peyredragon pendant une tornade exceptionnelle.",
+   "quote": "elle était venue hurlante au monde à Peyredragon"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle voyage de Qarth vers Pentos sur trois navires envoyés à sa recherche par Illyrio.",
+   "quote": "deux des navires expédiés à la recherche de Daenerys par maître Illyrio"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle ne possède pour tout bien que la couronne offerte par la Fraternité tourmaline.",
+   "quote": "je ne possède rien d'autre que la couronne offerte par la Fraternité tourmaline."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle estime qu'une reine doit écouter chacun, grands et petits, probes et vénaux.",
+   "quote": "Une reine se doit d'écouter un chacun"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "On a déjà tenté de l'empoisonner à Vaes Dothrak ; Jorah l'a sauvée de l'empoisonneur et Arstan de la manticore.",
+   "quote": "Ser Jorah m'a sauvée de l'empoisonneur, et Arstan Barbe-Blanche de la manticore."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle a pour ennemis la plupart des Dothrakis, dont les anciens kos de Khal Drogo qui mènent leurs propres khalasars.",
+   "quote": "Les anciens kos de Khal Drogo menaient désormais leurs propres khalasars"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle tient ses dragons pour ses enfants et se croit, selon la maegi, condamnée à n'en point avoir d'autres.",
+   "quote": "si la maegi n'en a menti, jamais je n'en aurai d'autres."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle a choisi dracarys comme mot d'ordre commandant le feu aux dragons, pour qu'on ne le prononce pas par hasard.",
+   "quote": "Je l'ai délibérément choisi pour mot d'ordre afin que personne ne risque de le prononcer par hasard."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle décide d'ordonner au capitaine de mettre le cap sur Astapor.",
+   "quote": "Je vais aller trouver tout de suite le capitaine et lui commander de mettre le cap sur Astapor."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Après le baiser de Jorah, elle pense qu'il ne devrait pas agir ainsi, puisqu'elle est sa reine.",
+   "quote": "Il ne devrait pas faire ça, je suis sa reine, pas sa garce."
+  },
+  {
+   "subject": "drogon",
+   "type": "trait",
+   "text": "C'est le plus téméraire des trois dragons : premier à voler de bateau en bateau et premier à tuer.",
+   "quote": "le premier à tuer, aussi."
+  },
+  {
+   "subject": "drogon",
+   "type": "événement",
+   "text": "Il grandit vite ; Daenerys pense qu'il sera assez grand pour être monté dans un an ou deux.",
+   "quote": "Encore un an, peut-être deux, et il sera de taille à être monté."
+  },
+  {
+   "subject": "rhaegal",
+   "type": "trait",
+   "text": "Il est de teinte bronze d'automne et vert d'été, et de la taille d'un petit chien, comme Viserion.",
+   "quote": "Bronzes d'automne et verts d'été distinguaient Rhaegal."
+  },
+  {
+   "subject": "viserion",
+   "type": "trait",
+   "text": "Ses écailles sont couleur de crème fraîche, avec des cornes et une crête d'or sombre.",
+   "quote": "Les écailles de Viserion avaient la couleur de la crème fraîche"
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "trait",
+   "text": "Son nom d'usage, Barbe-Blanche, lui vient de Belwas, et il sert celui-ci comme écuyer.",
+   "quote": "Arstan de son vrai nom, l'écuyer chenu devait son sobriquet à Belwas le Fort"
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "statut",
+   "text": "Il dit avoir séjourné à Port-Réal pour son service sous le roi Aerys.",
+   "quote": "j'ai séjourné quelque temps à Port-Réal pour mon service, à l'époque où régnait le roi Aerys"
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "rumeur",
+   "text": "Selon Jorah, Arstan est trop vieux et trop beau discoureur pour être l'écuyer de Belwas, et il cherche à la leurrer.",
+   "quote": "Il est trop vieux pour être écuyer et trop beau discoureur pour servir ce butor d'eunuque."
+  },
+  {
+   "subject": "belwas-le-fort",
+   "type": "statut",
+   "text": "C'est un ancien esclave dressé pour la lutte dans les arènes de Meeren, envoyé par Illyrio comme garde du corps, selon ce qu'il prétend.",
+   "quote": "Belwas le Fort n'était jamais qu'un ancien esclave élevé, dressé pour la lutte dans les arènes de Meeren."
+  },
+  {
+   "subject": "belwas-le-fort",
+   "type": "trait",
+   "text": "Daenerys le juge colossal mais puéril, et un médiocre protecteur.",
+   "quote": "Mais tout cela ne l'empêchait pas d'être également puéril."
+  },
+  {
+   "subject": "groleo",
+   "type": "statut",
+   "text": "Pentoshi comme son maître Illyrio, il commande le Balerion et a d'abord craint les dragons à bord.",
+   "quote": "Aussi vieux Pentoshi que son maître, Illyrio Mopatis, Groleo s'était effaré"
+  },
+  {
+   "subject": "groleo",
+   "type": "événement",
+   "text": "Il a cédé sa cabine à Daenerys.",
+   "quote": "les reines ont la préséance sur les capitaines"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "trait",
+   "text": "Daenerys le juge devenu cruel et pusillanime, mais regrette parfois le frère qui lui racontait les Sept Couronnes.",
+   "quote": "il lui arrivait néanmoins par moments de le regretter"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "statut",
+   "text": "Daenerys le considère comme roi, Viserys troisième du nom, bien qu'il n'ait jamais régné.",
+   "quote": "Il était roi, même s'il ne régna jamais."
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "statut",
+   "text": "D'après Jorah, les bateaux, leurs capitaines et leurs équipages, comme Belwas et Arstan, appartiennent à Illyrio.",
+   "quote": "Belwas le Fort et Arstan sont aussi des hommes à Illyrio, pas à vous."
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "relation",
+   "text": "Daenerys le tient pour un protecteur et un ami de la maison Targaryen.",
+   "quote": "Maître Illyrio m'a protégée, par le passé."
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "rumeur",
+   "text": "Jorah doute de lui : il n'est pas né fortuné et nul ne s'enrichit par bonté.",
+   "quote": "Il n'est pas né fortuné."
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "rumeur",
+   "text": "Selon Belwas, Illyrio a pleuré à l'annonce de la mort de Viserys.",
+   "quote": "Belwas prétend qu'il a pleuré, quand il a appris la mort de mon frère."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Daenerys le juge son ami le plus loyal ; Arstan l'avait vu gagner un tournoi à Port-Lannis, la faveur d'une dame au bras.",
+   "quote": "Arstan avait vu ser Jorah combattre à Port-Lannis et finalement, la faveur d'une dame au bras, remporter le tournoi."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il lui propose de se détourner vers la baie des Serfs pour acheter des Immaculés à Astapor, puis de gagner Pentos par voie de terre.",
+   "quote": "Astapor vous vendra des Immaculés."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il embrasse Daenerys, lui dit qu'elle peut prendre des époux et se désigne comme le plus fidèle.",
+   "quote": "il n'existe au monde aucun homme qui vous sera jamais moitié si fidèle que moi."
+  },
+  {
+   "subject": "lynce",
+   "type": "relation",
+   "text": "Seconde épouse de Jorah, belle et bien née, elle l'a ruiné puis abandonné.",
+   "quote": "mais qui l'avait ruiné puis abandonné"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "relation",
+   "text": "Selon Arstan, il eut pour écuyers Myles Mouton puis Richard Lonbec, et son plus vieil ami était Arthur Dayne.",
+   "quote": "son plus vieil ami était Arthur Dayne"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "trait",
+   "text": "Arstan le décrit comme capable, résolu, réfléchi, scrupuleux et tenace.",
+   "quote": "Capable. Ce par-dessus tout."
+  },
+  {
+   "subject": "rhaegar",
+   "type": "événement",
+   "text": "Selon Arstan, après une découverte dans ses livres, il se présenta au maître d'armes pour devenir guerrier.",
+   "quote": "J'aurai besoin d'une armure et d'une épée. Il semble que je dois être un guerrier."
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "trait",
+   "text": "Selon Arstan, Aerys pouvait être aimable, mais très dur envers ceux qu'il croyait ses ennemis.",
+   "quote": "Elle pouvait faire preuve d'une très grande dureté vis-à-vis de ceux qu'Elle croyait être ses ennemis."
+  },
+  {
+   "subject": "reine-rhaella",
+   "type": "rumeur",
+   "text": "On soupçonnait qu'elle avait avalé des livres et une chandelle en portant Rhaegar, tant il lisait tôt.",
+   "quote": "l'on soupçonnait la reine Rhaella d'avoir avalé des livres et une chandelle"
+  },
+  {
+   "subject": "willem-darry",
+   "type": "statut",
+   "text": "Il était maître d'armes à la cour d'Aerys.",
+   "quote": "marcha tout droit sur le maître d'armes, ser Willem Darry"
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "trait",
+   "text": "Viserys le tenait pour le seul chevalier du royaume à égaler Rhaegar.",
+   "quote": "Il disait que ser Arthur était le seul chevalier du royaume à égaler notre frère."
+  },
+  {
+   "subject": "balerion",
+   "type": "trait",
+   "text": "Il avait deux cents ans à sa mort et pouvait gober un aurochs entier.",
+   "quote": "Il était d'une taille si formidable qu'il pouvait gober un aurochs entier."
+  },
+  {
+   "subject": "aegon-le-conquerant",
+   "type": "événement",
+   "text": "Il montait Balerion, Rhaenys Meraxès et Visenya Vaghar, d'après Jorah ; Rhaenys et Visenya étaient ses sœurs et épouses.",
+   "quote": "Balerion, Meraxès et Vaghar, montés par Aegon, Rhaenys et Visenya."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "événement",
+   "text": "Daenerys la compte comme la première trahison prédite et rappelle qu'elle a péri sur le bûcher.",
+   "quote": "Mirri Maz Duur fut la première."
+  },
+  {
+   "subject": "pyat-pree",
+   "type": "relation",
+   "text": "Pour venger les Nonmourants brûlés, il a envoyé un Navré contre Daenerys.",
+   "quote": "le conjurateur Pyat Pree avait dépêché contre elle un Navré."
+  },
+  {
+   "subject": "xaro-xhoan-daxos",
+   "type": "relation",
+   "text": "Daenerys espère ne pas subir son hostilité, car elle a rebuté sa convoitise des dragons.",
+   "quote": "bien qu'elle eût rebuté sa convoitise des dragons"
+  },
+  {
+   "subject": "quaithe",
+   "type": "relation",
+   "text": "Daenerys ignore si elle est une ennemie ou une amie dangereuse.",
+   "quote": "Une ennemie de plus, ou simplement une amie dangereuse ?"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Il avait promis terres et seigneurie à qui tuerait Daenerys ; elle le dit mort.",
+   "quote": "L'Usurpateur n'avait-il pas promis terres et seigneurie à qui la tuerait ?"
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Il a succédé à son père, et Jorah juge qu'un fils paie les dettes de son père.",
+   "quote": "Mais son fils lui a succédé."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "relation",
+   "text": "Ses baisers étaient les seuls que Daenerys eût reçus avant celui de Jorah.",
+   "quote": "les baisers de Khal Drogo étaient les seuls qu'elle eût jamais reçus"
+  },
+  {
+   "subject": "khal-temmo",
+   "type": "événement",
+   "text": "Selon Jorah, il mourut avec ses fils devant Qohor, face aux Trois Mille Immaculés.",
+   "quote": "plus de douze mille Dothrakis gisaient morts sur le champ de bataille, y inclus Khal Temmo"
+  }
+ ],
+ "houses": [
+  {
+   "id": "targaryen",
+   "fact": "Ses dragons, dressés pour la guerre, mouraient à la guerre.",
+   "quote": "Dressés pour la guerre, ils mouraient à la guerre."
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Les conjurateurs de Qarth ont prédit à Daenerys trois trahisons : pour le sang, pour l'or et pour l'amour. Daenerys y voit Mirri Maz Duur comme première ; Jorah juge les deux autres imminentes.",
+   "quote": "L'une pour le sang, l'une pour l'or, et l'une pour l'amour."
+  },
+  {
+   "text": "Jorah donne comme sens à la formule des conjurateurs le dragon tricéphale des Targaryen : trois dragons et trois cavaliers.",
+   "quote": "le dragon a trois têtes"
+  }
+ ],
+ "reader_inferences": [
+  {
+   "text": "Les détails qu'Arstan donne sur la cour d'Aerys et sur Rhaegar, joints à l'hostilité de Jorah, laissent penser qu'il pourrait être plus qu'un simple écuyer, sans que le texte le confirme.",
+   "subjects": [
+    "arstan-barbe-blanche"
+   ],
+   "evidence": [
+    "B3C08"
+   ],
+   "note": "Jorah avance qu'aucun écuyer n'oserait parler ainsi à la reine ; Daenerys répond qu'il parle sur son ordre."
+  }
+ ],
+ "identity_links": []
+}

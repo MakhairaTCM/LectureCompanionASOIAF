@@ -1,0 +1,80 @@
+{
+ "id": "B3C03",
+ "book": 3,
+ "chapter": 3,
+ "pov": "Arya",
+ "pov_label": "Arya",
+ "summary_short": "Arya s'enfuit d'Harrenhal avec Tourte-Chaude et Gendry, après avoir tué une sentinelle et volé une carte, un poignard et des chevaux. Elle cherche à gagner Vivesaigues en suivant le nord, sans savoir si elle est sur la bonne route.",
+ "summary": "Arya, Tourte-Chaude et Gendry quittent Harrenhal de nuit sous la pluie, avec des chevaux, des épées, des vivres et une carte volés dans la loggia de Roose Bolton. Arya sait qu'on les poursuivra et imagine Walton Jarret d'acier ou Varshé Hèvre et ses Braves Compaings sur leurs traces. Elle quitte les chemins, suit des lits de ruisseaux et brouille la piste. Elle récite une litanie de noms et se rassure en pensant aux leçons de Syrio Forel et à la formule de Jaqen H'ghar. Sur la carte, elle vise le Trident puis Vivesaigues, mais les garçons doutent qu'ils aillent vraiment vers le nord. Ils traversent plusieurs ruisseaux sans pouvoir les identifier. Épuisés, ils refusent le feu, et Gendry doit réveiller Arya qui s'est endormie en selle. Cette nuit-là, Arya rêve qu'elle est un loup qui chasse ses poursuivants.",
+ "locations": [
+  {"place_id": "harrenhal", "name": "Harrenhal", "role": "principal", "precision": "exacte", "quote": "Le ciel était aussi noir que, derrière eux, les remparts d'Harrenhal"},
+  {"place_id": "collines-nord-harrenhal", "name": "Les collines au nord d'Harrenhal", "role": "principal", "precision": "zone", "note": "Collines, ravins et ruisseaux traversés dans la nuit et la journée suivante.", "quote": "plus on avançait, plus se vallonnait la région"},
+  {"place_id": "oeildieu", "name": "Le lac", "role": "mentionné", "precision": "zone", "quote": "afin de s'éloigner au plus tôt du lac"},
+  {"place_id": "village-incendie-conflans", "name": "Un village incendié", "role": "principal", "precision": "zone", "quote": "Un village incendié se rencontra par la suite"},
+  {"place_id": "trident", "name": "Le Trident", "role": "destination", "precision": "zone", "quote": "Le Trident. » Elle déroula la carte volée pour leur montrer."},
+  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "destination", "precision": "exacte", "quote": "Une fois à Vivesaigues, on ne risque plus rien."},
+  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "Le sire de Fort-Terreur ne se lancerait pas à leurs trousses en personne."},
+  {"place_id": "port-real", "name": "Port-Réal", "role": "souvenir", "precision": "exacte", "quote": "Yoren avait eu beau leur donner des montures, au départ de Port-Réal"}
+ ],
+ "movement": {"character": "arya-stark", "from": "harrenhal", "to": "collines-nord-harrenhal", "note": "Arya, Tourte et Gendry fuient Harrenhal vers le nord à travers collines et ruisseaux."},
+ "characters": [
+  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, évadée d'Harrenhal"},
+  {"id": "tourte-chaude", "name": "Tourte", "present": true, "role": "compagnon d'Arya, mauvais cavalier"},
+  {"id": "gendry", "name": "Gendry", "present": true, "role": "compagnon d'Arya, apprenti forgeron"},
+  {"id": "sentinelle-de-la-poterne", "name": "la sentinelle de la poterne arrière", "present": false, "role": "garde égorgé par Arya"},
+  {"id": "roose-bolton", "name": "lord Bolton", "present": false, "role": "sire de Fort-Terreur, maître d'Harrenhal"},
+  {"id": "walton-pelote-d-acier", "name": "Walton, dit Jarret d'acier", "present": false, "role": "âme damnée de Roose Bolton"},
+  {"id": "varshe-hevre", "name": "Varshé Hèvre", "present": false, "role": "chef des Braves Compaings"},
+  {"id": "braves-compaings", "name": "les Braves Compaings", "present": false, "role": "reîtres surnommés les Pitres Sanglants", "kind": "groupe"},
+  {"id": "jaqen-h-ghar", "name": "Jaqen H'ghar", "present": false, "role": "a donné une pièce de fer à Arya"},
+  {"id": "syrio-forel", "name": "Syrio Forel", "present": false, "role": "maître d'Arya"},
+  {"id": "jon-snow", "name": "Jon", "present": false, "role": "frère qui manque à Arya"},
+  {"id": "huppe-le-louf", "name": "Huppé le Louf", "present": false, "role": "des poursuivants redoutés"},
+  {"id": "loyal-ursywck", "name": "Loyal Urswyck", "present": false, "role": "des poursuivants redoutés"},
+  {"id": "rorge", "name": "Rorge", "present": false, "role": "des poursuivants redoutés"},
+  {"id": "mordeur", "name": "Mordeur", "present": false, "role": "des poursuivants redoutés"},
+  {"id": "septon-utt", "name": "septon Utt", "present": false, "role": "des poursuivants redoutés"},
+  {"id": "gregor-clegane", "name": "ser Gregor", "present": false, "role": "nom de sa litanie"},
+  {"id": "dunsen", "name": "Dunsen", "present": false, "role": "nom de sa litanie"},
+  {"id": "polliver", "name": "Polliver", "present": false, "role": "nom de sa litanie"},
+  {"id": "raff-tout-miel", "name": "Raff Tout-miel", "present": false, "role": "nom de sa litanie"},
+  {"id": "titilleur", "name": "Titilleur", "present": false, "role": "nom de sa litanie"},
+  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "nom de sa litanie"},
+  {"id": "ilyn-payne", "name": "ser Ilyn", "present": false, "role": "nom de sa litanie"},
+  {"id": "meryn", "name": "ser Meryn", "present": false, "role": "nom de sa litanie"},
+  {"id": "joffrey", "name": "le roi Joffrey", "present": false, "role": "nom de sa litanie"},
+  {"id": "cersei-lannister", "name": "la reine Cersei", "present": false, "role": "nom de sa litanie"},
+  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère d'Arya, roi du Nord"},
+  {"id": "yoren", "name": "Yoren", "present": false, "role": "avait donné des montures au départ de Port-Réal"}
+ ],
+ "facts": [
+  {"subject": "arya-stark", "type": "événement", "text": "Elle s'enfuit d'Harrenhal avec Tourte et Gendry, après avoir volé trois montures, une carte et un poignard et égorgé la sentinelle de la poterne avec la pièce de Jaqen H'ghar.", "quote": "égorgé la sentinelle de la poterne arrière en faisant mine de lui offrir la piécette en fer donnée par Jaqen H'ghar"},
+  {"subject": "arya-stark", "type": "trait", "text": "Fillette de dix ans, elle est connue à Harrenhal sous les noms de Nan, Belette ou Arry et porte l'écorché Bolton sur sa tenue de page.", "quote": "d'un échanson nommé Nan... ou Belette, ou Arry, selon la personne interrogée"},
+  {"subject": "arya-stark", "type": "trait", "text": "Elle récite chaque nuit une litanie de noms de ceux qu'elle veut voir morts, de ser Gregor à la reine Cersei, et conclut par valar morghulis.", "quote": "Ser Ilyn, ser Meryn, le roi Joffrey, la reine Cersei"},
+  {"subject": "arya-stark", "type": "statut", "text": "Elle vise Vivesaigues, qu'elle sait être à son grand-père et où elle croit que Robb sera, mais cache son identité à Tourte.", "quote": "Parce que Vivesaigues appartient à mon grand-père et que Robb, mon frère, y sera"},
+  {"subject": "arya-stark", "type": "relation", "text": "Jon est celui de ses frères qui lui manque le plus.", "quote": "De tous ses frères, c'est Jon qui lui manquait le plus."},
+  {"subject": "arya-stark", "type": "trait", "text": "Elle lit la carte et s'oriente d'après la mousse des arbres, mais ses compagnons doutent de son sens du nord.", "quote": "D'après la mousse. Vois qu'elle pousse surtout sur un côté des arbres ?"},
+  {"subject": "gendry", "type": "événement", "text": "Il a volé pour Arya l'épée qu'elle porte dans le dos.", "quote": "la poignée de l'épée que Gendry avait volée pour elle"},
+  {"subject": "gendry", "type": "statut", "text": "Il sait qui est vraiment Arya et possède lui aussi un secret dont il ignore la nature.", "quote": "Gendry la savait, mais ce n'était pas pareil."},
+  {"subject": "tourte-chaude", "type": "trait", "text": "Citadin de naissance, mauvais cavalier, il craint Arya depuis qu'il a vu le garde mort et ne sait pas lire.", "quote": "Pasque tu sais lire c' qu'y a d'écrit ?"},
+  {"subject": "roose-bolton", "type": "statut", "text": "Sire de Fort-Terreur et banneret de Robb, il tient Harrenhal et terrifie Arya.", "quote": "Tout banneret de Robb qu'il était, lord Bolton ne la terrifiait pas moins."},
+  {"subject": "roose-bolton", "type": "trait", "text": "Il reste au lit, la peau blême couverte de sangsues, pour donner ses ordres d'une voix suave.", "quote": "chair blafarde émaillée de sangsues"},
+  {"subject": "walton-pelote-d-acier", "type": "trait", "text": "Âme damnée de Bolton, surnommé Jarret d'acier à cause de ses jambières, longues jambes d'échassier.", "quote": "son âme damnée, Walton, dit Jarret d'acier"},
+  {"subject": "varshe-hevre", "type": "trait", "text": "Chef des Braves Compaings, reîtres surnommés Pitres Sanglants ou Ripatons, il aime faire amputer pieds et mains.", "quote": "eu égard au goût de leur chef pour faire amputer des pieds et des mains les gens qui lui déplaisaient"},
+  {"subject": "braves-compaings", "type": "trait", "text": "Reîtres du soi-disant nom de Braves Compaings, redoutés sous d'autres noms.", "quote": "les soi-disant Braves Compaings"},
+  {"subject": "jaqen-h-ghar", "type": "événement", "text": "Il a donné à Arya une pièce de fer et la formule valar morghulis.", "quote": "la formule de Jaqen H'ghar, valar morghulis"},
+  {"subject": "syrio-forel", "type": "trait", "text": "Il a enseigné à Arya que la peur est plus tranchante que l'épée.", "quote": "La peur est plus tranchante qu'aucune épée"}
+ ],
+ "houses": [
+  {"id": "bolton", "fact": "L'écorché de Fort-Terreur est l'emblème de la maison Bolton, cousu sur la tenue de page d'Arya.", "quote": "l'emblème de la maison Bolton, l'écorché de Fort-Terreur", "seat": "fort-terreur"},
+  {"id": "stark", "fact": "Arya se dit fille de Ned Stark et sœur du roi du Nord.", "quote": "je suis la fille de Ned Stark et la sœur du roi du Nord"}
+ ],
+ "control": [],
+ "omens": [
+  {"text": "Arya rêve qu'elle est un loup à la tête d'une meute qui massacre les cavaliers à sa poursuite.", "quote": "Elle n'était pas une petite fille, dans son rêve, elle était un loup"}
+ ],
+ "reader_inferences": [
+  {"text": "Le rêve d'Arya où elle est un loup rappelle les rêves de loup de Bran.", "subjects": ["arya-stark"], "evidence": ["B2C69", "B3C03"], "note": "Rapprochement possible, non confirmé par le texte."}
+ ],
+ "identity_links": []
+}
