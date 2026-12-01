@@ -233,5 +233,119 @@
   "r": 1.0,
   "region": "bief",
   "kind": "zone"
+ },
+ "blanchedague": {
+  "name": "La Blanchedague",
+  "lonlat": [
+   16.0,
+   24.0
+  ],
+  "r": 1.5,
+  "region": "nord",
+  "kind": "riviere"
+ },
+ "blancport": {
+  "name": "Blancport",
+  "map": "White Harbor",
+  "region": "nord",
+  "kind": "ville"
+ },
+ "auberge-trident": {
+  "name": "Auberge au bord du Trident",
+  "lonlat": [
+   16.4,
+   10.2
+  ],
+  "r": 0.6,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "darry": {
+  "name": "Château de Darry",
+  "map": "Darry",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "la-morsure": {
+  "name": "La Morsure",
+  "lonlat": [
+   20.0,
+   21.0
+  ],
+  "r": 1.5,
+  "region": "nord",
+  "kind": "mer"
+ },
+ "asshai": {
+  "name": "Asshai",
+  "lonlat": [
+   92.0,
+   -25.0
+  ],
+  "r": 2.0,
+  "region": "essos",
+  "kind": "ville"
+ },
+ "tour-ombreuse": {
+  "name": "Tour Ombreuse",
+  "map": "Shadow Tower",
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "fort-levant": {
+  "name": "Fort-Levant",
+  "map": "Eastwatch-by-the-Sea",
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "villevieille": {
+  "name": "Villevieille",
+  "map": "Oldtown",
+  "region": "bief",
+  "kind": "ville"
+ },
+ "port-lannis": {
+  "name": "Port-Lannis",
+  "map": "Lannisport",
+  "region": "ouest",
+  "kind": "ville"
+ },
+ "moat-cailin": {
+  "name": "Moat Cailin",
+  "map": "Moat Cailin",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "moleville": {
+  "name": "Moleville",
+  "map": "Mole's Town",
+  "region": "don-brandon",
+  "kind": "ville"
+ },
+ "mer-dothrak": {
+  "name": "La mer Dothrak",
+  "lonlat": [
+   55.0,
+   2.0
+  ],
+  "r": 5.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "norvos": {
+  "name": "Norvos",
+  "map": "Norvos",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "foret-de-qohor": {
+  "name": "Forêt de Qohor",
+  "lonlat": [
+   42.5,
+   5.5
+  ],
+  "r": 2.0,
+  "region": "essos",
+  "kind": "zone"
  }
 }

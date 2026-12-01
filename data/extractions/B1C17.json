@@ -1,0 +1,61 @@
+{
+ "id": "B1C17",
+ "book": 1,
+ "chapter": 17,
+ "pov": "Bran",
+ "pov_label": "Bran",
+ "summary_short": "Dans un long rêve de chute, une corneille à trois yeux apprend à Bran à voler et lui montre le royaume et l'hiver au-delà du Mur. Il se réveille à Winterfell, incapable de bouger, et nomme son loup Été.",
+ "summary": "Bran rêve qu'il tombe sans fin dans une brume grise, tandis qu'une corneille l'exhorte à voler plutôt qu'à pleurer. Un visage doré surgit de sa mémoire, que la corneille efface d'un coup de bec. Forcé de regarder vers le bas, Bran voit tout le royaume : Winterfell, sa mère en mer avec ser Rodrik, son père et ses sœurs près du Trident, les terres lointaines d'Essos, et Jon sur le Mur. Au-delà du Mur, il découvre le cœur de l'hiver, et la corneille, qui a trois yeux, lui dit qu'il doit vivre parce que l'hiver vient. Sommé de choisir entre mourir et voler, il ouvre les bras et s'envole ; la corneille lui frappe alors le front à coups de bec. Bran se réveille dans sa chambre de Winterfell, tandis qu'une servante court annoncer la nouvelle. Il ne peut pas bouger et ne sent pas son loup posé sur ses jambes. Quand Robb arrive en courant, Bran lui annonce que le loup s'appelle Été.",
+ "locations": [
+  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "note": "chambre de Bran, où il se réveille", "quote": "il comprit alors qu’il se trouvait à Winterfell, juché tout en haut d’un grand lit"},
+  {"place_id": "la-morsure", "name": "la Morsure", "role": "mentionné", "precision": "zone", "note": "vision : Catelyn et ser Rodrik en mer", "quote": "Du côté de l’est, une galère cinglait les flots de la Morsure."},
+  {"place_id": "gue-du-trident", "name": "le Trident", "role": "mentionné", "precision": "zone", "note": "vision : Eddard et ses filles", "quote": "Au sud se précipitaient, bleu-vert, les eaux du Trident."},
+  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "note": "vision : Jon", "quote": "Vers le nord enfin, tel un cristal bleu, chatoyait le Mur."},
+  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "mentionné", "precision": "exacte", "note": "vision", "quote": "Vaes Dothrak au pied de sa montagne"},
+  {"place_id": "asshai", "name": "Asshai", "role": "mentionné", "precision": "zone", "note": "vision, sur les rives de la mer d'Ombre", "quote": "Asshai, sur les rives de la mer d’Ombre, où l’aurore assistait au réveil des dragons"},
+  {"place_id": "au-dela-du-mur", "name": "par-delà le Mur", "role": "mentionné", "precision": "zone", "note": "vision du cœur de l'hiver", "quote": "par-delà le Mur, par-delà les forêts emmitouflées de neiges incommensurables"}
+ ],
+ "movement": null,
+ "characters": [
+  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, sort du coma"},
+  {"id": "ete", "name": "Eté", "present": true, "role": "loup de Bran, enfin nommé"},
+  {"id": "servante-cheveux-noirs", "name": "une servante aux longs cheveux noirs", "present": true, "role": "voit Bran se réveiller"},
+  {"id": "robb-stark", "name": "Robb", "present": true, "role": "accourt au réveil de Bran"},
+  {"id": "corneille-a-trois-yeux", "name": "la corneille à trois yeux", "present": false, "role": "apparaît en rêve"},
+  {"id": "mestre-luwin", "name": "mestre Luwin", "present": false, "role": "vu en rêve"},
+  {"id": "hodor", "name": "Hodor", "present": false, "role": "vu en rêve"},
+  {"id": "mikken", "name": "Mikken", "present": false, "role": "forgeron, vu en rêve"},
+  {"id": "catelyn-stark", "name": "Mère", "present": false, "role": "vue en rêve, en mer"},
+  {"id": "ser-rodrik", "name": "ser Rodrik", "present": false, "role": "vu en rêve, en mer"},
+  {"id": "eddard-stark", "name": "Père", "present": false, "role": "vu en rêve"},
+  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "vue en rêve"},
+  {"id": "arya-stark", "name": "Arya", "present": false, "role": "vue en rêve"},
+  {"id": "jon-snow", "name": "Jon", "present": false, "role": "vu en rêve, sur le Mur"}
+ ],
+ "facts": [
+  {"subject": "bran-stark", "type": "événement", "text": "Se réveille enfin à Winterfell après un long rêve de chute.", "quote": "Il s’est réveillé ! Il s’est réveillé ! Il s’est réveillé !"},
+  {"subject": "bran-stark", "type": "statut", "text": "Très amaigri ; à son réveil, il ne peut faire aucun mouvement et ne sent pas le loup posé sur ses jambes.", "quote": "se poser sur ses jambes, sans qu’il éprouvât la moindre sensation"},
+  {"subject": "bran-stark", "type": "événement", "text": "Donne enfin un nom à son loup.", "quote": "Il s’appelle Eté."},
+  {"subject": "ete", "type": "trait", "text": "Loup de Bran, devenu gros, aux yeux jaunes ; il veillait près de son lit.", "quote": "Des yeux jaunes, aussi brillants que le soleil, se plongèrent dans les siens."},
+  {"subject": "servante-cheveux-noirs", "type": "événement", "text": "Servante de Winterfell aux longs cheveux noirs ; elle lâche sa cuvette et court annoncer le réveil de Bran.", "quote": "une servante aux longs cheveux noirs"}
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [
+  {"text": "Dans son rêve, une corneille somme Bran de voler plutôt que de tomber : tout vol commence par une chute.", "quote": "Tout vol débute par une chute. Regarde vers le bas."},
+  {"text": "Un visage doré surgit de la mémoire de Bran ; la corneille l'efface d'un coup de bec et lui dit de l'oublier.", "quote": "La corneille se percha sur son épaule et, d’un coup de bec, fit s’évanouir la figure d’or."},
+  {"text": "Vision de Winterfell : mestre Luwin observe les astres, Robb s'entraîne à l'épée d'acier, Hodor porte une enclume, et l'arbre-cœur du bois sacré semble rendre son regard à Bran.", "quote": "Le regard de Bran lui fit lever les yeux du sombre miroir et y répondre par un regard entendu."},
+  {"text": "Vision de Catelyn en mer, un poignard sanglant devant elle, ser Rodrik malade, et une tempête qui approche.", "quote": "Mère contemplait un poignard sanglant posé devant elle"},
+  {"text": "Vision d'Eddard plaidant devant le roi, de Sansa en pleurs et d'Arya gardant ses secrets ; deux ombres les entourent, l'une à mufle de chien, l'autre en armure dorée, et un géant de pierre se révèle creux.", "quote": "L’une, d’un noir de cendre, avait l’aspect terrible d’un mufle de chien, l’autre la splendeur d’une armure aussi dorée que le soleil."},
+  {"text": "Vision des terres d'au-delà du détroit, jusqu'à Asshai où l'aube voit le réveil des dragons.", "quote": "où l’aurore assistait au réveil des dragons"},
+  {"text": "Vision de Jon dormant seul sur le Mur, plus pâle et plus dur à mesure qu'il oublie la chaleur d'autrefois.", "quote": "Solitaire y dormait sur un lit glacé son frère Jon, le bâtard"},
+  {"text": "Au-delà du Mur, Bran traverse un rideau de lumière jusqu'au cœur de l'hiver ; la corneille lui dit qu'il doit vivre parce que l'hiver vient.", "quote": "A présent, tu sais, chuchota la corneille en se nichant au creux de son épaule, tu sais pourquoi tu dois vivre."},
+  {"text": "La corneille a trois yeux, et le troisième recèle une science terrible ; elle frappe Bran entre les yeux après qu'il a choisi de voler plutôt que de mourir.", "quote": "Il avait trois yeux, et une science épouvantable habitait le troisième."}
+ ],
+ "reader_inferences": [
+  {"text": "La phrase prononcée par le visage doré du rêve est celle de l'homme surpris avec la reine juste avant la chute de Bran.", "subjects": ["bran-stark", "homme-de-la-tour"], "evidence": ["B1C08", "B1C17"], "note": "Bran ne semble pas s'en souvenir consciemment ; le texte ne nomme personne."}
+ ],
+ "identity_links": [
+  {"from": "loup-de-bran", "to": "ete", "text": "Le loup de Bran, jusque-là sans nom, s'appelle désormais Été.", "quote": "Il s’appelle Eté."}
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "B1C21",
+ "book": 1,
+ "chapter": 21,
+ "pov": "Tyrion",
+ "pov_label": "Tyrion",
+ "summary_short": "La veille de son départ de Châteaunoir, Tyrion ridiculise ser Alliser et entend lord Mormont décrire le déclin de la Garde de Nuit et les menaces du Nord. Monté au sommet du Mur, il retrouve Jon, qui lui tend la main en ami.",
+ "summary": "Au dîner des officiers de la Garde de Nuit, Tyrion se moque de ser Alliser Thorne, qui quitte la table humilié ; on apprend que Thorne et ser Jaremy Rykker ont pris le noir après avoir combattu contre Tywin Lannister. Le vieux mestre Aemon, aveugle, salue en Tyrion un géant. Seul avec Tyrion, lord Mormont lui impose une escorte jusqu'à Winterfell et lui demande de plaider la cause de la Garde, réduite à moins de mille hommes. Il évoque la désertion de Gared, la disparition de ser Waymar Royce et le retard de Benjen, ainsi que des signes inquiétants venus du nord ; il annonce que l'été touche à sa fin. Tyrion promet de transmettre le message. Pris d'une envie soudaine, il monte au sommet du Mur et y trouve Jon de garde avec Fantôme. Jon lui confie des messages pour ses frères, lui demande d'aider Bran et lui serre la main en ami. Face à la forêt hantée, Jon promet d'aller chercher Benjen s'il ne revient pas.",
+ "locations": [
+  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "principal", "precision": "exacte", "note": "dîner dans la tour du commandant", "quote": "tout Châteaunoir gisait à ses pieds"},
+  {"place_id": "le-mur", "name": "le Mur", "role": "principal", "precision": "exacte", "note": "Tyrion monte au sommet par la cage", "quote": "Le faîte du Mur était plus large que la grand-route à nombre d’endroits"},
+  {"place_id": "au-dela-du-mur", "name": "la forêt hantée", "role": "mentionné", "precision": "zone", "quote": "Rien d’étonnant que la Garde de Nuit nommât elle-même cela la forêt hantée."},
+  {"place_id": "moleville", "name": "Moleville", "role": "mentionné", "precision": "exacte", "note": "bourgade sur la grand-route, à une demi-lieue", "quote": "Dans le lointain se discernaient les lumières de Moleville, menue bourgade sur la grand-route"},
+  {"place_id": "fort-levant", "name": "Fort-Levant", "role": "mentionné", "precision": "exacte", "quote": "Aux environs de Fort-Levant, les pêcheurs ont aperçu des blancheurs qui parcouraient la grève."},
+  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "se faufilent, par-delà Tour Ombreuse, en bien plus grand nombre que jamais auparavant"},
+  {"place_id": "ile-aux-ours", "name": "l'île aux Ours", "role": "mentionné", "precision": "exacte", "quote": "régit l’île aux Ours, depuis que mon fils s’est déshonoré"},
+  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "quote": "La Garde vous escortera jusqu’à Winterfell"},
+  {"place_id": "port-real", "name": "Port-Réal", "role": "souvenir", "precision": "exacte", "note": "où Thorne et Rykker ont combattu", "quote": "Il s’est vaillamment battu, à Port-Réal."}
+ ],
+ "movement": {"character": "tyrion-lannister", "from": "chateaunoir", "to": "le-mur", "note": "monte de nuit au sommet du Mur ; départ pour le sud prévu le lendemain"},
+ "characters": [
+  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, sur le départ"},
+  {"id": "mormont", "name": "lord Mormont", "present": true, "role": "lord commandant, dit le Vieil Ours"},
+  {"id": "alliser-thorne", "name": "ser Alliser", "present": true, "role": "humilié par Tyrion"},
+  {"id": "bowen-marsh", "name": "Bowen Marsh", "present": true, "role": "lord intendant"},
+  {"id": "jaremy-rykker", "name": "ser Jaremy Rykker", "present": true, "role": "officier de la Garde"},
+  {"id": "mestre-aemon", "name": "mestre Aemon", "present": true, "role": "mestre aveugle"},
+  {"id": "jon-snow", "name": "Jon", "present": true, "role": "de garde sur le Mur"},
+  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup de Jon"},
+  {"id": "jyck", "name": "Jyck", "present": false, "role": "homme de Tyrion"},
+  {"id": "morrec", "name": "Morrec", "present": false, "role": "homme de Tyrion"},
+  {"id": "yoren", "name": "Yoren", "present": false, "role": "repart vers le sud"},
+  {"id": "maege-mormont", "name": "ma sœur Maege", "present": false, "role": "sœur de Mormont"},
+  {"id": "fils-de-mormont", "name": "mon fils", "present": false, "role": "fils déshonoré de Mormont"},
+  {"id": "benjen-stark", "name": "Benjen Stark", "present": false, "role": "disparu au-delà du Mur"},
+  {"id": "waymar-royce", "name": "le fils de Yohn Royce", "present": false, "role": "disparu"},
+  {"id": "yohn-royce", "name": "Yohn Royce", "present": false, "role": "père de ser Waymar"},
+  {"id": "gared", "name": "Gared", "present": false, "role": "déserteur"},
+  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "a renvoyé la tête de Gared"},
+  {"id": "denys-mallister", "name": "Denys Mallister", "present": false, "role": "informe Mormont"},
+  {"id": "tywin-lannister", "name": "Tywin Lannister", "present": false, "role": "a offert le noir aux vaincus de Port-Réal"},
+  {"id": "pyp", "name": "Pypar", "present": false, "role": "recrue aidée par Jon"},
+  {"id": "grenn", "name": "Grenn", "present": false, "role": "recrue aidée par Jon"},
+  {"id": "halder", "name": "Halder", "present": false, "role": "recrue"},
+  {"id": "bran-stark", "name": "Bran", "present": false, "role": "paralysé"},
+  {"id": "rickon-stark", "name": "Rickon", "present": false, "role": "destinataire d'un message de Jon"},
+  {"id": "robb-stark", "name": "Robb", "present": false, "role": "destinataire d'un message de Jon"}
+ ],
+ "facts": [
+  {"subject": "tyrion-lannister", "type": "événement", "text": "Ridiculise ser Alliser au dîner des officiers en le défiant avec une pince de crabe.", "quote": "Mais je l’ai déjà, ser Alliser, encore qu’on puisse la prendre pour une pince de crabe."},
+  {"subject": "tyrion-lannister", "type": "trait", "text": "Né au cœur d'un hiver terrible qui dura près de trois ans ; il a vu huit ou neuf hivers.", "quote": "Il était né au plus mort de l’hiver, d’un hiver abominable qui, selon les mestres, avait duré près de trois années"},
+  {"subject": "tyrion-lannister", "type": "événement", "text": "Promet à Mormont de plaider la cause de la Garde auprès du roi, de son père et de son frère, tout en doutant d'être écouté.", "quote": "Je vous promets d’en faire aviser le roi, dit-il gravement, ainsi que d’en parler moi-même à mon père et à mon frère."},
+  {"subject": "tyrion-lannister", "type": "relation", "text": "Promet à Jon d'aider Bran et accepte son amitié.", "quote": "La plupart de mes parents sont des bâtards, dit-il en grimaçant un sourire, mais tu es le premier que j’aie pour ami."},
+  {"subject": "mormont", "type": "trait", "text": "Aura soixante-dix ans dans deux ans ; il a un corbeau qui répète des mots et se sent trop vieux pour sa charge.", "quote": "Dans deux ans, j’en aurai soixante-dix."},
+  {"subject": "mormont", "type": "rumeur", "text": "Selon Mormont, la Garde compte moins de mille hommes : six cents à Châteaunoir, deux cents à Tour Ombreuse, moins encore à Fort-Levant, pour un Mur de cent lieues.", "quote": "Nos effectifs sont tombés à moins de mille hommes."},
+  {"subject": "mormont", "type": "statut", "text": "A envoyé Benjen à la recherche de ser Waymar Royce ; il impose à Tyrion une escorte de trois hommes jusqu'à Winterfell et refuse que Jon en fasse partie.", "quote": "J’ai envoyé Benjen Stark à la recherche du fils de Yohn Royce."},
+  {"subject": "mormont", "type": "rumeur", "text": "Selon Mormont, des pêcheurs ont vu des formes blanches sur la grève près de Fort-Levant.", "quote": "Aux environs de Fort-Levant, les pêcheurs ont aperçu des blancheurs qui parcouraient la grève."},
+  {"subject": "alliser-thorne", "type": "trait", "text": "Chevalier, l'un des rares à avoir pris le noir sous Mormont ; il a combattu à Port-Réal dans le camp vaincu.", "quote": "Ser Alliser est un chevalier consacré, lui, et l’un des rares à avoir pris le noir depuis que j’exerce le commandement."},
+  {"subject": "alliser-thorne", "type": "événement", "text": "Fait monter Jon de garde la nuit pour l'épuiser.", "quote": "Ser Alliser s’est gracieusement débrouillé pour que le commandant du guet me porte un intérêt tout particulier."},
+  {"subject": "jaremy-rykker", "type": "événement", "text": "Combattait aux côtés de Thorne sur les remparts de Port-Réal ; Tywin Lannister leur a laissé le choix entre le noir et la mort.", "quote": "Tywin Lannister nous a laissé l’embarras du choix"},
+  {"subject": "bowen-marsh", "type": "trait", "text": "Lord intendant de la Garde, rougeaud et rond.", "quote": "le lord intendant, Bowen Marsh, homme vermeil et rond comme une grenade"},
+  {"subject": "mestre-aemon", "type": "trait", "text": "Aveugle, chauve, âgé d'une centaine d'années ; il déclare que Tyrion est un géant.", "quote": "il ployait si fort sous le faix de ses cent années"},
+  {"subject": "jon-snow", "type": "événement", "text": "Monte la garde sur le Mur ; il aide désormais Grenn et Pyp à s'entraîner.", "quote": "Grenn s’est bien défendu contre Halder, ce matin, et Pyp ne laisse plus choir son épée à tout bout de champ."},
+  {"subject": "jon-snow", "type": "événement", "text": "Confie à Tyrion des messages pour Robb et Rickon, lui demande d'aider Bran et lui offre son amitié.", "quote": "Il se déganta, tendit sa main nue. « Ami. »"},
+  {"subject": "jon-snow", "type": "statut", "text": "Promet d'aller chercher Benjen avec Fantôme s'il ne revient pas.", "quote": "S’il ne revient pas, promit Jon Snow, Fantôme et moi, nous partirons le trouver."},
+  {"subject": "fantome", "type": "trait", "text": "Arrive désormais à la poitrine de Tyrion.", "quote": "A présent, l’animal lui arrivait à la poitrine."},
+  {"subject": "pyp", "type": "trait", "text": "De son vrai nom Pypar, petit aux grandes oreilles ; il a demandé à Jon de l'aider.", "quote": "Pypar, de son vrai nom. Le petit qui a de grandes oreilles."},
+  {"subject": "maege-mormont", "type": "statut", "text": "Sœur de Mormont ; elle gouverne l'île aux Ours.", "quote": "régit l’île aux Ours, depuis que mon fils s’est déshonoré"},
+  {"subject": "fils-de-mormont", "type": "événement", "text": "Le fils de Mormont s'est déshonoré, ce qui a fait passer l'île aux Ours à sa tante Maege.", "quote": "depuis que mon fils s’est déshonoré"},
+  {"subject": "waymar-royce", "type": "statut", "text": "Fils de Yohn Royce, jeune chevalier inexpérimenté, disparu lors de sa première patrouille, qu'il commandait avec deux hommes aguerris.", "quote": "Perdu dès sa première expédition."},
+  {"subject": "gared", "type": "événement", "text": "Ancien de la Garde, il a déserté ; lord Eddard a renvoyé sa tête de Winterfell.", "quote": "lord Eddard m’a expédié sa tête"},
+  {"subject": "denys-mallister", "type": "rumeur", "text": "Selon Denys Mallister, les gens des montagnes descendent vers le sud au-delà de Tour Ombreuse, en nombre inédit.", "quote": "Denys Mallister nous mande que les gens des montagnes font mouvement vers le sud"},
+  {"subject": "jyck", "type": "statut", "text": "Homme d'escorte de Tyrion, avec Morrec.", "quote": "J’ai Jyck et Morrec"},
+  {"subject": "yoren", "type": "statut", "text": "Repart vers le sud avec Tyrion à l'aube.", "quote": "Yoren entend se mettre en route aux premières lueurs du jour."}
+ ],
+ "houses": [
+  {"id": "mormont", "fact": "Maege Mormont, sœur du lord commandant, gouverne l'île aux Ours.", "quote": "régit l’île aux Ours, depuis que mon fils s’est déshonoré", "seat": "ile-aux-ours"}
+ ],
+ "control": [],
+ "omens": [
+  {"text": "Selon un dicton rappelé par Mormont, un long été annonce un long hiver ; cet été dure depuis près de neuf ans.", "quote": "Quand j’étais gosse, on disait qu’un long été annonce un long hiver."},
+  {"text": "Les jours raccourcissent ; des lettres de la Citadelle confirment l'approche de la fin de l'été.", "quote": "La fin de l’été nous fait front."},
+  {"text": "Mormont a vu en rêve des silhouettes plus sombres encore que les bêtes sauvages des bois.", "quote": "j’ai vu en rêve des silhouettes plus sombres encore"},
+  {"text": "Mormont annonce que, quand viendra la Nuit Perpétuelle, seule la Garde se dressera contre les ténèbres du nord.", "quote": "lorsque tombera la Nuit Perpétuelle, seule la Garde de Nuit se dressera entre le royaume et les ténèbres"}
+ ],
+ "reader_inferences": [
+  {"text": "Le fils déshonoré de lord Mormont pourrait être ser Jorah Mormont, chevalier exilé qui porte l'ours noir.", "subjects": ["fils-de-mormont", "jorah-mormont"], "evidence": ["B1C03", "B1C21"], "note": "Le chapitre ne nomme pas le fils."}
+ ],
+ "identity_links": [
+  {"from": "deserteur-b1c01", "to": "gared", "text": "Le déserteur exécuté par Eddard au chapitre 1 était Gared : Eddard a renvoyé sa tête au Mur.", "quote": "Gared semble s’être parjuré et enfui. Je ne m’y serais jamais attendu, de sa part mais, de Winterfell, lord Eddard m’a expédié sa tête."}
+ ]
+}

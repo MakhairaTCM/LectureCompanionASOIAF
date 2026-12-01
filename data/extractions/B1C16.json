@@ -1,0 +1,63 @@
+{
+ "id": "B1C16",
+ "book": 1,
+ "chapter": 16,
+ "pov": "Eddard",
+ "pov_label": "Eddard",
+ "summary_short": "Arya, retrouvée, est jugée devant le roi au château de Darry ; Robert classe l'affaire mais cède à Cersei, qui exige la mort de Lady. Ned tue lui-même la louve, et le Limier rapporte le corps de Mycah.",
+ "summary": "La suite royale s'est installée au château de ser Raymun Darry, au sud du Trident, pendant qu'on recherche Arya et Mycah. Après quatre jours, Jory retrouve Arya, mais les gardes Lannister la conduisent d'abord devant le roi et la reine. Arya et Joffrey donnent des versions opposées ; Sansa, appelée à témoigner, dit ne se souvenir de rien, et Arya se jette sur elle. Robert veut clore l'affaire comme une querelle d'enfants, mais Cersei réclame le loup ; Nymeria restant introuvable, elle exige Lady à sa place. Malgré les supplications de Ned et de Sansa, Robert cède et quitte la salle. Ned refuse de laisser la besogne à ser Ilyn et tue Lady lui-même, puis la fait renvoyer pour être enterrée à Winterfell. Le Limier revient alors de la chasse avec le corps de Mycah, qu'il a abattu dans sa fuite.",
+ "locations": [
+  {"place_id": "darry", "name": "le château de ser Raymun Darry", "role": "principal", "precision": "exacte", "note": "manoir à une demi-journée au sud du Trident", "quote": "Sis à une demi-journée de cheval au sud du Trident, le château de ser Raymun Darry"},
+  {"place_id": "gue-du-trident", "name": "le Trident", "role": "mentionné", "precision": "zone", "note": "lieu de la bataille où les Darry ont combattu pour Rhaegar", "quote": "sa famille se trouvait à la bataille du Trident sous les bannières au dragon de Rhaegar"},
+  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "note": "où Lady doit être enterrée", "quote": "Et qu’on l’enterre à Winterfell."}
+ ],
+ "movement": null,
+ "characters": [
+  {"id": "eddard-stark", "name": "Ned", "present": true, "role": "POV, Main du Roi"},
+  {"id": "arya-stark", "name": "Arya", "present": true, "role": "retrouvée, jugée devant le roi"},
+  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "témoin, perd sa louve"},
+  {"id": "robert-baratheon", "name": "Robert", "present": true, "role": "roi, tranche l'affaire"},
+  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "exige la mort du loup"},
+  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "accuse Arya"},
+  {"id": "lady", "name": "Lady", "present": true, "role": "tuée par Ned"},
+  {"id": "jory-cassel", "name": "Jory Cassel", "present": true, "role": "retrouve Arya"},
+  {"id": "poole", "name": "Vayon Poole", "present": true, "role": "au service de Ned"},
+  {"id": "renly", "name": "lord Renly", "present": true, "role": "se moque de Joffrey"},
+  {"id": "barristan-selmy", "name": "ser Barristan", "present": true, "role": "présent à l'audience"},
+  {"id": "raymun-darry", "name": "ser Raymun Darry", "present": true, "role": "hôte malgré lui de la suite royale"},
+  {"id": "sandor-clegane", "name": "le Limier", "present": true, "role": "rapporte le corps de Mycah"},
+  {"id": "mycah", "name": "Mycah", "present": true, "role": "tué par le Limier"},
+  {"id": "nymeria", "name": "Nymeria", "present": false, "role": "introuvable"},
+  {"id": "jaime-lannister", "name": "ser Jaime", "present": false, "role": "mène des recherches au nord"},
+  {"id": "ilyn-payne", "name": "Ilyn Payne", "present": false, "role": "désigné pour tuer le loup"},
+  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "les Darry ont combattu sous sa bannière"},
+  {"id": "lyanna-stark", "name": "ma sœur", "present": false, "role": "invoquée par Ned auprès de Robert"}
+ ],
+ "facts": [
+  {"subject": "eddard-stark", "type": "événement", "text": "A cherché Arya pendant quatre jours, presque sans dormir ; les hommes de la reine la cherchaient aussi.", "quote": "Ses hommes cherchaient Arya depuis quatre jours, mais ceux de la reine la cherchaient aussi."},
+  {"subject": "eddard-stark", "type": "événement", "text": "Supplie Robert d'épargner Lady au nom de leur amitié et de l'amour du roi pour sa sœur, puis le défie de le faire lui-même.", "quote": "Aie au moins le courage de le faire de tes propres mains."},
+  {"subject": "eddard-stark", "type": "événement", "text": "Refuse de laisser ser Ilyn tuer Lady, l'exécute lui-même avec Glace et la fait ramener à Winterfell pour qu'elle y soit enterrée.", "quote": "S’il faut vraiment le faire, je m’en chargerai."},
+  {"subject": "arya-stark", "type": "événement", "text": "Retrouvée après quatre jours, affamée, elle est conduite devant le roi et raconte sa version ; elle frappe Sansa, qu'elle traite de menteuse.", "quote": "Menteuse ! menteuse ! menteuse ! menteuse !"},
+  {"subject": "arya-stark", "type": "trait", "text": "Neuf ans selon Renly, et très menue.", "quote": "une enfant de neuf ans, pas plus épaisse qu’un rat mouillé"},
+  {"subject": "sansa-stark", "type": "événement", "text": "Appelée à témoigner, elle dit ne se souvenir de rien ; sa louve Lady est condamnée à la place de Nymeria.", "quote": "Je ne sais pas, larmoya-t-elle d’un air traqué. Je ne me souviens pas."},
+  {"subject": "joffrey", "type": "événement", "text": "Le bras bandé, il accuse Arya sans la regarder en face, puis sourit quand Lady est condamnée.", "quote": "Mais il portait cette accusation, remarqua Ned, sans regarder sa fille en face."},
+  {"subject": "cersei-lannister", "type": "événement", "text": "Exige que l'on punisse Arya, promet cent dragons d'or pour la peau de Nymeria, puis réclame la mort de Lady.", "quote": "Cent dragons d’or à qui m’apportera sa peau !"},
+  {"subject": "cersei-lannister", "type": "trait", "text": "A les yeux verts.", "quote": "avec une lueur de triomphe dans ses yeux verts"},
+  {"subject": "robert-baratheon", "type": "événement", "text": "Veut classer l'affaire comme une querelle d'enfants, mais cède à Cersei sur le loup et quitte la salle sans un mot.", "quote": "Comme il te plaira. Donne tes ordres à ser Ilyn."},
+  {"subject": "lady", "type": "événement", "text": "La plus petite, la plus jolie et la plus docile de la portée, aux yeux d'or ; tuée par Ned sur exigence de la reine.", "quote": "Lady était la plus menue de la portée, la plus jolie, la plus gracieuse et la plus docile."},
+  {"subject": "nymeria", "type": "statut", "text": "Introuvable après l'attaque contre Joffrey.", "quote": "Nous n’avons pas retrouvé trace de lui, Sire."},
+  {"subject": "mycah", "type": "événement", "text": "Tué par le Limier alors qu'il s'enfuyait, presque coupé en deux.", "quote": "Un coup formidable l’avait quasiment partagé en deux depuis l’épaule jusqu’à la ceinture."},
+  {"subject": "sandor-clegane", "type": "événement", "text": "Parti chercher Arya avec ser Jaime, il rapporte le corps de Mycah, qu'il a abattu à cheval, et s'en amuse.", "quote": "Il courait."},
+  {"subject": "renly", "type": "événement", "text": "Éclate de rire au récit d'Arya et se moque de Joffrey avant de quitter la salle.", "quote": "Mon frère est trop bon. Je trouverai bien la porte par moi-même."},
+  {"subject": "jory-cassel", "type": "événement", "text": "Retrouve Arya, mais les gardes Lannister de la poterne préviennent la reine ; il apporte ensuite Glace à Ned.", "quote": "Jory, précisa Vayon Poole. Elle est saine et sauve."},
+  {"subject": "poole", "type": "trait", "text": "Se prénomme Vayon ; il accompagne Ned dans le voyage vers le sud.", "quote": "C’était Vayon Poole qui entrait, escorté de Sansa."},
+  {"subject": "raymun-darry", "type": "relation", "text": "Bénéficie de la paix du roi, mais sa famille a combattu pour Rhaegar au Trident, où trois de ses aînés sont morts ; il accueille froidement la suite royale.", "quote": "trois de ses aînés y avaient péri"},
+  {"subject": "jaime-lannister", "type": "statut", "text": "Est parti avec Sandor Clegane chercher Arya vers le nord.", "quote": "ser Jaime et Sandor Clegane, partis conduire les recherches vers le nord"}
+ ],
+ "houses": [
+  {"id": "darry", "fact": "Ont combattu au Trident sous la bannière de Rhaegar ; ser Raymun tient un petit château au sud du Trident.", "quote": "Sis à une demi-journée de cheval au sud du Trident, le château de ser Raymun Darry", "seat": "darry"}
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": []
+}
