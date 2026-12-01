@@ -1,0 +1,7 @@
+books/*
+!books/.gitkeep
+data/chapters.json
+work/
+__pycache__/
+*.pyc
+.DS_Store

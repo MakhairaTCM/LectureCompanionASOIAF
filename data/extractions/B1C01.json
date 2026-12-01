@@ -1,0 +1,272 @@
+{
+ "id": "B1C01",
+ "book": 1,
+ "chapter": 1,
+ "pov": "Bran",
+ "pov_label": "Bran",
+ "summary_short": "Bran, sept ans, assiste à l'exécution d'un déserteur de la Garde de Nuit par son père. Au retour, les Stark trouvent une louve géante morte et sa portée : un louveteau pour chaque enfant, et un sixième, albinos, pour Jon.",
+ "summary": "Pour la première fois, Bran accompagne son père, lord Eddard Stark, ses frères Robb et Jon et une vingtaine d'hommes pour voir rendre la justice. Un vieux déserteur de la Garde de Nuit, oreilles et doigt perdus au gel, est décapité par Eddard avec son épée Glace. Sur le chemin du retour, Eddard explique à Bran que celui qui prononce la sentence doit l'exécuter lui-même. Près d'un pont, Robb trouve une louve géante morte, un morceau d'andouiller dans la gorge, et cinq louveteaux vivants. Les hommes veulent les tuer, mais Jon fait remarquer qu'il y en a autant que d'enfants légitimes Stark, et que le loup-garou est l'emblème de la maison. Eddard accepte à condition que les enfants s'en occupent eux-mêmes. Jon trouve ensuite un sixième louveteau, blanc aux yeux rouges, qu'il garde pour lui.",
+ "locations": [
+  {
+   "place_id": "fortin-collines-winterfell",
+   "name": "Petite forteresse dans les collines",
+   "role": "principal",
+   "precision": "zone",
+   "note": "lieu de l'exécution, non nommé, à une chevauchée de Winterfell",
+   "quote": "l’homme qu’on venait de tirer de la petite forteresse nichée au creux des collines"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Nous devrions déjà être à Winterfell."
+  }
+ ],
+ "movement": {
+  "character": "bran",
+  "from": "winterfell",
+  "to": "fortin-collines-winterfell",
+  "note": "aller-retour dans la journée"
+ },
+ "characters": [
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard Stark",
+   "present": true,
+   "role": "exécute le déserteur"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "trouve la louve"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": true,
+   "role": "convainc Eddard de garder les louveteaux"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": true,
+   "role": "écuyer d'Eddard"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory Cassel",
+   "present": true,
+   "role": "capitaine de la garde d'Eddard"
+  },
+  {
+   "id": "hullen",
+   "name": "Hullen",
+   "present": true,
+   "role": "grand écuyer, veut tuer les louveteaux"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "fils de Hullen"
+  },
+  {
+   "id": "desmond",
+   "name": "Desmond",
+   "present": true,
+   "role": "prend en charge des louveteaux"
+  },
+  {
+   "id": "deserteur-b1c01",
+   "name": "le déserteur",
+   "present": true,
+   "role": "exécuté, non nommé"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "dernier-né d'Eddard"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "roi d'au-delà du Mur"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert Baratheon",
+   "present": false,
+   "role": "roi, au nom de qui la sentence est rendue"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": false,
+   "role": "sa chienne vient de mettre bas"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Sept ans ; c'est la première fois qu'il assiste à une exécution.",
+   "quote": "En cette neuvième année d’été, il avait sept ans révolus."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Reçoit l'un des louveteaux.",
+   "quote": "Non ! elle est à moi !"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Seigneur de Winterfell et gouverneur du Nord, trente-cinq ans, cheveux bruns, barbe grisonnante.",
+   "quote": "moi, seigneur de Winterfell et gouverneur du Nord, je te condamne à mort"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Suit la tradition des Premiers Hommes : celui qui prononce la sentence doit l'exécuter lui-même.",
+   "quote": "celui qui prononce une sentence doit en personne l’exécuter"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Possède Glace, une épée en acier valyrien.",
+   "quote": "forgée par magie en acier valyrien"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "A cinq enfants légitimes : trois garçons et deux filles.",
+   "quote": "vous avez cinq enfants légitimes : trois garçons, deux files"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Tient de sa mère le physique des Tully : peau claire, cheveux brun roux, yeux bleus.",
+   "quote": "qui distinguaient les Tully de Riverrun"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Fils bâtard d'Eddard, demi-frère de Robb et Bran ; porte le nom Snow donné aux bâtards du Nord.",
+   "quote": "Flanqué de Jon le bâtard et de Robb"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Quatorze ans, mince, brun, yeux gris sombre.",
+   "quote": "La justice n’avait plus de secret pour ses quatorze ans."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "S'exclut du partage des louveteaux puis trouve le sixième, blanc aux yeux rouges, qu'il garde.",
+   "quote": "Je n’en crois rien, riposta Jon en lui décochant un regard de mépris glacial. Et il est à moi."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Écuyer d'Eddard, dix-neuf ans, rieur ; veut tuer les louveteaux.",
+   "quote": "son écuyer Theon Greyjoy"
+  },
+  {
+   "subject": "jory-cassel",
+   "type": "trait",
+   "text": "Capitaine de la garde personnelle d'Eddard.",
+   "quote": "Jory Cassel, capitaine de sa garde personnelle"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Robb, le prisonnier serait un sauvageon au service de Mance Rayder, roi d'au-delà du Mur. Eddard dit au contraire que c'était un déserteur de la Garde de Nuit.",
+   "quote": "l’un des sauvageons inféodés à Mance Rayder, roi de l’au-delà du Mur"
+  },
+  {
+   "subject": "deserteur-b1c01",
+   "type": "événement",
+   "text": "Déserteur de la Garde de Nuit, vieux, oreilles et un doigt perdus au gel, décapité par Eddard. Selon Jon, il mourait de peur.",
+   "quote": "Le gel l’avait privé de ses deux oreilles et d’un doigt."
+  }
+ ],
+ "houses": [
+  {
+   "id": "stark",
+   "fact": "Bannière : un loup-garou gris sur champ blanc. Siège : Winterfell.",
+   "quote": "un loup-garou gris sur champ de neige immaculé",
+   "seat": "winterfell"
+  },
+  {
+   "id": "stark",
+   "fact": "Le sang des Premiers Hommes coule toujours dans leurs veines.",
+   "quote": "Dans nos veines coule toujours le sang des Premiers Hommes"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Anciens rois, prédécesseurs de Robert.",
+   "quote": "Au même titre que ses prédécesseurs, les rois targaryens."
+  }
+ ],
+ "omens": [
+  {
+   "text": "Des loups-garous réapparaissent au sud du Mur après deux cents ans ; Hullen et Jory y voient un mauvais signe.",
+   "quote": "Un signe, opina Jory."
+  },
+  {
+   "text": "Un morceau d'andouiller est planté dans la gorge de la louve ; sa vue jette un malaise sur tous.",
+   "quote": "A la vue de cet andouiller, chacun éprouvait un malaise"
+  },
+  {
+   "text": "Quelqu'un suggère que les louveteaux sont nés de la mort, ce qui porterait malheur.",
+   "quote": "Nés de la mort, suggéra quelqu’un..., la pire des chances."
+  }
+ ],
+ "reader_inferences": [
+  {
+   "text": "Le déserteur décrit (vieux, oreilles et doigt perdus au gel) correspond à Gared, laissé avec les chevaux dans le prélude.",
+   "subjects": [
+    "deserteur-b1c01",
+    "gared"
+   ],
+   "evidence": [
+    "B1C00",
+    "B1C01"
+   ],
+   "note": "Le texte ne le nomme pas. Affichée seulement si l'option « déductions du lecteur » est activée."
+  }
+ ],
+ "control": [
+  {
+   "region": "royaume",
+   "house": "baratheon",
+   "holder": "robert-baratheon",
+   "text": "Robert Baratheon est roi ; la justice est rendue en son nom.",
+   "quote": "Au nom de Robert Baratheon, premier du nom, roi des Andals"
+  },
+  {
+   "region": "nord",
+   "house": "stark",
+   "holder": "eddard-stark",
+   "text": "Eddard Stark est seigneur de Winterfell et gouverneur du Nord.",
+   "quote": "moi, seigneur de Winterfell et gouverneur du Nord"
+  }
+ ]
+}

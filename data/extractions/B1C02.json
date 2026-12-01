@@ -1,0 +1,306 @@
+{
+ "id": "B1C02",
+ "book": 1,
+ "chapter": 2,
+ "pov": "Catelyn",
+ "pov_label": "Catelyn",
+ "summary_short": "Dans le bois sacré de Winterfell, Catelyn annonce à Ned la mort de Jon Arryn et la venue du roi Robert avec la reine et les Lannister.",
+ "summary": "Catelyn, née Tully et fidèle à la foi des Sept, rejoint son mari Ned dans le bois sacré de Winterfell, où il nettoie Glace après l'exécution. Ned s'inquiète de la Garde de Nuit, réduite à moins de mille hommes selon son frère Ben, et envisage de marcher un jour contre Mance Rayder. Catelyn évoque des dangers plus sombres au-delà du Mur ; Ned rappelle que les Autres ont disparu depuis huit mille ans. Elle lui annonce la mort de Jon Arryn, qui l'avait élevé avec Robert Baratheon et qui avait mené la révolte contre le roi Aerys II. La veuve, sœur de Catelyn, est rentrée aux Eyrié avec son fils. Le roi Robert est en route pour Winterfell avec la reine Cersei, leurs enfants et les frères de la reine, que Ned n'aime pas.",
+ "locations": [
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell, bois sacré",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Catelyn n’avait jamais aimé ce bois sacré."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "à Vivesaigues, et qu’à Vivesaigues le bois sacré vous avait des airs riants"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "Les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ils vont bien et qu’ils ont regagné les Eyrié"
+  },
+  {
+   "place_id": "ile-aux-faces",
+   "name": "Île-aux-Faces",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "seuls subsistaient ceux de l’Ile-aux-Faces"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Les Lannister de Castral Roc"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ne devrions-nous pas envoyer un mot au Mur, pour avertir ton frère ?"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": true,
+   "role": "apprend la mort de Jon Arryn"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "vient de mourir"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi, en route pour Winterfell"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "reine, du voyage"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "le prince Tommen",
+   "present": false,
+   "role": "fils du roi"
+  },
+  {
+   "id": "soeur-catelyn",
+   "name": "la sœur de Catelyn",
+   "present": false,
+   "role": "veuve de Jon Arryn, non nommée ici"
+  },
+  {
+   "id": "fils-jon-arryn",
+   "name": "le fils de Jon Arryn",
+   "present": false,
+   "role": "non nommé ici"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "Brynden",
+   "present": false,
+   "role": "oncle de Catelyn, chevalier de la Porte"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Ben",
+   "present": false,
+   "role": "frère de Ned, dans la Garde de Nuit"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster Tully",
+   "present": false,
+   "role": "père de Catelyn"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "mestre de Winterfell"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "mestre Pycelle",
+   "present": false,
+   "role": "a soigné Jon Arryn"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "le roi Aerys II Targaryen",
+   "present": false,
+   "role": "ancien roi, dit dément"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "fille de Ned"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "fille de Ned"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "fils de Ned"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "fils de Ned"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "roi des sauvageons"
+  },
+  {
+   "id": "les-autres",
+   "name": "les Autres",
+   "present": false,
+   "role": "évoqués comme légende"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Née Tully à Vivesaigues ; prie les Sept. Ned lui a fait construire un petit septuaire à Winterfell.",
+   "quote": "C’est qu’elle était née Tully"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Fille de lord Hoster Tully ; sa sœur a épousé Jon Arryn le même jour qu'elle a épousé Ned, il y a quinze ans.",
+   "quote": "les ceux filles de lord Hoster Tully"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "Élevé aux Eyrié par Jon Arryn avec Robert Baratheon, qu'il considérait comme un second père.",
+   "quote": "trouvé en lord Arryn un second père"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Prie les anciens dieux sans nom au pied de l'arbre-cœur.",
+   "quote": "le vouait aux vieux dieux sans nom, sans visage"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "N'aime pas la famille de la reine, ralliée à Robert seulement quand la victoire était en vue.",
+   "quote": "eu égard à l’aversion que se vouaient Ned et la famille de la reine"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "événement",
+   "text": "Mort rapidement ; mestre Pycelle n'a pu que soulager ses souffrances. Nouvelle apportée par une lettre de Robert.",
+   "quote": "Navrée, mon amour, Jon Arryn est mort."
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "trait",
+   "text": "Sire des Eyrié ; a refusé de livrer Ned et Robert au roi Aerys II et a pris la tête de la révolte.",
+   "quote": "choisi la révolte et brandi ses bannières lune-et-faucon"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "En route pour Winterfell avec la reine Cersei, leurs enfants et les frères de la reine.",
+   "quote": "Le roi est en route pour Winterfell."
+  },
+  {
+   "subject": "soeur-catelyn",
+   "type": "statut",
+   "text": "Veuve de Jon Arryn, rentrée aux Eyrié avec son fils.",
+   "quote": "ils vont bien et qu’ils ont regagné les Eyrié"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "trait",
+   "text": "Oncle de Catelyn, nommé chevalier de la Porte dans le Val par Jon Arryn.",
+   "quote": "On m’a dit que Jon l’avait nommé chevalier de la Porte"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "trait",
+   "text": "Frère de Ned, au Mur ; écrit que la Garde de Nuit compte moins de mille hommes.",
+   "quote": "Et Ben écrit, soupira-t-il, que les effectifs de la Garde de Nuit sont tombés à moins de mille hommes."
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "trait",
+   "text": "Trois ans.",
+   "quote": "il n’a que trois ans"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "trait",
+   "text": "Prince, sept ans, l'âge de Bran.",
+   "quote": "Le prince Tommen a l’âge de Bran."
+  },
+  {
+   "subject": "les-autres",
+   "type": "rumeur",
+   "text": "Selon Ned, ils sont morts depuis huit mille ans, et mestre Luwin doute qu'ils aient jamais existé.",
+   "quote": "Les Autres sont morts, aussi morts que les enfants de la forêt, morts depuis huit mille ans."
+  }
+ ],
+ "houses": [
+  {
+   "id": "stark",
+   "fact": "Devise : « L'hiver vient ». Anciens rois du Nord.",
+   "quote": "L’hiver vient résumait leurs mots."
+  },
+  {
+   "id": "tully",
+   "fact": "Siège : Vivesaigues. Suivent la foi des Sept.",
+   "quote": "A l’instar de toutes les grandes maisons, celle des Tully entretenait",
+   "seat": "vivesaigues"
+  },
+  {
+   "id": "arryn",
+   "fact": "Bannière lune-et-faucon ; siège aux Eyrié.",
+   "quote": "ses bannières lune-et-faucon",
+   "seat": "les-eyrie"
+  },
+  {
+   "id": "lannister",
+   "fact": "Siège : Castral Roc. Ralliés à Robert tardivement ; famille de la reine.",
+   "quote": "Les Lannister de Castral Roc ne s’étaient ralliés à la cause de Robert qu’une fois la victoire en vue",
+   "seat": "castral-roc"
+  },
+  {
+   "id": "baratheon",
+   "fact": "Maison du roi Robert ; la reine Cersei est une Lannister.",
+   "quote": "La Lannister, comme tu dis, est notre reine"
+  },
+  {
+   "id": "arryn",
+   "fact": "Jon Arryn était sire des Eyrié.",
+   "quote": "le sire des Eyrié avait-il",
+   "seat": "les-eyrie"
+  }
+ ],
+ "omens": [
+  {
+   "text": "La découverte de la louve morte et de l'andouiller inquiète Catelyn.",
+   "quote": "avait mis dans son cœur le serpent de la peur"
+  }
+ ],
+ "reader_inferences": [],
+ "control": []
+}

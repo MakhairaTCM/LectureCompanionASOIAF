@@ -1,0 +1,68 @@
+{
+ "_doc": "Répertoire des lieux. Clé = place_id utilisé dans les extractions. 'map' = nom du lieu dans got_locations.geojson ; 'lonlat' = position manuelle ; 'r' (degrés) = rayon pour une zone imprécise ; 'region' = id de région politique de geo.json.",
+ "winterfell": {
+  "name": "Winterfell",
+  "map": "Winterfell",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "chateaunoir": {
+  "name": "Châteaunoir",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "le-mur": {
+  "name": "Le Mur",
+  "lonlat": [
+   15.6,
+   35.05
+  ],
+  "region": "don-brandon",
+  "kind": "mur"
+ },
+ "au-dela-du-mur": {
+  "name": "Au-delà du Mur, forêt hantée",
+  "lonlat": [
+   16.4,
+   38.6
+  ],
+  "r": 2.2,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "fortin-collines-winterfell": {
+  "name": "Fortin dans les collines",
+  "lonlat": [
+   15.2,
+   27.4
+  ],
+  "r": 0.6,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "vivesaigues": {
+  "name": "Vivesaigues",
+  "map": "Riverrun",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "les-eyrie": {
+  "name": "Les Eyrié",
+  "map": "The Eyrie",
+  "region": "val",
+  "kind": "chateau"
+ },
+ "ile-aux-faces": {
+  "name": "Île-aux-Faces",
+  "map": "Isle of Faces",
+  "region": "conflans",
+  "kind": "ile"
+ },
+ "castral-roc": {
+  "name": "Castral Roc",
+  "map": "Casterly Rock",
+  "region": "ouest",
+  "kind": "chateau"
+ }
+}

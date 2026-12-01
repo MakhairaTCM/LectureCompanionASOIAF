@@ -1,0 +1,62 @@
+{
+ "_doc": "Apparence des maisons sur la carte (pas de contenu narratif ici : tout ce qui est raconté vient des extractions).",
+ "stark": {
+  "name": "Maison Stark",
+  "color": "#7b93ad",
+  "ink": "#f4f1ea"
+ },
+ "tully": {
+  "name": "Maison Tully",
+  "color": "#3d6fb0",
+  "ink": "#ffffff"
+ },
+ "arryn": {
+  "name": "Maison Arryn",
+  "color": "#79aedc",
+  "ink": "#10202e"
+ },
+ "lannister": {
+  "name": "Maison Lannister",
+  "color": "#c0392b",
+  "ink": "#ffe9a8"
+ },
+ "baratheon": {
+  "name": "Maison Baratheon",
+  "color": "#e2b22f",
+  "ink": "#1b1b1b"
+ },
+ "targaryen": {
+  "name": "Maison Targaryen",
+  "color": "#5a1f24",
+  "ink": "#ffdddd"
+ },
+ "greyjoy": {
+  "name": "Maison Greyjoy",
+  "color": "#2f3a3a",
+  "ink": "#e6c85a"
+ },
+ "martell": {
+  "name": "Maison Martell",
+  "color": "#e07b24",
+  "ink": "#2b1300"
+ },
+ "tyrell": {
+  "name": "Maison Tyrell",
+  "color": "#5f9e45",
+  "ink": "#fff6c2"
+ },
+ "royce": {
+  "name": "Maison Royce",
+  "color": "#8d6e4f",
+  "ink": "#fff"
+ },
+ "mallister": {
+  "name": "Maison Mallister",
+  "color": "#7a5fb0",
+  "ink": "#fff"
+ },
+ "_default": {
+  "color": "#9b8a6e",
+  "ink": "#fff"
+ }
+}

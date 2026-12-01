@@ -1,0 +1,173 @@
+{
+ "id": "B1C00",
+ "book": 1,
+ "chapter": 0,
+ "pov": "Will",
+ "pov_label": "Prélude",
+ "summary_short": "Trois frères de la Garde de Nuit pistent des sauvageons au-delà du Mur. Les corps ont disparu, des créatures pâles surgissent et tuent ser Waymar Royce, qui se relève les yeux bleus.",
+ "summary": "Neuf jours au nord du Mur, ser Waymar Royce, jeune chevalier arrivé depuis moins d'un an dans la Garde de Nuit, commande une patrouille avec deux hommes d'expérience, Gared et Will. Will a repéré un campement de huit sauvageons qui semblaient morts. Gared veut rentrer ; Royce, sceptique et méprisant, exige de voir les corps. Sur place, les cadavres ont disparu. Will grimpe dans un arbre pendant que Royce reste seul en bas. Des silhouettes pâles en armure changeante, les Autres, surgissent sans bruit. L'un d'eux affronte Royce avec une épée translucide ; l'épée de Royce se brise et les autres l'achèvent ensemble. Quand Will descend, Royce mort se relève, un œil flamboyant d'une flamme bleue, et le saisit à la gorge.",
+ "locations": [
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "Au-delà du Mur, forêt hantée",
+   "role": "principal",
+   "precision": "zone",
+   "note": "environ neuf jours de cheval vers le nord et le nord-ouest depuis le Mur",
+   "quote": "Neuf jours que l’on chevauchait vers le nord, le nord-ouest puis derechef le nord"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Pas question de revenir à Châteaunoir dans ces conditions."
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le gel n’a pu les tuer, puisque le Mur suintait."
+  }
+ ],
+ "movement": {
+  "character": "will",
+  "from": "chateaunoir",
+  "to": "au-dela-du-mur",
+  "note": "patrouille partie du Mur, destination imprécise"
+ },
+ "characters": [
+  {
+   "id": "will",
+   "name": "Will",
+   "present": true,
+   "role": "POV, éclaireur de la patrouille"
+  },
+  {
+   "id": "gared",
+   "name": "Gared",
+   "present": true,
+   "role": "vétéran de la patrouille, reste garder les chevaux"
+  },
+  {
+   "id": "waymar-royce",
+   "name": "ser Waymar Royce",
+   "present": true,
+   "role": "chef de la patrouille"
+  },
+  {
+   "id": "les-autres",
+   "name": "les Autres",
+   "present": true,
+   "role": "créatures qui tuent Royce",
+   "kind": "groupe"
+  },
+  {
+   "id": "mormont",
+   "name": "Mormont",
+   "present": false,
+   "role": "a donné l'ordre de pister les sauvageons"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "a amputé les oreilles gelées de Gared"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "nom crié par Royce en chargeant"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "will",
+   "type": "trait",
+   "text": "Ancien braconnier, il a choisi la Garde de Nuit plutôt que de perdre une main après avoir été pris sur les terres des Mallister.",
+   "quote": "n’avait-il pas balancé entre le bonheur de perdre une main et celui d’endosser la tenue noire"
+  },
+  {
+   "subject": "will",
+   "type": "trait",
+   "text": "Sert depuis quatre ans au Mur.",
+   "quote": "quatre années de service au Mur"
+  },
+  {
+   "subject": "will",
+   "type": "statut",
+   "text": "À la fin du chapitre, Royce revenu à la vie le saisit à la gorge. Son sort n'est pas raconté.",
+   "quote": "de longs doigts élégants lui frôlèrent la joue puis s’attachèrent à sa gorge"
+  },
+  {
+   "subject": "gared",
+   "type": "trait",
+   "text": "Vétéran de la Garde de Nuit depuis son adolescence, environ quarante ans de service.",
+   "quote": "quarante années d’expérience"
+  },
+  {
+   "subject": "gared",
+   "type": "trait",
+   "text": "A perdu ses deux oreilles, trois orteils et le petit doigt gauche à cause du gel ; son frère est mort de froid à son poste.",
+   "quote": "Les deux, messire. Plus trois orteils et le petit doigt de ma main gauche."
+  },
+  {
+   "subject": "gared",
+   "type": "statut",
+   "text": "Laissé seul avec les chevaux au moment de l'attaque.",
+   "quote": "Gared, tu restes ici pour garder les bêtes."
+  },
+  {
+   "subject": "waymar-royce",
+   "type": "trait",
+   "text": "Dix-huit ans, dernier-né d'une ancienne maison, frère juré depuis moins d'un an ; c'est sa première expédition.",
+   "quote": "Ma première expédition ne saurait se solder par un échec."
+  },
+  {
+   "subject": "waymar-royce",
+   "type": "événement",
+   "text": "Tué par les Autres après que son épée s'est brisée contre la lame de l'un d'eux.",
+   "quote": "l’acier se rompit, la longue épée vola en mille menus morceaux"
+  },
+  {
+   "subject": "waymar-royce",
+   "type": "événement",
+   "text": "Se relève après sa mort, un œil brûlant d'une flamme bleue.",
+   "quote": "Car la pupille en flamboyait d’une flamme bleue."
+  },
+  {
+   "subject": "les-autres",
+   "type": "trait",
+   "text": "Grands, d'une pâleur laiteuse, silencieux, en armure aux couleurs changeantes, aux yeux d'un bleu glacial ; leurs épées translucides semblent de cristal. Leur présence fait chuter la température.",
+   "quote": "Les Autres, eux, ne faisaient nul bruit."
+  },
+  {
+   "subject": "les-autres",
+   "type": "trait",
+   "text": "Ils parlent une langue inconnue de Will.",
+   "quote": "dans une langue inconnue de Will, l’Autre prononça quelques mots"
+  },
+  {
+   "subject": "mormont",
+   "type": "relation",
+   "text": "Donne les ordres aux patrouilles de la Garde de Nuit.",
+   "quote": "Les ordres de Mormont étaient de les pister"
+  }
+ ],
+ "houses": [
+  {
+   "id": "royce",
+   "fact": "Ancienne maison, nombreuse, dont Waymar est le dernier-né.",
+   "quote": "Dernier-né d’une ancienne maison trop riche en rejetons"
+  },
+  {
+   "id": "mallister",
+   "fact": "Possède des terres où Will braconnait.",
+   "quote": "sur les terres des Mallister"
+  }
+ ],
+ "omens": [],
+ "reader_inferences": [],
+ "control": []
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compagnon du Trône de fer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya:ital,wght@0,400;0,600;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <h1>Compagnon <span>du Trône de fer</span></h1>
+  <nav class="nav" aria-label="Choix du chapitre">
+    <button id="prev" class="btn icon" aria-label="Chapitre précédent">‹</button>
+    <select id="book" aria-label="Livre"></select>
+    <select id="chap" aria-label="Chapitre"></select>
+    <button id="next" class="btn icon" aria-label="Chapitre suivant">›</button>
+  </nav>
+  <button id="optBtn" class="btn" aria-expanded="false" aria-controls="opts">Options</button>
+  <div id="opts" class="opts" hidden>
+    <label class="opt"><input type="checkbox" id="optOmens" checked> Présages et prophéties</label>
+    <label class="opt"><input type="checkbox" id="optInf"> Déductions du lecteur</label>
+    <p class="hint">Les déductions relient des indices que le texte ne relie pas encore. Masquées par défaut.</p>
+    <label class="opt col" for="optMax">Dernier chapitre lu
+      <select id="optMax"></select></label>
+    <p class="hint">Les chapitres suivants sont verrouillés dans le sélecteur.</p>
+  </div>
+</header>
+
+<main class="app">
+  <section class="mapwrap" aria-label="Carte">
+    <svg id="map" role="img" aria-label="Carte de Westeros et d'Essos"></svg>
+    <div id="tip" class="tip" hidden></div>
+    <div class="zoom">
+      <button id="zin" class="btn icon" aria-label="Zoomer">+</button>
+      <button id="zout" class="btn icon" aria-label="Dézoomer">−</button>
+      <button id="zfit" class="btn icon" aria-label="Recentrer sur le chapitre">◎</button>
+    </div>
+    <p id="loading" class="loading">Chargement de la carte…</p>
+  </section>
+
+  <aside class="panel">
+    <div class="tabs" role="tablist">
+      <button role="tab" class="tab" data-t="chap" aria-selected="true">Chapitre</button>
+      <button role="tab" class="tab" data-t="pers" aria-selected="false">Personnages</button>
+      <button role="tab" class="tab" data-t="mais" aria-selected="false">Maisons</button>
+      <button role="tab" class="tab" data-t="evt" aria-selected="false">Événements</button>
+    </div>
+    <div id="pane" class="pane" tabindex="0"></div>
+    <footer class="credit" id="credit"></footer>
+  </aside>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
