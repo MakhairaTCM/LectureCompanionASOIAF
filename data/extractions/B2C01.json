@@ -1,0 +1,71 @@
+{
+ "id": "B2C01",
+ "book": 2,
+ "chapter": 1,
+ "pov": "Arya",
+ "pov_label": "Arya",
+ "summary_short": "Arya, déguisée en garçon sous le nom d'Arry, quitte Port-Réal avec le convoi de Yoren vers le Mur. Elle bat un orphelin qui la harcelait et est corrigée par Yoren.",
+ "summary": "Arya a eu la tête tondue par Yoren, qui la fait passer pour Arry l'orphelin, et le convoi quitte Port-Réal sans que les gardes Lannister la remarquent. Yoren emmène une trentaine de recrues, orphelins et prisonniers, ainsi que cinq fourgons de fournitures pour le Mur. Parmi les garçons, Lommy Mains-vertes et Tourte-chaude la harcèlent et Tourte-chaude tente de lui prendre Aiguille. Elle réplique avec son bâton d'entraînement, le blesse gravement et continue de le frapper jusqu'à l'intervention de Yoren. Celui-ci la corrige à son tour, puis lui explique qu'on lui avait confié un message annonçant que lord Eddard prendrait le noir, et que les choses ont mal tourné. Arya souffre pendant plusieurs jours de ses cuisses meurtries et marche à côté des fourgons. Le soir, elle observe une grande comète rouge que Taureau appelle l'Epée Rouge, et elle y voit Glace, l'épée de son père. Elle s'endort en rêvant de Winterfell, où Yoren a promis de la laisser, et de Jon Snow.",
+ "locations": [
+  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "Comme annoncé, quitter Port-Réal fut aisé."},
+  {"place_id": "route-royale-nord-de-port-real", "name": "La route royale", "role": "principal", "precision": "zone", "note": "Le convoi chemine entre vergers et champs de blé.", "quote": "on cheminait entre vergers et champs de blé"},
+  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "quote": "la route royale passait par Winterfell"},
+  {"place_id": "le-mur", "name": "Le Mur", "role": "destination", "precision": "exacte", "quote": "ils le resteraient en permanence jusqu’au Mur"},
+  {"place_id": "donjon-rouge", "name": "Le Donjon Rouge", "role": "mentionné", "precision": "exacte", "quote": "Culpucier comme le Donjon Rouge et le Grand Septuaire"},
+  {"place_id": "grand-septuaire-de-baelor", "name": "Le Grand Septuaire", "role": "mentionné", "precision": "exacte", "quote": "Culpucier comme le Donjon Rouge et le Grand Septuaire"},
+  {"place_id": "culpucier", "name": "Culpucier", "role": "mentionné", "precision": "exacte", "quote": "Culpucier comme le Donjon Rouge et le Grand Septuaire"},
+  {"place_id": "nera", "name": "La Néra", "role": "mentionné", "precision": "exacte", "quote": "que la Néra déborde"}
+ ],
+ "movement": {"character": "arya-stark", "from": "port-real", "to": "route-royale-nord-de-port-real", "note": "Arya quitte Port-Réal avec le convoi de Yoren, en route vers le Mur."},
+ "characters": [
+  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, déguisée en garçon sous le nom d'Arry"},
+  {"id": "yoren", "name": "Yoren", "present": true, "role": "frère noir qui conduit le convoi de recrues vers le Mur"},
+  {"id": "lommy-mains-vertes", "name": "Lommy Mains-vertes", "present": true, "role": "orphelin du convoi, harcèle Arya"},
+  {"id": "tourte-chaude", "name": "Tourte-chaude", "present": true, "role": "orphelin du convoi, frappé par Arya"},
+  {"id": "taureau", "name": "Taureau", "present": true, "role": "garçon du convoi qui prend la défense d'Arya"},
+  {"id": "trois-hommes-aux-fers", "name": "les trois hommes enchaînés", "present": true, "role": "prisonniers tirés des oubliettes", "kind": "groupe"},
+  {"id": "gardes-lannister", "name": "les gardes Lannister", "present": true, "role": "contrôlent la sortie de Port-Réal", "kind": "groupe"},
+  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "père d'Arya, mort à Port-Réal"},
+  {"id": "joffrey", "name": "le prince Joffrey", "present": false, "role": "tenu par Arya pour responsable de la mort de son père"},
+  {"id": "cersei-lannister", "name": "la reine", "present": false, "role": "cherche Arya"},
+  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "sœur d'Arya, restée à Port-Réal"},
+  {"id": "jon-snow", "name": "Jon Snow", "present": false, "role": "demi-frère d'Arya, au Mur"},
+  {"id": "syrio-forel", "name": "Syrio Forel", "present": false, "role": "maître d'Arya, dont elle suit les leçons"},
+  {"id": "ilyn-payne", "name": "ser Ilyn", "present": false, "role": "la Justice du roi, a exécuté Eddard avec Glace"}
+ ],
+ "facts": [
+  {"subject": "arya-stark", "type": "statut", "text": "Elle voyage déguisée en garçon : Yoren lui a rasé les cheveux et elle doit se faire passer pour Arry l'orphelin jusqu'à Winterfell.", "quote": "elle serait Arry l’orphelin"},
+  {"subject": "arya-stark", "type": "événement", "text": "Elle quitte Port-Réal sans être reconnue : les gardes cherchent une demoiselle de haut parage, pas un gamin tondu.", "quote": "On n’avait d’yeux que pour retrouver une demoiselle de haut parage, fille de la Main du Roi"},
+  {"subject": "arya-stark", "type": "trait", "text": "Elle a tué un garçon d'écurie, ce que Yoren ignore, et redoute sa réaction s'il l'apprenait.", "quote": "Yoren n’était pas au courant, pour le garçon d’écurie"},
+  {"subject": "arya-stark", "type": "relation", "text": "Aiguille, son épée, lui a été donnée par Jon Snow ; elle la défend becs et ongles contre l'accusation de vol.", "quote": "Aiguille, elle la tenait de Jon Snow."},
+  {"subject": "arya-stark", "type": "événement", "text": "Elle frappe Tourte-chaude au visage et entre les jambes avec sa latte d'entraînement, puis continue à le rouer de coups jusqu'à l'arrivée de Yoren.", "quote": "pendant qu’Arya continuait à le rosser partout partout partout"},
+  {"subject": "arya-stark", "type": "statut", "text": "Elle se répète qu'elle est une Stark de Winterfell et retient ses larmes, malgré la douleur de la correction de Yoren.", "quote": "les loups-garous ne pleurent pas"},
+  {"subject": "arya-stark", "type": "statut", "text": "Elle voudrait voir Joffrey mort et le tient pour responsable de la mort de son père.", "quote": "Joffrey, souffla-t-elle. On devrait le tuer !"},
+  {"subject": "arya-stark", "type": "relation", "text": "Elle pense surtout à Jon, qu'elle voudrait revoir : tous deux aiment dire les choses d'une seule voix.", "quote": "c’était à Jon qu’elle pensait le plus"},
+  {"subject": "yoren", "type": "statut", "text": "Frère de la Garde de Nuit, il ramène une trentaine de recrues vers le Mur, orphelins et condamnés tirés des rues et des cachots.", "quote": "La Garde a besoin d’hommes de cœur"},
+  {"subject": "yoren", "type": "événement", "text": "Son convoi compte cinq fourgons de fournitures pour le Mur (peaux, fer, livres, épices, médicaments, cage de corbeaux).", "quote": "le convoi comprenait cinq fourgons chargés de fournitures destinées au Mur"},
+  {"subject": "yoren", "type": "événement", "text": "Il tond Arya, la fait passer pour un garçon et la corrige au bâton après sa bagarre avec Tourte-chaude.", "quote": "lorsque la volée de bois cingla l’arrière de ses cuisses nues, le cri jaillit d’elle"},
+  {"subject": "yoren", "type": "rumeur", "text": "Selon Yoren, un homme lui a amené un garçon, une bourse et un message disant que lord Eddard allait prendre le noir ; quelque chose a mal tourné.", "quote": "Lord Eddard va prend’ l’ noir"},
+  {"subject": "yoren", "type": "relation", "text": "Il a promis à Arya de la laisser à Winterfell, sans que personne sache qui elle est.", "quote": "Yoren avait promis de l’y laisser"},
+  {"subject": "eddard-stark", "type": "événement", "text": "Il a été exécuté par ser Ilyn avec Glace, sa grande épée d'acier valyrien, devant le septuaire.", "quote": "après que ser Ilyn, la Justice du roi, l’avait utilisée pour perpétrer le meurtre"},
+  {"subject": "lommy-mains-vertes", "type": "trait", "text": "Ancien apprenti teinturier, bras verts jusqu'au coude, arrêté pour vol ; il surnomme Arya « Tête-à-cloques ».", "quote": "avant de se faire pincer à voler, il était apprenti chez un teinturier"},
+  {"subject": "tourte-chaude", "type": "trait", "text": "Fils d'une vendeuse de tourtes, il tente de prendre Aiguille à Arya.", "quote": "Sa mère avait, jusqu’à son dernier souffle, poussé dans les rues une carriole de boulange"},
+  {"subject": "tourte-chaude", "type": "rumeur", "text": "Selon Lommy Mains-vertes, Tourte-chaude a battu un garçon à mort.", "quote": "A mort qu’il a battu un gars."},
+  {"subject": "taureau", "type": "trait", "text": "Garçon grand pour son âge, aux cheveux noirs et aux bras puissants, qui polit sans cesse un heaume à cornes ; Lommy lui a donné son surnom.", "quote": "Eu égard au heaume à cornes qu’il passait son temps à fourbir sans jamais le coiffer"},
+  {"subject": "taureau", "type": "relation", "text": "Il prend la défense d'Arya contre les deux autres garçons et l'avertit d'une attaque de Tourte-chaude.", "quote": "Laissez-le tranquille"},
+  {"subject": "trois-hommes-aux-fers", "type": "statut", "text": "Trois prisonniers tirés des oubliettes, jugés les pires de la troupe, voyagent enchaînés à l'arrière d'un fourgon.", "quote": "il jurait ses grands dieux qu’ils le resteraient en permanence jusqu’au Mur"},
+  {"subject": "sansa-stark", "type": "statut", "text": "Elle est restée à Port-Réal.", "quote": "Sansa se trouvait encore en ville"},
+  {"subject": "gardes-lannister", "type": "statut", "text": "Ils contrôlent les sorties de Port-Réal, mais laissent passer Yoren, qui connaît l'un d'eux.", "quote": "Les gardes Lannister arrêtaient tout le monde"},
+  {"subject": "syrio-forel", "type": "relation", "text": "Arya s'appuie sur ses leçons pour garder son calme et sur le combat du danseur d'eau.", "quote": "conformément aux leçons de Syrio Forel"}
+ ],
+ "houses": [
+  {"id": "stark", "fact": "Arya affirme être une Stark de Winterfell, dont l'emblème est le loup-garou.", "quote": "Je suis une Stark de Winterfell, notre emblème est le loup-garou", "seat": "winterfell"},
+  {"id": "lannister", "fact": "Des gardes Lannister contrôlent les portes de Port-Réal.", "quote": "Les gardes Lannister arrêtaient tout le monde"}
+ ],
+ "control": [],
+ "omens": [
+  {"text": "Une grande comète rouge traverse le ciel ; Taureau l'appelle l'Epée Rouge, et Arya y voit Glace couverte de sang.", "quote": "elle observa la grande comète rouge"}
+ ],
+ "reader_inferences": [],
+ "identity_links": []
+}

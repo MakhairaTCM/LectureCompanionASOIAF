@@ -1,0 +1,93 @@
+{
+ "id": "B2C05",
+ "book": 2,
+ "chapter": 5,
+ "pov": "Arya",
+ "pov_label": "Arya",
+ "summary_short": "Le convoi de Yoren remonte la route royale à contre-courant d'une foule de réfugiés. À une auberge, des manteaux d'or exigent de leur remettre un garçon recherché par la reine ; Yoren les fait fuir, et Taureau révèle son nom.",
+ "summary": "Le convoi de Yoren remonte vers le nord, à contre-courant de réfugiés qui descendent vers Port-Réal, et les tombes se multiplient au bord de la route. Praed, l'un des hommes de la troupe, meurt dans son sommeil et Yoren partage ses biens. Un soir, à l'auberge, Arya entend des rumeurs sur la guerre dans les Conflans et sur une meute de loups menée par une louve, qui lui fait penser à Nymeria ; Yoren la renvoie dehors. Là, elle affronte les trois prisonniers enchaînés, parmi lesquels Jaqen H'ghar, Rorge et Mordeur, et frappe Mordeur. Taureau l'écarte, puis six manteaux d'or arrivent avec un mandat de la reine pour un garçon. Arya croit d'abord que c'est elle qu'ils cherchent. Yoren tient tête à l'officier, tandis que les recrues le soutiennent, et le fait battre en retraite. Il reste que l'officier visait Taureau, qui donne alors son nom : Gendry. Yoren décide de repartir de nuit et de filer vers le Mur.",
+ "locations": [
+  {"place_id": "route-royale-nord-de-port-real", "name": "La route royale", "role": "principal", "precision": "zone", "quote": "du point du jour au crépuscule parmi les bois, les vergers et les terres bien entretenues"},
+  {"place_id": "auberge-village-route-royale", "name": "Auberge de village tapissée de lierre", "role": "principal", "precision": "zone", "quote": "une auberge de village tapissée de lierre"},
+  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Tous descendaient vers le sud, vers la ville, vers Port-Réal"},
+  {"place_id": "gue-du-trident", "name": "Le Trident", "role": "souvenir", "precision": "zone", "quote": "C’est près du Trident qu’elle avait laissé Nymeria."},
+  {"place_id": "oeildieu", "name": "L’Œildieu", "role": "mentionné", "precision": "zone", "quote": "Autour de l’Œildieu"},
+  {"place_id": "le-mur", "name": "Le Mur", "role": "destination", "precision": "exacte", "quote": "vous filez au Mur"}
+ ],
+ "movement": {"character": "arya-stark", "from": "route-royale-nord-de-port-real", "to": "auberge-village-route-royale", "note": "Le convoi remonte vers le nord et fait étape dans une auberge de village."},
+ "characters": [
+  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, toujours déguisée en Arry"},
+  {"id": "yoren", "name": "Yoren", "present": true, "role": "frère noir à la tête du convoi"},
+  {"id": "taureau", "name": "Taureau", "present": true, "role": "garçon du convoi, dont le nom est révélé"},
+  {"id": "tourte-chaude", "name": "Tourte-chaude", "present": true, "role": "recrue, soutient Arry et Taureau"},
+  {"id": "lommy-mains-vertes", "name": "Lommy Mains-vertes", "present": true, "role": "recrue"},
+  {"id": "jaqen-h-ghar", "name": "Jaqen H'ghar", "present": true, "role": "prisonnier enchaîné, citoyen de Lorath"},
+  {"id": "rorge", "name": "Rorge", "present": true, "role": "prisonnier enchaîné, sans nez"},
+  {"id": "mordeur", "name": "Mordeur", "present": true, "role": "prisonnier enchaîné, muet, chauve"},
+  {"id": "praed", "name": "Praed", "present": false, "role": "reître de la troupe, mort pendant la marche"},
+  {"id": "tarber", "name": "Tarber", "present": true, "role": "garçon de la troupe"},
+  {"id": "reysen", "name": "Reysen", "present": true, "role": "vieil homme de la troupe"},
+  {"id": "cutjack", "name": "Cutjack", "present": true, "role": "tailleur de pierre de la troupe"},
+  {"id": "kurz", "name": "Kurz", "present": true, "role": "homme de la troupe"},
+  {"id": "koss", "name": "Koss", "present": true, "role": "archer de la troupe"},
+  {"id": "dobber", "name": "Dobber", "present": true, "role": "homme de la troupe"},
+  {"id": "officier-manteaux-d-or", "name": "l'officier du Guet", "present": true, "role": "porteur du mandat de la reine"},
+  {"id": "manteaux-d-or", "name": "les manteaux d'or", "present": true, "role": "six hommes du Guet envoyés par la reine", "kind": "groupe"},
+  {"id": "aubergiste-lierre", "name": "l'aubergiste", "present": true, "role": "tenancier de l'auberge"},
+  {"id": "homme-au-manteau-vert", "name": "l'homme au manteau vert", "present": true, "role": "client qui raconte des histoires de loups"},
+  {"id": "lord-mouton", "name": "lord Mouton", "present": false, "role": "seigneur évoqué dans une histoire de loups"},
+  {"id": "cersei-lannister", "name": "la reine", "present": false, "role": "émet le mandat"},
+  {"id": "syrio-forel", "name": "Syrio", "present": false, "role": "maître d'Arya, souvenir"},
+  {"id": "nymeria", "name": "Nymeria", "present": false, "role": "louve d'Arya, abandonnée près du Trident"},
+  {"id": "hoster-tully", "name": "lord Tully", "present": false, "role": "grand-père d'Arya"},
+  {"id": "robb-stark", "name": "Robb", "present": false, "role": "évoqué par les clients"},
+  {"id": "jory-cassel", "name": "Jory", "present": false, "role": "avait fait chasser Nymeria"}
+ ],
+ "facts": [
+  {"subject": "arya-stark", "type": "relation", "text": "Elle sait que lord Tully est son grand-père, mais n'en dit rien.", "quote": "Lord Tully est mon grand-père, objecta Arya, in petto."},
+  {"subject": "arya-stark", "type": "événement", "text": "Elle frappe Mordeur entre les yeux pour défier les prisonniers.", "quote": "Alors, elle le frappa. Violemment, juste entre ses petits yeux."},
+  {"subject": "arya-stark", "type": "trait", "text": "Elle refuse de fuir encore et refuse que d'autres meurent à sa place, comme Syrio.", "quote": "Arya ne les laisserait pas mourir pour elle comme Syrio."},
+  {"subject": "arya-stark", "type": "trait", "text": "Elle s'efforce d'appliquer les enseignements de Syrio : observer, rester calme, avoir une posture de danseur d'eau.", "quote": "Regarde avec tes yeux, avait dit Syrio, écoute avec tes oreilles."},
+  {"subject": "nymeria", "type": "événement", "text": "Arya l'a chassée à coups de pierres près du Trident, sur le conseil de Jory, pour éviter qu'on la tue pour avoir mordu Joffrey.", "quote": "on la tuerait pour avoir mordu Joffrey"},
+  {"subject": "nymeria", "type": "rumeur", "text": "Selon une vieille, qui le tient de sa cousine, une grande meute de loups tueurs d'hommes est menée par une louve près de l'Œildieu.", "quote": "C’est une louve qu’a’ les conduit, une chienne du septième enfer."},
+  {"subject": "lord-mouton", "type": "rumeur", "text": "Selon l'homme au manteau vert, lord Mouton et ses fils ont traqué la louve avec une meute et n'en sont pas revenus.", "quote": "lui et ses fils ont juré d’en finir avec la bête"},
+  {"subject": "robb-stark", "type": "rumeur", "text": "Selon l'aubergiste, le jeune lord Stark, fils de la Main, est descendu avec une armée ; un client dit qu'un loup gros comme un cheval monte à la bataille.", "quote": "le jeune lord est descendu, le fils de feu la Main"},
+  {"subject": "yoren", "type": "événement", "text": "Son convoi remonte vers le nord alors que la foule fuit vers Port-Réal, et il refuse de vendre ses fourgons à un marchand pour le quart de leur valeur.", "quote": "Tous descendaient vers le sud, vers la ville, vers Port-Réal"},
+  {"subject": "yoren", "type": "statut", "text": "Il prétend que la Garde de Nuit ne prend pas parti entre Lannister et Tully.", "quote": "La Garde ne prend pas parti."},
+  {"subject": "yoren", "type": "événement", "text": "Il tient tête à l'officier des manteaux d'or, le désarme à la pointe de l'épée et le renvoie, puis ordonne de repartir de nuit.", "quote": "l’épée du frère noir lui piqua la saillie de la gorge"},
+  {"subject": "yoren", "type": "relation", "text": "Il avertit Taureau que la reine lui veut du mal.", "quote": "La reine t’ veut du mal, mon gars."},
+  {"subject": "taureau", "type": "événement", "text": "Il hérite de la rapière de Praed et se range aux côtés d'Arya face aux manteaux d'or.", "quote": "Taureau se vit attribuer sa rapière"},
+  {"subject": "taureau", "type": "statut", "text": "Le mandat de la reine vise Taureau, pas Arya, qui croyait être la cible.", "quote": "C’est lui que nous voulons."},
+  {"subject": "taureau", "type": "relation", "text": "Il révèle s'appeler Gendry, avec incertitude.", "quote": "Gendry, répondit-il, mais comme s’il n’en était pas tout à fait certain."},
+  {"subject": "cersei-lannister", "type": "événement", "text": "La reine a fait émettre un mandat scellé pour obtenir un garçon dans le convoi.", "quote": "Regarde, le sceau de Sa Grâce et le mandat."},
+  {"subject": "officier-manteaux-d-or", "type": "statut", "text": "Officier du Guet au pectoral noir orné de quatre disques d'or, il menace de revenir et de prendre la tête de Yoren.", "quote": "Six dont un officier dont le pectoral de plates en émail noir était frappé de quatre disques d’or."},
+  {"subject": "manteaux-d-or", "type": "événement", "text": "Six hommes du Guet arrivent à l'auberge avec un mandat pour un gosse ; ils repartent sans lui.", "quote": "J’ai un mandat pour un gosse"},
+  {"subject": "praed", "type": "événement", "text": "Il meurt dans son sommeil, de sa toux ; on l'enterre et on partage ses affaires.", "quote": "Lorsque, au matin, Praed ne se réveilla pas, elle comprit"},
+  {"subject": "jaqen-h-ghar", "type": "trait", "text": "Prisonnier enchaîné, mince et souriant, aux cheveux rouges et blancs, qui parle à la troisième personne ; ancien citoyen de Lorath, il rappelle Syrio à Arya par sa manière de parler.", "quote": "Cet homme a l’honneur d’être Jaqen H’ghar, jadis citoyen de la cité libre de Lorath."},
+  {"subject": "rorge", "type": "trait", "text": "Prisonnier enchaîné, sans nez, trapu et velu ; il menace et injurie Arya, lui lance sa chope.", "quote": "Les grossiers compagnons de captivité de cet homme se nomment Rorge"},
+  {"subject": "mordeur", "type": "trait", "text": "Prisonnier enchaîné, chauve, aux dents taillées en pointe, muet, qui siffle et se jette sur Arya malgré ses chaînes.", "quote": "Mordeur ne peut pas parler, Mordeur ne sait pas écrire"},
+  {"subject": "tarber", "type": "trait", "text": "Garçon de la troupe qui jette des glands sur la tombe de Praed et se range du côté de Yoren.", "quote": "Un gamin du nom de Tarber jeta sur le cadavre une poignée de glands"},
+  {"subject": "reysen", "type": "trait", "text": "Vieil homme de la troupe, armé d'un bâton de houx, qui se dit prêt à rejoindre la Garde de Nuit.", "quote": "On préfér’rait s’ joindre à vous, les gars, dit le vieux Reysen."},
+  {"subject": "cutjack", "type": "trait", "text": "Tailleur de pierre rondouillard, toujours en tablier de cuir, armé d'un têtu.", "quote": "Cutjack, le tailleur de pierre rondouillard"},
+  {"subject": "kurz", "type": "trait", "text": "Il s'arme d'un dépeçoir pour défendre le convoi.", "quote": "Kurz surgissait de terre, armé de son dépeçoir."},
+  {"subject": "koss", "type": "trait", "text": "Archer de la troupe.", "quote": "Koss bandait son arc."},
+  {"subject": "dobber", "type": "trait", "text": "Il sort nu des bains avec sa dague quand l'altercation éclate.", "quote": "Dobber sortit nu des bains"},
+  {"subject": "tourte-chaude", "type": "événement", "text": "Il cherche une pierre à lancer pour soutenir Arya et Taureau.", "quote": "Tourte qui, à quatre pattes, cherchait une bonne pierre à lancer"},
+  {"subject": "lommy-mains-vertes", "type": "trait", "text": "Il veut dérober le cristal posé sur une tombe d'enfant.", "quote": "Lommy ne s’abstint de le faucher qu’après que Taureau lui eut conseillé de laisser les morts en paix"},
+  {"subject": "aubergiste-lierre", "type": "statut", "text": "Il affirme que le nord est impraticable, ses champs incendiés, et que son frère a pris le noir il y a des années.", "quote": "J’avais un frère qu’a pris le noir, y a des années d’ ça."},
+  {"subject": "syrio-forel", "type": "statut", "text": "Arya pense qu'il est mort en la défendant.", "quote": "Arya ne les laisserait pas mourir pour elle comme Syrio."}
+ ],
+ "houses": [
+  {"id": "tully", "fact": "Arya sait que lord Tully est son grand-père ; la guerre oppose Lannister et Tully.", "quote": "Lord Tully est mon grand-père, objecta Arya, in petto."}
+ ],
+ "control": [],
+ "omens": [
+  {"text": "Une nuit, Arya s'éveille terrifiée sous la comète, dans un silence où l'univers semble retenir son souffle.", "quote": "On eût dit que l’univers retenait son souffle"}
+ ],
+ "reader_inferences": [
+  {"text": "La louve à la tête d'une meute évoquée par les clients pourrait être Nymeria, que la région de l'Œildieu rapproche du Trident, où Arya l'a laissée.", "subjects": ["nymeria"], "evidence": ["B2C05"], "note": "Arya fait elle-même ce rapprochement sans certitude."}
+ ],
+ "identity_links": [
+  {"from": "taureau", "to": "gendry", "text": "Taureau donne son vrai nom : Gendry.", "quote": "Gendry, répondit-il, mais comme s’il n’en était pas tout à fait certain."}
+ ]
+}

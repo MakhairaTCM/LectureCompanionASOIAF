@@ -720,5 +720,91 @@
   "r": 0.8,
   "region": "conflans",
   "kind": "zone"
+ },
+ "route-royale-nord-de-port-real": {
+  "name": "La route royale au nord de Port-Réal",
+  "lonlat": [
+   18.6,
+   5.6
+  ],
+  "r": 0.6,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "auberge-enclume-brisee": {
+  "name": "L’Enclume brisée",
+  "lonlat": [
+   19.03,
+   3.93
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "auberge"
+ },
+ "tour-de-la-main": {
+  "name": "La tour de la Main",
+  "lonlat": [
+   19.07,
+   3.95
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "bois-sacre-de-winterfell": {
+  "name": "Le bois sacré de Winterfell",
+  "map": "Winterfell",
+  "region": "nord",
+  "kind": "edifice"
+ },
+ "oeildieu": {
+  "name": "L’Œildieu",
+  "lonlat": [
+   17.1,
+   7.6
+  ],
+  "r": 0.5,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "auberge-village-route-royale": {
+  "name": "Auberge de village tapissée de lierre",
+  "lonlat": [
+   18.4,
+   6.6
+  ],
+  "r": 0.4,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "chemins-ouest-oeildieu": {
+  "name": "Chemins de traverse à l’ouest de l’Œildieu",
+  "lonlat": [
+   16.5,
+   7.6
+  ],
+  "r": 0.9,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "blanchepine": {
+  "name": "Blanchépine",
+  "lonlat": [
+   17.3,
+   6.4
+  ],
+  "r": 0.3,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "village-incendie-conflans": {
+  "name": "Village incendié et son fortin",
+  "lonlat": [
+   16.4,
+   8.7
+  ],
+  "r": 0.3,
+  "region": "conflans",
+  "kind": "zone"
  }
 }
