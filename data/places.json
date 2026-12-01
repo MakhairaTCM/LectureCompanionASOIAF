@@ -1217,5 +1217,191 @@
   "r": 0.02,
   "region": "conflans",
   "kind": "edifice"
+ },
+ "croixboeuf": {
+  "name": "Croixbœuf",
+  "map": "Oxcross",
+  "region": "ouest",
+  "kind": "ville"
+ },
+ "courtine-inferieure": {
+  "name": "La courtine inférieure",
+  "lonlat": [
+   19.07,
+   3.945
+  ],
+  "r": 0.02,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "village-sans-nom-accalmie": {
+  "name": "Le village abandonné",
+  "lonlat": [
+   21.9,
+   -0.2
+  ],
+  "r": 0.3,
+  "region": "terres-orage",
+  "kind": "zone"
+ },
+ "camp-de-renly": {
+  "name": "Le camp de Renly",
+  "lonlat": [
+   22.35,
+   -0.35
+  ],
+  "r": 0.25,
+  "region": "terres-orage",
+  "kind": "zone"
+ },
+ "poing-des-premiers-hommes": {
+  "name": "Le Poing des Premiers Hommes",
+  "map": "Fist of the First Men",
+  "region": "au-dela-du-mur",
+  "kind": "chateau"
+ },
+ "cendremarc": {
+  "name": "Cendremarc",
+  "map": "Ashemark",
+  "region": "ouest",
+  "kind": "chateau"
+ },
+ "foret-corbois": {
+  "name": "Les forêts Corbois",
+  "map": "Hornwood",
+  "region": "nord",
+  "kind": "zone"
+ },
+ "les-roches": {
+  "name": "Les Roches",
+  "lonlat": [
+   9.8,
+   27.0
+  ],
+  "r": 1.2,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "village-de-pecheurs-roches": {
+  "name": "Le village de pêcheurs incendié",
+  "lonlat": [
+   10.1,
+   26.6
+  ],
+  "r": 0.3,
+  "region": "nord",
+  "kind": "zone"
+ },
+ "camp-martyn-rivers": {
+  "name": "Le camp de Martyn Rivers",
+  "lonlat": [
+   14.8,
+   8.6
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "ruffurque-gue": {
+  "name": "Le gué de la Ruffurque",
+  "lonlat": [
+   14.2,
+   9.9
+  ],
+  "r": 0.3,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "culbute": {
+  "name": "La Culbute",
+  "lonlat": [
+   13.3,
+   9.0
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "riviere"
+ },
+ "bois-sacre-de-vivesaigues": {
+  "name": "Le bois sacré de Vivesaigues",
+  "map": "Riverrun",
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "pendricmont": {
+  "name": "Pendricmont",
+  "map": "Pendric Hills",
+  "region": "ouest",
+  "kind": "zone"
+ },
+ "castamere": {
+  "name": "Castamere",
+  "map": "Castamere",
+  "region": "ouest",
+  "kind": "zone"
+ },
+ "trounonnain": {
+  "name": "Trounonnain",
+  "map": "Nunn's Deep",
+  "region": "ouest",
+  "kind": "zone"
+ },
+ "salle-aux-mille-trones": {
+  "name": "La salle aux Mille Trônes",
+  "lonlat": [
+   88.0,
+   -34.55
+  ],
+  "r": 0.05,
+  "region": "essos",
+  "kind": "edifice"
+ },
+ "bazar-de-qarth": {
+  "name": "Le bazar de Qarth",
+  "lonlat": [
+   87.95,
+   -34.6
+  ],
+  "r": 0.05,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "colline-d-aegon": {
+  "name": "La colline d'Aegon",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "camp-de-stannis": {
+  "name": "Le camp de Stannis",
+  "lonlat": [
+   22.2,
+   0.0
+  ],
+  "r": 0.4,
+  "region": "terres-orage",
+  "kind": "zone"
+ },
+ "baie-des-naufrageurs": {
+  "name": "La baie des Naufrageurs",
+  "lonlat": [
+   23.3,
+   -0.6
+  ],
+  "r": 0.5,
+  "region": "terres-orage",
+  "kind": "zone"
+ },
+ "caverne-sous-accalmie": {
+  "name": "La caverne sous Accalmie",
+  "map": "Storm's End",
+  "region": "terres-orage",
+  "kind": "edifice"
+ },
+ "la-vespree": {
+  "name": "La Vesprée",
+  "map": "Evenfall Hall",
+  "region": "terres-orage",
+  "kind": "chateau"
  }
 }
