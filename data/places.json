@@ -534,5 +534,129 @@
   "map": "The Dreadfort",
   "region": "nord",
   "kind": "chateau"
+ },
+ "marche-de-l-ouest": {
+  "name": "Marché de l'Ouest",
+  "lonlat": [
+   64.6,
+   -1.2
+  ],
+  "r": 0.2,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "mer-de-jade": {
+  "name": "La mer de Jade",
+  "lonlat": [
+   85.0,
+   5.0
+  ],
+  "r": 4.0,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "la-treille": {
+  "name": "La Treille",
+  "lonlat": [
+   5.0,
+   -10.5
+  ],
+  "r": 1.0,
+  "region": "bief",
+  "kind": "ile"
+ },
+ "les-jumeaux": {
+  "name": "Les Jumeaux",
+  "map": "The Twins",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "griseaux": {
+  "name": "Griseaux",
+  "map": "Greywater Watch",
+  "region": "nord",
+  "kind": "chateau"
+ },
+ "verfurque": {
+  "name": "La Verfurque",
+  "lonlat": [
+   13.6,
+   12.5
+  ],
+  "r": 1.5,
+  "region": "conflans",
+  "kind": "riviere"
+ },
+ "nera": {
+  "name": "La Néra",
+  "lonlat": [
+   17.8,
+   4.8
+  ],
+  "r": 1.0,
+  "region": "terres-couronne",
+  "kind": "riviere"
+ },
+ "gue-des-rubis": {
+  "name": "Le gué des Rubis",
+  "lonlat": [
+   16.0,
+   10.4
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "raventree": {
+  "name": "Raventree",
+  "map": "Raventree Hall",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "ville-lhazareenne": {
+  "name": "Ville des Lhazaréens",
+  "lonlat": [
+   66.0,
+   -5.0
+  ],
+  "r": 2.5,
+  "region": "essos",
+  "kind": "ville"
+ },
+ "meeren": {
+  "name": "Meeren",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "baie-des-serfs": {
+  "name": "La Baie des Serfs",
+  "lonlat": [
+   66.0,
+   -12.5
+  ],
+  "r": 2.5,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "camp-lannister-route-royale": {
+  "name": "Camp lannister sur la route royale",
+  "lonlat": [
+   13.3,
+   12.0
+  ],
+  "r": 1.5,
+  "region": "conflans",
+  "kind": "camp"
+ },
+ "vallee-embuscade-vivesaigues": {
+  "name": "Vallée boisée de l’embuscade",
+  "lonlat": [
+   13.3,
+   10.4
+  ],
+  "r": 1.0,
+  "region": "conflans",
+  "kind": "vallee"
  }
 }
