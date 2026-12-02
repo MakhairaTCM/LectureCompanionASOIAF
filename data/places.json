@@ -1119,14 +1119,10 @@
   "kind": "edifice"
  },
  "salle-du-trone": {
-  "name": "La salle du trône",
-  "lonlat": [
-   19.075,
-   3.955
-  ],
-  "r": 0.01,
+  "name": "Salle du Trône",
+  "map": "King's Landing",
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "salle"
  },
  "tour-plaintive": {
   "name": "La tour Plaintive",
@@ -2473,6 +2469,542 @@
   "name": "Le camp devant Meereen",
   "map": "Meereen",
   "region": "essos",
+  "kind": "zone"
+ },
+ "hostel-des-cuisines": {
+  "name": "L'hostel des Cuisines",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "cave-aux-cranes-de-dragons": {
+  "name": "La cave aux crânes de dragons",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "bal-de-la-reine": {
+  "name": "Le Bal de la Reine",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "galerie-des-armures-vides": {
+  "name": "La galerie aux armures vides",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "falaise-du-donjon-rouge": {
+  "name": "La falaise du Donjon Rouge",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "auberge-de-bord-de-route-avant-port-real": {
+  "name": "L'auberge du bord de route",
+  "lonlat": [
+   18.7,
+   5.2
+  ],
+  "r": 0.5,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "rue-des-grains": {
+  "name": "La rue aux Grains",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "place-crepin": {
+  "name": "La place Crépin",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "bois-mouchy": {
+  "name": "Bois-Mouchy",
+  "lonlat": [
+   17.9,
+   6.8
+  ],
+  "r": 0.8,
+  "region": "terres-couronne",
+  "kind": "ville"
+ },
+ "cour-de-peyredragon": {
+  "name": "La cour de Peyredragon",
+  "map": "Dragonstone",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "poterne-de-peyredragon": {
+  "name": "La poterne de Peyredragon",
+  "map": "Dragonstone",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "salle-de-la-table-peinte": {
+  "name": "La salle de la Table peinte",
+  "map": "Dragonstone",
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "cellule-de-jon-chateaunoir": {
+  "name": "La cellule de Jon à Châteaunoir",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "edifice"
+ },
+ "tunnel-de-la-porte-du-mur": {
+  "name": "Le tunnel de la porte du Mur",
+  "lonlat": [
+   15.6,
+   35.05
+  ],
+  "r": 0.05,
+  "region": "don-brandon",
+  "kind": "edifice"
+ },
+ "village-de-montagne-du-limier": {
+  "name": "Le village de montagne",
+  "lonlat": [
+   18.3,
+   10.5
+  ],
+  "r": 0.6,
+  "region": "val",
+  "kind": "ville"
+ },
+ "cellule-de-tyrion": {
+  "name": "Tour de Tyrion",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "tour-de-la-blanche-epee": {
+  "name": "Tour de la Blanche Épée",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "tour"
+ },
+ "pierheaume": {
+  "name": "Pierheaume",
+  "map": "Stonehelm",
+  "region": "val",
+  "kind": "chateau"
+ },
+ "conflans": {
+  "name": "les Conflans",
+  "lonlat": [
+   17.0,
+   17.0
+  ],
+  "r": 3,
+  "region": "conflans",
+  "kind": "region"
+ },
+ "manoir-des-doigts": {
+  "name": "Tour ancestrale de Littlefinger aux Doigts",
+  "lonlat": [
+   24.6,
+   13.2
+  ],
+  "r": 0.4,
+  "region": "val",
+  "kind": "tour"
+ },
+ "loggia-du-vieil-ours": {
+  "name": "Loggia du Vieil Ours (Châteaunoir)",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "camp-sauvageon-devant-le-mur": {
+  "name": "Camps des sauvageons au nord du Mur",
+  "lonlat": [
+   15.6,
+   35.4
+  ],
+  "r": 0.3,
+  "region": "au-dela-du-mur",
+  "kind": "camp"
+ },
+ "iles-bouclier": {
+  "name": "Les îles Bouclier",
+  "lonlat": [
+   5.0,
+   -7.8
+  ],
+  "r": 0.8,
+  "region": "bief",
+  "kind": "ile"
+ },
+ "crakehall": {
+  "name": "Crakehall",
+  "map": "Crakehall",
+  "region": "ouest",
+  "kind": "chateau"
+ },
+ "poste-exterieur": {
+  "name": "Le poste extérieur",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "culs-de-basse-fosse": {
+  "name": "Les culs-de-basse-fosse",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "grande-pyramide": {
+  "name": "La Grande Pyramide",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "edifice"
+ },
+ "salle-d-audiences-de-meereen": {
+  "name": "La salle d'audiences",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "salle"
+ },
+ "plaza-de-meereen": {
+  "name": "La plaza de la Grande Pyramide",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "zone"
+ },
+ "fosses-de-meereen": {
+  "name": "Les fosses à combat de Meereen",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "zone"
+ },
+ "egouts-de-meereen": {
+  "name": "Les égouts de Meereen",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "zone"
+ },
+ "naath": {
+  "name": "Naath",
+  "lonlat": [
+   79.0,
+   -36.0
+  ],
+  "r": 2.0,
+  "region": "essos",
+  "kind": "ile"
+ },
+ "la-nouvelle-ghis": {
+  "name": "La Nouvelle-Ghis",
+  "map": "New Ghis",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "volantis": {
+  "name": "Volantis",
+  "map": "Volantis",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "salle-du-conseil": {
+  "name": "La salle du Conseil",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "rotonde-blanche": {
+  "name": "La rotonde blanche",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "la-haye-pierre": {
+  "name": "La Haye-Pierre",
+  "map": "Stone Hedge",
+  "region": "conflans",
+  "kind": "chateau"
+ },
+ "champ-de-carnage-sous-le-mur": {
+  "name": "Le champ de carnage au pied du Mur",
+  "lonlat": [
+   15.6,
+   35.2
+  ],
+  "r": 0.1,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "tente-de-mance-rayder": {
+  "name": "La tente de Mance Rayder",
+  "lonlat": [
+   15.7,
+   35.45
+  ],
+  "r": 0.05,
+  "region": "au-dela-du-mur",
+  "kind": "camp"
+ },
+ "cellule-de-glace-chateaunoir": {
+  "name": "La cellule de glace",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "auberge-au-gibet": {
+  "name": "L'auberge au gibet",
+  "lonlat": [
+   16.1,
+   10.3
+  ],
+  "r": 0.3,
+  "region": "conflans",
+  "kind": "auberge"
+ },
+ "salins": {
+  "name": "Salins",
+  "map": "Saltpans",
+  "region": "conflans",
+  "kind": "ville"
+ },
+ "baie-des-crabes": {
+  "name": "La baie des Crabes",
+  "lonlat": [
+   20.0,
+   8.6
+  ],
+  "r": 1.0,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "clacquepince": {
+  "name": "La presqu'île de Clacquepince",
+  "lonlat": [
+   20.5,
+   5.2
+  ],
+  "r": 0.8,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "appartements-du-mestre-chateaunoir": {
+  "name": "Les appartements du mestre",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "roukerie-chateaunoir": {
+  "name": "La roukerie de Châteaunoir",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "tour"
+ },
+ "salle-a-manger-chateaunoir": {
+  "name": "La salle à manger de Châteaunoir",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "cour-d-entrainement-chateaunoir": {
+  "name": "L'armurerie et le terrain d'exercice",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "pont-des-cranes": {
+  "name": "Le pont des Crânes",
+  "lonlat": [
+   17.0,
+   35.0
+  ],
+  "r": 0.4,
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "le-don": {
+  "name": "Le Don",
+  "lonlat": [
+   17.5,
+   33.0
+  ],
+  "r": 1.5,
+  "region": "nouveau-don",
+  "kind": "zone"
+ },
+ "souterrains-du-donjon-rouge": {
+  "name": "Les souterrains du Donjon Rouge",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "rotonde-sous-la-tour-de-la-main": {
+  "name": "La rotonde sous la tour de la Main",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "egouts-de-port-real": {
+  "name": "Les égouts de Port-Réal",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "chambre-de-tywin": {
+  "name": "La chambre de lord Tywin",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "garde-robe-de-tywin": {
+  "name": "La garde-robe de lord Tywin",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "salle"
+ },
+ "marches-serpentines": {
+  "name": "Les marches serpentines",
+  "map": "King's Landing",
+  "region": "terres-couronne",
+  "kind": "rue"
+ },
+ "loggia-de-stannis": {
+  "name": "La loggia de Stannis",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "salle-aux-ecus": {
+  "name": "La salle aux Écus",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "la-lance": {
+  "name": "La Lance",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "tour"
+ },
+ "porte-noire-de-fort-nox": {
+  "name": "La porte Noire de Fort Nox",
+  "map": "Nightfort",
+  "region": "don-brandon",
+  "kind": "souterrain"
+ },
+ "cendregue": {
+  "name": "Cendregué",
+  "map": "Ashford",
+  "region": "bief",
+  "kind": "ville"
+ },
+ "la-citadelle": {
+  "name": "La Citadelle",
+  "map": "Oldtown",
+  "region": "bief",
+  "kind": "edifice"
+ },
+ "armurerie-chateaunoir": {
+  "name": "L'armurerie de Châteaunoir",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "galeries-de-ver-chateaunoir": {
+  "name": "Les galeries de ver de Châteaunoir",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "souterrain"
+ },
+ "bains-chateaunoir": {
+  "name": "Les bains de Châteaunoir",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "salle"
+ },
+ "tour-du-lord-commandant-chateaunoir": {
+  "name": "La tour du lord Commandant",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "tour"
+ },
+ "camp-des-prisonniers-sauvageons": {
+  "name": "Le camp des prisonniers sauvageons",
+  "lonlat": [
+   18.9,
+   34.95
+  ],
+  "r": 0.03,
+  "region": "don-brandon",
+  "kind": "camp"
+ },
+ "tour-de-val-chateaunoir": {
+  "name": "La tour de Val",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "tour"
+ },
+ "jardin-des-eyrie": {
+  "name": "Le jardin des Eyrié",
+  "map": "The Eyrie",
+  "region": "val",
+  "kind": "zone"
+ },
+ "chambre-de-sansa-aux-eyrie": {
+  "name": "La chambre de Sansa aux Eyrié",
+  "map": "The Eyrie",
+  "region": "val",
+  "kind": "salle"
+ },
+ "grande-salle-des-eyrie": {
+  "name": "La grande salle des Eyrié",
+  "map": "The Eyrie",
+  "region": "val",
+  "kind": "salle"
+ },
+ "porte-de-la-lune-des-eyrie": {
+  "name": "La porte de la Lune des Eyrié",
+  "map": "The Eyrie",
+  "region": "val",
+  "kind": "edifice"
+ },
+ "salle-d-audience-des-eyrie": {
+  "name": "La salle d'audience de lord Arryn",
+  "map": "The Eyrie",
+  "region": "val",
+  "kind": "salle"
+ },
+ "roukerie-des-eyrie": {
+  "name": "La roukerie des Eyrié",
+  "map": "The Eyrie",
+  "region": "val",
+  "kind": "tour"
+ },
+ "chemin-de-vieilles-pierres": {
+  "name": "Le chemin de Vieilles-Pierres",
+  "map": "Oldstones",
+  "region": "conflans",
+  "kind": "route"
+ },
+ "enceinte-de-vieilles-pierres": {
+  "name": "L'enceinte de Vieilles-Pierres",
+  "map": "Oldstones",
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "tombe-de-tristifer-iv": {
+  "name": "Le tombeau du roi Tristifer",
+  "map": "Oldstones",
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "bois-sacre-de-vieilles-pierres": {
+  "name": "Le bois sacré de Vieilles-Pierres",
+  "map": "Oldstones",
+  "region": "conflans",
   "kind": "zone"
  }
 }

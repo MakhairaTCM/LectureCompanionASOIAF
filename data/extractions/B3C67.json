@@ -1,0 +1,743 @@
+{
+ "id": "B3C67",
+ "book": 3,
+ "chapter": 67,
+ "pov": "Jaime",
+ "pov_label": "Jaime",
+ "summary_short": "Jaime, devenu lord Commandant de la garde Royale, réunit ses frères jurés pour la première fois. Il rudoie ser Boros, interroge ser Osmund, ser Meryn et ser Balon, puis apprend de ser Loras comment Renly a été tué.",
+ "summary": "Jaime attend ses frères jurés dans la Rotonde de la tour de la Blanche Épée, où il vient d'emménager comme lord Commandant. Il feuillette le Blanc Livre et lit les pages de ser Barristan et la sienne, qui lui paraît maigre. Une fois les cinq frères réunis, il leur demande si Tyrion a tué Joffrey. Ser Meryn et ser Boros accusent Tyrion, tandis que ser Balon rappelle que beaucoup de gens étaient sur l'estrade et que ser Loras accuse Sansa. Jaime ordonne à ser Boros de goûter les repas de Tommen, ce qui provoque une querelle que ser Boros refuse de pousser jusqu'au duel. Il presse ser Osmund sur son passé et le trouve évasif. Il demande à ser Meryn de n'obéir qu'à la reine Régente, à la Main et à lui, puis met ser Balon à l'épreuve sur la loyauté de sa famille. Resté seul avec ser Loras, il l'interroge sur la mort de Renly, et ser Loras admet des doutes sur la culpabilité de Brienne. Jaime l'envoie interroger la prisonnière, puis songe à sa main perdue et à d'autres dettes à régler.",
+ "locations": [
+  {
+   "place_id": "tour-de-la-blanche-epee",
+   "name": "la tour de la Blanche Épée",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "En elle consistait le rez-de-chaussée de la tour de la Blanche Épée"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "planté dans un angle des murs du château qui surplombait la baie"
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "le Grand Septuaire de Baelor",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "dans sa tombe, au Grand Septuaire de Baelor"
+  },
+  {
+   "place_id": "septuaire-du-donjon-rouge",
+   "name": "le septuaire royal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "dans le septuaire royal où Joffrey gisait entouré de cierges"
+  },
+  {
+   "place_id": "conflans",
+   "name": "le Conflans",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "l'homme qui avait traversé le Conflans avec Brienne"
+  },
+  {
+   "place_id": "pierheaume",
+   "name": "Pierheaume",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "se retrancher constamment derrière les murs de Pierheaume"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "du temps où j'étais écuyer à Accalmie"
+  },
+  {
+   "place_id": "sombreval",
+   "name": "Sombreval",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "durant le Défi de Sombreval"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Je suis allé à Villevieille, dans le sud"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "à Winterfell, dans le nord"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "à Port-Lannis, dans l'ouest"
+  },
+  {
+   "place_id": "lys",
+   "name": "Lys",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "On se battait pour Lys, et un peu pour Tyrosh."
+  },
+  {
+   "place_id": "tyrosh",
+   "name": "Tyrosh",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "On se battait pour Lys, et un peu pour Tyrosh."
+  },
+  {
+   "place_id": "havrenoir",
+   "name": "Havrenoir",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "au tournoi de Havrenoir"
+  },
+  {
+   "place_id": "vieux-wyk",
+   "name": "Vieux Wyk",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Mené l'assaut contre Vieux Wyk"
+  },
+  {
+   "place_id": "gue-du-trident",
+   "name": "le Trident",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "à la bataille du Trident"
+  }
+ ],
+ "movement": {
+  "character": "jaime-lannister",
+  "from": "tour-de-la-blanche-epee",
+  "to": "tour-de-la-blanche-epee",
+  "note": "Jaime reste dans la Rotonde pendant toute la séance."
+ },
+ "characters": [
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "POV, lord Commandant"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund Potaunoir",
+   "present": true,
+   "role": "frère juré"
+  },
+  {
+   "id": "osfryd-potaunoir",
+   "name": "ser Osfryd",
+   "present": false,
+   "role": "garde le roi"
+  },
+  {
+   "id": "osney-potaunoir",
+   "name": "ser Osney",
+   "present": false,
+   "role": "garde le roi"
+  },
+  {
+   "id": "garlan-tyrell",
+   "name": "ser Garlan",
+   "present": false,
+   "role": "garde le roi"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": true,
+   "role": "frère juré"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": true,
+   "role": "frère juré"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn Trant",
+   "present": true,
+   "role": "frère juré"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras Tyrell",
+   "present": true,
+   "role": "frère juré, chevalier des Fleurs"
+  },
+  {
+   "id": "arys-du-rouvre",
+   "name": "ser Arys du Rouvre",
+   "present": false,
+   "role": "frère juré en mission à Dorne"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan",
+   "present": false,
+   "role": "ancien lord Commandant"
+  },
+  {
+   "id": "lyonel-selmy",
+   "name": "ser Lyonel Selmy",
+   "present": false,
+   "role": "père de Barristan"
+  },
+  {
+   "id": "gerold-hightower",
+   "name": "ser Gerold Hightower",
+   "present": false,
+   "role": "ancien lord Commandant"
+  },
+  {
+   "id": "arthur-dayne",
+   "name": "ser Arthur Dayne",
+   "present": false,
+   "role": "ancien frère de la Garde"
+  },
+  {
+   "id": "sumner-crakehall",
+   "name": "lord Sumner Crakehall",
+   "present": false,
+   "role": "seigneur dont Jaime fut écuyer"
+  },
+  {
+   "id": "ben-gros-bide",
+   "name": "Ben Gros-bide",
+   "present": false,
+   "role": "bandit de la Fraternité Bois-du-Roi"
+  },
+  {
+   "id": "chevalier-badin",
+   "name": "le chevalier Badin",
+   "present": false,
+   "role": "bandit tué par ser Arthur"
+  },
+  {
+   "id": "simon-tignac",
+   "name": "Simon Tignac",
+   "present": false,
+   "role": "chef de la Fraternité Bois-du-Roi"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "roi tué par Jaime"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "Main du roi"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "reine Régente"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": false,
+   "role": "roi, huit ans"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi mort"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": false,
+   "role": "frère de Jaime, accusé"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "fugitive, accusée par Loras"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "informateur"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne de Torth",
+   "present": false,
+   "role": "prisonnière"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "roi mort"
+  },
+  {
+   "id": "littlefinger",
+   "name": "lord Littlefinger",
+   "present": false,
+   "role": "auteur de l'idée de la mascarade"
+  },
+  {
+   "id": "robar-royce",
+   "name": "ser Robar Royce",
+   "present": false,
+   "role": "garde de Renly, mort"
+  },
+  {
+   "id": "emmon-cuy",
+   "name": "ser Emmon Cuy",
+   "present": false,
+   "role": "garde de Renly, mort"
+  },
+  {
+   "id": "parmen-crane",
+   "name": "ser Parmen Crane",
+   "present": false,
+   "role": "garde de Renly, mort"
+  },
+  {
+   "id": "donnel-swann",
+   "name": "ser Donnel Swann",
+   "present": false,
+   "role": "frère de ser Balon"
+  },
+  {
+   "id": "jacelyn-predeaux",
+   "name": "ser Jacelyn Prédeaux",
+   "present": false,
+   "role": "chevalier mort, évoqué"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn Stark",
+   "present": false,
+   "role": "évoquée"
+  },
+  {
+   "id": "robert-stone",
+   "name": "ser Robert Stone",
+   "present": false,
+   "role": "prétendu adoubeur d'Osmund"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "le roi Robert",
+   "present": false,
+   "role": "évoqué"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il a déménagé ses affaires dans les appartements du lord Commandant, au dernier étage de la tour.",
+   "quote": "il avait déménagé ses affaires au dernier étage, intégralement dévolu aux appartements du lord Commandant"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il porte l'épée à droite pour dégainer de la main gauche, mais le geste lui paraît pataud.",
+   "quote": "le geste lui avait de bout en bout paru pataud et fabriqué"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Amaigri, le visage creusé, il a l'air d'un vieillard après son bain et sa coupe.",
+   "quote": "Il avait une gueule maigre et creuse, et des rides sous les yeux."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il a assisté au procès de Tyrion debout au fond de la salle.",
+   "quote": "Il avait passé ses journées au procès de son frère, debout bien au fond de la salle"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Cersei lui refuse tout tête-à-tête depuis leurs retrouvailles dans le septuaire royal.",
+   "quote": "Elle lui avait refusé le moindre tête-à-tête"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il demande à ses frères jurés si Tyrion a empoisonné Joffrey.",
+   "quote": "Tyrion a-t-il empoisonné mon neveu ?"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il ordonne à ser Boros de goûter tout ce que Tommen boit ou mange.",
+   "quote": "Dorénavant, vous goûterez de tout ce que Tommen doit boire ou manger."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il somme ser Boros de tirer l'épée s'il se sent offensé et dit que la Garde y gagnerait.",
+   "quote": "l'un de nous sera mort, et la Garde améliorée d'autant"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il ordonne à ser Meryn de n'obéir qu'à la reine Régente, à la Main et à lui.",
+   "quote": "Obéissez-nous. À personne d'autre."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il envoie ser Loras interroger Brienne dans sa cellule.",
+   "quote": "Allez la voir dans sa cellule."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il se sait incapable d'affronter ser Boros et veut cacher sa faiblesse à ses frères.",
+   "quote": "Ils redoutaient l'homme que j'étais ; celui que je suis leur ferait pitié."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il envisage de faire fabriquer une main d'or.",
+   "quote": "c'est une en or qu'il devrait avoir"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il envisage de chercher comment la fugitive a quitté le château et de questionner Varys.",
+   "quote": "Varys risque d'avoir une ou deux petites idées là-dessus."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Tywin lui a enjoint d'assumer ses fonctions de lord Commandant.",
+   "quote": "Allez assumer vos tâches."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il a tué Aerys au pied du trône de fer lors du Sac de Port-Réal.",
+   "quote": "Tué, lors du Sac de Port-Réal, Sa Majesté Aerys II au pied du trône de fer."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il a été fait chevalier à quinze ans par ser Arthur Dayne et nommé dans la Garde la même année.",
+   "quote": "Fait chevalier, en sa quinzième année, par ser Arthur Dayne"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Il juge qu'il s'est égaré pour devenir plutôt le chevalier Badin que ser Arthur Dayne.",
+   "quote": "Ce gamin-là n'aspirait qu'à être ser Arthur Dayne"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Il dit avoir aimé Joffrey comme un fils occulte.",
+   "quote": "Il était mon fils, mon fils occulte"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Il a noté lui-même son renvoi dans le Blanc Livre avant de quitter le château.",
+   "quote": "avant de quitter le château ser Barristan avait pris le temps de noter son propre renvoi"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Joffrey l'a démis de ses fonctions pour raison d'âge.",
+   "quote": "Démis de ses fonctions par Sa Majesté Joffrey I er Baratheon, en sa soixante-et-unième année, pour raison d'âge."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Il a été nommé lord Commandant par Robert après avoir été pardonné.",
+   "quote": "Pardonné puis nommé lord Commandant de la garde Royale par Sa Majesté Robert I er Baratheon."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Fils aîné de ser Lyonel Selmy, il porte trois tiges de blé jaunes sur champ brun.",
+   "quote": "trois tiges de blé, jaunes, sur champ brun"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Il aurait mené Aerys II en lieu sûr durant le Défi de Sombreval malgré une flèche dans la poitrine.",
+   "quote": "Mené Sa Majesté Aerys II en lieu de sûreté durant le Défi de Sombreval"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Selon le Blanc Livre, il a tué Maelys le Monstrueux en combat singulier.",
+   "quote": "Tué Maelys le Monstrueux, dernier des prétendants Feunoyr, en combat singulier"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Il a été blessé à la bataille du Trident aux côtés de Rhaegar.",
+   "quote": "Blessé par flèche, pique et épée à la bataille du Trident"
+  },
+  {
+   "subject": "gerold-hightower",
+   "type": "trait",
+   "text": "Il a écrit la première partie de la page de Barristan d'une grande écriture vigoureuse.",
+   "quote": "d'une grande écriture vigoureuse"
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "événement",
+   "text": "Il a tué le chevalier Badin en lui passant l'épée blanche que celui-ci réclamait.",
+   "quote": "Dans ce cas, vous l'aurez, ser"
+  },
+  {
+   "subject": "chevalier-badin",
+   "type": "trait",
+   "text": "Mêlant esprit chevaleresque et cruauté, il ignorait ce que peur veut dire.",
+   "quote": "un invraisemblable méli-mélo d'esprit chevaleresque et de cruauté"
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "trait",
+   "text": "Il sourit largement et se montre familier avec Jaime.",
+   "quote": "Il enroba Jaime dans un sourire digne d'un vieux compagnon d'armes à lui."
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "rumeur",
+   "text": "Il dit avoir servi dans les Degrés de Pierre et les Terres en Dispute avec les Galants Hommes, pour Lys et Tyrosh.",
+   "quote": "J'étais avec les Galants Hommes."
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "rumeur",
+   "text": "Il dit avoir été adoubé sur un champ de bataille par un ser Robert Stone, mort depuis.",
+   "quote": "Ser Robert… Stone. Qu'est mort, maintenant, messire."
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "statut",
+   "text": "Jaime n'a jamais entendu parler de lui et soupçonne son adoubement d'être inventé.",
+   "quote": "Comment se fait-il donc que je n'aie pas une seule fois de ma vie entendu parler de vous, ser Osmund ?"
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "rumeur",
+   "text": "Il suggère que le Grand Septon est l'empoisonneur de Joffrey.",
+   "quote": "Le voilà, votre empoisonneur"
+  },
+  {
+   "subject": "meryn",
+   "type": "rumeur",
+   "text": "Il affirme que Tyrion a empoisonné le vin et savait qu'il l'était.",
+   "quote": "Il savait que le vin était empoisonné"
+  },
+  {
+   "subject": "meryn",
+   "type": "événement",
+   "text": "Il a châtié Sansa sur ordre de Joffrey.",
+   "quote": "J'ai exécuté les ordres de Sa Majesté."
+  },
+  {
+   "subject": "meryn",
+   "type": "trait",
+   "text": "Cruel et sournois, selon Jaime.",
+   "quote": "Trant était cruel et sournois"
+  },
+  {
+   "subject": "boros",
+   "type": "rumeur",
+   "text": "Il soutient que Tyrion a répandu le reliquat de vin pour effacer la preuve.",
+   "quote": "Le Lutin a répandu le reliquat sur le plancher."
+  },
+  {
+   "subject": "boros",
+   "type": "trait",
+   "text": "Il a pris du poids ; Jaime le juge pleutre et gonflé de grondements.",
+   "quote": "Blount une baudruche gonflée de grondements"
+  },
+  {
+   "subject": "boros",
+   "type": "événement",
+   "text": "Il quitte la salle en crachant aux pieds de Jaime sans dégainer.",
+   "quote": "expédia un glaviot verdâtre aux pieds de Jaime"
+  },
+  {
+   "subject": "boros",
+   "type": "statut",
+   "text": "Cersei l'avait renvoyé de la Garde et Tywin l'a rétabli.",
+   "quote": "Mais lord Tywin n'avait fait qu'empirer l'opprobre en le lui rendant."
+  },
+  {
+   "subject": "balon-swann",
+   "type": "rumeur",
+   "text": "Il estime que beaucoup de gens se trouvaient près du calice, que personne ne regardait.",
+   "quote": "Le calice à vin, personne ne le regardait."
+  },
+  {
+   "subject": "balon-swann",
+   "type": "statut",
+   "text": "Il aurait prouvé sa valeur à plus de cent reprises à la bataille de la Néra, selon ce qu'on a rapporté à Jaime.",
+   "quote": "plus de cent reprises durant la bataille de la Néra"
+  },
+  {
+   "subject": "balon-swann",
+   "type": "événement",
+   "text": "Il jure à Jaime qu'il n'agira pas comme lui face à un parent usurpateur.",
+   "quote": "Je n'agirai pas comme vous l'avez fait."
+  },
+  {
+   "subject": "donnel-swann",
+   "type": "statut",
+   "text": "Frère de ser Balon, il a servi Renly puis Stannis, s'est rendu à ser Elwood Harte et a juré fidélité à Joffrey.",
+   "quote": "il s'est rendu à ser Elwood Harte"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "trait",
+   "text": "Il a dix-sept ans, est insolent et traite Jaime de vieux.",
+   "quote": "Et, maintenant, vous êtes plus vieux"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "rumeur",
+   "text": "Il accuse Sansa d'avoir empoisonné la coupe nuptiale pour tuer Margaery et le roi.",
+   "quote": "L'empoisonneur, c'est Sansa Stark."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Il dit que son frère Garlan portait l'armure de Renly à la bataille.",
+   "quote": "alors qu'elle allait à Garlan comme un gant"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Il dit avoir enseveli Renly de ses mains dans un lieu connu de lui seul.",
+   "quote": "Je l'ai enseveli de mes propres mains"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "trait",
+   "text": "Il se déclare loyal à Tommen mais jamais traître à Renly.",
+   "quote": "Mais je ne trahirai jamais Renly, ni en paroles, ni en actes."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "rumeur",
+   "text": "Il croit d'abord Brienne coupable puis doute, car le gorgerin de Renly était transpercé d'un coup net.",
+   "quote": "Le gorgerin était transpercé."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Il accepte de juger équitablement Brienne après l'avoir interrogée.",
+   "quote": "Je le ferai. Sur mon honneur."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Il a abattu deux de ses frères jurés après la mort de Renly.",
+   "quote": "il avait abattu deux de ses propres frères jurés"
+  },
+  {
+   "subject": "littlefinger",
+   "type": "événement",
+   "text": "Selon Loras, il a suggéré de faire porter l'armure de Renly par Garlan.",
+   "quote": "C'est lord Littlefinger qui la suggéra."
+  },
+  {
+   "subject": "renly",
+   "type": "relation",
+   "text": "Il gardait Brienne près de lui parce qu'elle ne voulait que mourir pour lui, selon Loras.",
+   "quote": "Brienne voulait uniquement mourir pour lui"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle est enfermée dans une cellule de tour.",
+   "quote": "J'ai toujours Brienne de Torth dans une cellule de tour."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "rumeur",
+   "text": "Loras la croit coupable de la mort de Renly et avance qu'elle l'a laissé mourir.",
+   "quote": "Elle gagna, ça, je le lui accorde."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Selon Jaime, elle est têtue, loyale et trop peu rusée pour mentir.",
+   "quote": "elle a trop peu de cervelle pour être une menteuse"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Selon Loras, sa fuite prouve sa culpabilité.",
+   "quote": "Et pourquoi s'être enfuie, après, à moins qu'elle ne fût coupable ?"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "statut",
+   "text": "Roi à huit ans, il aime les gâteaux aux pommes.",
+   "quote": "Tommen adore les gâteaux aux pommes."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il a renié Jaime selon la pensée de celui-ci.",
+   "quote": "son père l'avait renié"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Elle se tient à distance de Jaime, même lors du cortège funèbre.",
+   "quote": "Cersei s'était soigneusement tenue à distance."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Reine Régente.",
+   "quote": "Ma sœur est reine Régente."
+  },
+  {
+   "subject": "emmon-cuy",
+   "type": "rumeur",
+   "text": "Il a juré que Brienne avait tué Renly.",
+   "quote": "Ser Emmon jura que Brienne avait"
+  },
+  {
+   "subject": "jacelyn-predeaux",
+   "type": "statut",
+   "text": "Il portait une main de fer.",
+   "quote": "porter une main de fer"
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [],
+ "reader_inferences": []
+}
