@@ -171,26 +171,35 @@ def raw_to_xy(geom, tps=tps_westeros):
         return np.round(np.column_stack([x, y]), 4)
     return shapely.transform(geom, f)
 
+def fmt_num(v, prec):
+    if prec <= 0:
+        return str(int(round(v)))
+    s = f"{v:.{prec}f}"
+    return s[:-2] if s.endswith(".0") else s
+
 def d_path(geom, prec=1):
     out = []
     def ring(coords, close=True):
-        pts = [f"{x:.{prec}f},{y:.{prec}f}" for x, y in coords]
+        pts = [f"{fmt_num(x, prec)},{fmt_num(y, prec)}" for x, y in coords]
         return "M" + "L".join(pts) + ("Z" if close else "")
     g = geom
     if g.is_empty: return ""
     if g.geom_type == "Polygon":
-        out.append(ring(g.exterior.coords)); out += [ring(i.coords) for i in g.interiors]
+        if g.area < 1.2: return ""
+        out.append(ring(g.exterior.coords))
+        out += [ring(i.coords) for i in g.interiors if Polygon(i).area >= 2.0]
     elif g.geom_type in ("MultiPolygon", "GeometryCollection"):
         for p in g.geoms: out.append(d_path(p, prec))
     elif g.geom_type == "LineString":
-        out.append(ring(g.coords, False))
+        if len(g.coords) >= 2: out.append(ring(g.coords, False))
     elif g.geom_type == "MultiLineString":
-        out += [ring(l.coords, False) for l in g.geoms]
+        out += [ring(l.coords, False) for l in g.geoms if len(l.coords) >= 2]
     return "".join(out)
 
 window = loiaf_to_xy(box(LON0, LAT0, LON1, LAT1))
-land = loiaf_to_xy(loiaf_land_ll).intersection(window).buffer(0)
-land_s = land.simplify(0.75, preserve_topology=True)
+land_raw = loiaf_to_xy(loiaf_land_ll).intersection(window).buffer(0)
+land = land_raw.simplify(1.35, preserve_topology=True).buffer(0)
+land_s = land
 
 # Ligne de séparation Mer Étroite / Mer d'Été entre Westeros et Essos / Îles d'Été
 # En coordonnées LOIAF lon/lat : Westeros est à l'ouest de lon=-13 (nord) / -15 (centre) / -16 (sud) et au nord de lat=14
@@ -282,7 +291,7 @@ provinces = []
 for reg in regions:
     g = reg["geom"]
     if g.is_empty: continue
-    r = 42 if reg["id"] != "essos" else 68
+    r = 52 if reg["id"] != "essos" else 96
     pts = poisson(g, r)
     if len(pts) < 4:
         provinces.append(dict(region=reg["id"], geom=g)); continue
@@ -293,7 +302,7 @@ for reg in regions:
         reg_idx = vor.point_region[i]; verts = vor.regions[reg_idx]
         if -1 in verts or not verts: continue
         cell = Polygon(vor.vertices[verts]).intersection(g)
-        if not cell.is_empty and cell.area > 35:
+        if not cell.is_empty and cell.area > 45:
             provinces.append(dict(region=reg["id"], geom=cell))
 
 # --- Relief : sprites dans les polygones de paysage ------------------------
@@ -392,23 +401,40 @@ seas = [
     dict(name="MER FRISSONNANTE", x=round(loiaf_proj(34.0, 58.0)[0], 1), y=round(loiaf_proj(34.0, 58.0)[1], 1), size=36, rot=0),
 ]
 
+def prov_entry(p):
+    gs = p["geom"].simplify(1.2, preserve_topology=True)
+    d = d_path(gs, 0)
+    if not d: return None
+    bx0, by0, bx1, by1 = gs.bounds
+    return dict(r=p["region"], b=[int(math.floor(bx0)), int(math.floor(by0)), int(math.ceil(bx1)), int(math.ceil(by1))], d=d)
+
+prov_out = [x for x in (prov_entry(p) for p in provinces) if x]
+
+def reg_entry(r):
+    gs = r["geom"].simplify(1.4, preserve_topology=True)
+    bx0, by0, bx1, by1 = (0, 0, 0, 0) if gs.is_empty else gs.bounds
+    return dict(
+        id=r["id"], name=r["name"], d=d_path(gs),
+        b=[int(math.floor(bx0)), int(math.floor(by0)), int(math.ceil(bx1)), int(math.ceil(by1))],
+        **label_anchor(r["geom"]),
+    )
+
 out = dict(
     width=round(W), height=round(H),
     proj=dict(lon0=LON0, lat1=LAT1, k=K, cosl=XSCALE, tps=tps_global),
     attribution="Côtes : Lands of Ice and Fire (jeffreylancaster/game-of-thrones) · Intérieur Westeros : Speculative World Map (cadaei, theMountainGoat, Tear, CC BY-NC-SA 3.0).",
     land=d_path(land_s),
-    lakes=d_path(lakes_w.simplify(0.6)),
-    snow=d_path([r for r in regions if r["id"] == "au-dela-du-mur"][0]["geom"].simplify(0.8)),
-    rivers=d_path(rivers_w.simplify(0.6)),
-    roads=d_path(roads_w.simplify(0.8)),
+    lakes=d_path(lakes_w.simplify(0.8, preserve_topology=True)),
+    snow=d_path([r for r in regions if r["id"] == "au-dela-du-mur"][0]["geom"].simplify(1.4, preserve_topology=True)),
+    rivers=d_path(rivers_w.simplify(0.9)),
+    roads=d_path(roads_w.simplify(1.1)),
     wall=d_path(wall),
     seas=seas,
-    regions=[dict(id=r["id"], name=r["name"], d=d_path(r["geom"].simplify(0.8)),
-                  **label_anchor(r["geom"])) for r in regions],
-    provinces=[dict(r=p["region"], d=d_path(p["geom"].simplify(0.7), 0)) for p in provinces],
+    regions=[reg_entry(r) for r in regions],
+    provinces=prov_out,
     sprites=sprites,
     locations=locs,
 )
 OUT.parent.mkdir(parents=True, exist_ok=True)
 json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-print(f"{OUT.name}: {OUT.stat().st_size/1e6:.2f} Mo, {len(provinces)} provinces, {len(sprites)} sprites, {len(locs)} lieux, {W:.0f}x{H:.0f}")
+print(f"{OUT.name}: {OUT.stat().st_size/1e6:.2f} Mo, {len(prov_out)} provinces, {len(sprites)} sprites, {len(locs)} lieux, {W:.0f}x{H:.0f}")

@@ -36,6 +36,24 @@ const KIND_LABELS = {
 const BATTLE_RE = /\b(bataille|si[èe]ge|assi[èe]g|assaut|embuscade|affrontement|escarmouche|mise [àa] sac|sac de|prise d[eu']|pill[ée]|pillage|razzia|incendie d[eu']|d[ée]route|massacre)\b/i;
 const BATTLE_EXCL_RE = /\b(tournoi|joute|m[êe]l[ée]e du tournoi|exercice|entra[îi]nement|r[êe]ve|songe|flammes|vision|proph[ée]tie|annonce un|prochain|plan contre|pr[ée]voit|jadis|autrefois|il y a \d+ ans|r[ée]bellion)\b/i;
 
+const PROPER_START_RE = /^[A-ZÀ-ÖØ-Þ]/;
+const ARTICLE_PREFIX_RE = /^(Le |La |Les |L'|L’|Un |Une |Des |Son |Sa |Ses )/;
+const isProperName = s => PROPER_START_RE.test(s || '') && !ARTICLE_PREFIX_RE.test(s || '');
+function betterName(cur, cand) {
+  if (!cur) return cand;
+  const cp = isProperName(cur), np = isProperName(cand);
+  if (np && !cp) return cand;
+  if (cp && !np) return cur;
+  if (cand.length <= 28 && cand.length > cur.length) return cand;
+  if (cur.length > 28 && cand.length <= 28) return cand;
+  return cur;
+}
+
+const MAJOR_HOUSES_SET = new Set(['stark', 'tully', 'arryn', 'lannister', 'baratheon', 'targaryen', 'greyjoy', 'martell', 'tyrell']);
+const MAJOR_CITIES_SET = new Set(['braavos', 'pentos', 'volantis', 'qarth', 'vaes-dothrak', 'meereen', 'meeren', 'astapor', 'yunkai', 'yukai', 'villevieille', 'blancport', 'port-lannis', 'goeville', 'asshai', 'myr', 'lys', 'tyrosh', 'norvos', 'qohor', 'valyria']);
+const MAJOR_CASTLES_SET = new Set(['winterfell', 'vivesaigues', 'castral-roc', 'hautjardin', 'accalmie', 'les-eyrie', 'lancehelion', 'pyk', 'peyredragon', 'chateaunoir', 'harrenhal', 'les-jumeaux', 'moat-cailin']);
+const BUILDING_KINDS_SET = new Set(['edifice', 'tour', 'quartier', 'souterrain']);
+
 const state = {
   i: 0,
   tab: 'chap',
@@ -50,21 +68,39 @@ const state = {
   trackedChar: null,      // id canonique d'un personnage épinglé (null = POV courant auto)
   inspect: null,          // { type: 'place'|'region'|'cluster', id, ids, title, focusBattle }
   evtMode: 'all',         // 'all' | 'battles'
+  showAllEvents: false,
+  showAllChars: false,
+  openChars: new Set(),
   focusChar: null,
   q: ''
 };
 
 let G, C, K;
-let zoom, root, kScale = 1, lastClusterK = 0, rafCluster = 0;
-let mapPlaceById = new Map();
+let zoom, root, labelsGroup;
+let kScale = 1, lastClusterK = 0, rafCluster = 0;
+let curTransform = d3.zoomIdentity;
+let invScaleNodes = [];
 let renderedClusters = new Map();
 let renderedSubMap = new Map();
 let renderedBattleClusters = new Map();
 let lastRenderedTrailKey = null;
 
+// État Canvas & Hit-test régional
+let mapCanvas, mapCtx, seaGradObj = null;
+let canvasCssW = 900, canvasCssH = 600, canvasDpr = 1;
+let wrapRect = { left: 0, top: 0, width: 900, height: 600 };
+let baseCanvas = null, baseCtx = null, lastBaseSig = '';
+let spriteAtlas = null, spriteMeta = null;
+let geoPaths = null, hitCtx = null;
+let idleCrispTimer = 0;
+
+// Cache LRU pour know(idx)
+const knowCache = new Map();
+const KNOW_CACHE_MAX = 18;
+
 /* ---------- Helpers géométrie & savoir ---------- */
 const isTrueZone = p => Boolean(p && p.r && (p.kind === 'zone' || p.r >= 32));
-const regName = id => G?.regions.find(r => r.id === id)?.name || id;
+const regName = id => G?.regionNameMap?.get(id) || G?.regions.find(r => r.id === id)?.name || id;
 const houseCfg = id => C.houses[id] || { ...C.houses._default, name: 'Maison ' + id };
 
 function houseShieldHtml(houseId) {
@@ -78,8 +114,92 @@ function houseShieldHtml(houseId) {
   </svg></span>`;
 }
 
+/* ---------- Pré-indexation unique au chargement (100% chronologique, zéro spoiler) ---------- */
+function precompileExtractions() {
+  const knownPlaceNames = []; // trié par longueur décroissante pour arrêt immédiat au plus long nom
+  const knownPlaceSet = new Set();
+
+  for (const ch of C.chapters) {
+    const e = C.extractions[ch.id];
+    if (!e || e._compiled) continue;
+
+    const chLocs = e.locations || [];
+    const principalLoc = e.movement?.to || chLocs.find(l => l.role === 'principal')?.place_id || chLocs[0]?.place_id || null;
+
+    let addedPlace = false;
+    const chLocLow = [];
+    for (const l of chLocs) {
+      const p = C.places[l.place_id];
+      if (!p) continue;
+      if (!knownPlaceSet.has(l.place_id)) {
+        knownPlaceSet.add(l.place_id);
+        const low = (p.name || '').toLowerCase();
+        if (low.length >= 4) {
+          knownPlaceNames.push({ id: l.place_id, low });
+          addedPlace = true;
+        }
+      }
+      if (l.role !== 'souvenir') {
+        chLocLow.push({
+          id: l.place_id,
+          n1: (l.name || '').toLowerCase(),
+          n2: (p.name || '').toLowerCase()
+        });
+      }
+    }
+    if (addedPlace) {
+      knownPlaceNames.sort((a, b) => b.low.length - a.low.length);
+    }
+
+    const povObj = e.characters.find(c => /^POV/.test(c.role || ''));
+    const locBattles = [];
+    for (const l of chLocs) {
+      if (!C.places[l.place_id] || l.role === 'souvenir') continue;
+      const combined = `${l.name || ''} ${l.note || ''}`;
+      if (BATTLE_RE.test(combined) && !BATTLE_EXCL_RE.test(combined)) {
+        locBattles.push({
+          placeId: l.place_id,
+          subject: povObj?.id || null,
+          text: l.note || `${l.name} (${l.role})`,
+          quote: l.quote || ''
+        });
+      }
+    }
+
+    const compEvents = [];
+    for (const f of e.facts || []) {
+      if (f.type !== 'événement') continue;
+      const tl = `${f.text || ''} ${f.quote || ''}`.toLowerCase();
+      let evPlace = null;
+      for (let j = 0; j < chLocLow.length; j++) {
+        const cl = chLocLow[j];
+        if ((cl.n1.length >= 4 && tl.includes(cl.n1)) || (cl.n2.length >= 4 && tl.includes(cl.n2))) {
+          evPlace = cl.id;
+          break;
+        }
+      }
+      if (!evPlace) {
+        for (let j = 0; j < knownPlaceNames.length; j++) {
+          const kp = knownPlaceNames[j];
+          if (kp.low.length < 5) break;
+          if (tl.includes(kp.low)) {
+            evPlace = kp.id;
+            break; // trié du plus long au plus court : le premier match est optimal
+          }
+        }
+      }
+      const isBattle = BATTLE_RE.test(f.text || '') && !BATTLE_EXCL_RE.test(f.text || '');
+      compEvents.push({ f, placeId: evPlace || principalLoc, isBattle });
+    }
+
+    e._compiled = { principalLoc, povId: povObj ? povObj.id : null, locBattles, compEvents };
+  }
+}
+
 /* ---------- Savoir cumulé jusqu'au chapitre idx (strictement <= idx, zéro spoiler) ---------- */
 function know(idx) {
+  if (knowCache.has(idx)) return knowCache.get(idx);
+
   const R = {
     links: new Map(),
     chars: new Map(),
@@ -88,38 +208,37 @@ function know(idx) {
     controlHistory: new Map(),
     places: new Map(),
     events: [],
-    battles: [],              // liste chronologique des affrontements groupés (ch + place)
-    battlesByPlace: new Map(),// place_id -> [battle, ...]
-    trailsRaw: new Map(),     // raw char id -> [{ place, ch, isPov, role }]
+    battles: [],
+    battlesByPlace: new Map(),
+    trailsRaw: new Map(),
     last: null,
     currentPovId: null,
     currentPovPlace: null
   };
 
   const getHouse = (id, ch) => {
-    if (!R.houses.has(id)) R.houses.set(id, { id, facts: [], first: ch, seat: null, regions: [] });
-    return R.houses.get(id);
+    let h = R.houses.get(id);
+    if (!h) {
+      h = { id, facts: [], first: ch, seat: null, regions: [] };
+      R.houses.set(id, h);
+    }
+    return h;
   };
   const getPlace = (pid, ch) => {
-    if (!R.places.has(pid)) {
-      R.places.set(pid, {
-        id: pid, first: ch, last: ch,
-        mentions: [], events: [], visitors: new Set(), houses: new Set()
-      });
+    let p = R.places.get(pid);
+    if (!p) {
+      p = { id: pid, first: ch, last: ch, mentions: [], events: [], visitors: new Set(), houses: new Set() };
+      R.places.set(pid, p);
     }
-    const p = R.places.get(pid);
     p.last = ch;
     return p;
   };
   const pushTrail = (cid, place, ch, isPov) => {
     if (!place || !C.places[place]) return;
-    if (!R.trailsRaw.has(cid)) R.trailsRaw.set(cid, []);
-    R.trailsRaw.get(cid).push({ place, ch, isPov });
+    let arr = R.trailsRaw.get(cid);
+    if (!arr) { arr = []; R.trailsRaw.set(cid, arr); }
+    arr.push({ place, ch, isPov });
   };
-
-  // Index des noms de lieux déjà découverts (mis à jour au fil de la boucle pour zéro spoiler!)
-  const knownPlaceNames = []; // [{ id, low }]
-  const knownPlaceSet = new Set();
 
   for (const ch of C.chapters) {
     if (ch.i > idx) break;
@@ -127,35 +246,24 @@ function know(idx) {
     if (!e) continue;
     R.last = ch;
 
-    // 1. Lieux de ce chapitre
+    const comp = e._compiled;
     const chLocs = e.locations || [];
-    const principalLoc = e.movement?.to || chLocs.find(l => l.role === 'principal')?.place_id || chLocs[0]?.place_id || null;
+    const principalLoc = comp.principalLoc;
+    const povId = comp.povId;
 
-    for (const l of chLocs) {
+    // 1. Lieux de ce chapitre
+    for (let j = 0; j < chLocs.length; j++) {
+      const l = chLocs[j];
       if (!C.places[l.place_id]) continue;
-      const kp = getPlace(l.place_id, ch);
-      kp.mentions.push({ ch, role: l.role, name: l.name, note: l.note || '', quote: l.quote || '', precision: l.precision || '' });
-      if (!knownPlaceSet.has(l.place_id)) {
-        knownPlaceSet.add(l.place_id);
-        const low = (C.places[l.place_id].name || '').toLowerCase();
-        if (low.length >= 4) knownPlaceNames.push({ id: l.place_id, low });
-      }
+      getPlace(l.place_id, ch).mentions.push({
+        ch, role: l.role, name: l.name, note: l.note || '', quote: l.quote || '', precision: l.precision || ''
+      });
     }
 
     // 2. Personnages & trajectoires brutes
-    const isProperName = s => /^[A-ZÀ-ÖØ-Þ]/.test(s || '') && !/^(Le |La |Les |L'|L’|Un |Une |Des |Son |Sa |Ses )/.test(s || '');
-    const betterName = (cur, cand) => {
-      if (!cur) return cand;
-      const cp = isProperName(cur), np = isProperName(cand);
-      if (np && !cp) return cand;
-      if (cp && !np) return cur;
-      // Entre deux noms propres, préférer le plus complet (sans titre excessif > 28 car.)
-      if (cand.length <= 28 && cand.length > cur.length) return cand;
-      if (cur.length > 28 && cand.length <= 28) return cand;
-      return cur;
-    };
-    const povObj = e.characters.find(c => /^POV/.test(c.role || ''));
-    for (const c of e.characters) {
+    const chars = e.characters;
+    for (let j = 0; j < chars.length; j++) {
+      const c = chars[j];
       let k = R.chars.get(c.id);
       if (!k) {
         k = { id: c.id, name: c.name, names: new Set(), first: ch, facts: [], inf: [], isPov: false };
@@ -166,12 +274,13 @@ function know(idx) {
       k.last = ch;
       k.role = c.role;
       if (c.present) k.seen = ch;
-      if (/^POV/.test(c.role || '')) k.isPov = true;
+      if (c.role && c.role.startsWith('POV')) k.isPov = true;
 
-      if (povObj && c.id === povObj.id) {
-        if (e.movement?.from && C.places[e.movement.from]) {
-          pushTrail(c.id, e.movement.from, ch, true);
-          getPlace(e.movement.from, ch).visitors.add(c.id);
+      if (povId && c.id === povId) {
+        const mf = e.movement?.from;
+        if (mf && C.places[mf]) {
+          pushTrail(c.id, mf, ch, true);
+          getPlace(mf, ch).visitors.add(c.id);
         }
         if (principalLoc && C.places[principalLoc]) {
           pushTrail(c.id, principalLoc, ch, true);
@@ -184,12 +293,14 @@ function know(idx) {
     }
 
     if (ch.i === idx) {
-      R.currentPovId = povObj ? povObj.id : null;
+      R.currentPovId = povId;
       R.currentPovPlace = principalLoc && C.places[principalLoc] ? principalLoc : null;
     }
 
     // 3. Maisons & contrôle politique
-    for (const h of e.houses || []) {
+    const houses = e.houses || [];
+    for (let j = 0; j < houses.length; j++) {
+      const h = houses[j];
       const kh = getHouse(h.id, ch);
       kh.facts.push({ ...h, ch });
       if (h.seat && C.places[h.seat]) {
@@ -197,18 +308,24 @@ function know(idx) {
         getPlace(h.seat, ch).houses.add(h.id);
       }
     }
-    for (const l of e.identity_links || []) {
+    const links = e.identity_links || [];
+    for (let j = 0; j < links.length; j++) {
+      const l = links[j];
       R.links.set(l.from, { ...l, ch });
     }
-    for (const c of e.control || []) {
-      R.control.set(c.region, { ...c, ch });
-      if (!R.controlHistory.has(c.region)) R.controlHistory.set(c.region, []);
-      R.controlHistory.get(c.region).push({ ...c, ch });
+    const ctrls = e.control || [];
+    for (let j = 0; j < ctrls.length; j++) {
+      const c = ctrls[j];
+      const entry = { ...c, ch };
+      R.control.set(c.region, entry);
+      let hist = R.controlHistory.get(c.region);
+      if (!hist) { hist = []; R.controlHistory.set(c.region, hist); }
+      hist.push(entry);
       getHouse(c.house, ch);
     }
 
-    // 4. Faits, événements liés aux lieux & détection des batailles
-    const chBattleMap = new Map(); // placeId -> battleEntry
+    // 4. Faits & événements pré-indexés
+    const chBattleMap = new Map();
     const addBattleFact = (pid, factObj) => {
       if (!pid || !C.places[pid]) return;
       getPlace(pid, ch);
@@ -223,79 +340,48 @@ function know(idx) {
       if (factObj.subject) b.subjects.add(factObj.subject);
     };
 
-    // Vérifier aussi les notes de lieux mentionnant explicitement une bataille / embuscade / siège
-    for (const l of chLocs) {
-      if (!C.places[l.place_id] || l.role === 'souvenir') continue;
-      const combined = `${l.name || ''} ${l.note || ''}`;
-      if (BATTLE_RE.test(combined) && !BATTLE_EXCL_RE.test(combined)) {
-        addBattleFact(l.place_id, {
-          subject: povObj?.id || null,
-          type: 'événement',
-          text: l.note || `${l.name} (${l.role})`,
-          quote: l.quote || '',
-          ch
-        });
-      }
+    for (let j = 0; j < comp.locBattles.length; j++) {
+      const lb = comp.locBattles[j];
+      addBattleFact(lb.placeId, {
+        subject: lb.subject, type: 'événement', text: lb.text, quote: lb.quote, ch
+      });
     }
 
-    for (const f of e.facts || []) {
+    const facts = e.facts || [];
+    for (let j = 0; j < facts.length; j++) {
+      const f = facts[j];
       const k = R.chars.get(f.subject);
       if (k) k.facts.push({ ...f, ch });
+    }
 
-      if (f.type === 'événement') {
-        const tl = `${f.text || ''} ${f.quote || ''}`.toLowerCase();
-
-        // Résoudre le lieu le plus précis pour cet événement
-        let evPlace = null;
-        for (const l of chLocs) {
-          if (!C.places[l.place_id] || l.role === 'souvenir') continue;
-          const n1 = (l.name || '').toLowerCase();
-          const n2 = (C.places[l.place_id].name || '').toLowerCase();
-          if ((n1.length >= 4 && tl.includes(n1)) || (n2.length >= 4 && tl.includes(n2))) {
-            evPlace = l.place_id;
-            break;
-          }
-        }
-        if (!evPlace) {
-          // Chercher parmi les lieux déjà connus jusqu'ici (plus longs noms d'abord)
-          let bestLen = 0;
-          for (const kp of knownPlaceNames) {
-            if (kp.low.length >= 5 && kp.low.length > bestLen && tl.includes(kp.low)) {
-              evPlace = kp.id;
-              bestLen = kp.low.length;
-            }
-          }
-        }
-        const isBattle = BATTLE_RE.test(f.text || '') && !BATTLE_EXCL_RE.test(f.text || '');
-        const resolvedPlace = evPlace || principalLoc;
-
-        const evRecord = { ...f, ch, placeId: resolvedPlace, isBattle };
-        R.events.push(evRecord);
-
-        if (resolvedPlace && C.places[resolvedPlace]) {
-          getPlace(resolvedPlace, ch).events.push(evRecord);
-        }
-        if (isBattle && resolvedPlace && C.places[resolvedPlace]) {
-          addBattleFact(resolvedPlace, evRecord);
-        }
+    for (let j = 0; j < comp.compEvents.length; j++) {
+      const ce = comp.compEvents[j];
+      const evRecord = { ...ce.f, ch, placeId: ce.placeId, isBattle: ce.isBattle };
+      R.events.push(evRecord);
+      if (ce.placeId && C.places[ce.placeId]) {
+        getPlace(ce.placeId, ch).events.push(evRecord);
+        if (ce.isBattle) addBattleFact(ce.placeId, evRecord);
       }
     }
 
     for (const b of chBattleMap.values()) {
       R.battles.push(b);
-      if (!R.battlesByPlace.has(b.placeId)) R.battlesByPlace.set(b.placeId, []);
-      R.battlesByPlace.get(b.placeId).push(b);
+      let list = R.battlesByPlace.get(b.placeId);
+      if (!list) { list = []; R.battlesByPlace.set(b.placeId, list); }
+      list.push(b);
     }
 
-    for (const r of e.reader_inferences || []) {
-      for (const s of r.subjects) {
-        const k = R.chars.get(s);
-        if (k) k.inf.push({ ...r, ch });
+    const infs = e.reader_inferences || [];
+    for (let j = 0; j < infs.length; j++) {
+      const r = infs[j];
+      const entry = { ...r, ch };
+      for (let m = 0; m < r.subjects.length; m++) {
+        const k = R.chars.get(r.subjects[m]);
+        if (k) k.inf.push(entry);
       }
     }
   }
 
-  // Résoudre les liens d'identité (en chaîne si besoin)
   const resolveId = id => {
     let cur = id, guard = 0;
     while (R.links.has(cur) && guard++ < 8) cur = R.links.get(cur).to;
@@ -315,18 +401,19 @@ function know(idx) {
     R.chars.delete(from);
   }
 
-  // Consolider les parcours par id canonique (déduplication des étapes consécutives identiques)
   R.trails = new Map();
   const mergedRaw = new Map();
   for (const [rawId, steps] of R.trailsRaw) {
     const cid = resolveId(rawId);
-    if (!mergedRaw.has(cid)) mergedRaw.set(cid, []);
-    mergedRaw.get(cid).push(...steps);
+    let arr = mergedRaw.get(cid);
+    if (!arr) { arr = []; mergedRaw.set(cid, arr); }
+    arr.push(...steps);
   }
   for (const [cid, steps] of mergedRaw) {
     steps.sort((a, b) => a.ch.i - b.ch.i);
     const stops = [];
-    for (const st of steps) {
+    for (let j = 0; j < steps.length; j++) {
+      const st = steps[j];
       const prev = stops[stops.length - 1];
       if (prev && prev.place === st.place) {
         prev.lastCh = st.ch;
@@ -339,11 +426,12 @@ function know(idx) {
     R.trails.set(cid, stops);
   }
 
-  // Normaliser les visiteurs de chaque lieu vers leurs ids canoniques
   for (const kp of R.places.values()) {
-    const clean = new Set();
-    for (const v of kp.visitors) clean.add(resolveId(v));
-    kp.visitors = clean;
+    if (R.links.size > 0) {
+      const clean = new Set();
+      for (const v of kp.visitors) clean.add(resolveId(v));
+      kp.visitors = clean;
+    }
   }
 
   for (const [reg, c] of R.control) {
@@ -352,6 +440,12 @@ function know(idx) {
     }
   }
   if (R.currentPovId) R.currentPovId = resolveId(R.currentPovId);
+
+  if (knowCache.size >= KNOW_CACHE_MAX) {
+    const oldest = knowCache.keys().next().value;
+    knowCache.delete(oldest);
+  }
+  knowCache.set(idx, R);
   return R;
 }
 
@@ -374,9 +468,9 @@ function getPlaceTier(id, p, seats, nowSet) {
   if (isCapital) return { tier: 0, isCapital: true, icon: 'capital', kindLabel: 'Capitale' };
 
   const sh = seats.get(id);
-  const isGreatSeat = sh && (K.houses.get(sh)?.regions.length > 0 || ['stark', 'tully', 'arryn', 'lannister', 'baratheon', 'targaryen', 'greyjoy', 'martell', 'tyrell'].includes(sh));
-  const isMajorCity = p.kind === 'ville' && !isTrueZone(p) && ((p.size || 0) >= 4 || ['braavos', 'pentos', 'volantis', 'qarth', 'vaes-dothrak', 'meereen', 'meeren', 'astapor', 'yunkai', 'yukai', 'villevieille', 'blancport', 'port-lannis', 'goeville', 'asshai', 'myr', 'lys', 'tyrosh', 'norvos', 'qohor', 'valyria'].includes(id));
-  const isMajorCastle = (p.size || 0) >= 4 || ['winterfell', 'vivesaigues', 'castral-roc', 'hautjardin', 'accalmie', 'les-eyrie', 'lancehelion', 'pyk', 'peyredragon', 'chateaunoir', 'harrenhal', 'les-jumeaux', 'moat-cailin'].includes(id);
+  const isGreatSeat = sh && (K.houses.get(sh)?.regions.length > 0 || MAJOR_HOUSES_SET.has(sh));
+  const isMajorCity = p.kind === 'ville' && !isTrueZone(p) && ((p.size || 0) >= 4 || MAJOR_CITIES_SET.has(id));
+  const isMajorCastle = (p.size || 0) >= 4 || MAJOR_CASTLES_SET.has(id);
 
   let icon = 'nature';
   if (sh) icon = 'seat';
@@ -386,7 +480,7 @@ function getPlaceTier(id, p, seats, nowSet) {
   else if (p.kind === 'village') icon = 'village';
   else if (p.kind === 'auberge') icon = 'inn';
   else if (p.kind === 'camp') icon = 'camp';
-  else if (['edifice', 'tour', 'quartier', 'souterrain'].includes(p.kind)) icon = 'building';
+  else if (BUILDING_KINDS_SET.has(p.kind)) icon = 'building';
 
   const kindLabel = sh ? `Siège · ${houseCfg(sh).name}` : (KIND_LABELS[p.kind] || 'Lieu');
 
@@ -399,37 +493,313 @@ function getPlaceTier(id, p, seats, nowSet) {
   return { tier: 3, isCapital: false, seat: sh, icon, kindLabel };
 }
 
-/* ---------- Dessin statique de la carte ---------- */
-function drawMap() {
-  const svg = d3.select('#map');
+/* ---------- Moteur Canvas Hybride (Texture GPU 60fps + Passe Vectorielle Haute Définition) ---------- */
+function buildSpriteAtlas() {
+  const S = 3; // sur-échantillonnage 3x pour netteté parfaite jusqu'à fort zoom
+  const CW = 32, CH = 24, OX = 16, OY = 20;
+  const kinds = ['tree', 'mount', 'reed', 'grass'];
+  const c = document.createElement('canvas');
+  c.width = CW * S * kinds.length;
+  c.height = CH * S;
+  const ctx = c.getContext('2d');
+  spriteMeta = { cw: CW, ch: CH, ox: OX, oy: OY, sw: CW * S, sh: CH * S, sx: {} };
+
+  kinds.forEach((k, idx) => {
+    const sx = idx * CW * S;
+    spriteMeta.sx[k] = sx;
+    ctx.save();
+    ctx.translate(sx + OX * S, OY * S);
+    ctx.scale(S, S);
+    if (k === 'tree') {
+      ctx.globalAlpha = 0.82;
+      ctx.fillStyle = '#4f7c46';
+      ctx.fill(new Path2D('M0-13L5.5-3H2.3L4.6 1H-4.6L-2.3-3H-5.5Z'));
+      ctx.fillStyle = '#375c34';
+      ctx.fill(new Path2D('M0-13L5.5-3H2.3L4.6 1H0Z'));
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = '#5b3f26';
+      ctx.fillRect(-0.7, 1, 1.4, 2.2);
+    } else if (k === 'mount') {
+      ctx.globalAlpha = 0.85;
+      ctx.fillStyle = '#a8906e';
+      ctx.fill(new Path2D('M-12 1L-1-16L10 1Z'));
+      ctx.fillStyle = '#7c664a';
+      ctx.fill(new Path2D('M-1-16L10 1H1Z'));
+      ctx.globalAlpha = 0.88;
+      ctx.fillStyle = '#f7f4ee';
+      ctx.fill(new Path2D('M-1-16L-4.5-10.5L-1.8-11.5L1-8.8L3-12.5Z'));
+    } else if (k === 'reed') {
+      ctx.globalAlpha = 0.8;
+      ctx.strokeStyle = '#5d7547';
+      ctx.lineWidth = 1.2;
+      ctx.stroke(new Path2D('M-3 0V-7M0 0V-9M3 0V-6'));
+    } else if (k === 'grass') {
+      ctx.globalAlpha = 0.7;
+      ctx.strokeStyle = '#9e8747';
+      ctx.lineWidth = 1.1;
+      ctx.stroke(new Path2D('M-4 0q2-5 3-6M0 0V-6M4 0q-2-5-3-6'));
+    }
+    ctx.restore();
+  });
+  spriteAtlas = c;
+}
+
+function initGeoCanvas() {
+  mapCanvas = $('#mapCanvas');
+  mapCtx = mapCanvas.getContext('2d', { alpha: false });
+
+  const hitCanvas = document.createElement('canvas');
+  hitCanvas.width = 1;
+  hitCanvas.height = 1;
+  hitCtx = hitCanvas.getContext('2d');
+
+  G.regionNameMap = new Map(G.regions.map(r => [r.id, r.name]));
+
   let seed = 11;
   const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
-  G.provinces.forEach(p => {
-    p.tone = d3.interpolateRgb(PARCH, rnd() < .5 ? '#d9c69e' : '#f2e8cf')(rnd() * .5);
+
+  const allProvStroke = new Path2D();
+  const provinces = G.provinces.map(p => {
+    const tone = d3.interpolateRgb(PARCH, rnd() < .5 ? '#d9c69e' : '#f2e8cf')(rnd() * .5);
+    const p2d = new Path2D(p.d);
+    allProvStroke.addPath(p2d);
+    const b = p.b || [0, 0, G.width, G.height];
+    return { r: p.r, tone, curFill: tone, bx0: b[0], by0: b[1], bx1: b[2], by1: b[3], path2d: p2d };
   });
 
+  const allRegions = new Path2D();
+  const regions = G.regions.map(r => {
+    const p2d = new Path2D(r.d);
+    allRegions.addPath(p2d);
+    const b = r.b || [0, 0, G.width, G.height];
+    return { id: r.id, name: r.name, bx0: b[0], by0: b[1], bx1: b[2], by1: b[3], path2d: p2d };
+  });
+
+  geoPaths = {
+    land: new Path2D(G.land),
+    snow: new Path2D(G.snow),
+    lakes: new Path2D(G.lakes),
+    rivers: new Path2D(G.rivers),
+    roads: new Path2D(G.roads),
+    wall: new Path2D(G.wall),
+    allRegions,
+    allProvStroke,
+    regions,
+    provinces
+  };
+
+  buildSpriteAtlas();
+  resizeMapCanvas();
+}
+
+function resizeMapCanvas() {
+  const wrap = $('.mapwrap');
+  wrapRect = wrap.getBoundingClientRect();
+  canvasCssW = Math.max(1, Math.round(wrapRect.width || 900));
+  canvasCssH = Math.max(1, Math.round(wrapRect.height || 600));
+  canvasDpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  mapCanvas.width = Math.round(canvasCssW * canvasDpr);
+  mapCanvas.height = Math.round(canvasCssH * canvasDpr);
+
+  const r = Math.max(canvasCssW, canvasCssH) * 0.72;
+  const grad = mapCtx.createRadialGradient(
+    canvasCssW * 0.42, canvasCssH * 0.45, 0,
+    canvasCssW * 0.42, canvasCssH * 0.45, r
+  );
+  grad.addColorStop(0, '#6e98a8');
+  grad.addColorStop(0.6, '#4e7889');
+  grad.addColorStop(1, '#355566');
+  seaGradObj = grad;
+}
+
+function getRegionAt(mx, my) {
+  if (!geoPaths || mx < 0 || my < 0 || mx > G.width || my > G.height) return null;
+  const regs = geoPaths.regions;
+  for (let i = 0; i < regs.length; i++) {
+    const r = regs[i];
+    if (mx >= r.bx0 && mx <= r.bx1 && my >= r.by0 && my <= r.by1) {
+      if (hitCtx.isPointInPath(r.path2d, mx, my)) return r.id;
+    }
+  }
+  return null;
+}
+
+function updateProvinceColors() {
+  const regCol = Object.create(null);
+  if (state.showRegions && K) {
+    for (const [reg, c] of K.control) {
+      if (reg !== 'royaume') regCol[reg] = houseCfg(c.house).color;
+    }
+  }
+  const provs = geoPaths.provinces;
+  for (let i = 0; i < provs.length; i++) {
+    const p = provs[i];
+    const hc = regCol[p.r];
+    p.curFill = hc ? d3.interpolateRgb(p.tone, hc)(0.56) : p.tone;
+  }
+}
+
+function drawWorldVectorLayers(ctx, vx0, vy0, vx1, vy1, strokeScale) {
+  ctx.lineJoin = 'round';
+  ctx.lineCap = 'round';
+
+  // Halo côtier (sans filtre de flou coûteux)
+  ctx.strokeStyle = 'rgba(20, 38, 48, 0.34)';
+  ctx.lineWidth = 15 * strokeScale;
+  ctx.stroke(geoPaths.land);
+  ctx.strokeStyle = 'rgba(246, 237, 216, 0.44)';
+  ctx.lineWidth = 10 * strokeScale;
+  ctx.stroke(geoPaths.land);
+
+  // Fond parchemin
+  ctx.fillStyle = PARCH;
+  ctx.fill(geoPaths.land);
+
+  // Découpe intérieure des terres
+  ctx.save();
+  ctx.clip(geoPaths.land);
+
+  const provs = geoPaths.provinces;
+  for (let i = 0; i < provs.length; i++) {
+    const p = provs[i];
+    if (p.bx1 < vx0 || p.bx0 > vx1 || p.by1 < vy0 || p.by0 > vy1) continue;
+    ctx.fillStyle = p.curFill;
+    ctx.fill(p.path2d);
+  }
+
+  ctx.strokeStyle = 'rgba(94, 71, 45, 0.22)';
+  ctx.lineWidth = 0.65 * strokeScale;
+  ctx.stroke(geoPaths.allProvStroke);
+
+  ctx.fillStyle = 'rgba(238, 242, 242, 0.55)';
+  ctx.fill(geoPaths.snow);
+
+  ctx.strokeStyle = 'rgba(64, 43, 24, 0.52)';
+  ctx.lineWidth = 1.6 * strokeScale;
+  ctx.stroke(geoPaths.allRegions);
+
+  ctx.fillStyle = '#537d8f';
+  ctx.fill(geoPaths.lakes);
+  ctx.strokeStyle = '#355666';
+  ctx.lineWidth = 0.9 * strokeScale;
+  ctx.stroke(geoPaths.lakes);
+
+  ctx.strokeStyle = '#4f8096';
+  ctx.lineWidth = 1.8 * Math.max(0.55, strokeScale);
+  ctx.stroke(geoPaths.rivers);
+
+  ctx.strokeStyle = 'rgba(117, 83, 48, 0.55)';
+  ctx.lineWidth = 1.4 * Math.max(0.55, strokeScale);
+  ctx.setLineDash([5 * strokeScale, 5 * strokeScale]);
+  ctx.stroke(geoPaths.roads);
+  ctx.setLineDash([]);
+
+  ctx.restore();
+
+  // Trait d'encre côtier
+  ctx.strokeStyle = '#3e2a17';
+  ctx.lineWidth = 1.8 * Math.max(0.5, strokeScale);
+  ctx.stroke(geoPaths.land);
+
+  // Sprites de relief (filtrés sur la fenêtre visible)
+  const sprites = G.sprites;
+  const { cw, ch, ox, oy, sw, sh, sx } = spriteMeta;
+  const pad = 26;
+  const sx0 = vx0 - pad, sy0 = vy0 - pad, sx1 = vx1 + pad, sy1 = vy1 + pad;
+  for (let i = 0; i < sprites.length; i++) {
+    const s = sprites[i];
+    const x = s[1], y = s[2];
+    if (x < sx0 || x > sx1 || y < sy0 || y > sy1) continue;
+    const sc = s[3];
+    ctx.drawImage(spriteAtlas, sx[s[0]], 0, sw, sh, x - ox * sc, y - oy * sc, cw * sc, ch * sc);
+  }
+
+  // Le Mur
+  ctx.strokeStyle = '#ffffff';
+  ctx.lineWidth = 7.5 * Math.max(0.55, strokeScale);
+  ctx.stroke(geoPaths.wall);
+  ctx.strokeStyle = '#96b2bf';
+  ctx.lineWidth = 2.6 * Math.max(0.55, strokeScale);
+  ctx.stroke(geoPaths.wall);
+}
+
+function ensureBaseCanvas() {
+  const sig = state.showRegions && K
+    ? [...K.control.entries()].filter(([r]) => r !== 'royaume').map(([r, c]) => `${r}:${c.house}`).sort().join('|')
+    : 'off';
+  if (baseCanvas && sig === lastBaseSig) return;
+  lastBaseSig = sig;
+
+  updateProvinceColors();
+
+  const BASE_S = 0.5; // 2393 x 1620 (~15 Mo RGBA) : ultra rapide en texture GPU
+  if (!baseCanvas) {
+    baseCanvas = document.createElement('canvas');
+    baseCanvas.width = Math.round(G.width * BASE_S);
+    baseCanvas.height = Math.round(G.height * BASE_S);
+    baseCtx = baseCanvas.getContext('2d');
+  }
+  baseCtx.setTransform(1, 0, 0, 1, 0, 0);
+  baseCtx.clearRect(0, 0, baseCanvas.width, baseCanvas.height);
+  baseCtx.save();
+  baseCtx.scale(BASE_S, BASE_S);
+  drawWorldVectorLayers(baseCtx, -50, -50, G.width + 50, G.height + 50, 1);
+  baseCtx.restore();
+}
+
+function renderMapCanvas(highDetail = false) {
+  if (!mapCtx || !geoPaths) return;
+  const { x: tx, y: ty, k } = curTransform;
+
+  mapCtx.setTransform(canvasDpr, 0, 0, canvasDpr, 0, 0);
+  mapCtx.fillStyle = seaGradObj || '#4e7889';
+  mapCtx.fillRect(0, 0, canvasCssW, canvasCssH);
+
+  // Graticule léger en espace écran (coût quasi nul)
+  const step = 240 * k;
+  if (step >= 24) {
+    mapCtx.beginPath();
+    const ox = ((tx % step) + step) % step;
+    const oy = ((ty % step) + step) % step;
+    for (let x = ox; x < canvasCssW; x += step) {
+      mapCtx.moveTo(x, 0);
+      mapCtx.lineTo(x, canvasCssH);
+    }
+    for (let y = oy; y < canvasCssH; y += step) {
+      mapCtx.moveTo(0, y);
+      mapCtx.lineTo(canvasCssW, y);
+    }
+    mapCtx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+    mapCtx.lineWidth = 1;
+    mapCtx.stroke();
+  }
+
+  ensureBaseCanvas();
+  mapCtx.setTransform(canvasDpr * k, 0, 0, canvasDpr * k, canvasDpr * tx, canvasDpr * ty);
+
+  if (!highDetail || k <= 0.85) {
+    mapCtx.drawImage(baseCanvas, 0, 0, G.width, G.height);
+  } else {
+    const vx0 = -tx / k - 32;
+    const vy0 = -ty / k - 32;
+    const vx1 = (canvasCssW - tx) / k + 32;
+    const vy1 = (canvasCssH - ty) / k + 32;
+    const strokeScale = Math.max(0.32, 1 / Math.pow(k, 0.55));
+    drawWorldVectorLayers(mapCtx, vx0, vy0, vx1, vy1, strokeScale);
+  }
+}
+
+function refreshInvScaleNodes() {
+  if (!root) return;
+  invScaleNodes = Array.from(root.node().querySelectorAll('.inv-scale'));
+}
+
+/* ---------- Dessin de la surcouche SVG interactive ---------- */
+function drawMap() {
+  initGeoCanvas();
+
+  const svg = d3.select('#map');
   const defs = `<defs>
-    <radialGradient id="seaGrad" cx="42%" cy="45%" r="70%">
-      <stop offset="0%" stop-color="#6e98a8"/>
-      <stop offset="60%" stop-color="#4e7889"/>
-      <stop offset="100%" stop-color="#355566"/>
-    </radialGradient>
-    <pattern id="waves" width="72" height="28" patternUnits="userSpaceOnUse">
-      <path d="M0 14q18-7 36 0t36 0" fill="none" stroke="#ffffff" stroke-opacity=".09" stroke-width="1.3"/>
-    </pattern>
-    <pattern id="graticule" width="240" height="240" patternUnits="userSpaceOnUse">
-      <path d="M240 0H0V240" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
-    </pattern>
-    <filter id="landShadow" x="-5%" y="-5%" width="110%" height="110%">
-      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1b303a" flood-opacity=".45"/>
-    </filter>
-
-    <!-- Relief -->
-    <g id="tree"><path d="M0-13L5.5-3H2.3L4.6 1H-4.6L-2.3-3H-5.5Z" fill="#4f7c46" opacity=".82"/><path d="M0-13L5.5-3H2.3L4.6 1H0Z" fill="#375c34" opacity=".82"/><rect x="-.7" y="1" width="1.4" height="2.2" fill="#5b3f26"/></g>
-    <g id="mount"><path d="M-12 1L-1-16L10 1Z" fill="#a8906e" opacity=".85"/><path d="M-1-16L10 1H1Z" fill="#7c664a" opacity=".85"/><path d="M-1-16L-4.5-10.5L-1.8-11.5L1-8.8L3-12.5Z" fill="#f7f4ee" opacity=".88"/></g>
-    <g id="reed" stroke="#5d7547" stroke-width="1.2" opacity=".8"><path d="M-3 0V-7M0 0V-9M3 0V-6"/></g>
-    <g id="grass" stroke="#9e8747" stroke-width="1.1" fill="none" opacity=".7"><path d="M-4 0q2-5 3-6M0 0V-6M4 0q-2-5-3-6"/></g>
-
     <!-- Icônes sémantiques de lieux -->
     <g id="icon-capital">
       <circle r="13.5" fill="#24130d" stroke="#f2d894" stroke-width="2"/>
@@ -504,7 +874,6 @@ function drawMap() {
     </marker>
   </defs>`;
 
-  const big = Math.max(G.width, G.height) * 2.5;
   const labels = G.regions.filter(r => !['nouveau-don', 'don-brandon'].includes(r.id)).map(r => {
     const w = Math.max(r.w, 95);
     const size = Math.max(18, Math.min(62, w / (r.name.length * .76)));
@@ -516,7 +885,6 @@ function drawMap() {
     `<text class="sea-label" transform="translate(${s.x},${s.y}) rotate(${s.rot || 0})" text-anchor="middle" style="font-size:${s.size || 32}px">${esc(s.name)}</text>`
   ).join('');
 
-  // Rose des vents dans la mer du Crépuscule
   const cx = Math.round(G.width * 0.055), cy = Math.round(G.height * 0.85);
   const compass = `<g transform="translate(${cx},${cy})" opacity=".35" pointer-events="none">
     <circle r="72" fill="none" stroke="#f5ecd7" stroke-width="1.5"/>
@@ -527,22 +895,8 @@ function drawMap() {
   </g>`;
 
   svg.html(defs + `<g id="root">
-    <rect x="${-big}" y="${-big}" width="${big * 2 + G.width}" height="${big * 2 + G.height}" fill="url(#seaGrad)"/>
-    <rect x="${-big}" y="${-big}" width="${big * 2 + G.width}" height="${big * 2 + G.height}" fill="url(#waves)"/>
-    <rect x="${-big}" y="${-big}" width="${big * 2 + G.width}" height="${big * 2 + G.height}" fill="url(#graticule)"/>
     ${seaLabels}
     ${compass}
-    <path d="${G.land}" fill="none" stroke="#f6edd8" stroke-opacity=".42" stroke-width="12" stroke-linejoin="round" filter="url(#landShadow)"/>
-    <path d="${G.land}" fill="${PARCH}" stroke="#3e2a17" stroke-width="1.8"/>
-    <g id="provs">${G.provinces.map((p, i) => `<path class="prov" data-i="${i}" data-r="${p.r}" d="${p.d}" fill="${p.tone}"/>`).join('')}</g>
-    <path d="${G.snow}" fill="${SNOW}" fill-opacity=".55" pointer-events="none"/>
-    <g pointer-events="none">${G.regions.map(r => `<path class="reg-border" d="${r.d}"/>`).join('')}</g>
-    <path d="${G.lakes}" fill="#537d8f" stroke="#355666" stroke-width=".9" pointer-events="none"/>
-    <path d="${G.rivers}" fill="none" stroke="#4f8096" stroke-width="1.8" stroke-linecap="round" pointer-events="none"/>
-    <path d="${G.roads}" fill="none" stroke="#755330" stroke-width="1.4" stroke-dasharray="5 5" stroke-opacity=".55" pointer-events="none"/>
-    <g pointer-events="none">${G.sprites.map(s => `<use href="#${s[0]}" transform="translate(${s[1]},${s[2]}) scale(${s[3]})"/>`).join('')}</g>
-    <path d="${G.wall}" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" pointer-events="none"/>
-    <path d="${G.wall}" fill="none" stroke="#96b2bf" stroke-width="2.6" pointer-events="none"/>
     <g id="labels">${labels}</g>
     <g id="layer-zones"></g>
     <g id="layer-trail"></g>
@@ -552,18 +906,31 @@ function drawMap() {
   </g>`);
 
   root = svg.select('#root');
+  labelsGroup = root.select('#labels');
+
   zoom = d3.zoom().scaleExtent([0.16, 10]).on('zoom', ev => {
+    curTransform = ev.transform;
     root.attr('transform', ev.transform);
-    kScale = ev.transform.k;
-    root.select('#labels').attr('opacity', Math.max(.14, Math.min(1, 1.85 - kScale * .85)));
-    // Mise à l'échelle instantanée des éléments non-scalés
-    const inv = 1 / kScale;
-    root.selectAll('.inv-scale').attr('transform', function () {
-      return `translate(${this.dataset.x},${this.dataset.y}) scale(${inv})`;
-    });
-    // Recalculer clusters & anti-collision de labels quand le niveau de zoom varie sensiblement
-    if (Math.abs(Math.log(kScale / (lastClusterK || 1))) > 0.14) {
-      if (!rafCluster) {
+
+    renderMapCanvas(false);
+    if (idleCrispTimer) clearTimeout(idleCrispTimer);
+    if (ev.transform.k > 0.85) {
+      idleCrispTimer = setTimeout(() => {
+        idleCrispTimer = 0;
+        renderMapCanvas(true);
+      }, 95);
+    }
+
+    // Ne recalculer l'échelle inverse des marqueurs que si le facteur de zoom a réellement changé
+    if (Math.abs(ev.transform.k - kScale) > 1e-4) {
+      kScale = ev.transform.k;
+      labelsGroup.attr('opacity', Math.max(.14, Math.min(1, 1.85 - kScale * .85)));
+      const inv = 1 / kScale;
+      for (let i = 0; i < invScaleNodes.length; i++) {
+        const el = invScaleNodes[i];
+        el.setAttribute('transform', `translate(${el.dataset.x},${el.dataset.y}) scale(${inv})`);
+      }
+      if (Math.abs(Math.log(kScale / (lastClusterK || 1))) > 0.14 && !rafCluster) {
         rafCluster = requestAnimationFrame(() => {
           rafCluster = 0;
           if (K) renderDynamicMarkers();
@@ -572,182 +939,244 @@ function drawMap() {
     }
   });
   svg.call(zoom).on('dblclick.zoom', null);
+
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(() => {
+      resizeMapCanvas();
+      renderMapCanvas(kScale > 0.85);
+    }).observe($('.mapwrap'));
+  } else {
+    window.addEventListener('resize', () => {
+      resizeMapCanvas();
+      renderMapCanvas(kScale > 0.85);
+    });
+  }
+
   fitWesteros(0);
 
-  // Interactions souris (hover tooltip + clic)
-  const tip = $('#tip'), wrap = $('.mapwrap');
-  svg.on('mousemove', ev => {
-    const t = ev.target;
-    const povEl = t.closest?.('.pov-banner, .pov-beacon-core');
-    const battleEl = t.closest?.('.battle-pin');
-    const stopEl = t.closest?.('.trail-stop');
-    const clEl = t.closest?.('.cluster');
-    const plEl = t.closest?.('.place');
-    const znEl = t.closest?.('.zone-hit');
-    const prEl = t.closest?.('.prov');
+  // Interactions souris optimisées (rAF + cache d'infobulle sans reflow inutile)
+  const tip = $('#tip'), svgNode = svg.node();
+  let lastHoverKey = '';
+  let tipW = 240, tipH = 72;
+  let rafMove = 0, pendingMoveEv = null;
 
-    let html = '';
-    if (povEl) {
-      const pid = K.currentPovPlace;
-      const p = C.places[pid];
-      html = `<b>Position actuelle · ${esc(chName(K.currentPovId || ''))}</b>
-        <span class="tip-sub">${esc(p?.name || '')} (${esc(C.chapters[state.i].label)})</span>
-        <div class="tip-cta">Cliquer pour inspecter ce lieu</div>`;
-    } else if (battleEl) {
-      const bcid = battleEl.dataset.bcid;
-      if (bcid && renderedBattleClusters.has(bcid)) {
-        const bc = renderedBattleClusters.get(bcid);
-        const names = bc.places.slice(0, 5).map(pid => `<li>${esc(C.places[pid]?.name || pid)} (${(K.battlesByPlace.get(pid) || []).length})</li>`).join('');
-        const more = bc.places.length > 5 ? `<span class="tip-sub">+ ${bc.places.length - 5} autres sites</span>` : '';
-        html = `<b>⚔ ${bc.total} affrontements (${bc.places.length} lieux)</b><ul>${names}</ul>${more}<div class="tip-cta">Cliquer pour zoomer sur ces batailles</div>`;
-      } else {
-        const pid = battleEl.dataset.place;
+  const INTERACTIVE_SEL = '.pov-banner, .pov-beacon-core, .battle-pin, .trail-stop, .cluster, .place, .zone-hit';
+
+  const processHover = ev => {
+    if (!K) return;
+    const t = ev.target;
+    const hit = t.closest ? t.closest(INTERACTIVE_SEL) : null;
+    const sx = ev.clientX - wrapRect.left;
+    const sy = ev.clientY - wrapRect.top;
+
+    let hoverKey = '';
+    let regHit = null;
+
+    if (hit) {
+      if (hit.classList.contains('pov-banner') || hit.classList.contains('pov-beacon-core')) {
+        hoverKey = `pov:${state.i}:${K.currentPovPlace}`;
+      } else if (hit.classList.contains('battle-pin')) {
+        hoverKey = hit.dataset.bcid ? `bc:${hit.dataset.bcid}` : `bp:${state.i}:${hit.dataset.place}`;
+      } else if (hit.classList.contains('trail-stop')) {
+        hoverKey = `ts:${hit.dataset.place}:${hit.dataset.step}:${hit.dataset.ch}`;
+      } else if (hit.classList.contains('cluster')) {
+        hoverKey = `cl:${hit.dataset.cid}`;
+      } else if (hit.classList.contains('place')) {
+        hoverKey = `pl:${state.i}:${hit.dataset.id}`;
+      } else if (hit.classList.contains('zone-hit')) {
+        hoverKey = `zn:${state.i}:${hit.dataset.id}`;
+      }
+    } else {
+      const mx = (sx - curTransform.x) / curTransform.k;
+      const my = (sy - curTransform.y) / curTransform.k;
+      regHit = getRegionAt(mx, my);
+      if (regHit) hoverKey = `reg:${state.i}:${regHit}`;
+    }
+
+    svgNode.style.cursor = hoverKey ? 'pointer' : '';
+
+    if (!hoverKey) {
+      if (!tip.hidden) tip.hidden = true;
+      lastHoverKey = '';
+      return;
+    }
+
+    if (hoverKey !== lastHoverKey) {
+      lastHoverKey = hoverKey;
+      let html = '';
+      if (hoverKey.startsWith('pov:')) {
+        const pid = K.currentPovPlace;
+        const p = C.places[pid];
+        html = `<b>Position actuelle · ${esc(chName(K.currentPovId || ''))}</b>
+          <span class="tip-sub">${esc(p?.name || '')} (${esc(C.chapters[state.i].label)})</span>
+          <div class="tip-cta">Cliquer pour inspecter ce lieu</div>`;
+      } else if (hoverKey.startsWith('bc:')) {
+        const bc = renderedBattleClusters.get(hit.dataset.bcid);
+        if (bc) {
+          const names = bc.places.slice(0, 5).map(pid => `<li>${esc(C.places[pid]?.name || pid)} (${(K.battlesByPlace.get(pid) || []).length})</li>`).join('');
+          const more = bc.places.length > 5 ? `<span class="tip-sub">+ ${bc.places.length - 5} autres sites</span>` : '';
+          html = `<b>⚔ ${bc.total} affrontements (${bc.places.length} lieux)</b><ul>${names}</ul>${more}<div class="tip-cta">Cliquer pour zoomer sur ces batailles</div>`;
+        }
+      } else if (hoverKey.startsWith('bp:')) {
+        const pid = hit.dataset.place;
         const bs = K.battlesByPlace.get(pid) || [];
         const last = bs[bs.length - 1];
         html = `<b>⚔ ${esc(C.places[pid]?.name || pid)}</b>
           <span class="tip-sub">${bs.length} affrontement${bs.length > 1 ? 's' : ''} jusqu'ici · ${esc(bs.map(b => b.ch.label).join(', '))}</span>
           ${last?.facts[0] ? `<div class="tip-meta">${esc(last.facts[0].text)}</div>` : ''}
           <div class="tip-cta">Cliquer pour le détail de la bataille</div>`;
+      } else if (hoverKey.startsWith('ts:')) {
+        const pid = hit.dataset.place;
+        html = `<b>Étape ${esc(hit.dataset.step)} · ${esc(C.places[pid]?.name || pid)}</b>
+          <span class="tip-sub">${esc(hit.dataset.ch)}</span>
+          <div class="tip-cta">Cliquer pour inspecter ce lieu</div>`;
+      } else if (hoverKey.startsWith('cl:')) {
+        const cl = renderedClusters.get(hit.dataset.cid);
+        if (cl) {
+          const names = cl.items.slice(0, 6).map(it => `<li>${esc(it.p.name)}</li>`).join('');
+          const more = cl.items.length > 6 ? `<span class="tip-sub">+ ${cl.items.length - 6} autres lieux</span>` : '';
+          html = `<b>Groupe de ${cl.items.length} lieux</b><ul>${names}</ul>${more}<div class="tip-cta">Cliquer pour zoomer ou explorer</div>`;
+        }
+      } else if (hoverKey.startsWith('pl:')) {
+        const id = hit.dataset.id;
+        const p = C.places[id];
+        const kp = K.places.get(id);
+        const sub = renderedSubMap.get(id);
+        const bs = K.battlesByPlace.get(id);
+        html = `<b>${esc(p.name)}</b>
+          <span class="tip-sub">${esc(hit.dataset.kind || '')}${kp ? ` · depuis ${esc(kp.first.label)}` : ''}</span>
+          ${kp ? `<div class="tip-meta">${kp.mentions.length} mention${kp.mentions.length > 1 ? 's' : ''}${kp.events.length ? ` · ${kp.events.length} événement${kp.events.length > 1 ? 's' : ''}` : ''}${bs ? ` · ⚔ ${bs.length}` : ''}</div>` : ''}
+          ${sub?.length ? `<div class="tip-sub">+ ${sub.length} lieu${sub.length > 1 ? 'x' : ''} rattaché${sub.length > 1 ? 's' : ''} ici</div>` : ''}
+          <div class="tip-cta">Cliquer pour voir tout ce qu'on sait</div>`;
+      } else if (hoverKey.startsWith('zn:')) {
+        const id = hit.dataset.id;
+        const p = C.places[id];
+        const kp = K.places.get(id);
+        html = `<b>Zone · ${esc(p.name)}</b>
+          <span class="tip-sub">${kp ? `Depuis ${esc(kp.first.label)} · ${kp.mentions.length} mention${kp.mentions.length > 1 ? 's' : ''}` : ''}</span>
+          ${kp?.events.length ? `<div class="tip-meta">${kp.events.length} événement${kp.events.length > 1 ? 's' : ''} dans cette zone</div>` : ''}
+          <div class="tip-cta">Cliquer pour explorer cette zone</div>`;
+      } else if (regHit) {
+        const c = K.control.get(regHit);
+        html = `<b>${esc(regName(regHit))}</b>`
+          + (c ? `<span class="tip-sub">${esc(houseCfg(c.house).name)}</span><div class="tip-meta">${esc(c.text)} (${esc(c.ch.label)})</div>`
+            : `<span class="tip-sub">Rien n'est encore dit de qui tient cette région.</span>`)
+          + `<div class="tip-cta">Cliquer pour voir la fiche de la région</div>`;
       }
-    } else if (stopEl) {
-      const pid = stopEl.dataset.place;
-      const lbl = stopEl.dataset.ch;
-      const idxStep = stopEl.dataset.step;
-      html = `<b>Étape ${esc(idxStep)} · ${esc(C.places[pid]?.name || pid)}</b>
-        <span class="tip-sub">${esc(lbl)}</span>
-        <div class="tip-cta">Cliquer pour inspecter ce lieu</div>`;
-    } else if (clEl) {
-      const cl = renderedClusters.get(clEl.dataset.cid);
-      if (cl) {
-        const names = cl.items.slice(0, 6).map(it => `<li>${esc(it.p.name)}</li>`).join('');
-        const more = cl.items.length > 6 ? `<span class="tip-sub">+ ${cl.items.length - 6} autres lieux</span>` : '';
-        html = `<b>Groupe de ${cl.items.length} lieux</b><ul>${names}</ul>${more}<div class="tip-cta">Cliquer pour zoomer ou explorer</div>`;
+
+      if (!html) {
+        tip.hidden = true;
+        return;
       }
-    } else if (plEl) {
-      const id = plEl.dataset.id;
-      const p = C.places[id];
-      const kp = K.places.get(id);
-      const sub = renderedSubMap.get(id);
-      const bs = K.battlesByPlace.get(id);
-      html = `<b>${esc(p.name)}</b>
-        <span class="tip-sub">${esc(plEl.dataset.kind || '')}${kp ? ` · depuis ${esc(kp.first.label)}` : ''}</span>
-        ${kp ? `<div class="tip-meta">${kp.mentions.length} mention${kp.mentions.length > 1 ? 's' : ''}${kp.events.length ? ` · ${kp.events.length} événement${kp.events.length > 1 ? 's' : ''}` : ''}${bs ? ` · ⚔ ${bs.length}` : ''}</div>` : ''}
-        ${sub?.length ? `<div class="tip-sub">+ ${sub.length} lieu${sub.length > 1 ? 'x' : ''} rattaché${sub.length > 1 ? 's' : ''} ici</div>` : ''}
-        <div class="tip-cta">Cliquer pour voir tout ce qu'on sait</div>`;
-    } else if (znEl) {
-      const id = znEl.dataset.id;
-      const p = C.places[id];
-      const kp = K.places.get(id);
-      html = `<b>Zone · ${esc(p.name)}</b>
-        <span class="tip-sub">${kp ? `Depuis ${esc(kp.first.label)} · ${kp.mentions.length} mention${kp.mentions.length > 1 ? 's' : ''}` : ''}</span>
-        ${kp?.events.length ? `<div class="tip-meta">${kp.events.length} événement${kp.events.length > 1 ? 's' : ''} dans cette zone</div>` : ''}
-        <div class="tip-cta">Cliquer pour explorer cette zone</div>`;
-    } else if (prEl) {
-      const r = prEl.dataset.r;
-      const c = K.control.get(r);
-      html = `<b>${esc(regName(r))}</b>`
-        + (c ? `<span class="tip-sub">${esc(houseCfg(c.house).name)}</span><div class="tip-meta">${esc(c.text)} (${esc(c.ch.label)})</div>`
-          : `<span class="tip-sub">Rien n'est encore dit de qui tient cette région.</span>`)
-        + `<div class="tip-cta">Cliquer pour voir la fiche de la région</div>`;
+      tip.innerHTML = html;
+      tip.hidden = false;
+      tipW = tip.offsetWidth || 250;
+      tipH = tip.offsetHeight || 76;
+    } else if (tip.hidden) {
+      tip.hidden = false;
     }
 
-    if (!html) { tip.hidden = true; return; }
-    tip.innerHTML = html;
-    tip.hidden = false;
-    const b = wrap.getBoundingClientRect();
-    const x = ev.clientX - b.left + 16;
-    const y = ev.clientY - b.top + 16;
-    const tw = tip.offsetWidth || 260, th = tip.offsetHeight || 80;
-    tip.style.left = Math.max(8, Math.min(x, b.width - tw - 12)) + 'px';
-    tip.style.top = Math.max(8, Math.min(y, b.height - th - 12)) + 'px';
-  }).on('mouseleave', () => { tip.hidden = true; });
+    const tx = Math.max(8, Math.min(sx + 16, canvasCssW - tipW - 12));
+    const ty = Math.max(8, Math.min(sy + 16, canvasCssH - tipH - 12));
+    tip.style.transform = `translate3d(${tx}px,${ty}px,0)`;
+  };
+
+  svg.on('mousemove', ev => {
+    pendingMoveEv = ev;
+    if (!rafMove) {
+      rafMove = requestAnimationFrame(() => {
+        rafMove = 0;
+        if (pendingMoveEv) processHover(pendingMoveEv);
+      });
+    }
+  }).on('mouseleave', () => {
+    pendingMoveEv = null;
+    tip.hidden = true;
+    lastHoverKey = '';
+  });
 
   svg.on('click', ev => {
     const t = ev.target;
-    const povEl = t.closest?.('.pov-banner, .pov-beacon-core');
-    if (povEl && K.currentPovPlace) {
-      openPlaceInspector(K.currentPovPlace);
-      return;
-    }
-    const battleEl = t.closest?.('.battle-pin');
-    if (battleEl) {
-      const bcid = battleEl.dataset.bcid;
-      if (bcid && renderedBattleClusters.has(bcid)) {
-        const bc = renderedBattleClusters.get(bcid);
-        const pts = bc.places.map(pid => C.places[pid]).filter(Boolean);
-        const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
+    const hit = t.closest ? t.closest(INTERACTIVE_SEL) : null;
+    if (hit) {
+      if ((hit.classList.contains('pov-banner') || hit.classList.contains('pov-beacon-core')) && K.currentPovPlace) {
+        openPlaceInspector(K.currentPovPlace);
+        return;
+      }
+      if (hit.classList.contains('battle-pin')) {
+        const bcid = hit.dataset.bcid;
+        if (bcid && renderedBattleClusters.has(bcid)) {
+          const bc = renderedBattleClusters.get(bcid);
+          const pts = bc.places.map(pid => C.places[pid]).filter(Boolean);
+          const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
+          const spread = Math.hypot(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
+          if (spread > 6 && kScale < 5.5) {
+            fitBox(pts.map(p => [p.x, p.y]), 520, Math.min(8, Math.max(kScale * 2.1, 2.4)));
+          } else {
+            state.inspect = { type: 'cluster', ids: bc.places, title: `⚔ ${bc.total} affrontements (${bc.places.length} lieux)` };
+            state.tab = 'lieu';
+            renderPane();
+          }
+          return;
+        }
+        openPlaceInspector(hit.dataset.place, true);
+        return;
+      }
+      if (hit.classList.contains('trail-stop')) {
+        openPlaceInspector(hit.dataset.place);
+        return;
+      }
+      if (hit.classList.contains('cluster')) {
+        const cl = renderedClusters.get(hit.dataset.cid);
+        if (!cl) return;
+        const xs = cl.items.map(i => i.p.x), ys = cl.items.map(i => i.p.y);
         const spread = Math.hypot(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
         if (spread > 6 && kScale < 5.5) {
-          fitBox(pts.map(p => [p.x, p.y]), 650, Math.min(8, Math.max(kScale * 2.1, 2.4)));
+          fitBox(cl.items.map(i => [i.p.x, i.p.y]), 520, Math.min(8, Math.max(kScale * 2.1, 2.6)));
         } else {
-          state.inspect = { type: 'cluster', ids: bc.places, title: `⚔ ${bc.total} affrontements (${bc.places.length} lieux)` };
+          state.inspect = { type: 'cluster', ids: cl.items.map(i => i.id), title: `Groupe de ${cl.items.length} lieux` };
           state.tab = 'lieu';
           renderPane();
         }
         return;
       }
-      openPlaceInspector(battleEl.dataset.place, true);
-      return;
-    }
-    const stopEl = t.closest?.('.trail-stop');
-    if (stopEl) {
-      openPlaceInspector(stopEl.dataset.place);
-      return;
-    }
-    const clEl = t.closest?.('.cluster');
-    if (clEl) {
-      const cl = renderedClusters.get(clEl.dataset.cid);
-      if (!cl) return;
-      const xs = cl.items.map(i => i.p.x), ys = cl.items.map(i => i.p.y);
-      const spread = Math.hypot(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
-      if (spread > 6 && kScale < 5.5) {
-        fitBox(cl.items.map(i => [i.p.x, i.p.y]), 650, Math.min(8, Math.max(kScale * 2.1, 2.6)));
-      } else {
-        state.inspect = { type: 'cluster', ids: cl.items.map(i => i.id), title: `Groupe de ${cl.items.length} lieux` };
-        state.tab = 'lieu';
-        renderPane();
+      if (hit.classList.contains('place') || hit.classList.contains('zone-hit')) {
+        openPlaceInspector(hit.dataset.id);
+        return;
       }
-      return;
     }
-    const plEl = t.closest?.('.place');
-    if (plEl) {
-      openPlaceInspector(plEl.dataset.id);
-      return;
-    }
-    const znEl = t.closest?.('.zone-hit');
-    if (znEl) {
-      openPlaceInspector(znEl.dataset.id);
-      return;
-    }
-    const prEl = t.closest?.('.prov');
-    if (prEl) {
-      openRegionInspector(prEl.dataset.r);
-    }
+
+    const sx = ev.clientX - wrapRect.left;
+    const sy = ev.clientY - wrapRect.top;
+    const mx = (sx - curTransform.x) / curTransform.k;
+    const my = (sy - curTransform.y) / curTransform.k;
+    const rId = getRegionAt(mx, my);
+    if (rId) openRegionInspector(rId);
   });
 
-  $('#zin').onclick = () => svg.transition().duration(280).call(zoom.scaleBy, 1.55);
-  $('#zout').onclick = () => svg.transition().duration(280).call(zoom.scaleBy, 1 / 1.55);
+  $('#zin').onclick = () => svg.transition().duration(240).call(zoom.scaleBy, 1.55);
+  $('#zout').onclick = () => svg.transition().duration(240).call(zoom.scaleBy, 1 / 1.55);
   $('#zfit').onclick = () => focusChapter();
   $('#zworld').onclick = () => fitWorld();
   $('#loading').remove();
   $('#credit').textContent = G.attribution;
 }
 
-function fitBox(pts, dur = 800, maxK = 1.6) {
-  const svg = d3.select('#map'), node = svg.node();
-  const W = node.clientWidth || 900, H = node.clientHeight || 600;
+function fitBox(pts, dur = 600, maxK = 1.6) {
+  const svg = d3.select('#map');
+  const W = canvasCssW || 900, H = canvasCssH || 600;
   const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), pad = 75;
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
   const k = Math.max(0.2, Math.min(maxK, (W - pad * 2) / Math.max(x1 - x0, 60), (H - pad * 2) / Math.max(y1 - y0, 60)));
   const t = d3.zoomIdentity.translate(W / 2 - k * (x0 + x1) / 2, H / 2 - k * (y0 + y1) / 2).scale(k);
-  (dur ? svg.transition().duration(dur).ease(d3.easeCubicInOut) : svg).call(zoom.transform, t);
+  (dur ? svg.transition().duration(dur).ease(d3.easeCubicOut) : svg).call(zoom.transform, t);
 }
 
-function fitWesteros(dur = 700) {
+function fitWesteros(dur = 550) {
   fitBox([[150, 120], [1480, 2600]], dur, 1.2);
 }
 
-function fitWorld(dur = 850) {
+function fitWorld(dur = 650) {
   fitBox([[80, 80], [G.width - 80, G.height - 80]], dur, 1.0);
 }
 
@@ -759,7 +1188,7 @@ function flyTo(ids, maxK = 2.0) {
     const r = isTrueZone(p) ? Math.min(p.r, 180) : 55;
     pts.push([p.x - r, p.y - r], [p.x + r, p.y + r]);
   }
-  if (pts.length) fitBox(pts, 750, maxK);
+  if (pts.length) fitBox(pts, 580, maxK);
 }
 
 function focusChapter() {
@@ -788,25 +1217,19 @@ function getActiveTrailCharId() {
   return K.currentPovId || null;
 }
 
-/* ---------- Rendu complet de la carte (provinces + parcours + zones + clusters + batailles + POV) ---------- */
+/* ---------- Rendu complet de la carte ---------- */
 function paintMap() {
-  // 1. Coloration politique des provinces
-  d3.selectAll('.prov').attr('fill', function () {
-    const base = G.provinces[this.dataset.i].tone;
-    if (!state.showRegions) return base;
-    const c = K.control.get(this.dataset.r);
-    return c ? d3.interpolateRgb(base, houseCfg(c.house).color)(.56) : base;
-  });
+  // 1. Fond Canvas (recalculé seulement si le contrôle politique régional a changé)
+  ensureBaseCanvas();
+  renderMapCanvas(kScale > 0.85);
   d3.selectAll('.rlabel').classed('known', function () { return state.showRegions && K.control.has(this.dataset.r); });
 
   // 2. Mise à jour des compteurs & badges HUD
-  const uniqueBattlePlaces = K.battlesByPlace.size;
-  $('#battleCount').textContent = uniqueBattlePlaces;
+  $('#battleCount').textContent = K.battlesByPlace.size;
   updatePosBadge();
   fillTrackerSelect();
 
-  // 3. Couches dynamiques
-  renderTrailLayer();
+  // 3. Couches dynamiques SVG (inclut la mise à jour unique du parcours)
   renderDynamicMarkers();
 }
 
@@ -824,7 +1247,6 @@ function updatePosBadge() {
 function fillTrackerSelect() {
   const sel = $('#trackSelect');
   const resetBtn = $('#trackReset');
-  // Personnages ayant au moins 1 étape connue (POV d'abord, puis autres triés par nb d'étapes)
   const list = [...K.chars.values()]
     .map(c => ({ c, stops: K.trails.get(c.id)?.length || 0 }))
     .filter(x => x.stops >= 1)
@@ -841,13 +1263,23 @@ function fillTrackerSelect() {
 }
 
 /* ---------- Couche Parcours permanent du personnage ---------- */
-function renderTrailLayer() {
+function renderTrailLayer(refreshCache = true) {
   const layer = root.select('#layer-trail');
   const cid = getActiveTrailCharId();
-  if (!cid) { layer.html(''); lastRenderedTrailKey = null; return; }
+  if (!cid) {
+    layer.html('');
+    lastRenderedTrailKey = null;
+    if (refreshCache) refreshInvScaleNodes();
+    return;
+  }
 
   const stops = K.trails.get(cid);
-  if (!stops || stops.length < 2) { layer.html(''); lastRenderedTrailKey = null; return; }
+  if (!stops || stops.length < 2) {
+    layer.html('');
+    lastRenderedTrailKey = null;
+    if (refreshCache) refreshInvScaleNodes();
+    return;
+  }
 
   const segCurve = (a, b, idx) => {
     const dx = b.x - a.x, dy = b.y - a.y;
@@ -875,7 +1307,6 @@ function renderTrailLayer() {
     }
   }
 
-  // Points d'étapes numérotés avec anti-chevauchement à l'écran (départ & arrivée toujours conservés)
   const inv = 1 / kScale;
   const minStopDist = 18 / kScale;
   const keptStops = [];
@@ -899,6 +1330,7 @@ function renderTrailLayer() {
   });
 
   layer.html(html);
+  if (refreshCache) refreshInvScaleNodes();
 
   const trailKey = `${state.i}:${cid}:${n}`;
   if (trailKey !== lastRenderedTrailKey && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -907,7 +1339,7 @@ function renderTrailLayer() {
     if (rec) {
       const L = rec.getTotalLength();
       d3.select(rec).attr('stroke-dasharray', `${L} ${L}`).attr('stroke-dashoffset', L)
-        .transition().delay(180).duration(1000).ease(d3.easeCubicOut).attr('stroke-dashoffset', 0)
+        .transition().delay(140).duration(750).ease(d3.easeCubicOut).attr('stroke-dashoffset', 0)
         .on('end', function () { d3.select(this).attr('stroke-dasharray', null).attr('stroke-dashoffset', null); });
     }
   }
@@ -922,20 +1354,19 @@ function renderDynamicMarkers() {
   const seats = getSeatsMap();
   const selPlaceId = state.inspect?.type === 'place' ? state.inspect.id : null;
 
-  // Anti-collision globale des étiquettes (en pixels écran)
   const placedLabelBoxes = [];
   const labelFits = (sx, sy, text, fontSize) => {
     const w = text.length * fontSize * 0.57 + 12;
     const h = fontSize + 6;
     const x0 = sx - w / 2, x1 = sx + w / 2, y0 = sy - h / 2, y1 = sy + h / 2;
-    for (const b of placedLabelBoxes) {
+    for (let i = 0; i < placedLabelBoxes.length; i++) {
+      const b = placedLabelBoxes[i];
       if (x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]) return false;
     }
     placedLabelBoxes.push([x0, y0, x1, y1]);
     return true;
   };
 
-  // Réserver en priorité absolue le bandeau de la position actuelle du POV
   if (K.currentPovPlace && C.places[K.currentPovPlace]) {
     const pp = C.places[K.currentPovPlace];
     placedLabelBoxes.push([pp.x * kScale - 102, pp.y * kScale - 66, pp.x * kScale + 102, pp.y * kScale + 14]);
@@ -965,10 +1396,10 @@ function renderDynamicMarkers() {
     const attachRadius = 36 / kScale;
     const clusterRadius = 48 / kScale;
 
-    // Étape A : figer les lieux majeurs (Capitales Tier 0, Grandes cités & sièges Tier 1, position actuelle, lieu sélectionné)
     const pinned = [];
     const rest = [];
-    for (const pt of points) {
+    for (let i = 0; i < points.length; i++) {
+      const pt = points[i];
       const keepPinned = pt.isPovHere || pt.isSel || pt.meta.tier === 0 || (pt.meta.tier === 1 && kScale >= 0.14);
       if (keepPinned) {
         const clash = pinned.find(a => !pt.isPovHere && !pt.isSel && Math.hypot(a.p.x - pt.p.x, a.p.y - pt.p.y) < (24 / kScale));
@@ -984,12 +1415,13 @@ function renderDynamicMarkers() {
       }
     }
 
-    // Étape B : rattacher les lieux secondaires/édifices proches d'une cité épinglée
     const unattached = [];
-    for (const pt of rest) {
+    for (let i = 0; i < rest.length; i++) {
+      const pt = rest[i];
       if (kScale < 3.4) {
         let host = null, bestD = attachRadius;
-        for (const a of pinned) {
+        for (let j = 0; j < pinned.length; j++) {
+          const a = pinned[j];
           const d = Math.hypot(a.p.x - pt.p.x, a.p.y - pt.p.y);
           if (d < bestD) { bestD = d; host = a; }
         }
@@ -1002,7 +1434,6 @@ function renderDynamicMarkers() {
       unattached.push(pt);
     }
 
-    // Étape C : regrouper le reste en clusters écran
     const used = new Set();
     for (let i = 0; i < unattached.length; i++) {
       const a = unattached[i];
@@ -1035,7 +1466,8 @@ function renderDynamicMarkers() {
   }
 
   let pHtml = '';
-  for (const cl of clusters) {
+  for (let i = 0; i < clusters.length; i++) {
+    const cl = clusters[i];
     const r = Math.min(18, 12 + Math.log2(cl.items.length) * 2.3);
     const cls = `cluster inv-scale${cl.hasNow ? ' has-now' : ''}${cl.hasBattle ? ' has-battle' : ''}`;
     pHtml += `<g class="${cls}" data-cid="${cl.cid}" data-x="${cl.x.toFixed(1)}" data-y="${cl.y.toFixed(1)}" transform="translate(${cl.x.toFixed(1)},${cl.y.toFixed(1)}) scale(${inv})">
@@ -1046,7 +1478,8 @@ function renderDynamicMarkers() {
   }
 
   const labelVisibility = new Map();
-  for (const m of visibleMarkers) {
+  for (let i = 0; i < visibleMarkers.length; i++) {
+    const m = visibleMarkers[i];
     if (m.isPovHere) { labelVisibility.set(m.id, false); continue; }
     const fs = m.meta.tier === 0 ? 15 : m.meta.tier === 1 ? 14 : 13;
     const ly = m.p.y * kScale + (m.meta.tier === 0 ? 27 : 22);
@@ -1085,7 +1518,7 @@ function renderDynamicMarkers() {
   }
   root.select('#layer-places').html(pHtml);
 
-  // --- 2. Zones géographiques interactives (anti-collision des étiquettes activée !) ---
+  // --- 2. Zones géographiques interactives ---
   const zonesLayer = root.select('#layer-zones');
   if (state.showZones) {
     const zones = [];
@@ -1097,9 +1530,9 @@ function renderDynamicMarkers() {
     zones.sort((a, b) => (b.p.r || 0) - (a.p.r || 0));
 
     let zHtml = '';
-    for (const z of zones) {
+    for (let i = 0; i < zones.length; i++) {
+      const z = zones[i];
       const screenR = z.p.r * kScale;
-      // À faible zoom, n'afficher que les grandes zones géographiques, les zones actives ou sélectionnées
       if (!z.now && z.id !== selPlaceId && (screenR < 22 || (kScale < 0.85 && z.p.r < 75))) continue;
       const cls = `zone-hit${z.now ? ' now' : ''}${z.id === selPlaceId ? ' selected' : ''}`;
       zHtml += `<circle class="${cls}" data-id="${esc(z.id)}" cx="${z.p.x}" cy="${z.p.y}" r="${z.p.r}"/>`;
@@ -1172,47 +1605,33 @@ function renderDynamicMarkers() {
     bLayer.html('');
   }
 
-  // --- 4. Couche Position Actuelle du POV (toujours visible au sommet!) ---
+  // --- 4. Couche Position Actuelle du POV (animation CSS GPU légère sans boucle JS) ---
   const povLayer = root.select('#layer-pov');
   if (K.currentPovPlace && C.places[K.currentPovPlace]) {
     const p = C.places[K.currentPovPlace];
     const povText = (K.currentPovId ? chName(K.currentPovId) : C.chapters[state.i].label).toUpperCase();
     const locText = p.name;
     const bw = Math.max(122, Math.max(povText.length * 7.2, locText.length * 7.5) + 26);
+    const bx = (-bw / 2).toFixed(1), bwf = bw.toFixed(1);
 
     povLayer.html(`<g class="inv-scale" data-x="${p.x}" data-y="${p.y}" transform="translate(${p.x},${p.y}) scale(${inv})">
-      <circle class="pov-beacon-ring" id="povRing1" r="14"/>
-      <circle class="pov-beacon-ring" id="povRing2" r="14"/>
+      <circle class="pov-beacon-ring" r="14"/>
       <circle class="pov-beacon-core" r="6.5"/>
       <g class="pov-banner" transform="translate(0,-20)">
+        <rect class="pov-banner-shadow" x="${bx}" y="-35.5" width="${bwf}" height="38" rx="7"/>
         <path d="M-7 0L0 8L7 0Z" fill="#e03131"/>
-        <rect class="pov-banner-rect" x="${(-bw / 2).toFixed(1)}" y="-38" width="${bw.toFixed(1)}" height="38" rx="7"/>
+        <rect class="pov-banner-rect" x="${bx}" y="-38" width="${bwf}" height="38" rx="7"/>
         <text class="pov-banner-pov" y="-23" text-anchor="middle">${esc(povText)}</text>
         <text class="pov-banner-loc" y="-8" text-anchor="middle">${esc(locText)}</text>
       </g>
     </g>`);
-
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const animRing = (sel, delay) => {
-        const node = povLayer.select(sel);
-        if (node.empty()) return;
-        const loop = () => {
-          node.attr('r', 8).attr('stroke-opacity', .95)
-            .transition().delay(delay).duration(1800).ease(d3.easeCubicOut)
-            .attr('r', 36).attr('stroke-opacity', 0)
-            .on('end', () => { delay = 0; loop(); });
-        };
-        loop();
-      };
-      animRing('#povRing1', 0);
-      animRing('#povRing2', 900);
-    }
   } else {
     povLayer.html('');
   }
 
-  // Mettre aussi à jour la densité des points d'étape du parcours au changement de zoom
-  renderTrailLayer();
+  // Mettre à jour la densité des points d'étape du parcours et rafraîchir le cache .inv-scale une seule fois
+  renderTrailLayer(false);
+  refreshInvScaleNodes();
 }
 
 /* ---------- Ouverture des inspecteurs (Lieu / Zone / Bataille / Région) ---------- */
@@ -1231,7 +1650,7 @@ function openRegionInspector(regionId) {
   renderPane();
 }
 
-/* ---------- Rendu des onglets du panneau latéral ---------- */
+/* ---------- Rendu des onglets du panneau latéral (avec chargement paresseux) ---------- */
 const bookLine = ch => { const b = C.books[ch.book]; return `Livre ${ch.book} · ${b.title}`; };
 const chBtn = ch => `<button class="ch-link" data-goto="${ch.i}" title="Aller à ${esc(ch.label)}">${esc(ch.label)}</button>`;
 const factLi = (f, cur) => `<li title="${esc(f.quote ? '« ' + f.quote + ' »' : '')}"><span class="tag ${esc(f.type)}">${esc(f.type)}</span>${esc(f.text)} ${f.ch.id !== cur.id ? chBtn(f.ch) : ''}</li>`;
@@ -1245,7 +1664,6 @@ function renderChap(ch, e) {
   }
   h += `<p class="lead">${esc(e.summary_short)}</p><p>${esc(e.summary)}</p>`;
 
-  // Batailles survenues dans ce chapitre
   const chBattles = K.battles.filter(b => b.ch.id === ch.id);
   if (chBattles.length) {
     h += `<h3>⚔ Affrontements dans ce chapitre</h3>` + chBattles.map(b =>
@@ -1275,7 +1693,6 @@ function renderChap(ch, e) {
 function renderLieu(ch) {
   const ins = state.inspect;
   if (!ins) {
-    // Par défaut, proposer le lieu actuel du chapitre ou un guide
     if (K.currentPovPlace) {
       state.inspect = { type: 'place', id: K.currentPovPlace };
       return renderLieu(ch);
@@ -1360,7 +1777,6 @@ function renderLieu(ch) {
   const ctrl = p.region ? K.control.get(p.region) : null;
   const battles = K.battlesByPlace.get(pid) || [];
 
-  // Trouver les sous-lieux / lieux contenus dans la zone (ou très proches < 28px)
   const rad = isTrueZone(p) ? p.r : 26;
   const insidePlaces = [...K.places.keys()].filter(oid => {
     if (oid === pid) return false;
@@ -1369,7 +1785,6 @@ function renderLieu(ch) {
     return Math.hypot(op.x - p.x, op.y - p.y) <= rad;
   });
 
-  // Si c'est une zone, agréger aussi les événements et batailles des lieux contenus dans la zone
   const zoneBattles = isTrueZone(p)
     ? [...battles, ...insidePlaces.flatMap(oid => K.battlesByPlace.get(oid) || [])]
     : battles;
@@ -1396,7 +1811,6 @@ function renderLieu(ch) {
     return h + `<p class="empty" style="margin-top:14px">Ce lieu n'a pas encore été mentionné jusqu'au chapitre ${esc(ch.label)}.</p>`;
   }
 
-  // 1. Batailles & affrontements
   if (allBattles.length) {
     h += `<h3 id="battleSec">⚔ Batailles &amp; affrontements <small>${allBattles.length}</small></h3>`
       + [...allBattles].reverse().map(b =>
@@ -1410,7 +1824,6 @@ function renderLieu(ch) {
       ).join('');
   }
 
-  // 2. Événements survenus ici
   const nonBattleEvents = kp.events.filter(ev => !ev.isBattle);
   if (nonBattleEvents.length) {
     h += `<h3>Ce qui s'y est passé <small>${nonBattleEvents.length}</small></h3>
@@ -1422,9 +1835,9 @@ function renderLieu(ch) {
       ).join('')}</ul>`;
   }
 
-  // 3. Mentions & ce que le texte en dit
-  h += `<h3>Ce que le récit en dit <small>${kp.mentions.length} mention${kp.mentions.length > 1 ? 's' : ''}</small></h3>`;
-  h += [...kp.mentions].reverse().map(m =>
+  const mentionsRev = [...kp.mentions].reverse();
+  h += `<h3>Ce que le récit en dit <small>${mentionsRev.length} mention${mentionsRev.length > 1 ? 's' : ''}</small></h3>`;
+  h += mentionsRev.slice(0, 60).map(m =>
     `<div class="mention-item">
       <div class="m-head">
         <span><span class="tag">${esc(m.role)}</span> <b>${esc(m.name)}</b></span>
@@ -1435,14 +1848,12 @@ function renderLieu(ch) {
     </div>`
   ).join('');
 
-  // 4. Personnages passés ici
   const visitors = [...kp.visitors].map(id => K.chars.get(id)).filter(Boolean);
   if (visitors.length) {
     h += `<h3>Personnages passés ici <small>${visitors.length}</small></h3>
       <div class="chips">${visitors.map(c => `<button class="chip" data-char="${esc(c.id)}">${esc(c.name)}</button>`).join('')}</div>`;
   }
 
-  // 5. Sous-lieux / lieux dans la zone
   if (insidePlaces.length) {
     h += `<h3>${isTrueZone(p) ? 'Lieux dans cette zone' : 'Lieux à proximité / intérieurs'} <small>${insidePlaces.length}</small></h3>
       <div class="chips">${insidePlaces.map(oid =>
@@ -1453,54 +1864,91 @@ function renderLieu(ch) {
   return h;
 }
 
-function renderPers(ch, e) {
-  const q = (state.q || '').toLowerCase();
-  const all = [...K.chars.values()].filter(c => !q || [...c.names].join(' ').toLowerCase().includes(q));
+function renderCharBody(c, ch) {
+  const aka = [...c.names].filter(n => n !== c.name);
+  const stops = K.trails.get(c.id) || [];
+  const activeTrail = getActiveTrailCharId();
+  const isTracked = activeTrail === c.id && state.showRoute;
+  const inf = state.inf && c.inf.length ? `<div class="note inf" style="margin:8px 12px">${c.inf.map(r => esc(r.text)).join('<br>')}</div>` : '';
+  const lastStop = stops[stops.length - 1];
+
+  return `<div class="card-actions">
+      ${stops.length >= 1 ? `<button class="btn small ${isTracked ? 'active-route' : 'primary'}" data-track="${esc(c.id)}">${isTracked ? 'Parcours affiché ✓' : `Tracer le parcours (${stops.length} étape${stops.length > 1 ? 's' : ''})`}</button>` : ''}
+      ${lastStop ? `<button class="btn small" data-inspect-place="${esc(lastStop.place)}">Dernier lieu : ${esc(C.places[lastStop.place]?.name || '')}</button>` : ''}
+    </div>
+    ${aka.length ? `<p class="aka">Aussi connu sous : ${esc(aka.join(', '))}</p>` : ''}
+    ${c.facts.length ? `<ul>${c.facts.map(f => factLi(f, ch)).join('')}</ul>` : `<p class="aka empty">Seulement mentionné : ${esc(c.role)}.</p>`}
+    ${inf}`;
+}
+
+function renderPersGroups(ch, e) {
+  const q = (state.q || '').trim().toLowerCase();
+  const all = [];
+  for (const c of K.chars.values()) {
+    if (!q) {
+      all.push(c);
+    } else {
+      let match = c.name.toLowerCase().includes(q);
+      if (!match) {
+        for (const n of c.names) {
+          if (n.toLowerCase().includes(q)) { match = true; break; }
+        }
+      }
+      if (match) all.push(c);
+    }
+  }
+
   const here = new Set(e ? e.characters.map(c => canon(c.id)) : []);
   const pres = new Set(e ? e.characters.filter(c => c.present).map(c => canon(c.id)) : []);
-  const activeTrail = getActiveTrailCharId();
 
-  const card = c => {
-    const aka = [...c.names].filter(n => n !== c.name);
-    const stops = K.trails.get(c.id) || [];
-    const isTracked = activeTrail === c.id && state.showRoute;
-    const inf = state.inf && c.inf.length ? `<div class="note inf" style="margin:8px 12px">${c.inf.map(r => esc(r.text)).join('<br>')}</div>` : '';
-    const lastStop = stops[stops.length - 1];
-
-    return `<details class="card" data-id="${esc(c.id)}" ${state.focusChar === c.id ? 'open' : ''}>
-      <summary><b>${esc(c.name)}</b><span class="meta-r">${stops.length > 1 ? `${stops.length} ét. · ` : ''}depuis ${esc(c.first.label)}</span></summary>
-      <div class="card-actions">
-        ${stops.length >= 1 ? `<button class="btn small ${isTracked ? 'active-route' : 'primary'}" data-track="${esc(c.id)}">${isTracked ? 'Parcours affiché ✓' : `Tracer le parcours (${stops.length} étape${stops.length > 1 ? 's' : ''})`}</button>` : ''}
-        ${lastStop ? `<button class="btn small" data-inspect-place="${esc(lastStop.place)}">Dernier lieu : ${esc(C.places[lastStop.place]?.name || '')}</button>` : ''}
-      </div>
-      ${aka.length ? `<p class="aka">Aussi connu sous : ${esc(aka.join(', '))}</p>` : ''}
-      ${c.facts.length ? `<ul>${c.facts.map(f => factLi(f, ch)).join('')}</ul>` : `<p class="aka empty">Seulement mentionné : ${esc(c.role)}.</p>`}
-      ${inf}
+  const cardShell = c => {
+    const stopsLen = K.trails.get(c.id)?.length || 0;
+    const isOpen = state.focusChar === c.id || state.openChars.has(c.id);
+    return `<details class="card" data-id="${esc(c.id)}" data-char-card="${esc(c.id)}" ${isOpen ? 'open data-loaded="1"' : ''}>
+      <summary><b>${esc(c.name)}</b><span class="meta-r">${stopsLen > 1 ? `${stopsLen} ét. · ` : ''}depuis ${esc(c.first.label)}</span></summary>
+      ${isOpen ? renderCharBody(c, ch) : ''}
     </details>`;
   };
 
-  const grp = (t, list) => `<h3>${t} <small>${list.length}</small></h3>` + (list.map(card).join('') || '<p class="empty">Aucun.</p>');
-  return `<input class="search" id="q" type="search" placeholder="Chercher un personnage…" value="${esc(state.q || '')}" aria-label="Chercher un personnage">`
-    + grp('Présents dans ce chapitre', all.filter(c => pres.has(c.id)))
+  const grp = (t, list, limit = 0) => {
+    const shown = limit > 0 && list.length > limit ? list.slice(0, limit) : list;
+    const extra = list.length - shown.length;
+    return `<h3>${t} <small>${list.length}</small></h3>`
+      + (shown.map(cardShell).join('') || '<p class="empty">Aucun.</p>')
+      + (extra > 0 ? `<button class="btn small load-more-btn" data-more-chars="1">Afficher les ${extra} autres personnages</button>` : '');
+  };
+
+  const earlier = all.filter(c => !here.has(c.id));
+  const earlierLimit = (!q && !state.showAllChars && !state.focusChar) ? 100 : 0;
+
+  return grp('Présents dans ce chapitre', all.filter(c => pres.has(c.id)))
     + grp('Mentionnés dans ce chapitre', all.filter(c => here.has(c.id) && !pres.has(c.id)))
-    + grp('Rencontrés plus tôt', all.filter(c => !here.has(c.id)));
+    + grp('Rencontrés plus tôt', earlier, earlierLimit);
 }
 
-function renderMais(ch) {
+function renderPers(ch, e) {
+  return `<input class="search" id="q" type="search" placeholder="Chercher un personnage…" value="${esc(state.q || '')}" aria-label="Chercher un personnage">`
+    + `<div id="persGroups">${renderPersGroups(ch, e)}</div>`;
+}
+
+function renderHouseBody(k, ch) {
+  const seatBtn = k.seat && C.places[k.seat]
+    ? `<p class="aka">Siège : <button class="ch-link" data-inspect-place="${esc(k.seat)}">${esc(C.places[k.seat].name)}</button></p>` : '';
+  const regs = k.regions.length
+    ? `<p class="aka">Tient : ${k.regions.map(r => `<button class="ch-link" data-inspect-region="${esc(r)}">${esc(regName(r))}</button>`).join(' ')}</p>` : '';
+  return `${seatBtn}${regs}
+    <ul>${k.facts.map(f => `<li title="${esc('« ' + f.quote + ' »')}">${esc(f.fact)} ${f.ch.id !== ch.id ? chBtn(f.ch) : ''}</li>`).join('')}</ul>`;
+}
+
+function renderMais() {
   const king = K.control.get('royaume');
   let h = `<h3>Le Trône de Fer</h3>`
     + (king ? `<p>${houseShieldHtml(king.house)} ${esc(king.text)} ${chBtn(king.ch)}</p>` : '<p class="empty">Rien encore établi.</p>');
   h += `<h3>Maisons connues <small>${K.houses.size}</small></h3>`;
   h += [...K.houses.values()].map(k => {
     const cfg = houseCfg(k.id);
-    const seatBtn = k.seat && C.places[k.seat]
-      ? `<p class="aka">Siège : <button class="ch-link" data-inspect-place="${esc(k.seat)}">${esc(C.places[k.seat].name)}</button></p>` : '';
-    const regs = k.regions.length
-      ? `<p class="aka">Tient : ${k.regions.map(r => `<button class="ch-link" data-inspect-region="${esc(r)}">${esc(regName(r))}</button>`).join(' ')}</p>` : '';
-    return `<details class="card">
+    return `<details class="card" data-house-card="${esc(k.id)}">
       <summary>${houseShieldHtml(k.id)}<b>${esc(cfg.name)}</b><span class="meta-r">depuis ${esc(k.first.label)}</span></summary>
-      ${seatBtn}${regs}
-      <ul>${k.facts.map(f => `<li title="${esc('« ' + f.quote + ' »')}">${esc(f.fact)} ${f.ch.id !== ch.id ? chBtn(f.ch) : ''}</li>`).join('')}</ul>
     </details>`;
   }).join('') || '<p class="empty">Aucune.</p>';
   return h;
@@ -1527,18 +1975,28 @@ function renderEvt(ch) {
     ).join('');
   }
 
-  const ev = [...K.events].reverse();
-  return h + (ev.length ? `<ul class="tl">${ev.map(f =>
-    `<li class="${f.ch.id === ch.id ? 'now' : ''}${f.isBattle ? ' is-battle' : ''}">
+  const total = K.events.length;
+  if (!total) return h + '<p class="empty">Rien encore.</p>';
+
+  const limit = state.showAllEvents ? total : Math.min(total, 180);
+  const items = [];
+  for (let idx = total - 1; idx >= total - limit; idx--) {
+    const f = K.events[idx];
+    items.push(`<li class="${f.ch.id === ch.id ? 'now' : ''}${f.isBattle ? ' is-battle' : ''}">
       <span class="when">${chBtn(f.ch)}</span>
       <span title="${esc(f.quote ? '« ' + f.quote + ' »' : '')}">
         ${f.isBattle ? '<span class="tag bataille">⚔ bataille</span>' : ''}
         <b>${esc(chName(f.subject))}</b> : ${esc(f.text)}
         ${f.placeId && C.places[f.placeId] ? ` <button class="ch-link" data-inspect-place="${esc(f.placeId)}">${esc(C.places[f.placeId].name)}</button>` : ''}
       </span>
-    </li>`
-  ).join('')}</ul>` : '<p class="empty">Rien encore.</p>');
+    </li>`);
+  }
+  const extra = total - limit;
+  return h + `<ul class="tl">${items.join('')}</ul>`
+    + (extra > 0 ? `<button class="btn small load-more-btn" data-more-evts="1">Afficher les ${extra} événements plus anciens</button>` : '');
 }
+
+let searchDebounce = 0;
 
 function renderPane() {
   const ch = C.chapters[state.i], e = C.extractions[ch.id];
@@ -1552,14 +2010,16 @@ function renderPane() {
   if (q) {
     q.oninput = () => {
       state.q = q.value;
-      const pos = q.selectionStart;
-      renderPane();
-      const n = $('#q');
-      n.focus();
-      n.setSelectionRange(pos, pos);
+      if (searchDebounce) clearTimeout(searchDebounce);
+      searchDebounce = setTimeout(() => {
+        searchDebounce = 0;
+        const box = $('#persGroups');
+        if (box) box.innerHTML = renderPersGroups(C.chapters[state.i], C.extractions[C.chapters[state.i].id]);
+      }, 85);
     };
   }
   if (state.focusChar) {
+    state.openChars.add(state.focusChar);
     const c = pane.querySelector(`.card[data-id="${CSS.escape(state.focusChar)}"]`);
     if (c) c.scrollIntoView({ block: 'start' });
     state.focusChar = null;
@@ -1616,6 +2076,7 @@ function go(i, fly = true) {
   i = Math.max(0, Math.min(C.chapters.length - 1, i));
   if (locked(C.chapters[i])) i = state.max;
   state.i = i;
+  state.showAllEvents = false;
   K = know(i);
   const id = C.chapters[i].id;
   if (location.hash.slice(1) !== id) history.replaceState(null, '', '#' + id);
@@ -1627,6 +2088,7 @@ function go(i, fly = true) {
 }
 
 function init() {
+  precompileExtractions();
   drawMap();
   fillMax();
   syncLayerButtons();
@@ -1641,7 +2103,6 @@ function init() {
     t.onclick = () => { state.tab = t.dataset.t; renderPane(); };
   });
 
-  // Clic sur le badge Position Actuelle
   $('#posBadge').onclick = () => {
     if (K.currentPovPlace) {
       flyTo([K.currentPovPlace], 2.1);
@@ -1649,13 +2110,12 @@ function init() {
     }
   };
 
-  // Contrôles de couches (barre flottante + options synchronisées)
   const setLayer = (key, val, repaintAll = false) => {
     state[key] = val;
     store.set(key, val);
     syncLayerButtons();
     if (repaintAll) paintMap();
-    else { renderTrailLayer(); renderDynamicMarkers(); }
+    else renderDynamicMarkers();
     if (state.tab === 'pers') renderPane();
   };
   $('#togRoute').onclick = () => setLayer('showRoute', !state.showRoute);
@@ -1669,7 +2129,6 @@ function init() {
   $('#optRegions').onchange = ev => setLayer('showRegions', ev.target.checked, true);
   $('#optClusters').onchange = ev => setLayer('useClusters', ev.target.checked);
 
-  // Sélecteur permanent de parcours personnage
   $('#trackSelect').onchange = ev => {
     const val = ev.target.value || null;
     state.trackedChar = val;
@@ -1689,8 +2148,50 @@ function init() {
     if (state.tab === 'pers') renderPane();
   };
 
+  const pane = $('#pane');
+
+  // Hydratation paresseuse du contenu d'une fiche personnage ou maison dès son ouverture (<details> toggle en capture)
+  pane.addEventListener('toggle', ev => {
+    const det = ev.target;
+    if (!det.matches) return;
+    if (det.matches('details[data-char-card]')) {
+      const cid = det.dataset.charCard;
+      if (det.open) {
+        state.openChars.add(cid);
+        if (!det.dataset.loaded) {
+          const c = K.chars.get(cid);
+          if (c) det.insertAdjacentHTML('beforeend', renderCharBody(c, C.chapters[state.i]));
+          det.dataset.loaded = '1';
+        }
+      } else {
+        state.openChars.delete(cid);
+      }
+    } else if (det.matches('details[data-house-card]')) {
+      if (det.open && !det.dataset.loaded) {
+        const hk = K.houses.get(det.dataset.houseCard);
+        if (hk) det.insertAdjacentHTML('beforeend', renderHouseBody(hk, C.chapters[state.i]));
+        det.dataset.loaded = '1';
+      }
+    }
+  }, true);
+
   // Délégation de clics dans le panneau latéral
-  $('#pane').onclick = ev => {
+  pane.onclick = ev => {
+    const moreChars = ev.target.closest('[data-more-chars]');
+    if (moreChars) {
+      state.showAllChars = true;
+      const box = $('#persGroups');
+      if (box) box.innerHTML = renderPersGroups(C.chapters[state.i], C.extractions[C.chapters[state.i].id]);
+      return;
+    }
+
+    const moreEvts = ev.target.closest('[data-more-evts]');
+    if (moreEvts) {
+      state.showAllEvents = true;
+      renderPane();
+      return;
+    }
+
     const flyEl = ev.target.closest('[data-fly]');
     if (flyEl) { flyTo(flyEl.dataset.fly.split(','), 2.2); return; }
 
