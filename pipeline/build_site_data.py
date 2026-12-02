@@ -25,8 +25,10 @@ def eval_tps(tps, lon, lat):
     return lx, ly
 
 def proj(lon, lat):
-    if "tps" in P:
-        lon, lat = eval_tps(P["tps"], lon, lat)
+    # même recalage que la géométrie : Westeros (lon < 46 dans l'ancien repère) avec tps_w, le reste avec tps
+    tps = P.get("tps_w") if (lon < 46 and "tps_w" in P) else P.get("tps")
+    if tps:
+        lon, lat = eval_tps(tps, lon, lat)
     return round((lon - P["lon0"]) * P["k"] * P["cosl"], 1), round((P["lat1"] - lat) * P["k"], 1)
 
 # Overrides ponctuels pour les quelques lieux d'Essos dont le lonlat historique était inversé/hors carte
@@ -36,7 +38,6 @@ CANONICAL_OVERRIDES = {
     "baie-des-serfs": (37.5, 19.0),   # La Baie des Serfs (Astapor, Yunkaï, Meereen)
     "mer-dothrak": (34.0, 35.0),      # La Mer Dothrak entre Qohor et Vaes Dothrak
     "terres-des-agnelets": (46.0, 26.5),
-    "ville-lhazareenne": (44.0, 27.5),
     "camp-collines-brunes": (50.0, 24.5),
     "mer-entre-qarth-et-pentos": (28.0, 9.0),
     "iles-d-ete": (-12.5, 6.0),
@@ -65,7 +66,9 @@ def build_places(ext):
     places, missing = {}, set()
     for pid, p in places_src.items():
         g_loc = None
-        if pid in CANONICAL_OVERRIDES and "tps" in P:
+        if "xy" in p:
+            x, y = p["xy"]
+        elif pid in CANONICAL_OVERRIDES and "tps" in P:
             x, y = proj_loiaf(*CANONICAL_OVERRIDES[pid])
         elif "map" in p and p["map"] in by_en:
             g_loc = by_en[p["map"]]
@@ -88,9 +91,44 @@ def build_places(ext):
         for l in e["locations"]:
             if l["place_id"] not in places:
                 missing.add(l["place_id"])
+    # Lieux intérieurs : posés autour de leur château ou ville (« parent » dans places.json)
+    kids = {}
+    for pid, p in places_src.items():
+        if p.get("parent") in places and pid in places: kids.setdefault(p["parent"], []).append(pid)
+    for host, ids in kids.items():
+        hx, hy = places[host]["x"], places[host]["y"]
+        for i, pid in enumerate(sorted(ids)):
+            a = 2 * math.pi * i / len(ids)
+            places[pid].update(x=round(hx + 6 * math.cos(a), 1), y=round(hy + 6 * math.sin(a), 1), r=None, parent=host)
+    # Lieux terrestres tombés à l'eau (tracé simplifié, recalage) : ramenés sur la côte la plus proche
+    snapped = snap_places(places)
+    if snapped:
+        print(f"{snapped} lieu(x) ramené(s) sur la terre ferme")
     if missing:
         print("Lieux sans coordonnées (à ajouter dans data/places.json) :", ", ".join(sorted(missing)))
     return places
+
+WATER_KINDS = {"mer", "lac", "riviere", "zone", "navire", "region", "route"}
+def snap_places(places):
+    import re
+    from shapely.geometry import Polygon, Point
+    from shapely.ops import nearest_points
+    acc = None
+    for part in re.findall(r"M[^M]*", geo["land"]):
+        pts = [tuple(map(float, q.split(","))) for q in re.findall(r"-?[\d.]+,-?[\d.]+", part)]
+        if len(pts) >= 3:
+            poly = Polygon(pts).buffer(0)
+            acc = poly if acc is None else acc.symmetric_difference(poly)
+    if acc is None: return 0
+    inner = acc.buffer(-2.5)
+    n = 0
+    for pid, e in places.items():
+        if e.get("kind") in WATER_KINDS or (e.get("r") or 0) > 25 or e.get("parent"): continue
+        pt = Point(e["x"], e["y"])
+        if acc.contains(pt) or acc.distance(pt) > 60: continue
+        q = nearest_points(inner if not inner.is_empty else acc, pt)[0]
+        e["x"], e["y"] = round(q.x, 1), round(q.y, 1); n += 1
+    return n
 
 houses = {k: v for k, v in json.load(open(D / "houses.json", encoding="utf-8")).items() if not k.startswith("_doc")}
 dest = ROOT / "site" / "data" / "companion.json"

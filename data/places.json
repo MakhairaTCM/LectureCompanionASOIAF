@@ -73,12 +73,9 @@
  },
  "peyredragon": {
   "name": "Peyredragon",
-  "lonlat": [
-   24.49,
-   7.08
-  ],
   "region": "terres-couronne",
-  "kind": "ile"
+  "kind": "ile",
+  "map": "Dragonstone"
  },
  "braavos": {
   "name": "Braavos",
@@ -278,13 +275,9 @@
  },
  "asshai": {
   "name": "Asshai",
-  "lonlat": [
-   92.0,
-   -25.0
-  ],
-  "r": 2.0,
   "region": "essos",
-  "kind": "ville"
+  "kind": "ville",
+  "map": "Asshai"
  },
  "tour-ombreuse": {
   "name": "Tour Ombreuse",
@@ -563,7 +556,11 @@
   ],
   "r": 1.0,
   "region": "bief",
-  "kind": "ile"
+  "kind": "ile",
+  "xy": [
+   293,
+   2157
+  ]
  },
  "les-jumeaux": {
   "name": "Les Jumeaux",
@@ -615,13 +612,9 @@
  },
  "ville-lhazareenne": {
   "name": "Ville des Lhazaréens",
-  "lonlat": [
-   66.0,
-   -5.0
-  ],
-  "r": 2.5,
   "region": "essos",
-  "kind": "ville"
+  "kind": "ville",
+  "map": "Lhazarene Village"
  },
  "meeren": {
   "name": "Meeren",
@@ -677,7 +670,8 @@
   ],
   "r": 0.12,
   "region": "terres-couronne",
-  "kind": "quartier"
+  "kind": "quartier",
+  "parent": "port-real"
  },
  "quais-de-port-real": {
   "name": "Les quais de Port-Réal",
@@ -687,7 +681,8 @@
   ],
   "r": 0.1,
   "region": "terres-couronne",
-  "kind": "quartier"
+  "kind": "quartier",
+  "parent": "port-real"
  },
  "grand-septuaire-de-baelor": {
   "name": "Grand septuaire de Baelor",
@@ -697,7 +692,8 @@
   ],
   "r": 0.05,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "cryptes-de-winterfell": {
   "name": "Les cryptes de Winterfell",
@@ -749,7 +745,8 @@
   ],
   "r": 0.03,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "bois-sacre-de-winterfell": {
   "name": "Le bois sacré de Winterfell",
@@ -858,13 +855,9 @@
  },
  "vaes-tolorro": {
   "name": "Vaes Tolorro",
-  "lonlat": [
-   78.0,
-   -22.0
-  ],
-  "r": 1.5,
   "region": "essos",
-  "kind": "ville"
+  "kind": "ville",
+  "map": "Vaes Tolorro"
  },
  "terres-des-agnelets": {
   "name": "Terres des Agnelets",
@@ -938,7 +931,8 @@
   ],
   "r": 0.03,
   "region": "terres-couronne",
-  "kind": "quartier"
+  "kind": "quartier",
+  "parent": "port-real"
  },
  "colline-de-rhaenys": {
   "name": "La colline de Rhaenys",
@@ -948,7 +942,8 @@
   ],
   "r": 0.05,
   "region": "terres-couronne",
-  "kind": "quartier"
+  "kind": "quartier",
+  "parent": "port-real"
  },
  "bordel-de-chataya": {
   "name": "La maison de Chataya",
@@ -958,7 +953,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "demeure-de-shae": {
   "name": "La demeure de Shae",
@@ -968,7 +964,8 @@
   ],
   "r": 0.03,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "castelfoyer": {
   "name": "Castelfoyer",
@@ -1048,7 +1045,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "porte-des-dieux": {
   "name": "La porte des Dieux",
@@ -1058,7 +1056,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "lancehelion": {
   "name": "Lancehélion",
@@ -1069,7 +1068,7 @@
  "pont-l-amer": {
   "name": "Pont-l’Amer",
   "map": "Bitterbridge",
-  "region": "terres-orage",
+  "region": "bief",
   "kind": "ville"
  },
  "la-mander": {
@@ -1084,13 +1083,9 @@
  },
  "chateau-caswell": {
   "name": "Le château de lord Caswell",
-  "lonlat": [
-   14.55,
-   0.8
-  ],
-  "r": 0.3,
   "region": "bief",
-  "kind": "chateau"
+  "kind": "chateau",
+  "map": "Bitterbridge"
  },
  "fortin-de-craster": {
   "name": "Le fortin de Craster",
@@ -1116,7 +1111,8 @@
   ],
   "r": 0.03,
   "region": "iles-de-fer",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "pyk"
  },
  "salle-du-trone": {
   "name": "Salle du Trône",
@@ -1132,7 +1128,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "palais-de-xaro": {
   "name": "Le palais de Xaro Xhoan Daxos",
@@ -1142,7 +1139,8 @@
   ],
   "r": 0.05,
   "region": "essos",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "qarth"
  },
  "rue-pourciere": {
   "name": "La rue Pourcière",
@@ -1152,7 +1150,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "quartier"
+  "kind": "quartier",
+  "parent": "port-real"
  },
  "tour-buche-du-roi": {
   "name": "La tour Bûcher-du-Roi",
@@ -1162,7 +1161,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "tour-de-l-horreur": {
   "name": "La tour de l’Horreur",
@@ -1172,7 +1172,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "tour-de-la-veuve": {
   "name": "La tour de la Veuve",
@@ -1182,7 +1183,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "salle-des-garnisaires": {
   "name": "La salle des Garnisaires",
@@ -1192,7 +1194,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "salle-aux-cent-cheminees": {
   "name": "La salle aux Cent Cheminées",
@@ -1202,7 +1205,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "cour-aux-laves": {
   "name": "La cour aux Laves",
@@ -1212,7 +1216,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "croixboeuf": {
   "name": "Croixbœuf",
@@ -1228,7 +1233,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "village-sans-nom-accalmie": {
   "name": "Le village abandonné",
@@ -1350,7 +1356,8 @@
   ],
   "r": 0.05,
   "region": "essos",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "qarth"
  },
  "bazar-de-qarth": {
   "name": "Le bazar de Qarth",
@@ -1436,7 +1443,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "palais-des-poussieres": {
   "name": "L’hôtel des Nonmourants",
@@ -1446,7 +1454,8 @@
   ],
   "r": 0.05,
   "region": "essos",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "qarth"
  },
  "porte-de-la-gadoue": {
   "name": "La porte de la Gadoue",
@@ -1456,7 +1465,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "fossedragon": {
   "name": "Fossedragon",
@@ -1466,7 +1476,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "vieille-porte": {
   "name": "La Vieille Porte",
@@ -1476,7 +1487,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "porte-du-veneur": {
   "name": "La porte du Veneur",
@@ -1546,13 +1558,9 @@
  },
  "castel-cerwyn": {
   "name": "Castel-Cerwyn",
-  "lonlat": [
-   15.6,
-   27.2
-  ],
-  "r": 0.6,
   "region": "nord",
-  "kind": "chateau"
+  "kind": "chateau",
+  "map": "Cerwyn"
  },
  "septuaire-du-donjon-rouge": {
   "name": "Le septuaire du château",
@@ -1568,7 +1576,8 @@
   ],
   "r": 0.03,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "porte-du-roi": {
   "name": "La porte du Roi",
@@ -1584,7 +1593,8 @@
   ],
   "r": 0.04,
   "region": "terres-couronne",
-  "kind": "zone"
+  "kind": "zone",
+  "parent": "port-real"
  },
  "porte-de-fer": {
   "name": "La porte de Fer",
@@ -1610,7 +1620,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "sombreval": {
   "name": "Sombreval",
@@ -1660,7 +1671,8 @@
   ],
   "r": 0.5,
   "region": "conflans",
-  "kind": "zone"
+  "kind": "zone",
+  "parent": "harrenhal"
  },
  "trident": {
   "name": "Le Trident",
@@ -1735,7 +1747,8 @@
    7.02
   ],
   "region": "terres-couronne",
-  "kind": "ville"
+  "kind": "ville",
+  "parent": "peyredragon"
  },
  "chateau-de-peyredragon": {
   "name": "Le château de Peyredragon",
@@ -1799,13 +1812,9 @@
  },
  "viergetang": {
   "name": "Viergétang",
-  "lonlat": [
-   18.3,
-   7.3
-  ],
-  "r": 0.3,
   "region": "conflans",
-  "kind": "ville"
+  "kind": "ville",
+  "map": "Maidenpool"
  },
  "roches-au-saut": {
   "name": "Les Roches-au-Saut",
@@ -1855,7 +1864,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "bibliotheque-du-donjon-rouge": {
   "name": "La bibliothèque du Donjon Rouge",
@@ -1865,7 +1875,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "chenils-du-donjon-rouge": {
   "name": "Les chenils du Donjon Rouge",
@@ -1875,7 +1886,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "chaumiere-de-vieux-pat": {
   "name": "La chaumière de Vieux Pat",
@@ -1905,7 +1917,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "vivesaigues"
  },
  "chambre-des-audiences-de-vivesaigues": {
   "name": "La chambre des audiences privées de Vivesaigues",
@@ -1915,7 +1928,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "vivesaigues"
  },
  "cramoisi": {
   "name": "Cramoisi",
@@ -1945,7 +1959,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "vivesaigues"
  },
  "route-royale-viergetang-sombreval": {
   "name": "La route royale entre Viergétang et Sombreval",
@@ -2117,7 +2132,8 @@
   ],
   "r": 0.03,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "pierremoutier": {
   "name": "Pierremoûtier",
@@ -2185,7 +2201,8 @@
   ],
   "r": 0.03,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "debit-de-vin-de-port-real": {
   "name": "Le débit de vin de la ruelle",
@@ -2195,7 +2212,8 @@
   ],
   "r": 0.04,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "loggia-de-la-tour-de-la-main": {
   "name": "La loggia de la tour de la Main",
@@ -2205,7 +2223,8 @@
   ],
   "r": 0.02,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "port-real"
  },
  "colline-creuse": {
   "name": "La colline creuse",
@@ -2231,7 +2250,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "rive-sud-de-la-nera": {
   "name": "La route Royale au sud de la Néra",
@@ -2261,23 +2281,15 @@
  },
  "fortin-du-lac-neufdon": {
   "name": "Reine-Couronne, fortin du lac (Neufdon)",
-  "lonlat": [
-   14.8,
-   30.0
-  ],
-  "r": 0.6,
   "region": "nouveau-don",
-  "kind": "chateau"
+  "kind": "chateau",
+  "map": "Queenscrown"
  },
  "griposte": {
   "name": "Griposte",
-  "lonlat": [
-   14.4,
-   35.05
-  ],
-  "r": 0.2,
   "region": "don-brandon",
-  "kind": "chateau"
+  "kind": "chateau",
+  "map": "Griffin's Roost"
  },
  "yunkai": {
   "name": "Yunkaï",
@@ -2313,7 +2325,8 @@
   ],
   "r": 0.5,
   "region": "dorne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "meteores"
  },
  "moulin-abandonne-pres-du-lac-d-harrenhal": {
   "name": "Moulin abandonné près du lac (Harrenhal)",
@@ -2323,7 +2336,8 @@
   ],
   "r": 0.2,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "ville-harren"
  },
  "village-incendie-pres-du-lac-d-harrenhal": {
   "name": "Village incendié près du lac (Harrenhal)",
@@ -2353,7 +2367,8 @@
   ],
   "r": 0.02,
   "region": "conflans",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "harrenhal"
  },
  "vieilles-pierres": {
   "name": "Vieilles-Pierres",
@@ -2373,13 +2388,9 @@
  },
  "herpivoie": {
   "name": "Herpivoie",
-  "lonlat": [
-   16.9,
-   9.5
-  ],
-  "r": 0.4,
   "region": "conflans",
-  "kind": "ville"
+  "kind": "ville",
+  "map": "Lort Harroway's Town"
  },
  "rive-nord-du-trident": {
   "name": "La rive nord du Trident",
@@ -2394,7 +2405,7 @@
  "reine-couronne": {
   "name": "Reine-Couronne",
   "map": "Queenscrown",
-  "region": "don-brandon",
+  "region": "nouveau-don",
   "kind": "zone"
  },
  "camp-de-robb-aux-jumeaux": {
@@ -2421,7 +2432,8 @@
   ],
   "r": 0.03,
   "region": "terres-couronne",
-  "kind": "edifice"
+  "kind": "edifice",
+  "parent": "tour-tambour"
  },
  "tour-du-roi-chateaunoir": {
   "name": "La tour du Roi (Châteaunoir)",
@@ -2592,7 +2604,7 @@
  "pierheaume": {
   "name": "Pierheaume",
   "map": "Stonehelm",
-  "region": "val",
+  "region": "terres-orage",
   "kind": "chateau"
  },
  "conflans": {
@@ -2603,17 +2615,17 @@
   ],
   "r": 3,
   "region": "conflans",
-  "kind": "region"
+  "kind": "region",
+  "xy": [
+   694.7,
+   1406.9
+  ]
  },
  "manoir-des-doigts": {
   "name": "Tour ancestrale de Littlefinger aux Doigts",
-  "lonlat": [
-   24.6,
-   13.2
-  ],
-  "r": 0.4,
   "region": "val",
-  "kind": "tour"
+  "kind": "tour",
+  "map": "Baelish Keep"
  },
  "loggia-du-vieil-ours": {
   "name": "Loggia du Vieil Ours (Châteaunoir)",
@@ -2639,7 +2651,11 @@
   ],
   "r": 0.8,
   "region": "bief",
-  "kind": "ile"
+  "kind": "ile",
+  "xy": [
+   365,
+   1837
+  ]
  },
  "crakehall": {
   "name": "Crakehall",

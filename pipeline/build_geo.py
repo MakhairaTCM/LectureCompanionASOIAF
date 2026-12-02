@@ -198,6 +198,33 @@ def d_path(geom, prec=1):
 
 window = loiaf_to_xy(box(LON0, LAT0, LON1, LAT1))
 land_raw = loiaf_to_xy(loiaf_land_ll).intersection(window).buffer(0)
+
+# Îles absentes du tracé canonique (Peyredragon, les Trois Sœurs, Estermont, Îles d'Été…) :
+# on reprend celles de l'ancienne carte, recalées, quand elles ne recouvrent presque pas les terres.
+MISSING_ISLANDS_GLOBAL = {"Summer Islands"}
+for f in load_raw("islands"):
+    name = f["properties"].get("name")
+    if name == "Isle of Faces":
+        continue
+    tps_i = tps_global if name in MISSING_ISLANDS_GLOBAL else tps_westeros
+    isl = raw_to_xy(shape(f["geometry"]).buffer(0), tps_i).buffer(0)
+    if isl.is_empty or isl.area < 40:
+        continue
+    if isl.intersection(land_raw).area / isl.area < 0.1:
+        land_raw = land_raw.union(isl.intersection(window)).buffer(0)
+
+# Œil-Dieu : le tracé canonique contient déjà le lac (un trou dans les terres).
+# On y pose l'Île-aux-Faces, au centre du trou.
+gods_eye_hole = None
+_hx, _hy = loiaf_proj(loiaf_places["Harrenhal"]["lon"], loiaf_places["Harrenhal"]["lat"])
+for _poly in (land_raw.geoms if hasattr(land_raw, "geoms") else [land_raw]):
+    for _ring in _poly.interiors:
+        _h = Polygon(_ring)
+        if _h.distance(Point(_hx, _hy)) < 40 and _h.area > 500:
+            gods_eye_hole = _h
+if gods_eye_hole is not None:
+    _c = gods_eye_hole.representative_point()
+    land_raw = land_raw.union(Point(_c.x, _c.y).buffer(5.5, 8)).buffer(0)
 land = land_raw.simplify(1.35, preserve_topology=True).buffer(0)
 land_s = land
 
@@ -344,7 +371,8 @@ scatter(land, "tree", 75, jitter=0.5, keep=0.22)
 sprites.sort(key=lambda s: s[2])
 
 # --- Lacs, rivières, routes, Mur -------------------------------------------
-lakes_w = unary_union([raw_to_xy(shape(f["geometry"]), tps_westeros) for f in load_raw("lakes")]).intersection(westeros_land)
+lakes_w = unary_union([raw_to_xy(shape(f["geometry"]), tps_westeros) for f in load_raw("lakes")
+                         if not (gods_eye_hole is not None and f["properties"].get("name") == "God's Eye")]).intersection(westeros_land)
 rivers_w = unary_union([raw_to_xy(shape(f["geometry"]), tps_westeros) for f in load_raw("rivers")]).intersection(land)
 roads_w = unary_union([raw_to_xy(shape(f["geometry"]), tps_westeros) for f in load_raw("roads")]).intersection(land)
 wall = raw_to_xy(shape(load_raw("wall")[0]["geometry"]), tps_westeros)
@@ -381,10 +409,33 @@ ll_cr = eval_tps_array(tps_westeros, np.array([[7.05, 5.35]]))[0]
 x_cr, y_cr = loiaf_proj(ll_cr[0], ll_cr[1])
 locs.append(dict(en="Casterly Rock", type="Castle", size=5, x=round(float(x_cr), 1), y=round(float(y_cr), 1)))
 
-gods_eye_feats = [raw_to_xy(shape(f["geometry"]), tps_westeros) for f in load_raw("lakes") if f["properties"].get("name") == "God's Eye"]
-if gods_eye_feats:
-    c = gods_eye_feats[0].centroid
+if gods_eye_hole is not None:
+    c = gods_eye_hole.representative_point()
     locs.append(dict(en="Isle of Faces", type="Other", size=2, x=round(c.x, 1), y=round(c.y, 1)))
+
+# Lieux côtiers tombés dans l'eau à cause de la simplification du tracé : on les ramène sur la côte.
+# Harrenhal est posée sur la rive nord de l'Œil-Dieu. Les ruines d'Essos englouties restent en mer.
+def snap_to_land(x, y, max_d=40, inset=3.0):
+    pt = Point(x, y)
+    if land.contains(pt): return x, y
+    if land.distance(pt) > max_d: return x, y
+    from shapely.ops import nearest_points
+    q = nearest_points(land, pt)[0]
+    inner = land.buffer(-inset)
+    if not inner.is_empty:
+        q2 = nearest_points(inner, q)[0]
+        if q2.distance(q) < inset * 3: q = q2
+    return q.x, q.y
+for l in locs:
+    if l["type"] == "Ruin" and l["x"] > 1150: continue
+    if l["en"] == "Harrenhal" and gods_eye_hole is not None:
+        from shapely.ops import nearest_points
+        hp = Point(l["x"], l["y"])
+        b = nearest_points(gods_eye_hole.exterior, Point(hp.x, gods_eye_hole.bounds[1] - 50))[0]
+        l["x"], l["y"] = round(b.x, 1), round(b.y - 6, 1)
+        continue
+    nx, ny = snap_to_land(l["x"], l["y"])
+    l["x"], l["y"] = round(nx, 1), round(ny, 1)
 
 def label_anchor(g):
     if g.is_empty:
@@ -421,7 +472,7 @@ def reg_entry(r):
 
 out = dict(
     width=round(W), height=round(H),
-    proj=dict(lon0=LON0, lat1=LAT1, k=K, cosl=XSCALE, tps=tps_global),
+    proj=dict(lon0=LON0, lat1=LAT1, k=K, cosl=XSCALE, tps=tps_global, tps_w=tps_westeros),
     attribution="Côtes : Lands of Ice and Fire (jeffreylancaster/game-of-thrones) · Intérieur Westeros : Speculative World Map (cadaei, theMountainGoat, Tear, CC BY-NC-SA 3.0).",
     land=d_path(land_s),
     lakes=d_path(lakes_w.simplify(0.8, preserve_topology=True)),
