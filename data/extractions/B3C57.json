@@ -641,5 +641,15 @@
    "text": "Le texte établit que le vieil écuyer Arstan Barbe-Blanche est ser Barristan Selmy.",
    "quote": "se tient agenouillé ser Barristan Selmy, lord Commandant de la garde Royale"
   }
+ ],
+ "kinship": [
+  {
+   "a": "daenerys-targaryen",
+   "rel": "conjoint",
+   "b": "khal-drogo",
+   "note": "veuve",
+   "text": "Khal Drogo est l'époux défunt de Daenerys.",
+   "quote": "Mon bon plaisir est qu'Arstan soit fait chevalier, ser Jorah."
+  }
  ]
 }

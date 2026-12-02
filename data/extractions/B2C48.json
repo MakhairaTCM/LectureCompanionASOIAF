@@ -7,68 +7,315 @@
  "summary_short": "Daenerys entre seule dans le palais des Poussières, l'hôtel des Nonmourants de Qarth, y voit des visions et reçoit des paroles obscures, puis Drogon incendie les lieux et la sauve.",
  "summary": "À Qarth, Daenerys se rend à l'hôtel des Nonmourants, qui a l'allure d'une ruine, malgré les avertissements de ses cavaliers, de ser Jorah et de Xaro. Le conjurateur Pyat Pree lui impose d'entrer seule et lui donne des consignes strictes : toujours la porte à main droite et toujours vers le haut. Elle boit l'ombre-du-soir, entre avec Drogon et traverse un corridor interminable où des portes laissent voir des scènes terrifiantes ou attendrissantes, dont une apparition de ser Willem Darry qu'elle refuse de rejoindre. Perdue, elle comprend que la bonne porte est la dernière à gauche et sort une première fois, où Pyat Pree tente de l'égarer. Elle réessaye et atteint d'abord une salle illusoire de magiciens souriants, puis, derrière une porte ordinaire, la vraie salle des Nonmourants, spectres bleuâtres qui murmurent des paroles sur le dragon à trois têtes et lui montrent des images. Les spectres se jettent sur elle, mais Drogon les embrase et détruit la salle par le feu. Elle ressort en courant ; Pyat Pree brandit un poignard mais est abattu par ses cavaliers, et ser Jorah la prend dans ses bras.",
  "locations": [
-  {"place_id": "qarth", "name": "Qarth", "role": "principal", "precision": "exacte", "quote": "En cette cité des splendeurs, elle s’était attendue que l’hôtel des Nonmourants serait plus splendide qu’aucun palais."},
-  {"place_id": "palais-des-poussieres", "name": "l'hôtel des Nonmourants (le palais des Poussières)", "role": "principal", "precision": "exacte", "note": "Édifice bas et sans ouverture, au milieu d'un bosquet d'arbres noirs.", "quote": "Elle comprit soudain pourquoi Xaro Xhoan Daxos qualifiait l’hôtel de « palais des Poussières »."},
-  {"place_id": "braavos", "name": "Braavos", "role": "souvenir", "precision": "exacte", "quote": "La maison à la porte rouge, la maison de Braavos..."},
-  {"place_id": "mere-des-montagnes", "name": "la Mère des Montagnes", "role": "mentionné", "precision": "zone", "quote": "Au bas de la Mère des Montagnes émergèrent à la queue leu leu d’un immense lac des nudités antédiluviennes"}
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "En cette cité des splendeurs, elle s’était attendue que l’hôtel des Nonmourants serait plus splendide qu’aucun palais."
+  },
+  {
+   "place_id": "palais-des-poussieres",
+   "name": "l'hôtel des Nonmourants (le palais des Poussières)",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "Édifice bas et sans ouverture, au milieu d'un bosquet d'arbres noirs.",
+   "quote": "Elle comprit soudain pourquoi Xaro Xhoan Daxos qualifiait l’hôtel de « palais des Poussières »."
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "La maison à la porte rouge, la maison de Braavos..."
+  },
+  {
+   "place_id": "mere-des-montagnes",
+   "name": "la Mère des Montagnes",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Au bas de la Mère des Montagnes émergèrent à la queue leu leu d’un immense lac des nudités antédiluviennes"
+  }
  ],
- "movement": {"character": "daenerys-targaryen", "from": "qarth", "to": "palais-des-poussieres", "note": "Le palanquin la dépose devant l'hôtel des Nonmourants."},
+ "movement": {
+  "character": "daenerys-targaryen",
+  "from": "qarth",
+  "to": "palais-des-poussieres",
+  "note": "Le palanquin la dépose devant l'hôtel des Nonmourants."
+ },
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, Mère des Dragons"},
-  {"id": "drogon", "name": "Drogon", "present": true, "role": "dragon noir de Daenerys"},
-  {"id": "jhogo", "name": "Jhogo", "present": true, "role": "cavalier de son khas, la met en garde"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "cavalier de son khas, la met en garde"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "cavalier de son khas, abat Pyat Pree"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "chevalier qui voudrait l'escorter"},
-  {"id": "xaro-xhoan-daxos", "name": "Xaro Xhoan Daxos", "present": true, "role": "prince marchand, déconseille la visite"},
-  {"id": "pyat-pree", "name": "Pyat Pree", "present": true, "role": "conjurateur qui guide Daenerys"},
-  {"id": "nain-serviteur", "name": "le plus petit nain", "present": true, "role": "serviteur à museau pointu qui tend l'ombre-du-soir"},
-  {"id": "nonmourants", "name": "les Nonmourants", "present": true, "role": "spectres bleus qui murmurent à Daenerys"},
-  {"id": "willem-darry", "name": "ser Willem", "present": false, "role": "apparition de son enfance, mort"},
-  {"id": "mirri-maz-duur", "name": "Mirri Maz Duur", "present": false, "role": "évoquée, une maegi au savoir réel"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "figure d'une vision"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, Mère des Dragons"
+  },
+  {
+   "id": "drogon",
+   "name": "Drogon",
+   "present": true,
+   "role": "dragon noir de Daenerys"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": true,
+   "role": "cavalier de son khas, la met en garde"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "cavalier de son khas, la met en garde"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "cavalier de son khas, abat Pyat Pree"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "chevalier qui voudrait l'escorter"
+  },
+  {
+   "id": "xaro-xhoan-daxos",
+   "name": "Xaro Xhoan Daxos",
+   "present": true,
+   "role": "prince marchand, déconseille la visite"
+  },
+  {
+   "id": "pyat-pree",
+   "name": "Pyat Pree",
+   "present": true,
+   "role": "conjurateur qui guide Daenerys"
+  },
+  {
+   "id": "nain-serviteur",
+   "name": "le plus petit nain",
+   "present": true,
+   "role": "serviteur à museau pointu qui tend l'ombre-du-soir"
+  },
+  {
+   "id": "nonmourants",
+   "name": "les Nonmourants",
+   "present": true,
+   "role": "spectres bleus qui murmurent à Daenerys"
+  },
+  {
+   "id": "willem-darry",
+   "name": "ser Willem",
+   "present": false,
+   "role": "apparition de son enfance, mort"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "name": "Mirri Maz Duur",
+   "present": false,
+   "role": "évoquée, une maegi au savoir réel"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "figure d'une vision"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Décidée à entrer seule dans l'hôtel des Nonmourants, malgré les avertissements de ses cavaliers.", "quote": "Il est des lieux que même un khal doit aborder seul, dit-elle."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Reconnaît à Mirri Maz Duur un savoir réel, bien qu'elle la qualifie de simple maegi.", "quote": "Je me souviens du savoir qu’elle détenait. Quoiqu’elle fût une simple maegi."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Refuse qu'on la traite en enfant ; devant les Nonmourants, elle se présente comme Daenerys du Typhon, princesse Targaryen, reine des Sept Couronnes de Westeros.", "quote": "Je suis Daenerys du Typhon, princesse Targaryen, reine des Sept Couronnes de Westeros."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Perdue dans le corridor, elle comprend que « la première porte à droite » est la dernière à gauche et en réchappe une première fois ; Pyat Pree tente de la détourner de la bonne porte.", "quote": "... est la dernière porte sur la gauche !"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Retourne dans le palais, refuse la salle illusoire des magiciens et atteint la salle des Nonmourants, où elle demande des conseils sur ses visions ; les spectres s'en prennent à elle et Drogon la sauve.", "quote": "Accordez-moi vos conseils, vous qui possédez le savoir imparti à qui a conquis la mort."},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Ressort indemne et est prise dans les bras de ser Jorah.", "quote": "ser Jorah Mormont s’agenouilla dans l’herbe encore humide de rosée près de Daenerys et lui passa son bras autour des épaules"},
-  {"subject": "drogon", "type": "trait", "text": "Dragon noir sur l'épaule de Daenerys, sifflant, mal à l'aise devant l'hôtel, il vole de façon maladroite dans le corridor et mord la porte d'ébène de la salle des magiciens.", "quote": "Apparemment, l’aspect des lieux mettait le noir Drogon lui-même mal à l’aise."},
-  {"subject": "drogon", "type": "événement", "text": "Crache le feu sur le cœur de ténèbres et sur les Nonmourants, qui se consument, et embrase le palais.", "quote": "Drogon déchiquetait l’effroyable cœur de ténèbres, en lacérait l’infecte corruption"},
-  {"subject": "jhogo", "type": "trait", "text": "Estime que le mal plane sur ce repaire de fantômes et de maegi et veut partir ; il abat son fouet sur Pyat Pree.", "quote": "le mal plane sur ce repaire de fantômes et de maegi"},
-  {"subject": "aggo", "type": "trait", "text": "Rappelle qu'il est dit que beaucoup pénètrent au palais des Poussières et peu en sortent ; il propose d'escorter Daenerys au nom du sang de son sang.", "quote": "Il est dit, Khaleesi, que beaucoup pénètrent au palais des Poussières et peu en sortent."},
-  {"subject": "rakharo", "type": "événement", "text": "Abat Pyat Pree après que celui-ci a tiré un poignard.", "quote": "Pyat Pree tombait sous les coups de Rakharo"},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Veut escorter Daenerys, lui rappelle Mirri Maz Duur pour la mettre en garde, et la réconforte à sa sortie.", "quote": "Daignez, Votre Grâce, vous souvenir de Mirri Maz Duur..."},
-  {"subject": "xaro-xhoan-daxos", "type": "trait", "text": "Dénigre les conjurateurs, « buveurs d'ombres et mangeurs de poussière », qui n'auraient rien à donner ; il offre à la place son bateau de plaisance, des flûtistes et une fillette.", "quote": "Les conjurateurs ne vous donneront rien. Ils n’ont rien à donner."},
-  {"subject": "pyat-pree", "type": "événement", "text": "Impose à Daenerys d'entrer seule et lui donne la règle de la porte à main droite et de l'escalier vers le haut, de ne répondre à personne et de n'entrer dans aucune pièce avant la salle d'audiences.", "quote": "Empruntez la porte à main droite. Chaque fois, la porte à main droite."},
-  {"subject": "pyat-pree", "type": "trait", "text": "Lui offre l'ombre-du-soir, le vin des conjurateurs, censé lui ouvrir les yeux et les oreilles ; lèvres bleues, il s'adresse à elle comme à une enfant.", "quote": "ombre-du-soir, le vin des conjurateurs"},
-  {"subject": "pyat-pree", "type": "événement", "text": "À sa sortie, devine qu'elle s'est trompée de porte, tente de l'attirer, son visage se défait, puis il la menace d'un poignard.", "quote": "En vociférant des malédictions, Pyat Pree tira un poignard et dansa vers elle"},
-  {"subject": "nain-serviteur", "type": "trait", "text": "Plus petit nain jamais vu, arrivant à peine au genou, museau pointu, vêtu d'une livrée pourpre et bleu ; il présente l'ombre-du-soir sur un plateau d'argent.", "quote": "le plus petit nain que Daenerys eût jamais vu, puisqu’à peine lui arrivait-il au genou"},
-  {"subject": "nonmourants", "type": "trait", "text": "Spectres bleuâtres, desséchés, immobiles, aux yeux aveugles, autour d'une table de pierre où flotte un cœur humain en décomposition, mais vivant ; ils murmurent qu'ils vivent et qu'ils savent.", "quote": "... vivons... vivons... vivons..., frémit-ce."},
-  {"subject": "nonmourants", "type": "événement", "text": "Se jettent sur Daenerys quand les visions s'interrompent, puis sont consumés par le feu de Drogon ; leur chair paraît faite de parchemins et d'os de sciure.", "quote": "Leur chair n’était que parchemins rongés, leur ossature que sciure enduite de suif."},
-  {"subject": "nonmourants", "type": "rumeur", "text": "Dans la salle splendide qui précède, des magiciens souriants affirment l'avoir attendue depuis des millénaires et lui avoir envoyé la comète ; l'illusion se dissipe quand Daenerys passe par la porte ordinaire.", "quote": "Nous avons envoyé la comète vous montrer la voie."},
-  {"subject": "mirri-maz-duur", "type": "relation", "text": "Reconnue par Daenerys pour son savoir, malgré le mépris du titre de maegi ; elle apparaît dans une vision, un dragon lui jaillissant du front dans les flammes.", "quote": "Je m’en souviens, dit-elle d’un ton brusquement résolu."}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Décidée à entrer seule dans l'hôtel des Nonmourants, malgré les avertissements de ses cavaliers.",
+   "quote": "Il est des lieux que même un khal doit aborder seul, dit-elle."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Reconnaît à Mirri Maz Duur un savoir réel, bien qu'elle la qualifie de simple maegi.",
+   "quote": "Je me souviens du savoir qu’elle détenait. Quoiqu’elle fût une simple maegi."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Refuse qu'on la traite en enfant ; devant les Nonmourants, elle se présente comme Daenerys du Typhon, princesse Targaryen, reine des Sept Couronnes de Westeros.",
+   "quote": "Je suis Daenerys du Typhon, princesse Targaryen, reine des Sept Couronnes de Westeros."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Perdue dans le corridor, elle comprend que « la première porte à droite » est la dernière à gauche et en réchappe une première fois ; Pyat Pree tente de la détourner de la bonne porte.",
+   "quote": "... est la dernière porte sur la gauche !"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Retourne dans le palais, refuse la salle illusoire des magiciens et atteint la salle des Nonmourants, où elle demande des conseils sur ses visions ; les spectres s'en prennent à elle et Drogon la sauve.",
+   "quote": "Accordez-moi vos conseils, vous qui possédez le savoir imparti à qui a conquis la mort."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Ressort indemne et est prise dans les bras de ser Jorah.",
+   "quote": "ser Jorah Mormont s’agenouilla dans l’herbe encore humide de rosée près de Daenerys et lui passa son bras autour des épaules"
+  },
+  {
+   "subject": "drogon",
+   "type": "trait",
+   "text": "Dragon noir sur l'épaule de Daenerys, sifflant, mal à l'aise devant l'hôtel, il vole de façon maladroite dans le corridor et mord la porte d'ébène de la salle des magiciens.",
+   "quote": "Apparemment, l’aspect des lieux mettait le noir Drogon lui-même mal à l’aise."
+  },
+  {
+   "subject": "drogon",
+   "type": "événement",
+   "text": "Crache le feu sur le cœur de ténèbres et sur les Nonmourants, qui se consument, et embrase le palais.",
+   "quote": "Drogon déchiquetait l’effroyable cœur de ténèbres, en lacérait l’infecte corruption"
+  },
+  {
+   "subject": "jhogo",
+   "type": "trait",
+   "text": "Estime que le mal plane sur ce repaire de fantômes et de maegi et veut partir ; il abat son fouet sur Pyat Pree.",
+   "quote": "le mal plane sur ce repaire de fantômes et de maegi"
+  },
+  {
+   "subject": "aggo",
+   "type": "trait",
+   "text": "Rappelle qu'il est dit que beaucoup pénètrent au palais des Poussières et peu en sortent ; il propose d'escorter Daenerys au nom du sang de son sang.",
+   "quote": "Il est dit, Khaleesi, que beaucoup pénètrent au palais des Poussières et peu en sortent."
+  },
+  {
+   "subject": "rakharo",
+   "type": "événement",
+   "text": "Abat Pyat Pree après que celui-ci a tiré un poignard.",
+   "quote": "Pyat Pree tombait sous les coups de Rakharo"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Veut escorter Daenerys, lui rappelle Mirri Maz Duur pour la mettre en garde, et la réconforte à sa sortie.",
+   "quote": "Daignez, Votre Grâce, vous souvenir de Mirri Maz Duur..."
+  },
+  {
+   "subject": "xaro-xhoan-daxos",
+   "type": "trait",
+   "text": "Dénigre les conjurateurs, « buveurs d'ombres et mangeurs de poussière », qui n'auraient rien à donner ; il offre à la place son bateau de plaisance, des flûtistes et une fillette.",
+   "quote": "Les conjurateurs ne vous donneront rien. Ils n’ont rien à donner."
+  },
+  {
+   "subject": "pyat-pree",
+   "type": "événement",
+   "text": "Impose à Daenerys d'entrer seule et lui donne la règle de la porte à main droite et de l'escalier vers le haut, de ne répondre à personne et de n'entrer dans aucune pièce avant la salle d'audiences.",
+   "quote": "Empruntez la porte à main droite. Chaque fois, la porte à main droite."
+  },
+  {
+   "subject": "pyat-pree",
+   "type": "trait",
+   "text": "Lui offre l'ombre-du-soir, le vin des conjurateurs, censé lui ouvrir les yeux et les oreilles ; lèvres bleues, il s'adresse à elle comme à une enfant.",
+   "quote": "ombre-du-soir, le vin des conjurateurs"
+  },
+  {
+   "subject": "pyat-pree",
+   "type": "événement",
+   "text": "À sa sortie, devine qu'elle s'est trompée de porte, tente de l'attirer, son visage se défait, puis il la menace d'un poignard.",
+   "quote": "En vociférant des malédictions, Pyat Pree tira un poignard et dansa vers elle"
+  },
+  {
+   "subject": "nain-serviteur",
+   "type": "trait",
+   "text": "Plus petit nain jamais vu, arrivant à peine au genou, museau pointu, vêtu d'une livrée pourpre et bleu ; il présente l'ombre-du-soir sur un plateau d'argent.",
+   "quote": "le plus petit nain que Daenerys eût jamais vu, puisqu’à peine lui arrivait-il au genou"
+  },
+  {
+   "subject": "nonmourants",
+   "type": "trait",
+   "text": "Spectres bleuâtres, desséchés, immobiles, aux yeux aveugles, autour d'une table de pierre où flotte un cœur humain en décomposition, mais vivant ; ils murmurent qu'ils vivent et qu'ils savent.",
+   "quote": "... vivons... vivons... vivons..., frémit-ce."
+  },
+  {
+   "subject": "nonmourants",
+   "type": "événement",
+   "text": "Se jettent sur Daenerys quand les visions s'interrompent, puis sont consumés par le feu de Drogon ; leur chair paraît faite de parchemins et d'os de sciure.",
+   "quote": "Leur chair n’était que parchemins rongés, leur ossature que sciure enduite de suif."
+  },
+  {
+   "subject": "nonmourants",
+   "type": "rumeur",
+   "text": "Dans la salle splendide qui précède, des magiciens souriants affirment l'avoir attendue depuis des millénaires et lui avoir envoyé la comète ; l'illusion se dissipe quand Daenerys passe par la porte ordinaire.",
+   "quote": "Nous avons envoyé la comète vous montrer la voie."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "relation",
+   "text": "Reconnue par Daenerys pour son savoir, malgré le mépris du titre de maegi ; elle apparaît dans une vision, un dragon lui jaillissant du front dans les flammes.",
+   "quote": "Je m’en souviens, dit-elle d’un ton brusquement résolu."
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Dans une salle, un mort à face de loup, couronné de fer, tient un gigot d'agneau en guise de sceptre parmi des convives massacrés ; son regard suit Daenerys.", "quote": "De son trône les dominait un mort à face de loup."},
-  {"text": "Apparition de ser Willem, qu'elle sait mort, qui l'invite à entrer dans la maison de Braavos.", "quote": "Il est mort, il est mort, le cher vieil ours, il est mort depuis une éternité"},
-  {"text": "Un vieillard à la chevelure argentée, sur un trône parmi des crânes de dragons, dit : « Laisse-le être le roi des cendres. »", "quote": "Laisse-le être le roi des cendres."},
-  {"text": "Un homme aux cheveux comme Viserys et aux yeux indigo nomme son fils Aegon, dit qu'il est le prince qui fut promis, que sienne est la chanson de la glace et du feu, et qu'il y en a une autre : le dragon a trois têtes.", "quote": "Comme il est le prince qui fut promis, sienne est la chanson de la glace et du feu."},
-  {"text": "Les Nonmourants psalmodient que le dragon a trois têtes.", "quote": "... trois têtes a le dragon..."},
-  {"text": "Les Nonmourants psalmodient : trois feux à allumer, pour la vie, la mort et l'amour.", "quote": "trois feux te faut allumer... l’un pour la vie, l’un pour la mort, l’un pour l’amour"},
-  {"text": "Les Nonmourants psalmodient : trois montures à chevaucher, pour le lit, l'horreur et l'amour.", "quote": "trois montures te faut chevaucher... l’une pour le lit, l’une pour l’horreur, l’une pour l’amour"},
-  {"text": "Les Nonmourants psalmodient : trois trahisons à vivre, pour le sang, l'or et l'amour.", "quote": "trois trahisons te faut vivre... l’une pour le sang, l’une pour l’or, l’une pour l’amour"},
-  {"text": "Parmi les images : Viserys criant sous l'or en fusion, un prince mourant dans l'eau vive en soufflant le nom d'une femme, une épée rouge brandie par un roi sans ombre, un cadavre aux yeux étincelants à la proue d'un navire, une fleur bleue dans un mur de glace.", "quote": "Viserys hurla sous l’or en fusion qui roulait le long de ses joues et lui emplissait la bouche."},
-  {"text": "Titres chantés par les voix : mère des dragons, fille de la mort, mortelle aux mensonges, fiancée du feu.", "quote": "mère des dragons, mortelle aux mensonges"},
-  {"text": "Vision : dix mille esclaves aux mains sanglantes l'acclament en criant « Mère ! » et se pressent contre elle.", "quote": "dix mille esclaves brandirent leurs mains sanglantes"},
-  {"text": "Vision : une fillette court nu-pieds vers la porte rouge d'une grosse maison ; Mirri Maz Duur hurle dans les flammes.", "quote": "Une fillette s’élança nu-pieds vers la porte rouge d’une grosse maison."}
+  {
+   "text": "Dans une salle, un mort à face de loup, couronné de fer, tient un gigot d'agneau en guise de sceptre parmi des convives massacrés ; son regard suit Daenerys.",
+   "quote": "De son trône les dominait un mort à face de loup."
+  },
+  {
+   "text": "Apparition de ser Willem, qu'elle sait mort, qui l'invite à entrer dans la maison de Braavos.",
+   "quote": "Il est mort, il est mort, le cher vieil ours, il est mort depuis une éternité"
+  },
+  {
+   "text": "Un vieillard à la chevelure argentée, sur un trône parmi des crânes de dragons, dit : « Laisse-le être le roi des cendres. »",
+   "quote": "Laisse-le être le roi des cendres."
+  },
+  {
+   "text": "Un homme aux cheveux comme Viserys et aux yeux indigo nomme son fils Aegon, dit qu'il est le prince qui fut promis, que sienne est la chanson de la glace et du feu, et qu'il y en a une autre : le dragon a trois têtes.",
+   "quote": "Comme il est le prince qui fut promis, sienne est la chanson de la glace et du feu."
+  },
+  {
+   "text": "Les Nonmourants psalmodient que le dragon a trois têtes.",
+   "quote": "... trois têtes a le dragon..."
+  },
+  {
+   "text": "Les Nonmourants psalmodient : trois feux à allumer, pour la vie, la mort et l'amour.",
+   "quote": "trois feux te faut allumer... l’un pour la vie, l’un pour la mort, l’un pour l’amour"
+  },
+  {
+   "text": "Les Nonmourants psalmodient : trois montures à chevaucher, pour le lit, l'horreur et l'amour.",
+   "quote": "trois montures te faut chevaucher... l’une pour le lit, l’une pour l’horreur, l’une pour l’amour"
+  },
+  {
+   "text": "Les Nonmourants psalmodient : trois trahisons à vivre, pour le sang, l'or et l'amour.",
+   "quote": "trois trahisons te faut vivre... l’une pour le sang, l’une pour l’or, l’une pour l’amour"
+  },
+  {
+   "text": "Parmi les images : Viserys criant sous l'or en fusion, un prince mourant dans l'eau vive en soufflant le nom d'une femme, une épée rouge brandie par un roi sans ombre, un cadavre aux yeux étincelants à la proue d'un navire, une fleur bleue dans un mur de glace.",
+   "quote": "Viserys hurla sous l’or en fusion qui roulait le long de ses joues et lui emplissait la bouche."
+  },
+  {
+   "text": "Titres chantés par les voix : mère des dragons, fille de la mort, mortelle aux mensonges, fiancée du feu.",
+   "quote": "mère des dragons, mortelle aux mensonges"
+  },
+  {
+   "text": "Vision : dix mille esclaves aux mains sanglantes l'acclament en criant « Mère ! » et se pressent contre elle.",
+   "quote": "dix mille esclaves brandirent leurs mains sanglantes"
+  },
+  {
+   "text": "Vision : une fillette court nu-pieds vers la porte rouge d'une grosse maison ; Mirri Maz Duur hurle dans les flammes.",
+   "quote": "Une fillette s’élança nu-pieds vers la porte rouge d’une grosse maison."
+  }
  ],
  "reader_inferences": [
-  {"text": "La fillette qui court vers la porte rouge d'une grosse maison renvoie à l'enfance de Daenerys à Braavos.", "subjects": ["daenerys-targaryen"], "evidence": ["B1C03", "B2C48"], "note": "Le chapitre ne le dit pas explicitement."}
+  {
+   "text": "La fillette qui court vers la porte rouge d'une grosse maison renvoie à l'enfance de Daenerys à Braavos.",
+   "subjects": [
+    "daenerys-targaryen"
+   ],
+   "evidence": [
+    "B1C03",
+    "B2C48"
+   ],
+   "note": "Le chapitre ne le dit pas explicitement."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": []
 }

@@ -1053,3 +1053,45 @@ select:focus-visible, .btn:focus-visible, .tab:focus-visible, input:focus-visibl
   #book { flex: 1 1 100%; }
   .pos-badge { max-width: calc(100% - 70px); }
 }
+
+/* ---------- Arbres généalogiques ---------- */
+.kin-overlay { position: absolute; inset: 0; z-index: 40; display: flex; flex-direction: column; background: linear-gradient(#1c130d, #120c08); border-right: 1px solid var(--gilt-dim); }
+.kin-overlay[hidden] { display: none; }
+.kin-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding: 14px 18px 8px; border-bottom: 1px solid #3a2a1e; }
+.kin-head > div { flex: 1 1 260px; }
+.kin-head h2 { margin: 0; font: 700 24px/1.1 "Cinzel", serif; color: var(--gilt-bright); display: flex; gap: 10px; align-items: center; }
+.kin-head p { margin: 4px 0 0; color: var(--ink-soft); font: 14px/1.35 "Alegreya Sans", sans-serif; }
+.kin-head b { color: var(--gilt-bright); font-weight: 600; }
+.kin-pick { max-width: 260px; }
+.kin-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 8px 18px; font: 13px "Alegreya Sans", sans-serif; color: var(--ink-soft); }
+.kin-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.kin-legend i { display: inline-block; width: 26px; height: 0; border-top: 2px solid var(--gilt-dim); }
+.kin-legend .lg-couple { border-top: 4px double var(--gilt); }
+.kin-legend .lg-fiance { border-top: 2px dotted var(--gilt); }
+.kin-legend .lg-rumeur { border-top: 2px dashed #c98a4a; }
+.kin-legend .lg-fresh { border-top: 3px solid #e8584a; }
+.kin-stage { position: relative; flex: 1; min-height: 0; overflow: hidden; cursor: grab; }
+.kin-stage:active { cursor: grabbing; }
+.kin-svg { position: absolute; inset: 0; }
+.kin-stem, .kin-child { fill: none; stroke: #9c7a38; stroke-width: 1.6; }
+.kin-child.rumeur { stroke: #c98a4a; stroke-dasharray: 6 5; }
+.kin-couple { fill: none; stroke: #d4a84f; stroke-width: 4; stroke-dasharray: none; }
+.kin-couple.fiance { stroke-width: 2; stroke-dasharray: 2 5; stroke-linecap: round; }
+.kin-couple.rumeur { stroke: #c98a4a; stroke-dasharray: 6 5; }
+.kin-child.fresh, .kin-couple.fresh { stroke: #e8584a; }
+.kin-node { cursor: pointer; }
+.kin-node rect:first-of-type { fill: #2b1d14; stroke: #5b4330; stroke-width: 1.2; }
+.kin-node:hover rect:first-of-type { stroke: var(--gilt); }
+.kin-node.pov rect:first-of-type { stroke: var(--gilt-dim); stroke-width: 2; }
+.kin-node.fresh rect:first-of-type { stroke: #e8584a; stroke-width: 2.2; }
+.kin-name { font: 700 13.5px "Alegreya Sans", sans-serif; fill: var(--ink); }
+.kin-sub { font: 11.5px "Alegreya Sans", sans-serif; fill: var(--ink-soft); }
+.chip.kin-new { border-color: #e8584a; }
+@media (prefers-reduced-motion: no-preference) {
+  .kin-node.fresh rect:first-of-type { animation: kinPulse 1.6s ease-in-out 2; }
+  @keyframes kinPulse { 50% { stroke-width: 4; } }
+}
+@media (max-width: 700px) {
+  .kin-head h2 { font-size: 19px; }
+}
+.kin-node.guest rect:first-of-type { fill: #231811; stroke-dasharray: 4 3; }

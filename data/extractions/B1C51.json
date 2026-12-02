@@ -7,69 +7,374 @@
  "summary_short": "Enfermée dans la citadelle de Maegor, Sansa est convoquée par Cersei et son Conseil, qui lui annoncent que son père est un félon. Elle accepte d'écrire à sa famille sous la dictée de la reine.",
  "summary": "Après deux jours de réclusion avec Jeyne Poole dans la citadelle de Maegor, Sansa ne sait rien de ce qui se passe au château. Les cloches annoncent la mort du roi, et elle rêve de Joffrey sur le trône. Ser Boros la conduit devant Cersei, qui siège avec Littlefinger, Pycelle et Varys, tous en noir. La reine fait emmener Jeyne chez lord Baelish. Elle annonce ensuite à Sansa que son père a trahi le roi et lui montre une lettre à Stannis qu'elle dit avoir trouvée sur le capitaine de sa garde. Sansa plaide son amour pour Joffrey et rappelle qu'elle a averti la reine du projet de son père de la renvoyer à Winterfell. Cersei propose de la laisser épouser Joffrey si elle écrit à sa mère et à Robb pour leur demander de jurer fidélité. Sansa accepte, et on lui dicte quatre lettres, que Varys scelle du sceau de son père. De retour dans sa chambre, elle comprend qu'elle n'a pas demandé où est sa sœur.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "Un silence funèbre s’appesantissait sur le Donjon Rouge."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Il allait me ramener à Winterfell"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "lord Hoster Tully, à Vivesaigues"},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "mentionné", "precision": "exacte", "quote": "lady Lysa, aux Eyrié"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Un silence funèbre s’appesantissait sur le Donjon Rouge."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il allait me ramener à Winterfell"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lord Hoster Tully, à Vivesaigues"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lady Lysa, aux Eyrié"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, retenue prisonnière"},
-  {"id": "jeyne-poole", "name": "Jeyne Poole", "present": true, "role": "amie de Sansa, emmenée chez Littlefinger"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine, tient Sansa"},
-  {"id": "petyr-baelish", "name": "lord Baelish", "present": true, "role": "conseiller, prend Jeyne en charge"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "membre du Conseil"},
-  {"id": "varys", "name": "lord Varys", "present": true, "role": "membre du Conseil"},
-  {"id": "boros", "name": "ser Boros Blount", "present": true, "role": "chevalier de la Garde, escorte Sansa"},
-  {"id": "mandon-moore", "name": "ser Mandon Moore", "present": true, "role": "chevalier de la Garde"},
-  {"id": "arys-du-rouvre", "name": "ser Arys du Rouvre", "present": false, "role": "avait conduit Sansa dans la citadelle de Maegor"},
-  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "père de Sansa, accusé de trahison"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "fiancé de Sansa, désormais roi"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi, mort"},
-  {"id": "poole", "name": "Vayon Poole", "present": false, "role": "intendant, père de Jeyne"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "destinataire supposé d'une lettre"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère aîné de Sansa"},
-  {"id": "catelyn-stark", "name": "Mère", "present": false, "role": "mère de Sansa"},
-  {"id": "hoster-tully", "name": "lord Hoster Tully", "present": false, "role": "grand-père de Sansa"},
-  {"id": "lysa", "name": "lady Lysa", "present": false, "role": "tante de Sansa"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Sansa, dont on ne sait rien"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "cité dans le récit de Jeyne"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, retenue prisonnière"
+  },
+  {
+   "id": "jeyne-poole",
+   "name": "Jeyne Poole",
+   "present": true,
+   "role": "amie de Sansa, emmenée chez Littlefinger"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine, tient Sansa"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "lord Baelish",
+   "present": true,
+   "role": "conseiller, prend Jeyne en charge"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "varys",
+   "name": "lord Varys",
+   "present": true,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": true,
+   "role": "chevalier de la Garde, escorte Sansa"
+  },
+  {
+   "id": "mandon-moore",
+   "name": "ser Mandon Moore",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "arys-du-rouvre",
+   "name": "ser Arys du Rouvre",
+   "present": false,
+   "role": "avait conduit Sansa dans la citadelle de Maegor"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "père de Sansa, accusé de trahison"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "fiancé de Sansa, désormais roi"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi, mort"
+  },
+  {
+   "id": "poole",
+   "name": "Vayon Poole",
+   "present": false,
+   "role": "intendant, père de Jeyne"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "destinataire supposé d'une lettre"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère aîné de Sansa"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Mère",
+   "present": false,
+   "role": "mère de Sansa"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster Tully",
+   "present": false,
+   "role": "grand-père de Sansa"
+  },
+  {
+   "id": "lysa",
+   "name": "lady Lysa",
+   "present": false,
+   "role": "tante de Sansa"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Sansa, dont on ne sait rien"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "cité dans le récit de Jeyne"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle est retenue depuis deux jours dans la plus haute tour de la citadelle de Maegor, sans réponse à ses questions.", "quote": "Ils vinrent prendre Sansa le surlendemain."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle lit et écrit mieux que ses frères, mais est très faible en calcul.", "quote": "Désespérément nulle en calcul, elle écrivait et lisait en revanche mieux qu’aucun de ses frères."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle avait raconté à Cersei que son père voulait la ramener à Winterfell et la marier ailleurs ; la reine l'avait fait garder dans la citadelle.", "quote": "Il allait me ramener à Winterfell et me marier à je ne sais quel obscur chevalier."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle accepte d'écrire, sous la dictée de la reine, à sa mère, à ses frères, à son grand-père et à sa tante.", "quote": "on lui dicta quatre lettres"},
-  {"subject": "sansa-stark", "type": "rumeur", "text": "Selon Sansa, Arya a le sang du traître et elle-même non.", "quote": "Elle a le sang du traître, moi pas."},
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle réalise tard dans la nuit qu'elle n'a pas demandé où est Arya.", "quote": "elle avait omis de s’enquérir du sort d’Arya, sa sœur"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle a fait mener Sansa dans la citadelle de Maegor pour la protéger, dit-elle, car Joffrey ne lui pardonnerait pas un mal fait à Sansa.", "quote": "S’il advenait le moindre mal à son trésor, Joffrey ne me pardonnerait jamais."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, une lettre trouvée sur le capitaine des gardes de Sansa, portant le sceau d'Eddard, invite Stannis à prendre la couronne.", "quote": "Elle est adressée au frère de feu mon époux, Stannis, et l’invite à prendre la couronne."},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle propose de laisser Sansa épouser Joffrey si sa famille vient jurer fidélité à Port-Réal quand Joffrey montera sur le trône.", "quote": "tu les prieras de venir à Port-Réal jurer fidélité à Joffrey"},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Arya a lancé son loup sur Joffrey et le sang des Stark parlera.", "quote": "ta sœur a lancé son loup sur mon fils"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Varys et Pycelle, lord Eddard est un félon qui a réuni le Conseil pour priver Joffrey de ses droits au trône ; selon Cersei, on ne lui a fait aucun mal.", "quote": "Votre père est un félon, ma chère"},
-  {"subject": "mestre-pycelle", "type": "rumeur", "text": "Selon Pycelle, Eddard avait promis à Robert de protéger les princes avant de les dépouiller de leurs droits.", "quote": "dépouiller le prince Joffrey de ses droits au trône"},
-  {"subject": "varys", "type": "statut", "text": "Il détient le sceau d'Eddard et le fait imprimer sur les lettres dictées à Sansa.", "quote": "Varys exhiba le sceau de Père."},
-  {"subject": "petyr-baelish", "type": "événement", "text": "Il prend en charge Jeyne Poole, sur ordre de Cersei qui exige qu'elle ait quitté la ville avant le retour de Sansa.", "quote": "Je la caserai."},
-  {"subject": "petyr-baelish", "type": "relation", "text": "Il compare Sansa à sa mère Catelyn au même âge et juge plus inquiets Catelyn et les Tully que les fils d'Eddard.", "quote": "On jurerait Cat au même âge."},
-  {"subject": "petyr-baelish", "type": "trait", "text": "Il dévisage Sansa avec insistance.", "quote": "l’impudence avec laquelle Littlefinger la dévisageait, lui donnant l’impression d’être entièrement nue"},
-  {"subject": "jeyne-poole", "type": "rumeur", "text": "Selon Jeyne, le Limier a fracassé sa porte à la masse de guerre et l'escalier de la tour de la Main était jonché de cadavres.", "quote": "Sa porte fracassée à la masse de guerre par le Limier."},
-  {"subject": "jeyne-poole", "type": "statut", "text": "Fille de l'intendant, elle est enfermée avec Sansa puis envoyée chez Littlefinger, qui doit la mener à son père.", "quote": "Nous avons mis avec elle la fille de l’intendant"},
-  {"subject": "boros", "type": "trait", "text": "Chevalier de la Garde, il a les jambes courtes et le nez camus, et porte un mufle de lion en or à rubis au col.", "quote": "Au col de son manteau de neige chatoyait enfin l’or d’un mufle de lion."},
-  {"subject": "mandon-moore", "type": "trait", "text": "Chevalier de la Garde, il a l'œil étrangement mort et escorte Sansa au retour.", "quote": "L’œil étrangement mort, un autre membre de la Garde, ser Mandon"},
-  {"subject": "arys-du-rouvre", "type": "événement", "text": "Il avait mené Sansa dans la citadelle de Maegor l'avant-veille.", "quote": "ser Arys du Rouvre l’avait menée là"},
-  {"subject": "robert-baratheon", "type": "statut", "text": "Sansa devine à la sonnerie des cloches qu'il est mort.", "quote": "Le roi est mort."},
-  {"subject": "poole", "type": "relation", "text": "Sa fille Jeyne le pleure ; Sansa ne sait pas ce qu'il est devenu.", "quote": "Déjà bouffie d’avoir tant pleuré son père"},
-  {"subject": "robb-stark", "type": "relation", "text": "Cersei veut que Sansa lui écrive ; elle ne se rappelle pas son nom.", "quote": "ton frère, l’aîné..., comment se nomme-t-il, déjà ?"},
-  {"subject": "hoster-tully", "type": "événement", "text": "Une des lettres dictées à Sansa lui est destinée, à Vivesaigues.", "quote": "une pour son grand-père, lord Hoster Tully, à Vivesaigues"},
-  {"subject": "lysa", "type": "événement", "text": "Une des lettres dictées à Sansa lui est destinée, aux Eyrié.", "quote": "une pour sa tante, lady Lysa, aux Eyrié"}
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle est retenue depuis deux jours dans la plus haute tour de la citadelle de Maegor, sans réponse à ses questions.",
+   "quote": "Ils vinrent prendre Sansa le surlendemain."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle lit et écrit mieux que ses frères, mais est très faible en calcul.",
+   "quote": "Désespérément nulle en calcul, elle écrivait et lisait en revanche mieux qu’aucun de ses frères."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle avait raconté à Cersei que son père voulait la ramener à Winterfell et la marier ailleurs ; la reine l'avait fait garder dans la citadelle.",
+   "quote": "Il allait me ramener à Winterfell et me marier à je ne sais quel obscur chevalier."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle accepte d'écrire, sous la dictée de la reine, à sa mère, à ses frères, à son grand-père et à sa tante.",
+   "quote": "on lui dicta quatre lettres"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Selon Sansa, Arya a le sang du traître et elle-même non.",
+   "quote": "Elle a le sang du traître, moi pas."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle réalise tard dans la nuit qu'elle n'a pas demandé où est Arya.",
+   "quote": "elle avait omis de s’enquérir du sort d’Arya, sa sœur"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle a fait mener Sansa dans la citadelle de Maegor pour la protéger, dit-elle, car Joffrey ne lui pardonnerait pas un mal fait à Sansa.",
+   "quote": "S’il advenait le moindre mal à son trésor, Joffrey ne me pardonnerait jamais."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, une lettre trouvée sur le capitaine des gardes de Sansa, portant le sceau d'Eddard, invite Stannis à prendre la couronne.",
+   "quote": "Elle est adressée au frère de feu mon époux, Stannis, et l’invite à prendre la couronne."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle propose de laisser Sansa épouser Joffrey si sa famille vient jurer fidélité à Port-Réal quand Joffrey montera sur le trône.",
+   "quote": "tu les prieras de venir à Port-Réal jurer fidélité à Joffrey"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Arya a lancé son loup sur Joffrey et le sang des Stark parlera.",
+   "quote": "ta sœur a lancé son loup sur mon fils"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Varys et Pycelle, lord Eddard est un félon qui a réuni le Conseil pour priver Joffrey de ses droits au trône ; selon Cersei, on ne lui a fait aucun mal.",
+   "quote": "Votre père est un félon, ma chère"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "rumeur",
+   "text": "Selon Pycelle, Eddard avait promis à Robert de protéger les princes avant de les dépouiller de leurs droits.",
+   "quote": "dépouiller le prince Joffrey de ses droits au trône"
+  },
+  {
+   "subject": "varys",
+   "type": "statut",
+   "text": "Il détient le sceau d'Eddard et le fait imprimer sur les lettres dictées à Sansa.",
+   "quote": "Varys exhiba le sceau de Père."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il prend en charge Jeyne Poole, sur ordre de Cersei qui exige qu'elle ait quitté la ville avant le retour de Sansa.",
+   "quote": "Je la caserai."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Il compare Sansa à sa mère Catelyn au même âge et juge plus inquiets Catelyn et les Tully que les fils d'Eddard.",
+   "quote": "On jurerait Cat au même âge."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Il dévisage Sansa avec insistance.",
+   "quote": "l’impudence avec laquelle Littlefinger la dévisageait, lui donnant l’impression d’être entièrement nue"
+  },
+  {
+   "subject": "jeyne-poole",
+   "type": "rumeur",
+   "text": "Selon Jeyne, le Limier a fracassé sa porte à la masse de guerre et l'escalier de la tour de la Main était jonché de cadavres.",
+   "quote": "Sa porte fracassée à la masse de guerre par le Limier."
+  },
+  {
+   "subject": "jeyne-poole",
+   "type": "statut",
+   "text": "Fille de l'intendant, elle est enfermée avec Sansa puis envoyée chez Littlefinger, qui doit la mener à son père.",
+   "quote": "Nous avons mis avec elle la fille de l’intendant"
+  },
+  {
+   "subject": "boros",
+   "type": "trait",
+   "text": "Chevalier de la Garde, il a les jambes courtes et le nez camus, et porte un mufle de lion en or à rubis au col.",
+   "quote": "Au col de son manteau de neige chatoyait enfin l’or d’un mufle de lion."
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "trait",
+   "text": "Chevalier de la Garde, il a l'œil étrangement mort et escorte Sansa au retour.",
+   "quote": "L’œil étrangement mort, un autre membre de la Garde, ser Mandon"
+  },
+  {
+   "subject": "arys-du-rouvre",
+   "type": "événement",
+   "text": "Il avait mené Sansa dans la citadelle de Maegor l'avant-veille.",
+   "quote": "ser Arys du Rouvre l’avait menée là"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Sansa devine à la sonnerie des cloches qu'il est mort.",
+   "quote": "Le roi est mort."
+  },
+  {
+   "subject": "poole",
+   "type": "relation",
+   "text": "Sa fille Jeyne le pleure ; Sansa ne sait pas ce qu'il est devenu.",
+   "quote": "Déjà bouffie d’avoir tant pleuré son père"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "relation",
+   "text": "Cersei veut que Sansa lui écrive ; elle ne se rappelle pas son nom.",
+   "quote": "ton frère, l’aîné..., comment se nomme-t-il, déjà ?"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "événement",
+   "text": "Une des lettres dictées à Sansa lui est destinée, à Vivesaigues.",
+   "quote": "une pour son grand-père, lord Hoster Tully, à Vivesaigues"
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Une des lettres dictées à Sansa lui est destinée, aux Eyrié.",
+   "quote": "une pour sa tante, lady Lysa, aux Eyrié"
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Le sceau de lord Eddard porte le loup-garou sur cire blanche.", "quote": "le loup-garou de la maison Stark"}
+  {
+   "id": "stark",
+   "fact": "Le sceau de lord Eddard porte le loup-garou sur cire blanche.",
+   "quote": "le loup-garou de la maison Stark"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Sansa rêve que Joffrey est sur le trône et qu'elle reçoit l'hommage de tous à ses côtés.", "quote": "Joffrey lui apparut en songe sur le trône."}
+  {
+   "text": "Sansa rêve que Joffrey est sur le trône et qu'elle reçoit l'hommage de tous à ses côtés.",
+   "quote": "Joffrey lui apparut en songe sur le trône."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Eddard est le père de Sansa.",
+   "quote": "Il allait me ramener à Winterfell et me marier à je ne sais quel obscur chevalier."
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "sansa-stark",
+   "text": "Cersei propose de laisser Sansa épouser Joffrey.",
+   "quote": "tu les prieras de venir à Port-Réal jurer fidélité à Joffrey"
+  },
+  {
+   "a": "poole",
+   "rel": "parent",
+   "b": "jeyne-poole",
+   "text": "Jeyne pleure son père, l'intendant.",
+   "quote": "Déjà bouffie d’avoir tant pleuré son père"
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "sansa-stark",
+   "text": "Robb est le frère aîné de Sansa.",
+   "quote": "ton frère, l’aîné..., comment se nomme-t-il, déjà ?"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Sansa écrit à sa mère.",
+   "quote": "on lui dicta quatre lettres"
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Sansa.",
+   "quote": "Il allait me ramener à Winterfell et me marier à je ne sais quel obscur chevalier."
+  }
+ ]
 }

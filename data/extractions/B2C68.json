@@ -7,71 +7,364 @@
  "summary_short": "Traqués dans les Crocgivre, Jon et Qhorin Mimain sont rejoints par les sauvageons. Jon se rend comme Qhorin le lui a ordonné, puis le tue en duel pour prouver sa bonne foi.",
  "summary": "Dans les Crocgivre, Jon et Qhorin Mimain, seuls survivants des cinq patrouilleurs enfuis du col Museux, sont poursuivis par les sauvageons et par un aigle qui les suit sans cesse. Ebben est envoyé alerter le lord Commandant, puis Vipre est chargé de gagner le Poing à pied avec un message de Qhorin. Autour d'un feu, Qhorin fait réciter à Jon ses vœux, puis lui ordonne, s'ils sont pris, de se rendre aux sauvageons, de passer dans leur camp et de découvrir ce qu'ils cherchaient dans la vallée de la Laiteuse. Les deux hommes se réfugient derrière une cascade, dans une caverne qui mène à un passage au cœur de la montagne. Au matin, ils ressortent sous le regard de l'aigle et se préparent à résister à l'entrée de la grotte. Les sauvageons, menés par Clinquefrac, les encerclent et exhibent la tête d'Ebben. Jon déclare qu'ils se rendent et Qhorin le traite de couard ; Ygrid intercède en sa faveur, mais on exige qu'il tue Qhorin pour prouver sa bonne foi. Jon et Qhorin s'affrontent, et Jon, aidé par Fantôme, porte le coup mortel. Les sauvageons brûlent Qhorin sur place, puis Ygrid annonce à Jon que Mance marche contre le Mur.",
  "locations": [
-  {"place_id": "crocgivre", "name": "Les Crocgivre", "role": "principal", "precision": "zone", "quote": "refoulés au fin fond gris-bleu des Crocgivre inhospitaliers"},
-  {"place_id": "caverne-de-la-cascade", "name": "La caverne derrière la cascade", "role": "principal", "precision": "zone", "note": "Caverne cachée derrière une chute d'eau, d'où part un passage à travers la montagne.", "quote": "Il existe un passage, au cœur de la montagne."},
-  {"place_id": "col-museux", "name": "Le col Museux", "role": "souvenir", "precision": "zone", "quote": "Des cinq patrouilleurs enfuis du col Museux"},
-  {"place_id": "vallee-de-la-laiteuse", "name": "La vallée de la Laiteuse", "role": "mentionné", "precision": "zone", "quote": "Ton loup a vu leurs fouilles, dans la vallée de la Laiteuse."},
-  {"place_id": "poing-des-premiers-hommes", "name": "Le Poing", "role": "destination", "precision": "exacte", "quote": "Gagne le Poing, et dis à Mormont"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "mentionné", "precision": "exacte", "quote": "restés à Châteaunoir, là-bas"},
-  {"place_id": "le-mur", "name": "Le Mur", "role": "mentionné", "precision": "zone", "quote": "’l est en marche contre ton Mur."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "’l est le sang d’Eddard Stark, de Winterfell."}
+  {
+   "place_id": "crocgivre",
+   "name": "Les Crocgivre",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "refoulés au fin fond gris-bleu des Crocgivre inhospitaliers"
+  },
+  {
+   "place_id": "caverne-de-la-cascade",
+   "name": "La caverne derrière la cascade",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Caverne cachée derrière une chute d'eau, d'où part un passage à travers la montagne.",
+   "quote": "Il existe un passage, au cœur de la montagne."
+  },
+  {
+   "place_id": "col-museux",
+   "name": "Le col Museux",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Des cinq patrouilleurs enfuis du col Museux"
+  },
+  {
+   "place_id": "vallee-de-la-laiteuse",
+   "name": "La vallée de la Laiteuse",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Ton loup a vu leurs fouilles, dans la vallée de la Laiteuse."
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "Le Poing",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Gagne le Poing, et dis à Mormont"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "restés à Châteaunoir, là-bas"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "’l est en marche contre ton Mur."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "’l est le sang d’Eddard Stark, de Winterfell."
+  }
  ],
- "movement": {"character": "jon-snow", "from": "crocgivre", "to": "caverne-de-la-cascade", "note": "Jon et Qhorin rebroussent chemin de nuit, se cachent derrière la cascade, puis ressortent par le passage de la montagne."},
+ "movement": {
+  "character": "jon-snow",
+  "from": "crocgivre",
+  "to": "caverne-de-la-cascade",
+  "note": "Jon et Qhorin rebroussent chemin de nuit, se cachent derrière la cascade, puis ressortent par le passage de la montagne."
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon Snow", "present": true, "role": "POV, frère de la Garde de Nuit"},
-  {"id": "quorin-halfhand", "name": "Qhorin Mimain", "present": true, "role": "chef de la patrouille, tué par Jon"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon"},
-  {"id": "ebben", "name": "Ebben", "present": false, "role": "patrouilleur envoyé alerter Mormont, tué par les sauvageons"},
-  {"id": "vipre", "name": "Vipre", "present": false, "role": "patrouilleur envoyé à pied vers le Poing"},
-  {"id": "sieur-dalpont", "name": "Sieur", "present": false, "role": "patrouilleur resté au col Museux"},
-  {"id": "clinquefrac", "name": "Clinquefrac", "present": true, "role": "chef des sauvageons, « seigneur des Os »"},
-  {"id": "ygrid", "name": "Ygrid", "present": true, "role": "archère sauvageonne, plaide pour Jon"},
-  {"id": "ragwyle", "name": "Ragwyle", "present": true, "role": "piqueuse sauvageonne"},
-  {"id": "aigle", "name": "l'aigle", "present": true, "role": "aigle qui piste la patrouille"},
-  {"id": "sauvageons", "name": "les sauvageons", "present": true, "role": "bande de quatorze chasseurs et leurs chiens", "kind": "groupe"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "chef des sauvageons"},
-  {"id": "mormont", "name": "le Vieil Ours", "present": false, "role": "lord Commandant, à avertir"},
-  {"id": "ete", "name": "Eté", "present": false, "role": "loup-garou de Bran"},
-  {"id": "samwell-tarly", "name": "Samwell Tarly", "present": false, "role": "frère resté à Châteaunoir"},
-  {"id": "grenn", "name": "Grenn", "present": false, "role": "frère resté à Châteaunoir"},
-  {"id": "eddison-tallett", "name": "Edd la Douleur", "present": false, "role": "frère resté à Châteaunoir"},
-  {"id": "pyp", "name": "Pyp", "present": false, "role": "frère resté à Châteaunoir"},
-  {"id": "todder", "name": "Crapaud", "present": false, "role": "frère resté à Châteaunoir"},
-  {"id": "eddard-stark", "name": "Eddard Stark", "present": false, "role": "père de Jon, évoqué par Ygrid"}
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": true,
+   "role": "POV, frère de la Garde de Nuit"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": true,
+   "role": "chef de la patrouille, tué par Jon"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon"
+  },
+  {
+   "id": "ebben",
+   "name": "Ebben",
+   "present": false,
+   "role": "patrouilleur envoyé alerter Mormont, tué par les sauvageons"
+  },
+  {
+   "id": "vipre",
+   "name": "Vipre",
+   "present": false,
+   "role": "patrouilleur envoyé à pied vers le Poing"
+  },
+  {
+   "id": "sieur-dalpont",
+   "name": "Sieur",
+   "present": false,
+   "role": "patrouilleur resté au col Museux"
+  },
+  {
+   "id": "clinquefrac",
+   "name": "Clinquefrac",
+   "present": true,
+   "role": "chef des sauvageons, « seigneur des Os »"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": true,
+   "role": "archère sauvageonne, plaide pour Jon"
+  },
+  {
+   "id": "ragwyle",
+   "name": "Ragwyle",
+   "present": true,
+   "role": "piqueuse sauvageonne"
+  },
+  {
+   "id": "aigle",
+   "name": "l'aigle",
+   "present": true,
+   "role": "aigle qui piste la patrouille"
+  },
+  {
+   "id": "sauvageons",
+   "name": "les sauvageons",
+   "present": true,
+   "role": "bande de quatorze chasseurs et leurs chiens",
+   "kind": "groupe"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "chef des sauvageons"
+  },
+  {
+   "id": "mormont",
+   "name": "le Vieil Ours",
+   "present": false,
+   "role": "lord Commandant, à avertir"
+  },
+  {
+   "id": "ete",
+   "name": "Eté",
+   "present": false,
+   "role": "loup-garou de Bran"
+  },
+  {
+   "id": "samwell-tarly",
+   "name": "Samwell Tarly",
+   "present": false,
+   "role": "frère resté à Châteaunoir"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": false,
+   "role": "frère resté à Châteaunoir"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Edd la Douleur",
+   "present": false,
+   "role": "frère resté à Châteaunoir"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": false,
+   "role": "frère resté à Châteaunoir"
+  },
+  {
+   "id": "todder",
+   "name": "Crapaud",
+   "present": false,
+   "role": "frère resté à Châteaunoir"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "père de Jon, évoqué par Ygrid"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "événement", "text": "Qhorin lui ordonne, s'ils sont pris, de se rendre aux sauvageons, de feindre de passer dans leur camp et d'obéir à leurs exigences tout en restant fidèle en son cœur.", "quote": "S’ils nous prennent, tu passeras dans leur camp"},
-  {"subject": "quorin-halfhand", "type": "statut", "text": "Il charge Jon de découvrir ce que les sauvageons cherchaient dans la vallée de la Laiteuse et s'ils l'ont trouvé, avant de rejoindre Mormont.", "quote": "Que cherchaient-ils, en ces lieux désertiques et au diable ?"},
-  {"subject": "quorin-halfhand", "type": "trait", "text": "Sa main droite est mutilée ; il a appris à se battre de la gauche et, dit-on, avec plus d'habileté qu'avant.", "quote": "il se fût appris à ferrailler de la gauche et, contait-on, avec encore plus d’habileté que précédemment"},
-  {"subject": "quorin-halfhand", "type": "événement", "text": "Il envoie Vipre seul et à pied vers le Poing pour dire à Mormont ce qu'a vu Jon.", "quote": "Gagne le Poing, et dis à Mormont ce qu’a vu Jon, et de quelle manière."},
-  {"subject": "quorin-halfhand", "type": "rumeur", "text": "Selon Qhorin, les vieilles puissances se réveillent et le lord Commandant va affronter des géants, des zomans et pire.", "quote": "Dis-lui que les vieilles puissances sont en train de se réveiller"},
-  {"subject": "quorin-halfhand", "type": "événement", "text": "Il fait mine de mépriser Jon pour sa reddition, puis l'affronte en duel ; Jon le tue. Il est brûlé sur place par les sauvageons, qui se partagent ses effets, son manteau revenant à Ygrid.", "quote": "Ils brûlèrent Qhorin Mimain à l’endroit même où il était tombé"},
-  {"subject": "jon-snow", "type": "événement", "text": "Jon déclare que Qhorin et lui se rendent, sous les railleries de Qhorin qui le traite de couard.", "quote": "Nous nous rendons !"},
-  {"subject": "jon-snow", "type": "événement", "text": "Pour prouver sa bonne foi, il tue Qhorin en duel, aidé par Fantôme qui mord le patrouilleur au mollet.", "quote": "Qhorin Mimain s’effondra."},
-  {"subject": "jon-snow", "type": "statut", "text": "Identifié par Ygrid comme le sang d'Eddard Stark de Winterfell, il est épargné de justesse. Il se demande ensuite qui il est devenu et s'il a perdu ses frères de Châteaunoir.", "quote": "Qui était-il, maintenant, quoi ?"},
-  {"subject": "jon-snow", "type": "événement", "text": "Jon récite avec Qhorin les vœux de la Garde de Nuit au bord du feu.", "quote": "Je suis l’épée dans les ténèbres."},
-  {"subject": "mormont", "type": "événement", "text": "Il a offert à Jon son épée en acier valyrien.", "quote": "Elle est en acier valyrien. Un cadeau du Vieil Ours."},
-  {"subject": "ebben", "type": "événement", "text": "Envoyé vers l'est au triple galop avertir Mormont, il est tué ; les sauvageons montrent sa tête.", "quote": "Ebben reçut l’ordre de repartir au triple galop vers l’est"},
-  {"subject": "vipre", "type": "événement", "text": "Sa jument, effrayée par un lynx, se brise une jambe ; il part ensuite à pied à travers les montagnes.", "quote": "dévala la pente et s’y brisa une jambe"},
-  {"subject": "sieur-dalpont", "type": "événement", "text": "Le son du cor laisse entendre qu'il est tombé au col Museux.", "quote": "la sonnerie du cor annonçant trop clairement sa perte"},
-  {"subject": "clinquefrac", "type": "trait", "text": "Se fait appeler « seigneur des Os » ; il porte une armure d'os de toutes sortes et un crâne de géant en guise de heaume.", "quote": "Eul’ s’gneur des Os, pour les corbacs"},
-  {"subject": "clinquefrac", "type": "relation", "text": "Il veut la mort de Jon, qu'il juge fourbe et dont le loup l'irrite, mais il cède quand les autres s'y opposent.", "quote": "Qu’il meure, riposta le seigneur des Os."},
-  {"subject": "ygrid", "type": "relation", "text": "Archère à la tignasse rouge, elle prend la défense de Jon parce qu'il l'a épargnée.", "quote": "C’est le bâtard de Winterfell. Il m’a épargnée. Qu’il vive."},
-  {"subject": "ragwyle", "type": "trait", "text": "Piqueuse qui exhibe la tête d'Ebben et exige de Jon des preuves de sa bonne foi.", "quote": "il a qu’à montrer sa vaillance et nous prouver sa bonne foi."},
-  {"subject": "aigle", "type": "rumeur", "text": "Selon Ygrid, l'aigle était un homme avant que Jon ne le tue au col.", "quote": "’l était homme, avant que tu le tues."},
-  {"subject": "sauvageons", "type": "trait", "text": "Ils sont quatorze avec huit chiens ; leurs armes sont rudimentaires et leurs bribes d'armure viennent de razzias ou de patrouilleurs morts.", "quote": "ils ne pratiquaient ni l’extraction ni la fonte des minerais"},
-  {"subject": "sauvageons", "type": "événement", "text": "Ils ont fouillé la vallée de la Laiteuse, ce qu'a vu Fantôme ; leur but reste inconnu.", "quote": "Ton loup a vu leurs fouilles, dans la vallée de la Laiteuse."},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon Jon, Mance Rayder est un parjure que les sauvageons ont épargné pour l'avoir rallié.", "quote": "Ils n’épargnent que les parjures. Ceux qui les rallient, tel Mance Rayder."},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon Ygrid, Mance marche contre le Mur et est déjà bien avancé le long de la Laiteuse.", "quote": "’l est en marche contre ton Mur."},
-  {"subject": "ete", "type": "événement", "text": "Eté a hurlé son deuil lors de la chute de Bran.", "quote": "comme le fit Eté, lors de la chute de Bran"}
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Qhorin lui ordonne, s'ils sont pris, de se rendre aux sauvageons, de feindre de passer dans leur camp et d'obéir à leurs exigences tout en restant fidèle en son cœur.",
+   "quote": "S’ils nous prennent, tu passeras dans leur camp"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "statut",
+   "text": "Il charge Jon de découvrir ce que les sauvageons cherchaient dans la vallée de la Laiteuse et s'ils l'ont trouvé, avant de rejoindre Mormont.",
+   "quote": "Que cherchaient-ils, en ces lieux désertiques et au diable ?"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "trait",
+   "text": "Sa main droite est mutilée ; il a appris à se battre de la gauche et, dit-on, avec plus d'habileté qu'avant.",
+   "quote": "il se fût appris à ferrailler de la gauche et, contait-on, avec encore plus d’habileté que précédemment"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "événement",
+   "text": "Il envoie Vipre seul et à pied vers le Poing pour dire à Mormont ce qu'a vu Jon.",
+   "quote": "Gagne le Poing, et dis à Mormont ce qu’a vu Jon, et de quelle manière."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "rumeur",
+   "text": "Selon Qhorin, les vieilles puissances se réveillent et le lord Commandant va affronter des géants, des zomans et pire.",
+   "quote": "Dis-lui que les vieilles puissances sont en train de se réveiller"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "événement",
+   "text": "Il fait mine de mépriser Jon pour sa reddition, puis l'affronte en duel ; Jon le tue. Il est brûlé sur place par les sauvageons, qui se partagent ses effets, son manteau revenant à Ygrid.",
+   "quote": "Ils brûlèrent Qhorin Mimain à l’endroit même où il était tombé"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Jon déclare que Qhorin et lui se rendent, sous les railleries de Qhorin qui le traite de couard.",
+   "quote": "Nous nous rendons !"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Pour prouver sa bonne foi, il tue Qhorin en duel, aidé par Fantôme qui mord le patrouilleur au mollet.",
+   "quote": "Qhorin Mimain s’effondra."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Identifié par Ygrid comme le sang d'Eddard Stark de Winterfell, il est épargné de justesse. Il se demande ensuite qui il est devenu et s'il a perdu ses frères de Châteaunoir.",
+   "quote": "Qui était-il, maintenant, quoi ?"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Jon récite avec Qhorin les vœux de la Garde de Nuit au bord du feu.",
+   "quote": "Je suis l’épée dans les ténèbres."
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Il a offert à Jon son épée en acier valyrien.",
+   "quote": "Elle est en acier valyrien. Un cadeau du Vieil Ours."
+  },
+  {
+   "subject": "ebben",
+   "type": "événement",
+   "text": "Envoyé vers l'est au triple galop avertir Mormont, il est tué ; les sauvageons montrent sa tête.",
+   "quote": "Ebben reçut l’ordre de repartir au triple galop vers l’est"
+  },
+  {
+   "subject": "vipre",
+   "type": "événement",
+   "text": "Sa jument, effrayée par un lynx, se brise une jambe ; il part ensuite à pied à travers les montagnes.",
+   "quote": "dévala la pente et s’y brisa une jambe"
+  },
+  {
+   "subject": "sieur-dalpont",
+   "type": "événement",
+   "text": "Le son du cor laisse entendre qu'il est tombé au col Museux.",
+   "quote": "la sonnerie du cor annonçant trop clairement sa perte"
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "trait",
+   "text": "Se fait appeler « seigneur des Os » ; il porte une armure d'os de toutes sortes et un crâne de géant en guise de heaume.",
+   "quote": "Eul’ s’gneur des Os, pour les corbacs"
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "relation",
+   "text": "Il veut la mort de Jon, qu'il juge fourbe et dont le loup l'irrite, mais il cède quand les autres s'y opposent.",
+   "quote": "Qu’il meure, riposta le seigneur des Os."
+  },
+  {
+   "subject": "ygrid",
+   "type": "relation",
+   "text": "Archère à la tignasse rouge, elle prend la défense de Jon parce qu'il l'a épargnée.",
+   "quote": "C’est le bâtard de Winterfell. Il m’a épargnée. Qu’il vive."
+  },
+  {
+   "subject": "ragwyle",
+   "type": "trait",
+   "text": "Piqueuse qui exhibe la tête d'Ebben et exige de Jon des preuves de sa bonne foi.",
+   "quote": "il a qu’à montrer sa vaillance et nous prouver sa bonne foi."
+  },
+  {
+   "subject": "aigle",
+   "type": "rumeur",
+   "text": "Selon Ygrid, l'aigle était un homme avant que Jon ne le tue au col.",
+   "quote": "’l était homme, avant que tu le tues."
+  },
+  {
+   "subject": "sauvageons",
+   "type": "trait",
+   "text": "Ils sont quatorze avec huit chiens ; leurs armes sont rudimentaires et leurs bribes d'armure viennent de razzias ou de patrouilleurs morts.",
+   "quote": "ils ne pratiquaient ni l’extraction ni la fonte des minerais"
+  },
+  {
+   "subject": "sauvageons",
+   "type": "événement",
+   "text": "Ils ont fouillé la vallée de la Laiteuse, ce qu'a vu Fantôme ; leur but reste inconnu.",
+   "quote": "Ton loup a vu leurs fouilles, dans la vallée de la Laiteuse."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Jon, Mance Rayder est un parjure que les sauvageons ont épargné pour l'avoir rallié.",
+   "quote": "Ils n’épargnent que les parjures. Ceux qui les rallient, tel Mance Rayder."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Ygrid, Mance marche contre le Mur et est déjà bien avancé le long de la Laiteuse.",
+   "quote": "’l est en marche contre ton Mur."
+  },
+  {
+   "subject": "ete",
+   "type": "événement",
+   "text": "Eté a hurlé son deuil lors de la chute de Bran.",
+   "quote": "comme le fit Eté, lors de la chute de Bran"
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Ygrid présente Jon comme le sang d'Eddard Stark, de Winterfell.", "quote": "’l est le sang d’Eddard Stark, de Winterfell.", "seat": "winterfell"}
+  {
+   "id": "stark",
+   "fact": "Ygrid présente Jon comme le sang d'Eddard Stark, de Winterfell.",
+   "quote": "’l est le sang d’Eddard Stark, de Winterfell.",
+   "seat": "winterfell"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Dans son sommeil, Jon fait des cauchemars de châteaux en flammes et de morts qui se dressent dans leur tombe.", "quote": "Des châteaux brûlaient, des morts angoissés se dressaient en sursaut dans la tombe."}
+  {
+   "text": "Dans son sommeil, Jon fait des cauchemars de châteaux en flammes et de morts qui se dressent dans leur tombe.",
+   "quote": "Des châteaux brûlaient, des morts angoissés se dressaient en sursaut dans la tombe."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Eddard Stark est le père de Jon Snow, bâtard de Winterfell.",
+   "quote": "Qui était-il, maintenant, quoi ?"
+  }
+ ]
 }

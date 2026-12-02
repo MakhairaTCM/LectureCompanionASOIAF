@@ -7,119 +7,677 @@
  "summary_short": "À Winterfell, Robb rassemble le ban du Nord et part en guerre après avoir reçu une lettre de Sansa. Bran, laissé seigneur du château, écoute les avertissements d'Osha sur ce qui vit au-delà du Mur.",
  "summary": "Les Karstark arrivent à Winterfell, dernier ban du Nord à rejoindre Robb, qui compte près de douze mille hommes. Bran, porté par Hodor, regarde la ville d'hiver et se rappelle les consignes de Robb, qui lui interdit de sortir du château. Il apprend comment Robb a mis au pas lord Omble, qui est devenu son champion. Des rumeurs contradictoires circulent sur le sort d'Eddard, puis un corbeau apporte une lettre de Sansa qui accuse leur père de trahison et demande à Catelyn et Robb de jurer fidélité à Joffrey. Bran prie les anciens dieux dans le bois sacré, où Osha lui dit que les dieux répondent par le vent et qu'ils sont impuissants dans le sud. Elle l'avertit de choses plus graves que les géants au-delà du Mur et charge Bran de dire à Robb qu'il part du mauvais côté. Deux jours plus tard, Robb quitte Winterfell à la tête de l'armée et laisse Bran seigneur du château. Bran regarde les troupes partir et se sent impuissant.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "quote": "Une indescriptible cohue bouleversait Winterfell lui-même."},
-  {"place_id": "karhold", "name": "Karhold", "role": "mentionné", "precision": "exacte", "quote": "De leur château de Karhold"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "à Fort-Terreur, les Bolton suspendent la peau de leurs ennemis"},
-  {"place_id": "bois-aux-loups", "name": "Bois-aux-Loups", "role": "souvenir", "precision": "zone", "quote": "La mésaventure du Bois-aux-Loups"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "destination", "precision": "exacte", "quote": "mais pour Vivesaigues, et l’épée au poing"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "destination", "precision": "zone", "quote": "aller tenir le Neck"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Bon, pas pour Port-Réal"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Il n’y en a pas d’autres, au-delà du Mur."},
-  {"place_id": "villevieille", "name": "Villevieille", "role": "mentionné", "precision": "exacte", "quote": "à la citadelle de Villevieille"},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "évadée de votre Tour Ombreuse"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "recrutait à Peyredragon"},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "mentionné", "precision": "exacte", "quote": "Lord Tywin Lannister marchait sur les Eyrié"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Une indescriptible cohue bouleversait Winterfell lui-même."
+  },
+  {
+   "place_id": "karhold",
+   "name": "Karhold",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "De leur château de Karhold"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "à Fort-Terreur, les Bolton suspendent la peau de leurs ennemis"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "Bois-aux-Loups",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "La mésaventure du Bois-aux-Loups"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "mais pour Vivesaigues, et l’épée au poing"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "aller tenir le Neck"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Bon, pas pour Port-Réal"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il n’y en a pas d’autres, au-delà du Mur."
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "à la citadelle de Villevieille"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "évadée de votre Tour Ombreuse"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "recrutait à Peyredragon"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lord Tywin Lannister marchait sur les Eyrié"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, laissé seigneur de Winterfell"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "seigneur de Winterfell, part en guerre"},
-  {"id": "hodor", "name": "Hodor", "present": true, "role": "porte Bran"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "conseiller de Bran"},
-  {"id": "ete", "name": "Eté", "present": true, "role": "loup-garou de Bran"},
-  {"id": "osha", "name": "Osha", "present": true, "role": "captive sauvageonne aux cuisines"},
-  {"id": "vent-gris", "name": "Vent Gris", "present": true, "role": "loup-garou de Robb"},
-  {"id": "rickon-stark", "name": "Rickon", "present": false, "role": "petit frère de Bran, refuse les adieux"},
-  {"id": "broussaille", "name": "Broussaille", "present": false, "role": "loup-garou de Rickon, enchaîné"},
-  {"id": "rickard-karstark", "name": "lord Rickard Karstark", "present": true, "role": "arrive avec ses fils"},
-  {"id": "harrion-karstark", "name": "Harrion", "present": true, "role": "fils aîné de lord Karstark"},
-  {"id": "eddard-karstark", "name": "Eddard Karstark", "present": true, "role": "fils de lord Karstark"},
-  {"id": "torrhen-karstark", "name": "Torrhen", "present": true, "role": "fils de lord Karstark"},
-  {"id": "lord-omble", "name": "lord Omble, Lard-Jon", "present": false, "role": "seigneur, devenu champion de Robb"},
-  {"id": "roose-bolton", "name": "lord Roose Bolton", "present": false, "role": "banneret qui fixe Robb sans parler"},
-  {"id": "robett-glover", "name": "Robett Glover", "present": false, "role": "banneret qui revendique le commandement"},
-  {"id": "maege-mormont", "name": "Maege Mormont", "present": false, "role": "banneret"},
-  {"id": "hallis-mollen", "name": "Hallis Mollen", "present": true, "role": "porte l'enseigne des Stark"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": false, "role": "accompagne Robb"},
-  {"id": "mikken", "name": "Mikken", "present": true, "role": "forgeron"},
-  {"id": "gage", "name": "Gage", "present": false, "role": "cuisinier mordu par Broussaille"},
-  {"id": "farlen", "name": "Farlen", "present": false, "role": "garde les chiens, enchaîne Broussaille"},
-  {"id": "lord-cerwyn", "name": "lord Cerwyn", "present": false, "role": "banneret avec sa fille"},
-  {"id": "lord-corbois", "name": "lord Corbois", "present": false, "role": "banneret qui offre des présents"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "auteur de la lettre"},
-  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "père de Bran, sort incertain"},
-  {"id": "catelyn-stark", "name": "Mère", "present": false, "role": "absente, attendue sous peu"},
-  {"id": "richard-stark", "name": "Grand-Père", "present": false, "role": "parti vers le sud, jamais revenu"},
-  {"id": "brandon-stark", "name": "l'oncle Brandon", "present": false, "role": "parti vers le sud, jamais revenu"},
-  {"id": "lady", "name": "Lady", "present": false, "role": "louve de Sansa, morte"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "conteuse"},
-  {"id": "mance-rayder", "name": "Mance", "present": false, "role": "cité par Osha"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi, mort selon la lettre"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "à qui la lettre demande fidélité"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "objet d'une rumeur"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "objet d'une rumeur"}
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, laissé seigneur de Winterfell"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "seigneur de Winterfell, part en guerre"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": true,
+   "role": "porte Bran"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "conseiller de Bran"
+  },
+  {
+   "id": "ete",
+   "name": "Eté",
+   "present": true,
+   "role": "loup-garou de Bran"
+  },
+  {
+   "id": "osha",
+   "name": "Osha",
+   "present": true,
+   "role": "captive sauvageonne aux cuisines"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": true,
+   "role": "loup-garou de Robb"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "petit frère de Bran, refuse les adieux"
+  },
+  {
+   "id": "broussaille",
+   "name": "Broussaille",
+   "present": false,
+   "role": "loup-garou de Rickon, enchaîné"
+  },
+  {
+   "id": "rickard-karstark",
+   "name": "lord Rickard Karstark",
+   "present": true,
+   "role": "arrive avec ses fils"
+  },
+  {
+   "id": "harrion-karstark",
+   "name": "Harrion",
+   "present": true,
+   "role": "fils aîné de lord Karstark"
+  },
+  {
+   "id": "eddard-karstark",
+   "name": "Eddard Karstark",
+   "present": true,
+   "role": "fils de lord Karstark"
+  },
+  {
+   "id": "torrhen-karstark",
+   "name": "Torrhen",
+   "present": true,
+   "role": "fils de lord Karstark"
+  },
+  {
+   "id": "lord-omble",
+   "name": "lord Omble, Lard-Jon",
+   "present": false,
+   "role": "seigneur, devenu champion de Robb"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "lord Roose Bolton",
+   "present": false,
+   "role": "banneret qui fixe Robb sans parler"
+  },
+  {
+   "id": "robett-glover",
+   "name": "Robett Glover",
+   "present": false,
+   "role": "banneret qui revendique le commandement"
+  },
+  {
+   "id": "maege-mormont",
+   "name": "Maege Mormont",
+   "present": false,
+   "role": "banneret"
+  },
+  {
+   "id": "hallis-mollen",
+   "name": "Hallis Mollen",
+   "present": true,
+   "role": "porte l'enseigne des Stark"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "accompagne Robb"
+  },
+  {
+   "id": "mikken",
+   "name": "Mikken",
+   "present": true,
+   "role": "forgeron"
+  },
+  {
+   "id": "gage",
+   "name": "Gage",
+   "present": false,
+   "role": "cuisinier mordu par Broussaille"
+  },
+  {
+   "id": "farlen",
+   "name": "Farlen",
+   "present": false,
+   "role": "garde les chiens, enchaîne Broussaille"
+  },
+  {
+   "id": "lord-cerwyn",
+   "name": "lord Cerwyn",
+   "present": false,
+   "role": "banneret avec sa fille"
+  },
+  {
+   "id": "lord-corbois",
+   "name": "lord Corbois",
+   "present": false,
+   "role": "banneret qui offre des présents"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "auteur de la lettre"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "père de Bran, sort incertain"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Mère",
+   "present": false,
+   "role": "absente, attendue sous peu"
+  },
+  {
+   "id": "richard-stark",
+   "name": "Grand-Père",
+   "present": false,
+   "role": "parti vers le sud, jamais revenu"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "l'oncle Brandon",
+   "present": false,
+   "role": "parti vers le sud, jamais revenu"
+  },
+  {
+   "id": "lady",
+   "name": "Lady",
+   "present": false,
+   "role": "louve de Sansa, morte"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance",
+   "present": false,
+   "role": "cité par Osha"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi, mort selon la lettre"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "à qui la lettre demande fidélité"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "objet d'une rumeur"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "objet d'une rumeur"
+  }
  ],
  "facts": [
-  {"subject": "bran-stark", "type": "statut", "text": "Il se déplace sur le dos d'Hodor dans un siège d'osier et s'est vu refuser par Robb de quitter le château.", "quote": "Nous ne pouvons gaspiller d’hommes pour assurer ta sécurité."},
-  {"subject": "bran-stark", "type": "trait", "text": "Il prie les anciens dieux dans le bois sacré, où il se sent protégé, et dit avoir beaucoup pensé et rêvé depuis sa chute.", "quote": "tant pensé, tant rêvé, tant conversé avec les dieux"},
-  {"subject": "bran-stark", "type": "trait", "text": "Il se sent brisé et dit vouloir être chevalier ; mestre Luwin lui suggère de devenir mestre.", "quote": "Je veux être chevalier."},
-  {"subject": "bran-stark", "type": "statut", "text": "Robb le laisse seigneur et maître de Winterfell en son absence.", "quote": "Te voici dorénavant le seigneur et maître de Winterfell"},
-  {"subject": "robb-stark", "type": "statut", "text": "Il a rassemblé près de douze mille hommes, dont trois ou quatre cents chevaliers seulement.", "quote": "Douze mille hommes, ou peu s’en faut."},
-  {"subject": "robb-stark", "type": "trait", "text": "Il affirme devoir partir en guerre lui-même, comme son père l'aurait fait.", "quote": "Je ne tiens pas à partir. Je le dois."},
-  {"subject": "robb-stark", "type": "événement", "text": "Face à lord Omble qui dégaine contre lui, Robb le fait désarmer d'un mot ; Omble y perd deux doigts.", "quote": "deux doigts manquaient à sa main sanglante"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il reçoit la lettre de Sansa, qui lui demande de jurer fidélité à Joffrey ; il s'indigne qu'elle ne dise rien d'Arya.", "quote": "Et elle ne dit rien d’Arya"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il part vers Vivesaigues avec l'armée du Nord, flanqué de Lard-Jon et Theon, et promet de ramener son père.", "quote": "A sa droite et sa gauche chevauchaient Lard-Jon et Theon Greyjoy"},
-  {"subject": "robb-stark", "type": "statut", "text": "Il a pris la place de son père à Winterfell ; il confie à Bran de tenir la sienne.", "quote": "A toi d’occuper ma place, comme j’ai fait celle de Père, en attendant notre retour."},
-  {"subject": "lord-omble", "type": "trait", "text": "Colosse aussi grand qu'Hodor mais deux fois plus large, il menace de retirer ses forces, dégaine puis devient le champion le plus intraitable de Robb.", "quote": "le bras droit de Robb, son champion le plus intraitable"},
-  {"subject": "hallis-mollen", "type": "événement", "text": "Lord Omble le jette à terre d'un coup de poing quand il tente de s'interposer ; il porte plus tard l'enseigne des Stark.", "quote": "avec la blanche enseigne de la maison Stark"},
-  {"subject": "roose-bolton", "type": "trait", "text": "Il fixe Robb en silence et revendique avec Robett Glover le commandement.", "quote": "Roose Bolton et Robett Glover en revendiquant tous deux"},
-  {"subject": "roose-bolton", "type": "rumeur", "text": "Selon Vieille Nan, à Fort-Terreur les Bolton suspendent la peau de leurs ennemis ; Bran n'en est pas sûr.", "quote": "l’idée de la pièce où, à Fort-Terreur, les Bolton suspendent la peau de leurs ennemis"},
-  {"subject": "maege-mormont", "type": "trait", "text": "Corpulente et aux cheveux gris, elle rappelle vertement à Robb qu'elle n'a pas d'ordre à recevoir de lui.", "quote": "la corpulente Maege Mormont"},
-  {"subject": "lord-cerwyn", "type": "événement", "text": "Il a amené sa fille et prétend l'emmener dans le sud pour qu'elle prépare ses repas.", "quote": "Lord Cerwyn prétend emmener sa fille dans le sud."},
-  {"subject": "lord-corbois", "type": "trait", "text": "Jovial, il multiplie les présents à Robb en échange d'un fortin et de privilèges de chasse.", "quote": "le jovial lord Corbois se fendait en présents"},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Il plaisante en disant que Robb trouvera la fille de Cerwyn dans son paquetage une nuit.", "quote": "Theon affirme que je la trouverai dans mon paquetage, une nuit."},
-  {"subject": "rickard-karstark", "type": "statut", "text": "Il arrive avec trois cents cavaliers et près de deux mille fantassins et ses fils, sous la bannière noire à l'échappée blanche.", "quote": "trois cents cavaliers et près de deux mille fantassins"},
-  {"subject": "harrion-karstark", "type": "statut", "text": "Fils aîné de lord Karstark, il s'incline devant Bran à la table.", "quote": "L’aîné des Karstark, Harrion, s’inclina"},
-  {"subject": "eddard-karstark", "type": "événement", "text": "Il murmure à son frère qu'il préférerait mourir que vivre comme Bran.", "quote": "mourir que vivre comme ça"},
-  {"subject": "torrhen-karstark", "type": "événement", "text": "Il murmure que Bran doit être brisé dedans comme dehors.", "quote": "brisé dedans comme dehors, et trop lâche pour en finir"},
-  {"subject": "mestre-luwin", "type": "trait", "text": "Il dit que, dans le Nord, on peut être vaillant sans être chevalier, et que les chevaliers sont rares.", "quote": "Trois cents, peut-être quatre..., contre trois mille lances"},
-  {"subject": "mestre-luwin", "type": "rumeur", "text": "Selon Luwin, les géants et les enfants de la forêt n'existent plus, et les propos d'Osha sont des contes.", "quote": "Des géants, mestre Luwin affirme qu’il n’y en a plus."},
-  {"subject": "mestre-luwin", "type": "rumeur", "text": "Selon Luwin, ce sont les Lannister qui détiennent Eddard.", "quote": "Ce sont les Lannister qui détiennent le seigneur ton père, Bran"},
-  {"subject": "rickon-stark", "type": "événement", "text": "Après avoir appris le départ de Robb, il s'est enfui dans les cryptes avec une épée rouillée et refuse de dire adieu.", "quote": "il fallut mobiliser la moitié du château pour le retrouver"},
-  {"subject": "rickon-stark", "type": "statut", "text": "Il aura bientôt quatre ans.", "quote": "il aura bientôt quatre ans"},
-  {"subject": "broussaille", "type": "événement", "text": "Il a mordu Gage au bras et Mikken à la cuisse, puis Farlen l'a enchaîné au chenil.", "quote": "Depuis lors, Farlen le tenait enchaîné au chenil"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Chaque voyageur apporte une version différente de son sort, de la captivité à la mort.", "quote": "chaque nouveau voyageur déballait sa version, de préférence plus horrible que la précédente"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon la lettre de Sansa, Eddard et les frères du roi se sont rendus coupables de félonie.", "quote": "il s’est rendu coupable de félonie"},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle écrit une lettre scellée du sceau de son père à Robb et Catelyn, leur disant de jurer fidélité à Joffrey et qu'elle obtiendra la grâce de leur père.", "quote": "rédigée de la main de Sansa"},
-  {"subject": "robert-baratheon", "type": "statut", "text": "La lettre de Sansa annonce sa mort.", "quote": "Le roi Robert n’est plus."},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon une rumeur colportée à Winterfell, Catelyn l'aurait tué et pendu aux murs de Vivesaigues.", "quote": "Mère avait trucidé le Lutin et pendu son cadavre aux murs de Vivesaigues"},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon une rumeur, il marche sur les Eyrié en brûlant tout.", "quote": "Lord Tywin Lannister marchait sur les Eyrié"},
-  {"subject": "lady", "type": "statut", "text": "Ses restes ont été rapportés du sud et enterrés à Winterfell.", "quote": "les restes de Lady"},
-  {"subject": "richard-stark", "type": "statut", "text": "Grand-Père et l'oncle Brandon sont partis vers le sud avec deux cents hommes et n'en sont jamais revenus.", "quote": "Tout comme Grand-Père, le vieux lord Rickard, et l’oncle Brandon, son fils, et deux cents de ses meilleurs hommes."},
-  {"subject": "osha", "type": "statut", "text": "Elle est enchaînée par les chevilles, travaille aux cuisines et prie parfois dans le bois sacré.", "quote": "des anneaux de métal cerclaient ses chevilles"},
-  {"subject": "osha", "type": "rumeur", "text": "Selon Osha, les dieux répondent par le vent, mais les anciens dieux sont impuissants dans le sud car on y a coupé les barrals.", "quote": "Les anciens dieux n’ont aucun pouvoir, dans le sud."},
-  {"subject": "osha", "type": "rumeur", "text": "Selon Osha, il y a au-delà du Mur des géants et pire, et les hommes qui s'éloignent des feux reviennent, quand ils reviennent, avec des yeux bleus et des mains noires et glacées.", "quote": "les hommes qui s’éloignent de leurs feux ne reviennent pas"},
-  {"subject": "osha", "type": "rumeur", "text": "Selon Osha, Robb part du mauvais côté : il faut mener les épées au nord, pas au sud.", "quote": "dis-lui qu’il part du mauvais côté"},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon Osha, il n'est qu'une vieille corneille évadée de la Tour Ombreuse qui se fait roi d'au-delà du Mur sans connaître l'hiver.", "quote": "rien qu’une vieille corneille noire de plus évadée de votre Tour Ombreuse"},
-  {"subject": "hodor", "type": "trait", "text": "Il aime s'immerger dans l'eau très chaude de la source du bois sacré ; Osha le dit peut-être de sang de géant.", "quote": "rien ne l’enchantait comme de s’immerger dans le plus bouillant des bassins"},
-  {"subject": "ete", "type": "événement", "text": "Il jette la panique parmi les chevaux des lanciers Karstark.", "quote": "jetant la panique parmi les bêtes des lanciers"},
-  {"subject": "mikken", "type": "statut", "text": "Il forge à l'armurerie dans la cohue de Winterfell.", "quote": "forgeait à grands coups sonores de frappe-devant"}
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Il se déplace sur le dos d'Hodor dans un siège d'osier et s'est vu refuser par Robb de quitter le château.",
+   "quote": "Nous ne pouvons gaspiller d’hommes pour assurer ta sécurité."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il prie les anciens dieux dans le bois sacré, où il se sent protégé, et dit avoir beaucoup pensé et rêvé depuis sa chute.",
+   "quote": "tant pensé, tant rêvé, tant conversé avec les dieux"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il se sent brisé et dit vouloir être chevalier ; mestre Luwin lui suggère de devenir mestre.",
+   "quote": "Je veux être chevalier."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Robb le laisse seigneur et maître de Winterfell en son absence.",
+   "quote": "Te voici dorénavant le seigneur et maître de Winterfell"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il a rassemblé près de douze mille hommes, dont trois ou quatre cents chevaliers seulement.",
+   "quote": "Douze mille hommes, ou peu s’en faut."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Il affirme devoir partir en guerre lui-même, comme son père l'aurait fait.",
+   "quote": "Je ne tiens pas à partir. Je le dois."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Face à lord Omble qui dégaine contre lui, Robb le fait désarmer d'un mot ; Omble y perd deux doigts.",
+   "quote": "deux doigts manquaient à sa main sanglante"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il reçoit la lettre de Sansa, qui lui demande de jurer fidélité à Joffrey ; il s'indigne qu'elle ne dise rien d'Arya.",
+   "quote": "Et elle ne dit rien d’Arya"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il part vers Vivesaigues avec l'armée du Nord, flanqué de Lard-Jon et Theon, et promet de ramener son père.",
+   "quote": "A sa droite et sa gauche chevauchaient Lard-Jon et Theon Greyjoy"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il a pris la place de son père à Winterfell ; il confie à Bran de tenir la sienne.",
+   "quote": "A toi d’occuper ma place, comme j’ai fait celle de Père, en attendant notre retour."
+  },
+  {
+   "subject": "lord-omble",
+   "type": "trait",
+   "text": "Colosse aussi grand qu'Hodor mais deux fois plus large, il menace de retirer ses forces, dégaine puis devient le champion le plus intraitable de Robb.",
+   "quote": "le bras droit de Robb, son champion le plus intraitable"
+  },
+  {
+   "subject": "hallis-mollen",
+   "type": "événement",
+   "text": "Lord Omble le jette à terre d'un coup de poing quand il tente de s'interposer ; il porte plus tard l'enseigne des Stark.",
+   "quote": "avec la blanche enseigne de la maison Stark"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "trait",
+   "text": "Il fixe Robb en silence et revendique avec Robett Glover le commandement.",
+   "quote": "Roose Bolton et Robett Glover en revendiquant tous deux"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, à Fort-Terreur les Bolton suspendent la peau de leurs ennemis ; Bran n'en est pas sûr.",
+   "quote": "l’idée de la pièce où, à Fort-Terreur, les Bolton suspendent la peau de leurs ennemis"
+  },
+  {
+   "subject": "maege-mormont",
+   "type": "trait",
+   "text": "Corpulente et aux cheveux gris, elle rappelle vertement à Robb qu'elle n'a pas d'ordre à recevoir de lui.",
+   "quote": "la corpulente Maege Mormont"
+  },
+  {
+   "subject": "lord-cerwyn",
+   "type": "événement",
+   "text": "Il a amené sa fille et prétend l'emmener dans le sud pour qu'elle prépare ses repas.",
+   "quote": "Lord Cerwyn prétend emmener sa fille dans le sud."
+  },
+  {
+   "subject": "lord-corbois",
+   "type": "trait",
+   "text": "Jovial, il multiplie les présents à Robb en échange d'un fortin et de privilèges de chasse.",
+   "quote": "le jovial lord Corbois se fendait en présents"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Il plaisante en disant que Robb trouvera la fille de Cerwyn dans son paquetage une nuit.",
+   "quote": "Theon affirme que je la trouverai dans mon paquetage, une nuit."
+  },
+  {
+   "subject": "rickard-karstark",
+   "type": "statut",
+   "text": "Il arrive avec trois cents cavaliers et près de deux mille fantassins et ses fils, sous la bannière noire à l'échappée blanche.",
+   "quote": "trois cents cavaliers et près de deux mille fantassins"
+  },
+  {
+   "subject": "harrion-karstark",
+   "type": "statut",
+   "text": "Fils aîné de lord Karstark, il s'incline devant Bran à la table.",
+   "quote": "L’aîné des Karstark, Harrion, s’inclina"
+  },
+  {
+   "subject": "eddard-karstark",
+   "type": "événement",
+   "text": "Il murmure à son frère qu'il préférerait mourir que vivre comme Bran.",
+   "quote": "mourir que vivre comme ça"
+  },
+  {
+   "subject": "torrhen-karstark",
+   "type": "événement",
+   "text": "Il murmure que Bran doit être brisé dedans comme dehors.",
+   "quote": "brisé dedans comme dehors, et trop lâche pour en finir"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "trait",
+   "text": "Il dit que, dans le Nord, on peut être vaillant sans être chevalier, et que les chevaliers sont rares.",
+   "quote": "Trois cents, peut-être quatre..., contre trois mille lances"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "rumeur",
+   "text": "Selon Luwin, les géants et les enfants de la forêt n'existent plus, et les propos d'Osha sont des contes.",
+   "quote": "Des géants, mestre Luwin affirme qu’il n’y en a plus."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "rumeur",
+   "text": "Selon Luwin, ce sont les Lannister qui détiennent Eddard.",
+   "quote": "Ce sont les Lannister qui détiennent le seigneur ton père, Bran"
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "événement",
+   "text": "Après avoir appris le départ de Robb, il s'est enfui dans les cryptes avec une épée rouillée et refuse de dire adieu.",
+   "quote": "il fallut mobiliser la moitié du château pour le retrouver"
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "statut",
+   "text": "Il aura bientôt quatre ans.",
+   "quote": "il aura bientôt quatre ans"
+  },
+  {
+   "subject": "broussaille",
+   "type": "événement",
+   "text": "Il a mordu Gage au bras et Mikken à la cuisse, puis Farlen l'a enchaîné au chenil.",
+   "quote": "Depuis lors, Farlen le tenait enchaîné au chenil"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Chaque voyageur apporte une version différente de son sort, de la captivité à la mort.",
+   "quote": "chaque nouveau voyageur déballait sa version, de préférence plus horrible que la précédente"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon la lettre de Sansa, Eddard et les frères du roi se sont rendus coupables de félonie.",
+   "quote": "il s’est rendu coupable de félonie"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle écrit une lettre scellée du sceau de son père à Robb et Catelyn, leur disant de jurer fidélité à Joffrey et qu'elle obtiendra la grâce de leur père.",
+   "quote": "rédigée de la main de Sansa"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "La lettre de Sansa annonce sa mort.",
+   "quote": "Le roi Robert n’est plus."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon une rumeur colportée à Winterfell, Catelyn l'aurait tué et pendu aux murs de Vivesaigues.",
+   "quote": "Mère avait trucidé le Lutin et pendu son cadavre aux murs de Vivesaigues"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon une rumeur, il marche sur les Eyrié en brûlant tout.",
+   "quote": "Lord Tywin Lannister marchait sur les Eyrié"
+  },
+  {
+   "subject": "lady",
+   "type": "statut",
+   "text": "Ses restes ont été rapportés du sud et enterrés à Winterfell.",
+   "quote": "les restes de Lady"
+  },
+  {
+   "subject": "richard-stark",
+   "type": "statut",
+   "text": "Grand-Père et l'oncle Brandon sont partis vers le sud avec deux cents hommes et n'en sont jamais revenus.",
+   "quote": "Tout comme Grand-Père, le vieux lord Rickard, et l’oncle Brandon, son fils, et deux cents de ses meilleurs hommes."
+  },
+  {
+   "subject": "osha",
+   "type": "statut",
+   "text": "Elle est enchaînée par les chevilles, travaille aux cuisines et prie parfois dans le bois sacré.",
+   "quote": "des anneaux de métal cerclaient ses chevilles"
+  },
+  {
+   "subject": "osha",
+   "type": "rumeur",
+   "text": "Selon Osha, les dieux répondent par le vent, mais les anciens dieux sont impuissants dans le sud car on y a coupé les barrals.",
+   "quote": "Les anciens dieux n’ont aucun pouvoir, dans le sud."
+  },
+  {
+   "subject": "osha",
+   "type": "rumeur",
+   "text": "Selon Osha, il y a au-delà du Mur des géants et pire, et les hommes qui s'éloignent des feux reviennent, quand ils reviennent, avec des yeux bleus et des mains noires et glacées.",
+   "quote": "les hommes qui s’éloignent de leurs feux ne reviennent pas"
+  },
+  {
+   "subject": "osha",
+   "type": "rumeur",
+   "text": "Selon Osha, Robb part du mauvais côté : il faut mener les épées au nord, pas au sud.",
+   "quote": "dis-lui qu’il part du mauvais côté"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Osha, il n'est qu'une vieille corneille évadée de la Tour Ombreuse qui se fait roi d'au-delà du Mur sans connaître l'hiver.",
+   "quote": "rien qu’une vieille corneille noire de plus évadée de votre Tour Ombreuse"
+  },
+  {
+   "subject": "hodor",
+   "type": "trait",
+   "text": "Il aime s'immerger dans l'eau très chaude de la source du bois sacré ; Osha le dit peut-être de sang de géant.",
+   "quote": "rien ne l’enchantait comme de s’immerger dans le plus bouillant des bassins"
+  },
+  {
+   "subject": "ete",
+   "type": "événement",
+   "text": "Il jette la panique parmi les chevaux des lanciers Karstark.",
+   "quote": "jetant la panique parmi les bêtes des lanciers"
+  },
+  {
+   "subject": "mikken",
+   "type": "statut",
+   "text": "Il forge à l'armurerie dans la cohue de Winterfell.",
+   "quote": "forgeait à grands coups sonores de frappe-devant"
+  }
  ],
  "houses": [
-  {"id": "karstark", "fact": "Les Karstark portent une échappée radieuse blanche sur champ noir et auraient du sang Stark depuis des centaines d'années, selon Vieille Nan.", "quote": "De leur château de Karhold", "seat": "karhold"},
-  {"id": "bolton", "fact": "Les Bolton ont pour emblème un écorché.", "quote": "Bolton de Fort-Terreur, l’écorché hideux", "seat": "fort-terreur"},
-  {"id": "glover", "fact": "Les Glover portent un poing ganté de mailles, argent sur champ de gueules.", "quote": "Glover, le poing ganté de mailles, argent sur champ de gueules"},
-  {"id": "cerwyn", "fact": "Les Cerwyn ont pour emblème une hache de guerre.", "quote": "Cerwyn, la hache de guerre"},
-  {"id": "mormont", "fact": "Les Mormont portent un ours noir.", "quote": "Mormont, l’ours noir"}
+  {
+   "id": "karstark",
+   "fact": "Les Karstark portent une échappée radieuse blanche sur champ noir et auraient du sang Stark depuis des centaines d'années, selon Vieille Nan.",
+   "quote": "De leur château de Karhold",
+   "seat": "karhold"
+  },
+  {
+   "id": "bolton",
+   "fact": "Les Bolton ont pour emblème un écorché.",
+   "quote": "Bolton de Fort-Terreur, l’écorché hideux",
+   "seat": "fort-terreur"
+  },
+  {
+   "id": "glover",
+   "fact": "Les Glover portent un poing ganté de mailles, argent sur champ de gueules.",
+   "quote": "Glover, le poing ganté de mailles, argent sur champ de gueules"
+  },
+  {
+   "id": "cerwyn",
+   "fact": "Les Cerwyn ont pour emblème une hache de guerre.",
+   "quote": "Cerwyn, la hache de guerre"
+  },
+  {
+   "id": "mormont",
+   "fact": "Les Mormont portent un ours noir.",
+   "quote": "Mormont, l’ours noir"
+  }
  ],
  "control": [
-  {"region": "nord", "house": "stark", "holder": "robb-stark", "text": "Robb tient Winterfell et le Nord en l'absence de son père, et en part en guerre en laissant Bran à sa place.", "quote": "A toi d’occuper ma place, comme j’ai fait celle de Père, en attendant notre retour."}
+  {
+   "region": "nord",
+   "house": "stark",
+   "holder": "robb-stark",
+   "text": "Robb tient Winterfell et le Nord en l'absence de son père, et en part en guerre en laissant Bran à sa place.",
+   "quote": "A toi d’occuper ma place, comme j’ai fait celle de Père, en attendant notre retour."
+  }
  ],
  "omens": [
-  {"text": "Bran dit que la corneille de son rêve lui a promis qu'il volerait.", "quote": "La corneille m’a promis que je volerais."}
+  {
+   "text": "Bran dit que la corneille de son rêve lui a promis qu'il volerait.",
+   "quote": "La corneille m’a promis que je volerais."
+  }
  ],
  "reader_inferences": [
-  {"text": "Les hommes revenus avec des yeux bleus et des mains noires dont parle Osha recoupent les cadavres de patrouilleurs vus par Jon.", "subjects": ["osha", "othor"], "evidence": ["B1C52", "B1C53"], "note": "Le texte ne fait pas le lien : Osha décrit ce que Jon a vu."}
+  {
+   "text": "Les hommes revenus avec des yeux bleus et des mains noires dont parle Osha recoupent les cadavres de patrouilleurs vus par Jon.",
+   "subjects": [
+    "osha",
+    "othor"
+   ],
+   "evidence": [
+    "B1C52",
+    "B1C53"
+   ],
+   "note": "Le texte ne fait pas le lien : Osha décrit ce que Jon a vu."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "rickard-karstark",
+   "rel": "parent",
+   "b": "harrion-karstark",
+   "text": "Harrion est le fils aîné de lord Karstark.",
+   "quote": "L’aîné des Karstark, Harrion, s’inclina"
+  },
+  {
+   "a": "rickard-karstark",
+   "rel": "parent",
+   "b": "eddard-karstark",
+   "text": "Eddard Karstark est un fils de lord Karstark.",
+   "quote": "mourir que vivre comme ça"
+  },
+  {
+   "a": "rickard-karstark",
+   "rel": "parent",
+   "b": "torrhen-karstark",
+   "text": "Torrhen est un fils de lord Karstark.",
+   "quote": "trois cents cavaliers et près de deux mille fantassins"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb a pris la place de son père, Eddard.",
+   "quote": "A toi d’occuper ma place, comme j’ai fait celle de Père, en attendant notre retour."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Lord Eddard est le père de Bran.",
+   "quote": "il s’est rendu coupable de félonie"
+  },
+  {
+   "a": "richard-stark",
+   "rel": "parent",
+   "b": "brandon-stark",
+   "text": "L'oncle Brandon est le fils du vieux lord Rickard.",
+   "quote": "Tout comme Grand-Père, le vieux lord Rickard, et l’oncle Brandon, son fils, et deux cents de ses meilleurs hommes."
+  }
+ ]
 }

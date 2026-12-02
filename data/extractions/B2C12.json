@@ -7,154 +7,920 @@
  "summary_short": "Daenerys mène son khalasar décimé à travers le désert rouge en suivant la comète, nomme ses trois dragons et atteint une cité morte où elle se repose. Ser Jorah lui raconte sa vie, puis trois émissaires de Qarth viennent la trouver.",
  "summary": "Daenerys, quatorze ans, conduit son khalasar réduit vers le sud-est en suivant la comète, car Pono, Jhaqo et les autres khals lui interdisent toute autre route. Dans le désert rouge, la soif et la faim emportent un tiers de ses gens, dont sa servante Doreah, qu'elle soigne jusqu'au bout. Elle découvre que ses dragons ne mangent que de la viande cuite, puis les baptise Rhaegal, Viserion et Drogon d'après ceux qu'elle a perdus. Le khalasar atteint une cité blanche abandonnée, que ses gens nomment Vaes Tolorro, la cité des os, où l'on trouve de l'eau, des fruits et de l'herbe. Ser Jorah lui raconte son passé : seigneur de l'île-aux-Ours, fait chevalier à Pyk, vainqueur d'un tournoi à Port-Lannis, il a épousé Lynce, dont le goût du luxe l'a ruiné et poussé à l'exil, avant qu'elle ne le quitte pour un prince négociant. Daenerys croit comprendre que Jorah la désire et se promet de lui rendre un jour sa demeure et son honneur. Elle envoie ses trois sang-coureurs en éclaireurs dans trois directions, tandis que les gens se reposent et que les chevaux reprennent des forces. Rakharo et Aggo rapportent des déserts et des cités mortes, et Jhogo revient avec trois visiteurs venus de Qarth. Ils disent chercher les dragons, et Daenerys leur répond qu'ils les ont trouvés.",
  "locations": [
-  {"place_id": "desert-rouge", "name": "le désert rouge", "role": "principal", "precision": "zone", "quote": "Le fourrage était rare, dans le désert rouge"},
-  {"place_id": "vaes-tolorro", "name": "Vaes Tolorro", "role": "principal", "precision": "exacte", "quote": "Vaes Tolorro, la cité des os"},
-  {"place_id": "mer-dothrak", "name": "mer Dothrak", "role": "mentionné", "precision": "zone", "quote": "l’océan d’herbe de la mer Dothrak"},
-  {"place_id": "terres-des-agnelets", "name": "terres des Agnelets", "role": "mentionné", "precision": "zone", "quote": "Au sud du fleuve, les terres des Agnelets ne leur étaient pas moins interdites."},
-  {"place_id": "meeren", "name": "Meeren", "role": "mentionné", "precision": "exacte", "quote": "jusqu’aux ports de Meeren, Yukai et Astapor"},
-  {"place_id": "yukai", "name": "Yukai", "role": "mentionné", "precision": "exacte", "quote": "jusqu’aux ports de Meeren, Yukai et Astapor"},
-  {"place_id": "astapor", "name": "Astapor", "role": "mentionné", "precision": "exacte", "quote": "jusqu’aux ports de Meeren, Yukai et Astapor"},
-  {"place_id": "baie-des-serfs", "name": "baie des Esclaves", "role": "mentionné", "precision": "zone", "quote": "infestaient le pourtour de la baie des Esclaves"},
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "mentionné", "precision": "exacte", "quote": "parmi les dieux volés de Vaes Dothrak"},
-  {"place_id": "yi-ti", "name": "Yi Ti", "role": "mentionné", "precision": "zone", "quote": "Yi Ti, Qarth, Asshai-lès-l’Ombre"},
-  {"place_id": "qarth", "name": "Qarth", "role": "destination", "precision": "exacte", "quote": "j’arrive de la grande ville de Qarth"},
-  {"place_id": "asshai", "name": "Asshai", "role": "mentionné", "precision": "exacte", "quote": "Yi Ti, Qarth, Asshai-lès-l’Ombre"},
-  {"place_id": "ile-aux-ours", "name": "l’île-aux-Ours", "role": "souvenir", "precision": "exacte", "quote": "Si belle soit-elle, l’île-aux-Ours se trouve à l’écart de tout."},
-  {"place_id": "motte-la-foret", "name": "Motte-la-Forêt", "role": "souvenir", "precision": "exacte", "quote": "une Glover de Motte-la-Forêt"},
-  {"place_id": "pyk", "name": "Pyk", "role": "souvenir", "precision": "exacte", "quote": "La bataille finale se déroula à Pyk."},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "souvenir", "precision": "exacte", "quote": "un tournoi sous les remparts de Port-Lannis"},
-  {"place_id": "villevieille", "name": "Villevieille", "role": "souvenir", "precision": "exacte", "quote": "lord Leyton Hightower de Villevieille"},
-  {"place_id": "braavos", "name": "Braavos", "role": "souvenir", "precision": "exacte", "quote": "poussant même une fois jusqu’à Braavos"},
-  {"place_id": "lys", "name": "Lys", "role": "souvenir", "precision": "exacte", "quote": "Nous nous enfuîmes à Lys"},
-  {"place_id": "rhoyne", "name": "la Rhoyne", "role": "souvenir", "precision": "zone", "quote": "je combattais les gens de Braavos sur la Rhoyne"}
+  {
+   "place_id": "desert-rouge",
+   "name": "le désert rouge",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Le fourrage était rare, dans le désert rouge"
+  },
+  {
+   "place_id": "vaes-tolorro",
+   "name": "Vaes Tolorro",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Vaes Tolorro, la cité des os"
+  },
+  {
+   "place_id": "mer-dothrak",
+   "name": "mer Dothrak",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "l’océan d’herbe de la mer Dothrak"
+  },
+  {
+   "place_id": "terres-des-agnelets",
+   "name": "terres des Agnelets",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Au sud du fleuve, les terres des Agnelets ne leur étaient pas moins interdites."
+  },
+  {
+   "place_id": "meeren",
+   "name": "Meeren",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusqu’aux ports de Meeren, Yukai et Astapor"
+  },
+  {
+   "place_id": "yukai",
+   "name": "Yukai",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusqu’aux ports de Meeren, Yukai et Astapor"
+  },
+  {
+   "place_id": "astapor",
+   "name": "Astapor",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusqu’aux ports de Meeren, Yukai et Astapor"
+  },
+  {
+   "place_id": "baie-des-serfs",
+   "name": "baie des Esclaves",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "infestaient le pourtour de la baie des Esclaves"
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "parmi les dieux volés de Vaes Dothrak"
+  },
+  {
+   "place_id": "yi-ti",
+   "name": "Yi Ti",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Yi Ti, Qarth, Asshai-lès-l’Ombre"
+  },
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "j’arrive de la grande ville de Qarth"
+  },
+  {
+   "place_id": "asshai",
+   "name": "Asshai",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Yi Ti, Qarth, Asshai-lès-l’Ombre"
+  },
+  {
+   "place_id": "ile-aux-ours",
+   "name": "l’île-aux-Ours",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Si belle soit-elle, l’île-aux-Ours se trouve à l’écart de tout."
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "une Glover de Motte-la-Forêt"
+  },
+  {
+   "place_id": "pyk",
+   "name": "Pyk",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "La bataille finale se déroula à Pyk."
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "un tournoi sous les remparts de Port-Lannis"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "lord Leyton Hightower de Villevieille"
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "poussant même une fois jusqu’à Braavos"
+  },
+  {
+   "place_id": "lys",
+   "name": "Lys",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Nous nous enfuîmes à Lys"
+  },
+  {
+   "place_id": "rhoyne",
+   "name": "la Rhoyne",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "je combattais les gens de Braavos sur la Rhoyne"
+  }
  ],
- "movement": {"character": "daenerys-targaryen", "from": "desert-rouge", "to": "vaes-tolorro", "note": "Elle suit la comète vers le sud-est jusqu'à une cité morte où elle fait halte."},
+ "movement": {
+  "character": "daenerys-targaryen",
+  "from": "desert-rouge",
+  "to": "vaes-tolorro",
+  "note": "Elle suit la comète vers le sud-est jusqu'à une cité morte où elle fait halte."
+ },
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys Targaryen", "present": true, "role": "POV, la Mère des Dragons"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "premier de sa Garde Régine, conseiller"},
-  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante de Daenerys, meurt en chemin"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante de Daenerys"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante de Daenerys"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "jhogo", "name": "Jhogo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "drogon", "name": "Drogon", "present": true, "role": "dragon noir de Daenerys", "kind": "dragon"},
-  {"id": "rhaegal", "name": "Rhaegal", "present": true, "role": "dragon vert de Daenerys", "kind": "dragon"},
-  {"id": "viserion", "name": "Viserion", "present": true, "role": "dragon crème-et-or de Daenerys", "kind": "dragon"},
-  {"id": "pyat-pree", "name": "Pyat Pree", "present": true, "role": "grand conjurateur venu de Qarth"},
-  {"id": "xaro-xhoan-daxos", "name": "Xaro Xhoan Daxos", "present": true, "role": "prince négociant de Qarth"},
-  {"id": "quaithe", "name": "Quaithe de l’Ombre", "present": true, "role": "femme masquée venue de Qarth"},
-  {"id": "pono", "name": "Pono", "present": false, "role": "khal, ancien ko de Drogo"},
-  {"id": "jhaqo", "name": "Jhaqo", "present": false, "role": "khal"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": false, "role": "mari mort de Daenerys"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "frère mort de Daenerys"},
-  {"id": "willem-darry", "name": "ser Willem Darry", "present": false, "role": "protecteur de l'enfance de Daenerys"},
-  {"id": "mirri-maz-duur", "name": "Mirri Maz Duur", "present": false, "role": "maegi, souvenir"},
-  {"id": "aegon-le-conquerant", "name": "Aegon", "present": false, "role": "ancêtre, cavalier de Balerion"},
-  {"id": "visenya", "name": "Visenya", "present": false, "role": "cavalière de Vhagar"},
-  {"id": "rhaenys-cavaliere-de-meraxes", "name": "Rhaenys", "present": false, "role": "cavalière de Meraxès"},
-  {"id": "vhagar", "name": "Vhagar", "present": false, "role": "dragon d'autrefois", "kind": "dragon"},
-  {"id": "meraxes", "name": "Meraxès", "present": false, "role": "dragon d'autrefois", "kind": "dragon"},
-  {"id": "balerion", "name": "Balerion", "present": false, "role": "dragon d'autrefois, la Terreur noire", "kind": "dragon"},
-  {"id": "lynce", "name": "Lynce", "present": false, "role": "seconde épouse de Jorah, souvenir"},
-  {"id": "leyton-hightower", "name": "lord Leyton Hightower", "present": false, "role": "père de Lynce"},
-  {"id": "gerold-hightower", "name": "le Taureau Blanc", "present": false, "role": "grand-oncle de Lynce"},
-  {"id": "premiere-epouse-de-jorah", "name": "une Glover de Motte-la-Forêt", "present": false, "role": "première épouse de Jorah, morte"},
-  {"id": "pere-de-jorah", "name": "le père de Jorah", "present": false, "role": "a pris le noir"},
-  {"id": "tregar-ormollen", "name": "Tregar Ormollen", "present": false, "role": "prince négociant, chez qui Lynce se serait installée"},
-  {"id": "balon-greyjoy", "name": "lord Balon Greyjoy", "present": false, "role": "rebelle vaincu à Pyk"},
-  {"id": "eddard-stark", "name": "Ned Stark", "present": false, "role": "a convoqué le ban de Winterfell"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi vainqueur de Pyk, donne un tournoi"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "adversaire de Jorah au tournoi"},
-  {"id": "jason-mallister", "name": "lord Jason Mallister", "present": false, "role": "jouteur battu par Jorah"},
-  {"id": "yohn-royce", "name": "Yohn Royce le Bronzé", "present": false, "role": "jouteur battu par Jorah"},
-  {"id": "ryman-frey", "name": "ser Ryman Frey", "present": false, "role": "jouteur battu par Jorah"},
-  {"id": "hosteen-frey", "name": "ser Hosteen", "present": false, "role": "jouteur battu par Jorah"},
-  {"id": "lord-whent-le-sanglier", "name": "lord Whent le Sanglier", "present": false, "role": "jouteur battu par Jorah"},
-  {"id": "boros", "name": "ser Boros Blount", "present": false, "role": "jouteur de la Garde battu par Jorah"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys Targaryen",
+   "present": true,
+   "role": "POV, la Mère des Dragons"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "premier de sa Garde Régine, conseiller"
+  },
+  {
+   "id": "doreah",
+   "name": "Doreah",
+   "present": true,
+   "role": "servante de Daenerys, meurt en chemin"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "drogon",
+   "name": "Drogon",
+   "present": true,
+   "role": "dragon noir de Daenerys",
+   "kind": "dragon"
+  },
+  {
+   "id": "rhaegal",
+   "name": "Rhaegal",
+   "present": true,
+   "role": "dragon vert de Daenerys",
+   "kind": "dragon"
+  },
+  {
+   "id": "viserion",
+   "name": "Viserion",
+   "present": true,
+   "role": "dragon crème-et-or de Daenerys",
+   "kind": "dragon"
+  },
+  {
+   "id": "pyat-pree",
+   "name": "Pyat Pree",
+   "present": true,
+   "role": "grand conjurateur venu de Qarth"
+  },
+  {
+   "id": "xaro-xhoan-daxos",
+   "name": "Xaro Xhoan Daxos",
+   "present": true,
+   "role": "prince négociant de Qarth"
+  },
+  {
+   "id": "quaithe",
+   "name": "Quaithe de l’Ombre",
+   "present": true,
+   "role": "femme masquée venue de Qarth"
+  },
+  {
+   "id": "pono",
+   "name": "Pono",
+   "present": false,
+   "role": "khal, ancien ko de Drogo"
+  },
+  {
+   "id": "ko-jhaquo",
+   "name": "Jhaqo",
+   "present": false,
+   "role": "khal"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": false,
+   "role": "mari mort de Daenerys"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère mort de Daenerys"
+  },
+  {
+   "id": "willem-darry",
+   "name": "ser Willem Darry",
+   "present": false,
+   "role": "protecteur de l'enfance de Daenerys"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "name": "Mirri Maz Duur",
+   "present": false,
+   "role": "maegi, souvenir"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon",
+   "present": false,
+   "role": "ancêtre, cavalier de Balerion"
+  },
+  {
+   "id": "visenya",
+   "name": "Visenya",
+   "present": false,
+   "role": "cavalière de Vhagar"
+  },
+  {
+   "id": "rhaenys-cavaliere-de-meraxes",
+   "name": "Rhaenys",
+   "present": false,
+   "role": "cavalière de Meraxès"
+  },
+  {
+   "id": "vhagar",
+   "name": "Vhagar",
+   "present": false,
+   "role": "dragon d'autrefois",
+   "kind": "dragon"
+  },
+  {
+   "id": "meraxes",
+   "name": "Meraxès",
+   "present": false,
+   "role": "dragon d'autrefois",
+   "kind": "dragon"
+  },
+  {
+   "id": "balerion",
+   "name": "Balerion",
+   "present": false,
+   "role": "dragon d'autrefois, la Terreur noire",
+   "kind": "dragon"
+  },
+  {
+   "id": "lynce",
+   "name": "Lynce",
+   "present": false,
+   "role": "seconde épouse de Jorah, souvenir"
+  },
+  {
+   "id": "leyton-hightower",
+   "name": "lord Leyton Hightower",
+   "present": false,
+   "role": "père de Lynce"
+  },
+  {
+   "id": "gerold-hightower",
+   "name": "le Taureau Blanc",
+   "present": false,
+   "role": "grand-oncle de Lynce"
+  },
+  {
+   "id": "premiere-epouse-de-jorah",
+   "name": "une Glover de Motte-la-Forêt",
+   "present": false,
+   "role": "première épouse de Jorah, morte"
+  },
+  {
+   "id": "pere-de-jorah",
+   "name": "le père de Jorah",
+   "present": false,
+   "role": "a pris le noir"
+  },
+  {
+   "id": "tregar-ormollen",
+   "name": "Tregar Ormollen",
+   "present": false,
+   "role": "prince négociant, chez qui Lynce se serait installée"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "lord Balon Greyjoy",
+   "present": false,
+   "role": "rebelle vaincu à Pyk"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned Stark",
+   "present": false,
+   "role": "a convoqué le ban de Winterfell"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi vainqueur de Pyk, donne un tournoi"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "adversaire de Jorah au tournoi"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "lord Jason Mallister",
+   "present": false,
+   "role": "jouteur battu par Jorah"
+  },
+  {
+   "id": "yohn-royce",
+   "name": "Yohn Royce le Bronzé",
+   "present": false,
+   "role": "jouteur battu par Jorah"
+  },
+  {
+   "id": "ryman-frey",
+   "name": "ser Ryman Frey",
+   "present": false,
+   "role": "jouteur battu par Jorah"
+  },
+  {
+   "id": "hosteen-frey",
+   "name": "ser Hosteen",
+   "present": false,
+   "role": "jouteur battu par Jorah"
+  },
+  {
+   "id": "lord-whent-le-sanglier",
+   "name": "lord Whent le Sanglier",
+   "present": false,
+   "role": "jouteur battu par Jorah"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": false,
+   "role": "jouteur de la Garde battu par Jorah"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle a quatorze ans, le crâne brûlé par le bûcher mais ses cheveux repoussent ; elle porte la fourrure du lion blanc tué par Drogo comme manteau et capuchon.", "quote": "Elle se sentait plus mûre que ses quatorze ans."},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Son khalasar l'appelle l'Imbrûlée ou la Mère des Dragons, et sa parole est sa loi.", "quote": "Ils l’appelaient tantôt l’Imbrûlée, tantôt la Mère des Dragons"},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle ne peut suivre aucune autre route que celle de la comète : les khals Pono, Jhaqo et les autres lui interdisent les autres voies.", "quote": "toute autre lui était fermée"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle voit un tiers de sa troupe mourir dans le désert, la soif et la faim emportant surtout les plus faibles.", "quote": "Un tiers de sa troupe avait déjà péri"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Son lait se tarit et elle maigrit, mais ses craintes vont surtout à ses dragons.", "quote": "c’est à ses dragons qu’allaient toutes ses craintes"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle comprend, grâce à un souvenir de Viserys, que ses dragons ne mangent que de la viande cuite, et les fait nourrir ainsi.", "quote": "Seuls les dragons mangent comme les hommes la viande cuite."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle baptise ses trois dragons d'après ceux qu'elle a perdus : Rhaegal, Viserion et Drogon.", "quote": "Le noir, dit-elle, est Drogon."},
-  {"subject": "daenerys-targaryen", "type": "relation", "text": "Elle refuse d'abandonner Doreah mourante et la soigne elle-même jusqu'à sa mort.", "quote": "lui tint la main jusqu’à son dernier souffle"},
-  {"subject": "daenerys-targaryen", "type": "rumeur", "text": "Selon Daenerys, ser Jorah la désire comme il aimait Lynce, non comme un chevalier sa reine ; elle ne se sent pas capable de se donner à lui.", "quote": "Il m’aime comme il l’aimait"},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle se promet de rendre un jour à Jorah sa demeure et son honneur.", "quote": "un jour, je lui rendrai sa demeure et son honneur"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle envoie ses trois sang-coureurs explorer le désert en trois directions pour trouver une destination et un chemin sûr.", "quote": "Je veux connaître ma destination et le meilleur moyen d’y parvenir."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle fait halte dans la cité morte, soigne elle-même la blessure de ser Jorah et reçoit les trois visiteurs de Qarth, à qui elle déclare qu'ils ont trouvé les dragons.", "quote": "Ne cherchez plus, répondit Daenerys Targaryen. Vous venez de les trouver."},
-  {"subject": "daenerys-targaryen", "type": "rumeur", "text": "Selon Daenerys, ses dragons sont nés de sa foi et de sa détresse, par les morts de son mari, de son fils et de la maegi Mirri Maz Duur.", "quote": "venus au monde par la mort de son mari, de son fils avorté"},
-  {"subject": "jorah-mormont", "type": "statut", "text": "Il lui conseille d'aller où les khals ne vont pas, jugeant qu'elle serait tuée par Pono ou Jhaqo, et ne lui cache pas la dureté du désert.", "quote": "Il vous faut aller où ils ne vont pas."},
-  {"subject": "jorah-mormont", "type": "trait", "text": "Sa blessure à la hanche, reçue contre les sang-coureurs de Drogo, ne s'est jamais bien refermée ; Daenerys la soigne et elle commence à cicatriser.", "quote": "la plaie de sa hanche ne s’était jamais vraiment refermée"},
-  {"subject": "jorah-mormont", "type": "statut", "text": "Son père ayant pris le noir, il est devenu seigneur légitime de l'île-aux-Ours, où il avait été marié jeune à une Glover.", "quote": "légitime maître et seigneur de l’île-aux-Ours"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Lors de la rébellion de Balon Greyjoy, il a suivi de près le premier assaillant dans la brèche de Pyk et a été fait chevalier sur place.", "quote": "pour être alors fait chevalier"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Au tournoi donné à Port-Lannis par Robert, portant les couleurs de Lynce, il a battu de nombreux jouteurs, dont Jaime Lannister en dernière épreuve, et reçu la palme.", "quote": "le roi Robert m’attribua la palme"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Il a épousé Lynce Hightower le soir du tournoi ; ses goûts de luxe l'ont poussé à s'endetter, jusqu'à Braavos, et à recourir à des expédients dont il a honte.", "quote": "un gouffre de dépenses que je ne pouvais assumer ni combler"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Il a fui avec Lynce à Lys avant le verdict d'Eddard Stark, puis s'est engagé comme mercenaire, y compris contre Braavos sur la Rhoyne.", "quote": "au lieu de rester pour affronter son verdict, je préférai prendre avec Lynce le chemin de l’exil"},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Selon Jorah, Lynce l'a quitté pour un prince négociant ; il dit la haïr presque autant qu'il l'aime et qu'elle ressemblait un peu à Daenerys.", "quote": "Presqu’autant que je l’aime"},
-  {"subject": "lynce", "type": "trait", "text": "Très belle, de moitié plus jeune que Jorah, dernière fille de lord Leyton Hightower de Villevieille et petite-nièce du Taureau Blanc.", "quote": "elle était la dernière fille de lord Leyton Hightower de Villevieille"},
-  {"subject": "lynce", "type": "événement", "text": "Elle a consenti à porter les couleurs de Jorah au tournoi, l'a épousé, puis s'est lassée de l'île-aux-Ours, jugée froide, humide et lointaine.", "quote": "Mon chez moi désappointa grièvement Lynce."},
-  {"subject": "lynce", "type": "rumeur", "text": "Selon Jorah, qui rapporte un bruit, Lynce est devenue la concubine favorite d'un prince négociant, Tregar Ormollen.", "quote": "Il paraît qu’elle est devenue sa concubine favorite"},
-  {"subject": "leyton-hightower", "type": "événement", "text": "Il a accepté le mariage de sa fille avec Jorah le soir du tournoi, à la surprise de celui-ci.", "quote": "lord Leyton agréa mes vœux"},
-  {"subject": "gerold-hightower", "type": "relation", "text": "Le Taureau Blanc, qui commandait la Garde du père de Daenerys, est le grand-oncle de Lynce.", "quote": "La petite-nièce du Taureau Blanc qui commandait la Garde de votre père."},
-  {"subject": "premiere-epouse-de-jorah", "type": "événement", "text": "Glover de Motte-la-Forêt, mariée à Jorah une dizaine d'années, elle est morte après trois fausses couches, la dernière lui ayant été fatale.", "quote": "Trois fausses couches la privèrent de me donner un héritier"},
-  {"subject": "pere-de-jorah", "type": "événement", "text": "Il avait fait épouser à Jorah une Glover, puis il a pris le noir.", "quote": "mon père ayant pris le noir"},
-  {"subject": "tregar-ormollen", "type": "statut", "text": "Prince négociant chez qui, selon Jorah, Lynce est allée loger.", "quote": "alla loger chez un prince négociant nommé Tregar Ormollen"},
-  {"subject": "doreah", "type": "événement", "text": "Minée par la fièvre, elle meurt pendant la marche dans le désert, Daenerys refusant de l'abandonner.", "quote": "Doreah, minée par la fièvre, ne cessait d’empirer."},
-  {"subject": "irri", "type": "trait", "text": "Elle juge que personne ne devrait vivre plus que ses dents et craint les spectres de la cité morte.", "quote": "Personne ne devrait vivre plus que ses dents."},
-  {"subject": "jhiqui", "type": "trait", "text": "Elle affirme que les mauvais fantômes festoient la nuit quand les dieux sont partis.", "quote": "Quand les dieux sont partis, les mauvais fantômes festoient la nuit."},
-  {"subject": "aggo", "type": "événement", "text": "Il explore le sud-ouest, stérile et calciné, où il trouve deux cités mortes semblables à Vaes Tolorro et un bracelet de fer serti d'une opale de feu.", "quote": "Le sud-ouest était, selon ses dires, stérile et calciné."},
-  {"subject": "rakharo", "type": "rumeur", "text": "Selon Rakharo, qui l'a juré, le désert au sud s'étend jusqu'au rivage de l'océan ; il dit y avoir vu le squelette d'un dragon colossal.", "quote": "Il avait aussi rencontré le squelette d’un dragon, jura-t-il"},
-  {"subject": "jhogo", "type": "événement", "text": "Parti vers le sud-est, il revient de Qarth avec trois habitants de la ville qui veulent voir Daenerys.", "quote": "j’arrive de la grande ville de Qarth avec trois de ses habitants"},
-  {"subject": "pono", "type": "statut", "text": "Ancien ko de Drogo devenu khal, il a abandonné Drogo le premier et mené dix mille guerriers vers les ports de traite.", "quote": "Il a été le premier à abandonner Drogo. Dix mille guerriers l’ont suivi."},
-  {"subject": "jhaqo", "type": "statut", "text": "Khal que Jorah juge, comme Pono, dangereux pour Daenerys.", "quote": "Ou Khal Jhaqo, ou aucun des autres."},
-  {"subject": "drogon", "type": "trait", "text": "Dragon noir aux écailles flammées de vive écarlate sur les ailes et les cornes ; Aggo y voit Balerion ressuscité.", "quote": "c’est Balerion ressuscité"},
-  {"subject": "rhaegal", "type": "trait", "text": "Dragon vert, nommé en souvenir de Rhaegar ; il tente de voler sous la tente et retombe.", "quote": "Le vert s’appellera Rhaegal"},
-  {"subject": "viserion", "type": "trait", "text": "Dragon crème-et-or, nommé d'après Viserys ; il se perche sur l'épaule de Daenerys et siffle dans la cité morte.", "quote": "Le crème-et-or, je le baptise Viserion."},
-  {"subject": "viserys-targaryen", "type": "relation", "text": "Daenerys le juge cruel et froussard, mais le reste son frère ; son souvenir lui apprend que les dragons mangent la viande cuite.", "quote": "Tout cruel et mauviette et froussard qu’il était"},
-  {"subject": "khal-drogo", "type": "statut", "text": "Mort sans avoir jamais coupé sa chevelure, il est pour Daenerys le soleil étoilé de sa vie ; elle porte la fourrure du lion blanc qu'il a tué.", "quote": "mort sans avoir jamais coupé sa chevelure"},
-  {"subject": "willem-darry", "type": "événement", "text": "Il lui a été enlevé, miné par la maladie, alors qu'elle était encore toute jeune.", "quote": "lui avait été ravi, miné par son mal"},
-  {"subject": "mirri-maz-duur", "type": "rumeur", "text": "Selon Daenerys, la maegi lui avait prédit qu'elle ne porterait plus d'enfant vivant.", "quote": "elle ne porterait plus d’enfant vivant"},
-  {"subject": "aegon-le-conquerant", "type": "trait", "text": "Il montait le dragon Balerion, la Terreur noire.", "quote": "Aegon Balerion, la Terreur noire"},
-  {"subject": "visenya", "type": "trait", "text": "Elle montait le dragon Vhagar.", "quote": "Visenya montait Vhagar"},
-  {"subject": "rhaenys-cavaliere-de-meraxes", "type": "trait", "text": "Elle montait le dragon Meraxès.", "quote": "Rhaenys Meraxès"},
-  {"subject": "vhagar", "type": "rumeur", "text": "On raconte que son souffle pouvait faire fondre l'armure d'un chevalier et en cuire le porteur.", "quote": "faire fondre une armure de chevalier"},
-  {"subject": "meraxes", "type": "rumeur", "text": "On raconte qu'il gobait les chevaux comme un rien.", "quote": "Meraxès gobait les chevaux comme un rien"},
-  {"subject": "balerion", "type": "rumeur", "text": "On raconte qu'il vomissait des flammes aussi noires que ses écailles et que son ombre couvrait une ville entière.", "quote": "vomissait des flammes aussi noires que ses écailles"},
-  {"subject": "balon-greyjoy", "type": "événement", "text": "Il s'est rebellé contre l'Usurpateur ; la bataille finale a eu lieu à Pyk, où les pierriers de Robert ont ouvert la brèche.", "quote": "lord Balon Greyjoy se rebella contre l’Usurpateur"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Ami de l'Usurpateur, il a convoqué le ban de Winterfell contre Balon Greyjoy, puis a marché sur l'île-aux-Ours.", "quote": "son ami Ned Stark convoqua le ban de Winterfell"},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Après sa victoire sur Balon Greyjoy, il a fait donner un tournoi sous les remparts de Port-Lannis.", "quote": "Robert fit donner un tournoi sous les remparts de Port-Lannis"},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Jorah a rompu neuf lances indécises contre lui lors de la dernière épreuve du tournoi.", "quote": "je rompis neuf lances indécises contre Jaime Lannister"},
-  {"subject": "jason-mallister", "type": "événement", "text": "Il a été démonté par Jorah lors du tournoi de Port-Lannis.", "quote": "Lord Jason Mallister tomba devant moi"},
-  {"subject": "yohn-royce", "type": "événement", "text": "Il a été démonté par Jorah au même tournoi.", "quote": "Yohn Royce le Bronzé"},
-  {"subject": "ryman-frey", "type": "événement", "text": "Il a été battu par Jorah au tournoi, avant son frère Hosteen.", "quote": "Ser Ryman Frey puis son frère, ser Hosteen"},
-  {"subject": "hosteen-frey", "type": "relation", "text": "Frère de ser Ryman, battu par Jorah au tournoi.", "quote": "Ser Ryman Frey puis son frère, ser Hosteen"},
-  {"subject": "lord-whent-le-sanglier", "type": "événement", "text": "Surnommé le Sanglier, il a été battu par Jorah au tournoi.", "quote": "lord Whent le Sanglier"},
-  {"subject": "boros", "type": "événement", "text": "Chevalier de la Garde, il a été démonté par Jorah au tournoi.", "quote": "même ser Boros Blount, de la Garde"},
-  {"subject": "pyat-pree", "type": "trait", "text": "Teint pâle, lèvres bleues, il parle dothrak et se présente comme grand conjurateur.", "quote": "Je suis le grand conjurateur Pyat Pree."},
-  {"subject": "xaro-xhoan-daxos", "type": "trait", "text": "Chauve, les narines ornées de joyaux, il parle le valyrien des cités libres et se dit prince négociant de Qarth, l'un des Treize.", "quote": "Je suis Xaro Xhoan Daxos des Treize, prince négociant de Qarth."},
-  {"subject": "quaithe", "type": "trait", "text": "Femme masquée de bois laqué qui parle la langue des Sept Couronnes ; elle dit chercher des dragons avec ses compagnons.", "quote": "Nous sommes à la recherche des dragons."}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle a quatorze ans, le crâne brûlé par le bûcher mais ses cheveux repoussent ; elle porte la fourrure du lion blanc tué par Drogo comme manteau et capuchon.",
+   "quote": "Elle se sentait plus mûre que ses quatorze ans."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Son khalasar l'appelle l'Imbrûlée ou la Mère des Dragons, et sa parole est sa loi.",
+   "quote": "Ils l’appelaient tantôt l’Imbrûlée, tantôt la Mère des Dragons"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle ne peut suivre aucune autre route que celle de la comète : les khals Pono, Jhaqo et les autres lui interdisent les autres voies.",
+   "quote": "toute autre lui était fermée"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle voit un tiers de sa troupe mourir dans le désert, la soif et la faim emportant surtout les plus faibles.",
+   "quote": "Un tiers de sa troupe avait déjà péri"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Son lait se tarit et elle maigrit, mais ses craintes vont surtout à ses dragons.",
+   "quote": "c’est à ses dragons qu’allaient toutes ses craintes"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle comprend, grâce à un souvenir de Viserys, que ses dragons ne mangent que de la viande cuite, et les fait nourrir ainsi.",
+   "quote": "Seuls les dragons mangent comme les hommes la viande cuite."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle baptise ses trois dragons d'après ceux qu'elle a perdus : Rhaegal, Viserion et Drogon.",
+   "quote": "Le noir, dit-elle, est Drogon."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Elle refuse d'abandonner Doreah mourante et la soigne elle-même jusqu'à sa mort.",
+   "quote": "lui tint la main jusqu’à son dernier souffle"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Daenerys, ser Jorah la désire comme il aimait Lynce, non comme un chevalier sa reine ; elle ne se sent pas capable de se donner à lui.",
+   "quote": "Il m’aime comme il l’aimait"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle se promet de rendre un jour à Jorah sa demeure et son honneur.",
+   "quote": "un jour, je lui rendrai sa demeure et son honneur"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle envoie ses trois sang-coureurs explorer le désert en trois directions pour trouver une destination et un chemin sûr.",
+   "quote": "Je veux connaître ma destination et le meilleur moyen d’y parvenir."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle fait halte dans la cité morte, soigne elle-même la blessure de ser Jorah et reçoit les trois visiteurs de Qarth, à qui elle déclare qu'ils ont trouvé les dragons.",
+   "quote": "Ne cherchez plus, répondit Daenerys Targaryen. Vous venez de les trouver."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Daenerys, ses dragons sont nés de sa foi et de sa détresse, par les morts de son mari, de son fils et de la maegi Mirri Maz Duur.",
+   "quote": "venus au monde par la mort de son mari, de son fils avorté"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Il lui conseille d'aller où les khals ne vont pas, jugeant qu'elle serait tuée par Pono ou Jhaqo, et ne lui cache pas la dureté du désert.",
+   "quote": "Il vous faut aller où ils ne vont pas."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "trait",
+   "text": "Sa blessure à la hanche, reçue contre les sang-coureurs de Drogo, ne s'est jamais bien refermée ; Daenerys la soigne et elle commence à cicatriser.",
+   "quote": "la plaie de sa hanche ne s’était jamais vraiment refermée"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Son père ayant pris le noir, il est devenu seigneur légitime de l'île-aux-Ours, où il avait été marié jeune à une Glover.",
+   "quote": "légitime maître et seigneur de l’île-aux-Ours"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Lors de la rébellion de Balon Greyjoy, il a suivi de près le premier assaillant dans la brèche de Pyk et a été fait chevalier sur place.",
+   "quote": "pour être alors fait chevalier"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Au tournoi donné à Port-Lannis par Robert, portant les couleurs de Lynce, il a battu de nombreux jouteurs, dont Jaime Lannister en dernière épreuve, et reçu la palme.",
+   "quote": "le roi Robert m’attribua la palme"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il a épousé Lynce Hightower le soir du tournoi ; ses goûts de luxe l'ont poussé à s'endetter, jusqu'à Braavos, et à recourir à des expédients dont il a honte.",
+   "quote": "un gouffre de dépenses que je ne pouvais assumer ni combler"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il a fui avec Lynce à Lys avant le verdict d'Eddard Stark, puis s'est engagé comme mercenaire, y compris contre Braavos sur la Rhoyne.",
+   "quote": "au lieu de rester pour affronter son verdict, je préférai prendre avec Lynce le chemin de l’exil"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Selon Jorah, Lynce l'a quitté pour un prince négociant ; il dit la haïr presque autant qu'il l'aime et qu'elle ressemblait un peu à Daenerys.",
+   "quote": "Presqu’autant que je l’aime"
+  },
+  {
+   "subject": "lynce",
+   "type": "trait",
+   "text": "Très belle, de moitié plus jeune que Jorah, dernière fille de lord Leyton Hightower de Villevieille et petite-nièce du Taureau Blanc.",
+   "quote": "elle était la dernière fille de lord Leyton Hightower de Villevieille"
+  },
+  {
+   "subject": "lynce",
+   "type": "événement",
+   "text": "Elle a consenti à porter les couleurs de Jorah au tournoi, l'a épousé, puis s'est lassée de l'île-aux-Ours, jugée froide, humide et lointaine.",
+   "quote": "Mon chez moi désappointa grièvement Lynce."
+  },
+  {
+   "subject": "lynce",
+   "type": "rumeur",
+   "text": "Selon Jorah, qui rapporte un bruit, Lynce est devenue la concubine favorite d'un prince négociant, Tregar Ormollen.",
+   "quote": "Il paraît qu’elle est devenue sa concubine favorite"
+  },
+  {
+   "subject": "leyton-hightower",
+   "type": "événement",
+   "text": "Il a accepté le mariage de sa fille avec Jorah le soir du tournoi, à la surprise de celui-ci.",
+   "quote": "lord Leyton agréa mes vœux"
+  },
+  {
+   "subject": "gerold-hightower",
+   "type": "relation",
+   "text": "Le Taureau Blanc, qui commandait la Garde du père de Daenerys, est le grand-oncle de Lynce.",
+   "quote": "La petite-nièce du Taureau Blanc qui commandait la Garde de votre père."
+  },
+  {
+   "subject": "premiere-epouse-de-jorah",
+   "type": "événement",
+   "text": "Glover de Motte-la-Forêt, mariée à Jorah une dizaine d'années, elle est morte après trois fausses couches, la dernière lui ayant été fatale.",
+   "quote": "Trois fausses couches la privèrent de me donner un héritier"
+  },
+  {
+   "subject": "pere-de-jorah",
+   "type": "événement",
+   "text": "Il avait fait épouser à Jorah une Glover, puis il a pris le noir.",
+   "quote": "mon père ayant pris le noir"
+  },
+  {
+   "subject": "tregar-ormollen",
+   "type": "statut",
+   "text": "Prince négociant chez qui, selon Jorah, Lynce est allée loger.",
+   "quote": "alla loger chez un prince négociant nommé Tregar Ormollen"
+  },
+  {
+   "subject": "doreah",
+   "type": "événement",
+   "text": "Minée par la fièvre, elle meurt pendant la marche dans le désert, Daenerys refusant de l'abandonner.",
+   "quote": "Doreah, minée par la fièvre, ne cessait d’empirer."
+  },
+  {
+   "subject": "irri",
+   "type": "trait",
+   "text": "Elle juge que personne ne devrait vivre plus que ses dents et craint les spectres de la cité morte.",
+   "quote": "Personne ne devrait vivre plus que ses dents."
+  },
+  {
+   "subject": "jhiqui",
+   "type": "trait",
+   "text": "Elle affirme que les mauvais fantômes festoient la nuit quand les dieux sont partis.",
+   "quote": "Quand les dieux sont partis, les mauvais fantômes festoient la nuit."
+  },
+  {
+   "subject": "aggo",
+   "type": "événement",
+   "text": "Il explore le sud-ouest, stérile et calciné, où il trouve deux cités mortes semblables à Vaes Tolorro et un bracelet de fer serti d'une opale de feu.",
+   "quote": "Le sud-ouest était, selon ses dires, stérile et calciné."
+  },
+  {
+   "subject": "rakharo",
+   "type": "rumeur",
+   "text": "Selon Rakharo, qui l'a juré, le désert au sud s'étend jusqu'au rivage de l'océan ; il dit y avoir vu le squelette d'un dragon colossal.",
+   "quote": "Il avait aussi rencontré le squelette d’un dragon, jura-t-il"
+  },
+  {
+   "subject": "jhogo",
+   "type": "événement",
+   "text": "Parti vers le sud-est, il revient de Qarth avec trois habitants de la ville qui veulent voir Daenerys.",
+   "quote": "j’arrive de la grande ville de Qarth avec trois de ses habitants"
+  },
+  {
+   "subject": "pono",
+   "type": "statut",
+   "text": "Ancien ko de Drogo devenu khal, il a abandonné Drogo le premier et mené dix mille guerriers vers les ports de traite.",
+   "quote": "Il a été le premier à abandonner Drogo. Dix mille guerriers l’ont suivi."
+  },
+  {
+   "subject": "ko-jhaquo",
+   "type": "statut",
+   "text": "Khal que Jorah juge, comme Pono, dangereux pour Daenerys.",
+   "quote": "Ou Khal Jhaqo, ou aucun des autres."
+  },
+  {
+   "subject": "drogon",
+   "type": "trait",
+   "text": "Dragon noir aux écailles flammées de vive écarlate sur les ailes et les cornes ; Aggo y voit Balerion ressuscité.",
+   "quote": "c’est Balerion ressuscité"
+  },
+  {
+   "subject": "rhaegal",
+   "type": "trait",
+   "text": "Dragon vert, nommé en souvenir de Rhaegar ; il tente de voler sous la tente et retombe.",
+   "quote": "Le vert s’appellera Rhaegal"
+  },
+  {
+   "subject": "viserion",
+   "type": "trait",
+   "text": "Dragon crème-et-or, nommé d'après Viserys ; il se perche sur l'épaule de Daenerys et siffle dans la cité morte.",
+   "quote": "Le crème-et-or, je le baptise Viserion."
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "relation",
+   "text": "Daenerys le juge cruel et froussard, mais le reste son frère ; son souvenir lui apprend que les dragons mangent la viande cuite.",
+   "quote": "Tout cruel et mauviette et froussard qu’il était"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Mort sans avoir jamais coupé sa chevelure, il est pour Daenerys le soleil étoilé de sa vie ; elle porte la fourrure du lion blanc qu'il a tué.",
+   "quote": "mort sans avoir jamais coupé sa chevelure"
+  },
+  {
+   "subject": "willem-darry",
+   "type": "événement",
+   "text": "Il lui a été enlevé, miné par la maladie, alors qu'elle était encore toute jeune.",
+   "quote": "lui avait été ravi, miné par son mal"
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "rumeur",
+   "text": "Selon Daenerys, la maegi lui avait prédit qu'elle ne porterait plus d'enfant vivant.",
+   "quote": "elle ne porterait plus d’enfant vivant"
+  },
+  {
+   "subject": "aegon-le-conquerant",
+   "type": "trait",
+   "text": "Il montait le dragon Balerion, la Terreur noire.",
+   "quote": "Aegon Balerion, la Terreur noire"
+  },
+  {
+   "subject": "visenya",
+   "type": "trait",
+   "text": "Elle montait le dragon Vhagar.",
+   "quote": "Visenya montait Vhagar"
+  },
+  {
+   "subject": "rhaenys-cavaliere-de-meraxes",
+   "type": "trait",
+   "text": "Elle montait le dragon Meraxès.",
+   "quote": "Rhaenys Meraxès"
+  },
+  {
+   "subject": "vhagar",
+   "type": "rumeur",
+   "text": "On raconte que son souffle pouvait faire fondre l'armure d'un chevalier et en cuire le porteur.",
+   "quote": "faire fondre une armure de chevalier"
+  },
+  {
+   "subject": "meraxes",
+   "type": "rumeur",
+   "text": "On raconte qu'il gobait les chevaux comme un rien.",
+   "quote": "Meraxès gobait les chevaux comme un rien"
+  },
+  {
+   "subject": "balerion",
+   "type": "rumeur",
+   "text": "On raconte qu'il vomissait des flammes aussi noires que ses écailles et que son ombre couvrait une ville entière.",
+   "quote": "vomissait des flammes aussi noires que ses écailles"
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "événement",
+   "text": "Il s'est rebellé contre l'Usurpateur ; la bataille finale a eu lieu à Pyk, où les pierriers de Robert ont ouvert la brèche.",
+   "quote": "lord Balon Greyjoy se rebella contre l’Usurpateur"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Ami de l'Usurpateur, il a convoqué le ban de Winterfell contre Balon Greyjoy, puis a marché sur l'île-aux-Ours.",
+   "quote": "son ami Ned Stark convoqua le ban de Winterfell"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Après sa victoire sur Balon Greyjoy, il a fait donner un tournoi sous les remparts de Port-Lannis.",
+   "quote": "Robert fit donner un tournoi sous les remparts de Port-Lannis"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Jorah a rompu neuf lances indécises contre lui lors de la dernière épreuve du tournoi.",
+   "quote": "je rompis neuf lances indécises contre Jaime Lannister"
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "événement",
+   "text": "Il a été démonté par Jorah lors du tournoi de Port-Lannis.",
+   "quote": "Lord Jason Mallister tomba devant moi"
+  },
+  {
+   "subject": "yohn-royce",
+   "type": "événement",
+   "text": "Il a été démonté par Jorah au même tournoi.",
+   "quote": "Yohn Royce le Bronzé"
+  },
+  {
+   "subject": "ryman-frey",
+   "type": "événement",
+   "text": "Il a été battu par Jorah au tournoi, avant son frère Hosteen.",
+   "quote": "Ser Ryman Frey puis son frère, ser Hosteen"
+  },
+  {
+   "subject": "hosteen-frey",
+   "type": "relation",
+   "text": "Frère de ser Ryman, battu par Jorah au tournoi.",
+   "quote": "Ser Ryman Frey puis son frère, ser Hosteen"
+  },
+  {
+   "subject": "lord-whent-le-sanglier",
+   "type": "événement",
+   "text": "Surnommé le Sanglier, il a été battu par Jorah au tournoi.",
+   "quote": "lord Whent le Sanglier"
+  },
+  {
+   "subject": "boros",
+   "type": "événement",
+   "text": "Chevalier de la Garde, il a été démonté par Jorah au tournoi.",
+   "quote": "même ser Boros Blount, de la Garde"
+  },
+  {
+   "subject": "pyat-pree",
+   "type": "trait",
+   "text": "Teint pâle, lèvres bleues, il parle dothrak et se présente comme grand conjurateur.",
+   "quote": "Je suis le grand conjurateur Pyat Pree."
+  },
+  {
+   "subject": "xaro-xhoan-daxos",
+   "type": "trait",
+   "text": "Chauve, les narines ornées de joyaux, il parle le valyrien des cités libres et se dit prince négociant de Qarth, l'un des Treize.",
+   "quote": "Je suis Xaro Xhoan Daxos des Treize, prince négociant de Qarth."
+  },
+  {
+   "subject": "quaithe",
+   "type": "trait",
+   "text": "Femme masquée de bois laqué qui parle la langue des Sept Couronnes ; elle dit chercher des dragons avec ses compagnons.",
+   "quote": "Nous sommes à la recherche des dragons."
+  }
  ],
  "houses": [
-  {"id": "targaryen", "fact": "Par le passé, les Targaryens guerroyaient montés sur leurs dragons ; les dragons d'Aegon portaient des noms de dieux valyriens.", "quote": "Les dragons d’Aegon portaient les noms des dieux de l’antique Valyria"},
-  {"id": "mormont", "fact": "Jorah est le seigneur légitime de l'île-aux-Ours, dont la demeure est bâtie de rondins.", "quote": "légitime maître et seigneur de l’île-aux-Ours", "seat": "ile-aux-ours"},
-  {"id": "hightower", "fact": "Maison très ancienne, riche et hautaine, de Villevieille.", "quote": "issue d’une maison fort ancienne, fort riche et des plus hautaine", "seat": "villevieille"},
-  {"id": "glover", "fact": "Une Glover de Motte-la-Forêt fut la première épouse de Jorah.", "quote": "une Glover de Motte-la-Forêt", "seat": "motte-la-foret"}
+  {
+   "id": "targaryen",
+   "fact": "Par le passé, les Targaryens guerroyaient montés sur leurs dragons ; les dragons d'Aegon portaient des noms de dieux valyriens.",
+   "quote": "Les dragons d’Aegon portaient les noms des dieux de l’antique Valyria"
+  },
+  {
+   "id": "mormont",
+   "fact": "Jorah est le seigneur légitime de l'île-aux-Ours, dont la demeure est bâtie de rondins.",
+   "quote": "légitime maître et seigneur de l’île-aux-Ours",
+   "seat": "ile-aux-ours"
+  },
+  {
+   "id": "hightower",
+   "fact": "Maison très ancienne, riche et hautaine, de Villevieille.",
+   "quote": "issue d’une maison fort ancienne, fort riche et des plus hautaine",
+   "seat": "villevieille"
+  },
+  {
+   "id": "glover",
+   "fact": "Une Glover de Motte-la-Forêt fut la première épouse de Jorah.",
+   "quote": "une Glover de Motte-la-Forêt",
+   "seat": "motte-la-foret"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Les Dothrakis nomment la comète shierak qiya, l'Étoile sanglante, et certains vieux y voient un présage funeste.", "quote": "Les vieux ronchonnaient qu’elle était un présage funeste"},
-  {"text": "Daenerys voit dans la comète le héraut proclamant sa venue, envoyé par les dieux pour lui montrer la voie.", "quote": "C’est le héraut proclamant ma venue"},
-  {"text": "Les Dothrakis, terrifiés, chuchotent que la comète les mène en enfer.", "quote": "la comète les menait en enfer"},
-  {"text": "La maegi Mirri Maz Duur avait prédit à Daenerys qu'elle ne porterait plus d'enfant vivant.", "quote": "elle ne porterait plus d’enfant vivant"},
-  {"text": "Daenerys rêve qu'elle chevauche avec Drogo, non des chevaux mais des dragons.", "quote": "ils montaient tous deux non des chevaux mais des dragons"}
+  {
+   "text": "Les Dothrakis nomment la comète shierak qiya, l'Étoile sanglante, et certains vieux y voient un présage funeste.",
+   "quote": "Les vieux ronchonnaient qu’elle était un présage funeste"
+  },
+  {
+   "text": "Daenerys voit dans la comète le héraut proclamant sa venue, envoyé par les dieux pour lui montrer la voie.",
+   "quote": "C’est le héraut proclamant ma venue"
+  },
+  {
+   "text": "Les Dothrakis, terrifiés, chuchotent que la comète les mène en enfer.",
+   "quote": "la comète les menait en enfer"
+  },
+  {
+   "text": "La maegi Mirri Maz Duur avait prédit à Daenerys qu'elle ne porterait plus d'enfant vivant.",
+   "quote": "elle ne porterait plus d’enfant vivant"
+  },
+  {
+   "text": "Daenerys rêve qu'elle chevauche avec Drogo, non des chevaux mais des dragons.",
+   "quote": "ils montaient tous deux non des chevaux mais des dragons"
+  }
  ],
  "reader_inferences": [
-  {"text": "Le père de Jorah, qui a pris le noir, pourrait être le lord Commandant Mormont de la Garde de Nuit.", "subjects": ["pere-de-jorah", "mormont", "jorah-mormont"], "evidence": ["B1C00", "B1C03", "B2C12"], "note": "Le chapitre ne le dit pas : même maison, même ours noir, et le lord Commandant porte le nom de Mormont."},
-  {"text": "Les expédients dont Jorah a honte seraient la vente de braconniers à un esclavagiste, motif de sa disgrâce évoqué plus tôt.", "subjects": ["jorah-mormont"], "evidence": ["B1C03", "B2C12"], "note": "Jorah dit seulement avoir recouru à des expédients contre de l'or."}
+  {
+   "text": "Le père de Jorah, qui a pris le noir, pourrait être le lord Commandant Mormont de la Garde de Nuit.",
+   "subjects": [
+    "jorah-mormont",
+    "mormont",
+    "pere-de-jorah"
+   ],
+   "evidence": [
+    "B1C00",
+    "B1C03",
+    "B2C12"
+   ],
+   "note": "Le chapitre ne le dit pas : même maison, même ours noir, et le lord Commandant porte le nom de Mormont."
+  },
+  {
+   "text": "Les expédients dont Jorah a honte seraient la vente de braconniers à un esclavagiste, motif de sa disgrâce évoqué plus tôt.",
+   "subjects": [
+    "jorah-mormont"
+   ],
+   "evidence": [
+    "B1C03",
+    "B2C12"
+   ],
+   "note": "Jorah dit seulement avoir recouru à des expédients contre de l'or."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "leyton-hightower",
+   "rel": "parent",
+   "b": "lynce",
+   "text": "Lynce est la dernière fille de lord Leyton Hightower.",
+   "quote": "elle était la dernière fille de lord Leyton Hightower de Villevieille"
+  },
+  {
+   "a": "jorah-mormont",
+   "rel": "conjoint",
+   "b": "lynce",
+   "text": "Jorah a épousé Lynce Hightower le soir du tournoi.",
+   "quote": "un gouffre de dépenses que je ne pouvais assumer ni combler"
+  },
+  {
+   "a": "jorah-mormont",
+   "rel": "conjoint",
+   "b": "premiere-epouse-de-jorah",
+   "note": "veuf",
+   "text": "Jorah a été marié une dizaine d'années à une Glover, morte depuis.",
+   "quote": "Trois fausses couches la privèrent de me donner un héritier"
+  },
+  {
+   "a": "pere-de-jorah",
+   "rel": "parent",
+   "b": "jorah-mormont",
+   "text": "Le père de Jorah a pris le noir.",
+   "quote": "mon père ayant pris le noir"
+  },
+  {
+   "a": "ryman-frey",
+   "rel": "fratrie",
+   "b": "hosteen-frey",
+   "text": "Ser Hosteen est le frère de ser Ryman Frey.",
+   "quote": "Ser Ryman Frey puis son frère, ser Hosteen"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "Tout cruel et mauviette et froussard qu’il était"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "conjoint",
+   "b": "khal-drogo",
+   "note": "veuve",
+   "text": "Khal Drogo est le mari mort de Daenerys.",
+   "quote": "venus au monde par la mort de son mari, de son fils avorté"
+  }
+ ]
 }

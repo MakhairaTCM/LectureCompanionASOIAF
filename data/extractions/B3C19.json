@@ -1,110 +1,609 @@
 {
-  "id": "B3C19",
-  "book": 3,
-  "chapter": 19,
-  "pov": "tyrion-lannister",
-  "pov_label": "Tyrion",
-  "summary_short": "Au Conseil restreint, lord Tywin fait valider plusieurs décisions, puis ordonne en privé à Tyrion d'épouser Sansa Stark et à Cersei de se remarier.",
-  "summary": "Lord Tywin préside le Conseil restreint, en présence des lords Tyrell, Redwyne et Rowan, du Grand Septon et du Grand Mestre Pycelle. Varys annonce une victoire de lord Randyll sur Robett Glover, qui se replie vers Harrenhal. Le Conseil débat de l'offre d'alliance de Balon Greyjoy, que Tywin juge préférable de ne pas accepter pour le moment. Littlefinger propose de gagner le Val pour épouser Lysa Arryn, et le Conseil approuve. Tyrion est nommé grand argentier à la place de Littlefinger. L'arrivée prochaine de trois cents Dorniens, venus à l'invitation du roi, tend Mace Tyrell, puis les dépouilles des ennemis vaincus sont réparties. Tywin décide que les déserteurs du Guet seront mutilés plutôt qu'envoyés au Mur. Resté seul avec ses enfants et Kevan, Tywin ordonne à Cersei de se remarier, puis à Tyrion d'épouser Sansa Stark afin de prendre appui sur le Nord. Il annonce aussi que Robb Stark a épousé une autre femme que celle promise aux Frey.",
-  "locations": [
-    {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "zone", "note": "Conseil restreint, salle non nommée", "quote": "Tout Port-Réal priera pour votre succès."},
-    {"place_id": "sombreval", "name": "Sombreval", "role": "mentionné", "precision": "zone", "quote": "a surpris Robett Glover aux environs de Sombreval"},
-    {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "se replie dans le plus saignant désordre sur Harrenhal"},
-    {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "Il a couru se retrancher à Vivesaigues avec son butin"},
-    {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "les Fer-nés tiennent Moat Cailin"},
-    {"place_id": "les-eyrie", "name": "Les Eyrié", "role": "mentionné", "precision": "exacte", "quote": "Il lui arrivait encore de rêver aux cachots célestes des Eyrié"},
-    {"place_id": "falaise", "name": "Falaise", "role": "mentionné", "precision": "exacte", "quote": "leur Falaise plus une ruine qu'une forteresse"},
-    {"place_id": "dent-d-or", "name": "la Dent d'Or", "role": "mentionné", "precision": "exacte", "quote": "il rejoindra ser Forley Prestre à la Dent d'Or"},
-    {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "en train de regrouper à Port-Lannis les vestiges de l'armée"},
-    {"place_id": "castamere", "name": "Castamere", "role": "souvenir", "precision": "exacte", "quote": "exterminé les altiers Reyne de Castamere"},
-    {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Nous avons récemment reçu du Mur des messages alarmants."},
-    {"place_id": "lancehelion", "name": "Lancehélion", "role": "mentionné", "precision": "exacte", "quote": "un corbeau nous est arrivé de Lancehélion"}
-  ],
-  "movement": null,
-  "characters": [
-    {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, nommé grand argentier, destiné à épouser Sansa"},
-    {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "préside le Conseil, impose les mariages"},
-    {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine régente, sommée de se remarier"},
-    {"id": "kevan-lannister", "name": "ser Kevan", "present": true, "role": "appuie son frère au Conseil"},
-    {"id": "varys", "name": "Varys", "present": true, "role": "rapporte les nouvelles"},
-    {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "propose d'épouser Lysa Arryn"},
-    {"id": "mace-tyrell", "name": "lord Mace Tyrell", "present": true, "role": "obtient la plus riche part des dépouilles"},
-    {"id": "paxter-redwyne", "name": "lord Paxter Redwyne", "present": true, "role": "favorable à l'alliance avec Greyjoy"},
-    {"id": "lord-rowan", "name": "lord Mathis Rowan", "present": true, "role": "pose des questions précises"},
-    {"id": "grand-septon", "name": "le Grand Septon", "present": true, "role": "bénit les projets"},
-    {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "annonce les Dorniens"},
-    {"id": "randyll-tarly", "name": "lord Randyll", "present": false, "role": "vainqueur près de Sombreval"},
-    {"id": "robett-glover", "name": "Robett Glover", "present": false, "role": "défait, se replie"},
-    {"id": "helman-tallhart", "name": "ser Helman Tallhart", "present": false, "role": "signalé mort"},
-    {"id": "gregor-clegane", "name": "ser Gregor", "present": false, "role": "attendu sur la route de Robett Glover"},
-    {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "roi, retranché à Vivesaigues"},
-    {"id": "balon-greyjoy", "name": "Balon Greyjoy", "present": false, "role": "se proclame roi, propose une alliance"},
-    {"id": "lysa", "name": "Lysa Arryn", "present": false, "role": "dame des Eyrié, future épouse visée"},
-    {"id": "robert-arryn", "name": "lord Robert", "present": false, "role": "seigneur des Eyrié, enfant"},
-    {"id": "sansa-stark", "name": "Sansa Stark", "present": false, "role": "destinée à Tyrion"},
-    {"id": "willos-tyrell", "name": "Willos Tyrell", "present": false, "role": "héritier de Hautjardin, parti proposé à Cersei"},
-    {"id": "garlan-tyrell", "name": "ser Garlan", "present": false, "role": "reçoit Rubriant"},
-    {"id": "alester-florent", "name": "lord Alester Florent", "present": false, "role": "dépouillé de ses terres"},
-    {"id": "doran-martell", "name": "le prince Doran", "present": false, "role": "attendu à Port-Réal"},
-    {"id": "tyrek", "name": "Tyrek", "present": false, "role": "cousin disparu"},
-    {"id": "ser-addam", "name": "ser Addam", "present": false, "role": "commande le Guet"},
-    {"id": "daven-lannister", "name": "ser Daven", "present": false, "role": "regroupe l'armée de l'ouest"},
-    {"id": "forley-prester", "name": "ser Forley Prestre", "present": false, "role": "tient la Dent d'Or"},
-    {"id": "gawen-westerling", "name": "lord Gawen Ouestrelin", "present": false, "role": "père de la nouvelle épouse de Robb"},
-    {"id": "jeyne-westerling", "name": "Jeyne Ouestrelin", "present": false, "role": "épouse de Robb Stark"},
-    {"id": "sibylle-westerling", "name": "lady Sibylle", "present": false, "role": "épouse de lord Gawen"},
-    {"id": "shae", "name": "Shae", "present": false, "role": "amante de Tyrion"},
-    {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "cité comme allié possible"}
-  ],
-  "facts": [
-    {"subject": "tyrion-lannister", "type": "statut", "text": "Tyrion s'est fait attribuer de force l'ancienne place de Pycelle au bas de la table du Conseil.", "quote": "s'était fait de vive force adjuger l'ancienne place de Pycelle"},
-    {"subject": "mestre-pycelle", "type": "statut", "text": "Pycelle est très affaibli physiquement et siège à côté de Cersei.", "quote": "Réduit à un squelette poussif"},
-    {"subject": "varys", "type": "événement", "text": "Varys annonce que lord Randyll a surpris Robett Glover près de Sombreval et l'a acculé à la mer ; les troupes du roi l'ont emporté malgré de lourdes pertes.", "quote": "a surpris Robett Glover aux environs de Sombreval et l'a acculé à la mer"},
-    {"subject": "helman-tallhart", "type": "événement", "text": "La mort de ser Helman Tallhart est signalée, avec celle d'un millier d'hommes.", "quote": "On signale la mort de ser Helman Tallhart et d'un millier d'autres."},
-    {"subject": "robett-glover", "type": "statut", "text": "Robett Glover se replie vers Harrenhal avec les survivants.", "quote": "se replie dans le plus saignant désordre sur Harrenhal"},
-    {"subject": "robb-stark", "type": "statut", "text": "Selon Tywin, Robb Stark s'est retranché à Vivesaigues avec son butin, abandonnant les châteaux pris dans l'ouest.", "quote": "abandonnant les châteaux dont il s'était emparé dans l'ouest"},
-    {"subject": "daven-lannister", "type": "statut", "text": "Ser Daven regroupe à Port-Lannis les restes de l'armée de son père, avant de rejoindre ser Forley à la Dent d'Or.", "quote": "Notre cousin ser Daven est en train de regrouper à Port-Lannis"},
-    {"subject": "balon-greyjoy", "type": "événement", "text": "Balon Greyjoy, qui s'intitule roi des Îles et du Nord, propose une alliance : la Couronne reconnaîtrait sa royauté et lui garantirait les terres au nord du Neck.", "quote": "Que nous reconnaissions sa royauté et lui garantissions la possession de toutes les terres sises au nord du Neck."},
-    {"subject": "tywin-lannister", "type": "relation", "text": "Tywin refuse de payer l'alliance Greyjoy, puisque celui-ci combat déjà les Stark, et préfère attendre une solution plus satisfaisante.", "quote": "La meilleure conduite à suivre envers notre sire de Pyk est de ne rien faire"},
-    {"subject": "balon-greyjoy", "type": "statut", "text": "Selon Tywin, les Fer-nés tiennent Moat Cailin, Motte-la-Forêt et la plus grande partie des Roches, et leurs navires dominent la mer du Crépuscule.", "quote": "les Fer-nés tiennent Moat Cailin, Motte-la-Forêt, la plus grande partie des Roches"},
-    {"subject": "petyr-baelish", "type": "événement", "text": "Littlefinger propose de gagner le Val pour épouser Lysa Arryn et en remettre le contrôle à la Couronne sans combat ; le Conseil l'approuve.", "quote": "je m'offre à gagner le Val pour y courtiser et conquérir la lady Lysa"},
-    {"subject": "petyr-baelish", "type": "statut", "text": "Littlefinger est seigneur d'Harrenhal, titre qui rend ce mariage concevable.", "quote": "une union entre la dame des Eyrié et le sire d'Harrenhal n'est plus si inconcevable"},
-    {"subject": "petyr-baelish", "type": "statut", "text": "Littlefinger compte partir dès le lendemain sur une galère braavosienne, le Roi Triton.", "quote": "Dès demain, si les vents le permettent."},
-    {"subject": "tywin-lannister", "type": "relation", "text": "Si Lysa épouse Littlefinger et revient dans la paix du roi, Tywin rendra à lord Robert son titre de gouverneur de l'Est.", "quote": "nous restituerons à lord Robert son titre de gouverneur de l'Est"},
-    {"subject": "tyrion-lannister", "type": "événement", "text": "Tyrion est désigné grand argentier pour remplacer Littlefinger ; il soupçonne un piège.", "quote": "Tu nous feras un grand argentier splendide, Tyrion"},
-    {"subject": "tyrion-lannister", "type": "relation", "text": "Tyrion se méfie de Littlefinger et dit qu'il vendra les Lannister comme il a vendu Ned Stark.", "quote": "Il nous vendra tout aussi vite."},
-    {"subject": "doran-martell", "type": "événement", "text": "Trois cents Dorniens chevauchent vers Port-Réal pour le mariage du roi ; le prince Doran vient à l'invitation de Joffrey, pour siéger au Conseil et réclamer justice pour le meurtre de sa sœur Elia et de ses enfants.", "quote": "trois cents Dorniens chevauchent vers Port-Réal"},
-    {"subject": "mace-tyrell", "type": "relation", "text": "Mace Tyrell réagit avec raideur à l'arrivée des Dorniens, demandant qu'ils sollicitent l'autorisation de traverser le Bief.", "quote": "Ils ne m'ont pas demandé l'autorisation de traverser mes terres."},
-    {"subject": "mace-tyrell", "type": "événement", "text": "Mace Tyrell reçoit les terres et châteaux de lord Alester Florent, et Rubriant est attribué à ser Garlan.", "quote": "Tyrell réclama les terres et châteaux de lord Alester Florent"},
-    {"subject": "garlan-tyrell", "type": "statut", "text": "Ser Garlan reçoit Rubriant, ses terres et ses revenus.", "quote": "lord Tywin attribua Rubriant, ses terres et revenus, au cadet Tyrell, ser Garlan"},
-    {"subject": "paxter-redwyne", "type": "événement", "text": "Lord Redwyne obtient trente ans d'exonération de taxes sur ses vins de La Treille.", "quote": "trente années d'exonération des taxes"},
-    {"subject": "ser-addam", "type": "événement", "text": "Ser Addam a retrouvé certains cristaux de la tiare du Grand Septon ; les voleurs ont dispersé les pierres et fondu l'or.", "quote": "Ser Addam a retrouvé certains des cristaux de la tiare du Grand Septon."},
-    {"subject": "tywin-lannister", "type": "événement", "text": "Tywin ordonne de briser les genoux des déserteurs du Guet plutôt que de les envoyer au Mur.", "quote": "Brisez-leur les genoux à coups de marteau."},
-    {"subject": "varys", "type": "rumeur", "text": "Varys rapporte des messages alarmants du Mur faisant état de mouvements de sauvageons.", "quote": "Nous avons récemment reçu du Mur des messages alarmants."},
-    {"subject": "tywin-lannister", "type": "relation", "text": "Tywin envisage Mance Rayder comme un possible allié et refuse de secourir le Nord.", "quote": "ce Mance Rayder pourrait en définitive se révéler un précieux allié"},
-    {"subject": "varys", "type": "rumeur", "text": "Varys fait état d'un dragon à trois têtes éclos à Qarth, d'après des marins.", "quote": "un dragon tricéphale est éclos à Qarth"},
-    {"subject": "tyrek", "type": "statut", "text": "Tyrek reste introuvable.", "quote": "notre bien-aimé Tyrek s'est bel et bien évaporé"},
-    {"subject": "kevan-lannister", "type": "rumeur", "text": "Kevan dit que Littlefinger l'a informé d'un complot Tyrell pour emmener Sansa à Hautjardin et la marier à Willos.", "quote": "d'un complot Tyrell pour nous subtiliser Sansa Stark"},
-    {"subject": "tywin-lannister", "type": "événement", "text": "Tywin décide de couper l'herbe sous le pied des Tyrell en mariant Cersei à l'héritier de Hautjardin et Sansa à Tyrion.", "quote": "Il faut lui couper l'herbe sous le pied."},
-    {"subject": "cersei-lannister", "type": "événement", "text": "Cersei refuse d'abord le remariage, puis cède en partie et demande quelques jours de réflexion ; elle se retire avec raideur.", "quote": "Je ne me remarierai pas !"},
-    {"subject": "tywin-lannister", "type": "relation", "text": "Tywin dit qu'un remariage et de nouveaux enfants de Cersei contrediront les rumeurs d'inceste répandues par Stannis.", "quote": "Chaque enfant que tu mettras au monde cinglera Stannis d'un nouveau démenti public."},
-    {"subject": "willos-tyrell", "type": "trait", "text": "Willos Tyrell est décrit comme affable, épris de lecture et d'astrologie, éleveur de limiers, de faucons et de chevaux.", "quote": "épris de lecture et d'astrologie"},
-    {"subject": "tyrion-lannister", "type": "événement", "text": "Tywin ordonne à Tyrion d'épouser Sansa Stark, en lui donnant pour tâche de la prendre pour consommer le mariage, et lui fait miroiter Winterfell.", "quote": "Tu vas épouser Sansa Stark, Tyrion."},
-    {"subject": "tywin-lannister", "type": "relation", "text": "Tywin explique que Sansa est la clef du Nord et qu'un fils d'elle pourrait revendiquer Winterfell ; il refuse de l'envoyer à Vivesaigues ou au nord.", "quote": "la clef du Nord s'appelle Sansa Stark"},
-    {"subject": "tyrion-lannister", "type": "relation", "text": "Tyrion songe à Shae, qui n'apprécierait pas ce mariage.", "quote": "il y avait Shae"},
-    {"subject": "tywin-lannister", "type": "relation", "text": "Tywin rappelle avoir proposé Tyrion à plusieurs maisons, qui ont toutes refusé ; Hoster Tully voulait un homme entier pour Lysa.", "quote": "il me répliqua qu'il voulait pour elle un homme entier"},
-    {"subject": "robb-stark", "type": "événement", "text": "Tywin révèle que Robb Stark a épousé la fille aînée de lord Gawen Ouestrelin, nommée Jeyne, au lieu de la Frey promise.", "quote": "Le Jeune Loup a pris pour femme la fille aînée de Gawen Ouestrelin."},
-    {"subject": "jeyne-westerling", "type": "trait", "text": "Jeyne Ouestrelin a seize ans et passe pour une enfant délicieuse, mais de sang jugé douteux par Kevan.", "quote": "Une pucelle de seize ans, nommée Jeyne"},
-    {"subject": "sibylle-westerling", "type": "relation", "text": "Selon Kevan, lady Sibylle descend d'un marchand d'épices et d'une prêtresse venue de l'est.", "quote": "le grand-père de lady Sibylle vendait du poivre et du safran"},
-    {"subject": "tywin-lannister", "type": "trait", "text": "Tywin a jadis exterminé les Reyne de Castamere et les Tarbeck, et fait jouer « Les Pluies de Castamere » à lord Farman pour le soumettre.", "quote": "carrément exterminé les altiers Reyne de Castamere"},
-    {"subject": "tywin-lannister", "type": "trait", "text": "Tywin laisse entendre que les Ouestrelin ont conscience du sort de Castamere et réagit à peine à leur trahison.", "quote": "Ils ont parfaitement conscience de Castamere, je te l'affirme."}
-  ],
-  "houses": [],
-  "control": [],
-  "omens": [],
-  "reader_inferences": [
-    {"text": "Tywin dit qu'une solution plus satisfaisante que l'alliance Greyjoy se présentera peut-être, et Tyrion se souvient de ses lettres écrites la nuit.", "subjects": ["tywin-lannister"], "evidence": ["B3C19"], "note": "Tywin cache un plan non nommé, évoqué à propos de plumes et de corbeaux."},
-    {"text": "Tywin semble peu affecté par le mariage de Robb et laisse entendre qu'il en tirera parti.", "subjects": ["tywin-lannister", "robb-stark"], "evidence": ["B3C19"], "note": "Il promet que la Frey restera stérile, et dit que les Ouestrelin connaissent Castamere."}
-  ],
-  "identity_links": []
+ "id": "B3C19",
+ "book": 3,
+ "chapter": 19,
+ "pov": "tyrion-lannister",
+ "pov_label": "Tyrion",
+ "summary_short": "Au Conseil restreint, lord Tywin fait valider plusieurs décisions, puis ordonne en privé à Tyrion d'épouser Sansa Stark et à Cersei de se remarier.",
+ "summary": "Lord Tywin préside le Conseil restreint, en présence des lords Tyrell, Redwyne et Rowan, du Grand Septon et du Grand Mestre Pycelle. Varys annonce une victoire de lord Randyll sur Robett Glover, qui se replie vers Harrenhal. Le Conseil débat de l'offre d'alliance de Balon Greyjoy, que Tywin juge préférable de ne pas accepter pour le moment. Littlefinger propose de gagner le Val pour épouser Lysa Arryn, et le Conseil approuve. Tyrion est nommé grand argentier à la place de Littlefinger. L'arrivée prochaine de trois cents Dorniens, venus à l'invitation du roi, tend Mace Tyrell, puis les dépouilles des ennemis vaincus sont réparties. Tywin décide que les déserteurs du Guet seront mutilés plutôt qu'envoyés au Mur. Resté seul avec ses enfants et Kevan, Tywin ordonne à Cersei de se remarier, puis à Tyrion d'épouser Sansa Stark afin de prendre appui sur le Nord. Il annonce aussi que Robb Stark a épousé une autre femme que celle promise aux Frey.",
+ "locations": [
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Conseil restreint, salle non nommée",
+   "quote": "Tout Port-Réal priera pour votre succès."
+  },
+  {
+   "place_id": "sombreval",
+   "name": "Sombreval",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "a surpris Robett Glover aux environs de Sombreval"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "se replie dans le plus saignant désordre sur Harrenhal"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il a couru se retrancher à Vivesaigues avec son butin"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les Fer-nés tiennent Moat Cailin"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "Les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il lui arrivait encore de rêver aux cachots célestes des Eyrié"
+  },
+  {
+   "place_id": "falaise",
+   "name": "Falaise",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "leur Falaise plus une ruine qu'une forteresse"
+  },
+  {
+   "place_id": "dent-d-or",
+   "name": "la Dent d'Or",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "il rejoindra ser Forley Prestre à la Dent d'Or"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "en train de regrouper à Port-Lannis les vestiges de l'armée"
+  },
+  {
+   "place_id": "castamere",
+   "name": "Castamere",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "exterminé les altiers Reyne de Castamere"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Nous avons récemment reçu du Mur des messages alarmants."
+  },
+  {
+   "place_id": "lancehelion",
+   "name": "Lancehélion",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "un corbeau nous est arrivé de Lancehélion"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, nommé grand argentier, destiné à épouser Sansa"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "préside le Conseil, impose les mariages"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine régente, sommée de se remarier"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": true,
+   "role": "appuie son frère au Conseil"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "rapporte les nouvelles"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "propose d'épouser Lysa Arryn"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "lord Mace Tyrell",
+   "present": true,
+   "role": "obtient la plus riche part des dépouilles"
+  },
+  {
+   "id": "paxter-redwyne",
+   "name": "lord Paxter Redwyne",
+   "present": true,
+   "role": "favorable à l'alliance avec Greyjoy"
+  },
+  {
+   "id": "lord-rowan",
+   "name": "lord Mathis Rowan",
+   "present": true,
+   "role": "pose des questions précises"
+  },
+  {
+   "id": "grand-septon",
+   "name": "le Grand Septon",
+   "present": true,
+   "role": "bénit les projets"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "annonce les Dorniens"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Randyll",
+   "present": false,
+   "role": "vainqueur près de Sombreval"
+  },
+  {
+   "id": "robett-glover",
+   "name": "Robett Glover",
+   "present": false,
+   "role": "défait, se replie"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "ser Helman Tallhart",
+   "present": false,
+   "role": "signalé mort"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor",
+   "present": false,
+   "role": "attendu sur la route de Robett Glover"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "roi, retranché à Vivesaigues"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Balon Greyjoy",
+   "present": false,
+   "role": "se proclame roi, propose une alliance"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa Arryn",
+   "present": false,
+   "role": "dame des Eyrié, future épouse visée"
+  },
+  {
+   "id": "robert-arryn",
+   "name": "lord Robert",
+   "present": false,
+   "role": "seigneur des Eyrié, enfant"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa Stark",
+   "present": false,
+   "role": "destinée à Tyrion"
+  },
+  {
+   "id": "willos-tyrell",
+   "name": "Willos Tyrell",
+   "present": false,
+   "role": "héritier de Hautjardin, parti proposé à Cersei"
+  },
+  {
+   "id": "garlan-tyrell",
+   "name": "ser Garlan",
+   "present": false,
+   "role": "reçoit Rubriant"
+  },
+  {
+   "id": "alester-florent",
+   "name": "lord Alester Florent",
+   "present": false,
+   "role": "dépouillé de ses terres"
+  },
+  {
+   "id": "doran-martell",
+   "name": "le prince Doran",
+   "present": false,
+   "role": "attendu à Port-Réal"
+  },
+  {
+   "id": "tyrek",
+   "name": "Tyrek",
+   "present": false,
+   "role": "cousin disparu"
+  },
+  {
+   "id": "ser-addam",
+   "name": "ser Addam",
+   "present": false,
+   "role": "commande le Guet"
+  },
+  {
+   "id": "daven-lannister",
+   "name": "ser Daven",
+   "present": false,
+   "role": "regroupe l'armée de l'ouest"
+  },
+  {
+   "id": "forley-prester",
+   "name": "ser Forley Prestre",
+   "present": false,
+   "role": "tient la Dent d'Or"
+  },
+  {
+   "id": "lord-westerling",
+   "name": "lord Gawen Ouestrelin",
+   "present": false,
+   "role": "père de la nouvelle épouse de Robb"
+  },
+  {
+   "id": "jeyne-westerling",
+   "name": "Jeyne Ouestrelin",
+   "present": false,
+   "role": "épouse de Robb Stark"
+  },
+  {
+   "id": "sibylle-westerling",
+   "name": "lady Sibylle",
+   "present": false,
+   "role": "épouse de lord Gawen"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": false,
+   "role": "amante de Tyrion"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "cité comme allié possible"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Tyrion s'est fait attribuer de force l'ancienne place de Pycelle au bas de la table du Conseil.",
+   "quote": "s'était fait de vive force adjuger l'ancienne place de Pycelle"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "statut",
+   "text": "Pycelle est très affaibli physiquement et siège à côté de Cersei.",
+   "quote": "Réduit à un squelette poussif"
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Varys annonce que lord Randyll a surpris Robett Glover près de Sombreval et l'a acculé à la mer ; les troupes du roi l'ont emporté malgré de lourdes pertes.",
+   "quote": "a surpris Robett Glover aux environs de Sombreval et l'a acculé à la mer"
+  },
+  {
+   "subject": "helman-tallhart",
+   "type": "événement",
+   "text": "La mort de ser Helman Tallhart est signalée, avec celle d'un millier d'hommes.",
+   "quote": "On signale la mort de ser Helman Tallhart et d'un millier d'autres."
+  },
+  {
+   "subject": "robett-glover",
+   "type": "statut",
+   "text": "Robett Glover se replie vers Harrenhal avec les survivants.",
+   "quote": "se replie dans le plus saignant désordre sur Harrenhal"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Selon Tywin, Robb Stark s'est retranché à Vivesaigues avec son butin, abandonnant les châteaux pris dans l'ouest.",
+   "quote": "abandonnant les châteaux dont il s'était emparé dans l'ouest"
+  },
+  {
+   "subject": "daven-lannister",
+   "type": "statut",
+   "text": "Ser Daven regroupe à Port-Lannis les restes de l'armée de son père, avant de rejoindre ser Forley à la Dent d'Or.",
+   "quote": "Notre cousin ser Daven est en train de regrouper à Port-Lannis"
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "événement",
+   "text": "Balon Greyjoy, qui s'intitule roi des Îles et du Nord, propose une alliance : la Couronne reconnaîtrait sa royauté et lui garantirait les terres au nord du Neck.",
+   "quote": "Que nous reconnaissions sa royauté et lui garantissions la possession de toutes les terres sises au nord du Neck."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin refuse de payer l'alliance Greyjoy, puisque celui-ci combat déjà les Stark, et préfère attendre une solution plus satisfaisante.",
+   "quote": "La meilleure conduite à suivre envers notre sire de Pyk est de ne rien faire"
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "statut",
+   "text": "Selon Tywin, les Fer-nés tiennent Moat Cailin, Motte-la-Forêt et la plus grande partie des Roches, et leurs navires dominent la mer du Crépuscule.",
+   "quote": "les Fer-nés tiennent Moat Cailin, Motte-la-Forêt, la plus grande partie des Roches"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Littlefinger propose de gagner le Val pour épouser Lysa Arryn et en remettre le contrôle à la Couronne sans combat ; le Conseil l'approuve.",
+   "quote": "je m'offre à gagner le Val pour y courtiser et conquérir la lady Lysa"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Littlefinger est seigneur d'Harrenhal, titre qui rend ce mariage concevable.",
+   "quote": "une union entre la dame des Eyrié et le sire d'Harrenhal n'est plus si inconcevable"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Littlefinger compte partir dès le lendemain sur une galère braavosienne, le Roi Triton.",
+   "quote": "Dès demain, si les vents le permettent."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Si Lysa épouse Littlefinger et revient dans la paix du roi, Tywin rendra à lord Robert son titre de gouverneur de l'Est.",
+   "quote": "nous restituerons à lord Robert son titre de gouverneur de l'Est"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion est désigné grand argentier pour remplacer Littlefinger ; il soupçonne un piège.",
+   "quote": "Tu nous feras un grand argentier splendide, Tyrion"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Tyrion se méfie de Littlefinger et dit qu'il vendra les Lannister comme il a vendu Ned Stark.",
+   "quote": "Il nous vendra tout aussi vite."
+  },
+  {
+   "subject": "doran-martell",
+   "type": "événement",
+   "text": "Trois cents Dorniens chevauchent vers Port-Réal pour le mariage du roi ; le prince Doran vient à l'invitation de Joffrey, pour siéger au Conseil et réclamer justice pour le meurtre de sa sœur Elia et de ses enfants.",
+   "quote": "trois cents Dorniens chevauchent vers Port-Réal"
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "relation",
+   "text": "Mace Tyrell réagit avec raideur à l'arrivée des Dorniens, demandant qu'ils sollicitent l'autorisation de traverser le Bief.",
+   "quote": "Ils ne m'ont pas demandé l'autorisation de traverser mes terres."
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "événement",
+   "text": "Mace Tyrell reçoit les terres et châteaux de lord Alester Florent, et Rubriant est attribué à ser Garlan.",
+   "quote": "Tyrell réclama les terres et châteaux de lord Alester Florent"
+  },
+  {
+   "subject": "garlan-tyrell",
+   "type": "statut",
+   "text": "Ser Garlan reçoit Rubriant, ses terres et ses revenus.",
+   "quote": "lord Tywin attribua Rubriant, ses terres et revenus, au cadet Tyrell, ser Garlan"
+  },
+  {
+   "subject": "paxter-redwyne",
+   "type": "événement",
+   "text": "Lord Redwyne obtient trente ans d'exonération de taxes sur ses vins de La Treille.",
+   "quote": "trente années d'exonération des taxes"
+  },
+  {
+   "subject": "ser-addam",
+   "type": "événement",
+   "text": "Ser Addam a retrouvé certains cristaux de la tiare du Grand Septon ; les voleurs ont dispersé les pierres et fondu l'or.",
+   "quote": "Ser Addam a retrouvé certains des cristaux de la tiare du Grand Septon."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tywin ordonne de briser les genoux des déserteurs du Guet plutôt que de les envoyer au Mur.",
+   "quote": "Brisez-leur les genoux à coups de marteau."
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Varys rapporte des messages alarmants du Mur faisant état de mouvements de sauvageons.",
+   "quote": "Nous avons récemment reçu du Mur des messages alarmants."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin envisage Mance Rayder comme un possible allié et refuse de secourir le Nord.",
+   "quote": "ce Mance Rayder pourrait en définitive se révéler un précieux allié"
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Varys fait état d'un dragon à trois têtes éclos à Qarth, d'après des marins.",
+   "quote": "un dragon tricéphale est éclos à Qarth"
+  },
+  {
+   "subject": "tyrek",
+   "type": "statut",
+   "text": "Tyrek reste introuvable.",
+   "quote": "notre bien-aimé Tyrek s'est bel et bien évaporé"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "rumeur",
+   "text": "Kevan dit que Littlefinger l'a informé d'un complot Tyrell pour emmener Sansa à Hautjardin et la marier à Willos.",
+   "quote": "d'un complot Tyrell pour nous subtiliser Sansa Stark"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tywin décide de couper l'herbe sous le pied des Tyrell en mariant Cersei à l'héritier de Hautjardin et Sansa à Tyrion.",
+   "quote": "Il faut lui couper l'herbe sous le pied."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Cersei refuse d'abord le remariage, puis cède en partie et demande quelques jours de réflexion ; elle se retire avec raideur.",
+   "quote": "Je ne me remarierai pas !"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin dit qu'un remariage et de nouveaux enfants de Cersei contrediront les rumeurs d'inceste répandues par Stannis.",
+   "quote": "Chaque enfant que tu mettras au monde cinglera Stannis d'un nouveau démenti public."
+  },
+  {
+   "subject": "willos-tyrell",
+   "type": "trait",
+   "text": "Willos Tyrell est décrit comme affable, épris de lecture et d'astrologie, éleveur de limiers, de faucons et de chevaux.",
+   "quote": "épris de lecture et d'astrologie"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tywin ordonne à Tyrion d'épouser Sansa Stark, en lui donnant pour tâche de la prendre pour consommer le mariage, et lui fait miroiter Winterfell.",
+   "quote": "Tu vas épouser Sansa Stark, Tyrion."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin explique que Sansa est la clef du Nord et qu'un fils d'elle pourrait revendiquer Winterfell ; il refuse de l'envoyer à Vivesaigues ou au nord.",
+   "quote": "la clef du Nord s'appelle Sansa Stark"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Tyrion songe à Shae, qui n'apprécierait pas ce mariage.",
+   "quote": "il y avait Shae"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin rappelle avoir proposé Tyrion à plusieurs maisons, qui ont toutes refusé ; Hoster Tully voulait un homme entier pour Lysa.",
+   "quote": "il me répliqua qu'il voulait pour elle un homme entier"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Tywin révèle que Robb Stark a épousé la fille aînée de lord Gawen Ouestrelin, nommée Jeyne, au lieu de la Frey promise.",
+   "quote": "Le Jeune Loup a pris pour femme la fille aînée de Gawen Ouestrelin."
+  },
+  {
+   "subject": "jeyne-westerling",
+   "type": "trait",
+   "text": "Jeyne Ouestrelin a seize ans et passe pour une enfant délicieuse, mais de sang jugé douteux par Kevan.",
+   "quote": "Une pucelle de seize ans, nommée Jeyne"
+  },
+  {
+   "subject": "sibylle-westerling",
+   "type": "relation",
+   "text": "Selon Kevan, lady Sibylle descend d'un marchand d'épices et d'une prêtresse venue de l'est.",
+   "quote": "le grand-père de lady Sibylle vendait du poivre et du safran"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Tywin a jadis exterminé les Reyne de Castamere et les Tarbeck, et fait jouer « Les Pluies de Castamere » à lord Farman pour le soumettre.",
+   "quote": "carrément exterminé les altiers Reyne de Castamere"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Tywin laisse entendre que les Ouestrelin ont conscience du sort de Castamere et réagit à peine à leur trahison.",
+   "quote": "Ils ont parfaitement conscience de Castamere, je te l'affirme."
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [
+  {
+   "text": "Tywin dit qu'une solution plus satisfaisante que l'alliance Greyjoy se présentera peut-être, et Tyrion se souvient de ses lettres écrites la nuit.",
+   "subjects": [
+    "tywin-lannister"
+   ],
+   "evidence": [
+    "B3C19"
+   ],
+   "note": "Tywin cache un plan non nommé, évoqué à propos de plumes et de corbeaux."
+  },
+  {
+   "text": "Tywin semble peu affecté par le mariage de Robb et laisse entendre qu'il en tirera parti.",
+   "subjects": [
+    "robb-stark",
+    "tywin-lannister"
+   ],
+   "evidence": [
+    "B3C19"
+   ],
+   "note": "Il promet que la Frey restera stérile, et dit que les Ouestrelin connaissent Castamere."
+  }
+ ],
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "lord-westerling",
+   "rel": "parent",
+   "b": "jeyne-westerling",
+   "text": "Jeyne est la fille aînée de lord Gawen Ouestrelin.",
+   "quote": "Le Jeune Loup a pris pour femme la fille aînée de Gawen Ouestrelin."
+  },
+  {
+   "a": "robb-stark",
+   "rel": "conjoint",
+   "b": "jeyne-westerling",
+   "text": "Robb Stark a épousé Jeyne Ouestrelin.",
+   "quote": "Le Jeune Loup a pris pour femme la fille aînée de Gawen Ouestrelin."
+  },
+  {
+   "a": "lord-westerling",
+   "rel": "conjoint",
+   "b": "sibylle-westerling",
+   "text": "Lady Sibylle est l'épouse de lord Gawen.",
+   "quote": "le grand-père de lady Sibylle vendait du poivre et du safran"
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "fratrie",
+   "b": "kevan-lannister",
+   "text": "Ser Kevan est le frère de Tywin.",
+   "quote": "d'un complot Tyrell pour nous subtiliser Sansa Stark"
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "fiance",
+   "b": "sansa-stark",
+   "text": "Tywin ordonne à Tyrion d'épouser Sansa Stark.",
+   "quote": "Tu vas épouser Sansa Stark, Tyrion."
+  }
+ ]
 }

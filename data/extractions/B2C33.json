@@ -7,84 +7,486 @@
  "summary_short": "Catelyn prie dans un oratoire de village, puis tente en vain de convaincre Renly de renoncer à la bataille contre Stannis. Renly est assassiné sous ses yeux par une ombre, et elle s'enfuit avec Brienne, accusée à tort.",
  "summary": "La nuit précédant la bataille entre Renly et Stannis, Catelyn prie dans l'oratoire délabré d'un village abandonné. Elle pense à sa mère morte, à Ned, à ses enfants, et se persuade que les Lannister ont voulu faire taire Bran parce qu'il a surpris un secret. Escortée par ser Robar Royce, elle gagne le camp de Renly, qui s'équipe pour le combat avec l'aide de Brienne tandis que ses seigneurs discutent de l'heure de l'attaque. Elle lui expose ses soupçons sur les Lannister et lui propose que Robb, Stannis et lui renoncent à leurs couronnes en faveur d'un Grand Conseil. Renly se moque de la proposition. Pendant qu'elle insiste, l'ombre du roi semble brandir une épée et Renly s'effondre, la gorge ouverte, sans que personne d'autre ne l'ait touché. Ser Emmon Cuy et ser Robar accusent Brienne, couverte de sang ; Catelyn affirme que Stannis est le coupable, et ser Robar les laisse fuir. Brienne jure de tuer Stannis avec l'épée de Renly. Catelyn et son escorte quittent le camp, qui se disloque, alors que l'aube révèle l'armée de Renly.",
  "locations": [
-  {"place_id": "village-sans-nom-accalmie", "name": "Le village abandonné", "role": "principal", "precision": "zone", "quote": "Ils n’atteignirent le village qu’à la nuit noire, et Catelyn se surprit à se demander s’il avait un nom."},
-  {"place_id": "camp-de-renly", "name": "Le camp de Renly", "role": "destination", "precision": "zone", "quote": "leur permirent enfin de repérer le camp de Renly"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "L’emplacement d’Accalmie même ne se signalait que par une épaisseur plus dense des ténèbres"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "souvenir", "precision": "exacte", "quote": "La figure du Père évoquait Père agonisant à Vivesaigues."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "A Winterfell, septon Chayle accrochait aux parois leurs masques sculptés."},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "Toute la puissance d’Accalmie et de Hautjardin"}
+  {
+   "place_id": "village-sans-nom-accalmie",
+   "name": "Le village abandonné",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Ils n’atteignirent le village qu’à la nuit noire, et Catelyn se surprit à se demander s’il avait un nom."
+  },
+  {
+   "place_id": "camp-de-renly",
+   "name": "Le camp de Renly",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "leur permirent enfin de repérer le camp de Renly"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "L’emplacement d’Accalmie même ne se signalait que par une épaisseur plus dense des ténèbres"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "La figure du Père évoquait Père agonisant à Vivesaigues."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "A Winterfell, septon Chayle accrochait aux parois leurs masques sculptés."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Toute la puissance d’Accalmie et de Hautjardin"
+  }
  ],
- "movement": {"character": "catelyn-stark", "from": "village-sans-nom-accalmie", "to": "camp-de-renly", "note": "Elle chevauche du village jusqu'au camp de Renly, puis s'en échappe avant l'aube."},
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "village-sans-nom-accalmie",
+  "to": "camp-de-renly",
+  "note": "Elle chevauche du village jusqu'au camp de Renly, puis s'en échappe avant l'aube."
+ },
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, venue négocier auprès de Renly"},
-  {"id": "renly", "name": "Renly", "present": true, "role": "roi autoproclamé, tué sous la tente"},
-  {"id": "brienne-de-torth", "name": "Brienne", "present": true, "role": "équipe Renly, accusée de sa mort"},
-  {"id": "robar-royce", "name": "ser Robar Royce", "present": true, "role": "garde arc-en-ciel, laisse fuir Brienne et Catelyn"},
-  {"id": "wendel-manderly", "name": "ser Wendel Manderly", "present": true, "role": "escorte de Catelyn"},
-  {"id": "perwyn-frey", "name": "ser Perwyn Frey", "present": true, "role": "escorte de Catelyn"},
-  {"id": "hallis-mollen", "name": "Hal Mollen", "present": true, "role": "escorte de Catelyn"},
-  {"id": "emmon-cuy", "name": "ser Emmon Cuy", "present": true, "role": "garde arc-en-ciel, attaque Brienne"},
-  {"id": "ser-parment", "name": "ser Parment", "present": true, "role": "garde arc-en-ciel à l'entrée de la tente"},
-  {"id": "lord-rowan", "name": "lord Mathis Rowan", "present": true, "role": "seigneur de Renly, discute tactique"},
-  {"id": "randyll-tarly", "name": "lord Tarly", "present": true, "role": "seigneur de Renly, discute tactique"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "frère de Renly, adversaire du lendemain"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": false, "role": "doit mener la charge de Renly"},
-  {"id": "barristan-selmy", "name": "Barristan Selmy", "present": false, "role": "ancien de la Garde, que Renly veut épargner"},
-  {"id": "gawen-wylde", "name": "ser Gawen Wylde", "present": false, "role": "ancien maître d'armes, mort à Accalmie"},
-  {"id": "cressen", "name": "mestre Cressen", "present": false, "role": "a dissuadé Stannis lors du siège d'Accalmie"},
-  {"id": "chevalier-oignon", "name": "le chevalier Oignon", "present": false, "role": "a sauvé les assiégés d'Accalmie de la famine"},
-  {"id": "septon-osmynd", "name": "septon Osmynd", "present": false, "role": "a instruit Catelyn enfant"},
-  {"id": "minisa-tully", "name": "lady Minisa Tully", "present": false, "role": "mère de Catelyn, morte en couches"},
-  {"id": "hoster-tully", "name": "lord Hoster", "present": false, "role": "père de Catelyn, mourant à Vivesaigues"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "reine, soupçonnée par Catelyn"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "soupçonné par Catelyn d'être le père de Joffrey"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "fils de la reine"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "époux défunt de Catelyn"},
-  {"id": "jon-arryn", "name": "Arryn", "present": false, "role": "mort avant Ned"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi défunt"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "fils de Catelyn, victime d'une tentative d'assassinat"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "fils de Catelyn, roi du Nord"},
-  {"id": "mace-tyrell", "name": "Mace Tyrell", "present": false, "role": "a assiégé Accalmie"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, venue négocier auprès de Renly"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": true,
+   "role": "roi autoproclamé, tué sous la tente"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "équipe Renly, accusée de sa mort"
+  },
+  {
+   "id": "robar-royce",
+   "name": "ser Robar Royce",
+   "present": true,
+   "role": "garde arc-en-ciel, laisse fuir Brienne et Catelyn"
+  },
+  {
+   "id": "wendel-manderly",
+   "name": "ser Wendel Manderly",
+   "present": true,
+   "role": "escorte de Catelyn"
+  },
+  {
+   "id": "perwyn-frey",
+   "name": "ser Perwyn Frey",
+   "present": true,
+   "role": "escorte de Catelyn"
+  },
+  {
+   "id": "hallis-mollen",
+   "name": "Hal Mollen",
+   "present": true,
+   "role": "escorte de Catelyn"
+  },
+  {
+   "id": "emmon-cuy",
+   "name": "ser Emmon Cuy",
+   "present": true,
+   "role": "garde arc-en-ciel, attaque Brienne"
+  },
+  {
+   "id": "ser-parment",
+   "name": "ser Parment",
+   "present": true,
+   "role": "garde arc-en-ciel à l'entrée de la tente"
+  },
+  {
+   "id": "lord-rowan",
+   "name": "lord Mathis Rowan",
+   "present": true,
+   "role": "seigneur de Renly, discute tactique"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Tarly",
+   "present": true,
+   "role": "seigneur de Renly, discute tactique"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "frère de Renly, adversaire du lendemain"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": false,
+   "role": "doit mener la charge de Renly"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "Barristan Selmy",
+   "present": false,
+   "role": "ancien de la Garde, que Renly veut épargner"
+  },
+  {
+   "id": "gawen-wylde",
+   "name": "ser Gawen Wylde",
+   "present": false,
+   "role": "ancien maître d'armes, mort à Accalmie"
+  },
+  {
+   "id": "cressen",
+   "name": "mestre Cressen",
+   "present": false,
+   "role": "a dissuadé Stannis lors du siège d'Accalmie"
+  },
+  {
+   "id": "chevalier-oignon",
+   "name": "le chevalier Oignon",
+   "present": false,
+   "role": "a sauvé les assiégés d'Accalmie de la famine"
+  },
+  {
+   "id": "septon-osmynd",
+   "name": "septon Osmynd",
+   "present": false,
+   "role": "a instruit Catelyn enfant"
+  },
+  {
+   "id": "minisa-tully",
+   "name": "lady Minisa Tully",
+   "present": false,
+   "role": "mère de Catelyn, morte en couches"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": false,
+   "role": "père de Catelyn, mourant à Vivesaigues"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "reine, soupçonnée par Catelyn"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "soupçonné par Catelyn d'être le père de Joffrey"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "fils de la reine"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "époux défunt de Catelyn"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Arryn",
+   "present": false,
+   "role": "mort avant Ned"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi défunt"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "fils de Catelyn, victime d'une tentative d'assassinat"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "fils de Catelyn, roi du Nord"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "Mace Tyrell",
+   "present": false,
+   "role": "a assiégé Accalmie"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle est dévote des Sept ; elle prie la Mère pour ses enfants et se demande si les anciens dieux de Ned répondaient à ses prières.", "quote": "Tes anciens dieux te répondaient-ils jamais, Ned ?"},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Ses mains portent des cicatrices : les doigts ont été entamés jusqu'à l'os par l'acier de l'assassin à gages.", "quote": "la rigidité de ses doigts entamés jusqu’à l’os par l’acier de l’assassin à gages"},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle se sent inutile : ses filles sont perdues, Robb ne veut pas d'elle et elle n'était pas auprès de Ned à sa mort.", "quote": "J’ai perdu mes filles, Robb ne veut pas de moi"},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Catelyn, Joffrey n'est que le fils de Jaime, et Ned puis Arryn l'ont découvert, ce qui expliquerait leur mort.", "quote": "Ned avait dû découvrir la chose, comme Arryn avant lui."},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Catelyn, Bran a vu ou entendu quelque chose lorsque la chasse a eu lieu, ce qui explique qu'on ait voulu le tuer.", "quote": "il avait dû voir quelque chose, entendre quelque chose, et voilà pourquoi ils ont essayé de le tuer."},
-  {"subject": "catelyn-stark", "type": "statut", "text": "Elle propose à Renly que Robb, Stannis et lui renoncent à leurs couronnes pour qu'un Grand Conseil choisisse le souverain ; Renly refuse.", "quote": "Robb résignera sa couronne si votre frère et vous faites de même"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle voit Renly mourir, accuse Stannis auprès de ser Robar sans en avoir de preuve, puis fuit le camp avec Brienne.", "quote": "c’est Stannis, l’assassin !"},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Catelyn, l'ombre qui a tué Renly était celle de Stannis.", "quote": "J’ai vu une ombre. Je l’ai d’abord prise pour celle de Renly, mais c’était l’ombre de son frère."},
-  {"subject": "renly", "type": "trait", "text": "Roi arborant une armure verte, un manteau de brocart d'or au cerf Baratheon et un heaume à andouillers d'or ; il refuse d'attaquer avant l'heure convenue pour ne pas être accusé de perfidie.", "quote": "Il ne serait pas chevaleresque d’attaquer avant l’heure convenue."},
-  {"subject": "renly", "type": "relation", "text": "Il veut que la dépouille de son frère Stannis soit respectée s'il tombe.", "quote": "Il est mon propre sang, je ne veux pas qu’on promène sa tête au bout d’une pique."},
-  {"subject": "renly", "type": "événement", "text": "Il est tué sous sa tente : son ombre paraît brandir une épée alors que la sienne reste au fourreau, et sa gorge s'ouvre.", "quote": "« Froid », dit Renly d’une petite voix stupide"},
-  {"subject": "renly", "type": "relation", "text": "Il raconte que Stannis voulait lancer par catapulte ser Gawen Wylde et trois chevaliers qui tentaient de se rendre, lors du siège d'Accalmie.", "quote": "Stannis les attrapa et ordonna de les faire voler par-dessus les murs à l’aide d’une catapulte."},
-  {"subject": "brienne-de-torth", "type": "trait", "text": "Elle est surnommée Brienne la Bleue et sert Renly, auquel elle jure de venger la mort avec son épée.", "quote": "Avec la propre épée de mon seigneur, je le tuerai."},
-  {"subject": "brienne-de-torth", "type": "événement", "text": "Accusée du meurtre, elle se bat contre ser Emmon et deux hommes, met deux hommes hors de combat, puis fuit avec Catelyn, abandonnant son cheval et son armure.", "quote": "Abandonnez-les."},
-  {"subject": "robar-royce", "type": "événement", "text": "Il croit Catelyn sur parole et retient les hommes pour laisser fuir Brienne.", "quote": "Je vais les retenir, dit-il. Faites-la filer."},
-  {"subject": "emmon-cuy", "type": "trait", "text": "Il porte une plate couverte de tournesols jaunes ; il veut tuer Brienne avec une hache.", "quote": "l’émail jaune des tournesols sous lesquels croulait littéralement la plate de ser Emmon"},
-  {"subject": "ser-parment", "type": "trait", "text": "Garde arc-en-ciel portant des prunes violettes sur son surcot.", "quote": "aux prunes violettes brodées sur le surcot de ser Parment"},
-  {"subject": "lord-rowan", "type": "trait", "text": "Il presse Renly d'attaquer et soutient que Stannis refuserait de se rendre.", "quote": "Quand Mace Tyrell assiégeait Accalmie, Stannis bouffa du rat plutôt que d’ouvrir ses portes."},
-  {"subject": "randyll-tarly", "type": "trait", "text": "Il note que l'heure de la bataille, choisie par Stannis, mettra la charge face au soleil levant.", "quote": "Choisie par Stannis, signala Randyll Tarly."},
-  {"subject": "gawen-wylde", "type": "statut", "text": "Ancien maître d'armes des frères Baratheon, mort dans sa cellule après le siège d'Accalmie.", "quote": "Trop peu pour ser Gawen, qui mourut dans sa cellule."},
-  {"subject": "cressen", "type": "événement", "text": "Il a dissuadé Stannis de faire catapulter les chevaliers, en lui disant qu'il ne fallait pas gaspiller de la bonne viande.", "quote": "C’est que mestre Cressen dissuada Stannis."},
-  {"subject": "chevalier-oignon", "type": "événement", "text": "C'est grâce à lui que les assiégés d'Accalmie n'ont pas été réduits à manger leurs morts.", "quote": "C’est grâce au chevalier Oignon que nous n’en fumes jamais réduits à dîner de cadavres"},
-  {"subject": "minisa-tully", "type": "statut", "text": "Mère de Catelyn, morte en couches d'un second fils qui n'a pas survécu ; lord Hoster s'est affaibli ensuite.", "quote": "Lady Minisa Tully, morte en couches du second fils qu’elle donnait à lord Hoster."},
-  {"subject": "hoster-tully", "type": "statut", "text": "Père de Catelyn, décrit comme agonisant à Vivesaigues.", "quote": "La figure du Père évoquait Père agonisant à Vivesaigues."},
-  {"subject": "barristan-selmy", "type": "statut", "text": "On n'a pas de nouvelles de lui depuis que Joffrey l'a congédié ; Renly le croit chez Stannis.", "quote": "On n’a pas eu vent de lui depuis que Joffrey l’a congédié"},
-  {"subject": "loras-tyrell", "type": "statut", "text": "Il doit mener la charge qui enfoncera les lignes de Stannis.", "quote": "Ser Loras va les enfoncer et, après, ce sera le chaos."},
-  {"subject": "stannis", "type": "trait", "text": "Stannis a déclaré (rappelé par Catelyn) qu'il était le roi légitime et que le fils de Catelyn n'était pas moins félon que Renly.", "quote": "Je suis le roi légitime, avait-il déclaré"},
-  {"subject": "septon-osmynd", "type": "trait", "text": "Il a instruit Catelyn enfant sur les sept aspects de Dieu.", "quote": "avait-elle appris dans son enfance de septon Osmynd"},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Catelyn, Cersei a fait éliminer Ned et Arryn parce qu'ils avaient découvert l'inceste.", "quote": "Rien d’étonnant dès lors que la reine les eût éliminés tous deux."}
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle est dévote des Sept ; elle prie la Mère pour ses enfants et se demande si les anciens dieux de Ned répondaient à ses prières.",
+   "quote": "Tes anciens dieux te répondaient-ils jamais, Ned ?"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Ses mains portent des cicatrices : les doigts ont été entamés jusqu'à l'os par l'acier de l'assassin à gages.",
+   "quote": "la rigidité de ses doigts entamés jusqu’à l’os par l’acier de l’assassin à gages"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle se sent inutile : ses filles sont perdues, Robb ne veut pas d'elle et elle n'était pas auprès de Ned à sa mort.",
+   "quote": "J’ai perdu mes filles, Robb ne veut pas de moi"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Joffrey n'est que le fils de Jaime, et Ned puis Arryn l'ont découvert, ce qui expliquerait leur mort.",
+   "quote": "Ned avait dû découvrir la chose, comme Arryn avant lui."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Bran a vu ou entendu quelque chose lorsque la chasse a eu lieu, ce qui explique qu'on ait voulu le tuer.",
+   "quote": "il avait dû voir quelque chose, entendre quelque chose, et voilà pourquoi ils ont essayé de le tuer."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Elle propose à Renly que Robb, Stannis et lui renoncent à leurs couronnes pour qu'un Grand Conseil choisisse le souverain ; Renly refuse.",
+   "quote": "Robb résignera sa couronne si votre frère et vous faites de même"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle voit Renly mourir, accuse Stannis auprès de ser Robar sans en avoir de preuve, puis fuit le camp avec Brienne.",
+   "quote": "c’est Stannis, l’assassin !"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Catelyn, l'ombre qui a tué Renly était celle de Stannis.",
+   "quote": "J’ai vu une ombre. Je l’ai d’abord prise pour celle de Renly, mais c’était l’ombre de son frère."
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Roi arborant une armure verte, un manteau de brocart d'or au cerf Baratheon et un heaume à andouillers d'or ; il refuse d'attaquer avant l'heure convenue pour ne pas être accusé de perfidie.",
+   "quote": "Il ne serait pas chevaleresque d’attaquer avant l’heure convenue."
+  },
+  {
+   "subject": "renly",
+   "type": "relation",
+   "text": "Il veut que la dépouille de son frère Stannis soit respectée s'il tombe.",
+   "quote": "Il est mon propre sang, je ne veux pas qu’on promène sa tête au bout d’une pique."
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Il est tué sous sa tente : son ombre paraît brandir une épée alors que la sienne reste au fourreau, et sa gorge s'ouvre.",
+   "quote": "« Froid », dit Renly d’une petite voix stupide"
+  },
+  {
+   "subject": "renly",
+   "type": "relation",
+   "text": "Il raconte que Stannis voulait lancer par catapulte ser Gawen Wylde et trois chevaliers qui tentaient de se rendre, lors du siège d'Accalmie.",
+   "quote": "Stannis les attrapa et ordonna de les faire voler par-dessus les murs à l’aide d’une catapulte."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Elle est surnommée Brienne la Bleue et sert Renly, auquel elle jure de venger la mort avec son épée.",
+   "quote": "Avec la propre épée de mon seigneur, je le tuerai."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "événement",
+   "text": "Accusée du meurtre, elle se bat contre ser Emmon et deux hommes, met deux hommes hors de combat, puis fuit avec Catelyn, abandonnant son cheval et son armure.",
+   "quote": "Abandonnez-les."
+  },
+  {
+   "subject": "robar-royce",
+   "type": "événement",
+   "text": "Il croit Catelyn sur parole et retient les hommes pour laisser fuir Brienne.",
+   "quote": "Je vais les retenir, dit-il. Faites-la filer."
+  },
+  {
+   "subject": "emmon-cuy",
+   "type": "trait",
+   "text": "Il porte une plate couverte de tournesols jaunes ; il veut tuer Brienne avec une hache.",
+   "quote": "l’émail jaune des tournesols sous lesquels croulait littéralement la plate de ser Emmon"
+  },
+  {
+   "subject": "ser-parment",
+   "type": "trait",
+   "text": "Garde arc-en-ciel portant des prunes violettes sur son surcot.",
+   "quote": "aux prunes violettes brodées sur le surcot de ser Parment"
+  },
+  {
+   "subject": "lord-rowan",
+   "type": "trait",
+   "text": "Il presse Renly d'attaquer et soutient que Stannis refuserait de se rendre.",
+   "quote": "Quand Mace Tyrell assiégeait Accalmie, Stannis bouffa du rat plutôt que d’ouvrir ses portes."
+  },
+  {
+   "subject": "randyll-tarly",
+   "type": "trait",
+   "text": "Il note que l'heure de la bataille, choisie par Stannis, mettra la charge face au soleil levant.",
+   "quote": "Choisie par Stannis, signala Randyll Tarly."
+  },
+  {
+   "subject": "gawen-wylde",
+   "type": "statut",
+   "text": "Ancien maître d'armes des frères Baratheon, mort dans sa cellule après le siège d'Accalmie.",
+   "quote": "Trop peu pour ser Gawen, qui mourut dans sa cellule."
+  },
+  {
+   "subject": "cressen",
+   "type": "événement",
+   "text": "Il a dissuadé Stannis de faire catapulter les chevaliers, en lui disant qu'il ne fallait pas gaspiller de la bonne viande.",
+   "quote": "C’est que mestre Cressen dissuada Stannis."
+  },
+  {
+   "subject": "chevalier-oignon",
+   "type": "événement",
+   "text": "C'est grâce à lui que les assiégés d'Accalmie n'ont pas été réduits à manger leurs morts.",
+   "quote": "C’est grâce au chevalier Oignon que nous n’en fumes jamais réduits à dîner de cadavres"
+  },
+  {
+   "subject": "minisa-tully",
+   "type": "statut",
+   "text": "Mère de Catelyn, morte en couches d'un second fils qui n'a pas survécu ; lord Hoster s'est affaibli ensuite.",
+   "quote": "Lady Minisa Tully, morte en couches du second fils qu’elle donnait à lord Hoster."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "statut",
+   "text": "Père de Catelyn, décrit comme agonisant à Vivesaigues.",
+   "quote": "La figure du Père évoquait Père agonisant à Vivesaigues."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "On n'a pas de nouvelles de lui depuis que Joffrey l'a congédié ; Renly le croit chez Stannis.",
+   "quote": "On n’a pas eu vent de lui depuis que Joffrey l’a congédié"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "statut",
+   "text": "Il doit mener la charge qui enfoncera les lignes de Stannis.",
+   "quote": "Ser Loras va les enfoncer et, après, ce sera le chaos."
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Stannis a déclaré (rappelé par Catelyn) qu'il était le roi légitime et que le fils de Catelyn n'était pas moins félon que Renly.",
+   "quote": "Je suis le roi légitime, avait-il déclaré"
+  },
+  {
+   "subject": "septon-osmynd",
+   "type": "trait",
+   "text": "Il a instruit Catelyn enfant sur les sept aspects de Dieu.",
+   "quote": "avait-elle appris dans son enfance de septon Osmynd"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Cersei a fait éliminer Ned et Arryn parce qu'ils avaient découvert l'inceste.",
+   "quote": "Rien d’étonnant dès lors que la reine les eût éliminés tous deux."
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Renly porte le cerf Baratheon sur son manteau de brocart d'or.", "quote": "à l’effigie du cerf Baratheon"},
-  {"id": "targaryen", "fact": "Les Targaryens pratiquaient les mariages entre frères et sœurs, selon la coutume de Valyria.", "quote": "cette coutume coulait dans leurs veines avec le sang de l’antique Valyria"}
+  {
+   "id": "baratheon",
+   "fact": "Renly porte le cerf Baratheon sur son manteau de brocart d'or.",
+   "quote": "à l’effigie du cerf Baratheon"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Les Targaryens pratiquaient les mariages entre frères et sœurs, selon la coutume de Valyria.",
+   "quote": "cette coutume coulait dans leurs veines avec le sang de l’antique Valyria"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Une ombre armée d'une épée semble tuer Renly ; Catelyn la prend d'abord pour la sienne, puis pour celle de son frère.", "quote": "Ce n’est pas Renly qui projetait cette ombre."}
+  {
+   "text": "Une ombre armée d'une épée semble tuer Renly ; Catelyn la prend d'abord pour la sienne, puis pour celle de son frère.",
+   "quote": "Ce n’est pas Renly qui projetait cette ombre."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "renly",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Stannis est le frère de Renly.",
+   "quote": "Il est mon propre sang, je ne veux pas qu’on promène sa tête au bout d’une pique."
+  },
+  {
+   "a": "minisa-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Lady Minisa Tully est la mère de Catelyn.",
+   "quote": "Lady Minisa Tully, morte en couches du second fils qu’elle donnait à lord Hoster."
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Lord Hoster est le père de Catelyn.",
+   "quote": "La figure du Père évoquait Père agonisant à Vivesaigues."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Bran est le fils de Catelyn.",
+   "quote": "J’ai perdu mes filles, Robb ne veut pas de moi"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "J’ai perdu mes filles, Robb ne veut pas de moi"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "conjoint",
+   "b": "catelyn-stark",
+   "note": "veuve",
+   "text": "Ned est l'époux défunt de Catelyn.",
+   "quote": "Tes anciens dieux te répondaient-ils jamais, Ned ?"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "rumeur": true,
+   "text": "Selon Catelyn, Joffrey est le fils de Jaime.",
+   "quote": "Ned avait dû découvrir la chose, comme Arryn avant lui."
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est le fils de la reine Cersei.",
+   "quote": "Ned avait dû découvrir la chose, comme Arryn avant lui."
+  }
+ ]
 }

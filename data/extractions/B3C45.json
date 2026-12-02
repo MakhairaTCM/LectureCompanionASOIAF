@@ -264,7 +264,7 @@
    "role": "écuyer resté à Vivesaigues"
   },
   {
-   "id": "eleyna-westerling",
+   "id": "elenya-westerling",
    "name": "Eleyna",
    "present": false,
    "role": "sœur cadette de Jeyne, restée à Vivesaigues"
@@ -354,7 +354,7 @@
    "role": "tient Motte-la-Forêt"
   },
   {
-   "id": "botley-barbilles",
+   "id": "lord-botley",
    "name": "lord Botley",
    "present": false,
    "role": "noyé par Euron"
@@ -738,5 +738,119 @@
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "Robb fut partout et nulle part"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Ned est le père de Robb.",
+   "quote": "Robb fut partout et nulle part"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "brandon-stark",
+   "text": "Brandon est le frère aîné de Ned.",
+   "quote": "Je me suis toujours montrée trop sévère à l'endroit d'Edmure"
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "jon-snow",
+   "text": "Jon est le frère bâtard de Robb.",
+   "quote": "Jon est l'unique frère qui me demeure."
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "sansa-stark",
+   "text": "Sansa est la sœur de Robb.",
+   "quote": "À elle et à son seigneur de mari."
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Robb.",
+   "quote": "Arya nous a quittés, comme Bran et Rickon"
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "bran-stark",
+   "text": "Bran est le frère de Robb.",
+   "quote": "Arya nous a quittés, comme Bran et Rickon"
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est le frère de Robb.",
+   "quote": "Arya nous a quittés, comme Bran et Rickon"
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "conjoint",
+   "b": "tyrion-lannister",
+   "text": "Sansa est mariée à Tyrion.",
+   "quote": "À elle et à son seigneur de mari."
+  },
+  {
+   "a": "robb-stark",
+   "rel": "conjoint",
+   "b": "jeyne-westerling",
+   "text": "Jeyne est la reine, épouse de Robb.",
+   "quote": "son beau-frère et porte-bannière royal"
+  },
+  {
+   "a": "jeyne-westerling",
+   "rel": "fratrie",
+   "b": "raynald-westerling",
+   "text": "Ser Raynald est le frère de Jeyne.",
+   "quote": "son beau-frère et porte-bannière royal"
+  },
+  {
+   "a": "jeyne-westerling",
+   "rel": "fratrie",
+   "b": "elenya-westerling",
+   "text": "Eleyna est la sœur cadette de Jeyne.",
+   "quote": "son beau-frère et porte-bannière royal"
+  },
+  {
+   "a": "edmure",
+   "rel": "fiance",
+   "b": "roslin-frey",
+   "text": "Edmure doit épouser Roslin Frey.",
+   "quote": "Vous ne pensez quand même pas que toutes les filles de lord Walder ont la même binette que lui"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "roslin-frey",
+   "text": "Roslin est la fille de lord Walder.",
+   "quote": "Vous ne pensez quand même pas que toutes les filles de lord Walder ont la même binette que lui"
+  },
+  {
+   "a": "maege-mormont",
+   "rel": "parent",
+   "b": "dacey-mormont",
+   "text": "Dacey est la fille de Maege.",
+   "quote": "une femme couverte d'une peau d'ours"
+  },
+  {
+   "a": "jorah-mormont",
+   "rel": "conjoint",
+   "b": "lynce",
+   "text": "Lynce Hightower est la seconde épouse de Jorah.",
+   "quote": "pour une Hightower de Villevieille, le Nord n'était pas vivable"
+  }
+ ]
 }

@@ -7,70 +7,393 @@
  "summary_short": "Rentrant incognito vers Winterfell avec ser Rodrik, Catelyn fait halte dans une auberge du Conflans où arrive Tyrion Lannister. Reconnue par lui, elle en appelle aux hommes des bannerets de son père pour le faire arrêter.",
  "summary": "Catelyn et ser Rodrik remontent vers le nord sous la pluie, sans se faire connaître, et croisent lord Jason Mallister et son fils en route pour le tournoi. Ils s'arrêtent à l'auberge du carrefour tenue par Masha Heddle, que Catelyn a connue enfant. Elle hésite à se détourner vers Vivesaigues, où son père est alité, ou vers les Eyrié, où sa sœur pourrait détenir des réponses, mais choisit de rentrer à Winterfell. Elle passe en revue les vassaux de son père et se demande s'ils répondraient en cas de guerre. Au dîner, un chanteur vantard, Marillion, leur fait la conversation. Tyrion Lannister arrive avec Yoren et deux serviteurs, obtient une chambre à prix d'or puis reconnaît Catelyn. Celle-ci interpelle les hommes d'armes présents, au service de vassaux de son père, accuse Tyrion d'avoir tramé le meurtre de son fils et leur ordonne de l'arrêter pour le ramener à Winterfell. Une douzaine d'épées sont tirées.",
  "locations": [
-  {"place_id": "auberge-carrefour", "name": "l’auberge du carrefour", "role": "principal", "precision": "exacte", "note": "tenue par Masha Heddle", "quote": "au sud du confluent principal du Trident, le carrefour où elle se dressait"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "souvenir", "precision": "exacte", "quote": "En tournant à l’ouest, ce n’était plus qu’une balade jusqu’à Vivesaigues..."},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "mentionné", "precision": "exacte", "quote": "Au-dessus du Val, la citadelle des Eyrié dressait contre le ciel ses tours inexpugnables."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "quote": "Sa route à elle était celle du nord, celle de Winterfell où l’attendaient ses fils"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "souvenir", "precision": "exacte", "quote": "Nous avons quitté Port-Réal voilà quinze jours"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "Sitôt franchi le Neck, elle aurait toute liberté de s’adresser à l’un des bannerets de Ned"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "lady Whent qui, dernière de sa lignée, hantait avec ses spectres les voûtes caverneuses de Harrenhal"},
-  {"place_id": "salvemer", "name": "Salvemer", "role": "mentionné", "precision": "exacte", "quote": "arboraient à l’épaule les armes de Salvemer, un aigle aux ailes déployées"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "si fort menacé par la silhouette formidable de Castral Roc"},
-  {"place_id": "gue-du-trident", "name": "le Trident", "role": "souvenir", "precision": "zone", "note": "bataille passée", "quote": "n’en avaient pas moins combattu dans les rangs de Rhaegar Targaryen, au Trident"}
+  {
+   "place_id": "auberge-carrefour",
+   "name": "l’auberge du carrefour",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "tenue par Masha Heddle",
+   "quote": "au sud du confluent principal du Trident, le carrefour où elle se dressait"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "En tournant à l’ouest, ce n’était plus qu’une balade jusqu’à Vivesaigues..."
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Au-dessus du Val, la citadelle des Eyrié dressait contre le ciel ses tours inexpugnables."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Sa route à elle était celle du nord, celle de Winterfell où l’attendaient ses fils"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Nous avons quitté Port-Réal voilà quinze jours"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Sitôt franchi le Neck, elle aurait toute liberté de s’adresser à l’un des bannerets de Ned"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lady Whent qui, dernière de sa lignée, hantait avec ses spectres les voûtes caverneuses de Harrenhal"
+  },
+  {
+   "place_id": "salvemer",
+   "name": "Salvemer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "arboraient à l’épaule les armes de Salvemer, un aigle aux ailes déployées"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "si fort menacé par la silhouette formidable de Castral Roc"
+  },
+  {
+   "place_id": "gue-du-trident",
+   "name": "le Trident",
+   "role": "souvenir",
+   "precision": "zone",
+   "note": "bataille passée",
+   "quote": "n’en avaient pas moins combattu dans les rangs de Rhaegar Targaryen, au Trident"
+  }
  ],
- "movement": {"character": "catelyn-stark", "from": "port-real", "to": "auberge-carrefour", "note": "voyage incognito vers Winterfell avec ser Rodrik"},
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "port-real",
+  "to": "auberge-carrefour",
+  "note": "voyage incognito vers Winterfell avec ser Rodrik"
+ },
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, rentre incognito vers Winterfell"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "escorte Catelyn, se fait passer pour son père"},
-  {"id": "jason-mallister", "name": "lord Jason Mallister", "present": true, "role": "banneret des Tully, en route pour le tournoi"},
-  {"id": "patrek-mallister", "name": "Patrek", "present": true, "role": "fils de lord Jason"},
-  {"id": "masha-heddle", "name": "Masha Heddle", "present": true, "role": "aubergiste"},
-  {"id": "marillion", "name": "Marillion", "present": true, "role": "chanteur"},
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "arrive à l'auberge, accusé par Catelyn"},
-  {"id": "yoren", "name": "Yoren", "present": true, "role": "voyage avec Tyrion"},
-  {"id": "hommes-d-armes-auberge", "name": "les hommes d'armes de l'auberge", "present": true, "role": "hommes de lady Whent, des Bracken et des Frey", "kind": "groupe"},
-  {"id": "hoster-tully", "name": "lord Hoster Tully", "present": false, "role": "père de Catelyn, alité"},
-  {"id": "edmure", "name": "Edmure", "present": false, "role": "frère de Catelyn"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "sœur de Catelyn"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": false, "role": "souvenir d'enfance"},
-  {"id": "lady-whent", "name": "lady Whent", "present": false, "role": "dame de Harrenhal"},
-  {"id": "walder-frey", "name": "lord Walder", "present": false, "role": "lord Frey, vassal des Tully"},
-  {"id": "jonos-bracken", "name": "Jonos Bracken", "present": false, "role": "banneret des Tully"},
-  {"id": "rhaegar", "name": "Rhaegar Targaryen", "present": false, "role": "souvenir de la guerre"},
-  {"id": "jaime-lannister", "name": "le Régicide", "present": false, "role": "battu au dernier tournoi"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": false, "role": "favori de Marillion"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "fils de Catelyn"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, rentre incognito vers Winterfell"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "escorte Catelyn, se fait passer pour son père"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "lord Jason Mallister",
+   "present": true,
+   "role": "banneret des Tully, en route pour le tournoi"
+  },
+  {
+   "id": "patrek-mallister",
+   "name": "Patrek",
+   "present": true,
+   "role": "fils de lord Jason"
+  },
+  {
+   "id": "masha-heddle",
+   "name": "Masha Heddle",
+   "present": true,
+   "role": "aubergiste"
+  },
+  {
+   "id": "marillion",
+   "name": "Marillion",
+   "present": true,
+   "role": "chanteur"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "arrive à l'auberge, accusé par Catelyn"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": true,
+   "role": "voyage avec Tyrion"
+  },
+  {
+   "id": "hommes-d-armes-auberge",
+   "name": "les hommes d'armes de l'auberge",
+   "present": true,
+   "role": "hommes de lady Whent, des Bracken et des Frey",
+   "kind": "groupe"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster Tully",
+   "present": false,
+   "role": "père de Catelyn, alité"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": false,
+   "role": "frère de Catelyn"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "souvenir d'enfance"
+  },
+  {
+   "id": "lady-whent",
+   "name": "lady Whent",
+   "present": false,
+   "role": "dame de Harrenhal"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": false,
+   "role": "lord Frey, vassal des Tully"
+  },
+  {
+   "id": "jonos-bracken",
+   "name": "Jonos Bracken",
+   "present": false,
+   "role": "banneret des Tully"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar Targaryen",
+   "present": false,
+   "role": "souvenir de la guerre"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "battu au dernier tournoi"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": false,
+   "role": "favori de Marillion"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "fils de Catelyn"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "événement", "text": "A quitté Port-Réal depuis quinze jours avec ser Rodrik ; ils voyagent incognito en se faisant passer pour père et fille.", "quote": "Que diriez-vous d’un père et d’une fille voyageant pour une quelconque affaire de famille ?"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Renonce à se détourner vers Vivesaigues ou les Eyrié et choisit de rentrer à Winterfell, pour faire surveiller la route royale par un banneret de Ned.", "quote": "Sa route à elle était celle du nord, celle de Winterfell où l’attendaient ses fils"},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Se souvient de son enfance à Vivesaigues avec Edmure, Lysa et Littlefinger ; elle craint une guerre et veut l'éviter.", "quote": "Non, non, surtout pas de guerre."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Reconnue par Tyrion, elle en appelle aux hommes de lady Whent, des Bracken et des Frey et leur ordonne de l'arrêter pour le ramener à Winterfell, l'accusant d'avoir tramé le meurtre de Bran.", "quote": "Cet homme est venu en hôte dans ma demeure et y a tramé le meurtre de mon fils, âgé de sept ans"},
-  {"subject": "ser-rodrik", "type": "trait", "text": "Nordien, il partage l'aversion de Ned pour les joutes et méprise les chanteurs ; il tire l'épée aux côtés de Catelyn.", "quote": "Natif du nord, il partageait la répugnance d’Eddard Stark à l’endroit des joutes."},
-  {"subject": "hoster-tully", "type": "statut", "text": "Alité depuis deux ans ; Catelyn ne veut pas l'accabler davantage.", "quote": "depuis deux ans, sa santé forçait Hoster Tully à garder le lit"},
-  {"subject": "lysa", "type": "rumeur", "text": "Selon Catelyn, Lysa en sait plus qu'elle ne l'a écrit et pourrait détenir une preuve contre les Lannister.", "quote": "Assurément, Lysa en savait bien plus qu’elle n’avait osé le dire dans sa lettre."},
-  {"subject": "edmure", "type": "trait", "text": "Jeune lord de Vivesaigues ; il déteste les chanteurs depuis que l'un d'eux lui a soufflé une fille.", "quote": "Edmure serait enchanté d’apprendre la nouvelle, lui qui abominait l’engeance sans exception"},
-  {"subject": "jason-mallister", "type": "trait", "text": "Banneret des Tully, âgé et grisonnant ; il se rend au tournoi avec son fils Patrek et ne reconnaît pas Catelyn.", "quote": "Chevauchant étrier contre étrier avec son fils Patrek, lord Jason Mallister en personne approchait"},
-  {"subject": "masha-heddle", "type": "trait", "text": "Aubergiste du carrefour, qui mâche de la surelle teignant ses dents de rouge ; elle trouve une chambre à Tyrion contre de l'or.", "quote": "une grosse femme nommée Masha Heddle"},
-  {"subject": "marillion", "type": "trait", "text": "Jeune chanteur d'environ dix-huit ans, vantard, en route pour le tournoi ; il a perdu ses gains en pariant sur le Régicide, battu par le chevalier des Fleurs, et mise cette fois sur ser Loras.", "quote": "Ce coup-ci, je parie tout sur ser Loras."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Arrive à l'auberge avec Yoren et deux serviteurs, obtient une chambre en payant en or, reconnaît Catelyn et se retrouve entouré d'épées.", "quote": "Lady Stark ! quelle heureuse surprise..., dit-il. J’étais navré de vous manquer, à Winterfell."},
-  {"subject": "walder-frey", "type": "trait", "text": "Lord irascible aux deux castels, qui a eu sept épouses et une très nombreuse descendance ; arrivé après la bataille du Trident, Hoster le surnomme « lord Tardif Frey ».", "quote": "Père, en tout cas, ne l’appelait plus, depuis lors, que lord Tardif Frey"},
-  {"subject": "walder-frey", "type": "rumeur", "text": "Selon le capitaine de ses hommes, il compte se remarier pour ses quatre-vingt-dix ans.", "quote": "Il compte se remarier le jour de son quatre-vingt-dixième anniversaire"},
-  {"subject": "lady-whent", "type": "trait", "text": "Dernière de sa lignée, elle vit à Harrenhal ; selon son homme d'armes, elle est une amie loyale de Hoster Tully.", "quote": "lady Whent qui, dernière de sa lignée, hantait avec ses spectres les voûtes caverneuses de Harrenhal"},
-  {"subject": "jonos-bracken", "type": "relation", "text": "Banneret ancien de Hoster Tully.", "quote": "Mon père compte Jonos Bracken parmi ses plus fidèles et anciens bannerets"},
-  {"subject": "hommes-d-armes-auberge", "type": "événement", "text": "Une douzaine d'entre eux tirent l'épée à l'appel de Catelyn.", "quote": "du bruit que faisaient une douzaine d’épées dégainées d’un même élan"}
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "A quitté Port-Réal depuis quinze jours avec ser Rodrik ; ils voyagent incognito en se faisant passer pour père et fille.",
+   "quote": "Que diriez-vous d’un père et d’une fille voyageant pour une quelconque affaire de famille ?"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Renonce à se détourner vers Vivesaigues ou les Eyrié et choisit de rentrer à Winterfell, pour faire surveiller la route royale par un banneret de Ned.",
+   "quote": "Sa route à elle était celle du nord, celle de Winterfell où l’attendaient ses fils"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Se souvient de son enfance à Vivesaigues avec Edmure, Lysa et Littlefinger ; elle craint une guerre et veut l'éviter.",
+   "quote": "Non, non, surtout pas de guerre."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Reconnue par Tyrion, elle en appelle aux hommes de lady Whent, des Bracken et des Frey et leur ordonne de l'arrêter pour le ramener à Winterfell, l'accusant d'avoir tramé le meurtre de Bran.",
+   "quote": "Cet homme est venu en hôte dans ma demeure et y a tramé le meurtre de mon fils, âgé de sept ans"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "trait",
+   "text": "Nordien, il partage l'aversion de Ned pour les joutes et méprise les chanteurs ; il tire l'épée aux côtés de Catelyn.",
+   "quote": "Natif du nord, il partageait la répugnance d’Eddard Stark à l’endroit des joutes."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "statut",
+   "text": "Alité depuis deux ans ; Catelyn ne veut pas l'accabler davantage.",
+   "quote": "depuis deux ans, sa santé forçait Hoster Tully à garder le lit"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Lysa en sait plus qu'elle ne l'a écrit et pourrait détenir une preuve contre les Lannister.",
+   "quote": "Assurément, Lysa en savait bien plus qu’elle n’avait osé le dire dans sa lettre."
+  },
+  {
+   "subject": "edmure",
+   "type": "trait",
+   "text": "Jeune lord de Vivesaigues ; il déteste les chanteurs depuis que l'un d'eux lui a soufflé une fille.",
+   "quote": "Edmure serait enchanté d’apprendre la nouvelle, lui qui abominait l’engeance sans exception"
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "trait",
+   "text": "Banneret des Tully, âgé et grisonnant ; il se rend au tournoi avec son fils Patrek et ne reconnaît pas Catelyn.",
+   "quote": "Chevauchant étrier contre étrier avec son fils Patrek, lord Jason Mallister en personne approchait"
+  },
+  {
+   "subject": "masha-heddle",
+   "type": "trait",
+   "text": "Aubergiste du carrefour, qui mâche de la surelle teignant ses dents de rouge ; elle trouve une chambre à Tyrion contre de l'or.",
+   "quote": "une grosse femme nommée Masha Heddle"
+  },
+  {
+   "subject": "marillion",
+   "type": "trait",
+   "text": "Jeune chanteur d'environ dix-huit ans, vantard, en route pour le tournoi ; il a perdu ses gains en pariant sur le Régicide, battu par le chevalier des Fleurs, et mise cette fois sur ser Loras.",
+   "quote": "Ce coup-ci, je parie tout sur ser Loras."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Arrive à l'auberge avec Yoren et deux serviteurs, obtient une chambre en payant en or, reconnaît Catelyn et se retrouve entouré d'épées.",
+   "quote": "Lady Stark ! quelle heureuse surprise..., dit-il. J’étais navré de vous manquer, à Winterfell."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Lord irascible aux deux castels, qui a eu sept épouses et une très nombreuse descendance ; arrivé après la bataille du Trident, Hoster le surnomme « lord Tardif Frey ».",
+   "quote": "Père, en tout cas, ne l’appelait plus, depuis lors, que lord Tardif Frey"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "rumeur",
+   "text": "Selon le capitaine de ses hommes, il compte se remarier pour ses quatre-vingt-dix ans.",
+   "quote": "Il compte se remarier le jour de son quatre-vingt-dixième anniversaire"
+  },
+  {
+   "subject": "lady-whent",
+   "type": "trait",
+   "text": "Dernière de sa lignée, elle vit à Harrenhal ; selon son homme d'armes, elle est une amie loyale de Hoster Tully.",
+   "quote": "lady Whent qui, dernière de sa lignée, hantait avec ses spectres les voûtes caverneuses de Harrenhal"
+  },
+  {
+   "subject": "jonos-bracken",
+   "type": "relation",
+   "text": "Banneret ancien de Hoster Tully.",
+   "quote": "Mon père compte Jonos Bracken parmi ses plus fidèles et anciens bannerets"
+  },
+  {
+   "subject": "hommes-d-armes-auberge",
+   "type": "événement",
+   "text": "Une douzaine d'entre eux tirent l'épée à l'appel de Catelyn.",
+   "quote": "du bruit que faisaient une douzaine d’épées dégainées d’un même élan"
+  }
  ],
  "houses": [
-  {"id": "mallister", "fact": "Emblème : un aigle aux ailes déployées, capes indigo ; ce sont les armes de Salvemer. Bannerets des Tully.", "quote": "arboraient à l’épaule les armes de Salvemer, un aigle aux ailes déployées", "seat": "salvemer"},
-  {"id": "tully", "fact": "Les seigneurs du Conflans sont vassaux des Tully ; certains (Darry, Ryger, Mooton) ont pourtant combattu pour Rhaegar au Trident.", "quote": "Tous vassaux des Tully, tous épées liges de Vivesaigues."},
-  {"id": "bracken", "fact": "Emblème : un étalon de gueules. Ennemis jurés des Blackwood.", "quote": "Trois de celles-ci, près du feu, portaient l’étalon de gueules Bracken"},
-  {"id": "blackwood", "fact": "Ennemis jurés des Bracken ; Hoster Tully doit arbitrer leurs querelles.", "quote": "Les Blackwood et les Bracken, ennemis jurés dont Père était sans trêve forcé d’arbitrer les querelles"},
-  {"id": "frey", "fact": "Emblème : les tours jumelles ; leurs hommes portent mailles d'acier bleu et capes gris argent.", "quote": "les tours jumelles, non moins familières, Frey"},
-  {"id": "whent", "fact": "Emblème : une chauve-souris noire. Lady Whent, dernière de la lignée, vit à Harrenhal.", "quote": "lady Whent qui, dernière de sa lignée, hantait avec ses spectres les voûtes caverneuses de Harrenhal", "seat": "harrenhal"}
+  {
+   "id": "mallister",
+   "fact": "Emblème : un aigle aux ailes déployées, capes indigo ; ce sont les armes de Salvemer. Bannerets des Tully.",
+   "quote": "arboraient à l’épaule les armes de Salvemer, un aigle aux ailes déployées",
+   "seat": "salvemer"
+  },
+  {
+   "id": "tully",
+   "fact": "Les seigneurs du Conflans sont vassaux des Tully ; certains (Darry, Ryger, Mooton) ont pourtant combattu pour Rhaegar au Trident.",
+   "quote": "Tous vassaux des Tully, tous épées liges de Vivesaigues."
+  },
+  {
+   "id": "bracken",
+   "fact": "Emblème : un étalon de gueules. Ennemis jurés des Blackwood.",
+   "quote": "Trois de celles-ci, près du feu, portaient l’étalon de gueules Bracken"
+  },
+  {
+   "id": "blackwood",
+   "fact": "Ennemis jurés des Bracken ; Hoster Tully doit arbitrer leurs querelles.",
+   "quote": "Les Blackwood et les Bracken, ennemis jurés dont Père était sans trêve forcé d’arbitrer les querelles"
+  },
+  {
+   "id": "frey",
+   "fact": "Emblème : les tours jumelles ; leurs hommes portent mailles d'acier bleu et capes gris argent.",
+   "quote": "les tours jumelles, non moins familières, Frey"
+  },
+  {
+   "id": "whent",
+   "fact": "Emblème : une chauve-souris noire. Lady Whent, dernière de la lignée, vit à Harrenhal.",
+   "quote": "lady Whent qui, dernière de sa lignée, hantait avec ses spectres les voûtes caverneuses de Harrenhal",
+   "seat": "harrenhal"
+  }
  ],
  "control": [
-  {"region": "conflans", "house": "tully", "holder": "hoster-tully", "text": "Les seigneurs du Conflans sont vassaux des Tully de Vivesaigues.", "quote": "Tous vassaux des Tully, tous épées liges de Vivesaigues."}
+  {
+   "region": "conflans",
+   "house": "tully",
+   "holder": "hoster-tully",
+   "text": "Les seigneurs du Conflans sont vassaux des Tully de Vivesaigues.",
+   "quote": "Tous vassaux des Tully, tous épées liges de Vivesaigues."
+  }
  ],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "jason-mallister",
+   "rel": "parent",
+   "b": "patrek-mallister",
+   "text": "Patrek est le fils de lord Jason Mallister.",
+   "quote": "Chevauchant étrier contre étrier avec son fils Patrek, lord Jason Mallister en personne approchait"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Hoster est le père de Catelyn.",
+   "quote": "depuis deux ans, sa santé forçait Hoster Tully à garder le lit"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "edmure",
+   "text": "Edmure est le frère de Catelyn.",
+   "quote": "Edmure serait enchanté d’apprendre la nouvelle, lui qui abominait l’engeance sans exception"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Non, non, surtout pas de guerre."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Bran est le fils de Catelyn.",
+   "quote": "Non, non, surtout pas de guerre."
+  }
+ ],
+ "identity_links": []
 }

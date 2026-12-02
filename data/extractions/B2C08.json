@@ -7,82 +7,429 @@
  "summary_short": "Tyrion fait enivrer Janos Slynt, le destitue du commandement du Guet et l'envoie au Mur avec Allar Deem. Varys lui parle ensuite du pouvoir et lui rapporte des complots en cours.",
  "summary": "Tyrion reçoit Janos Slynt à souper dans la tour de la Main et le fait boire. Il l'interroge sur ses successeurs possibles au commandement du Guet et apprend qu'Allar Deem a tué une mère et son bébé dans un bordel. Il pousse Slynt à admettre avoir donné l'ordre contre Eddard Stark, puis le destitue : Slynt partira pour le Mur sur la caraque Rêve d'été, avec une escorte chargée de s'assurer de lui. Ser Jacelyn Prédeaux, manchot, prend le commandement du Guet. Tyrion ordonne discrètement que Deem soit jeté à la mer. Varys le rejoint et lui apprend que c'est Cersei qui a envoyé les manteaux d'or au bordel et qu'il y avait un garçon bâtard, plus âgé, qu'il avait fait mettre à l'abri. Ils parlent du pouvoir et des gens d'épée, puis Varys lui signale des projets de désertion et d'autres incidents. Bronn lui rapporte avoir recruté plus d'hommes, puis Tyrion termine la soirée en pensant à Shae.",
  "locations": [
-  {"place_id": "donjon-rouge", "name": "Le Donjon Rouge, Petite Galerie", "role": "principal", "precision": "exacte", "quote": "Le Donjon Rouge était plongé dans l’ombre et le silence quand Tyrion quitta la Petite Galerie."},
-  {"place_id": "tour-de-la-main", "name": "La tour de la Main", "role": "mentionné", "precision": "exacte", "quote": "sitôt installé dans la tour de la Main"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "lorsque vous prendrez possession de votre fief de Harrenhal"},
-  {"place_id": "le-mur", "name": "Le Mur", "role": "destination", "precision": "exacte", "quote": "Appareillera pour le Mur à la marée."},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "Nous avons des orfèvres, à Port-Lannis, qui travaillent plus finement"},
-  {"place_id": "pyk", "name": "Pyk", "role": "souvenir", "precision": "exacte", "quote": "le roi Robert l’a fait chevalier à Pyk"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "le roi Renly à Hautjardin"},
-  {"place_id": "goeville", "name": "Goëville", "role": "mentionné", "precision": "exacte", "quote": "fera escale à Goëville"},
-  {"place_id": "fort-levant", "name": "Fort-Levant", "role": "destination", "precision": "exacte", "quote": "à l’île de Skagos et à Fort-Levant"},
-  {"place_id": "grand-septuaire-de-baelor", "name": "Le Grand Septuaire de Baelor", "role": "souvenir", "precision": "exacte", "quote": "sur le parvis du septuaire de Baelor"}
+  {
+   "place_id": "donjon-rouge",
+   "name": "Le Donjon Rouge, Petite Galerie",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Le Donjon Rouge était plongé dans l’ombre et le silence quand Tyrion quitta la Petite Galerie."
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "La tour de la Main",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "sitôt installé dans la tour de la Main"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lorsque vous prendrez possession de votre fief de Harrenhal"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Appareillera pour le Mur à la marée."
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Nous avons des orfèvres, à Port-Lannis, qui travaillent plus finement"
+  },
+  {
+   "place_id": "pyk",
+   "name": "Pyk",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "le roi Robert l’a fait chevalier à Pyk"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le roi Renly à Hautjardin"
+  },
+  {
+   "place_id": "goeville",
+   "name": "Goëville",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "fera escale à Goëville"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort-Levant",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "à l’île de Skagos et à Fort-Levant"
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "Le Grand Septuaire de Baelor",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "sur le parvis du septuaire de Baelor"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, Main du roi"},
-  {"id": "janos-slynt", "name": "lord Janos Slynt", "present": true, "role": "commandant du Guet, destitué et envoyé au Mur"},
-  {"id": "jacelyn-predeaux", "name": "ser Jacelyn Prédeaux", "present": true, "role": "nouveau commandant du Guet, main de fer"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "eunuque, maître des murmures"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "reître au service de Tyrion"},
-  {"id": "allar-deem", "name": "Allar Deem", "present": false, "role": "bras droit de Slynt, envoyé au Mur"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "reine régente"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi de treize ans"},
-  {"id": "eddard-stark", "name": "Eddard Stark", "present": false, "role": "exécuté"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "père de la petite bâtarde tuée"},
-  {"id": "shae", "name": "Shae", "present": false, "role": "maîtresse de Tyrion"},
-  {"id": "tysha", "name": "Tysha", "present": false, "role": "évoquée par Tyrion"},
-  {"id": "timett", "name": "Timett", "present": false, "role": "a tué un tricheur"},
-  {"id": "vylar", "name": "Vylar", "present": false, "role": "capitaine de la garde de la reine"},
-  {"id": "mormont", "name": "Jeor Mormont", "present": false, "role": "lord Commandant de la Garde de Nuit"},
-  {"id": "maege-mormont", "name": "la sœur de Mormont", "present": false, "role": "dame que Slynt croit amoureuse d'un ours"},
-  {"id": "commandant-du-cerf-blanc", "name": "le commandant du Cerf blanc", "present": false, "role": "capitaine de galère, prêt à rejoindre Stannis"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "prétendant au trône"},
-  {"id": "horas-redwyne", "name": "ser Horas Redwyne", "present": false, "role": "otage cherchant à fuir"},
-  {"id": "hobber-redwyne", "name": "ser Hobber Redwyne", "present": false, "role": "otage cherchant à fuir"},
-  {"id": "balon-swann", "name": "ser Balon Swann", "present": false, "role": "auteur d'un mot sur les trois coupes"},
-  {"id": "ilyn-payne", "name": "ser Ilyn Payne", "present": false, "role": "bourreau de Stark"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, Main du roi"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "lord Janos Slynt",
+   "present": true,
+   "role": "commandant du Guet, destitué et envoyé au Mur"
+  },
+  {
+   "id": "jacelyn-predeaux",
+   "name": "ser Jacelyn Prédeaux",
+   "present": true,
+   "role": "nouveau commandant du Guet, main de fer"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "eunuque, maître des murmures"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "reître au service de Tyrion"
+  },
+  {
+   "id": "allar-deem",
+   "name": "Allar Deem",
+   "present": false,
+   "role": "bras droit de Slynt, envoyé au Mur"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "reine régente"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi de treize ans"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "exécuté"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "père de la petite bâtarde tuée"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": false,
+   "role": "maîtresse de Tyrion"
+  },
+  {
+   "id": "tysha",
+   "name": "Tysha",
+   "present": false,
+   "role": "évoquée par Tyrion"
+  },
+  {
+   "id": "timett",
+   "name": "Timett",
+   "present": false,
+   "role": "a tué un tricheur"
+  },
+  {
+   "id": "vylar",
+   "name": "Vylar",
+   "present": false,
+   "role": "capitaine de la garde de la reine"
+  },
+  {
+   "id": "mormont",
+   "name": "Jeor Mormont",
+   "present": false,
+   "role": "lord Commandant de la Garde de Nuit"
+  },
+  {
+   "id": "maege-mormont",
+   "name": "la sœur de Mormont",
+   "present": false,
+   "role": "dame que Slynt croit amoureuse d'un ours"
+  },
+  {
+   "id": "commandant-du-cerf-blanc",
+   "name": "le commandant du Cerf blanc",
+   "present": false,
+   "role": "capitaine de galère, prêt à rejoindre Stannis"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "prétendant au trône"
+  },
+  {
+   "id": "horas-redwyne",
+   "name": "ser Horas Redwyne",
+   "present": false,
+   "role": "otage cherchant à fuir"
+  },
+  {
+   "id": "hobber-redwyne",
+   "name": "ser Hobber Redwyne",
+   "present": false,
+   "role": "otage cherchant à fuir"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": false,
+   "role": "auteur d'un mot sur les trois coupes"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn Payne",
+   "present": false,
+   "role": "bourreau de Stark"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il destitue Janos Slynt du commandement du Guet et l'envoie au Mur sur la caraque Rêve d'été.", "quote": "La caraque Rêve d’été appareille à la marée, demain matin."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il fait nommer ser Jacelyn Prédeaux commandant du Guet.", "quote": "notre nouveau commandant du Guet"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il fait suggérer au capitaine de laisser Allar Deem tomber à la mer avant Fort-Levant.", "quote": "s’il arrivait à celui-là d’être balancé à la flotte avant d’atteindre Fort-Levant, la chose ne serait pas très mal prise"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il dispose de cent cinquante sauvages, de reîtres recrutés par Bronn et désormais du Guet, mais ne peut toucher à Cersei.", "quote": "en plus de ses cent cinquante sauvages et du nombre croissant de reîtres que recrutait Bronn"},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Il a installé Shae dans une maison de pierre, avec servantes, gardes et un oiseau blanc, mais elle voudrait l'aider davantage.", "quote": "Il avait installé Shae dans une vaste maison de pierre et de bois"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il craint d'être la prochaine Main à mourir prématurément.", "quote": "Imaginez ce que j’éprouve, moi que tout désigne à être le prochain."},
-  {"subject": "janos-slynt", "type": "trait", "text": "Fils de boucher, il est devenu lord de Harrenhal et membre du Conseil ; il tient mal le vin.", "quote": "En bon fils de boucher, Janos Slynt rigolait comme un hachoir à côtelettes."},
-  {"subject": "janos-slynt", "type": "événement", "text": "Il revendique avoir donné l'ordre contre lord Stark, qu'il juge traître pour avoir voulu l'acheter, et attribue au roi l'ordre de l'exécution.", "quote": "J’ai donné l’ordre, et je le referais. Lord Stark était un traître."},
-  {"subject": "janos-slynt", "type": "statut", "text": "Destitué, il menace Tyrion d'appeler à l'aide Joffrey, Littlefinger et la reine, puis est emmené par les manteaux d'or vers les quais.", "quote": "Janos Slynt en a, des bons amis, des tas."},
-  {"subject": "allar-deem", "type": "statut", "text": "Bras droit de Slynt, qu'il propose comme successeur ; il a tué une mère et son bébé dans un bordel, sur un ordre qui venait de Cersei.", "quote": "Un type dur pour un boulot dur, c’est Deem."},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle est celle qui a envoyé les manteaux d'or tuer la maîtresse de Robert et leur bébé dans un bordel.", "quote": "C’est Cersei qui a dépêché les manteaux d’or à ce foutu bordel."},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Une fille de moins d'un an née d'une prostituée, bâtarde de Robert, a été tuée sur ordre de la reine ; un bâtard plus âgé a été mis à l'abri par Varys.", "quote": "Elle était de Robert, répliqua aigrement Tyrion."},
-  {"subject": "varys", "type": "événement", "text": "Il a fait sortir un bâtard de Robert, un garçon plus âgé, avant le massacre, sans prévoir que le bébé était en danger.", "quote": "Il y avait un autre bâtard, un garçon, plus vieux."},
-  {"subject": "varys", "type": "événement", "text": "Il avait plaidé auprès de Cersei pour qu'elle épargne Eddard Stark à condition qu'il prenne le noir.", "quote": "Il s’était employé à convaincre ma sœur de pardonner, sous réserve que Stark prendrait le noir."},
-  {"subject": "varys", "type": "trait", "text": "Il soutient que le pouvoir n'existe que là où les gens croient qu'il est, une ombre qui peut tuer ; il élude la question de ses origines.", "quote": "Le pouvoir réside là où les gens se le figurent."},
-  {"subject": "varys", "type": "événement", "text": "Il rapporte à Tyrion plusieurs incidents : un commandant de galère veut rejoindre Stannis, les Redwyne préparent une évasion, Timett a tué un tricheur, des prêcheurs inquiètent la ville.", "quote": "Le commandant de la galère royale Cerf blanc projette de lever l’ancre d’ici trois jours"},
-  {"subject": "commandant-du-cerf-blanc", "type": "événement", "text": "Il projette de rallier lord Stannis avec sa galère royale.", "quote": "aller offrir son navire et son bras à lord Stannis"},
-  {"subject": "horas-redwyne", "type": "événement", "text": "Il a soudoyé un garde pour fuir avec son frère.", "quote": "Ser Horas et ser Hobber Redwyne ont soudoyé un garde pour déguerpir par une porte dérobée"},
-  {"subject": "hobber-redwyne", "type": "événement", "text": "Il a soudoyé un garde pour fuir avec son frère.", "quote": "Ser Horas et ser Hobber Redwyne ont soudoyé un garde pour déguerpir par une porte dérobée"},
-  {"subject": "timett", "type": "événement", "text": "Il a tué dans un tripot le fils d'un marchand de vin qui l'avait trompé.", "quote": "Hier soir, votre Timett a tué le fils d’un marchand de vin, rue de l’Argent, dans un tripot."},
-  {"subject": "jacelyn-predeaux", "type": "trait", "text": "Capitaine de la porte de la Gadoue, il a perdu sa main à Pyk pendant la rébellion de Balon Greyjoy et porte une main de fer ; Robert l'y a fait chevalier.", "quote": "il s’est montré si valeureux durant la rébellion de Balon Greyjoy que le roi Robert l’a fait chevalier à Pyk"},
-  {"subject": "vylar", "type": "statut", "text": "Selon Tyrion, la loyauté du capitaine de la garde de la reine va à Castral Roc.", "quote": "C’est à Castral Roc que s’adresse la loyauté de Vylar."},
-  {"subject": "bronn", "type": "trait", "text": "Il recrute des reîtres après un test d'adresse, et ne tuerait un bébé que s'il était payé.", "quote": "Je demanderais combien."},
-  {"subject": "joffrey", "type": "rumeur", "text": "Selon Slynt, c'est le roi lui-même qui a donné l'ordre de tuer Stark ; Tyrion rappelle qu'il n'a que treize ans.", "quote": "c’est le roi qu’a donné l’ordre, m’sire. Le roi lui-même."},
-  {"subject": "maege-mormont", "type": "rumeur", "text": "Slynt croit que Mormont est une dame qui couche avec des ours.", "quote": "Bien celle qui couche avec des ours, non ?"},
-  {"subject": "shae", "type": "relation", "text": "Elle voudrait servir et aider Tyrion davantage.", "quote": "Elle le voulait davantage à elle, disait-elle, elle voulait le servir et l’aider."},
-  {"subject": "balon-swann", "type": "rumeur", "text": "Selon Varys, il a lancé un mot qui a fait rire les convives au souper de lady Tanda ; Tyrion refuse d'en entendre plus.", "quote": "ser Balon Swann fit distinctement observer"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il destitue Janos Slynt du commandement du Guet et l'envoie au Mur sur la caraque Rêve d'été.",
+   "quote": "La caraque Rêve d’été appareille à la marée, demain matin."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il fait nommer ser Jacelyn Prédeaux commandant du Guet.",
+   "quote": "notre nouveau commandant du Guet"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il fait suggérer au capitaine de laisser Allar Deem tomber à la mer avant Fort-Levant.",
+   "quote": "s’il arrivait à celui-là d’être balancé à la flotte avant d’atteindre Fort-Levant, la chose ne serait pas très mal prise"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il dispose de cent cinquante sauvages, de reîtres recrutés par Bronn et désormais du Guet, mais ne peut toucher à Cersei.",
+   "quote": "en plus de ses cent cinquante sauvages et du nombre croissant de reîtres que recrutait Bronn"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Il a installé Shae dans une maison de pierre, avec servantes, gardes et un oiseau blanc, mais elle voudrait l'aider davantage.",
+   "quote": "Il avait installé Shae dans une vaste maison de pierre et de bois"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il craint d'être la prochaine Main à mourir prématurément.",
+   "quote": "Imaginez ce que j’éprouve, moi que tout désigne à être le prochain."
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "trait",
+   "text": "Fils de boucher, il est devenu lord de Harrenhal et membre du Conseil ; il tient mal le vin.",
+   "quote": "En bon fils de boucher, Janos Slynt rigolait comme un hachoir à côtelettes."
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Il revendique avoir donné l'ordre contre lord Stark, qu'il juge traître pour avoir voulu l'acheter, et attribue au roi l'ordre de l'exécution.",
+   "quote": "J’ai donné l’ordre, et je le referais. Lord Stark était un traître."
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "statut",
+   "text": "Destitué, il menace Tyrion d'appeler à l'aide Joffrey, Littlefinger et la reine, puis est emmené par les manteaux d'or vers les quais.",
+   "quote": "Janos Slynt en a, des bons amis, des tas."
+  },
+  {
+   "subject": "allar-deem",
+   "type": "statut",
+   "text": "Bras droit de Slynt, qu'il propose comme successeur ; il a tué une mère et son bébé dans un bordel, sur un ordre qui venait de Cersei.",
+   "quote": "Un type dur pour un boulot dur, c’est Deem."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle est celle qui a envoyé les manteaux d'or tuer la maîtresse de Robert et leur bébé dans un bordel.",
+   "quote": "C’est Cersei qui a dépêché les manteaux d’or à ce foutu bordel."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Une fille de moins d'un an née d'une prostituée, bâtarde de Robert, a été tuée sur ordre de la reine ; un bâtard plus âgé a été mis à l'abri par Varys.",
+   "quote": "Elle était de Robert, répliqua aigrement Tyrion."
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Il a fait sortir un bâtard de Robert, un garçon plus âgé, avant le massacre, sans prévoir que le bébé était en danger.",
+   "quote": "Il y avait un autre bâtard, un garçon, plus vieux."
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Il avait plaidé auprès de Cersei pour qu'elle épargne Eddard Stark à condition qu'il prenne le noir.",
+   "quote": "Il s’était employé à convaincre ma sœur de pardonner, sous réserve que Stark prendrait le noir."
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Il soutient que le pouvoir n'existe que là où les gens croient qu'il est, une ombre qui peut tuer ; il élude la question de ses origines.",
+   "quote": "Le pouvoir réside là où les gens se le figurent."
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Il rapporte à Tyrion plusieurs incidents : un commandant de galère veut rejoindre Stannis, les Redwyne préparent une évasion, Timett a tué un tricheur, des prêcheurs inquiètent la ville.",
+   "quote": "Le commandant de la galère royale Cerf blanc projette de lever l’ancre d’ici trois jours"
+  },
+  {
+   "subject": "commandant-du-cerf-blanc",
+   "type": "événement",
+   "text": "Il projette de rallier lord Stannis avec sa galère royale.",
+   "quote": "aller offrir son navire et son bras à lord Stannis"
+  },
+  {
+   "subject": "horas-redwyne",
+   "type": "événement",
+   "text": "Il a soudoyé un garde pour fuir avec son frère.",
+   "quote": "Ser Horas et ser Hobber Redwyne ont soudoyé un garde pour déguerpir par une porte dérobée"
+  },
+  {
+   "subject": "hobber-redwyne",
+   "type": "événement",
+   "text": "Il a soudoyé un garde pour fuir avec son frère.",
+   "quote": "Ser Horas et ser Hobber Redwyne ont soudoyé un garde pour déguerpir par une porte dérobée"
+  },
+  {
+   "subject": "timett",
+   "type": "événement",
+   "text": "Il a tué dans un tripot le fils d'un marchand de vin qui l'avait trompé.",
+   "quote": "Hier soir, votre Timett a tué le fils d’un marchand de vin, rue de l’Argent, dans un tripot."
+  },
+  {
+   "subject": "jacelyn-predeaux",
+   "type": "trait",
+   "text": "Capitaine de la porte de la Gadoue, il a perdu sa main à Pyk pendant la rébellion de Balon Greyjoy et porte une main de fer ; Robert l'y a fait chevalier.",
+   "quote": "il s’est montré si valeureux durant la rébellion de Balon Greyjoy que le roi Robert l’a fait chevalier à Pyk"
+  },
+  {
+   "subject": "vylar",
+   "type": "statut",
+   "text": "Selon Tyrion, la loyauté du capitaine de la garde de la reine va à Castral Roc.",
+   "quote": "C’est à Castral Roc que s’adresse la loyauté de Vylar."
+  },
+  {
+   "subject": "bronn",
+   "type": "trait",
+   "text": "Il recrute des reîtres après un test d'adresse, et ne tuerait un bébé que s'il était payé.",
+   "quote": "Je demanderais combien."
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon Slynt, c'est le roi lui-même qui a donné l'ordre de tuer Stark ; Tyrion rappelle qu'il n'a que treize ans.",
+   "quote": "c’est le roi qu’a donné l’ordre, m’sire. Le roi lui-même."
+  },
+  {
+   "subject": "maege-mormont",
+   "type": "rumeur",
+   "text": "Slynt croit que Mormont est une dame qui couche avec des ours.",
+   "quote": "Bien celle qui couche avec des ours, non ?"
+  },
+  {
+   "subject": "shae",
+   "type": "relation",
+   "text": "Elle voudrait servir et aider Tyrion davantage.",
+   "quote": "Elle le voulait davantage à elle, disait-elle, elle voulait le servir et l’aider."
+  },
+  {
+   "subject": "balon-swann",
+   "type": "rumeur",
+   "text": "Selon Varys, il a lancé un mot qui a fait rire les convives au souper de lady Tanda ; Tyrion refuse d'en entendre plus.",
+   "quote": "ser Balon Swann fit distinctement observer"
+  }
  ],
  "houses": [
-  {"id": "slynt", "fact": "Slynt est lord de Harrenhal et membre du Conseil ; son blason est une pertuisane émaillée de pourpre, que Tyrion promet de laisser à son fils aîné.", "quote": "Je suis seigneur de Harrenhal, membre du Conseil du roi", "seat": "harrenhal"},
-  {"id": "lannister", "fact": "Tyrion déclare que la maison Lannister récompense ses serviteurs.", "quote": "Qu’il ne soit jamais dit que la maison Lannister ne récompense pas ses serviteurs."}
+  {
+   "id": "slynt",
+   "fact": "Slynt est lord de Harrenhal et membre du Conseil ; son blason est une pertuisane émaillée de pourpre, que Tyrion promet de laisser à son fils aîné.",
+   "quote": "Je suis seigneur de Harrenhal, membre du Conseil du roi",
+   "seat": "harrenhal"
+  },
+  {
+   "id": "lannister",
+   "fact": "Tyrion déclare que la maison Lannister récompense ses serviteurs.",
+   "quote": "Qu’il ne soit jamais dit que la maison Lannister ne récompense pas ses serviteurs."
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "La comète a fait surgir des prêtres divagants, prêcheurs et prophètes qui prédisent catastrophe ; Tyrion en voit la cause dans le trois centième anniversaire du débarquement d'Aegon.", "quote": "Il semblerait que la comète ait fait pousser toutes sortes de prêtres divagants, de prêcheurs, de prophètes."}
+  {
+   "text": "La comète a fait surgir des prêtres divagants, prêcheurs et prophètes qui prédisent catastrophe ; Tyrion en voit la cause dans le trois centième anniversaire du débarquement d'Aegon.",
+   "quote": "Il semblerait que la comète ait fait pousser toutes sortes de prêtres divagants, de prêcheurs, de prophètes."
+  }
  ],
  "reader_inferences": [
-  {"text": "Le garçon bâtard que Varys dit avoir mis à l'abri pourrait être le garçon que les manteaux d'or recherchaient près du convoi de Yoren.", "subjects": ["varys", "taureau"], "evidence": ["B2C05", "B2C08"], "note": "L'officier voulait un garçon sur mandat de la reine et disait vouloir la tête du petit bâtard."},
-  {"text": "Le mot de ser Balon sur les trois coupes semble faire allusion aux trois rois du royaume.", "subjects": ["balon-swann"], "evidence": ["B2C06", "B2C08"], "note": "Mormont avait relevé qu'il y a déjà trois rois."}
+  {
+   "text": "Le garçon bâtard que Varys dit avoir mis à l'abri pourrait être le garçon que les manteaux d'or recherchaient près du convoi de Yoren.",
+   "subjects": [
+    "taureau",
+    "varys"
+   ],
+   "evidence": [
+    "B2C05",
+    "B2C08"
+   ],
+   "note": "L'officier voulait un garçon sur mandat de la reine et disait vouloir la tête du petit bâtard."
+  },
+  {
+   "text": "Le mot de ser Balon sur les trois coupes semble faire allusion aux trois rois du royaume.",
+   "subjects": [
+    "balon-swann"
+   ],
+   "evidence": [
+    "B2C06",
+    "B2C08"
+   ],
+   "note": "Mormont avait relevé qu'il y a déjà trois rois."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "horas-redwyne",
+   "rel": "fratrie",
+   "b": "hobber-redwyne",
+   "text": "Horas et Hobber Redwyne sont frères.",
+   "quote": "Ser Horas et ser Hobber Redwyne ont soudoyé un garde pour déguerpir par une porte dérobée"
+  }
+ ]
 }

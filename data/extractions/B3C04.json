@@ -7,120 +7,696 @@
  "summary_short": "Tyrion, défiguré, se réveille à la citadelle de Maegor et apprend de Bronn ce que la bataille et ses suites lui ont coûté. Il demande Castral Roc à son père Tywin, qui refuse et le menace.",
  "summary": "Tyrion se réveille, fiévreux et balafré, dans la citadelle de Maegor, et reçoit la visite de Bronn, devenu chevalier. Bronn lui apprend la mort de ser Mandon, le départ du Limier, la mort du commandant du Guet, Main-de-fer, la fustigation d'Alayaya et le rappel de Tommen à Rosby par Cersei. Il lui rapporte aussi les rumeurs sur la déroute de Stannis, les ravages des gens de Robb et la popularité de Margaery Tyrell. Tyrion se fait habiller et monter, malgré la douleur, vers la tour de la Main, où il croise ser Addam Marpheux, nouveau commandant du Guet, qui lui parle de son cousin Tyrek disparu. Lord Tywin lui annonce les noces de Joffrey et Margaery au nouvel an, l'envoi de lord Tarly contre l'armée du Nord et l'arrivée de Myrcella à Lancehélion. Quand Tyrion réclame Castral Roc comme héritier légitime, Tywin refuse, le méprise et lui reproche ses menaces contre ses petits-fils. Il le prévient qu'il fera pendre la prochaine prostituée trouvée dans son lit.",
  "locations": [
-  {"place_id": "citadelle-de-maegor", "name": "La citadelle de Maegor", "role": "principal", "precision": "exacte", "quote": "Ici, à la citadelle de Maegor, où chaque serviteur était à la solde de la reine"},
-  {"place_id": "tour-de-la-main", "name": "La tour de la Main", "role": "destination", "precision": "exacte", "quote": "On discernait encore une vague lumière à travers les volets tirés de la tour de la Main."},
-  {"place_id": "donjon-rouge", "name": "Le Donjon Rouge", "role": "principal", "precision": "exacte", "quote": "Il valait mieux tenir sa langue, au Donjon Rouge."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "Margaery Tyrell est à Port-Réal, déjà ?"},
-  {"place_id": "rosby", "name": "Rosby", "role": "mentionné", "precision": "exacte", "quote": "la reine a envoyé ses Potaunoir à Rosby le récupérer"},
-  {"place_id": "bois-du-roi", "name": "Le Bois-du-Roi", "role": "mentionné", "precision": "zone", "quote": "Les Freux se trouvent encore au Bois-du-Roi."},
-  {"place_id": "sombreval", "name": "Sombreval", "role": "mentionné", "precision": "zone", "quote": "des loups à lui qui descendent vers Sombreval en brûlant tout sur leur passage"},
-  {"place_id": "lancehelion", "name": "Lancehélion", "role": "mentionné", "precision": "exacte", "quote": "Myrcella est arrivée saine et sauve à Lancehélion"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "nous manquerons de bateaux pour attaquer Peyredragon"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Je veux Castral Roc."},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "Pod prétend que Littlefinger a été fait lord d'Harrenhal."}
+  {
+   "place_id": "citadelle-de-maegor",
+   "name": "La citadelle de Maegor",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Ici, à la citadelle de Maegor, où chaque serviteur était à la solde de la reine"
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "La tour de la Main",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "On discernait encore une vague lumière à travers les volets tirés de la tour de la Main."
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "Le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il valait mieux tenir sa langue, au Donjon Rouge."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Margaery Tyrell est à Port-Réal, déjà ?"
+  },
+  {
+   "place_id": "rosby",
+   "name": "Rosby",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la reine a envoyé ses Potaunoir à Rosby le récupérer"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "Le Bois-du-Roi",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Les Freux se trouvent encore au Bois-du-Roi."
+  },
+  {
+   "place_id": "sombreval",
+   "name": "Sombreval",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "des loups à lui qui descendent vers Sombreval en brûlant tout sur leur passage"
+  },
+  {
+   "place_id": "lancehelion",
+   "name": "Lancehélion",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Myrcella est arrivée saine et sauve à Lancehélion"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "nous manquerons de bateaux pour attaquer Peyredragon"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Je veux Castral Roc."
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Pod prétend que Littlefinger a été fait lord d'Harrenhal."
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "citadelle-de-maegor", "to": "tour-de-la-main", "note": "Tyrion quitte sa chambre malgré sa faiblesse et monte, aidé de Pod et de Bronn, chez son père."},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "citadelle-de-maegor",
+  "to": "tour-de-la-main",
+  "note": "Tyrion quitte sa chambre malgré sa faiblesse et monte, aidé de Pod et de Bronn, chez son père."
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, défiguré et blessé"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "mercenaire fait chevalier"},
-  {"id": "podrick-payne", "name": "Podrick Payne", "present": true, "role": "écuyer de Tyrion"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "père de Tyrion, Main du roi"},
-  {"id": "ser-addam", "name": "ser Addam Marpheux", "present": true, "role": "nouveau commandant du Guet"},
-  {"id": "meryn", "name": "ser Meryn Trant", "present": true, "role": "garde de la citadelle de Maegor"},
-  {"id": "edmund-potaunoir", "name": "ser Edmund Potaunoir", "present": true, "role": "chevalier de la Garde en sentinelle"},
-  {"id": "mestre-frenken", "name": "mestre Frenken", "present": false, "role": "mestre qui soigne Tyrion"},
-  {"id": "mestre-ballabar", "name": "mestre Ballabar", "present": false, "role": "guérisseur renvoyé par Tyrion"},
-  {"id": "mandon-moore", "name": "ser Mandon Moore", "present": false, "role": "chevalier de la Garde qui a attaqué Tyrion, noyé"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "sœur de Tyrion, reine"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi, futur marié"},
-  {"id": "tommen-baratheon", "name": "Tommen", "present": false, "role": "neveu de Tyrion, rappelé à Port-Réal"},
-  {"id": "alayaya", "name": "Alayaya", "present": false, "role": "courtisane fouettée"},
-  {"id": "shae", "name": "Shae", "present": false, "role": "protégée de Tyrion"},
-  {"id": "tysha", "name": "Tysha", "present": false, "role": "première épouse de Tyrion"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "parti après la bataille"},
-  {"id": "main-de-fer", "name": "Main-de-fer", "present": false, "role": "ancien commandant du Guet, tué"},
-  {"id": "osfryd-potaunoir", "name": "Osfryd Potaunoir", "present": false, "role": "fait chevalier après la bataille"},
-  {"id": "osney-potaunoir", "name": "Osney Potaunoir", "present": false, "role": "fait chevalier après la bataille"},
-  {"id": "manteaux-d-or", "name": "les manteaux d'or", "present": false, "role": "guet de la ville", "kind": "groupe"},
-  {"id": "kevan-lannister", "name": "ser Kevan", "present": false, "role": "oncle de Tyrion"},
-  {"id": "shagga", "name": "Shagga", "present": false, "role": "chef des Freux"},
-  {"id": "timett", "name": "Timett", "present": false, "role": "chef des Faces Brûlées"},
-  {"id": "chella", "name": "Chella", "present": false, "role": "chef des Oreilles Noires"},
-  {"id": "oreilles-noires", "name": "les Oreilles Noires", "present": false, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "vaincu devant Port-Réal"},
-  {"id": "renly", "name": "lord Renly", "present": false, "role": "dit apparu à la bataille"},
-  {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "ennemi dans l'ouest"},
-  {"id": "randyll-tarly", "name": "lord Tarly", "present": false, "role": "envoyé contre les gens du Nord"},
-  {"id": "helman-tallhart", "name": "Helman Tallhart", "present": false, "role": "à la tête d'une armée du Nord"},
-  {"id": "robett-glover", "name": "Robett Glover", "present": false, "role": "à la tête d'une armée du Nord"},
-  {"id": "gregor-clegane", "name": "ser Gregor", "present": false, "role": "chargé de couper la retraite des gens du Nord"},
-  {"id": "margaery-tyrell", "name": "Margaery Tyrell", "present": false, "role": "future épouse de Joffrey"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": false, "role": "fait lord d'Harrenhal"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": false, "role": "occupe Harrenhal au nom de Robb"},
-  {"id": "tyrek", "name": "Tyrek", "present": false, "role": "cousin de Tyrion disparu"},
-  {"id": "ermesande", "name": "lady Ermesande", "present": false, "role": "épouse nourrisson de Tyrek"},
-  {"id": "myrcella", "name": "Myrcella", "present": false, "role": "arrivée à Lancehélion"},
-  {"id": "arianne-martell", "name": "la princesse Arianne", "present": false, "role": "se prend d'affection pour Myrcella"},
-  {"id": "doran-martell", "name": "le prince Doran", "present": false, "role": "maître de Dorne"},
-  {"id": "paxter-redwyne", "name": "lord Redwyne", "present": false, "role": "doit remonter avec sa flotte"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, défiguré et blessé"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "mercenaire fait chevalier"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Podrick Payne",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "père de Tyrion, Main du roi"
+  },
+  {
+   "id": "ser-addam",
+   "name": "ser Addam Marpheux",
+   "present": true,
+   "role": "nouveau commandant du Guet"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn Trant",
+   "present": true,
+   "role": "garde de la citadelle de Maegor"
+  },
+  {
+   "id": "edmund-potaunoir",
+   "name": "ser Edmund Potaunoir",
+   "present": true,
+   "role": "chevalier de la Garde en sentinelle"
+  },
+  {
+   "id": "mestre-frenken",
+   "name": "mestre Frenken",
+   "present": false,
+   "role": "mestre qui soigne Tyrion"
+  },
+  {
+   "id": "mestre-ballabar",
+   "name": "mestre Ballabar",
+   "present": false,
+   "role": "guérisseur renvoyé par Tyrion"
+  },
+  {
+   "id": "mandon-moore",
+   "name": "ser Mandon Moore",
+   "present": false,
+   "role": "chevalier de la Garde qui a attaqué Tyrion, noyé"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "sœur de Tyrion, reine"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, futur marié"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": false,
+   "role": "neveu de Tyrion, rappelé à Port-Réal"
+  },
+  {
+   "id": "alayaya",
+   "name": "Alayaya",
+   "present": false,
+   "role": "courtisane fouettée"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": false,
+   "role": "protégée de Tyrion"
+  },
+  {
+   "id": "tysha",
+   "name": "Tysha",
+   "present": false,
+   "role": "première épouse de Tyrion"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "parti après la bataille"
+  },
+  {
+   "id": "jacelyn-predeaux",
+   "name": "Main-de-fer",
+   "present": false,
+   "role": "ancien commandant du Guet, tué"
+  },
+  {
+   "id": "osfryd-potaunoir",
+   "name": "Osfryd Potaunoir",
+   "present": false,
+   "role": "fait chevalier après la bataille"
+  },
+  {
+   "id": "osney-potaunoir",
+   "name": "Osney Potaunoir",
+   "present": false,
+   "role": "fait chevalier après la bataille"
+  },
+  {
+   "id": "manteaux-d-or",
+   "name": "les manteaux d'or",
+   "present": false,
+   "role": "guet de la ville",
+   "kind": "groupe"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": false,
+   "role": "oncle de Tyrion"
+  },
+  {
+   "id": "shagga",
+   "name": "Shagga",
+   "present": false,
+   "role": "chef des Freux"
+  },
+  {
+   "id": "timett",
+   "name": "Timett",
+   "present": false,
+   "role": "chef des Faces Brûlées"
+  },
+  {
+   "id": "chella",
+   "name": "Chella",
+   "present": false,
+   "role": "chef des Oreilles Noires"
+  },
+  {
+   "id": "oreilles-noires",
+   "name": "les Oreilles Noires",
+   "present": false,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "vaincu devant Port-Réal"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": false,
+   "role": "dit apparu à la bataille"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "ennemi dans l'ouest"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Tarly",
+   "present": false,
+   "role": "envoyé contre les gens du Nord"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "Helman Tallhart",
+   "present": false,
+   "role": "à la tête d'une armée du Nord"
+  },
+  {
+   "id": "robett-glover",
+   "name": "Robett Glover",
+   "present": false,
+   "role": "à la tête d'une armée du Nord"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor",
+   "present": false,
+   "role": "chargé de couper la retraite des gens du Nord"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery Tyrell",
+   "present": false,
+   "role": "future épouse de Joffrey"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "fait lord d'Harrenhal"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "occupe Harrenhal au nom de Robb"
+  },
+  {
+   "id": "tyrek",
+   "name": "Tyrek",
+   "present": false,
+   "role": "cousin de Tyrion disparu"
+  },
+  {
+   "id": "ermesande",
+   "name": "lady Ermesande",
+   "present": false,
+   "role": "épouse nourrisson de Tyrek"
+  },
+  {
+   "id": "myrcella",
+   "name": "Myrcella",
+   "present": false,
+   "role": "arrivée à Lancehélion"
+  },
+  {
+   "id": "arianne-martell",
+   "name": "la princesse Arianne",
+   "present": false,
+   "role": "se prend d'affection pour Myrcella"
+  },
+  {
+   "id": "doran-martell",
+   "name": "le prince Doran",
+   "present": false,
+   "role": "maître de Dorne"
+  },
+  {
+   "id": "paxter-redwyne",
+   "name": "lord Redwyne",
+   "present": false,
+   "role": "doit remonter avec sa flotte"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Fiévreux et affaibli, il porte une balafre de l'arcade à la mâchoire, qui lui a emporté la moitié du nez, et une blessure de flèche à l'aisselle.", "quote": "la formidable balafre qui lui courait depuis un sourcil jusqu'au bas de la mâchoire par le travers des vestiges du nez"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Tyrion est convaincu que Cersei est derrière l'attaque de ser Mandon contre lui.", "quote": "Cersei se trouvait, il le savait viscéralement, derrière l'attentat perpétré contre sa personne par ser Mandon."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il avait été sauvé de ser Mandon par Podrick, qui a fait tomber l'attaquant à l'eau.", "quote": "Poussé par Pod dans la rivière au moment même où il allait, ce bâtard de traître, me passer l'épée au travers du cœur."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il réclame Castral Roc comme héritier légitime et se heurte au refus de son père.", "quote": "Je veux Castral Roc."},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Il n'a jamais touché Alayaya, qui servait de façade pour dissimuler Shae.", "quote": "jamais utilisée que comme une façade, afin de camoufler Shae"},
-  {"subject": "mandon-moore", "type": "statut", "text": "Chevalier de la Garde aux yeux de merlan, il est mort noyé.", "quote": "Je sais qu'il est foutrement bien noyé."},
-  {"subject": "bronn", "type": "statut", "text": "Fait chevalier par ordre de lord Tywin, il s'appelle désormais ser Bronn La Néra et porte une chaîne ardente verte sur champ gris.", "quote": "par ordre de messire votre père, Lutin, ser Bronn La Néra"},
-  {"subject": "bronn", "type": "relation", "text": "Il rappelle à Tyrion que la Main n'est plus lui mais son père, qui a ses propres gardes.", "quote": "La Main, c'est plus vous, lui rappela vertement Bronn, mais votre père"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Il occupe la tour de la Main et le rôle de Main du roi, après avoir fait déménager Tyrion.", "quote": "Déménager son fils pour s'adjuger la tour de la Main"},
-  {"subject": "tywin-lannister", "type": "trait", "text": "Mince, crâne nu, regard vert pâle, il porte une chaîne de mains d'or qui se tiennent par le poignet.", "quote": "Il portait au col une chaîne dont des mains d'or formaient les maillons"},
-  {"subject": "tywin-lannister", "type": "relation", "text": "Il refuse à Tyrion tout droit sur Castral Roc, qu'il ne laissera jamais devenir un repaire à putes.", "quote": "ni les dieux ni les hommes ne m'obligeront jamais à te laisser faire de Castral Roc ton repaire à putes."},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il menace de pendre toute prostituée trouvée dans le lit de Tyrion.", "quote": "La prochaine que je découvre dans ton lit, je la pends."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Tyrion l'accuse d'avoir fait fouetter Alayaya ; Tywin répond que Cersei lui a parlé de menaces contre ses petits-fils.", "quote": "C'est vous qui avez fait fouetter Yaya."},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il a envoyé lord Tarly contre l'armée du Nord et ser Gregor lui couper la retraite.", "quote": "J'ai envoyé lord Tarly contre eux, pendant que ser Gregor remonte la route Royale, couper leur retraite."},
-  {"subject": "helman-tallhart", "type": "rumeur", "text": "Selon Tywin, il commande avec Robett Glover une forte armée du Nord descendant sur Sombreval.", "quote": "une forte armée de ses gens du Nord menée par Helman Tallhart et Robett Glover descend sur Sombreval"},
-  {"subject": "randyll-tarly", "type": "événement", "text": "Il est envoyé par Tywin affronter les gens du Nord descendant sur Sombreval.", "quote": "Votre père envoie cette espèce de lord Tarly s'occuper d'eux."},
-  {"subject": "gregor-clegane", "type": "trait", "text": "Tywin lui accorde de l'utilité en le comparant à un fauve dont tout seigneur a besoin.", "quote": "Tout seigneur a besoin d'un fauve, de temps en temps"},
-  {"subject": "alayaya", "type": "événement", "text": "Selon Bronn, elle a été fouettée dans la cour, attachée à un poteau, puis chassée nue et en sang.", "quote": "Le fouet, oui, dans la cour, attachée à un poteau."},
-  {"subject": "tysha", "type": "relation", "text": "Tywin la désigne comme la femme que Tyrion a épousée.", "quote": "C'était comment, celle que tu as épousée, gamin ?"},
-  {"subject": "tommen-baratheon", "type": "événement", "text": "Cersei l'a fait récupérer à Rosby par les Potaunoir à la mort de Main-de-fer.", "quote": "la reine a envoyé ses Potaunoir à Rosby le récupérer"},
-  {"subject": "sandor-clegane", "type": "statut", "text": "Il a quitté la ville ; les manteaux d'or disent qu'il est devenu pleutre.", "quote": "Pas mort, simplement parti."},
-  {"subject": "main-de-fer", "type": "événement", "text": "Commandant du Guet, il tentait de ramener les manteaux d'or au rempart quand une flèche l'a atteint à la gorge ; ils l'ont arraché de selle et massacré.", "quote": "on lui a fiché une flèche en travers du gosier"},
-  {"subject": "manteaux-d-or", "type": "événement", "text": "La moitié d'entre eux ont déserté en voyant le roi s'enfuir ; ils sont désormais sous les ordres d'ser Addam Marpheux, avec environ quatre mille quatre cents hommes.", "quote": "les manteaux d'or ont décidé, la moitié, de s' tirer avec."},
-  {"subject": "ser-addam", "type": "statut", "text": "Nouveau commandant du Guet, il dispose de quarante-quatre centaines d'hommes et se voit interdire de licencier.", "quote": "La mort et la désertion m'ont laissé quelque quarante-quatre centaines d'hommes."},
-  {"subject": "osfryd-potaunoir", "type": "événement", "text": "Il a été fait chevalier après la bataille, tout comme son frère, sans qu'on les y ait vus se battre.", "quote": "Osfryd et Osney ont été faits chevaliers après la bataille"},
-  {"subject": "kevan-lannister", "type": "événement", "text": "Il a payé puis renvoyé les hommes que Bronn avait engagés pour Tyrion.", "quote": "votre ser Kevan d'oncle nous a tous payés et flanqués dehors"},
-  {"subject": "shagga", "type": "statut", "text": "Les Freux sont restés au Bois-du-Roi.", "quote": "Les Freux se trouvent encore au Bois-du-Roi."},
-  {"subject": "timett", "type": "événement", "text": "Il est reparti chez lui avec les Faces Brûlées, chargé du butin pris dans le camp de Stannis.", "quote": "Timett et ses Faces Brûlées sont retournés chez eux"},
-  {"subject": "chella", "type": "événement", "text": "Elle s'est présentée à la porte de la Rivière avec une douzaine d'Oreilles Noires, refoulée par les manteaux rouges de Tywin sous les huées.", "quote": "Quant à Chella, elle s'est pointée, un beau matin, à la porte de la Rivière avec une douzaine d'Oreilles Noires"},
-  {"subject": "stannis", "type": "événement", "text": "Après sa déroute, il a rembarqué le plus de ses gens possible sur les galères lysiennes de sa flotte restée en rade.", "quote": "elles sont venues mouiller le long du rivage pour rembarquer le plus de gens possible"},
-  {"subject": "renly", "type": "rumeur", "text": "Selon Bronn, des soldats disent avoir vu lord Renly, en armure verte, tuer des hommes à la bataille ; la plupart des soldats de Stannis avaient d'abord servi Renly.", "quote": "La plupart des soldats de Stannis avaient d'abord appartenu à Renly"},
-  {"subject": "margaery-tyrell", "type": "événement", "text": "Elle arrive bientôt à Port-Réal, où la ville l'adore et où les Tyrell distribuent des vivres en son nom.", "quote": "la ville est folle d'amour pour elle"},
-  {"subject": "joffrey", "type": "événement", "text": "Son mariage avec Margaery est fixé au jour du nouvel an, qui inaugure aussi un nouveau siècle.", "quote": "Joffrey et Margaery se marieront le jour même du nouvel an"},
-  {"subject": "podrick-payne", "type": "trait", "text": "Lucide et débrouillard en bataille, il est le reste du temps nigaud.", "quote": "Comment le gamin pouvait se montrer si lucide et si débrouillard en pleine bataille et le reste du temps si nigaud"},
-  {"subject": "meryn", "type": "trait", "text": "Chevalier de la Garde posté à la citadelle de Maegor, il est depuis toujours une créature de Cersei.", "quote": "Ser Meryn était depuis toujours une créature de Cersei."},
-  {"subject": "edmund-potaunoir", "type": "statut", "text": "Chevalier de la Garde, il est en sentinelle au-delà de la douve de Maegor.", "quote": "Un autre chevalier de la Garde se tenait en sentinelle au-delà du fossé."},
-  {"subject": "mestre-ballabar", "type": "événement", "text": "Venu dans la suite de lord Redwyne, guérisseur réputé, il a été congédié par Tyrion au profit de mestre Frenken.", "quote": "Pourquoi avoir congédié Ballabar ?"},
-  {"subject": "tyrek", "type": "événement", "text": "Fils de feu Tygett et âgé de treize ans, il a disparu le jour de l'émeute, après avoir épousé lady Ermesande ; on ne l'a pas retrouvé.", "quote": "Fils de feu Oncle Tygett, Tyrek, treize ans, avait disparu le jour de l'émeute"},
-  {"subject": "ermesande", "type": "statut", "text": "Nourrisson, unique héritière survivante de la maison Fengué, elle est veuve avant d'être sevrée.", "quote": "simple nourrisson qui se trouvait être l'unique héritière survivante de la maison Fengué"},
-  {"subject": "petyr-baelish", "type": "statut", "text": "Littlefinger a été fait lord d'Harrenhal, titre creux tant que Bolton occupe le château au nom de Robb.", "quote": "Un titre creux, tant que Roose Bolton occupe la place au nom de Robb Stark"},
-  {"subject": "roose-bolton", "type": "statut", "text": "Il occupe Harrenhal au nom de Robb Stark.", "quote": "tant que Roose Bolton occupe la place au nom de Robb Stark"},
-  {"subject": "myrcella", "type": "événement", "text": "Elle est arrivée saine et sauve à Lancehélion.", "quote": "Myrcella est arrivée saine et sauve à Lancehélion"},
-  {"subject": "arianne-martell", "type": "relation", "text": "Selon ser Arys, Myrcella s'est prise d'affection pour elle.", "quote": "elle s'est prise de la plus vive affection pour la princesse Arianne"},
-  {"subject": "doran-martell", "type": "statut", "text": "Selon Tyrion, il aura un siège au Conseil et on lui a promis justice, au prix d'un otage de la maison Martell.", "quote": "Un siège au Conseil fait aussi partie du marché."},
-  {"subject": "paxter-redwyne", "type": "événement", "text": "Tywin attend qu'il remonte avec sa flotte pour attaquer Peyredragon.", "quote": "D'ici que lord Redwyne remonte avec sa flotte"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Fiévreux et affaibli, il porte une balafre de l'arcade à la mâchoire, qui lui a emporté la moitié du nez, et une blessure de flèche à l'aisselle.",
+   "quote": "la formidable balafre qui lui courait depuis un sourcil jusqu'au bas de la mâchoire par le travers des vestiges du nez"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Tyrion est convaincu que Cersei est derrière l'attaque de ser Mandon contre lui.",
+   "quote": "Cersei se trouvait, il le savait viscéralement, derrière l'attentat perpétré contre sa personne par ser Mandon."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il avait été sauvé de ser Mandon par Podrick, qui a fait tomber l'attaquant à l'eau.",
+   "quote": "Poussé par Pod dans la rivière au moment même où il allait, ce bâtard de traître, me passer l'épée au travers du cœur."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il réclame Castral Roc comme héritier légitime et se heurte au refus de son père.",
+   "quote": "Je veux Castral Roc."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Il n'a jamais touché Alayaya, qui servait de façade pour dissimuler Shae.",
+   "quote": "jamais utilisée que comme une façade, afin de camoufler Shae"
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "statut",
+   "text": "Chevalier de la Garde aux yeux de merlan, il est mort noyé.",
+   "quote": "Je sais qu'il est foutrement bien noyé."
+  },
+  {
+   "subject": "bronn",
+   "type": "statut",
+   "text": "Fait chevalier par ordre de lord Tywin, il s'appelle désormais ser Bronn La Néra et porte une chaîne ardente verte sur champ gris.",
+   "quote": "par ordre de messire votre père, Lutin, ser Bronn La Néra"
+  },
+  {
+   "subject": "bronn",
+   "type": "relation",
+   "text": "Il rappelle à Tyrion que la Main n'est plus lui mais son père, qui a ses propres gardes.",
+   "quote": "La Main, c'est plus vous, lui rappela vertement Bronn, mais votre père"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il occupe la tour de la Main et le rôle de Main du roi, après avoir fait déménager Tyrion.",
+   "quote": "Déménager son fils pour s'adjuger la tour de la Main"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Mince, crâne nu, regard vert pâle, il porte une chaîne de mains d'or qui se tiennent par le poignet.",
+   "quote": "Il portait au col une chaîne dont des mains d'or formaient les maillons"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Il refuse à Tyrion tout droit sur Castral Roc, qu'il ne laissera jamais devenir un repaire à putes.",
+   "quote": "ni les dieux ni les hommes ne m'obligeront jamais à te laisser faire de Castral Roc ton repaire à putes."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il menace de pendre toute prostituée trouvée dans le lit de Tyrion.",
+   "quote": "La prochaine que je découvre dans ton lit, je la pends."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Tyrion l'accuse d'avoir fait fouetter Alayaya ; Tywin répond que Cersei lui a parlé de menaces contre ses petits-fils.",
+   "quote": "C'est vous qui avez fait fouetter Yaya."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il a envoyé lord Tarly contre l'armée du Nord et ser Gregor lui couper la retraite.",
+   "quote": "J'ai envoyé lord Tarly contre eux, pendant que ser Gregor remonte la route Royale, couper leur retraite."
+  },
+  {
+   "subject": "helman-tallhart",
+   "type": "rumeur",
+   "text": "Selon Tywin, il commande avec Robett Glover une forte armée du Nord descendant sur Sombreval.",
+   "quote": "une forte armée de ses gens du Nord menée par Helman Tallhart et Robett Glover descend sur Sombreval"
+  },
+  {
+   "subject": "randyll-tarly",
+   "type": "événement",
+   "text": "Il est envoyé par Tywin affronter les gens du Nord descendant sur Sombreval.",
+   "quote": "Votre père envoie cette espèce de lord Tarly s'occuper d'eux."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "trait",
+   "text": "Tywin lui accorde de l'utilité en le comparant à un fauve dont tout seigneur a besoin.",
+   "quote": "Tout seigneur a besoin d'un fauve, de temps en temps"
+  },
+  {
+   "subject": "alayaya",
+   "type": "événement",
+   "text": "Selon Bronn, elle a été fouettée dans la cour, attachée à un poteau, puis chassée nue et en sang.",
+   "quote": "Le fouet, oui, dans la cour, attachée à un poteau."
+  },
+  {
+   "subject": "tysha",
+   "type": "relation",
+   "text": "Tywin la désigne comme la femme que Tyrion a épousée.",
+   "quote": "C'était comment, celle que tu as épousée, gamin ?"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "événement",
+   "text": "Cersei l'a fait récupérer à Rosby par les Potaunoir à la mort de Main-de-fer.",
+   "quote": "la reine a envoyé ses Potaunoir à Rosby le récupérer"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "Il a quitté la ville ; les manteaux d'or disent qu'il est devenu pleutre.",
+   "quote": "Pas mort, simplement parti."
+  },
+  {
+   "subject": "jacelyn-predeaux",
+   "type": "événement",
+   "text": "Commandant du Guet, il tentait de ramener les manteaux d'or au rempart quand une flèche l'a atteint à la gorge ; ils l'ont arraché de selle et massacré.",
+   "quote": "on lui a fiché une flèche en travers du gosier"
+  },
+  {
+   "subject": "manteaux-d-or",
+   "type": "événement",
+   "text": "La moitié d'entre eux ont déserté en voyant le roi s'enfuir ; ils sont désormais sous les ordres d'ser Addam Marpheux, avec environ quatre mille quatre cents hommes.",
+   "quote": "les manteaux d'or ont décidé, la moitié, de s' tirer avec."
+  },
+  {
+   "subject": "ser-addam",
+   "type": "statut",
+   "text": "Nouveau commandant du Guet, il dispose de quarante-quatre centaines d'hommes et se voit interdire de licencier.",
+   "quote": "La mort et la désertion m'ont laissé quelque quarante-quatre centaines d'hommes."
+  },
+  {
+   "subject": "osfryd-potaunoir",
+   "type": "événement",
+   "text": "Il a été fait chevalier après la bataille, tout comme son frère, sans qu'on les y ait vus se battre.",
+   "quote": "Osfryd et Osney ont été faits chevaliers après la bataille"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "événement",
+   "text": "Il a payé puis renvoyé les hommes que Bronn avait engagés pour Tyrion.",
+   "quote": "votre ser Kevan d'oncle nous a tous payés et flanqués dehors"
+  },
+  {
+   "subject": "shagga",
+   "type": "statut",
+   "text": "Les Freux sont restés au Bois-du-Roi.",
+   "quote": "Les Freux se trouvent encore au Bois-du-Roi."
+  },
+  {
+   "subject": "timett",
+   "type": "événement",
+   "text": "Il est reparti chez lui avec les Faces Brûlées, chargé du butin pris dans le camp de Stannis.",
+   "quote": "Timett et ses Faces Brûlées sont retournés chez eux"
+  },
+  {
+   "subject": "chella",
+   "type": "événement",
+   "text": "Elle s'est présentée à la porte de la Rivière avec une douzaine d'Oreilles Noires, refoulée par les manteaux rouges de Tywin sous les huées.",
+   "quote": "Quant à Chella, elle s'est pointée, un beau matin, à la porte de la Rivière avec une douzaine d'Oreilles Noires"
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Après sa déroute, il a rembarqué le plus de ses gens possible sur les galères lysiennes de sa flotte restée en rade.",
+   "quote": "elles sont venues mouiller le long du rivage pour rembarquer le plus de gens possible"
+  },
+  {
+   "subject": "renly",
+   "type": "rumeur",
+   "text": "Selon Bronn, des soldats disent avoir vu lord Renly, en armure verte, tuer des hommes à la bataille ; la plupart des soldats de Stannis avaient d'abord servi Renly.",
+   "quote": "La plupart des soldats de Stannis avaient d'abord appartenu à Renly"
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "événement",
+   "text": "Elle arrive bientôt à Port-Réal, où la ville l'adore et où les Tyrell distribuent des vivres en son nom.",
+   "quote": "la ville est folle d'amour pour elle"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Son mariage avec Margaery est fixé au jour du nouvel an, qui inaugure aussi un nouveau siècle.",
+   "quote": "Joffrey et Margaery se marieront le jour même du nouvel an"
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "trait",
+   "text": "Lucide et débrouillard en bataille, il est le reste du temps nigaud.",
+   "quote": "Comment le gamin pouvait se montrer si lucide et si débrouillard en pleine bataille et le reste du temps si nigaud"
+  },
+  {
+   "subject": "meryn",
+   "type": "trait",
+   "text": "Chevalier de la Garde posté à la citadelle de Maegor, il est depuis toujours une créature de Cersei.",
+   "quote": "Ser Meryn était depuis toujours une créature de Cersei."
+  },
+  {
+   "subject": "edmund-potaunoir",
+   "type": "statut",
+   "text": "Chevalier de la Garde, il est en sentinelle au-delà de la douve de Maegor.",
+   "quote": "Un autre chevalier de la Garde se tenait en sentinelle au-delà du fossé."
+  },
+  {
+   "subject": "mestre-ballabar",
+   "type": "événement",
+   "text": "Venu dans la suite de lord Redwyne, guérisseur réputé, il a été congédié par Tyrion au profit de mestre Frenken.",
+   "quote": "Pourquoi avoir congédié Ballabar ?"
+  },
+  {
+   "subject": "tyrek",
+   "type": "événement",
+   "text": "Fils de feu Tygett et âgé de treize ans, il a disparu le jour de l'émeute, après avoir épousé lady Ermesande ; on ne l'a pas retrouvé.",
+   "quote": "Fils de feu Oncle Tygett, Tyrek, treize ans, avait disparu le jour de l'émeute"
+  },
+  {
+   "subject": "ermesande",
+   "type": "statut",
+   "text": "Nourrisson, unique héritière survivante de la maison Fengué, elle est veuve avant d'être sevrée.",
+   "quote": "simple nourrisson qui se trouvait être l'unique héritière survivante de la maison Fengué"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Littlefinger a été fait lord d'Harrenhal, titre creux tant que Bolton occupe le château au nom de Robb.",
+   "quote": "Un titre creux, tant que Roose Bolton occupe la place au nom de Robb Stark"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Il occupe Harrenhal au nom de Robb Stark.",
+   "quote": "tant que Roose Bolton occupe la place au nom de Robb Stark"
+  },
+  {
+   "subject": "myrcella",
+   "type": "événement",
+   "text": "Elle est arrivée saine et sauve à Lancehélion.",
+   "quote": "Myrcella est arrivée saine et sauve à Lancehélion"
+  },
+  {
+   "subject": "arianne-martell",
+   "type": "relation",
+   "text": "Selon ser Arys, Myrcella s'est prise d'affection pour elle.",
+   "quote": "elle s'est prise de la plus vive affection pour la princesse Arianne"
+  },
+  {
+   "subject": "doran-martell",
+   "type": "statut",
+   "text": "Selon Tyrion, il aura un siège au Conseil et on lui a promis justice, au prix d'un otage de la maison Martell.",
+   "quote": "Un siège au Conseil fait aussi partie du marché."
+  },
+  {
+   "subject": "paxter-redwyne",
+   "type": "événement",
+   "text": "Tywin attend qu'il remonte avec sa flotte pour attaquer Peyredragon.",
+   "quote": "D'ici que lord Redwyne remonte avec sa flotte"
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Le lion est l'emblème de lord Tywin et de son père avant lui, que Tyrion a le droit d'arborer.", "quote": "ce fier lion qui fut l'emblème de mon père et de son père avant lui"},
-  {"id": "targaryen", "fact": "Tywin cite le roi Aerys comme précédent pour ceux qui sollicitent l'applaudissement.", "quote": "Les pitres et les singes sollicitent l'applaudissement. En la matière, Aerys procédait de même."}
+  {
+   "id": "lannister",
+   "fact": "Le lion est l'emblème de lord Tywin et de son père avant lui, que Tyrion a le droit d'arborer.",
+   "quote": "ce fier lion qui fut l'emblème de mon père et de son père avant lui"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Tywin cite le roi Aerys comme précédent pour ceux qui sollicitent l'applaudissement.",
+   "quote": "Les pitres et les singes sollicitent l'applaudissement. En la matière, Aerys procédait de même."
+  }
  ],
  "control": [
-  {"region": "royaume", "house": "baratheon", "holder": "joffrey", "text": "Joffrey règne : on parle de ses noces comme roi. Tywin, Main du roi, occupe la tour de la Main sans tenir le trône.", "quote": "Les noces du roi, de Sa Majesté Joffrey."}
+  {
+   "region": "royaume",
+   "house": "baratheon",
+   "holder": "joffrey",
+   "text": "Joffrey règne : on parle de ses noces comme roi. Tywin, Main du roi, occupe la tour de la Main sans tenir le trône.",
+   "quote": "Les noces du roi, de Sa Majesté Joffrey."
+  }
  ],
  "omens": [],
  "reader_inferences": [
-  {"text": "Main-de-fer, tué par les manteaux d'or, est sans doute ser Jacelyn, dont Tyrion demande des nouvelles à Pod.", "subjects": ["main-de-fer", "jacelyn-predeaux"], "evidence": ["B3C04"], "note": "Le texte ne les nomme jamais ensemble : Tyrion demande ser Jacelyn, puis Bronn raconte la mort de Main-de-fer."}
+  {
+   "text": "Main-de-fer, tué par les manteaux d'or, est sans doute ser Jacelyn, dont Tyrion demande des nouvelles à Pod.",
+   "subjects": [
+    "jacelyn-predeaux"
+   ],
+   "evidence": [
+    "B3C04"
+   ],
+   "note": "Le texte ne les nomme jamais ensemble : Tyrion demande ser Jacelyn, puis Bronn raconte la mort de Main-de-fer."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Lord Tywin est le père de Tyrion.",
+   "quote": "ni les dieux ni les hommes ne m'obligeront jamais à te laisser faire de Castral Roc ton repaire à putes."
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "conjoint",
+   "b": "tysha",
+   "text": "Tysha est la femme que Tyrion a épousée.",
+   "quote": "C'était comment, celle que tu as épousée, gamin ?"
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Tyrion.",
+   "quote": "Je veux Castral Roc."
+  },
+  {
+   "a": "osfryd-potaunoir",
+   "rel": "fratrie",
+   "b": "osney-potaunoir",
+   "text": "Osfryd et Osney sont frères.",
+   "quote": "Osfryd et Osney ont été faits chevaliers après la bataille"
+  },
+  {
+   "a": "tyrek",
+   "rel": "conjoint",
+   "b": "ermesande",
+   "note": "veuve",
+   "text": "Tyrek a épousé lady Ermesande, veuve avant d'être sevrée.",
+   "quote": "Fils de feu Oncle Tygett, Tyrek, treize ans, avait disparu le jour de l'émeute"
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "margaery-tyrell",
+   "text": "Le mariage de Joffrey et Margaery est fixé au jour du nouvel an.",
+   "quote": "Joffrey et Margaery se marieront le jour même du nouvel an"
+  }
+ ]
 }

@@ -356,5 +356,42 @@
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tyrion-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Tyrion.",
+   "quote": "J’aviserai moi-même ma sœur."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Jaime est le frère de Cersei.",
+   "quote": "tu me mijotes la mort de Joffrey"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "J’aviserai moi-même ma sœur."
+  },
+  {
+   "a": "osmund-potaunoir",
+   "rel": "fratrie",
+   "b": "osney-potaunoir",
+   "text": "Osney est le frère d'Osmund.",
+   "quote": "Contrairement à ses frères, Osney Potaunoir était proprement rasé."
+  },
+  {
+   "a": "osmund-potaunoir",
+   "rel": "fratrie",
+   "b": "osfryd-potaunoir",
+   "text": "Osfryd est le frère d'Osmund.",
+   "quote": "Contrairement à ses frères, Osney Potaunoir était proprement rasé."
+  }
+ ]
 }

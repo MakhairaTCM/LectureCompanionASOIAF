@@ -7,77 +7,399 @@
  "summary_short": "Robert est mort. Eddard présente son testament au Conseil, puis se rend dans la salle du trône où Joffrey s'est fait proclamer roi. Quand il tente d'arrêter la reine, ses hommes sont massacrés et Littlefinger le trahit.",
  "summary": "À l'aube, Eddard observe les hommes de Cersei s'exercer dans la cour et prépare le départ de ses filles prévu le soir même. Sansa pleure parce qu'on lui interdit d'aller dire adieu à Joffrey. Pycelle vient annoncer la mort du roi, et Eddard fait convoquer le Conseil dans la tour de la Main. Varys annonce que Renly a quitté la ville avant l'aube avec ser Loras et une cinquantaine d'hommes. Ser Barristan lit le testament de Robert, qui nomme Eddard Protecteur du royaume, mais Eddard cache aux autres qui est l'héritier. L'intendant du roi les mande dans la salle du trône, où Joffrey siège sur le Trône de Fer, entouré des Gardes, de la reine et des Lannister, face aux manteaux d'or. Cersei déchire le testament et exige qu'Eddard plie le genou ; celui-ci répond que l'héritier légitime est Stannis. Quand Eddard ordonne au commandant du guet d'arrêter la reine, les manteaux d'or se retournent contre ses hommes et les tuent. Littlefinger lui pose son propre poignard sous le menton et lui dit qu'il l'avait prévenu.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "lord Stannis de retour en force à Port-Réal"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "quote": "quand nous aurons tous regagné Winterfell sains et saufs"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "A destination d’Accalmie, sans doute, ou de Hautjardin."},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "A destination d’Accalmie, sans doute, ou de Hautjardin."}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "lord Stannis de retour en force à Port-Réal"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "quand nous aurons tous regagné Winterfell sains et saufs"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A destination d’Accalmie, sans doute, ou de Hautjardin."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A destination d’Accalmie, sans doute, ou de Hautjardin."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "eddard-stark", "name": "Eddard", "present": true, "role": "POV, Main du Roi, Protecteur du royaume selon le testament"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "fille d'Eddard, qui doit partir"},
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "fille d'Eddard, qui doit partir"},
-  {"id": "septa-mordane", "name": "septa Mordane", "present": true, "role": "gouvernante des filles"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "annonce la mort du roi"},
-  {"id": "barristan-selmy", "name": "ser Barristan", "present": true, "role": "Grand Maître de la Garde, lit le testament"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "conseiller, trahit Eddard"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "membre du Conseil, annonce le départ de Renly"},
-  {"id": "tomard", "name": "Tomard", "present": true, "role": "chef de la garde d'Eddard, tué"},
-  {"id": "varly", "name": "Varly", "present": true, "role": "homme d'Eddard, tué"},
-  {"id": "cayn", "name": "Cayn", "present": true, "role": "homme d'Eddard, tué"},
-  {"id": "janos-slynt", "name": "Janos Slynt", "present": true, "role": "commandant du guet"},
-  {"id": "intendant-du-roi", "name": "l’intendant du roi", "present": true, "role": "convoque le Conseil dans la salle du trône"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "se proclame roi"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine, déchire le testament"},
-  {"id": "myrcella", "name": "la princesse Myrcella", "present": true, "role": "fille de Cersei"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane", "present": true, "role": "le Limier, protège Joffrey"},
-  {"id": "boros", "name": "ser Boros", "present": true, "role": "chevalier de la Garde"},
-  {"id": "meryn", "name": "ser Meryn", "present": true, "role": "chevalier de la Garde"},
-  {"id": "manteaux-d-or", "name": "le guet, les manteaux d’or", "present": true, "role": "garde de la ville", "kind": "groupe"},
-  {"id": "gardes-lannister", "name": "les gardes Lannister", "present": true, "role": "hommes de Cersei en manteaux écarlates", "kind": "groupe"},
-  {"id": "renly", "name": "lord Renly", "present": false, "role": "aurait quitté la ville"},
-  {"id": "loras-tyrell", "name": "ser Loras Tyrell", "present": false, "role": "aurait quitté la ville avec Renly"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi, mort"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "héritier selon Eddard"},
-  {"id": "jaime-lannister", "name": "ser Jaime", "present": false, "role": "absent de la salle du trône"},
-  {"id": "syrio-forel", "name": "Syrio", "present": false, "role": "maître à danser d'Arya"}
+  {
+   "id": "eddard-stark",
+   "name": "Eddard",
+   "present": true,
+   "role": "POV, Main du Roi, Protecteur du royaume selon le testament"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "fille d'Eddard, qui doit partir"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "fille d'Eddard, qui doit partir"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": true,
+   "role": "gouvernante des filles"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "annonce la mort du roi"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan",
+   "present": true,
+   "role": "Grand Maître de la Garde, lit le testament"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "conseiller, trahit Eddard"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "membre du Conseil, annonce le départ de Renly"
+  },
+  {
+   "id": "tomard",
+   "name": "Tomard",
+   "present": true,
+   "role": "chef de la garde d'Eddard, tué"
+  },
+  {
+   "id": "varly",
+   "name": "Varly",
+   "present": true,
+   "role": "homme d'Eddard, tué"
+  },
+  {
+   "id": "cayn",
+   "name": "Cayn",
+   "present": true,
+   "role": "homme d'Eddard, tué"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "Janos Slynt",
+   "present": true,
+   "role": "commandant du guet"
+  },
+  {
+   "id": "intendant-du-roi",
+   "name": "l’intendant du roi",
+   "present": true,
+   "role": "convoque le Conseil dans la salle du trône"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "se proclame roi"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine, déchire le testament"
+  },
+  {
+   "id": "myrcella",
+   "name": "la princesse Myrcella",
+   "present": true,
+   "role": "fille de Cersei"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane",
+   "present": true,
+   "role": "le Limier, protège Joffrey"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "manteaux-d-or",
+   "name": "le guet, les manteaux d’or",
+   "present": true,
+   "role": "garde de la ville",
+   "kind": "groupe"
+  },
+  {
+   "id": "gardes-lannister",
+   "name": "les gardes Lannister",
+   "present": true,
+   "role": "hommes de Cersei en manteaux écarlates",
+   "kind": "groupe"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": false,
+   "role": "aurait quitté la ville"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras Tyrell",
+   "present": false,
+   "role": "aurait quitté la ville avec Renly"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi, mort"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "héritier selon Eddard"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime",
+   "present": false,
+   "role": "absent de la salle du trône"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio",
+   "present": false,
+   "role": "maître à danser d'Arya"
+  }
  ],
  "facts": [
-  {"subject": "robert-baratheon", "type": "événement", "text": "Le Grand Mestre annonce sa mort.", "quote": "le roi Robert n’est plus"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il convoque le Conseil dans la tour de la Main, présente le testament dont le sceau est intact et fait lire sa nomination comme Protecteur du royaume.", "quote": "Par les présentes, lord Eddard Stark est nommé Protecteur du royaume."},
-  {"subject": "eddard-stark", "type": "statut", "text": "Il cache aux membres du Conseil que Joffrey n'est pas l'héritier, car il se défie de Pycelle et de Varys et sait ser Barristan lié à son nouveau roi.", "quote": "Il se défiait par trop de Pycelle et de Varys."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il compte régler la succession une fois ses filles à Winterfell et lord Stannis revenu avec ses forces.", "quote": "lord Stannis de retour en force à Port-Réal"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Face à Cersei, il déclare que Joffrey n'a aucun droit au trône et que le seul héritier légitime est Stannis, puis ordonne l'arrestation de la reine et de ses enfants.", "quote": "Le seul héritier légitime de Robert est lord Stannis."},
-  {"subject": "eddard-stark", "type": "relation", "text": "Eddard se souvient d'avoir jadis parcouru cette salle pour forcer Jaime Lannister à quitter le Trône de Fer.", "quote": "afin de forcer sous l’œil attentif des dragons targaryens, Jaime Lannister à décamper"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Littlefinger lui pose son propre poignard sous le menton après le massacre de ses hommes.", "quote": "préleva délicatement dans son fourreau le poignard de Ned"},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle supplie en vain d'aller dire adieu à Joffrey, puis quitte la table en pleurant.", "quote": "pourquoi m’interdire, à moi, d’aller faire mes adieux au prince Joffrey ?"},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle a l'autorisation de prendre une dernière leçon avec Syrio avant d'embarquer le soir même ; ses bagages sont prêts.", "quote": "Syrio dit qu’avant d’embarquer, ce soir, nous avons largement le temps d’une dernière leçon"},
-  {"subject": "septa-mordane", "type": "trait", "text": "Elle se propose d'accompagner Sansa pour qu'elle ne manque pas le bateau, puis rappelle qu'elle n'a pas à discuter les décisions de son père.", "quote": "Je l’accompagnerais volontiers, lord Eddard, proposa Mordane."},
-  {"subject": "mestre-pycelle", "type": "trait", "text": "Il s'installe dans le fauteuil et prend la bière au miel qu'on lui offre en attendant le Conseil, et se montre réticent à convoquer le Conseil sur l'heure.", "quote": "se complut à prendre le fauteuil et la coupe de bière au miel"},
-  {"subject": "barristan-selmy", "type": "statut", "text": "Il est le Grand Maître de la Garde et veut rejoindre le jeune roi ; il lit le testament et proteste quand Cersei le déchire.", "quote": "ma place est désormais auprès du jeune roi"},
-  {"subject": "barristan-selmy", "type": "événement", "text": "Il hésite quand Cersei lui ordonne de saisir Eddard.", "quote": "Le Grand Maître de la Garde hésita."},
-  {"subject": "renly", "type": "rumeur", "text": "Selon Varys, Renly a quitté la ville avant l'aube par une porte dérobée avec ser Loras et une cinquantaine d'hommes, vers le sud.", "quote": "Quelque cinquante de leurs gens les accompagnaient."},
-  {"subject": "petyr-baelish", "type": "événement", "text": "Il a tenu sa promesse : le guet est à la solde d'Eddard et occupe la salle du trône.", "quote": "Littlefinger avait toutefois tenu parole."},
-  {"subject": "petyr-baelish", "type": "relation", "text": "Il trahit Eddard en lui rappelant qu'il l'avait prévenu de ne pas se fier à lui.", "quote": "qu’il ne fallait pas vous fier à moi"},
-  {"subject": "varys", "type": "trait", "text": "Il porte des nouvelles du royaume et semble inquiet.", "quote": "Les oisillons chantent en ce jour une chanson chagrine"},
-  {"subject": "janos-slynt", "type": "événement", "text": "Commandant du guet, il obéit d'abord à Eddard puis tue lui-même Varly.", "quote": "Janos Slynt en personne avait déjà tranché la gorge de Varly."},
-  {"subject": "tomard", "type": "événement", "text": "Il est tué par un manteau d'or d'un coup de lance dans le dos.", "quote": "Avant que sa lame n’eût touché terre, Gros Tom était mort."},
-  {"subject": "varly", "type": "événement", "text": "Il est tué par Janos Slynt.", "quote": "Janos Slynt en personne avait déjà tranché la gorge de Varly."},
-  {"subject": "cayn", "type": "événement", "text": "Il se bat contre un manteau d'or puis est tué par le Limier.", "quote": "le Limier se jeta sur lui"},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Il dégaine pour soutenir Cersei et tue Cayn.", "quote": "le Limier venait de dégainer"},
-  {"subject": "joffrey", "type": "événement", "text": "Il siège sur le Trône de Fer, exige son couronnement sous quinzaine et ordonne de tuer Eddard et ses hommes.", "quote": "Tuez-les tous ! Je vous l’ordonne !"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle déchire le testament, exige qu'Eddard plie le genou devant Joffrey, l'accuse de félonie et fait mine de faire saisir Eddard.", "quote": "Elle le déchira en deux, puis en quatre, en huit"},
-  {"subject": "myrcella", "type": "trait", "text": "Elle ne comprend pas pourquoi Eddard conteste que Joffrey soit roi.", "quote": "Que veut-il dire. Mère ?"},
-  {"subject": "manteaux-d-or", "type": "statut", "text": "Les hommes du guet, dorés, sont rangés le long des murs, cinq contre un face aux Lannister, puis se retournent contre les hommes d'Eddard.", "quote": "A cinq contre un, face aux Lannister."},
-  {"subject": "gardes-lannister", "type": "statut", "text": "Vingt gardes Lannister en manteaux écarlates se tiennent derrière le trône.", "quote": "vingt gardes Lannister"}
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Le Grand Mestre annonce sa mort.",
+   "quote": "le roi Robert n’est plus"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il convoque le Conseil dans la tour de la Main, présente le testament dont le sceau est intact et fait lire sa nomination comme Protecteur du royaume.",
+   "quote": "Par les présentes, lord Eddard Stark est nommé Protecteur du royaume."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Il cache aux membres du Conseil que Joffrey n'est pas l'héritier, car il se défie de Pycelle et de Varys et sait ser Barristan lié à son nouveau roi.",
+   "quote": "Il se défiait par trop de Pycelle et de Varys."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il compte régler la succession une fois ses filles à Winterfell et lord Stannis revenu avec ses forces.",
+   "quote": "lord Stannis de retour en force à Port-Réal"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Face à Cersei, il déclare que Joffrey n'a aucun droit au trône et que le seul héritier légitime est Stannis, puis ordonne l'arrestation de la reine et de ses enfants.",
+   "quote": "Le seul héritier légitime de Robert est lord Stannis."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "Eddard se souvient d'avoir jadis parcouru cette salle pour forcer Jaime Lannister à quitter le Trône de Fer.",
+   "quote": "afin de forcer sous l’œil attentif des dragons targaryens, Jaime Lannister à décamper"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Littlefinger lui pose son propre poignard sous le menton après le massacre de ses hommes.",
+   "quote": "préleva délicatement dans son fourreau le poignard de Ned"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle supplie en vain d'aller dire adieu à Joffrey, puis quitte la table en pleurant.",
+   "quote": "pourquoi m’interdire, à moi, d’aller faire mes adieux au prince Joffrey ?"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle a l'autorisation de prendre une dernière leçon avec Syrio avant d'embarquer le soir même ; ses bagages sont prêts.",
+   "quote": "Syrio dit qu’avant d’embarquer, ce soir, nous avons largement le temps d’une dernière leçon"
+  },
+  {
+   "subject": "septa-mordane",
+   "type": "trait",
+   "text": "Elle se propose d'accompagner Sansa pour qu'elle ne manque pas le bateau, puis rappelle qu'elle n'a pas à discuter les décisions de son père.",
+   "quote": "Je l’accompagnerais volontiers, lord Eddard, proposa Mordane."
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "trait",
+   "text": "Il s'installe dans le fauteuil et prend la bière au miel qu'on lui offre en attendant le Conseil, et se montre réticent à convoquer le Conseil sur l'heure.",
+   "quote": "se complut à prendre le fauteuil et la coupe de bière au miel"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Il est le Grand Maître de la Garde et veut rejoindre le jeune roi ; il lit le testament et proteste quand Cersei le déchire.",
+   "quote": "ma place est désormais auprès du jeune roi"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Il hésite quand Cersei lui ordonne de saisir Eddard.",
+   "quote": "Le Grand Maître de la Garde hésita."
+  },
+  {
+   "subject": "renly",
+   "type": "rumeur",
+   "text": "Selon Varys, Renly a quitté la ville avant l'aube par une porte dérobée avec ser Loras et une cinquantaine d'hommes, vers le sud.",
+   "quote": "Quelque cinquante de leurs gens les accompagnaient."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il a tenu sa promesse : le guet est à la solde d'Eddard et occupe la salle du trône.",
+   "quote": "Littlefinger avait toutefois tenu parole."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Il trahit Eddard en lui rappelant qu'il l'avait prévenu de ne pas se fier à lui.",
+   "quote": "qu’il ne fallait pas vous fier à moi"
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Il porte des nouvelles du royaume et semble inquiet.",
+   "quote": "Les oisillons chantent en ce jour une chanson chagrine"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Commandant du guet, il obéit d'abord à Eddard puis tue lui-même Varly.",
+   "quote": "Janos Slynt en personne avait déjà tranché la gorge de Varly."
+  },
+  {
+   "subject": "tomard",
+   "type": "événement",
+   "text": "Il est tué par un manteau d'or d'un coup de lance dans le dos.",
+   "quote": "Avant que sa lame n’eût touché terre, Gros Tom était mort."
+  },
+  {
+   "subject": "varly",
+   "type": "événement",
+   "text": "Il est tué par Janos Slynt.",
+   "quote": "Janos Slynt en personne avait déjà tranché la gorge de Varly."
+  },
+  {
+   "subject": "cayn",
+   "type": "événement",
+   "text": "Il se bat contre un manteau d'or puis est tué par le Limier.",
+   "quote": "le Limier se jeta sur lui"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Il dégaine pour soutenir Cersei et tue Cayn.",
+   "quote": "le Limier venait de dégainer"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il siège sur le Trône de Fer, exige son couronnement sous quinzaine et ordonne de tuer Eddard et ses hommes.",
+   "quote": "Tuez-les tous ! Je vous l’ordonne !"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle déchire le testament, exige qu'Eddard plie le genou devant Joffrey, l'accuse de félonie et fait mine de faire saisir Eddard.",
+   "quote": "Elle le déchira en deux, puis en quatre, en huit"
+  },
+  {
+   "subject": "myrcella",
+   "type": "trait",
+   "text": "Elle ne comprend pas pourquoi Eddard conteste que Joffrey soit roi.",
+   "quote": "Que veut-il dire. Mère ?"
+  },
+  {
+   "subject": "manteaux-d-or",
+   "type": "statut",
+   "text": "Les hommes du guet, dorés, sont rangés le long des murs, cinq contre un face aux Lannister, puis se retournent contre les hommes d'Eddard.",
+   "quote": "A cinq contre un, face aux Lannister."
+  },
+  {
+   "subject": "gardes-lannister",
+   "type": "statut",
+   "text": "Vingt gardes Lannister en manteaux écarlates se tiennent derrière le trône.",
+   "quote": "vingt gardes Lannister"
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "La cape de Joffrey porte cinquante lions rugissants d'un côté et cinquante cerfs cabrés de l'autre ; les gardes ont des cimiers en forme de lion.", "quote": "cinquante lions rugissants, cinquante cerfs cabrés de l’autre"}
+  {
+   "id": "lannister",
+   "fact": "La cape de Joffrey porte cinquante lions rugissants d'un côté et cinquante cerfs cabrés de l'autre ; les gardes ont des cimiers en forme de lion.",
+   "quote": "cinquante lions rugissants, cinquante cerfs cabrés de l’autre"
+  }
  ],
  "control": [
-  {"region": "royaume", "house": "baratheon", "holder": "joffrey", "text": "Joffrey est proclamé roi par l'intendant du roi et Cersei ; Eddard conteste son droit.", "quote": "Hommage et salut à Sa Majesté, Joffrey, des maisons Baratheon et Lannister, premier du nom"}
+  {
+   "region": "royaume",
+   "house": "baratheon",
+   "holder": "joffrey",
+   "text": "Joffrey est proclamé roi par l'intendant du roi et Cersei ; Eddard conteste son droit.",
+   "quote": "Hommage et salut à Sa Majesté, Joffrey, des maisons Baratheon et Lannister, premier du nom"
+  }
  ],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Sansa est la fille d'Eddard.",
+   "quote": "Le seul héritier légitime de Robert est lord Stannis."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Arya est la fille d'Eddard.",
+   "quote": "Le seul héritier légitime de Robert est lord Stannis."
+  }
+ ]
 }

@@ -209,7 +209,7 @@
    "role": "dont l'épée est dans les cryptes"
   },
   {
-   "id": "rickard-stark",
+   "id": "richard-stark",
    "name": "lord Rickard",
    "present": false,
    "role": "grand-père de Bran, dont l'épée est dans les cryptes"
@@ -409,8 +409,8 @@
    "text": "Les rêves de Jojen (un loup ailé) et ceux de Bran (une corneille qui lui dit de voler) convergent vers la même figure, au nord.",
    "subjects": [
     "bran-stark",
-    "jojen-reed",
-    "corneille-a-trois-yeux"
+    "corneille-a-trois-yeux",
+    "jojen-reed"
    ],
    "evidence": [
     "B3C09"
@@ -418,5 +418,6 @@
    "note": "Jojen dit que la corneille attend au nord ; Bran la voit dans ses rêves."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": []
 }

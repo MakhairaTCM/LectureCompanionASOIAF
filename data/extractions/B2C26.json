@@ -7,74 +7,374 @@
  "summary_short": "Arya, captive de ser Gregor Clegane, est emmenée avec les villageois jusqu'à Harrenhal pour y servir lord Tywin. Elle prend le nom de Belette et est confiée au sous-intendant Weese.",
  "summary": "Arya, captive avec les villageois de l'Œildieu, se rappelle les huit jours passés dans un hangar où l'on interrogeait et tuait des prisonniers chaque jour pour savoir où se trouve lord Béric Dondarrion. Ser Gregor Clegane décide alors de les emmener à Harrenhal pour qu'ils servent lord Tywin, sous peine de mort pour ceux qui retardent la marche ou tentent de fuir. Arya, qui se sent impuissante, a perdu Aiguille, et dresse chaque nuit la liste des hommes qu'elle hait, parmi lesquels les soldats de ser Gregor et plusieurs Lannister. Gendry est épargné parce qu'il est forgeron. Après plusieurs jours de marche, le convoi atteint Harrenhal, dont l'armée de lord Tywin campe à l'ouest. Arya se rappelle les histoires de Vieille Nan sur le château, bâti par Harren le Noir. Les prisonniers sont lavés par les matrones Amabel et Harra. Arya donne le nom de Belette et demande à être affectée aux écuries, ce qui lui vaut une gifle, puis elle est confiée à Weese, sous-intendant de la tour Plaintive, qui leur fait la leçon sur l'obéissance.",
  "locations": [
-  {"place_id": "oeildieu", "name": "l’Œildieu", "role": "souvenir", "precision": "zone", "quote": "les huit jours passés dans le hangar des bords de l’Œildieu"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "destination", "precision": "exacte", "quote": "se détachèrent au loin, sur l’azur du lac, les tours revêches d’Harrenhal"},
-  {"place_id": "tour-plaintive", "name": "la tour Plaintive", "role": "destination", "precision": "exacte", "quote": "Sous-intendant de la tour Plaintive"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "A Winterfell, elle avait prié dans le septuaire en compagnie de Mère"}
+  {
+   "place_id": "oeildieu",
+   "name": "l’Œildieu",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "les huit jours passés dans le hangar des bords de l’Œildieu"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "se détachèrent au loin, sur l’azur du lac, les tours revêches d’Harrenhal"
+  },
+  {
+   "place_id": "tour-plaintive",
+   "name": "la tour Plaintive",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Sous-intendant de la tour Plaintive"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "A Winterfell, elle avait prié dans le septuaire en compagnie de Mère"
+  }
  ],
- "movement": {"character": "arya-stark", "from": "oeildieu", "to": "harrenhal", "note": "Marche à pied avec les captifs de ser Gregor jusqu'à Harrenhal, puis est conduite à la tour Plaintive."},
+ "movement": {
+  "character": "arya-stark",
+  "from": "oeildieu",
+  "to": "harrenhal",
+  "note": "Marche à pied avec les captifs de ser Gregor jusqu'à Harrenhal, puis est conduite à la tour Plaintive."
+ },
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, captive"},
-  {"id": "gregor-clegane", "name": "ser Gregor Clegane", "present": true, "role": "chef du convoi, appelé la Montagne"},
-  {"id": "titilleur", "name": "Titilleur", "present": true, "role": "soldat qui interroge les captifs"},
-  {"id": "chiswyck", "name": "Chiswyck", "present": true, "role": "soldat de ser Gregor"},
-  {"id": "raff-tout-miel", "name": "Raff Tout-miel", "present": true, "role": "soldat de ser Gregor"},
-  {"id": "polliver", "name": "Polliver", "present": true, "role": "soldat qui porte Aiguille"},
-  {"id": "dunsen", "name": "Dunsen", "present": true, "role": "soldat qui porte le heaume de Gendry"},
-  {"id": "merde-en-bec", "name": "Merde-en-bec", "present": true, "role": "soldat qui donne du pain"},
-  {"id": "gendry", "name": "Gendry", "present": true, "role": "captif, apprenti forgeron"},
-  {"id": "tourte-chaude", "name": "Tourte", "present": true, "role": "captif"},
-  {"id": "tout-joffrey", "name": "Tout-Joffrey", "present": false, "role": "vieux captif exécuté"},
-  {"id": "villageois-captifs", "name": "les villageois captifs", "present": true, "role": "prisonniers menés à Harrenhal", "kind": "groupe"},
-  {"id": "weese", "name": "Weese", "present": true, "role": "sous-intendant de la tour Plaintive"},
-  {"id": "matrone-amabel", "name": "matrone Amabel", "present": true, "role": "surveille le bain des captifs"},
-  {"id": "matrone-harra", "name": "matrone Harra", "present": true, "role": "surveille le bain des captifs"},
-  {"id": "beric", "name": "lord Béric Dondarrion", "present": false, "role": "recherché par les Lannister"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "à Harrenhal"},
-  {"id": "amory-lorch", "name": "ser Amory Lorch", "present": false, "role": "haï par Arya"},
-  {"id": "meryn", "name": "ser Meryn Trant", "present": false, "role": "haï par Arya"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "haï par Arya"},
-  {"id": "ilyn-payne", "name": "ser Ilyn", "present": false, "role": "haï par Arya"},
-  {"id": "cersei-lannister", "name": "la reine", "present": false, "role": "haïe par Arya"},
-  {"id": "joffrey", "name": "le prince Joffrey", "present": false, "role": "haï par Arya"},
-  {"id": "lommy-mains-vertes", "name": "Lommy", "present": false, "role": "tué par Raff Tout-miel"},
-  {"id": "syrio-forel", "name": "Syrio Forel", "present": false, "role": "maître d'armes d'Arya, mort"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "conteuse de Winterfell"},
-  {"id": "harren-le-noir", "name": "Harren le Noir", "present": false, "role": "bâtisseur d'Harrenhal selon Vieille Nan"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, captive"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor Clegane",
+   "present": true,
+   "role": "chef du convoi, appelé la Montagne"
+  },
+  {
+   "id": "titilleur",
+   "name": "Titilleur",
+   "present": true,
+   "role": "soldat qui interroge les captifs"
+  },
+  {
+   "id": "chiswyck",
+   "name": "Chiswyck",
+   "present": true,
+   "role": "soldat de ser Gregor"
+  },
+  {
+   "id": "raff-tout-miel",
+   "name": "Raff Tout-miel",
+   "present": true,
+   "role": "soldat de ser Gregor"
+  },
+  {
+   "id": "polliver",
+   "name": "Polliver",
+   "present": true,
+   "role": "soldat qui porte Aiguille"
+  },
+  {
+   "id": "dunsen",
+   "name": "Dunsen",
+   "present": true,
+   "role": "soldat qui porte le heaume de Gendry"
+  },
+  {
+   "id": "merde-en-bec",
+   "name": "Merde-en-bec",
+   "present": true,
+   "role": "soldat qui donne du pain"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "captif, apprenti forgeron"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte",
+   "present": true,
+   "role": "captif"
+  },
+  {
+   "id": "tout-joffrey",
+   "name": "Tout-Joffrey",
+   "present": false,
+   "role": "vieux captif exécuté"
+  },
+  {
+   "id": "villageois-captifs",
+   "name": "les villageois captifs",
+   "present": true,
+   "role": "prisonniers menés à Harrenhal",
+   "kind": "groupe"
+  },
+  {
+   "id": "weese",
+   "name": "Weese",
+   "present": true,
+   "role": "sous-intendant de la tour Plaintive"
+  },
+  {
+   "id": "matrone-amabel",
+   "name": "matrone Amabel",
+   "present": true,
+   "role": "surveille le bain des captifs"
+  },
+  {
+   "id": "matrone-harra",
+   "name": "matrone Harra",
+   "present": true,
+   "role": "surveille le bain des captifs"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric Dondarrion",
+   "present": false,
+   "role": "recherché par les Lannister"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "à Harrenhal"
+  },
+  {
+   "id": "amory-lorch",
+   "name": "ser Amory Lorch",
+   "present": false,
+   "role": "haï par Arya"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn Trant",
+   "present": false,
+   "role": "haï par Arya"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "haï par Arya"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn",
+   "present": false,
+   "role": "haï par Arya"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine",
+   "present": false,
+   "role": "haïe par Arya"
+  },
+  {
+   "id": "joffrey",
+   "name": "le prince Joffrey",
+   "present": false,
+   "role": "haï par Arya"
+  },
+  {
+   "id": "lommy-mains-vertes",
+   "name": "Lommy",
+   "present": false,
+   "role": "tué par Raff Tout-miel"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio Forel",
+   "present": false,
+   "role": "maître d'armes d'Arya, mort"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse de Winterfell"
+  },
+  {
+   "id": "harren-le-noir",
+   "name": "Harren le Noir",
+   "present": false,
+   "role": "bâtisseur d'Harrenhal selon Vieille Nan"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "trait", "text": "Arya vit dans la peur, impuissante face aux Lannister, et se juge moins danseuse d'eau qu'agneau parmi les moutons.", "quote": "Arya se sentait davantage agneau"},
-  {"subject": "arya-stark", "type": "statut", "text": "Arya a perdu Aiguille, qui orne désormais la hanche de Polliver, ainsi que son père, ses amis et sa maison.", "quote": "Aiguille qui, dans son fourreau, ornait désormais la hanche d’un demi-chauve à barbe noire nommé Polliver"},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle a passé huit jours captive dans un hangar au bord de l'Œildieu avant d'être emmenée à pied à Harrenhal.", "quote": "les huit jours passés dans le hangar des bords de l’Œildieu"},
-  {"subject": "arya-stark", "type": "trait", "text": "Chaque nuit, elle récite les noms de ceux qu'elle hait, comme une prière faute de dieux sur la route.", "quote": "Nuit après nuit, Arya se nommait ses exécrations."},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle cache son vrai nom et se fait appeler Belette, sobriquet que lui donnait Lommy ; son sexe est désormais évident et on la prend pour une fille de fermier.", "quote": "Belette, dit-elle, empruntant le sobriquet de la première fille qui lui traversa l’esprit."},
-  {"subject": "arya-stark", "type": "événement", "text": "Demande à être affectée aux écuries pour voler un cheval, reçoit une gifle et est confiée à Weese.", "quote": "On ferait mieux de la donner à Weese, Harra."},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Ser Gregor, appelé la Montagne, choisit chaque jour un prisonnier à faire interroger, et assiste en silence à la mort des interrogés.", "quote": "Quant à ser Gregor Clegane, il se tenait là sans bouger, mais tout yeux tout oreilles jusqu’à la mort du patient."},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Il décide d'emmener les survivants à Harrenhal pour servir lord Tywin, sous peine de mort.", "quote": "On vous emmène à Harrenhal, avait décrété la Montagne, vous y servirez lord Tywin."},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Il fait exécuter une captive qui avait blessé un soldat, lançant qu'il s'agit de viande pour les loups.", "quote": "Un peu de viande pour les loups."},
-  {"subject": "beric", "type": "rumeur", "text": "Les interrogatoires donnent des réponses contradictoires sur lord Béric Dondarrion : dix hommes ou cent chevaliers, vers le nord, le sud ou l'ouest.", "quote": "On apprit que lord Béric menait dix crève-la-faim ou bien cent chevaliers montés"},
-  {"subject": "beric", "type": "rumeur", "text": "Selon une villageoise, lord Béric ne leur a fait aucun mal, et le prêtre rouge qui l'accompagnait payait ce qu'il emportait, par un simple papier.", "quote": "Puis lord Béric nous a pas fait de mal, lui"},
-  {"subject": "titilleur", "type": "trait", "text": "Titilleur, d'aspect ordinaire, pose les questions aux captifs et personne ne survit à ses interrogatoires.", "quote": "Un type surnommé Titilleur par ses acolytes posait les questions."},
-  {"subject": "chiswyck", "type": "trait", "text": "Chiswyck, vieux soldat voûté, avait assommé Arya à sa capture après qu'elle a essayé de le mordre ; il la traite de démon.", "quote": "le vieux voûté qu’elle avait essayé de mordre au moment de sa capture"},
-  {"subject": "raff-tout-miel", "type": "événement", "text": "Raff Tout-miel tue une mère qui criait après la mort de son enfant, et a planté sa lance dans la gorge de Lommy.", "quote": "Raff Tout-miel d’avoir planté sa lance dans la gorge de Lommy"},
-  {"subject": "polliver", "type": "trait", "text": "Demi-chauve à la barbe noire, voleur, mais moins méchant que beaucoup de ses semblables.", "quote": "Polliver se montrait moins méchant que nombre de ses semblables"},
-  {"subject": "dunsen", "type": "événement", "text": "Dunsen porte désormais le heaume à cornes de Gendry.", "quote": "De celui-ci s’était paré Dunsen"},
-  {"subject": "merde-en-bec", "type": "trait", "text": "Merde-en-bec lance des immondices mais donne du pain en rab à qui le demande.", "quote": "le dénommé Merde-en-bec vous refilait du rab de pain si vous le demandiez"},
-  {"subject": "gendry", "type": "statut", "text": "Gendry est épargné parce qu'il a forgé lui-même son heaume à cornes et qu'on ne tue pas les forgerons.", "quote": "Gendry n’avait dû la vie sauve qu’à l’aveu d’avoir forgé lui-même son heaume à cornes"},
-  {"subject": "tourte-chaude", "type": "rumeur", "text": "Tourte craint que des fantômes hantent Harrenhal.", "quote": "Y a des fantômes, là-d’dans..."},
-  {"subject": "harren-le-noir", "type": "rumeur", "text": "Selon Vieille Nan, Harrenhal est fondé sur la terreur ; Harren le Noir aurait imbibé le mortier de sang humain, et les dragons d'Aegon l'ont rôti avec ses fils dans ses remparts.", "quote": "il n’avait pas fallu moins que les dragons d’Aegon pour rôtir néanmoins Harren et ses fils dans leurs énormes remparts de pierre"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "L'armée de lord Tywin campe à l'ouest d'Harrenhal, parmi les ruines d'un bourg incendié, dans une odeur de latrines.", "quote": "dont l’armée campait, à l’ouest du château, parmi les décombres d’un bourg incendié"},
-  {"subject": "weese", "type": "statut", "text": "Weese est sous-intendant de la tour Plaintive ; il reçoit six des captifs, dont Arya, et leur impose obéissance, silence et soumission.", "quote": "Sous-intendant de la tour Plaintive et d’aspect trapu"},
-  {"subject": "matrone-amabel", "type": "événement", "text": "Matrone Amabel surveille le bain des prisonniers et décide de donner Arya à Weese, la jugeant idiote.", "quote": "Deux farouches mégères veillaient à l’exécution"},
-  {"subject": "matrone-harra", "type": "événement", "text": "Matrone Harra prend Arya pour une fille de fermier ; elle la gifle quand elle demande les écuries.", "quote": "La torgnole que lui flanqua matrone Harra fut si violente qu’elle rouvrit la plaie de sa lèvre."},
-  {"subject": "syrio-forel", "type": "statut", "text": "Arya pense que Syrio ne se serait jamais laissé terrasser ni n'aurait laissé tuer Lommy.", "quote": "Jamais Syrio Forel ne se serait laissé terrasser d’un coup de poing"},
-  {"subject": "villageois-captifs", "type": "événement", "text": "Les villageois sont emmenés à pied vers Harrenhal ; ceux qui retardent la marche ou fuient sont tués sur place.", "quote": "l’on abattait sur-le-champ ceux dont la faiblesse retardait la marche"}
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Arya vit dans la peur, impuissante face aux Lannister, et se juge moins danseuse d'eau qu'agneau parmi les moutons.",
+   "quote": "Arya se sentait davantage agneau"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Arya a perdu Aiguille, qui orne désormais la hanche de Polliver, ainsi que son père, ses amis et sa maison.",
+   "quote": "Aiguille qui, dans son fourreau, ornait désormais la hanche d’un demi-chauve à barbe noire nommé Polliver"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle a passé huit jours captive dans un hangar au bord de l'Œildieu avant d'être emmenée à pied à Harrenhal.",
+   "quote": "les huit jours passés dans le hangar des bords de l’Œildieu"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Chaque nuit, elle récite les noms de ceux qu'elle hait, comme une prière faute de dieux sur la route.",
+   "quote": "Nuit après nuit, Arya se nommait ses exécrations."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle cache son vrai nom et se fait appeler Belette, sobriquet que lui donnait Lommy ; son sexe est désormais évident et on la prend pour une fille de fermier.",
+   "quote": "Belette, dit-elle, empruntant le sobriquet de la première fille qui lui traversa l’esprit."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Demande à être affectée aux écuries pour voler un cheval, reçoit une gifle et est confiée à Weese.",
+   "quote": "On ferait mieux de la donner à Weese, Harra."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Ser Gregor, appelé la Montagne, choisit chaque jour un prisonnier à faire interroger, et assiste en silence à la mort des interrogés.",
+   "quote": "Quant à ser Gregor Clegane, il se tenait là sans bouger, mais tout yeux tout oreilles jusqu’à la mort du patient."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Il décide d'emmener les survivants à Harrenhal pour servir lord Tywin, sous peine de mort.",
+   "quote": "On vous emmène à Harrenhal, avait décrété la Montagne, vous y servirez lord Tywin."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Il fait exécuter une captive qui avait blessé un soldat, lançant qu'il s'agit de viande pour les loups.",
+   "quote": "Un peu de viande pour les loups."
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Les interrogatoires donnent des réponses contradictoires sur lord Béric Dondarrion : dix hommes ou cent chevaliers, vers le nord, le sud ou l'ouest.",
+   "quote": "On apprit que lord Béric menait dix crève-la-faim ou bien cent chevaliers montés"
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Selon une villageoise, lord Béric ne leur a fait aucun mal, et le prêtre rouge qui l'accompagnait payait ce qu'il emportait, par un simple papier.",
+   "quote": "Puis lord Béric nous a pas fait de mal, lui"
+  },
+  {
+   "subject": "titilleur",
+   "type": "trait",
+   "text": "Titilleur, d'aspect ordinaire, pose les questions aux captifs et personne ne survit à ses interrogatoires.",
+   "quote": "Un type surnommé Titilleur par ses acolytes posait les questions."
+  },
+  {
+   "subject": "chiswyck",
+   "type": "trait",
+   "text": "Chiswyck, vieux soldat voûté, avait assommé Arya à sa capture après qu'elle a essayé de le mordre ; il la traite de démon.",
+   "quote": "le vieux voûté qu’elle avait essayé de mordre au moment de sa capture"
+  },
+  {
+   "subject": "raff-tout-miel",
+   "type": "événement",
+   "text": "Raff Tout-miel tue une mère qui criait après la mort de son enfant, et a planté sa lance dans la gorge de Lommy.",
+   "quote": "Raff Tout-miel d’avoir planté sa lance dans la gorge de Lommy"
+  },
+  {
+   "subject": "polliver",
+   "type": "trait",
+   "text": "Demi-chauve à la barbe noire, voleur, mais moins méchant que beaucoup de ses semblables.",
+   "quote": "Polliver se montrait moins méchant que nombre de ses semblables"
+  },
+  {
+   "subject": "dunsen",
+   "type": "événement",
+   "text": "Dunsen porte désormais le heaume à cornes de Gendry.",
+   "quote": "De celui-ci s’était paré Dunsen"
+  },
+  {
+   "subject": "merde-en-bec",
+   "type": "trait",
+   "text": "Merde-en-bec lance des immondices mais donne du pain en rab à qui le demande.",
+   "quote": "le dénommé Merde-en-bec vous refilait du rab de pain si vous le demandiez"
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "Gendry est épargné parce qu'il a forgé lui-même son heaume à cornes et qu'on ne tue pas les forgerons.",
+   "quote": "Gendry n’avait dû la vie sauve qu’à l’aveu d’avoir forgé lui-même son heaume à cornes"
+  },
+  {
+   "subject": "tourte-chaude",
+   "type": "rumeur",
+   "text": "Tourte craint que des fantômes hantent Harrenhal.",
+   "quote": "Y a des fantômes, là-d’dans..."
+  },
+  {
+   "subject": "harren-le-noir",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, Harrenhal est fondé sur la terreur ; Harren le Noir aurait imbibé le mortier de sang humain, et les dragons d'Aegon l'ont rôti avec ses fils dans ses remparts.",
+   "quote": "il n’avait pas fallu moins que les dragons d’Aegon pour rôtir néanmoins Harren et ses fils dans leurs énormes remparts de pierre"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "L'armée de lord Tywin campe à l'ouest d'Harrenhal, parmi les ruines d'un bourg incendié, dans une odeur de latrines.",
+   "quote": "dont l’armée campait, à l’ouest du château, parmi les décombres d’un bourg incendié"
+  },
+  {
+   "subject": "weese",
+   "type": "statut",
+   "text": "Weese est sous-intendant de la tour Plaintive ; il reçoit six des captifs, dont Arya, et leur impose obéissance, silence et soumission.",
+   "quote": "Sous-intendant de la tour Plaintive et d’aspect trapu"
+  },
+  {
+   "subject": "matrone-amabel",
+   "type": "événement",
+   "text": "Matrone Amabel surveille le bain des prisonniers et décide de donner Arya à Weese, la jugeant idiote.",
+   "quote": "Deux farouches mégères veillaient à l’exécution"
+  },
+  {
+   "subject": "matrone-harra",
+   "type": "événement",
+   "text": "Matrone Harra prend Arya pour une fille de fermier ; elle la gifle quand elle demande les écuries.",
+   "quote": "La torgnole que lui flanqua matrone Harra fut si violente qu’elle rouvrit la plaie de sa lèvre."
+  },
+  {
+   "subject": "syrio-forel",
+   "type": "statut",
+   "text": "Arya pense que Syrio ne se serait jamais laissé terrasser ni n'aurait laissé tuer Lommy.",
+   "quote": "Jamais Syrio Forel ne se serait laissé terrasser d’un coup de poing"
+  },
+  {
+   "subject": "villageois-captifs",
+   "type": "événement",
+   "text": "Les villageois sont emmenés à pied vers Harrenhal ; ceux qui retardent la marche ou fuient sont tués sur place.",
+   "quote": "l’on abattait sur-le-champ ceux dont la faiblesse retardait la marche"
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Le loup-garou est l'emblème de la maison Stark.", "quote": "Le loup-garou pouvait bien être l’emblème des Stark"}
+  {
+   "id": "stark",
+   "fact": "Le loup-garou est l'emblème de la maison Stark.",
+   "quote": "Le loup-garou pouvait bien être l’emblème des Stark"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": []
 }

@@ -7,76 +7,417 @@
  "summary_short": "La flotte de Stannis remonte la Néra vers Port-Réal sous les ordres de ser Imry Florent, et Davos pressent un piège. Le combat tourne au désastre quand une épave remplie de feu grégeois explose et que la chaîne de l'embouchure est relevée derrière les vaisseaux.",
  "summary": "Ser Davos mène La Botha noire, flanquée de ses fils, à l'entrée de la baie de la Néra, où la flotte de Stannis avance à la rame sous le commandement de ser Imry Florent. Davos juge le plan du grand amiral imprudent : dix vagues successives, aucune reconnaissance en amont, et une rivière trop étroite pour la masse des navires. Il se rappelle que Stannis marche par la route avec son armée et que Mélisandre a été renvoyée à Peyredragon à la demande des capitaines. En approchant, il repère les tours de l'embouchure et comprend qu'une chaîne peut barrer la rivière. Poix brûlante, flèches et pierres des trébuchets s'abattent sur la première ligne, tandis que la flotte de Joffrey recule devant elle. Davos éperonne un navire ennemi puis prend d'abordage Le Cerf blanc, où il tue un assaillant. L'Espadon, privé de manœuvre, éventre une épave remplie de feu grégeois, qui embrase la rivière et une grande partie des navires de Stannis. Projeté à l'eau par l'explosion, Davos cherche ses fils et voit que la chaîne a été relevée, fermant la sortie vers la baie.",
  "locations": [
-  {"place_id": "baie-de-la-nera", "name": "baie de la Néra", "role": "principal", "precision": "exacte", "quote": "De méchantes lames sèches hachaient la baie de la Néra blanchie de moutons."},
-  {"place_id": "nera", "name": "la Néra", "role": "principal", "precision": "exacte", "quote": "on ne pénétrerait dans la rivière qu’à la rame"},
-  {"place_id": "tours-de-l-embouchure-de-la-nera", "name": "les tours de l'embouchure", "role": "mentionné", "precision": "exacte", "quote": "les tours trapues de pierre neuve face à face à l’entrée de la Néra"},
-  {"place_id": "donjon-rouge", "name": "Donjon Rouge", "role": "mentionné", "precision": "exacte", "quote": "la silhouette du Donjon Rouge, au sommet de la colline d’Aegon"},
-  {"place_id": "porte-de-la-gadoue", "name": "porte de la Gadoue", "role": "mentionné", "precision": "exacte", "quote": "Derrière la porte de la Gadoue s’apercevait le faîte de trois trébuchets colossaux."},
-  {"place_id": "grand-septuaire-de-baelor", "name": "Grand Septuaire de Baelor", "role": "mentionné", "precision": "exacte", "quote": "les sept tours de cristal du Grand Septuaire de Baelor"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "destination", "precision": "exacte", "quote": "C’était rentrer chez lui que de retrouver Port-Réal et ses trois collines."},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "souvenir", "precision": "exacte", "quote": "N’ayant guère été que du fret depuis Accalmie"},
-  {"place_id": "baie-des-naufrageurs", "name": "baie des Naufrageurs", "role": "souvenir", "precision": "exacte", "quote": "on avait perdu deux cotres sur les écueils de la baie des Naufrageurs"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "souvenir", "precision": "exacte", "quote": "Stannis l’avait rembarquée pour Peyredragon avec son neveu bâtard Edric Storm"}
+  {
+   "place_id": "baie-de-la-nera",
+   "name": "baie de la Néra",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "De méchantes lames sèches hachaient la baie de la Néra blanchie de moutons."
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "on ne pénétrerait dans la rivière qu’à la rame"
+  },
+  {
+   "place_id": "tours-de-l-embouchure-de-la-nera",
+   "name": "les tours de l'embouchure",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les tours trapues de pierre neuve face à face à l’entrée de la Néra"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "Donjon Rouge",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la silhouette du Donjon Rouge, au sommet de la colline d’Aegon"
+  },
+  {
+   "place_id": "porte-de-la-gadoue",
+   "name": "porte de la Gadoue",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Derrière la porte de la Gadoue s’apercevait le faîte de trois trébuchets colossaux."
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "Grand Septuaire de Baelor",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les sept tours de cristal du Grand Septuaire de Baelor"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "C’était rentrer chez lui que de retrouver Port-Réal et ses trois collines."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "N’ayant guère été que du fret depuis Accalmie"
+  },
+  {
+   "place_id": "baie-des-naufrageurs",
+   "name": "baie des Naufrageurs",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "on avait perdu deux cotres sur les écueils de la baie des Naufrageurs"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Stannis l’avait rembarquée pour Peyredragon avec son neveu bâtard Edric Storm"
+  }
  ],
- "movement": {"character": "davos-mervault", "from": "baie-de-la-nera", "to": "nera", "note": "La flotte de Stannis entre dans la rivière à la rame."},
+ "movement": {
+  "character": "davos-mervault",
+  "from": "baie-de-la-nera",
+  "to": "nera",
+  "note": "La flotte de Stannis entre dans la rivière à la rame."
+ },
  "characters": [
-  {"id": "davos-mervault", "name": "ser Davos", "present": true, "role": "POV, capitaine de La Botha noire"},
-  {"id": "matthos", "name": "Matthos", "present": true, "role": "fils cadet de Davos, relaie ses ordres"},
-  {"id": "maric", "name": "Maric", "present": true, "role": "jeune fils de Davos"},
-  {"id": "blurd", "name": "Blurd", "present": true, "role": "fils de Davos, capitaine de la Lady Maria"},
-  {"id": "dale", "name": "Dale", "present": true, "role": "fils de Davos, capitaine du Spectre"},
-  {"id": "imry-florent", "name": "ser Imry Florent", "present": true, "role": "grand amiral, beau-frère de Stannis"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "attend avec son armée sur la rive droite"},
-  {"id": "alester-florent", "name": "lord Alester", "present": false, "role": "Florent, rallié à Stannis à Accalmie"},
-  {"id": "sladhor-saan", "name": "Sladhor Saan", "present": false, "role": "à l'arrière-garde avec ses galères lysiennes"},
-  {"id": "lord-velaryon", "name": "lord Velaryon", "present": true, "role": "capitaine du Glorieux"},
-  {"id": "lord-celtigar", "name": "lord Celtigar", "present": true, "role": "capitaine de La Pince rouge"},
-  {"id": "guncer-solverre", "name": "lord Solverre", "present": false, "role": "ses trois galères ont été prises par Stannis"},
-  {"id": "melisandre", "name": "Mélisandre", "present": false, "role": "renvoyée à Peyredragon"},
-  {"id": "edric-storm", "name": "Edric Storm", "present": false, "role": "neveu bâtard de Stannis, renvoyé à Peyredragon"},
-  {"id": "bryce-caron", "name": "lord Bryce Caron", "present": false, "role": "s'est opposé à la présence de Mélisandre"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": true, "role": "charge les archers de Stannis"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roitelet pour Davos, dont la flotte attend en rivière"},
-  {"id": "tyrion-lannister", "name": "le nain", "present": false, "role": "aurait fait construire un barrage"},
-  {"id": "cersei-lannister", "name": "la reine Cersei", "present": false, "role": "sa barge de plaisance est lancée dans la bataille"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "dont la cavalerie sert désormais Stannis"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "feu roi, auteur du don d'un navire"},
-  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "bien-aimée disparue de Robert, qui a donné son nom à un navire"},
-  {"id": "capitaine-de-l-espadon", "name": "le capitaine de L'Espadon", "present": true, "role": "dirige la galère qui éperonne l'épave de feu grégeois"}
+  {
+   "id": "davos-mervault",
+   "name": "ser Davos",
+   "present": true,
+   "role": "POV, capitaine de La Botha noire"
+  },
+  {
+   "id": "matthos",
+   "name": "Matthos",
+   "present": true,
+   "role": "fils cadet de Davos, relaie ses ordres"
+  },
+  {
+   "id": "maric",
+   "name": "Maric",
+   "present": true,
+   "role": "jeune fils de Davos"
+  },
+  {
+   "id": "blurd",
+   "name": "Blurd",
+   "present": true,
+   "role": "fils de Davos, capitaine de la Lady Maria"
+  },
+  {
+   "id": "dale",
+   "name": "Dale",
+   "present": true,
+   "role": "fils de Davos, capitaine du Spectre"
+  },
+  {
+   "id": "imry-florent",
+   "name": "ser Imry Florent",
+   "present": true,
+   "role": "grand amiral, beau-frère de Stannis"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "attend avec son armée sur la rive droite"
+  },
+  {
+   "id": "alester-florent",
+   "name": "lord Alester",
+   "present": false,
+   "role": "Florent, rallié à Stannis à Accalmie"
+  },
+  {
+   "id": "sladhor-saan",
+   "name": "Sladhor Saan",
+   "present": false,
+   "role": "à l'arrière-garde avec ses galères lysiennes"
+  },
+  {
+   "id": "lord-velaryon",
+   "name": "lord Velaryon",
+   "present": true,
+   "role": "capitaine du Glorieux"
+  },
+  {
+   "id": "lord-celtigar",
+   "name": "lord Celtigar",
+   "present": true,
+   "role": "capitaine de La Pince rouge"
+  },
+  {
+   "id": "guncer-solverre",
+   "name": "lord Solverre",
+   "present": false,
+   "role": "ses trois galères ont été prises par Stannis"
+  },
+  {
+   "id": "melisandre",
+   "name": "Mélisandre",
+   "present": false,
+   "role": "renvoyée à Peyredragon"
+  },
+  {
+   "id": "edric-storm",
+   "name": "Edric Storm",
+   "present": false,
+   "role": "neveu bâtard de Stannis, renvoyé à Peyredragon"
+  },
+  {
+   "id": "bryce-caron",
+   "name": "lord Bryce Caron",
+   "present": false,
+   "role": "s'est opposé à la présence de Mélisandre"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": true,
+   "role": "charge les archers de Stannis"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roitelet pour Davos, dont la flotte attend en rivière"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le nain",
+   "present": false,
+   "role": "aurait fait construire un barrage"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine Cersei",
+   "present": false,
+   "role": "sa barge de plaisance est lancée dans la bataille"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "dont la cavalerie sert désormais Stannis"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "feu roi, auteur du don d'un navire"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "bien-aimée disparue de Robert, qui a donné son nom à un navire"
+  },
+  {
+   "id": "capitaine-de-l-espadon",
+   "name": "le capitaine de L'Espadon",
+   "present": true,
+   "role": "dirige la galère qui éperonne l'épave de feu grégeois"
+  }
  ],
  "facts": [
-  {"subject": "davos-mervault", "type": "trait", "text": "Il est fier de ses fils, commande La Botha noire dans la seconde vague d'assaut et croit à l'efficacité des armures légères en mer.", "quote": "Ser Davos était fier de ses fils."},
-  {"subject": "davos-mervault", "type": "trait", "text": "Ancien contrebandier du Culpucier, on l'appelle encore Chevalier Oignon ; il reste un homme de mer qui connaît mieux que quiconque les ports de Port-Réal.", "quote": "Tout seigneurial que sonnaillait Mervault, le Culpucier des origines le fondait toujours"},
-  {"subject": "davos-mervault", "type": "trait", "text": "Il a perdu des phalanges, qu'il garde dans une bourse de cuir et serre dans sa main estropiée pour se porter chance.", "quote": "la bourse qui recelait les reliques de ses phalanges"},
-  {"subject": "davos-mervault", "type": "statut", "text": "Il a proposé d'envoyer d'abord quelques navires rapides reconnaître l'amont ; l'amiral l'a remercié poliment mais l'a méprisé en silence.", "quote": "Expédié d’abord quelques-uns de ses navires les plus rapides tâter l’amont"},
-  {"subject": "davos-mervault", "type": "événement", "text": "Il éperonne La Pudique, prend Le Cerf blanc d'abordage et tue un assaillant, puis est projeté à l'eau par l'explosion de L'Espadon.", "quote": "En quarante ans de mer, c’était à vrai dire la première fois qu’il éperonnait l’adversaire."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Il repère dans les tours de l'embouchure une chaîne, puis découvre que celle-ci a été relevée, fermant la sortie vers la baie, où l'attendent des galères en feu.", "quote": "La chaîne. Ils ont relevé la chaîne, les dieux nous préservent !"},
-  {"subject": "imry-florent", "type": "statut", "text": "Grand Amiral, beau-frère de Stannis, il commande la flotte depuis La Fureur ; il s'était rallié à Stannis au pied d'Accalmie avec lord Alester et les autres Florent.", "quote": "son beau-frère, ser Imry, qui ne s’était rallié à lui"},
-  {"subject": "imry-florent", "type": "trait", "text": "Sûr de sa supériorité numérique, il méprise la flotte de Joffrey, qu'il appelle ses « joujoux », et organise ses forces en dix vagues de vingt bâtiments.", "quote": "ser Imry croyait inutiles et ruse et prudence"},
-  {"subject": "stannis", "type": "statut", "text": "Il a confié la flotte à ser Imry et attend sur la rive droite avec près de vingt mille chevaliers, dont la cavalerie légère héritée de Renly ; il avait mené l'assaut contre Peyredragon seize ans plus tôt.", "quote": "legs involontaire de Renly à son frère"},
-  {"subject": "stannis", "type": "événement", "text": "Il a renvoyé Mélisandre à Peyredragon avec Edric Storm, après l'opposition des capitaines et de lord Bryce Caron à sa présence au combat.", "quote": "capitaines et bannerets s’étant élevés contre la présence incongrue d’une femme au sein des combats"},
-  {"subject": "bryce-caron", "type": "statut", "text": "Il a soutenu que la présence de la sorcière ferait dire que Stannis lui devait sa couronne.", "quote": "Que vous ne devez la couronne qu’à ses sortilèges."},
-  {"subject": "melisandre", "type": "relation", "text": "Davos se souvient de l'ombre qu'elle a enfantée dans les entrailles d'Accalmie ; le cœur ardent flotte sur la plupart des bannières de Stannis.", "quote": "l’ombre enfantée par Mélisandre dans les entrailles d’Accalmie"},
-  {"subject": "sladhor-saan", "type": "statut", "text": "Relégué à l'arrière-garde avec ses galères lysiennes, sans confiance de la part d'Imry et de Stannis à cause de ses réclamations sur l'or qu'on lui doit.", "quote": "Trop de doléances et trop de caquets sur l’or qui lui était dû."},
-  {"subject": "blurd", "type": "trait", "text": "Il se réjouit de l'honneur du poste exposé que leur assigne l'amiral et capitaine la Lady Maria.", "quote": "« Un honneur », déclara Blurd"},
-  {"subject": "matthos", "type": "statut", "text": "Fils cadet de Davos, il relaie ses ordres et manque d'être touché par un dard de scorpion.", "quote": "Son cadet, Matthos, relayait les ordres au fur et à mesure."},
-  {"subject": "dale", "type": "statut", "text": "Il capitaine Le Spectre, à bâbord de La Botha noire.", "quote": "Un coup d’œil du côté du Spectre, salut de Dale."},
-  {"subject": "lord-velaryon", "type": "statut", "text": "Il commande Le Glorieux à coque argentée, à bâbord du Spectre.", "quote": "Le Glorieux à coque argentée de lord Velaryon"},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Reconnaissable à son heaume canin et à son manteau blanc, il mène la charge qui refoule les archers de Stannis vers les bateaux, puis massacre ceux qui approchent sur La Prière.", "quote": "Davos y reconnut le heaume canin du Limier"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon les prisonniers, le nain a fait construire un barrage en travers de l'embouchure de la Néra, mais certains disent l'ouvrage achevé, d'autres non.", "quote": "le nain avait fait construire d’arrache-pied une espèce de barrage"},
-  {"subject": "joffrey", "type": "statut", "text": "Ses bannières, cerf couronné sur or et lion Lannister sur écarlate, flottent sur le Donjon Rouge ; sa flotte de petits navires recule devant celle de Stannis.", "quote": "cerf couronné Baratheon sur champ d’or et lion Lannister sur champ d’écarlate"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Sa barge de plaisance ciselée, chargée de soldats, est éperonnée par La Botha noire.", "quote": "la barge de plaisance ciselée dorée tarabiscotée de la reine Cersei"},
-  {"subject": "lyanna-stark", "type": "relation", "text": "Un navire de la flotte royale, la Lady Lyanna, a été offert par Robert à sa bien-aimée disparue.", "quote": "hommage de feu Robert à sa bien-aimée disparue"},
-  {"subject": "capitaine-de-l-espadon", "type": "événement", "text": "Son navire, à la traîne et toujours sous voiles, éperonne une épave Lannister remplie de pots de feu grégeois, ce qui déclenche l'explosion.", "quote": "Avec un vacarme infernal, L’Espadon déchira, broya, déchiqueta"}
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il est fier de ses fils, commande La Botha noire dans la seconde vague d'assaut et croit à l'efficacité des armures légères en mer.",
+   "quote": "Ser Davos était fier de ses fils."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Ancien contrebandier du Culpucier, on l'appelle encore Chevalier Oignon ; il reste un homme de mer qui connaît mieux que quiconque les ports de Port-Réal.",
+   "quote": "Tout seigneurial que sonnaillait Mervault, le Culpucier des origines le fondait toujours"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il a perdu des phalanges, qu'il garde dans une bourse de cuir et serre dans sa main estropiée pour se porter chance.",
+   "quote": "la bourse qui recelait les reliques de ses phalanges"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "statut",
+   "text": "Il a proposé d'envoyer d'abord quelques navires rapides reconnaître l'amont ; l'amiral l'a remercié poliment mais l'a méprisé en silence.",
+   "quote": "Expédié d’abord quelques-uns de ses navires les plus rapides tâter l’amont"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Il éperonne La Pudique, prend Le Cerf blanc d'abordage et tue un assaillant, puis est projeté à l'eau par l'explosion de L'Espadon.",
+   "quote": "En quarante ans de mer, c’était à vrai dire la première fois qu’il éperonnait l’adversaire."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Il repère dans les tours de l'embouchure une chaîne, puis découvre que celle-ci a été relevée, fermant la sortie vers la baie, où l'attendent des galères en feu.",
+   "quote": "La chaîne. Ils ont relevé la chaîne, les dieux nous préservent !"
+  },
+  {
+   "subject": "imry-florent",
+   "type": "statut",
+   "text": "Grand Amiral, beau-frère de Stannis, il commande la flotte depuis La Fureur ; il s'était rallié à Stannis au pied d'Accalmie avec lord Alester et les autres Florent.",
+   "quote": "son beau-frère, ser Imry, qui ne s’était rallié à lui"
+  },
+  {
+   "subject": "imry-florent",
+   "type": "trait",
+   "text": "Sûr de sa supériorité numérique, il méprise la flotte de Joffrey, qu'il appelle ses « joujoux », et organise ses forces en dix vagues de vingt bâtiments.",
+   "quote": "ser Imry croyait inutiles et ruse et prudence"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il a confié la flotte à ser Imry et attend sur la rive droite avec près de vingt mille chevaliers, dont la cavalerie légère héritée de Renly ; il avait mené l'assaut contre Peyredragon seize ans plus tôt.",
+   "quote": "legs involontaire de Renly à son frère"
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Il a renvoyé Mélisandre à Peyredragon avec Edric Storm, après l'opposition des capitaines et de lord Bryce Caron à sa présence au combat.",
+   "quote": "capitaines et bannerets s’étant élevés contre la présence incongrue d’une femme au sein des combats"
+  },
+  {
+   "subject": "bryce-caron",
+   "type": "statut",
+   "text": "Il a soutenu que la présence de la sorcière ferait dire que Stannis lui devait sa couronne.",
+   "quote": "Que vous ne devez la couronne qu’à ses sortilèges."
+  },
+  {
+   "subject": "melisandre",
+   "type": "relation",
+   "text": "Davos se souvient de l'ombre qu'elle a enfantée dans les entrailles d'Accalmie ; le cœur ardent flotte sur la plupart des bannières de Stannis.",
+   "quote": "l’ombre enfantée par Mélisandre dans les entrailles d’Accalmie"
+  },
+  {
+   "subject": "sladhor-saan",
+   "type": "statut",
+   "text": "Relégué à l'arrière-garde avec ses galères lysiennes, sans confiance de la part d'Imry et de Stannis à cause de ses réclamations sur l'or qu'on lui doit.",
+   "quote": "Trop de doléances et trop de caquets sur l’or qui lui était dû."
+  },
+  {
+   "subject": "blurd",
+   "type": "trait",
+   "text": "Il se réjouit de l'honneur du poste exposé que leur assigne l'amiral et capitaine la Lady Maria.",
+   "quote": "« Un honneur », déclara Blurd"
+  },
+  {
+   "subject": "matthos",
+   "type": "statut",
+   "text": "Fils cadet de Davos, il relaie ses ordres et manque d'être touché par un dard de scorpion.",
+   "quote": "Son cadet, Matthos, relayait les ordres au fur et à mesure."
+  },
+  {
+   "subject": "dale",
+   "type": "statut",
+   "text": "Il capitaine Le Spectre, à bâbord de La Botha noire.",
+   "quote": "Un coup d’œil du côté du Spectre, salut de Dale."
+  },
+  {
+   "subject": "lord-velaryon",
+   "type": "statut",
+   "text": "Il commande Le Glorieux à coque argentée, à bâbord du Spectre.",
+   "quote": "Le Glorieux à coque argentée de lord Velaryon"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Reconnaissable à son heaume canin et à son manteau blanc, il mène la charge qui refoule les archers de Stannis vers les bateaux, puis massacre ceux qui approchent sur La Prière.",
+   "quote": "Davos y reconnut le heaume canin du Limier"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon les prisonniers, le nain a fait construire un barrage en travers de l'embouchure de la Néra, mais certains disent l'ouvrage achevé, d'autres non.",
+   "quote": "le nain avait fait construire d’arrache-pied une espèce de barrage"
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Ses bannières, cerf couronné sur or et lion Lannister sur écarlate, flottent sur le Donjon Rouge ; sa flotte de petits navires recule devant celle de Stannis.",
+   "quote": "cerf couronné Baratheon sur champ d’or et lion Lannister sur champ d’écarlate"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Sa barge de plaisance ciselée, chargée de soldats, est éperonnée par La Botha noire.",
+   "quote": "la barge de plaisance ciselée dorée tarabiscotée de la reine Cersei"
+  },
+  {
+   "subject": "lyanna-stark",
+   "type": "relation",
+   "text": "Un navire de la flotte royale, la Lady Lyanna, a été offert par Robert à sa bien-aimée disparue.",
+   "quote": "hommage de feu Robert à sa bien-aimée disparue"
+  },
+  {
+   "subject": "capitaine-de-l-espadon",
+   "type": "événement",
+   "text": "Son navire, à la traîne et toujours sous voiles, éperonne une épave Lannister remplie de pots de feu grégeois, ce qui déclenche l'explosion.",
+   "quote": "Avec un vacarme infernal, L’Espadon déchira, broya, déchiqueta"
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Le cerf couronné est l'emblème du roi Robert ; Davos estime que la ville aimerait le voir plutôt que le cœur ardent.", "quote": "Il était l’emblème du roi Robert, la ville se réjouirait de le voir."},
-  {"id": "florent", "fact": "Ser Imry Florent et lord Alester ont rallié Stannis au pied d'Accalmie.", "quote": "qu’au pied d’Accalmie"},
-  {"id": "lannister", "fact": "Le lion Lannister sur champ d'écarlate flotte sur le Donjon Rouge.", "quote": "lion Lannister sur champ d’écarlate"},
-  {"id": "mervault", "fact": "Ser Davos porte le nom de Mervault.", "quote": "ser Davos Mervault"}
+  {
+   "id": "baratheon",
+   "fact": "Le cerf couronné est l'emblème du roi Robert ; Davos estime que la ville aimerait le voir plutôt que le cœur ardent.",
+   "quote": "Il était l’emblème du roi Robert, la ville se réjouirait de le voir."
+  },
+  {
+   "id": "florent",
+   "fact": "Ser Imry Florent et lord Alester ont rallié Stannis au pied d'Accalmie.",
+   "quote": "qu’au pied d’Accalmie"
+  },
+  {
+   "id": "lannister",
+   "fact": "Le lion Lannister sur champ d'écarlate flotte sur le Donjon Rouge.",
+   "quote": "lion Lannister sur champ d’écarlate"
+  },
+  {
+   "id": "mervault",
+   "fact": "Ser Davos porte le nom de Mervault.",
+   "quote": "ser Davos Mervault"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "matthos",
+   "text": "Matthos est le fils cadet de Davos.",
+   "quote": "Son cadet, Matthos, relayait les ordres au fur et à mesure."
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "maric",
+   "text": "Maric est le fils de Davos.",
+   "quote": "Ser Davos était fier de ses fils."
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "blurd",
+   "text": "Blurd est le fils de Davos.",
+   "quote": "« Un honneur », déclara Blurd"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "dale",
+   "text": "Dale est le fils de Davos.",
+   "quote": "Ser Davos était fier de ses fils."
+  }
+ ]
 }

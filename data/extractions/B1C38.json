@@ -1,62 +1,301 @@
 {
- "id": "B1C38", "book": 1, "chapter": 38, "pov": "Tyrion", "pov_label": "Tyrion",
+ "id": "B1C38",
+ "book": 1,
+ "chapter": 38,
+ "pov": "Tyrion",
+ "pov_label": "Tyrion",
  "summary_short": "Enfermé dans une cellule ouverte sur le vide aux Eyrié, Tyrion obtient d'être ramené devant Lysa en feignant de vouloir avouer. Il nie les meurtres, réclame un jugement par combat, et Bronn se propose comme son champion.",
  "summary": "Aux Eyrié, Tyrion est détenu dans une « cellule céleste » dont un côté donne sur le vide, maltraité et affamé par son geôlier Mord. Il se remémore sa comparution devant Lysa et son fils Robert : accusé du meurtre de Jon Arryn, il a répondu par des sarcasmes et a été envoyé au cachot. Seul, il réfléchit à l'affaire et soupçonne qu'un tiers se sert de lui. Il achète Mord par une promesse d'or écrite pour faire dire à Lysa qu'il veut confesser ses crimes. Devant la cour du Val réunie, il avoue des fautes sans importance et nie avoir tenté de faire tuer Bran ou tramé la mort de Jon Arryn. Lysa menace de le faire passer par la porte de la Lune ; il exige alors un jugement par combat. Lysa désigne ser Vardis Egen comme champion, et Tyrion réclame le droit d'en choisir un lui aussi. Alors que personne ne semble prêt à le défendre, Bronn se propose.",
  "locations": [
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "principal", "precision": "exacte", "note": "cellule céleste puis grande salle", "quote": "comme tant d’autres prisonniers des Eyrié au cours des siècles"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "il y a des monceaux d’or, à Castral Roc..."},
-  {"place_id": "montagnes-de-la-lune", "name": "les montagnes de la Lune", "role": "mentionné", "precision": "zone", "quote": "Peut-être son frère menait-il même, dès à présent, des troupes dans les montagnes de la Lune ?"},
-  {"place_id": "porte-sanglante", "name": "la Porte Sanglante", "role": "mentionné", "precision": "exacte", "quote": "Le sens de l’honneur y cesserait-il dès qu’on a franchi la Porte Sanglante ?"}
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "cellule céleste puis grande salle",
+   "quote": "comme tant d’autres prisonniers des Eyrié au cours des siècles"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "il y a des monceaux d’or, à Castral Roc..."
+  },
+  {
+   "place_id": "montagnes-de-la-lune",
+   "name": "les montagnes de la Lune",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Peut-être son frère menait-il même, dès à présent, des troupes dans les montagnes de la Lune ?"
+  },
+  {
+   "place_id": "porte-sanglante",
+   "name": "la Porte Sanglante",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le sens de l’honneur y cesserait-il dès qu’on a franchi la Porte Sanglante ?"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "portes-de-la-lune", "to": "les-eyrie", "note": "ascension évoquée en souvenir ; Bronn a dû le porter à la fin"},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "portes-de-la-lune",
+  "to": "les-eyrie",
+  "note": "ascension évoquée en souvenir ; Bronn a dû le porter à la fin"
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": true, "role": "POV, prisonnier aux Eyrié, réclame un jugement par combat"},
-  {"id": "mord", "name": "Mord", "present": true, "role": "geôlier"},
-  {"id": "lysa", "name": "la lady Lysa", "present": true, "role": "accuse Tyrion"},
-  {"id": "robert-arryn", "name": "lord Robert", "present": true, "role": "seigneur des Eyrié (présent lors de la première audience)"},
-  {"id": "catelyn-stark", "name": "Catelyn Stark", "present": true, "role": "accuse Tyrion, s'oppose aux mauvais traitements"},
-  {"id": "vardis-egen", "name": "ser Vardis Egen", "present": true, "role": "désigné champion de Lysa"},
-  {"id": "brynden-tully", "name": "ser Brynden Tully", "present": true, "role": "présent à l'audience"},
-  {"id": "nestor-royce", "name": "lord Nestor Royce", "present": true, "role": "présent à l'audience"},
-  {"id": "albar-royce", "name": "ser Albar Royce", "present": true, "role": "héritier de lord Nestor, veut être champion"},
-  {"id": "lyn-corbray", "name": "ser Lyn Corbray", "present": true, "role": "veut être champion"},
-  {"id": "lord-hunter", "name": "lord Hunter", "present": true, "role": "veut être champion"},
-  {"id": "chevalier-vipere-verte", "name": "le jeune chevalier dont le surcot portait la vipère verte", "present": true, "role": "veut être champion, non nommé"},
-  {"id": "veuve-waynwood", "name": "la veuve Waynwood", "present": true, "role": "présente à l'audience avec ses enfants"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "présent, encore affaibli"},
-  {"id": "willis-wode", "name": "ser Willis Wode", "present": true, "role": "présent"},
-  {"id": "marillion", "name": "Marillion", "present": true, "role": "chanteur"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "se propose comme champion de Tyrion"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "champion réclamé par Tyrion"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "pensées de Tyrion"},
-  {"id": "jon-arryn", "name": "lord Jon Arryn", "present": false, "role": "Tyrion est accusé de sa mort"},
-  {"id": "bran-stark", "name": "Brandon Stark", "present": false, "role": "Tyrion est accusé d'avoir voulu le faire tuer"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": true,
+   "role": "POV, prisonnier aux Eyrié, réclame un jugement par combat"
+  },
+  {
+   "id": "mord",
+   "name": "Mord",
+   "present": true,
+   "role": "geôlier"
+  },
+  {
+   "id": "lysa",
+   "name": "la lady Lysa",
+   "present": true,
+   "role": "accuse Tyrion"
+  },
+  {
+   "id": "robert-arryn",
+   "name": "lord Robert",
+   "present": true,
+   "role": "seigneur des Eyrié (présent lors de la première audience)"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn Stark",
+   "present": true,
+   "role": "accuse Tyrion, s'oppose aux mauvais traitements"
+  },
+  {
+   "id": "vardis-egen",
+   "name": "ser Vardis Egen",
+   "present": true,
+   "role": "désigné champion de Lysa"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "ser Brynden Tully",
+   "present": true,
+   "role": "présent à l'audience"
+  },
+  {
+   "id": "nestor-royce",
+   "name": "lord Nestor Royce",
+   "present": true,
+   "role": "présent à l'audience"
+  },
+  {
+   "id": "albar-royce",
+   "name": "ser Albar Royce",
+   "present": true,
+   "role": "héritier de lord Nestor, veut être champion"
+  },
+  {
+   "id": "lyn-corbray",
+   "name": "ser Lyn Corbray",
+   "present": true,
+   "role": "veut être champion"
+  },
+  {
+   "id": "lord-hunter",
+   "name": "lord Hunter",
+   "present": true,
+   "role": "veut être champion"
+  },
+  {
+   "id": "chevalier-vipere-verte",
+   "name": "le jeune chevalier dont le surcot portait la vipère verte",
+   "present": true,
+   "role": "veut être champion, non nommé"
+  },
+  {
+   "id": "veuve-waynwood",
+   "name": "la veuve Waynwood",
+   "present": true,
+   "role": "présente à l'audience avec ses enfants"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "présent, encore affaibli"
+  },
+  {
+   "id": "willis-wode",
+   "name": "ser Willis Wode",
+   "present": true,
+   "role": "présent"
+  },
+  {
+   "id": "marillion",
+   "name": "Marillion",
+   "present": true,
+   "role": "chanteur"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "se propose comme champion de Tyrion"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "champion réclamé par Tyrion"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "pensées de Tyrion"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "lord Jon Arryn",
+   "present": false,
+   "role": "Tyrion est accusé de sa mort"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Brandon Stark",
+   "present": false,
+   "role": "Tyrion est accusé d'avoir voulu le faire tuer"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Détenu aux Eyrié dans une cellule céleste, ouverte sur un vide de six cents pieds, au sol en pente.", "quote": "Les Arryn possédaient l’unique prison du royaume d’où les captifs fussent gracieusement conviés à s’évader."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Lors de sa première comparution, Lysa l'a présenté comme le meurtrier de Jon Arryn ; ses sarcasmes lui ont valu le cachot.", "quote": "Je te présente Tyrion le Lutin, de la maison Lannister, qui a assassiné ton père."},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Tyrion soupçonne qu'un tiers, ni Lannister ni Stark, se sert de lui pour couvrir ses propres actes.", "quote": "il y avait d’autres fauves que le lion et le loup-garou"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Achète Mord par une promesse d'or écrite pour faire savoir à Lysa qu'il veut avouer ; devant la cour, il confesse des fautes sans importance et nie les deux meurtres.", "quote": "J’ignore tout de ces deux meurtres, absolument tout."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Réclame un procès, puis un jugement par combat ; il demande le droit de choisir un champion.", "quote": "Qu’un combat singulier tranche le différend."},
-  {"subject": "mord", "type": "trait", "text": "Geôlier énorme et brutal, une oreille arrachée par une hache ; il bat et affame Tyrion, mais respecte l'écrit.", "quote": "Un coup de hache lui avait jadis, sans parvenir à l’embellir que d’une cicatrice, emporté l’oreille gauche"},
-  {"subject": "lysa", "type": "statut", "text": "Tient cour aux Eyrié, entourée de prétendants.", "quote": "toute parfumée pour aguicher les prétendants qui peuplaient sa cour"},
-  {"subject": "lysa", "type": "événement", "text": "Menace Tyrion de la porte de la Lune, qui ouvre sur le vide, puis lui accorde le combat et désigne ser Vardis comme champion.", "quote": "Faites ouvrir la porte de la Lune, ser Vardis."},
-  {"subject": "robert-arryn", "type": "statut", "text": "Selon Lysa, c'est lui qui juge les accusés aux Eyrié.", "quote": "Mon fils va écouter ce que vous tenez à dire pour votre défense, et vous entendrez son verdict."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Rappelle que Tyrion est son prisonnier et l'accuse formellement d'avoir voulu faire tuer Bran et tramé la mort de Jon Arryn ; elle juge folle la menace de Lysa.", "quote": "Vous êtes accusé d’avoir soudoyé un sbire pour assassiner mon fils Bran dans son lit"},
-  {"subject": "vardis-egen", "type": "événement", "text": "Désigné champion de Lysa, il demande d'abord à en être dispensé, jugeant déshonorant de combattre un nain.", "quote": "Cet homme n’est pas un guerrier."},
-  {"subject": "albar-royce", "type": "trait", "text": "Héritier de lord Nestor, favoris noirs ; il se propose comme champion.", "quote": "se précipita ser Albar Royce à son tour"},
-  {"subject": "lyn-corbray", "type": "trait", "text": "Chevalier mince, qui se vante d'être la meilleure lame de la salle.", "quote": "il advient souvent toutefois que la fortune penche au profit de la plus fine lame"},
-  {"subject": "lord-hunter", "type": "événement", "text": "Seigneur du Val âgé, se propose comme champion pour venger Jon Arryn.", "quote": "Eu égard à l’affection que je portais à lord Arryn, permettez-moi de venger sa mort."},
-  {"subject": "chevalier-vipere-verte", "type": "événement", "text": "Jeune chevalier à la vipère verte, premier à se proposer comme champion.", "quote": "Le jeune chevalier dont le surcot portait la vipère verte s’avança sur ce, mit genou en terre."},
-  {"subject": "ser-rodrik", "type": "statut", "text": "Encore affaibli, il est monté aux Eyrié.", "quote": "encore mal remis, pâlot, ser Rodrik, flanqué de ser Willis Wode"},
-  {"subject": "marillion", "type": "trait", "text": "S'est procuré une harpe neuve ; il a les doigts brisés.", "quote": "De ses doigts brisés, Marillion pinçait au petit bonheur sur sa harpe neuve"},
-  {"subject": "bronn", "type": "événement", "text": "Se propose comme champion de Tyrion.", "quote": "J’assumerai la défense du nain !"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Détenu aux Eyrié dans une cellule céleste, ouverte sur un vide de six cents pieds, au sol en pente.",
+   "quote": "Les Arryn possédaient l’unique prison du royaume d’où les captifs fussent gracieusement conviés à s’évader."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Lors de sa première comparution, Lysa l'a présenté comme le meurtrier de Jon Arryn ; ses sarcasmes lui ont valu le cachot.",
+   "quote": "Je te présente Tyrion le Lutin, de la maison Lannister, qui a assassiné ton père."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Tyrion soupçonne qu'un tiers, ni Lannister ni Stark, se sert de lui pour couvrir ses propres actes.",
+   "quote": "il y avait d’autres fauves que le lion et le loup-garou"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Achète Mord par une promesse d'or écrite pour faire savoir à Lysa qu'il veut avouer ; devant la cour, il confesse des fautes sans importance et nie les deux meurtres.",
+   "quote": "J’ignore tout de ces deux meurtres, absolument tout."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Réclame un procès, puis un jugement par combat ; il demande le droit de choisir un champion.",
+   "quote": "Qu’un combat singulier tranche le différend."
+  },
+  {
+   "subject": "mord",
+   "type": "trait",
+   "text": "Geôlier énorme et brutal, une oreille arrachée par une hache ; il bat et affame Tyrion, mais respecte l'écrit.",
+   "quote": "Un coup de hache lui avait jadis, sans parvenir à l’embellir que d’une cicatrice, emporté l’oreille gauche"
+  },
+  {
+   "subject": "lysa",
+   "type": "statut",
+   "text": "Tient cour aux Eyrié, entourée de prétendants.",
+   "quote": "toute parfumée pour aguicher les prétendants qui peuplaient sa cour"
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Menace Tyrion de la porte de la Lune, qui ouvre sur le vide, puis lui accorde le combat et désigne ser Vardis comme champion.",
+   "quote": "Faites ouvrir la porte de la Lune, ser Vardis."
+  },
+  {
+   "subject": "robert-arryn",
+   "type": "statut",
+   "text": "Selon Lysa, c'est lui qui juge les accusés aux Eyrié.",
+   "quote": "Mon fils va écouter ce que vous tenez à dire pour votre défense, et vous entendrez son verdict."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Rappelle que Tyrion est son prisonnier et l'accuse formellement d'avoir voulu faire tuer Bran et tramé la mort de Jon Arryn ; elle juge folle la menace de Lysa.",
+   "quote": "Vous êtes accusé d’avoir soudoyé un sbire pour assassiner mon fils Bran dans son lit"
+  },
+  {
+   "subject": "vardis-egen",
+   "type": "événement",
+   "text": "Désigné champion de Lysa, il demande d'abord à en être dispensé, jugeant déshonorant de combattre un nain.",
+   "quote": "Cet homme n’est pas un guerrier."
+  },
+  {
+   "subject": "albar-royce",
+   "type": "trait",
+   "text": "Héritier de lord Nestor, favoris noirs ; il se propose comme champion.",
+   "quote": "se précipita ser Albar Royce à son tour"
+  },
+  {
+   "subject": "lyn-corbray",
+   "type": "trait",
+   "text": "Chevalier mince, qui se vante d'être la meilleure lame de la salle.",
+   "quote": "il advient souvent toutefois que la fortune penche au profit de la plus fine lame"
+  },
+  {
+   "subject": "lord-hunter",
+   "type": "événement",
+   "text": "Seigneur du Val âgé, se propose comme champion pour venger Jon Arryn.",
+   "quote": "Eu égard à l’affection que je portais à lord Arryn, permettez-moi de venger sa mort."
+  },
+  {
+   "subject": "chevalier-vipere-verte",
+   "type": "événement",
+   "text": "Jeune chevalier à la vipère verte, premier à se proposer comme champion.",
+   "quote": "Le jeune chevalier dont le surcot portait la vipère verte s’avança sur ce, mit genou en terre."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "statut",
+   "text": "Encore affaibli, il est monté aux Eyrié.",
+   "quote": "encore mal remis, pâlot, ser Rodrik, flanqué de ser Willis Wode"
+  },
+  {
+   "subject": "marillion",
+   "type": "trait",
+   "text": "S'est procuré une harpe neuve ; il a les doigts brisés.",
+   "quote": "De ses doigts brisés, Marillion pinçait au petit bonheur sur sa harpe neuve"
+  },
+  {
+   "subject": "bronn",
+   "type": "événement",
+   "text": "Se propose comme champion de Tyrion.",
+   "quote": "J’assumerai la défense du nain !"
+  }
  ],
  "houses": [
-  {"id": "arryn", "fact": "Les Eyrié n'ont pas de bourreau : les condamnés passent par la porte de la Lune, qui ouvre sur le vide.", "quote": "Nous n’entretenons pas de bourreau aux Eyrié, messire Lannister."},
-  {"id": "lannister", "fact": "Leur richesse est proverbiale.", "quote": "Aussi riche que les Lannister"}
+  {
+   "id": "arryn",
+   "fact": "Les Eyrié n'ont pas de bourreau : les condamnés passent par la porte de la Lune, qui ouvre sur le vide.",
+   "quote": "Nous n’entretenons pas de bourreau aux Eyrié, messire Lannister."
+  },
+  {
+   "id": "lannister",
+   "fact": "Leur richesse est proverbiale.",
+   "quote": "Aussi riche que les Lannister"
+  }
  ],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [],
+ "identity_links": []
 }

@@ -1,83 +1,461 @@
 {
- "id": "B1C34", "book": 1, "chapter": 34, "pov": "Catelyn", "pov_label": "Catelyn",
+ "id": "B1C34",
+ "book": 1,
+ "chapter": 34,
+ "pov": "Catelyn",
+ "pov_label": "Catelyn",
  "summary_short": "Escortée par les chevaliers du Val, Catelyn franchit la Porte Sanglante avec Tyrion, puis monte de nuit jusqu'aux Eyrié. Lysa, loin de l'accueillir en alliée, lui reproche d'avoir amené le Lutin chez elle.",
  "summary": "Après des attaques répétées des clans qui ont coûté la vie à six hommes, la petite troupe de Catelyn est recueillie par ser Donnel Waynwood et conduite à la Porte Sanglante. Catelyn y retrouve son oncle Brynden Tully, chevalier de la Porte, et laisse derrière elle ser Rodrik, fiévreux, et ser Willis Wode. Pendant la descente vers le Val, Brynden lui décrit la colère des seigneurs du Val, les soupçons sur la mort de Jon Arryn, la faiblesse du petit lord Robert et l'état d'esprit de Lysa, qui joue avec ses prétendants. Le soir, aux Portes-de-la-Lune, lord Nestor Royce annonce que Lysa veut voir sa sœur sur-le-champ. Tyrion reste sous bonne garde au château tandis que Catelyn monte de nuit, à dos de mulet, guidée par la jeune bâtarde Mya Stone. Prise de vertige sur un passage exposé, Catelyn doit être menée par la main, puis achève l'ascension dans un panier hissé par treuil. Aux Eyrié, Lysa l'embrasse devant ses gens puis, seule avec elle, lui reproche violemment de l'avoir mêlée à sa querelle avec les Lannister. Son fils Robert, enfant chétif et maladif, réclame qu'on fasse « voler » le Lutin.",
  "locations": [
-  {"place_id": "porte-sanglante", "name": "la Porte Sanglante", "role": "principal", "precision": "exacte", "note": "fort qui garde le col d'entrée du Val", "quote": "Qui demande à franchir la porte Sanglante ?"},
-  {"place_id": "val-d-arryn", "name": "le Val d’Arryn", "role": "principal", "precision": "zone", "quote": "Le Val d’Arryn baignait dans l’éclat du matin."},
-  {"place_id": "portes-de-la-lune", "name": "les Portes-de-la-Lune", "role": "principal", "precision": "zone", "note": "château au pied de la Lance-du-Géant, siège de lord Nestor", "quote": "« Les Portes-de-la-Lune », lui dit son oncle"},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "destination", "precision": "exacte", "note": "sept tours blanches sur un ressaut de la Lance-du-Géant", "quote": "Le soleil flamboyait fort au-dessus des montagnes quand elle atteignit enfin les Eyrié."},
-  {"place_id": "montagnes-de-la-lune", "name": "la grand-route dans les montagnes", "role": "souvenir", "precision": "zone", "quote": "Les clans nous ont harcelés jour et nuit."},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "mais Vivesaigues se trouve juste sur leur passage"}
+  {
+   "place_id": "porte-sanglante",
+   "name": "la Porte Sanglante",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "fort qui garde le col d'entrée du Val",
+   "quote": "Qui demande à franchir la porte Sanglante ?"
+  },
+  {
+   "place_id": "val-d-arryn",
+   "name": "le Val d’Arryn",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Le Val d’Arryn baignait dans l’éclat du matin."
+  },
+  {
+   "place_id": "portes-de-la-lune",
+   "name": "les Portes-de-la-Lune",
+   "role": "principal",
+   "precision": "zone",
+   "note": "château au pied de la Lance-du-Géant, siège de lord Nestor",
+   "quote": "« Les Portes-de-la-Lune », lui dit son oncle"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "destination",
+   "precision": "exacte",
+   "note": "sept tours blanches sur un ressaut de la Lance-du-Géant",
+   "quote": "Le soleil flamboyait fort au-dessus des montagnes quand elle atteignit enfin les Eyrié."
+  },
+  {
+   "place_id": "montagnes-de-la-lune",
+   "name": "la grand-route dans les montagnes",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Les clans nous ont harcelés jour et nuit."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "mais Vivesaigues se trouve juste sur leur passage"
+  }
  ],
- "movement": {"character": "catelyn-stark", "from": "montagnes-de-la-lune", "to": "les-eyrie", "note": "par la Porte Sanglante et les Portes-de-la-Lune, ascension de nuit"},
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "montagnes-de-la-lune",
+  "to": "les-eyrie",
+  "note": "par la Porte Sanglante et les Portes-de-la-Lune, ascension de nuit"
+ },
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, arrive aux Eyrié avec son prisonnier"},
-  {"id": "donnel-waynwood", "name": "ser Donnel Waynwood", "present": true, "role": "chevalier du Val, escorte la troupe"},
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "prisonnier de Catelyn, retenu aux Portes-de-la-Lune"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "reître, accompagne Catelyn"},
-  {"id": "brynden-tully", "name": "Brynden Tully", "present": true, "role": "oncle de Catelyn, chevalier de la Porte"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "fiévreux, reste à la Porte"},
-  {"id": "willis-wode", "name": "ser Willis Wode", "present": true, "role": "reste à la Porte"},
-  {"id": "marillion", "name": "Marillion", "present": true, "role": "chanteur, suit Catelyn jusqu'aux Eyrié"},
-  {"id": "nestor-royce", "name": "lord Nestor Royce", "present": true, "role": "surintendant du Val, gardien des Portes-de-la-Lune"},
-  {"id": "mya-stone", "name": "Mya Stone", "present": true, "role": "guide Catelyn jusqu'aux Eyrié"},
-  {"id": "vardis-egen", "name": "ser Vardis Egen", "present": true, "role": "accueille Catelyn aux Eyrié"},
-  {"id": "mestre-colemon", "name": "mestre Colemon", "present": true, "role": "mestre des Eyrié"},
-  {"id": "lysa", "name": "Lysa", "present": true, "role": "sœur de Catelyn, reproche l'arrivée du Lutin"},
-  {"id": "robert-arryn", "name": "Robert Arryn", "present": true, "role": "seigneur des Eyrié, six ans"},
-  {"id": "mychel-redfort", "name": "Mychel Redfort", "present": false, "role": "amoureux de Mya, écuyer"},
-  {"id": "lyn-corbray", "name": "ser Lyn Corbray", "present": false, "role": "chevalier servi par Mychel Redfort"},
-  {"id": "chiggen", "name": "Chiggen", "present": false, "role": "mort pendant le voyage"},
-  {"id": "hoster-tully", "name": "lord Hoster", "present": false, "role": "père de Catelyn, frère aîné de Brynden"},
-  {"id": "petyr-baelish", "name": "Petyr Baelish", "present": false, "role": "ancien pupille des Tully"},
-  {"id": "jon-arryn", "name": "lord Jon", "present": false, "role": "Main défunte, mari de Lysa"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "nommé par le roi à un poste des Arryn"},
-  {"id": "yohn-royce", "name": "Yohn le Bronzé", "present": false, "role": "cousin de lord Nestor"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, arrive aux Eyrié avec son prisonnier"
+  },
+  {
+   "id": "donnel-waynwood",
+   "name": "ser Donnel Waynwood",
+   "present": true,
+   "role": "chevalier du Val, escorte la troupe"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "prisonnier de Catelyn, retenu aux Portes-de-la-Lune"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "reître, accompagne Catelyn"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "Brynden Tully",
+   "present": true,
+   "role": "oncle de Catelyn, chevalier de la Porte"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "fiévreux, reste à la Porte"
+  },
+  {
+   "id": "willis-wode",
+   "name": "ser Willis Wode",
+   "present": true,
+   "role": "reste à la Porte"
+  },
+  {
+   "id": "marillion",
+   "name": "Marillion",
+   "present": true,
+   "role": "chanteur, suit Catelyn jusqu'aux Eyrié"
+  },
+  {
+   "id": "nestor-royce",
+   "name": "lord Nestor Royce",
+   "present": true,
+   "role": "surintendant du Val, gardien des Portes-de-la-Lune"
+  },
+  {
+   "id": "mya-stone",
+   "name": "Mya Stone",
+   "present": true,
+   "role": "guide Catelyn jusqu'aux Eyrié"
+  },
+  {
+   "id": "vardis-egen",
+   "name": "ser Vardis Egen",
+   "present": true,
+   "role": "accueille Catelyn aux Eyrié"
+  },
+  {
+   "id": "mestre-colemon",
+   "name": "mestre Colemon",
+   "present": true,
+   "role": "mestre des Eyrié"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": true,
+   "role": "sœur de Catelyn, reproche l'arrivée du Lutin"
+  },
+  {
+   "id": "robert-arryn",
+   "name": "Robert Arryn",
+   "present": true,
+   "role": "seigneur des Eyrié, six ans"
+  },
+  {
+   "id": "mychel-redfort",
+   "name": "Mychel Redfort",
+   "present": false,
+   "role": "amoureux de Mya, écuyer"
+  },
+  {
+   "id": "lyn-corbray",
+   "name": "ser Lyn Corbray",
+   "present": false,
+   "role": "chevalier servi par Mychel Redfort"
+  },
+  {
+   "id": "chiggen",
+   "name": "Chiggen",
+   "present": false,
+   "role": "mort pendant le voyage"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": false,
+   "role": "père de Catelyn, frère aîné de Brynden"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Petyr Baelish",
+   "present": false,
+   "role": "ancien pupille des Tully"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "lord Jon",
+   "present": false,
+   "role": "Main défunte, mari de Lysa"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "nommé par le roi à un poste des Arryn"
+  },
+  {
+   "id": "yohn-royce",
+   "name": "Yohn le Bronzé",
+   "present": false,
+   "role": "cousin de lord Nestor"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "événement", "text": "Six hommes de sa troupe sont morts sous les attaques des clans avant que les chevaliers du Val ne les recueillent.", "quote": "Six braves avaient péri pour la mener jusqu’aux portes du Val d’Arryn"},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Commence à douter de la culpabilité de Tyrion, puis écarte ses doutes.", "quote": "Se pouvait-il qu’il fût véritablement innocent, pour Bran, pour Jon Arryn et pour tout le reste ?"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Raconte toute l'affaire à Brynden et prévoit d'avertir son père et de transmettre aux bannerets du Nord les ordres de Ned.", "quote": "notamment pour transmettre aux bannerets les ordres de Ned, relatifs au renforcement des défenses du nord"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Saisie de vertige pendant l'ascension, elle est menée par la main par Mya, puis finit la montée dans un panier hissé par treuil.", "quote": "J’achèverai la course avec les navets."},
-  {"subject": "donnel-waynwood", "type": "trait", "text": "Chevalier du Val de vingt ans, trapu, cheveux bruns ; il voudrait châtier les clans des montagnes.", "quote": "s’insurgea ser Donnel avec toute la fougue de ses vingt ans"},
-  {"subject": "brynden-tully", "type": "trait", "text": "Chevalier de la Porte Sanglante, cheveux devenus gris, yeux bleus ; frère cadet de lord Hoster, de cinq ans plus jeune. Il s'est donné pour armoiries un poisson noir, d'où son surnom de Silure.", "quote": "c’est de poisson noir du banc Tully qu’il siérait de me qualifier !"},
-  {"subject": "brynden-tully", "type": "relation", "text": "Toujours en conflit avec son frère Hoster ; il a quitté Vivesaigues au mariage de ses nièces pour servir Lysa et Jon Arryn, et Hoster ne prononce plus son nom.", "quote": "Brynden lançait à son frère qu’il allait quitter Riverrun pour entrer au service de Lysa"},
-  {"subject": "brynden-tully", "type": "rumeur", "text": "Selon Brynden, le Val est en colère : Jon Arryn était très aimé et la nomination de Jaime Lannister est vue comme un outrage ; on soupçonne tout bas que Jon a été assassiné.", "quote": "On n’ose pas dire, ouvertement du moins, que Jon est mort assassiné, mais l’ombre du soupçon ne cesse de s’étendre."},
-  {"subject": "lysa", "type": "statut", "text": "Garde ses chevaliers au Val pour le défendre et n'en a envoyé aucun au tournoi de la Main ; elle retient le mestre auprès de son fils.", "quote": "Elle n’a pas même permis à ses chevaliers de se produire au tournoi de la Main."},
-  {"subject": "lysa", "type": "rumeur", "text": "Selon Brynden, Lysa éconduit ses prétendants, dont lord Nestor, et veut garder la régence jusqu'à la majorité de son fils.", "quote": "elle entend exercer la régence effective jusqu’à ce que le gosse ait l’âge requis"},
-  {"subject": "lysa", "type": "trait", "text": "A eu deux enfants mort-nés et quatre fausses couches ; elle a fui le Donjon Rouge de nuit pour soustraire son fils aux Lannister.", "quote": "Elle s’est ruée vers le Val en quittant le Donjon Rouge à la dérobée, de nuit, comme une voleuse"},
-  {"subject": "lysa", "type": "trait", "text": "Cadette de Catelyn de deux ans, elle paraît désormais plus âgée : épaissie, blême, cheveux auburn ; elle n'avait pas revu sa sœur depuis cinq ans.", "quote": "Quoique sa cadette de deux ans, elle avait l’air, maintenant, d’être son aînée."},
-  {"subject": "lysa", "type": "événement", "text": "Reproche à Catelyn d'avoir amené le Lutin sans la prévenir ; dit n'avoir écrit sa lettre que pour la mettre en garde, pas pour combattre les Lannister.", "quote": "Pour te mettre en garde ! pour que tu t’en tiennes à l’écart ! mais les combattre..., jamais je n’y ai songé !"},
-  {"subject": "lysa", "type": "rumeur", "text": "Selon Lysa, les derniers mots de Jon Arryn furent « La graine est vigoureuse », en répétant le nom de Robert.", "quote": "La graine est vigoureuse, il m’a dit. Ses derniers mots."},
-  {"subject": "lysa", "type": "rumeur", "text": "Selon Lysa, les Eyrié sont imprenables.", "quote": "Jamais aucun ennemi ne pourra nous atteindre ici."},
-  {"subject": "robert-arryn", "type": "trait", "text": "Six ans, chétif et souvent malade, sujet à des tremblements que les mestres appellent « mal trembleur » ; sa mère l'allaite encore.", "quote": "Les mestres consultés parlaient de « mal trembleur »."},
-  {"subject": "robert-arryn", "type": "statut", "text": "Seigneur des Eyrié ; Lysa veut qu'on l'appelle Véritable Gouverneur de l'Est.", "quote": "Au nom de Robert Arryn, seigneur des Eyrié, Protecteur du Val, Véritable Gouverneur de l’Est"},
-  {"subject": "robert-arryn", "type": "événement", "text": "Demande qu'on fasse « voler » le Lutin ; Lysa n'écarte pas l'idée.", "quote": "Fais-le voler !"},
-  {"subject": "nestor-royce", "type": "trait", "text": "Surintendant du Val et gardien des Portes-de-la-Lune, corpulent, cousin de Yohn le Bronzé, d'une branche secondaire des Royce.", "quote": "ses titres de surintendant du Val et de gardien des Portes-de-la-Lune, lord Nestor Royce"},
-  {"subject": "nestor-royce", "type": "rumeur", "text": "Selon Brynden, il a gouverné le Val pendant les quatorze ans où Jon Arryn servait à Port-Réal, et beaucoup voudraient qu'il continue.", "quote": "nombre de gens murmurent que Nestor Royce devrait continuer de gouverner"},
-  {"subject": "mya-stone", "type": "trait", "text": "Jeune fille de dix-sept ou dix-huit ans, cheveux courts, bâtarde comme l'indique son nom ; elle a fait cent fois l'ascension de nuit.", "quote": "Dans le Val, Stone était un sobriquet de bâtard"},
-  {"subject": "mya-stone", "type": "relation", "text": "Amoureuse de Mychel Redfort, écuyer de ser Lyn Corbray, qu'elle compte épouser.", "quote": "C’est mon amoureux, expliqua Mya. Mychel Redfort. Il est écuyer de ser Lyn Corbray."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Toujours captif, mais désormais armé d'un poignard et d'une hache ; il s'est lié avec Bronn.", "quote": "Ils étaient devenus copains comme coquins depuis la disparition de Chiggen"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Est mis en cellule aux Portes-de-la-Lune pour la nuit ; il clame son innocence.", "quote": "Moi, en revanche, je suis innocent comme l’agnelet."},
-  {"subject": "bronn", "type": "événement", "text": "S'impose pour accompagner Catelyn aux Eyrié, sans lui demander son avis.", "quote": "Je viens également"},
-  {"subject": "ser-rodrik", "type": "événement", "text": "Gravement fiévreux, il reste à la Porte avec ser Willis Wode.", "quote": "Ser Rodrik a une fièvre de cheval."},
-  {"subject": "marillion", "type": "événement", "text": "Obtient de suivre Catelyn aux Eyrié pour voir la fin de l'histoire.", "quote": "de vous accompagner aux Eyrié pour assister au dénouement de cette geste"},
-  {"subject": "vardis-egen", "type": "trait", "text": "Capitaine de la garde personnelle de Jon Arryn, cheveux d'argent.", "quote": "ser Vardis Egen, capitaine de la garde personnelle de Jon Arryn"},
-  {"subject": "chiggen", "type": "événement", "text": "Mort pendant la traversée des montagnes ; Tyrion porte son haubert.", "quote": "la poitrine protégée par le haubert de mailles récupéré sur le cadavre de Chiggen"},
-  {"subject": "petyr-baelish", "type": "relation", "text": "A été pupille des Tully pendant l'enfance de Catelyn.", "quote": "Petyr Baelish aussi, comme pupille des Tully"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Le roi l'a nommé à un poste que les Arryn occupaient depuis près de trois siècles.", "quote": "la nomination par le roi de Jaime Lannister à un poste que les Arryn occupaient depuis près de trois siècles"}
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Six hommes de sa troupe sont morts sous les attaques des clans avant que les chevaliers du Val ne les recueillent.",
+   "quote": "Six braves avaient péri pour la mener jusqu’aux portes du Val d’Arryn"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Commence à douter de la culpabilité de Tyrion, puis écarte ses doutes.",
+   "quote": "Se pouvait-il qu’il fût véritablement innocent, pour Bran, pour Jon Arryn et pour tout le reste ?"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Raconte toute l'affaire à Brynden et prévoit d'avertir son père et de transmettre aux bannerets du Nord les ordres de Ned.",
+   "quote": "notamment pour transmettre aux bannerets les ordres de Ned, relatifs au renforcement des défenses du nord"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Saisie de vertige pendant l'ascension, elle est menée par la main par Mya, puis finit la montée dans un panier hissé par treuil.",
+   "quote": "J’achèverai la course avec les navets."
+  },
+  {
+   "subject": "donnel-waynwood",
+   "type": "trait",
+   "text": "Chevalier du Val de vingt ans, trapu, cheveux bruns ; il voudrait châtier les clans des montagnes.",
+   "quote": "s’insurgea ser Donnel avec toute la fougue de ses vingt ans"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "trait",
+   "text": "Chevalier de la Porte Sanglante, cheveux devenus gris, yeux bleus ; frère cadet de lord Hoster, de cinq ans plus jeune. Il s'est donné pour armoiries un poisson noir, d'où son surnom de Silure.",
+   "quote": "c’est de poisson noir du banc Tully qu’il siérait de me qualifier !"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "relation",
+   "text": "Toujours en conflit avec son frère Hoster ; il a quitté Vivesaigues au mariage de ses nièces pour servir Lysa et Jon Arryn, et Hoster ne prononce plus son nom.",
+   "quote": "Brynden lançait à son frère qu’il allait quitter Riverrun pour entrer au service de Lysa"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "rumeur",
+   "text": "Selon Brynden, le Val est en colère : Jon Arryn était très aimé et la nomination de Jaime Lannister est vue comme un outrage ; on soupçonne tout bas que Jon a été assassiné.",
+   "quote": "On n’ose pas dire, ouvertement du moins, que Jon est mort assassiné, mais l’ombre du soupçon ne cesse de s’étendre."
+  },
+  {
+   "subject": "lysa",
+   "type": "statut",
+   "text": "Garde ses chevaliers au Val pour le défendre et n'en a envoyé aucun au tournoi de la Main ; elle retient le mestre auprès de son fils.",
+   "quote": "Elle n’a pas même permis à ses chevaliers de se produire au tournoi de la Main."
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon Brynden, Lysa éconduit ses prétendants, dont lord Nestor, et veut garder la régence jusqu'à la majorité de son fils.",
+   "quote": "elle entend exercer la régence effective jusqu’à ce que le gosse ait l’âge requis"
+  },
+  {
+   "subject": "lysa",
+   "type": "trait",
+   "text": "A eu deux enfants mort-nés et quatre fausses couches ; elle a fui le Donjon Rouge de nuit pour soustraire son fils aux Lannister.",
+   "quote": "Elle s’est ruée vers le Val en quittant le Donjon Rouge à la dérobée, de nuit, comme une voleuse"
+  },
+  {
+   "subject": "lysa",
+   "type": "trait",
+   "text": "Cadette de Catelyn de deux ans, elle paraît désormais plus âgée : épaissie, blême, cheveux auburn ; elle n'avait pas revu sa sœur depuis cinq ans.",
+   "quote": "Quoique sa cadette de deux ans, elle avait l’air, maintenant, d’être son aînée."
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Reproche à Catelyn d'avoir amené le Lutin sans la prévenir ; dit n'avoir écrit sa lettre que pour la mettre en garde, pas pour combattre les Lannister.",
+   "quote": "Pour te mettre en garde ! pour que tu t’en tiennes à l’écart ! mais les combattre..., jamais je n’y ai songé !"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon Lysa, les derniers mots de Jon Arryn furent « La graine est vigoureuse », en répétant le nom de Robert.",
+   "quote": "La graine est vigoureuse, il m’a dit. Ses derniers mots."
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon Lysa, les Eyrié sont imprenables.",
+   "quote": "Jamais aucun ennemi ne pourra nous atteindre ici."
+  },
+  {
+   "subject": "robert-arryn",
+   "type": "trait",
+   "text": "Six ans, chétif et souvent malade, sujet à des tremblements que les mestres appellent « mal trembleur » ; sa mère l'allaite encore.",
+   "quote": "Les mestres consultés parlaient de « mal trembleur »."
+  },
+  {
+   "subject": "robert-arryn",
+   "type": "statut",
+   "text": "Seigneur des Eyrié ; Lysa veut qu'on l'appelle Véritable Gouverneur de l'Est.",
+   "quote": "Au nom de Robert Arryn, seigneur des Eyrié, Protecteur du Val, Véritable Gouverneur de l’Est"
+  },
+  {
+   "subject": "robert-arryn",
+   "type": "événement",
+   "text": "Demande qu'on fasse « voler » le Lutin ; Lysa n'écarte pas l'idée.",
+   "quote": "Fais-le voler !"
+  },
+  {
+   "subject": "nestor-royce",
+   "type": "trait",
+   "text": "Surintendant du Val et gardien des Portes-de-la-Lune, corpulent, cousin de Yohn le Bronzé, d'une branche secondaire des Royce.",
+   "quote": "ses titres de surintendant du Val et de gardien des Portes-de-la-Lune, lord Nestor Royce"
+  },
+  {
+   "subject": "nestor-royce",
+   "type": "rumeur",
+   "text": "Selon Brynden, il a gouverné le Val pendant les quatorze ans où Jon Arryn servait à Port-Réal, et beaucoup voudraient qu'il continue.",
+   "quote": "nombre de gens murmurent que Nestor Royce devrait continuer de gouverner"
+  },
+  {
+   "subject": "mya-stone",
+   "type": "trait",
+   "text": "Jeune fille de dix-sept ou dix-huit ans, cheveux courts, bâtarde comme l'indique son nom ; elle a fait cent fois l'ascension de nuit.",
+   "quote": "Dans le Val, Stone était un sobriquet de bâtard"
+  },
+  {
+   "subject": "mya-stone",
+   "type": "relation",
+   "text": "Amoureuse de Mychel Redfort, écuyer de ser Lyn Corbray, qu'elle compte épouser.",
+   "quote": "C’est mon amoureux, expliqua Mya. Mychel Redfort. Il est écuyer de ser Lyn Corbray."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Toujours captif, mais désormais armé d'un poignard et d'une hache ; il s'est lié avec Bronn.",
+   "quote": "Ils étaient devenus copains comme coquins depuis la disparition de Chiggen"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Est mis en cellule aux Portes-de-la-Lune pour la nuit ; il clame son innocence.",
+   "quote": "Moi, en revanche, je suis innocent comme l’agnelet."
+  },
+  {
+   "subject": "bronn",
+   "type": "événement",
+   "text": "S'impose pour accompagner Catelyn aux Eyrié, sans lui demander son avis.",
+   "quote": "Je viens également"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "Gravement fiévreux, il reste à la Porte avec ser Willis Wode.",
+   "quote": "Ser Rodrik a une fièvre de cheval."
+  },
+  {
+   "subject": "marillion",
+   "type": "événement",
+   "text": "Obtient de suivre Catelyn aux Eyrié pour voir la fin de l'histoire.",
+   "quote": "de vous accompagner aux Eyrié pour assister au dénouement de cette geste"
+  },
+  {
+   "subject": "vardis-egen",
+   "type": "trait",
+   "text": "Capitaine de la garde personnelle de Jon Arryn, cheveux d'argent.",
+   "quote": "ser Vardis Egen, capitaine de la garde personnelle de Jon Arryn"
+  },
+  {
+   "subject": "chiggen",
+   "type": "événement",
+   "text": "Mort pendant la traversée des montagnes ; Tyrion porte son haubert.",
+   "quote": "la poitrine protégée par le haubert de mailles récupéré sur le cadavre de Chiggen"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "A été pupille des Tully pendant l'enfance de Catelyn.",
+   "quote": "Petyr Baelish aussi, comme pupille des Tully"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Le roi l'a nommé à un poste que les Arryn occupaient depuis près de trois siècles.",
+   "quote": "la nomination par le roi de Jaime Lannister à un poste que les Arryn occupaient depuis près de trois siècles"
+  }
  ],
  "houses": [
-  {"id": "arryn", "fact": "Bannière : lune-et-faucon, bleu ciel et blanc.", "quote": "lune-et-faucon, bleu ciel et blanc, de la maison Arryn"},
-  {"id": "tully", "fact": "Emblème : une truite au bond.", "quote": "Si l’emblème de notre maison est bien une truite au bond"},
-  {"id": "royce", "fact": "Lord Nestor, d'une branche secondaire de la maison, tient les Portes-de-la-Lune.", "quote": "issu d’une branche secondaire de la maison Royce"},
-  {"id": "redfort", "fact": "Vieille famille du Val, du sang des Premiers Hommes.", "quote": "Les Redfort étaient une vieille famille du Val ; dans leurs veines coulait le sang des Premiers Hommes."},
-  {"id": "waynwood", "fact": "Maison du Val connue pour son goût des formalités.", "quote": "La passion des Waynwood pour les formalités pompeuses se perdait dans la nuit des temps."}
+  {
+   "id": "arryn",
+   "fact": "Bannière : lune-et-faucon, bleu ciel et blanc.",
+   "quote": "lune-et-faucon, bleu ciel et blanc, de la maison Arryn"
+  },
+  {
+   "id": "tully",
+   "fact": "Emblème : une truite au bond.",
+   "quote": "Si l’emblème de notre maison est bien une truite au bond"
+  },
+  {
+   "id": "royce",
+   "fact": "Lord Nestor, d'une branche secondaire de la maison, tient les Portes-de-la-Lune.",
+   "quote": "issu d’une branche secondaire de la maison Royce"
+  },
+  {
+   "id": "redfort",
+   "fact": "Vieille famille du Val, du sang des Premiers Hommes.",
+   "quote": "Les Redfort étaient une vieille famille du Val ; dans leurs veines coulait le sang des Premiers Hommes."
+  },
+  {
+   "id": "waynwood",
+   "fact": "Maison du Val connue pour son goût des formalités.",
+   "quote": "La passion des Waynwood pour les formalités pompeuses se perdait dans la nuit des temps."
+  }
  ],
  "control": [
-  {"region": "val", "house": "arryn", "holder": "robert-arryn", "text": "Robert Arryn, enfant, est seigneur des Eyrié et Protecteur du Val ; on entre au Val en son nom.", "quote": "Au nom de Robert Arryn, seigneur des Eyrié, Protecteur du Val, Véritable Gouverneur de l’Est"}
+  {
+   "region": "val",
+   "house": "arryn",
+   "holder": "robert-arryn",
+   "text": "Robert Arryn, enfant, est seigneur des Eyrié et Protecteur du Val ; on entre au Val en son nom.",
+   "quote": "Au nom de Robert Arryn, seigneur des Eyrié, Protecteur du Val, Véritable Gouverneur de l’Est"
+  }
  ],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "brynden-tully",
+   "rel": "fratrie",
+   "b": "hoster-tully",
+   "text": "Brynden est le frère cadet de lord Hoster.",
+   "quote": "c’est de poisson noir du banc Tully qu’il siérait de me qualifier !"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Lord Hoster est le père de Catelyn.",
+   "quote": "notamment pour transmettre aux bannerets les ordres de Ned, relatifs au renforcement des défenses du nord"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la cadette de Catelyn de deux ans.",
+   "quote": "Quoique sa cadette de deux ans, elle avait l’air, maintenant, d’être son aînée."
+  },
+  {
+   "a": "jon-arryn",
+   "rel": "conjoint",
+   "b": "lysa",
+   "note": "veuve",
+   "text": "Jon Arryn était le mari de Lysa.",
+   "quote": "Elle n’a pas même permis à ses chevaliers de se produire au tournoi de la Main."
+  },
+  {
+   "a": "lysa",
+   "rel": "parent",
+   "b": "robert-arryn",
+   "text": "Robert Arryn est le fils de Lysa.",
+   "quote": "Les mestres consultés parlaient de « mal trembleur »."
+  }
+ ],
+ "identity_links": []
 }

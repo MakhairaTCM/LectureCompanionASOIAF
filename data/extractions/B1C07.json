@@ -7,64 +7,332 @@
  "summary_short": "Humiliée pendant la leçon de couture, Arya s'enfuit avec sa louve Nymeria et rejoint Jon pour regarder l'entraînement des garçons. Joffrey y refuse de se battre avec des armes de bois contre Robb et le provoque.",
  "summary": "Pendant une leçon de couture menée par septa Mordane en présence de la princesse Myrcella, Arya rate ses points tandis que Sansa excelle. Sansa et ses amies Jeyne Poole et Beth Cassel parlent du prince Joffrey, qui lui ferait la cour. Arya défend Jon, que Sansa appelle « demi-frère », puis, réprimandée devant tout le monde, s'enfuit avec une réplique insolente. Elle récupère sa louve Nymeria et retrouve Jon, qui observe l'entraînement depuis une galerie : comme bâtard, il n'a pas le droit de croiser l'épée avec les princes. Ils voient Bran battre le prince Tommen sous l'œil de ser Rodrik Cassel. Joffrey refuse ensuite d'affronter Robb avec des armes émoussées et réclame un vrai combat ; Clegane soutient le prince. Joffrey se moque de Robb et s'en va avec Tommen sous les rires des Lannister, tandis que Theon retient Robb. Arya rentre affronter la septa et sa mère.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell, la tour et la cour d'armes", "role": "principal", "precision": "exacte", "quote": "Le maître d’armes de Winterfell, et je vous saurais gré de vous en souvenir, Clegane."},
-  {"place_id": "rhoyne", "name": "Rhoyne", "role": "mentionné", "precision": "zone", "note": "patrie de la reine légendaire Nymeria", "quote": "Nymeria, l’amazone et reine de Rhoyne qui mena son peuple au-delà du détroit."}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell, la tour et la cour d'armes",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Le maître d’armes de Winterfell, et je vous saurais gré de vous en souvenir, Clegane."
+  },
+  {
+   "place_id": "rhoyne",
+   "name": "Rhoyne",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "patrie de la reine légendaire Nymeria",
+   "quote": "Nymeria, l’amazone et reine de Rhoyne qui mena son peuple au-delà du détroit."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, fuit la leçon de couture"},
-  {"id": "nymeria", "name": "Nymeria", "present": true, "role": "louve d'Arya"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "sœur d'Arya, courtisée par Joffrey"},
-  {"id": "septa-mordane", "name": "septa Mordane", "present": true, "role": "enseigne la couture"},
-  {"id": "myrcella", "name": "la princesse Myrcella", "present": true, "role": "assiste à la leçon"},
-  {"id": "beth-cassel", "name": "Beth Cassel", "present": true, "role": "fille de ser Rodrik"},
-  {"id": "jeyne-poole", "name": "Jeyne Poole", "present": true, "role": "amie de Sansa"},
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "observe l'entraînement avec Arya"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup de Jon"},
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "bat Tommen à l'entraînement"},
-  {"id": "tommen-baratheon", "name": "le prince Tommen", "present": true, "role": "battu par Bran"},
-  {"id": "ser-rodrik", "name": "ser Rodrik Cassel", "present": true, "role": "maître d'armes de Winterfell"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "provoqué par Joffrey"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": true, "role": "retient Robb"},
-  {"id": "joffrey", "name": "le prince Joffrey", "present": true, "role": "refuse le combat d'entraînement"},
-  {"id": "sandor-clegane", "name": "Clegane", "present": true, "role": "soutient le prince contre ser Rodrik"},
-  {"id": "lew", "name": "Lew", "present": true, "role": "désarme les combattants"},
-  {"id": "dennis", "name": "Dennis", "present": true, "role": "désarme les combattants"},
-  {"id": "lady", "name": "Lady", "present": false, "role": "louve de Sansa"},
-  {"id": "catelyn-stark", "name": "Mère", "present": false, "role": "attend Arya avec la septa"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, fuit la leçon de couture"
+  },
+  {
+   "id": "nymeria",
+   "name": "Nymeria",
+   "present": true,
+   "role": "louve d'Arya"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "sœur d'Arya, courtisée par Joffrey"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": true,
+   "role": "enseigne la couture"
+  },
+  {
+   "id": "myrcella",
+   "name": "la princesse Myrcella",
+   "present": true,
+   "role": "assiste à la leçon"
+  },
+  {
+   "id": "beth-cassel",
+   "name": "Beth Cassel",
+   "present": true,
+   "role": "fille de ser Rodrik"
+  },
+  {
+   "id": "jeyne-poole",
+   "name": "Jeyne Poole",
+   "present": true,
+   "role": "amie de Sansa"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "observe l'entraînement avec Arya"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup de Jon"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "bat Tommen à l'entraînement"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "le prince Tommen",
+   "present": true,
+   "role": "battu par Bran"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik Cassel",
+   "present": true,
+   "role": "maître d'armes de Winterfell"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "provoqué par Joffrey"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": true,
+   "role": "retient Robb"
+  },
+  {
+   "id": "joffrey",
+   "name": "le prince Joffrey",
+   "present": true,
+   "role": "refuse le combat d'entraînement"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Clegane",
+   "present": true,
+   "role": "soutient le prince contre ser Rodrik"
+  },
+  {
+   "id": "lew",
+   "name": "Lew",
+   "present": true,
+   "role": "désarme les combattants"
+  },
+  {
+   "id": "dennis",
+   "name": "Dennis",
+   "present": true,
+   "role": "désarme les combattants"
+  },
+  {
+   "id": "lady",
+   "name": "Lady",
+   "present": false,
+   "role": "louve de Sansa"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Mère",
+   "present": false,
+   "role": "attend Arya avec la septa"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "trait", "text": "Neuf ans, mauvaise couturière ; elle ne surpasse Sansa qu'à cheval et dans les comptes. Brune au long visage, elle tient de son père ; Jeyne la surnomme « ganache ».", "quote": "Brune et terne, elle avait une figure longue et solennelle"},
-  {"subject": "arya-stark", "type": "événement", "text": "Réprimandée par septa Mordane devant la princesse, elle quitte la leçon avec une réplique insolente.", "quote": "Je dois ferrer un cheval"},
-  {"subject": "arya-stark", "type": "relation", "text": "Très proche de Jon, seul à partager comme elle les traits de leur père ; enfant, il l'a rassurée quand elle craignait d'être bâtarde.", "quote": "Jon avait comme elle les traits de Père. Eux deux seuls."},
-  {"subject": "arya-stark", "type": "trait", "text": "Déteste les travaux de dame et voudrait se battre.", "quote": "Je hais ces travaux de dame !"},
-  {"subject": "nymeria", "type": "trait", "text": "Louve d'Arya aux yeux jaunes, qui dort au pied de son lit ; Arya l'a nommée d'après une reine guerrière de Rhoyne.", "quote": "Au soleil, ses yeux jaunes miroitaient tels des sequins d’or."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Deux ans de plus qu'Arya ; excelle en couture, chant, danse, poésie et harpe. Elle a les traits des Tully et a nommé sa louve Lady.", "quote": "Sansa savait coudre, chanter, danser. Sansa écrivait des poèmes."},
-  {"subject": "sansa-stark", "type": "rumeur", "text": "Selon Jeyne, Joffrey a le béguin pour Sansa et lui a dit qu'elle était très belle.", "quote": "Il a le béguin pour ta sœur"},
-  {"subject": "sansa-stark", "type": "relation", "text": "Tient à appeler Jon son « demi-frère » et le juge jaloux.", "quote": "De notre demi-frère"},
-  {"subject": "septa-mordane", "type": "trait", "text": "Enseignante de couture au visage anguleux et aux lèvres minces ; elle flatte la princesse Myrcella et méprise le travail d'Arya.", "quote": "Arya ? des pattes de charron."},
-  {"subject": "beth-cassel", "type": "trait", "text": "Fille de ser Rodrik, admiratrice de Sansa ; elle croit que Joffrey l'épousera.", "quote": "la petite Beth Cassel, fille de ser Rodrik"},
-  {"subject": "jeyne-poole", "type": "trait", "text": "Fille de l'intendant de Winterfell et amie intime de Sansa.", "quote": "En tant que fille de l’intendant de Winterfell ou qu’amie intime de Sansa ?"},
-  {"subject": "myrcella", "type": "événement", "text": "Suit la leçon de couture de septa Mordane.", "quote": "C’était, de son propre aveu à la reine, une fête si rare"},
-  {"subject": "jon-snow", "type": "statut", "text": "En tant que bâtard, il n'a pas le droit de s'entraîner avec les princes.", "quote": "Il n’est pas permis aux bâtards d’avarier la chair de roi"},
-  {"subject": "jon-snow", "type": "relation", "text": "Méprise Joffrey.", "quote": "Quel petit merdeux ! » décréta Jon avec une moue de dégoût."},
-  {"subject": "fantome", "type": "trait", "text": "Déjà plus grand que le reste de sa portée.", "quote": "Plus grand déjà que le reste de sa portée, Fantôme la flaira"},
-  {"subject": "bran-stark", "type": "événement", "text": "Bat le prince Tommen à l'entraînement à l'épée de bois.", "quote": "Pendant ce temps, Bran administrait à Tommen une somptueuse raclée."},
-  {"subject": "ser-rodrik", "type": "trait", "text": "Ser Rodrik Cassel, maître d'armes de Winterfell, corpulent, aux grands favoris blancs ; il refuse le combat à l'acier vif pour les jeunes.", "quote": "Le maître d’armes de Winterfell"},
-  {"subject": "robb-stark", "type": "événement", "text": "Provoqué par Joffrey, il s'emporte et doit être retenu par Theon.", "quote": "Greyjoy dut le saisir à bras-le-corps pour l’empêcher de sauter sur le prince"},
-  {"subject": "joffrey", "type": "trait", "text": "Ses armes mi-parties associent le cerf couronné et le lion.", "quote": "les armes comportaient le cerf couronné d’un côté, de l’autre le lion"},
-  {"subject": "joffrey", "type": "événement", "text": "Refuse de s'entraîner avec des armes émoussées, se moque de Robb et part avec Tommen.", "quote": "Et j’en ai assez de souffleter des Stark avec une épée pour rire."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Chevalier massif aux cheveux noirs et au visage brûlé, qui dit avoir tué son premier adversaire à douze ans.", "quote": "J’en avais douze quand je tuai mon premier adversaire."},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Porte un doublet noir à l'hydre d'or ; il méprise l'entraînement des enfants.", "quote": "le doublet noir et l’hydre d’or de Theon Greyjoy"}
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Neuf ans, mauvaise couturière ; elle ne surpasse Sansa qu'à cheval et dans les comptes. Brune au long visage, elle tient de son père ; Jeyne la surnomme « ganache ».",
+   "quote": "Brune et terne, elle avait une figure longue et solennelle"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Réprimandée par septa Mordane devant la princesse, elle quitte la leçon avec une réplique insolente.",
+   "quote": "Je dois ferrer un cheval"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "relation",
+   "text": "Très proche de Jon, seul à partager comme elle les traits de leur père ; enfant, il l'a rassurée quand elle craignait d'être bâtarde.",
+   "quote": "Jon avait comme elle les traits de Père. Eux deux seuls."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Déteste les travaux de dame et voudrait se battre.",
+   "quote": "Je hais ces travaux de dame !"
+  },
+  {
+   "subject": "nymeria",
+   "type": "trait",
+   "text": "Louve d'Arya aux yeux jaunes, qui dort au pied de son lit ; Arya l'a nommée d'après une reine guerrière de Rhoyne.",
+   "quote": "Au soleil, ses yeux jaunes miroitaient tels des sequins d’or."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Deux ans de plus qu'Arya ; excelle en couture, chant, danse, poésie et harpe. Elle a les traits des Tully et a nommé sa louve Lady.",
+   "quote": "Sansa savait coudre, chanter, danser. Sansa écrivait des poèmes."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Selon Jeyne, Joffrey a le béguin pour Sansa et lui a dit qu'elle était très belle.",
+   "quote": "Il a le béguin pour ta sœur"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Tient à appeler Jon son « demi-frère » et le juge jaloux.",
+   "quote": "De notre demi-frère"
+  },
+  {
+   "subject": "septa-mordane",
+   "type": "trait",
+   "text": "Enseignante de couture au visage anguleux et aux lèvres minces ; elle flatte la princesse Myrcella et méprise le travail d'Arya.",
+   "quote": "Arya ? des pattes de charron."
+  },
+  {
+   "subject": "beth-cassel",
+   "type": "trait",
+   "text": "Fille de ser Rodrik, admiratrice de Sansa ; elle croit que Joffrey l'épousera.",
+   "quote": "la petite Beth Cassel, fille de ser Rodrik"
+  },
+  {
+   "subject": "jeyne-poole",
+   "type": "trait",
+   "text": "Fille de l'intendant de Winterfell et amie intime de Sansa.",
+   "quote": "En tant que fille de l’intendant de Winterfell ou qu’amie intime de Sansa ?"
+  },
+  {
+   "subject": "myrcella",
+   "type": "événement",
+   "text": "Suit la leçon de couture de septa Mordane.",
+   "quote": "C’était, de son propre aveu à la reine, une fête si rare"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "En tant que bâtard, il n'a pas le droit de s'entraîner avec les princes.",
+   "quote": "Il n’est pas permis aux bâtards d’avarier la chair de roi"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Méprise Joffrey.",
+   "quote": "Quel petit merdeux ! » décréta Jon avec une moue de dégoût."
+  },
+  {
+   "subject": "fantome",
+   "type": "trait",
+   "text": "Déjà plus grand que le reste de sa portée.",
+   "quote": "Plus grand déjà que le reste de sa portée, Fantôme la flaira"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Bat le prince Tommen à l'entraînement à l'épée de bois.",
+   "quote": "Pendant ce temps, Bran administrait à Tommen une somptueuse raclée."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "trait",
+   "text": "Ser Rodrik Cassel, maître d'armes de Winterfell, corpulent, aux grands favoris blancs ; il refuse le combat à l'acier vif pour les jeunes.",
+   "quote": "Le maître d’armes de Winterfell"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Provoqué par Joffrey, il s'emporte et doit être retenu par Theon.",
+   "quote": "Greyjoy dut le saisir à bras-le-corps pour l’empêcher de sauter sur le prince"
+  },
+  {
+   "subject": "joffrey",
+   "type": "trait",
+   "text": "Ses armes mi-parties associent le cerf couronné et le lion.",
+   "quote": "les armes comportaient le cerf couronné d’un côté, de l’autre le lion"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Refuse de s'entraîner avec des armes émoussées, se moque de Robb et part avec Tommen.",
+   "quote": "Et j’en ai assez de souffleter des Stark avec une épée pour rire."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Chevalier massif aux cheveux noirs et au visage brûlé, qui dit avoir tué son premier adversaire à douze ans.",
+   "quote": "J’en avais douze quand je tuai mon premier adversaire."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Porte un doublet noir à l'hydre d'or ; il méprise l'entraînement des enfants.",
+   "quote": "le doublet noir et l’hydre d’or de Theon Greyjoy"
+  }
  ],
  "houses": [
-  {"id": "greyjoy", "fact": "Emblème : l'hydre d'or sur fond noir.", "quote": "le doublet noir et l’hydre d’or de Theon Greyjoy"},
-  {"id": "tully", "fact": "Emblème : le poisson.", "quote": "Le poisson dans la gueule du loup..."}
+  {
+   "id": "greyjoy",
+   "fact": "Emblème : l'hydre d'or sur fond noir.",
+   "quote": "le doublet noir et l’hydre d’or de Theon Greyjoy"
+  },
+  {
+   "id": "tully",
+   "fact": "Emblème : le poisson.",
+   "quote": "Le poisson dans la gueule du loup..."
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
  "identity_links": [
-  {"from": "joff", "to": "joffrey", "text": "Robb appelle le prince Joffrey « Joff ».", "quote": "Hé, Joff ! s’écria Robb"}
+  {
+   "from": "joff",
+   "to": "joffrey",
+   "text": "Robb appelle le prince Joffrey « Joff ».",
+   "quote": "Hé, Joff ! s’écria Robb"
+  }
+ ],
+ "kinship": [
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "jon-snow",
+   "note": "demi",
+   "text": "Sansa parle de son demi-frère Jon.",
+   "quote": "De notre demi-frère"
+  },
+  {
+   "a": "arya-stark",
+   "rel": "fratrie",
+   "b": "jon-snow",
+   "note": "demi",
+   "text": "Arya et Jon partagent les traits de leur père.",
+   "quote": "Jon avait comme elle les traits de Père. Eux deux seuls."
+  },
+  {
+   "a": "arya-stark",
+   "rel": "fratrie",
+   "b": "sansa-stark",
+   "text": "Sansa est la sœur d'Arya.",
+   "quote": "Brune et terne, elle avait une figure longue et solennelle"
+  },
+  {
+   "a": "ser-rodrik",
+   "rel": "parent",
+   "b": "beth-cassel",
+   "text": "Beth Cassel est la fille de ser Rodrik.",
+   "quote": "la petite Beth Cassel, fille de ser Rodrik"
+  }
  ]
 }

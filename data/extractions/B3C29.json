@@ -97,7 +97,7 @@
    "role": "membre de la bande"
   },
   {
-   "id": "anguy-l-archer",
+   "id": "anguy",
    "name": "Anguy",
    "present": true,
    "role": "archer de la bande"
@@ -218,7 +218,7 @@
    "role": "père d'Arya, évoqué"
   },
   {
-   "id": "lord-connington-main-d-alors",
+   "id": "lord-connington",
    "name": "lord Connington",
    "present": false,
    "role": "Main d'alors, évoqué dans la bataille"
@@ -296,7 +296,7 @@
    "role": "dans la liste d'Arya"
   },
   {
-   "id": "raff",
+   "id": "raff-tout-miel",
    "name": "Raff",
    "present": false,
    "role": "dans la liste d'Arya"
@@ -394,7 +394,7 @@
    "quote": "Non, j'ai dit."
   },
   {
-   "subject": "anguy-l-archer",
+   "subject": "anguy",
    "type": "événement",
    "text": "Il achève les trois prisonniers en cage à coups de flèche.",
    "quote": "Deux flèches supplémentaires, et c'en fut fait des gens du Nord."
@@ -550,7 +550,7 @@
    "quote": "votre père et votre grand-père surgirent à leur tour et submergèrent les remparts"
   },
   {
-   "subject": "lord-connington-main-d-alors",
+   "subject": "lord-connington",
    "type": "événement",
    "text": "Alors Main, il avait pris la ville et la faisait fouiller maison par maison, résista farouchement, blessa grièvement lord Tully et tua ser Denys Arryn, puis s'enfuit après sa défaite.",
    "quote": "Lord Connington résista farouchement."
@@ -583,5 +583,23 @@
   }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Eddard est le père d'Arya.",
+   "quote": "Harwin lui apprit que Père y avait remporté une bataille illustre."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "campanule",
+   "note": "bâtard",
+   "rumeur": true,
+   "text": "Campanule se dit fille du roi Robert.",
+   "quote": "Paraît que le roi Robert a baisé ma mère quand y se cachait ici"
+  }
+ ]
 }

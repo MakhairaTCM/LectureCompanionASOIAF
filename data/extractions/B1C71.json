@@ -497,5 +497,57 @@
    "text": "Le Silure, qui a conduit l'avant-garde de Robb, est Brynden Tully, oncle de Catelyn.",
    "quote": "Brynden le Silure"
   }
+ ],
+ "kinship": [
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Catelyn est la fille de lord Hoster.",
+   "quote": "Penser à Ned lui était impossible, pour l’heure, intolérable."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "Penser à Ned lui était impossible, pour l’heure, intolérable."
+  },
+  {
+   "a": "edmure",
+   "rel": "fratrie",
+   "b": "catelyn-stark",
+   "text": "Edmure est le frère de Catelyn.",
+   "quote": "Penser à Ned lui était impossible, pour l’heure, intolérable."
+  },
+  {
+   "a": "lysa",
+   "rel": "fratrie",
+   "b": "catelyn-stark",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Penser à Ned lui était impossible, pour l’heure, intolérable."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "conjoint",
+   "b": "catelyn-stark",
+   "note": "veuve",
+   "text": "Catelyn est l'épouse d'Eddard, mort.",
+   "quote": "Penser à Ned lui était impossible, pour l’heure, intolérable."
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "fratrie",
+   "b": "brynden-tully",
+   "text": "Brynden est le frère de lord Hoster.",
+   "quote": "La fille de lord Bracken. Les trois de Walder Frey..."
+  },
+  {
+   "a": "lysa",
+   "rel": "parent",
+   "b": "robert-arryn",
+   "text": "Robert est le fils de Lysa.",
+   "quote": "Aux Eyrié, elle se sent en sécurité."
+  }
  ]
 }

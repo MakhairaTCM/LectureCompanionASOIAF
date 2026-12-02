@@ -7,67 +7,360 @@
  "summary_short": "Au col Museux, Jon et Vipre escaladent de nuit pour éliminer des guetteurs sauvageons ; Jon capture une jeune femme, Ygrid, lui entend un conte, puis refuse de l'exécuter et la laisse fuir.",
  "summary": "Dans les montagnes des Crocgivre, la patrouille de Qhorin Mimain repère un feu allumé par des guetteurs sauvageons au col Museux. Vipre, le meilleur grimpeur, et Jon se chargent de les surprendre par le haut ; la patrouille garde Fantôme et les chevaux. Après une escalade périlleuse, ils tuent deux guetteurs, et Jon capture le troisième, une jeune femme nommée Ygrid, qui se rend. Elle refuse de répondre sur Mance et sur le peuple libre, mais conseille de brûler les morts, ce qui rappelle à Jon Othor. Pendant la veille, elle lui raconte la chanson de Baël le Barde, qui prétend que Jon et elle partagent le sang de Baël. À l'aube, Qhorin, Ebben et Sieur Dalpont jugent qu'on ne peut ni nourrir ni garder une prisonnière et chargent Jon de l'exécuter. Jon lève Grand-Griffe, mais ne peut frapper et la laisse fuir.",
  "locations": [
-  {"place_id": "col-museux", "name": "le col Museux", "role": "principal", "precision": "zone", "quote": "Le col Museux était en fait un long défilé parsemé de cols successifs"},
-  {"place_id": "crocgivre", "name": "les Crocgivre", "role": "principal", "precision": "zone", "quote": "Les Crocgivre étaient aussi cruels que les pires lieux sortis des mains des dieux"},
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing des Premiers Hommes", "role": "souvenir", "precision": "exacte", "quote": "Il ne s’était pas rasé, depuis son départ du Poing des Premiers Hommes"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "les nuits froides de Winterfell"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "zone", "quote": "Vous comptez marcher contre le Mur ? Quand ?"},
-  {"place_id": "au-dela-du-mur", "name": "le pays du peuple libre", "role": "mentionné", "precision": "zone", "quote": "Y a quoi, derrière le col ?"},
-  {"place_id": "gue-gele", "name": "le Gué Gelé", "role": "mentionné", "precision": "zone", "quote": "c’est le jeune lord Stark qui l’affronta au Gué Gelé"}
+  {
+   "place_id": "col-museux",
+   "name": "le col Museux",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Le col Museux était en fait un long défilé parsemé de cols successifs"
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Les Crocgivre étaient aussi cruels que les pires lieux sortis des mains des dieux"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Il ne s’était pas rasé, depuis son départ du Poing des Premiers Hommes"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "les nuits froides de Winterfell"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Vous comptez marcher contre le Mur ? Quand ?"
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "le pays du peuple libre",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Y a quoi, derrière le col ?"
+  },
+  {
+   "place_id": "gue-gele",
+   "name": "le Gué Gelé",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "c’est le jeune lord Stark qui l’affronta au Gué Gelé"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, frère de la Garde de Nuit"},
-  {"id": "vipre", "name": "Vipre", "present": true, "role": "patrouilleur, meilleur grimpeur"},
-  {"id": "quorin-halfhand", "name": "Qhorin Mimain", "present": true, "role": "chef de la patrouille"},
-  {"id": "ebben", "name": "Ebben", "present": true, "role": "patrouilleur chauve et trapu"},
-  {"id": "sieur-dalpont", "name": "Sieur Dalpont", "present": true, "role": "plus âgé des frères noirs de la patrouille"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon, laissé en bas"},
-  {"id": "ygrid", "name": "Ygrid", "present": true, "role": "guetteuse sauvageonne, prisonnière de Jon"},
-  {"id": "guetteurs-sauvageons", "name": "les deux autres guetteurs", "present": true, "role": "guetteurs tués par Jon et Vipre"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "roi des sauvageons, évoqué"},
-  {"id": "eddard-stark", "name": "lord Eddard Stark", "present": false, "role": "père de Jon"},
-  {"id": "benjen-stark", "name": "Benjen Stark", "present": false, "role": "oncle de Jon, sur lequel il interroge Ygrid"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "frère de Jon, évoqué"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Jon, évoquée"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère de Jon, évoqué"},
-  {"id": "othor", "name": "Othor", "present": false, "role": "mort-vivant, souvenir de Jon"},
-  {"id": "bael-le-barde", "name": "Baël le Barde", "present": false, "role": "roi-d'au-delà-du-Mur, héros du conte d'Ygrid"},
-  {"id": "brandon-le-sans-fille", "name": "Brandon le Sans-fille", "present": false, "role": "lord Stark du conte d'Ygrid"},
-  {"id": "brandon-le-batisseur", "name": "Brandon le Bâtisseur", "present": false, "role": "cité par Jon"},
-  {"id": "brandon-l-incendiaire", "name": "Brandon l'Incendiaire", "present": false, "role": "cité par Jon"},
-  {"id": "brandon-le-careneur", "name": "Brandon le Caréneur", "present": false, "role": "père de Brandon l'Incendiaire, cité par Jon"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, frère de la Garde de Nuit"
+  },
+  {
+   "id": "vipre",
+   "name": "Vipre",
+   "present": true,
+   "role": "patrouilleur, meilleur grimpeur"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": true,
+   "role": "chef de la patrouille"
+  },
+  {
+   "id": "ebben",
+   "name": "Ebben",
+   "present": true,
+   "role": "patrouilleur chauve et trapu"
+  },
+  {
+   "id": "sieur-dalpont",
+   "name": "Sieur Dalpont",
+   "present": true,
+   "role": "plus âgé des frères noirs de la patrouille"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon, laissé en bas"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": true,
+   "role": "guetteuse sauvageonne, prisonnière de Jon"
+  },
+  {
+   "id": "guetteurs-sauvageons",
+   "name": "les deux autres guetteurs",
+   "present": true,
+   "role": "guetteurs tués par Jon et Vipre"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "roi des sauvageons, évoqué"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard Stark",
+   "present": false,
+   "role": "père de Jon"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen Stark",
+   "present": false,
+   "role": "oncle de Jon, sur lequel il interroge Ygrid"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "frère de Jon, évoqué"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Jon, évoquée"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère de Jon, évoqué"
+  },
+  {
+   "id": "othor",
+   "name": "Othor",
+   "present": false,
+   "role": "mort-vivant, souvenir de Jon"
+  },
+  {
+   "id": "bael-le-barde",
+   "name": "Baël le Barde",
+   "present": false,
+   "role": "roi-d'au-delà-du-Mur, héros du conte d'Ygrid"
+  },
+  {
+   "id": "brandon-le-sans-fille",
+   "name": "Brandon le Sans-fille",
+   "present": false,
+   "role": "lord Stark du conte d'Ygrid"
+  },
+  {
+   "id": "brandon-le-batisseur",
+   "name": "Brandon le Bâtisseur",
+   "present": false,
+   "role": "cité par Jon"
+  },
+  {
+   "id": "brandon-l-incendiaire",
+   "name": "Brandon l'Incendiaire",
+   "present": false,
+   "role": "cité par Jon"
+  },
+  {
+   "id": "brandon-le-careneur",
+   "name": "Brandon le Caréneur",
+   "present": false,
+   "role": "père de Brandon l'Incendiaire, cité par Jon"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "événement", "text": "Escalade de nuit une paroi des Crocgivre avec Vipre pour surprendre les guetteurs sauvageons du col Museux, laissant Fantôme à la patrouille.", "quote": "Nous garderons le loup, décida Qhorin."},
-  {"subject": "jon-snow", "type": "événement", "text": "Tue un guetteur avec Grand-Griffe, puis capture la troisième, une jeune femme, qui se rend et qu'il déclare sa prisonnière.", "quote": "Alors, te voici notre prisonnière."},
-  {"subject": "jon-snow", "type": "trait", "text": "Sa main est brûlée, et il souffre de l'escalade ; sa lame Grand-Griffe est en acier valyrien, moins longue que Glace.", "quote": "Grand-Griffe n’était ni si longue ni si pesante que Glace, l’épée de Père, mais elle était aussi d’acier valyrien."},
-  {"subject": "jon-snow", "type": "statut", "text": "Dit à Ygrid être Jon Snow, bâtard de lord Eddard Stark ; il n'a pas connu sa mère.", "quote": "Mon père était lord Eddard Stark de Winterfell."},
-  {"subject": "jon-snow", "type": "événement", "text": "Chargé par Qhorin d'exécuter Ygrid, il lève l'épée mais ne frappe pas et la laisse fuir.", "quote": "Il abaissa l’épée. « File », marmonna-t-il."},
-  {"subject": "jon-snow", "type": "trait", "text": "Hésite sur son lien avec son père au moment d'exécuter la prisonnière : « Il était bien le fils de Père. Vraiment ? »", "quote": "Il était bien le fils de Père. Vraiment ? Vraiment ?"},
-  {"subject": "vipre", "type": "trait", "text": "Patrouilleur d'environ cinquante ans, barbe grise, le meilleur grimpeur de la bande ; sa vue de nuit est exceptionnelle.", "quote": "Le patrouilleur qu’on surnommait Vipre en raison de son aisance dans la caillasse avait amplement prouvé qu’il était aussi le meilleur grimpeur de la bande."},
-  {"subject": "vipre", "type": "événement", "text": "Tue le guetteur au cor, jette un brandon dans le précipice comme signal, puis fait basculer les deux cadavres dans le gouffre avec Jon.", "quote": "le chargea sur son épaule maigre, le porta jusqu’au bord du vide et, d’un grognement, l’y jeta"},
-  {"subject": "sieur-dalpont", "type": "trait", "text": "Le plus âgé de la patrouille, ancien écuyer d'un roi, que les frères noirs appellent encore Sieur Dalpont.", "quote": "pour avoir été l’écuyer d’un roi dans son vert printemps, se voyait encore appeler Sieur Dalpont par les frères noirs"},
-  {"subject": "ebben", "type": "trait", "text": "Chauve trapu et musclé ; il propose d'égorger la prisonnière.", "quote": "Un baiser d’acier la rendra tranquille."},
-  {"subject": "quorin-halfhand", "type": "statut", "text": "Interdit de faire du feu dans les montagnes et préfère n'envoyer que deux hommes pour surprendre les guetteurs.", "quote": "Le feu, c’est la vie, là-haut, mais ça peut être aussi la mort"},
-  {"subject": "quorin-halfhand", "type": "événement", "text": "Estime qu'on ne peut ni nourrir ni garder la prisonnière et charge Jon, sang de Winterfell et frère de la Garde, de s'en occuper.", "quote": "Alors, à toi de faire le nécessaire, répliqua Mimain."},
-  {"subject": "ygrid", "type": "trait", "text": "Guetteuse sauvageonne d'environ vingt ans, petite, rousse, au nez camus ; elle se rend à Jon, refuse de répondre sur son roi, le Mur ou Benjen, et parle sans crainte à Qhorin.", "quote": "Je me rends."},
-  {"subject": "ygrid", "type": "événement", "text": "Conseille de brûler les deux morts, sans quoi il faudra de nouveau les épées, ce qui rappelle à Jon Othor.", "quote": "Brûlez-les, répéta-t-elle d’un ton buté, ou ça se pourrait qu’il vous faudra vos épées de nouveau."},
-  {"subject": "ygrid", "type": "rumeur", "text": "Selon Ygrid, le peuple libre derrière le col se compte par centaines et par milliers, plus que Jon n'en a jamais vu.", "quote": "Des cents et des mille. Plus que t’as jamais vu, corbac."},
-  {"subject": "ygrid", "type": "trait", "text": "Pour les sauvageons, tout ce qui est de l'autre côté du Mur, y compris Winterfell, est le sud.", "quote": "C’est le sud, pour nous, tout ce qu’y a de l’autre côté du Mur."},
-  {"subject": "ygrid", "type": "rumeur", "text": "Selon Ygrid, Mance accueillerait volontiers Jon et il existe des chemins secrets pour qu'ils échappent aux corbeaux.", "quote": "Mance vous prendrait volontiers, je le sais."},
-  {"subject": "ygrid", "type": "rumeur", "text": "Selon la chanson de Baël que lui chantait sa mère, Jon aurait dans ses veines du sang de Baël, comme elle.", "quote": "Et voilà comment vous avez dans vos veines du sang de Baël, comme moi."},
-  {"subject": "bael-le-barde", "type": "rumeur", "text": "Selon Ygrid, Baël, guerrier puis roi-d'au-delà-du-Mur, serait entré à Winterfell sous le nom de Sygerrik de Skagos pour répondre à l'insulte d'un lord Stark, et aurait quitté le château avec la fille de lord Brandon après avoir laissé une rose d'hiver.", "quote": "fit son entrée à Winterfell, un soir d’hiver, la harpe à la main, sous le nom de Sygerrik de Skagos"},
-  {"subject": "bael-le-barde", "type": "rumeur", "text": "Selon Ygrid, Baël et la fille ont vécu cachés sous le château avec les morts et ont eu un fils, qui devint lord Stark ; trente ans plus tard, Baël, devenu roi, fut tué au Gué Gelé par ce fils car il refusa de verser son sang.", "quote": "Baël ne voulut pas verser le sang de son propre fils"},
-  {"subject": "brandon-le-sans-fille", "type": "rumeur", "text": "Selon Ygrid, le lord de la chanson serait Brandon, le Sans-fille ; sa fille fut retrouvée dans sa chambre, un nouveau-né contre son sein.", "quote": "Celui-là était Brandon le Sans-fille, coupa-t-elle sèchement."},
-  {"subject": "jon-snow", "type": "relation", "text": "Rejette le conte de Baël comme un mensonge, mais Ygrid répond que la vérité d'un barde diffère de celle de chacun.", "quote": "Ton Baël n’était qu’un menteur, affirma-t-il, désormais certain de son fait."},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon Ebben, Mance ferait écorcher vifs des guetteurs qui allumeraient un feu ; Jon s'interroge sur ce qui attire le roi des sauvageons dans les Crocgivre.", "quote": "S’il savait qu’ils ont allumé du feu, ces pauvres bâtards, il les ferait écorcher vifs"}
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Escalade de nuit une paroi des Crocgivre avec Vipre pour surprendre les guetteurs sauvageons du col Museux, laissant Fantôme à la patrouille.",
+   "quote": "Nous garderons le loup, décida Qhorin."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Tue un guetteur avec Grand-Griffe, puis capture la troisième, une jeune femme, qui se rend et qu'il déclare sa prisonnière.",
+   "quote": "Alors, te voici notre prisonnière."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Sa main est brûlée, et il souffre de l'escalade ; sa lame Grand-Griffe est en acier valyrien, moins longue que Glace.",
+   "quote": "Grand-Griffe n’était ni si longue ni si pesante que Glace, l’épée de Père, mais elle était aussi d’acier valyrien."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Dit à Ygrid être Jon Snow, bâtard de lord Eddard Stark ; il n'a pas connu sa mère.",
+   "quote": "Mon père était lord Eddard Stark de Winterfell."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Chargé par Qhorin d'exécuter Ygrid, il lève l'épée mais ne frappe pas et la laisse fuir.",
+   "quote": "Il abaissa l’épée. « File », marmonna-t-il."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Hésite sur son lien avec son père au moment d'exécuter la prisonnière : « Il était bien le fils de Père. Vraiment ? »",
+   "quote": "Il était bien le fils de Père. Vraiment ? Vraiment ?"
+  },
+  {
+   "subject": "vipre",
+   "type": "trait",
+   "text": "Patrouilleur d'environ cinquante ans, barbe grise, le meilleur grimpeur de la bande ; sa vue de nuit est exceptionnelle.",
+   "quote": "Le patrouilleur qu’on surnommait Vipre en raison de son aisance dans la caillasse avait amplement prouvé qu’il était aussi le meilleur grimpeur de la bande."
+  },
+  {
+   "subject": "vipre",
+   "type": "événement",
+   "text": "Tue le guetteur au cor, jette un brandon dans le précipice comme signal, puis fait basculer les deux cadavres dans le gouffre avec Jon.",
+   "quote": "le chargea sur son épaule maigre, le porta jusqu’au bord du vide et, d’un grognement, l’y jeta"
+  },
+  {
+   "subject": "sieur-dalpont",
+   "type": "trait",
+   "text": "Le plus âgé de la patrouille, ancien écuyer d'un roi, que les frères noirs appellent encore Sieur Dalpont.",
+   "quote": "pour avoir été l’écuyer d’un roi dans son vert printemps, se voyait encore appeler Sieur Dalpont par les frères noirs"
+  },
+  {
+   "subject": "ebben",
+   "type": "trait",
+   "text": "Chauve trapu et musclé ; il propose d'égorger la prisonnière.",
+   "quote": "Un baiser d’acier la rendra tranquille."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "statut",
+   "text": "Interdit de faire du feu dans les montagnes et préfère n'envoyer que deux hommes pour surprendre les guetteurs.",
+   "quote": "Le feu, c’est la vie, là-haut, mais ça peut être aussi la mort"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "événement",
+   "text": "Estime qu'on ne peut ni nourrir ni garder la prisonnière et charge Jon, sang de Winterfell et frère de la Garde, de s'en occuper.",
+   "quote": "Alors, à toi de faire le nécessaire, répliqua Mimain."
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Guetteuse sauvageonne d'environ vingt ans, petite, rousse, au nez camus ; elle se rend à Jon, refuse de répondre sur son roi, le Mur ou Benjen, et parle sans crainte à Qhorin.",
+   "quote": "Je me rends."
+  },
+  {
+   "subject": "ygrid",
+   "type": "événement",
+   "text": "Conseille de brûler les deux morts, sans quoi il faudra de nouveau les épées, ce qui rappelle à Jon Othor.",
+   "quote": "Brûlez-les, répéta-t-elle d’un ton buté, ou ça se pourrait qu’il vous faudra vos épées de nouveau."
+  },
+  {
+   "subject": "ygrid",
+   "type": "rumeur",
+   "text": "Selon Ygrid, le peuple libre derrière le col se compte par centaines et par milliers, plus que Jon n'en a jamais vu.",
+   "quote": "Des cents et des mille. Plus que t’as jamais vu, corbac."
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Pour les sauvageons, tout ce qui est de l'autre côté du Mur, y compris Winterfell, est le sud.",
+   "quote": "C’est le sud, pour nous, tout ce qu’y a de l’autre côté du Mur."
+  },
+  {
+   "subject": "ygrid",
+   "type": "rumeur",
+   "text": "Selon Ygrid, Mance accueillerait volontiers Jon et il existe des chemins secrets pour qu'ils échappent aux corbeaux.",
+   "quote": "Mance vous prendrait volontiers, je le sais."
+  },
+  {
+   "subject": "ygrid",
+   "type": "rumeur",
+   "text": "Selon la chanson de Baël que lui chantait sa mère, Jon aurait dans ses veines du sang de Baël, comme elle.",
+   "quote": "Et voilà comment vous avez dans vos veines du sang de Baël, comme moi."
+  },
+  {
+   "subject": "bael-le-barde",
+   "type": "rumeur",
+   "text": "Selon Ygrid, Baël, guerrier puis roi-d'au-delà-du-Mur, serait entré à Winterfell sous le nom de Sygerrik de Skagos pour répondre à l'insulte d'un lord Stark, et aurait quitté le château avec la fille de lord Brandon après avoir laissé une rose d'hiver.",
+   "quote": "fit son entrée à Winterfell, un soir d’hiver, la harpe à la main, sous le nom de Sygerrik de Skagos"
+  },
+  {
+   "subject": "bael-le-barde",
+   "type": "rumeur",
+   "text": "Selon Ygrid, Baël et la fille ont vécu cachés sous le château avec les morts et ont eu un fils, qui devint lord Stark ; trente ans plus tard, Baël, devenu roi, fut tué au Gué Gelé par ce fils car il refusa de verser son sang.",
+   "quote": "Baël ne voulut pas verser le sang de son propre fils"
+  },
+  {
+   "subject": "brandon-le-sans-fille",
+   "type": "rumeur",
+   "text": "Selon Ygrid, le lord de la chanson serait Brandon, le Sans-fille ; sa fille fut retrouvée dans sa chambre, un nouveau-né contre son sein.",
+   "quote": "Celui-là était Brandon le Sans-fille, coupa-t-elle sèchement."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Rejette le conte de Baël comme un mensonge, mais Ygrid répond que la vérité d'un barde diffère de celle de chacun.",
+   "quote": "Ton Baël n’était qu’un menteur, affirma-t-il, désormais certain de son fait."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Ebben, Mance ferait écorcher vifs des guetteurs qui allumeraient un feu ; Jon s'interroge sur ce qui attire le roi des sauvageons dans les Crocgivre.",
+   "quote": "S’il savait qu’ils ont allumé du feu, ces pauvres bâtards, il les ferait écorcher vifs"
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Jon se présente comme fils de lord Eddard Stark de Winterfell.", "quote": "Mon père était lord Eddard Stark de Winterfell.", "seat": "winterfell"}
+  {
+   "id": "stark",
+   "fact": "Jon se présente comme fils de lord Eddard Stark de Winterfell.",
+   "quote": "Mon père était lord Eddard Stark de Winterfell.",
+   "seat": "winterfell"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Jon est le bâtard de lord Eddard Stark.",
+   "quote": "Mon père était lord Eddard Stark de Winterfell."
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "bran-stark",
+   "text": "Bran est le frère de Jon.",
+   "quote": "Mon père était lord Eddard Stark de Winterfell."
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Jon.",
+   "quote": "Mon père était lord Eddard Stark de Winterfell."
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Robb est le frère de Jon.",
+   "quote": "Mon père était lord Eddard Stark de Winterfell."
+  }
+ ]
 }

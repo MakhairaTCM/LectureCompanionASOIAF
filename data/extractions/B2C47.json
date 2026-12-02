@@ -7,119 +7,661 @@
  "summary_short": "À Harrenhal, Arya exige de Jaqen qu'il libère des prisonniers du Nord ; l'opération réussit, Jaqen change de visage et part, puis Roose Bolton prend possession du château et fait d'Arya son page.",
  "summary": "Une nuit, Arya quitte la cuisine et voit entrer à Harrenhal Varshé Hèvre et ses hommes, qui ramènent un butin et une colonne de prisonniers du Nord, dont un Glover. Ser Amory Lorch, gouverneur du château, les fait jeter sous la tour de la Veuve. Arya demande à Gendry de l'aider à les délivrer ; il refuse et préfère rester apprenti forgeron. Dans le bois sacré, elle prie les anciens dieux puis rencontre Jaqen H'ghar, qui connaît sa véritable identité. Il lui rappelle qu'il lui doit une troisième mort ; elle nomme alors Jaqen lui-même, et il accepte d'aider les prisonniers si elle retire ce nom. Avec Rorge et Mordeur, ils servent une soupe brûlante aux gardes de la tour de la Veuve et les massacrent, puis libèrent les captifs, et les hommes du Nord se rendent maîtres du château. Jaqen se débarrasse de son visage, lui offre une pièce de fer et la formule valar morghulis, puis disparaît. Le lendemain, Roose Bolton arrive en nouveau seigneur d'Harrenhal, prend Arya, qui se fait appeler Nan, pour page, et ser Amory est livré aux Pitres Sanglants.",
  "locations": [
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "principal", "precision": "exacte", "quote": "Les portes d’Harrenhal ne s’étaient pas ouvertes depuis le matin du départ de lord Tywin et de son armée."},
-  {"place_id": "tour-de-la-veuve", "name": "la tour de la Veuve", "role": "principal", "precision": "exacte", "quote": "Sous la tour de la Veuve."},
-  {"place_id": "tour-plaintive", "name": "la tour Plaintive", "role": "mentionné", "precision": "exacte", "quote": "Le vent qui soufflait par rafales arrachait aux lézardes de la tour Plaintive d’aigres sanglots chevrotants."},
-  {"place_id": "tour-de-l-horreur", "name": "la tour de l’Horreur", "role": "mentionné", "precision": "exacte", "quote": "contourna la tour de l’Horreur"},
-  {"place_id": "tour-buche-du-roi", "name": "le Bûcher-du-Roi", "role": "mentionné", "precision": "exacte", "quote": "Ser Amory Lorch occupait les appartements de sa charge, aussi vastes à eux seuls qu’un siège seigneurial, au Bûcher-du-Roi"},
-  {"place_id": "cour-aux-laves", "name": "la cour aux Laves", "role": "mentionné", "precision": "exacte", "quote": "les traîner dans la cour aux Laves où les attendait un bûcher"},
-  {"place_id": "salle-aux-cent-cheminees", "name": "la salle aux Cent Cheminées", "role": "mentionné", "precision": "exacte", "quote": "Fermée, la salle aux Cent Cheminées"},
-  {"place_id": "salle-des-garnisaires", "name": "la salle des Garnisaires", "role": "mentionné", "precision": "exacte", "quote": "la porte de la salle des Garnisaires"},
-  {"place_id": "bois-sacre-de-harrenhal", "name": "le bois sacré", "role": "principal", "precision": "exacte", "quote": "Faute d’autre cachette, elle se décida pour le bois sacré."},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "pour le sire de Fort-Terreur"},
-  {"place_id": "motte-la-foret", "name": "Motte-la-Forêt", "role": "mentionné", "precision": "exacte", "quote": "Il y a un Glover, de Motte-la-Forêt."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Winterfell, répondit-elle du tac au tac."},
-  {"place_id": "braavos", "name": "Braavos", "role": "mentionné", "precision": "exacte", "quote": "donne cette pièce à n’importe quel homme de Braavos en lui disant ces simples mots : valar morghulis"},
-  {"place_id": "lorath", "name": "Lorath", "role": "mentionné", "precision": "exacte", "quote": "Un homme a l’honneur d’être Jaqen H’ghar, de la cité libre de Lorath, jadis."},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "zone", "quote": "où c’est qu’y a ce Mur"}
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Les portes d’Harrenhal ne s’étaient pas ouvertes depuis le matin du départ de lord Tywin et de son armée."
+  },
+  {
+   "place_id": "tour-de-la-veuve",
+   "name": "la tour de la Veuve",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Sous la tour de la Veuve."
+  },
+  {
+   "place_id": "tour-plaintive",
+   "name": "la tour Plaintive",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le vent qui soufflait par rafales arrachait aux lézardes de la tour Plaintive d’aigres sanglots chevrotants."
+  },
+  {
+   "place_id": "tour-de-l-horreur",
+   "name": "la tour de l’Horreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "contourna la tour de l’Horreur"
+  },
+  {
+   "place_id": "tour-buche-du-roi",
+   "name": "le Bûcher-du-Roi",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ser Amory Lorch occupait les appartements de sa charge, aussi vastes à eux seuls qu’un siège seigneurial, au Bûcher-du-Roi"
+  },
+  {
+   "place_id": "cour-aux-laves",
+   "name": "la cour aux Laves",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les traîner dans la cour aux Laves où les attendait un bûcher"
+  },
+  {
+   "place_id": "salle-aux-cent-cheminees",
+   "name": "la salle aux Cent Cheminées",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Fermée, la salle aux Cent Cheminées"
+  },
+  {
+   "place_id": "salle-des-garnisaires",
+   "name": "la salle des Garnisaires",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la porte de la salle des Garnisaires"
+  },
+  {
+   "place_id": "bois-sacre-de-harrenhal",
+   "name": "le bois sacré",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Faute d’autre cachette, elle se décida pour le bois sacré."
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pour le sire de Fort-Terreur"
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il y a un Glover, de Motte-la-Forêt."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Winterfell, répondit-elle du tac au tac."
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "donne cette pièce à n’importe quel homme de Braavos en lui disant ces simples mots : valar morghulis"
+  },
+  {
+   "place_id": "lorath",
+   "name": "Lorath",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Un homme a l’honneur d’être Jaqen H’ghar, de la cité libre de Lorath, jadis."
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "où c’est qu’y a ce Mur"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "arya-stark", "name": "Arya (Belette, Nan)", "present": true, "role": "POV, échanson à Harrenhal"},
-  {"id": "tourte-chaude", "name": "Tourte", "present": true, "role": "marmiton, ami d'Arya"},
-  {"id": "zyeux-roses", "name": "Zyeux-roses (Mebble)", "present": true, "role": "intendant des cuisines, ivrogne"},
-  {"id": "pia", "name": "Pia", "present": true, "role": "servante de l'office"},
-  {"id": "coq-en-chef", "name": "le coq en chef", "present": true, "role": "chef des cuisines"},
-  {"id": "amory-lorch", "name": "ser Amory Lorch", "present": true, "role": "gouverneur d'Harrenhal"},
-  {"id": "varshe-hevre", "name": "Varshé Hèvre", "present": true, "role": "chef de la compagnie qui ramène les prisonniers"},
-  {"id": "pitres-sanglants", "name": "les Pitres Sanglants", "present": true, "role": "mercenaires, escortent le butin"},
-  {"id": "braves-compaings", "name": "les Braves Compaings", "present": true, "role": "hommes de Varshé Hèvre"},
-  {"id": "captifs-du-nord", "name": "les prisonniers du Nord", "present": true, "role": "plus d'une centaine de captifs enchaînés"},
-  {"id": "robett-glover", "name": "Robett Glover", "present": true, "role": "seigneur du Nord prisonnier"},
-  {"id": "aenys-frey", "name": "ser Aenys Frey", "present": true, "role": "prisonnier, ensuite libéré"},
-  {"id": "gardes-de-la-tour-de-la-veuve", "name": "les gardes de la tour de la Veuve", "present": true, "role": "huit hommes de ser Amory"},
-  {"id": "gendry", "name": "Gendry", "present": true, "role": "apprenti forgeron, refuse d'aider"},
-  {"id": "jaqen-h-ghar", "name": "Jaqen H’ghar", "present": true, "role": "homme de Lorath, libère les prisonniers"},
-  {"id": "rorge", "name": "Rorge", "present": true, "role": "participe au massacre des gardes"},
-  {"id": "mordeur", "name": "Mordeur", "present": true, "role": "participe au massacre des gardes"},
-  {"id": "huppe-le-louf", "name": "Huppé le Louf", "present": true, "role": "mercenaire à demi dément"},
-  {"id": "roose-bolton", "name": "Roose Bolton, sire de Fort-Terreur", "present": true, "role": "nouveau maître d'Harrenhal"},
-  {"id": "ecuyer-de-bolton", "name": "l'écuyer du sire de Fort-Terreur", "present": true, "role": "gamin de l'âge d'Arya"},
-  {"id": "weese", "name": "Weese", "present": false, "role": "ancienne chef des servantes, morte"},
-  {"id": "chiswyck", "name": "Chiswyck", "present": false, "role": "soldat mort, sur la liste d'Arya"},
-  {"id": "lommy-mains-vertes", "name": "Lommy Mains-vertes", "present": false, "role": "souvenir, mort"},
-  {"id": "tout-joffrey", "name": "Tout-Joffrey", "present": false, "role": "souvenir, mort"},
-  {"id": "titilleur", "name": "Titilleur", "present": false, "role": "souvenir"},
-  {"id": "syrio-forel", "name": "Syrio", "present": false, "role": "maître d'armes d'Arya, souvenir"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "père d'Arya, mort"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère d'Arya"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "parti avec son armée"},
-  {"id": "ben-poucenoir", "name": "Ben Poucenoir", "present": false, "role": "vieux forgeron d'Harrenhal"},
-  {"id": "lucan", "name": "Lucan", "present": false, "role": "maître de Gendry"},
-  {"id": "lady-whent", "name": "lady Whent", "present": false, "role": "ancienne dame d'Harrenhal"},
-  {"id": "lord-lothston", "name": "lord Lothston", "present": false, "role": "tenait Harrenhal avant les Whent"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "ennemi d'Arya"},
-  {"id": "yoren", "name": "Yoren", "present": false, "role": "souvenir"}
+  {
+   "id": "arya-stark",
+   "name": "Arya (Belette, Nan)",
+   "present": true,
+   "role": "POV, échanson à Harrenhal"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte",
+   "present": true,
+   "role": "marmiton, ami d'Arya"
+  },
+  {
+   "id": "zyeux-roses",
+   "name": "Zyeux-roses (Mebble)",
+   "present": true,
+   "role": "intendant des cuisines, ivrogne"
+  },
+  {
+   "id": "pia",
+   "name": "Pia",
+   "present": true,
+   "role": "servante de l'office"
+  },
+  {
+   "id": "coq-en-chef",
+   "name": "le coq en chef",
+   "present": true,
+   "role": "chef des cuisines"
+  },
+  {
+   "id": "amory-lorch",
+   "name": "ser Amory Lorch",
+   "present": true,
+   "role": "gouverneur d'Harrenhal"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "Varshé Hèvre",
+   "present": true,
+   "role": "chef de la compagnie qui ramène les prisonniers"
+  },
+  {
+   "id": "pitres-sanglants",
+   "name": "les Pitres Sanglants",
+   "present": true,
+   "role": "mercenaires, escortent le butin"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": true,
+   "role": "hommes de Varshé Hèvre"
+  },
+  {
+   "id": "captifs-du-nord",
+   "name": "les prisonniers du Nord",
+   "present": true,
+   "role": "plus d'une centaine de captifs enchaînés"
+  },
+  {
+   "id": "robett-glover",
+   "name": "Robett Glover",
+   "present": true,
+   "role": "seigneur du Nord prisonnier"
+  },
+  {
+   "id": "aenys-frey",
+   "name": "ser Aenys Frey",
+   "present": true,
+   "role": "prisonnier, ensuite libéré"
+  },
+  {
+   "id": "gardes-de-la-tour-de-la-veuve",
+   "name": "les gardes de la tour de la Veuve",
+   "present": true,
+   "role": "huit hommes de ser Amory"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "apprenti forgeron, refuse d'aider"
+  },
+  {
+   "id": "jaqen-h-ghar",
+   "name": "Jaqen H’ghar",
+   "present": true,
+   "role": "homme de Lorath, libère les prisonniers"
+  },
+  {
+   "id": "rorge",
+   "name": "Rorge",
+   "present": true,
+   "role": "participe au massacre des gardes"
+  },
+  {
+   "id": "mordeur",
+   "name": "Mordeur",
+   "present": true,
+   "role": "participe au massacre des gardes"
+  },
+  {
+   "id": "huppe-le-louf",
+   "name": "Huppé le Louf",
+   "present": true,
+   "role": "mercenaire à demi dément"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton, sire de Fort-Terreur",
+   "present": true,
+   "role": "nouveau maître d'Harrenhal"
+  },
+  {
+   "id": "ecuyer-de-bolton",
+   "name": "l'écuyer du sire de Fort-Terreur",
+   "present": true,
+   "role": "gamin de l'âge d'Arya"
+  },
+  {
+   "id": "weese",
+   "name": "Weese",
+   "present": false,
+   "role": "ancienne chef des servantes, morte"
+  },
+  {
+   "id": "chiswyck",
+   "name": "Chiswyck",
+   "present": false,
+   "role": "soldat mort, sur la liste d'Arya"
+  },
+  {
+   "id": "lommy-mains-vertes",
+   "name": "Lommy Mains-vertes",
+   "present": false,
+   "role": "souvenir, mort"
+  },
+  {
+   "id": "tout-joffrey",
+   "name": "Tout-Joffrey",
+   "present": false,
+   "role": "souvenir, mort"
+  },
+  {
+   "id": "titilleur",
+   "name": "Titilleur",
+   "present": false,
+   "role": "souvenir"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio",
+   "present": false,
+   "role": "maître d'armes d'Arya, souvenir"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "père d'Arya, mort"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère d'Arya"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "parti avec son armée"
+  },
+  {
+   "id": "ben-poucenoir",
+   "name": "Ben Poucenoir",
+   "present": false,
+   "role": "vieux forgeron d'Harrenhal"
+  },
+  {
+   "id": "lucan",
+   "name": "Lucan",
+   "present": false,
+   "role": "maître de Gendry"
+  },
+  {
+   "id": "lady-whent",
+   "name": "lady Whent",
+   "present": false,
+   "role": "ancienne dame d'Harrenhal"
+  },
+  {
+   "id": "lord-lothston",
+   "name": "lord Lothston",
+   "present": false,
+   "role": "tenait Harrenhal avant les Whent"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "ennemi d'Arya"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": false,
+   "role": "souvenir"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "trait", "text": "Se faufile la nuit hors des cuisines sans bougie ; Syrio lui a appris que les ténèbres n'étaient pas hostiles, et elle se voit comme le fantôme d'Harrenhal.", "quote": "le fantôme d’Harrenhal, c’est moi."},
-  {"subject": "arya-stark", "type": "trait", "text": "Pratique en secret les bottes de Syrio avec une épée de bruyère improvisée, cachée sous une cascade du bois sacré.", "quote": "elle l’avait bricolée elle-même en épluchant les barbes d’un balai"},
-  {"subject": "arya-stark", "type": "trait", "text": "Dit avoir été un mouton puis une souris, et croit que Jaqen lui a rendu sa bravoure ; elle redoute de redevenir une souris une fois sa dernière mort utilisée.", "quote": "J’étais un mouton, puis j’ai été une souris, je ne savais rien faire d’autre que me cacher."},
-  {"subject": "arya-stark", "type": "événement", "text": "Prie les anciens dieux dans le bois sacré pour libérer les hommes du Nord et tuer ser Amory, puis leur reproche d'avoir abandonné son père.", "quote": "N’empêche que les anciens dieux l’avaient abandonné."},
-  {"subject": "arya-stark", "type": "événement", "text": "Nomme Jaqen H'ghar lui-même comme troisième mort pour le forcer à libérer les prisonniers, puis retire ce nom quand il accepte d'aider.", "quote": "lui souffla : « C’est Jaqen H’ghar. »"},
-  {"subject": "arya-stark", "type": "événement", "text": "Aide à faire monter la soupe vers la tour de la Veuve et assiste au massacre des huit gardes ; Jaqen lui fait essuyer la lame ensanglantée sur son sarrau.", "quote": "Une petite aussi doit être ensanglantée. Ceci est son œuvre."},
-  {"subject": "arya-stark", "type": "statut", "text": "Jaqen la dit quitte : trois morts ont été payées. Elle reçoit de lui une pièce de fer et la formule valar morghulis, à présenter à n'importe quel homme de Braavos si elle veut le retrouver.", "quote": "donne cette pièce à n’importe quel homme de Braavos en lui disant ces simples mots : valar morghulis"},
-  {"subject": "arya-stark", "type": "statut", "text": "Elle a dix ans ; devant le nouveau seigneur d'Harrenhal elle se donne le nom de Nymeria, dit Nan, et devient son page à table et dans ses appartements.", "quote": "Tant que durera mon séjour à Harrenhal, Nan, tu seras mon page"},
-  {"subject": "arya-stark", "type": "trait", "text": "Récite chaque soir les noms des gens qu'elle veut voir morts ; elle exècre ser Amory.", "quote": "La dernière mort doit compter"},
-  {"subject": "tourte-chaude", "type": "trait", "text": "Marmiton qui a peur du noir et refuse de s'enfuir, estimant qu'on est mieux à Harrenhal que dans les bois.", "quote": "Je veux pas m’enfuir"},
-  {"subject": "zyeux-roses", "type": "trait", "text": "S'appelle en réalité Mebble ; chassieux et ivrogne, il s'endort ivre chaque soir et menace sans jamais frapper.", "quote": "Il avait beau se nommer Mebble, tout le monde l’appelait Zyeux-roses à cause de sa chassie."},
-  {"subject": "zyeux-roses", "type": "événement", "text": "Au matin annonce que les Pitres Sanglants ont tué beaucoup d'hommes de ser Amory et qu'un nouveau lord, venu du Nord, arrive le soir même avec toute son armée.", "quote": "Le nouveau lord sera là d’ici ce soir avec toute son armée."},
-  {"subject": "amory-lorch", "type": "statut", "text": "Gouverneur d'Harrenhal par la volonté de lord Tywin ; il fait jeter les prisonniers sous la tour de la Veuve et déteste Varshé Hèvre.", "quote": "C’est à moi que lord Tywin a confié le gouvernement d’Harrenhal"},
-  {"subject": "amory-lorch", "type": "statut", "text": "Après le départ de l'armée, la garnison est réduite à une centaine d'hommes pour un château immense.", "quote": "La garnison se composait au pis d’une centaine d’hommes"},
-  {"subject": "amory-lorch", "type": "événement", "text": "Tombé aux mains des Pitres Sanglants, il est exhibé nu devant Roose Bolton et Varshé Hèvre, puis précipité dans la fosse à l'ours par Huppé le Louf.", "quote": "le Louf le précipite dans la fosse à l’ours"},
-  {"subject": "varshe-hevre", "type": "trait", "text": "Porte un heaume caprin ; sa langue épaisse lui fait zézayer.", "quote": "d’une voix compacte et baveuse comme si sa langue était trop grosse pour sa bouche"},
-  {"subject": "varshe-hevre", "type": "rumeur", "text": "Selon Hèvre, ses Braves Compaings ont taillé en pièces l'avant-garde de Roose Bolton qui voulait traverser la rivière, et capturé Glover et ser Aenys Frey.", "quote": "Roof Bolton foulait traferfer la rifière, mes Brafes Compaings ont taillé en pièfes fon afant-garde."},
-  {"subject": "varshe-hevre", "type": "événement", "text": "Remet Harrenhal à Roose Bolton à son arrivée : « Harrenhal est à vous ». Glover, de son côté, évoque une visite d'Hèvre au camp de lord Bolton.", "quote": "Harrenhal est à fous, meffire."},
-  {"subject": "robett-glover", "type": "statut", "text": "Seigneur du Nord, d'abord prisonnier à l'emblème du poing brandi, il proteste qu'on leur avait promis un traitement honorable ; libéré, il se présente à Jaqen et à Arya.", "quote": "On nous avait promis de nous traiter avec honneur"},
-  {"subject": "robett-glover", "type": "relation", "text": "Ignore d'où viennent ses libérateurs : il croit qu'ils sont de la compagnie de Hèvre, et Rorge lui répond être désormais des Braves Compaings.", "quote": "Vous n’escortiez pas Hèvre, lors de sa visite au camp de lord Bolton."},
-  {"subject": "robett-glover", "type": "événement", "text": "Après la prise du château, baigné et rhabillé de neuf, il est présenté à Roose Bolton avec ser Aenys Frey.", "quote": "Baignés de frais et proprement vêtus de pourpoints et de manteaux neufs arrivèrent à leur tour Robett Glover et ser Aenys Frey."},
-  {"subject": "captifs-du-nord", "type": "statut", "text": "Plus d'une centaine de prisonniers aux emblèmes du Nord (Cerwyn, Karstark, Glover, entre autres), enchaînés et fouettés.", "quote": "Des gens du Nord. Des vassaux de Père – et de Robb."},
-  {"subject": "pitres-sanglants", "type": "événement", "text": "Escortent des chars de butin et un ours noir en cage ; selon Zyeux-roses, ils ont tué de nombreux hommes de ser Amory dans la nuit.", "quote": "C’est leurs Pitres Sanglants qu’z-y ont zigouillé tout plein de monde, à ser Amory, dans leurs pieux, même"},
-  {"subject": "gendry", "type": "statut", "text": "Refuse de s'évader ou d'aider à libérer les prisonniers : il juge qu'un forgeron sert qui il doit et reste apprenti à Harrenhal.", "quote": "Je resterai ici."},
-  {"subject": "gendry", "type": "trait", "text": "Refuse aussi de fabriquer une épée pour Arya ; il se dit simple apprenti forgeron.", "quote": "Je suis qu’apprenti forgeron."},
-  {"subject": "ben-poucenoir", "type": "trait", "text": "Vieux forgeron arrivé enfant à Harrenhal, il a forgé pour lady Whent, son père et lord Lothston, et pense qu'une épée est toujours une épée, quel que soit le maître.", "quote": "Qu’une épée est toujours une épée, un heaume toujours un heaume"},
-  {"subject": "lucan", "type": "trait", "text": "Selon Gendry, il est un assez bon maître.", "quote": "Lucan est un assez bon maître."},
-  {"subject": "lord-lothston", "type": "statut", "text": "Tenait Harrenhal avant les Whent.", "quote": "lord Lothston, qui tenait Harrenhal avant les Whent"},
-  {"subject": "jaqen-h-ghar", "type": "événement", "text": "Sait que la petite se nomme aussi Arry et Arya ; il lui jure par tous les dieux d'exécuter le nom qu'elle prononcera.", "quote": "Certains êtres ont des tas de noms. Belette. Arry. Arya."},
-  {"subject": "jaqen-h-ghar", "type": "statut", "text": "Se présente avec Rorge et Mordeur comme de la cité libre de Lorath, jadis.", "quote": "Un homme a l’honneur d’être Jaqen H’ghar, de la cité libre de Lorath, jadis."},
-  {"subject": "jaqen-h-ghar", "type": "événement", "text": "Après la libération, il change de visage d'un geste de la main (joues, yeux, nez, cicatrice, chevelure) et dit que son temps est fini et que Jaqen est mort ; il part.", "quote": "Il se passa la main sur la figure depuis le front jusqu’au menton et, lorsqu’il la retira, il se métamorphosa."},
-  {"subject": "jaqen-h-ghar", "type": "trait", "text": "Invite Arya à l'accompagner de l'autre côté du détroit pour apprendre à changer de visage et de nom.", "quote": "Pour apprendre, il te faudrait m’accompagner."},
-  {"subject": "rorge", "type": "événement", "text": "Participe au massacre des gardes, puis se dit, interrogé par Glover, désormais des Braves Compaings.", "quote": "Main’nant, oui."},
-  {"subject": "rorge", "type": "trait", "text": "Porte un heaume de fer dont le nasal cache à demi le trou à la place de son nez.", "quote": "Rorge arborait le heaume de fer dont le nasal dissimulait à demi le trou de sa trogne."},
-  {"subject": "mordeur", "type": "trait", "text": "Brise la nuque des gardes à mains nues et ronge les doigts d'un cadavre ; il sifflote comme une brute.", "quote": "Mordeur lui rongeait les doigts."},
-  {"subject": "gardes-de-la-tour-de-la-veuve", "type": "événement", "text": "Les huit gardes du cachot, brûlés par la soupe, sont massacrés par Rorge, Mordeur et Jaqen.", "quote": "Huit gardes, compta Arya."},
-  {"subject": "huppe-le-louf", "type": "trait", "text": "Mercenaire à demi dément qui promène des têtes tranchées et répète la plaisanterie de la soupe à la belette ; il a la réputation d'avoir tué un homme que ses farces n'amusaient pas.", "quote": "Il était à demi dément, et il passait pour avoir trucidé un type que ses farces ne faisaient pas rire."},
-  {"subject": "huppe-le-louf", "type": "événement", "text": "Traîne Arya devant le nouveau maître du château en l'appelant « la belette qui fit la soupe ».", "quote": "voici la belette qui fit la soupe !"},
-  {"subject": "roose-bolton", "type": "statut", "text": "Nouveau maître d'Harrenhal et sire de Fort-Terreur ; traits communs, pas de barbe, regard d'une pâleur de glace, maille noire et manteau rose crotté.", "quote": "Il avait des traits communs, pas de barbe et une laideur quelconque où seule vous frappait la pâleur bizarre du regard."},
-  {"subject": "roose-bolton", "type": "trait", "text": "Parle d'une voix très douce, croit au secret de la longévité par les sangsues et fait d'Arya son page.", "quote": "L’usage fréquent des sangsues est le secret de la longévité."},
-  {"subject": "roose-bolton", "type": "événement", "text": "Fait affaler le lion Lannister et la manticore de ser Amory et hisser l'écorché de Fort-Terreur et le loup-garou Stark sur la conciergerie.", "quote": "hissèrent à la place l’écorché de Fort-Terreur et le loup-garou Stark"},
-  {"subject": "syrio-forel", "type": "trait", "text": "Avait appris à Arya que les ténèbres ne sont pas forcément hostiles.", "quote": "Syrio lui avait dit, jadis, que les ténèbres n’étaient pas forcément hostiles"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "A quitté Harrenhal avec son armée ; les portes ne se sont plus ouvertes depuis.", "quote": "Les portes d’Harrenhal ne s’étaient pas ouvertes depuis le matin du départ de lord Tywin et de son armée."}
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Se faufile la nuit hors des cuisines sans bougie ; Syrio lui a appris que les ténèbres n'étaient pas hostiles, et elle se voit comme le fantôme d'Harrenhal.",
+   "quote": "le fantôme d’Harrenhal, c’est moi."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Pratique en secret les bottes de Syrio avec une épée de bruyère improvisée, cachée sous une cascade du bois sacré.",
+   "quote": "elle l’avait bricolée elle-même en épluchant les barbes d’un balai"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Dit avoir été un mouton puis une souris, et croit que Jaqen lui a rendu sa bravoure ; elle redoute de redevenir une souris une fois sa dernière mort utilisée.",
+   "quote": "J’étais un mouton, puis j’ai été une souris, je ne savais rien faire d’autre que me cacher."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Prie les anciens dieux dans le bois sacré pour libérer les hommes du Nord et tuer ser Amory, puis leur reproche d'avoir abandonné son père.",
+   "quote": "N’empêche que les anciens dieux l’avaient abandonné."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Nomme Jaqen H'ghar lui-même comme troisième mort pour le forcer à libérer les prisonniers, puis retire ce nom quand il accepte d'aider.",
+   "quote": "lui souffla : « C’est Jaqen H’ghar. »"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Aide à faire monter la soupe vers la tour de la Veuve et assiste au massacre des huit gardes ; Jaqen lui fait essuyer la lame ensanglantée sur son sarrau.",
+   "quote": "Une petite aussi doit être ensanglantée. Ceci est son œuvre."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Jaqen la dit quitte : trois morts ont été payées. Elle reçoit de lui une pièce de fer et la formule valar morghulis, à présenter à n'importe quel homme de Braavos si elle veut le retrouver.",
+   "quote": "donne cette pièce à n’importe quel homme de Braavos en lui disant ces simples mots : valar morghulis"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle a dix ans ; devant le nouveau seigneur d'Harrenhal elle se donne le nom de Nymeria, dit Nan, et devient son page à table et dans ses appartements.",
+   "quote": "Tant que durera mon séjour à Harrenhal, Nan, tu seras mon page"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Récite chaque soir les noms des gens qu'elle veut voir morts ; elle exècre ser Amory.",
+   "quote": "La dernière mort doit compter"
+  },
+  {
+   "subject": "tourte-chaude",
+   "type": "trait",
+   "text": "Marmiton qui a peur du noir et refuse de s'enfuir, estimant qu'on est mieux à Harrenhal que dans les bois.",
+   "quote": "Je veux pas m’enfuir"
+  },
+  {
+   "subject": "zyeux-roses",
+   "type": "trait",
+   "text": "S'appelle en réalité Mebble ; chassieux et ivrogne, il s'endort ivre chaque soir et menace sans jamais frapper.",
+   "quote": "Il avait beau se nommer Mebble, tout le monde l’appelait Zyeux-roses à cause de sa chassie."
+  },
+  {
+   "subject": "zyeux-roses",
+   "type": "événement",
+   "text": "Au matin annonce que les Pitres Sanglants ont tué beaucoup d'hommes de ser Amory et qu'un nouveau lord, venu du Nord, arrive le soir même avec toute son armée.",
+   "quote": "Le nouveau lord sera là d’ici ce soir avec toute son armée."
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "statut",
+   "text": "Gouverneur d'Harrenhal par la volonté de lord Tywin ; il fait jeter les prisonniers sous la tour de la Veuve et déteste Varshé Hèvre.",
+   "quote": "C’est à moi que lord Tywin a confié le gouvernement d’Harrenhal"
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "statut",
+   "text": "Après le départ de l'armée, la garnison est réduite à une centaine d'hommes pour un château immense.",
+   "quote": "La garnison se composait au pis d’une centaine d’hommes"
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "événement",
+   "text": "Tombé aux mains des Pitres Sanglants, il est exhibé nu devant Roose Bolton et Varshé Hèvre, puis précipité dans la fosse à l'ours par Huppé le Louf.",
+   "quote": "le Louf le précipite dans la fosse à l’ours"
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "trait",
+   "text": "Porte un heaume caprin ; sa langue épaisse lui fait zézayer.",
+   "quote": "d’une voix compacte et baveuse comme si sa langue était trop grosse pour sa bouche"
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "rumeur",
+   "text": "Selon Hèvre, ses Braves Compaings ont taillé en pièces l'avant-garde de Roose Bolton qui voulait traverser la rivière, et capturé Glover et ser Aenys Frey.",
+   "quote": "Roof Bolton foulait traferfer la rifière, mes Brafes Compaings ont taillé en pièfes fon afant-garde."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "événement",
+   "text": "Remet Harrenhal à Roose Bolton à son arrivée : « Harrenhal est à vous ». Glover, de son côté, évoque une visite d'Hèvre au camp de lord Bolton.",
+   "quote": "Harrenhal est à fous, meffire."
+  },
+  {
+   "subject": "robett-glover",
+   "type": "statut",
+   "text": "Seigneur du Nord, d'abord prisonnier à l'emblème du poing brandi, il proteste qu'on leur avait promis un traitement honorable ; libéré, il se présente à Jaqen et à Arya.",
+   "quote": "On nous avait promis de nous traiter avec honneur"
+  },
+  {
+   "subject": "robett-glover",
+   "type": "relation",
+   "text": "Ignore d'où viennent ses libérateurs : il croit qu'ils sont de la compagnie de Hèvre, et Rorge lui répond être désormais des Braves Compaings.",
+   "quote": "Vous n’escortiez pas Hèvre, lors de sa visite au camp de lord Bolton."
+  },
+  {
+   "subject": "robett-glover",
+   "type": "événement",
+   "text": "Après la prise du château, baigné et rhabillé de neuf, il est présenté à Roose Bolton avec ser Aenys Frey.",
+   "quote": "Baignés de frais et proprement vêtus de pourpoints et de manteaux neufs arrivèrent à leur tour Robett Glover et ser Aenys Frey."
+  },
+  {
+   "subject": "captifs-du-nord",
+   "type": "statut",
+   "text": "Plus d'une centaine de prisonniers aux emblèmes du Nord (Cerwyn, Karstark, Glover, entre autres), enchaînés et fouettés.",
+   "quote": "Des gens du Nord. Des vassaux de Père – et de Robb."
+  },
+  {
+   "subject": "pitres-sanglants",
+   "type": "événement",
+   "text": "Escortent des chars de butin et un ours noir en cage ; selon Zyeux-roses, ils ont tué de nombreux hommes de ser Amory dans la nuit.",
+   "quote": "C’est leurs Pitres Sanglants qu’z-y ont zigouillé tout plein de monde, à ser Amory, dans leurs pieux, même"
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "Refuse de s'évader ou d'aider à libérer les prisonniers : il juge qu'un forgeron sert qui il doit et reste apprenti à Harrenhal.",
+   "quote": "Je resterai ici."
+  },
+  {
+   "subject": "gendry",
+   "type": "trait",
+   "text": "Refuse aussi de fabriquer une épée pour Arya ; il se dit simple apprenti forgeron.",
+   "quote": "Je suis qu’apprenti forgeron."
+  },
+  {
+   "subject": "ben-poucenoir",
+   "type": "trait",
+   "text": "Vieux forgeron arrivé enfant à Harrenhal, il a forgé pour lady Whent, son père et lord Lothston, et pense qu'une épée est toujours une épée, quel que soit le maître.",
+   "quote": "Qu’une épée est toujours une épée, un heaume toujours un heaume"
+  },
+  {
+   "subject": "lucan",
+   "type": "trait",
+   "text": "Selon Gendry, il est un assez bon maître.",
+   "quote": "Lucan est un assez bon maître."
+  },
+  {
+   "subject": "lord-lothston",
+   "type": "statut",
+   "text": "Tenait Harrenhal avant les Whent.",
+   "quote": "lord Lothston, qui tenait Harrenhal avant les Whent"
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "événement",
+   "text": "Sait que la petite se nomme aussi Arry et Arya ; il lui jure par tous les dieux d'exécuter le nom qu'elle prononcera.",
+   "quote": "Certains êtres ont des tas de noms. Belette. Arry. Arya."
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "statut",
+   "text": "Se présente avec Rorge et Mordeur comme de la cité libre de Lorath, jadis.",
+   "quote": "Un homme a l’honneur d’être Jaqen H’ghar, de la cité libre de Lorath, jadis."
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "événement",
+   "text": "Après la libération, il change de visage d'un geste de la main (joues, yeux, nez, cicatrice, chevelure) et dit que son temps est fini et que Jaqen est mort ; il part.",
+   "quote": "Il se passa la main sur la figure depuis le front jusqu’au menton et, lorsqu’il la retira, il se métamorphosa."
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "trait",
+   "text": "Invite Arya à l'accompagner de l'autre côté du détroit pour apprendre à changer de visage et de nom.",
+   "quote": "Pour apprendre, il te faudrait m’accompagner."
+  },
+  {
+   "subject": "rorge",
+   "type": "événement",
+   "text": "Participe au massacre des gardes, puis se dit, interrogé par Glover, désormais des Braves Compaings.",
+   "quote": "Main’nant, oui."
+  },
+  {
+   "subject": "rorge",
+   "type": "trait",
+   "text": "Porte un heaume de fer dont le nasal cache à demi le trou à la place de son nez.",
+   "quote": "Rorge arborait le heaume de fer dont le nasal dissimulait à demi le trou de sa trogne."
+  },
+  {
+   "subject": "mordeur",
+   "type": "trait",
+   "text": "Brise la nuque des gardes à mains nues et ronge les doigts d'un cadavre ; il sifflote comme une brute.",
+   "quote": "Mordeur lui rongeait les doigts."
+  },
+  {
+   "subject": "gardes-de-la-tour-de-la-veuve",
+   "type": "événement",
+   "text": "Les huit gardes du cachot, brûlés par la soupe, sont massacrés par Rorge, Mordeur et Jaqen.",
+   "quote": "Huit gardes, compta Arya."
+  },
+  {
+   "subject": "huppe-le-louf",
+   "type": "trait",
+   "text": "Mercenaire à demi dément qui promène des têtes tranchées et répète la plaisanterie de la soupe à la belette ; il a la réputation d'avoir tué un homme que ses farces n'amusaient pas.",
+   "quote": "Il était à demi dément, et il passait pour avoir trucidé un type que ses farces ne faisaient pas rire."
+  },
+  {
+   "subject": "huppe-le-louf",
+   "type": "événement",
+   "text": "Traîne Arya devant le nouveau maître du château en l'appelant « la belette qui fit la soupe ».",
+   "quote": "voici la belette qui fit la soupe !"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Nouveau maître d'Harrenhal et sire de Fort-Terreur ; traits communs, pas de barbe, regard d'une pâleur de glace, maille noire et manteau rose crotté.",
+   "quote": "Il avait des traits communs, pas de barbe et une laideur quelconque où seule vous frappait la pâleur bizarre du regard."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "trait",
+   "text": "Parle d'une voix très douce, croit au secret de la longévité par les sangsues et fait d'Arya son page.",
+   "quote": "L’usage fréquent des sangsues est le secret de la longévité."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Fait affaler le lion Lannister et la manticore de ser Amory et hisser l'écorché de Fort-Terreur et le loup-garou Stark sur la conciergerie.",
+   "quote": "hissèrent à la place l’écorché de Fort-Terreur et le loup-garou Stark"
+  },
+  {
+   "subject": "syrio-forel",
+   "type": "trait",
+   "text": "Avait appris à Arya que les ténèbres ne sont pas forcément hostiles.",
+   "quote": "Syrio lui avait dit, jadis, que les ténèbres n’étaient pas forcément hostiles"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "A quitté Harrenhal avec son armée ; les portes ne se sont plus ouvertes depuis.",
+   "quote": "Les portes d’Harrenhal ne s’étaient pas ouvertes depuis le matin du départ de lord Tywin et de son armée."
+  }
  ],
  "houses": [
-  {"id": "glover", "fact": "Un Glover figure parmi les prisonniers ; il est de Motte-la-Forêt.", "quote": "Il y a un Glover, de Motte-la-Forêt.", "seat": "motte-la-foret"},
-  {"id": "glover", "fact": "Emblème d'argent : un poing brandi.", "quote": "il avait pour emblème, et d’argent, un poing brandi, au lieu du lion d’or"},
-  {"id": "cerwyn", "fact": "Emblème : la hache de guerre.", "quote": "La hache de guerre est Cerwyn, et le soleil blanc sur champ noir Karstark."},
-  {"id": "karstark", "fact": "Emblème : un soleil blanc sur champ noir.", "quote": "La hache de guerre est Cerwyn, et le soleil blanc sur champ noir Karstark."},
-  {"id": "lorch", "fact": "Ser Amory a une manticore noire pour emblème personnel.", "quote": "la manticore noire personnelle de ser Amory"},
-  {"id": "bolton", "fact": "Emblème : un écorché de Fort-Terreur ; le sire de Fort-Terreur siège désormais à Harrenhal.", "quote": "l’écorché de Fort-Terreur"},
-  {"id": "whent", "fact": "Les Whent ont tenu Harrenhal après lord Lothston.", "quote": "lord Lothston, qui tenait Harrenhal avant les Whent", "seat": "harrenhal"},
-  {"id": "lothston", "fact": "Lord Lothston tenait Harrenhal avant les Whent.", "quote": "lord Lothston, qui tenait Harrenhal avant les Whent", "seat": "harrenhal"}
+  {
+   "id": "glover",
+   "fact": "Un Glover figure parmi les prisonniers ; il est de Motte-la-Forêt.",
+   "quote": "Il y a un Glover, de Motte-la-Forêt.",
+   "seat": "motte-la-foret"
+  },
+  {
+   "id": "glover",
+   "fact": "Emblème d'argent : un poing brandi.",
+   "quote": "il avait pour emblème, et d’argent, un poing brandi, au lieu du lion d’or"
+  },
+  {
+   "id": "cerwyn",
+   "fact": "Emblème : la hache de guerre.",
+   "quote": "La hache de guerre est Cerwyn, et le soleil blanc sur champ noir Karstark."
+  },
+  {
+   "id": "karstark",
+   "fact": "Emblème : un soleil blanc sur champ noir.",
+   "quote": "La hache de guerre est Cerwyn, et le soleil blanc sur champ noir Karstark."
+  },
+  {
+   "id": "lorch",
+   "fact": "Ser Amory a une manticore noire pour emblème personnel.",
+   "quote": "la manticore noire personnelle de ser Amory"
+  },
+  {
+   "id": "bolton",
+   "fact": "Emblème : un écorché de Fort-Terreur ; le sire de Fort-Terreur siège désormais à Harrenhal.",
+   "quote": "l’écorché de Fort-Terreur"
+  },
+  {
+   "id": "whent",
+   "fact": "Les Whent ont tenu Harrenhal après lord Lothston.",
+   "quote": "lord Lothston, qui tenait Harrenhal avant les Whent",
+   "seat": "harrenhal"
+  },
+  {
+   "id": "lothston",
+   "fact": "Lord Lothston tenait Harrenhal avant les Whent.",
+   "quote": "lord Lothston, qui tenait Harrenhal avant les Whent",
+   "seat": "harrenhal"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Les « Braves Compaings » de Varshé Hèvre et les « Pitres Sanglants » semblent désigner la même compagnie de mercenaires.", "subjects": ["braves-compaings", "pitres-sanglants", "varshe-hevre"], "evidence": ["B2C47"], "note": "Le chapitre ne le dit pas explicitement."}
+  {
+   "text": "Les « Braves Compaings » de Varshé Hèvre et les « Pitres Sanglants » semblent désigner la même compagnie de mercenaires.",
+   "subjects": [
+    "braves-compaings",
+    "pitres-sanglants",
+    "varshe-hevre"
+   ],
+   "evidence": [
+    "B2C47"
+   ],
+   "note": "Le chapitre ne le dit pas explicitement."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Ned est le père d'Arya.",
+   "quote": "N’empêche que les anciens dieux l’avaient abandonné."
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Robb est le frère d'Arya.",
+   "quote": "N’empêche que les anciens dieux l’avaient abandonné."
+  }
+ ]
 }

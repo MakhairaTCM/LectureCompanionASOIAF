@@ -7,96 +7,582 @@
  "summary_short": "Le roi Robert arrive à Winterfell et se recueille avec Ned dans la crypte devant la tombe de Lyanna. Il lui propose de devenir Main du Roi et de fiancer Sansa à son fils Joff.",
  "summary": "Le roi Robert entre à Winterfell avec trois cents cavaliers, la reine Cersei, ses enfants, ser Jaime Lannister, Sandor Clegane et Tyrion Lannister. Ned le trouve très changé : l'ancien guerrier a pris beaucoup de poids. Robert demande aussitôt à descendre dans la crypte des Stark, où reposent lord Richard Stark, son fils Brandon et sa fille Lyanna, que Robert devait épouser. Ned se souvient de la mort de Lyanna et de la promesse qu'elle lui a arrachée ; Robert rappelle qu'il a tué Rhaegar au Trident pour la venger. Ils parlent de la mort de Jon Arryn et de sa veuve Lysa, partie aux Eyrié avec son fils contre la volonté du roi. Robert refuse au fils de Jon Arryn le titre de gouverneur de l'Est. Il se plaint du poids du pouvoir, puis demande à Ned d'être sa Main et propose de marier Sansa à son fils Joff. Ned demande à réfléchir et à consulter sa femme, saisi de sombres pressentiments.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell, la crypte", "role": "principal", "precision": "exacte", "quote": "Votre Majesté se trouve chez elle à Winterfell."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "destination", "precision": "exacte", "note": "Robert veut que Ned l'y suive", "quote": "Je veux que tu me suives à Port-Réal"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "A Hautjardin, nos champs de roses jaunes s’étendent à perte de vue."},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "Même à Accalmie, il fait si chaud"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "pour ainsi dire pas d’auberge passable au nord du Neck"},
-  {"place_id": "iles-de-fer", "name": "les îles de Fer", "role": "souvenir", "precision": "zone", "note": "rébellion de Balon Greyjoy, neuf ans plus tôt", "quote": "la rébellion de Balon Greyjoy, roi autoproclamé des îles de Fer"},
-  {"place_id": "gue-du-trident", "name": "le gué du Trident", "role": "souvenir", "precision": "zone", "note": "Robert y a tué Rhaegar", "quote": "lorsqu’ils s’étaient rencontrés au gué du Trident"},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "mentionné", "precision": "exacte", "quote": "elle a emmené son fils aux Eyrié"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "conjointement avec Tywin Lannister, à Castral Roc"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "son mariage avec Catelyn Tully de Vivesaigues"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Ça fait combien de temps qu’il tient, le Mur ?"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell, la crypte",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Votre Majesté se trouve chez elle à Winterfell."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "note": "Robert veut que Ned l'y suive",
+   "quote": "Je veux que tu me suives à Port-Réal"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A Hautjardin, nos champs de roses jaunes s’étendent à perte de vue."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Même à Accalmie, il fait si chaud"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "pour ainsi dire pas d’auberge passable au nord du Neck"
+  },
+  {
+   "place_id": "iles-de-fer",
+   "name": "les îles de Fer",
+   "role": "souvenir",
+   "precision": "zone",
+   "note": "rébellion de Balon Greyjoy, neuf ans plus tôt",
+   "quote": "la rébellion de Balon Greyjoy, roi autoproclamé des îles de Fer"
+  },
+  {
+   "place_id": "gue-du-trident",
+   "name": "le gué du Trident",
+   "role": "souvenir",
+   "precision": "zone",
+   "note": "Robert y a tué Rhaegar",
+   "quote": "lorsqu’ils s’étaient rencontrés au gué du Trident"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "elle a emmené son fils aux Eyrié"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "conjointement avec Tywin Lannister, à Castral Roc"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "son mariage avec Catelyn Tully de Vivesaigues"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ça fait combien de temps qu’il tient, le Mur ?"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "eddard-stark", "name": "Ned", "present": true, "role": "POV, se voit offrir la charge de Main du Roi"},
-  {"id": "robert-baratheon", "name": "Robert", "present": true, "role": "roi, en visite à Winterfell"},
-  {"id": "cersei-lannister", "name": "Cersei Lannister", "present": true, "role": "reine"},
-  {"id": "jaime-lannister", "name": "ser Jaime Lannister", "present": true, "role": "chevalier de la suite royale"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane", "present": true, "role": "de la suite royale"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister le Lutin", "present": true, "role": "de la suite royale"},
-  {"id": "prince-heritier", "name": "le prince héritier", "present": true, "role": "joli garçon de la suite royale"},
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "accueille le roi"},
-  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "sœur morte de Ned, promise de Robert"},
-  {"id": "brandon-stark", "name": "Brandon", "present": false, "role": "frère aîné mort de Ned"},
-  {"id": "richard-stark", "name": "Lord Richard Stark", "present": false, "role": "père mort de Ned"},
-  {"id": "aerys-targaryen", "name": "Aerys Targaryen le Dément", "present": false, "role": "a fait étrangler Brandon"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "tué par Robert au Trident"},
-  {"id": "howland-reed", "name": "Howland Reed", "present": false, "role": "petit échanson, souvenir de Ned"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "ancienne Main du Roi, mort"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "sœur de Catelyn, veuve de Jon Arryn"},
-  {"id": "fils-jon-arryn", "name": "son fils", "present": false, "role": "fils de Jon Arryn, seigneur des Eyrié"},
-  {"id": "tywin-lannister", "name": "Tywin Lannister", "present": false, "role": "devait prendre le fils de Jon Arryn pour pupille"},
-  {"id": "balon-greyjoy", "name": "Balon Greyjoy", "present": false, "role": "roi autoproclamé des îles de Fer, vaincu"},
-  {"id": "theon-greyjoy", "name": "Theon", "present": false, "role": "otage et pupille de Ned"},
-  {"id": "benjen-stark", "name": "Benjen", "present": false, "role": "frère de Ned"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "fille de Ned, proposée en mariage"},
-  {"id": "joff", "name": "Joff", "present": false, "role": "fils de Robert, proposé pour Sansa"}
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": true,
+   "role": "POV, se voit offrir la charge de Main du Roi"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": true,
+   "role": "roi, en visite à Winterfell"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei Lannister",
+   "present": true,
+   "role": "reine"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime Lannister",
+   "present": true,
+   "role": "chevalier de la suite royale"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane",
+   "present": true,
+   "role": "de la suite royale"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister le Lutin",
+   "present": true,
+   "role": "de la suite royale"
+  },
+  {
+   "id": "prince-heritier",
+   "name": "le prince héritier",
+   "present": true,
+   "role": "joli garçon de la suite royale"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "accueille le roi"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "sœur morte de Ned, promise de Robert"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon",
+   "present": false,
+   "role": "frère aîné mort de Ned"
+  },
+  {
+   "id": "richard-stark",
+   "name": "Lord Richard Stark",
+   "present": false,
+   "role": "père mort de Ned"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys Targaryen le Dément",
+   "present": false,
+   "role": "a fait étrangler Brandon"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "tué par Robert au Trident"
+  },
+  {
+   "id": "howland-reed",
+   "name": "Howland Reed",
+   "present": false,
+   "role": "petit échanson, souvenir de Ned"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "ancienne Main du Roi, mort"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn, veuve de Jon Arryn"
+  },
+  {
+   "id": "fils-jon-arryn",
+   "name": "son fils",
+   "present": false,
+   "role": "fils de Jon Arryn, seigneur des Eyrié"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "Tywin Lannister",
+   "present": false,
+   "role": "devait prendre le fils de Jon Arryn pour pupille"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Balon Greyjoy",
+   "present": false,
+   "role": "roi autoproclamé des îles de Fer, vaincu"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": false,
+   "role": "otage et pupille de Ned"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen",
+   "present": false,
+   "role": "frère de Ned"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "fille de Ned, proposée en mariage"
+  },
+  {
+   "id": "joff",
+   "name": "Joff",
+   "present": false,
+   "role": "fils de Robert, proposé pour Sansa"
+  }
  ],
  "facts": [
-  {"subject": "eddard-stark", "type": "relation", "text": "A combattu aux côtés de Robert pour conquérir la couronne il y a quinze ans, puis contre la rébellion de Balon Greyjoy il y a neuf ans.", "quote": "Quinze années s’étaient éco ulées depuis les chevauchées, botte à botte, pour la conquête de la couronne."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Était auprès de sa sœur Lyanna quand elle est morte et lui a fait une promesse ; il lui apporte des fleurs dans la crypte.", "quote": "Je me trouvais auprès d’elle quand elle est morte, rappela Ned."},
-  {"subject": "eddard-stark", "type": "relation", "text": "Se méfie profondément de lord Tywin Lannister.", "quote": "plus volontiers confié la tutelle d’un enfant à une vipère cornue qu’à lord Lannister"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Robert lui propose de devenir Main du Roi, deuxième charge des Sept Couronnes. Ned, qui ne le souhaite pas, demande à réfléchir et à consulter sa femme.", "quote": "Lord Eddard Stark, je souhaiterais vous faire Main du Roi."},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Ancien sire d'Accalmie, très grand, autrefois guerrier redoutable armé d'une masse ; il a pris au moins cent livres et porte une barbe noire.", "quote": "Il avait pour le moins pris cent livres"},
-  {"subject": "robert-baratheon", "type": "relation", "text": "Devait épouser Lyanna Stark ; il l'aime encore et a juré de tuer Rhaegar pour la venger.", "quote": "J’avais juré de tuer Rhaegar pour la venger."},
-  {"subject": "robert-baratheon", "type": "relation", "text": "Montre de l'aigreur envers la reine.", "quote": "Les Autres emportent ma femme !"},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Trouve le règne ennuyeux et se dit entouré d'imbéciles et de flagorneurs.", "quote": "il est mille fois plus dur de régner que de conquérir un trône"},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Propose de fiancer son fils Joff à Sansa pour unir les maisons Baratheon et Stark.", "quote": "Mon Joff et ta Sansa uniront no s maisons de même que nous l’aurions fait, Lyanna et moi."},
-  {"subject": "robert-baratheon", "type": "statut", "text": "Refuse que le fils de Jon Arryn hérite du titre de gouverneur de l'Est.", "quote": "Un simple enfant ne saurait tenir l’Est."},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Voyage dans un énorme carrosse tiré par quarante chevaux ; voulait se restaurer avant la crypte, mais Jaime et le roi la font taire.", "quote": "une pression discrète de Jaime sur son bras et un simple regard du roi la réduisirent au silence"},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Chevalier très blond, de la suite du roi.", "quote": "A son insolente blondeur d’or martelé se repéraient ici ser Jaime Lannister"},
-  {"subject": "sandor-clegane", "type": "trait", "text": "A le visage horriblement brûlé.", "quote": "Sandor Clegane à son effroyable figure brûlée"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Nain surnommé le Lutin.", "quote": "Quant à ce nabot rabougri derrière, il s’agissait, bien entendu, de Tyrion Lannister le Lutin."},
-  {"subject": "prince-heritier", "type": "trait", "text": "Joli garçon qui chevauche avec Jaime et Sandor Clegane.", "quote": "Le joli garçon qui chevauchait à leurs côtés ne pouvait être que le prince héritier."},
-  {"subject": "catelyn-stark", "type": "relation", "text": "Était promise à Brandon Stark, mort quelques jours avant leur mariage.", "quote": "quelques jours à peine avant son mariage avec Catelyn Tully de Vivesaigues"},
-  {"subject": "lyanna-stark", "type": "événement", "text": "Sœur de Ned, morte à seize ans de fièvre ; elle a demandé à reposer à Winterfell près de son père et de Brandon.", "quote": "Elle souhaitait revenir chez elle, ici, près de Père et près de Brandon."},
-  {"subject": "brandon-stark", "type": "événement", "text": "Frère aîné et héritier de Ned, étranglé à vingt ans sur ordre d'Aerys Targaryen.", "quote": "Brandon avait péri à l’âge de vingt ans"},
-  {"subject": "richard-stark", "type": "événement", "text": "Père de Ned, enterré dans la crypte ; Aerys l'a forcé à assister au supplice de Brandon.", "quote": "avait contraint Richard d’assister au supplice"},
-  {"subject": "aerys-targaryen", "type": "événement", "text": "A fait étrangler Brandon Stark.", "quote": "Etranglé sur ordre d’Aerys Targaryen le Dément"},
-  {"subject": "rhaegar", "type": "événement", "text": "Tué par Robert au gué du Trident ; il portait une armure noire ornée d'un dragon tricéphale en rubis. Robert lui impute un crime envers Lyanna.", "quote": "jusqu’au moment où Robert ajusta un coup foudroyant qui pulvérisa le dragon"},
-  {"subject": "howland-reed", "type": "événement", "text": "Petit échanson qui, dit-on, a dû dénouer les mains de Ned et de Lyanna morte.", "quote": "le petit échanson Howland Reed avait, paraît-il, dû dénouer leurs mains"},
-  {"subject": "jon-arryn", "type": "événement", "text": "Mort deux semaines après un tournoi donné pour la fête du fils de Robert, d'un mal qui lui brûlait les entrailles.", "quote": "Et il s’éteignait deux semaines après."},
-  {"subject": "jon-arryn", "type": "trait", "text": "Était seigneur des Eyrié, gouverneur de l'Est et Main du Roi.", "quote": "Il servait à la fois comme seigneur des Eyrié, comme gouverneur de l’Est et comme Main du Roi."},
-  {"subject": "lysa", "type": "événement", "text": "Bouleversée par la mort de son mari, elle a refusé que lord Tywin élève son fils et s'est enfuie de nuit aux Eyrié avec lui.", "quote": "elle s’est enfuie comme une voleuse, en pleine nuit"},
-  {"subject": "fils-jon-arryn", "type": "trait", "text": "Six ans, maladif, seigneur des Eyrié ; il porte le prénom du roi Robert.", "quote": "Six ans, maladif, et seigneur des Eyrié."},
-  {"subject": "tywin-lannister", "type": "trait", "text": "Lord de grande maison qui n'a jamais pris de pupille ; il avait consenti à élever le fils de Jon Arryn.", "quote": "Lord Tywin a déjà donné son consentement."},
-  {"subject": "balon-greyjoy", "type": "événement", "text": "Roi autoproclamé des îles de Fer ; sa rébellion a été matée il y a neuf ans par Robert et Ned.", "quote": "la rébellion de Balon Greyjoy, roi autoproclamé des îles de Fer"},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Fils de Balon Greyjoy, pris par Ned comme otage et pupille après la rébellion.", "quote": "prenait à titre d’otage et de pupille le fils de ce dernier, Theon"},
-  {"subject": "sansa-stark", "type": "trait", "text": "Onze ans ; Robert veut la fiancer à son fils.", "quote": "Sansa n’a que onze ans..."},
-  {"subject": "joff", "type": "relation", "text": "Fils du roi Robert, que celui-ci veut fiancer à Sansa.", "quote": "J’ai un fils, et toi une fille."}
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "A combattu aux côtés de Robert pour conquérir la couronne il y a quinze ans, puis contre la rébellion de Balon Greyjoy il y a neuf ans.",
+   "quote": "Quinze années s’étaient éco ulées depuis les chevauchées, botte à botte, pour la conquête de la couronne."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Était auprès de sa sœur Lyanna quand elle est morte et lui a fait une promesse ; il lui apporte des fleurs dans la crypte.",
+   "quote": "Je me trouvais auprès d’elle quand elle est morte, rappela Ned."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "Se méfie profondément de lord Tywin Lannister.",
+   "quote": "plus volontiers confié la tutelle d’un enfant à une vipère cornue qu’à lord Lannister"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Robert lui propose de devenir Main du Roi, deuxième charge des Sept Couronnes. Ned, qui ne le souhaite pas, demande à réfléchir et à consulter sa femme.",
+   "quote": "Lord Eddard Stark, je souhaiterais vous faire Main du Roi."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Ancien sire d'Accalmie, très grand, autrefois guerrier redoutable armé d'une masse ; il a pris au moins cent livres et porte une barbe noire.",
+   "quote": "Il avait pour le moins pris cent livres"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "relation",
+   "text": "Devait épouser Lyanna Stark ; il l'aime encore et a juré de tuer Rhaegar pour la venger.",
+   "quote": "J’avais juré de tuer Rhaegar pour la venger."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "relation",
+   "text": "Montre de l'aigreur envers la reine.",
+   "quote": "Les Autres emportent ma femme !"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Trouve le règne ennuyeux et se dit entouré d'imbéciles et de flagorneurs.",
+   "quote": "il est mille fois plus dur de régner que de conquérir un trône"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Propose de fiancer son fils Joff à Sansa pour unir les maisons Baratheon et Stark.",
+   "quote": "Mon Joff et ta Sansa uniront no s maisons de même que nous l’aurions fait, Lyanna et moi."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Refuse que le fils de Jon Arryn hérite du titre de gouverneur de l'Est.",
+   "quote": "Un simple enfant ne saurait tenir l’Est."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Voyage dans un énorme carrosse tiré par quarante chevaux ; voulait se restaurer avant la crypte, mais Jaime et le roi la font taire.",
+   "quote": "une pression discrète de Jaime sur son bras et un simple regard du roi la réduisirent au silence"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Chevalier très blond, de la suite du roi.",
+   "quote": "A son insolente blondeur d’or martelé se repéraient ici ser Jaime Lannister"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "A le visage horriblement brûlé.",
+   "quote": "Sandor Clegane à son effroyable figure brûlée"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Nain surnommé le Lutin.",
+   "quote": "Quant à ce nabot rabougri derrière, il s’agissait, bien entendu, de Tyrion Lannister le Lutin."
+  },
+  {
+   "subject": "prince-heritier",
+   "type": "trait",
+   "text": "Joli garçon qui chevauche avec Jaime et Sandor Clegane.",
+   "quote": "Le joli garçon qui chevauchait à leurs côtés ne pouvait être que le prince héritier."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Était promise à Brandon Stark, mort quelques jours avant leur mariage.",
+   "quote": "quelques jours à peine avant son mariage avec Catelyn Tully de Vivesaigues"
+  },
+  {
+   "subject": "lyanna-stark",
+   "type": "événement",
+   "text": "Sœur de Ned, morte à seize ans de fièvre ; elle a demandé à reposer à Winterfell près de son père et de Brandon.",
+   "quote": "Elle souhaitait revenir chez elle, ici, près de Père et près de Brandon."
+  },
+  {
+   "subject": "brandon-stark",
+   "type": "événement",
+   "text": "Frère aîné et héritier de Ned, étranglé à vingt ans sur ordre d'Aerys Targaryen.",
+   "quote": "Brandon avait péri à l’âge de vingt ans"
+  },
+  {
+   "subject": "richard-stark",
+   "type": "événement",
+   "text": "Père de Ned, enterré dans la crypte ; Aerys l'a forcé à assister au supplice de Brandon.",
+   "quote": "avait contraint Richard d’assister au supplice"
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "événement",
+   "text": "A fait étrangler Brandon Stark.",
+   "quote": "Etranglé sur ordre d’Aerys Targaryen le Dément"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "événement",
+   "text": "Tué par Robert au gué du Trident ; il portait une armure noire ornée d'un dragon tricéphale en rubis. Robert lui impute un crime envers Lyanna.",
+   "quote": "jusqu’au moment où Robert ajusta un coup foudroyant qui pulvérisa le dragon"
+  },
+  {
+   "subject": "howland-reed",
+   "type": "événement",
+   "text": "Petit échanson qui, dit-on, a dû dénouer les mains de Ned et de Lyanna morte.",
+   "quote": "le petit échanson Howland Reed avait, paraît-il, dû dénouer leurs mains"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "événement",
+   "text": "Mort deux semaines après un tournoi donné pour la fête du fils de Robert, d'un mal qui lui brûlait les entrailles.",
+   "quote": "Et il s’éteignait deux semaines après."
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "trait",
+   "text": "Était seigneur des Eyrié, gouverneur de l'Est et Main du Roi.",
+   "quote": "Il servait à la fois comme seigneur des Eyrié, comme gouverneur de l’Est et comme Main du Roi."
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Bouleversée par la mort de son mari, elle a refusé que lord Tywin élève son fils et s'est enfuie de nuit aux Eyrié avec lui.",
+   "quote": "elle s’est enfuie comme une voleuse, en pleine nuit"
+  },
+  {
+   "subject": "fils-jon-arryn",
+   "type": "trait",
+   "text": "Six ans, maladif, seigneur des Eyrié ; il porte le prénom du roi Robert.",
+   "quote": "Six ans, maladif, et seigneur des Eyrié."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Lord de grande maison qui n'a jamais pris de pupille ; il avait consenti à élever le fils de Jon Arryn.",
+   "quote": "Lord Tywin a déjà donné son consentement."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "événement",
+   "text": "Roi autoproclamé des îles de Fer ; sa rébellion a été matée il y a neuf ans par Robert et Ned.",
+   "quote": "la rébellion de Balon Greyjoy, roi autoproclamé des îles de Fer"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Fils de Balon Greyjoy, pris par Ned comme otage et pupille après la rébellion.",
+   "quote": "prenait à titre d’otage et de pupille le fils de ce dernier, Theon"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Onze ans ; Robert veut la fiancer à son fils.",
+   "quote": "Sansa n’a que onze ans..."
+  },
+  {
+   "subject": "joff",
+   "type": "relation",
+   "text": "Fils du roi Robert, que celui-ci veut fiancer à Sansa.",
+   "quote": "J’ai un fils, et toi une fille."
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Bannière : un cerf couronné sur fond d'or.", "quote": "les douze étendards d’or au cerf couronné des Baratheon"},
-  {"id": "baratheon", "fact": "Robert était sire d'Accalmie.", "quote": "le sire d’Accalmie avait l’œil clair", "seat": "accalmie"},
-  {"id": "stark", "fact": "Les seigneurs de Winterfell défunts reposent dans la crypte, une épée de fer sur les genoux pour retenir les esprits. Ils furent rois du Nord jusqu'à l'arrivée des seigneurs du dragon.", "quote": "en qualité de rois du Nord, à quelque allégeance et envers quiconque que ce fût"},
-  {"id": "arryn", "fact": "Ont toujours été gouverneurs de l'Est.", "quote": "les Arryn sont depuis toujours gouverneurs de l’Est"},
-  {"id": "greyjoy", "fact": "Balon Greyjoy s'est proclamé roi des îles de Fer et a été vaincu il y a neuf ans.", "quote": "la rébellion de Balon Greyjoy, roi autoproclamé des îles de Fer"},
-  {"id": "targaryen", "fact": "Emblème : le dragon tricéphale, porté par Rhaegar.", "quote": "le dragon tricéphale"}
+  {
+   "id": "baratheon",
+   "fact": "Bannière : un cerf couronné sur fond d'or.",
+   "quote": "les douze étendards d’or au cerf couronné des Baratheon"
+  },
+  {
+   "id": "baratheon",
+   "fact": "Robert était sire d'Accalmie.",
+   "quote": "le sire d’Accalmie avait l’œil clair",
+   "seat": "accalmie"
+  },
+  {
+   "id": "stark",
+   "fact": "Les seigneurs de Winterfell défunts reposent dans la crypte, une épée de fer sur les genoux pour retenir les esprits. Ils furent rois du Nord jusqu'à l'arrivée des seigneurs du dragon.",
+   "quote": "en qualité de rois du Nord, à quelque allégeance et envers quiconque que ce fût"
+  },
+  {
+   "id": "arryn",
+   "fact": "Ont toujours été gouverneurs de l'Est.",
+   "quote": "les Arryn sont depuis toujours gouverneurs de l’Est"
+  },
+  {
+   "id": "greyjoy",
+   "fact": "Balon Greyjoy s'est proclamé roi des îles de Fer et a été vaincu il y a neuf ans.",
+   "quote": "la rébellion de Balon Greyjoy, roi autoproclamé des îles de Fer"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Emblème : le dragon tricéphale, porté par Rhaegar.",
+   "quote": "le dragon tricéphale"
+  }
  ],
  "control": [
-  {"region": "val", "house": "arryn", "holder": "fils-jon-arryn", "text": "Le fils de Jon Arryn, six ans, est seigneur des Eyrié ; Robert ne lui laisse pas le titre de gouverneur de l'Est.", "quote": "Six ans, maladif, et seigneur des Eyrié."}
+  {
+   "region": "val",
+   "house": "arryn",
+   "holder": "fils-jon-arryn",
+   "text": "Le fils de Jon Arryn, six ans, est seigneur des Eyrié ; Robert ne lui laisse pas le titre de gouverneur de l'Est.",
+   "quote": "Six ans, maladif, et seigneur des Eyrié."
+  }
  ],
  "omens": [
-  {"text": "Ned craint que la disparition par la rouille des épées des plus anciens tombeaux ne laisse les fantômes hanter le château.", "quote": "Ned appréhendait sourdement que leur disparition ne permît aux fantômes de venir hanter le château"},
-  {"text": "Après la proposition du roi, Ned est envahi de funestes pressentiments et sent les morts à l'écoute.", "quote": "Alors, de funestes pressentiments envahirent Eddard Stark."}
+  {
+   "text": "Ned craint que la disparition par la rouille des épées des plus anciens tombeaux ne laisse les fantômes hanter le château.",
+   "quote": "Ned appréhendait sourdement que leur disparition ne permît aux fantômes de venir hanter le château"
+  },
+  {
+   "text": "Après la proposition du roi, Ned est envahi de funestes pressentiments et sent les morts à l'écoute.",
+   "quote": "Alors, de funestes pressentiments envahirent Eddard Stark."
+  }
  ],
  "reader_inferences": [
-  {"text": "Le prince héritier aperçu dans la suite royale est probablement Joff, le fils que Robert veut fiancer à Sansa.", "subjects": ["prince-heritier", "joff"], "evidence": ["B1C04"], "note": "Le chapitre ne fait pas le lien explicitement."}
+  {
+   "text": "Le prince héritier aperçu dans la suite royale est probablement Joff, le fils que Robert veut fiancer à Sansa.",
+   "subjects": [
+    "joff",
+    "prince-heritier"
+   ],
+   "evidence": [
+    "B1C04"
+   ],
+   "note": "Le chapitre ne fait pas le lien explicitement."
+  }
  ],
  "identity_links": [
-  {"from": "soeur-catelyn", "to": "lysa", "text": "La sœur de Catelyn, veuve de Jon Arryn, s'appelle Lysa.", "quote": "Catelyn s’inquiète pour sa sœur. Lysa prend la chose comment ?"}
+  {
+   "from": "soeur-catelyn",
+   "to": "lysa",
+   "text": "La sœur de Catelyn, veuve de Jon Arryn, s'appelle Lysa.",
+   "quote": "Catelyn s’inquiète pour sa sœur. Lysa prend la chose comment ?"
+  }
+ ],
+ "kinship": [
+  {
+   "a": "richard-stark",
+   "rel": "parent",
+   "b": "eddard-stark",
+   "text": "Richard est le père de Ned.",
+   "quote": "avait contraint Richard d’assister au supplice"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "lyanna-stark",
+   "text": "Lyanna est la sœur de Ned.",
+   "quote": "Je me trouvais auprès d’elle quand elle est morte, rappela Ned."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "brandon-stark",
+   "text": "Brandon est le frère aîné de Ned.",
+   "quote": "Brandon avait péri à l’âge de vingt ans"
+  },
+  {
+   "a": "brandon-stark",
+   "rel": "fiance",
+   "b": "catelyn-stark",
+   "text": "Catelyn était promise à Brandon.",
+   "quote": "quelques jours à peine avant son mariage avec Catelyn Tully de Vivesaigues"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fiance",
+   "b": "lyanna-stark",
+   "text": "Robert devait épouser Lyanna.",
+   "quote": "J’avais juré de tuer Rhaegar pour la venger."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "conjoint",
+   "b": "cersei-lannister",
+   "text": "Cersei est la femme de Robert.",
+   "quote": "Les Autres emportent ma femme !"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "joff",
+   "text": "Joff est le fils du roi Robert.",
+   "quote": "J’ai un fils, et toi une fille."
+  },
+  {
+   "a": "balon-greyjoy",
+   "rel": "parent",
+   "b": "theon-greyjoy",
+   "text": "Theon est le fils de Balon Greyjoy.",
+   "quote": "prenait à titre d’otage et de pupille le fils de ce dernier, Theon"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "theon-greyjoy",
+   "note": "pupille",
+   "text": "Ned a pris Theon comme otage et pupille.",
+   "quote": "prenait à titre d’otage et de pupille le fils de ce dernier, Theon"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "elle s’est enfuie comme une voleuse, en pleine nuit"
+  },
+  {
+   "a": "lysa",
+   "rel": "conjoint",
+   "b": "jon-arryn",
+   "note": "veuve",
+   "text": "Lysa est la veuve de Jon Arryn.",
+   "quote": "elle s’est enfuie comme une voleuse, en pleine nuit"
+  },
+  {
+   "a": "jon-arryn",
+   "rel": "parent",
+   "b": "fils-jon-arryn",
+   "text": "Fils de Jon Arryn.",
+   "quote": "Et il s’éteignait deux semaines après."
+  },
+  {
+   "a": "lysa",
+   "rel": "parent",
+   "b": "fils-jon-arryn",
+   "text": "Lysa a fui avec son fils.",
+   "quote": "elle s’est enfuie comme une voleuse, en pleine nuit"
+  }
  ]
 }

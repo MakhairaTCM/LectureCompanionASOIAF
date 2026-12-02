@@ -7,61 +7,294 @@
  "summary_short": "Daenerys fait ériger le bûcher funéraire de Khal Drogo, s'y avance avec ses trois œufs de dragon et y fait attacher Mirri Maz Duur. Elle ressort indemne du feu, avec trois dragons nés, et les Dothrakis restants s'inclinent devant elle.",
  "summary": "Les Dothrakis qui restent bâtissent un bûcher pour Drogo, avec ses trésors et un étalon sacrifié. Jorah lui fait jurer de ne pas mourir avec lui, mais Daenerys, qui se tient pour l'héritière des Targaryen, lui conserve sa foi. Elle affranchit les esclaves restants et propose à son khas de la suivre : Jhogo, Aggo et Rakharo refusent de devenir ses sang-coureurs, mais Jorah jure de la servir quoi qu'il advienne. Elle prépare le corps de Drogo, l'étend sur le bûcher avec ses trois œufs de dragon et fait lier Mirri Maz Duur parmi ses trésors. Une comète rouge se lève à l'horizon. Daenerys jette la torche, entre dans les flammes et en ressort indemne, nue et sans cheveux, avec trois dragons nés des œufs. Le khas, ses servantes et tous les Dothrakis s'agenouillent devant elle en l'appelant sang de leur sang.",
  "locations": [
-  {"place_id": "camp-collines-brunes", "name": "Le campement du khalasar", "role": "principal", "precision": "zone", "note": "Le texte ne nomme pas le lieu ; il s'agit du même terrain que dans les chapitres précédents.", "quote": "Dans ces parages de mort pourpres et calcinés, le bon bois ne se trouvait guère."},
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "mentionné", "precision": "exacte", "quote": "Personne, j’en fais serment, ne vous emmènera contre votre gré à Vaes Dothrak."},
-  {"place_id": "asshai", "name": "Asshai", "role": "mentionné", "precision": "exacte", "quote": "Il vaudrait mieux les vendre à Asshai."},
-  {"place_id": "qarth", "name": "Qarth", "role": "mentionné", "precision": "exacte", "quote": "Yi Ti, Qarth, la mer de Jade, Asshai-lès-l’Ombre"},
-  {"place_id": "mere-des-montagnes", "name": "La Mère des Montagnes", "role": "mentionné", "precision": "exacte", "quote": "la tête tournée vers la Mère des Montagnes, là-bas, au nord-est"}
+  {
+   "place_id": "camp-collines-brunes",
+   "name": "Le campement du khalasar",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Le texte ne nomme pas le lieu ; il s'agit du même terrain que dans les chapitres précédents.",
+   "quote": "Dans ces parages de mort pourpres et calcinés, le bon bois ne se trouvait guère."
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Personne, j’en fais serment, ne vous emmènera contre votre gré à Vaes Dothrak."
+  },
+  {
+   "place_id": "asshai",
+   "name": "Asshai",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il vaudrait mieux les vendre à Asshai."
+  },
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Yi Ti, Qarth, la mer de Jade, Asshai-lès-l’Ombre"
+  },
+  {
+   "place_id": "mere-des-montagnes",
+   "name": "La Mère des Montagnes",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la tête tournée vers la Mère des Montagnes, là-bas, au nord-est"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, se proclame héritière de Viserys"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "corps placé sur le bûcher funéraire"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "jure fidélité à Daenerys, premier de sa Garde Régine"},
-  {"id": "mirri-maz-duur", "name": "Mirri Maz Duur", "present": true, "role": "liée au bûcher"},
-  {"id": "jhogo", "name": "Jhogo", "present": true, "role": "refuse de devenir ko de Daenerys"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "refuse de devenir ko de Daenerys"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "promet une fidélité limitée"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante de Daenerys"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante de Daenerys"},
-  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante de Daenerys"},
-  {"id": "dothrakis-restants", "name": "les Dothrakis restants", "present": true, "role": "moins d'une centaine, s'inclinent devant Daenerys", "kind": "groupe"},
-  {"id": "dragons-de-daenerys", "name": "les trois dragons", "present": true, "role": "nés du bûcher", "kind": "groupe"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "frère mort de Daenerys"},
-  {"id": "khal-ogo", "name": "Khal Ogo", "present": false, "role": "tué par Drogo, arakh placé sur le bûcher"},
-  {"id": "aegon-le-conquerant", "name": "Aegon", "present": false, "role": "comparé à Daenerys pour la taille de son premier ost"},
-  {"id": "dosh-khaleen", "name": "le dosh khaleen", "present": false, "role": "devineresses de Vaes Dothrak", "kind": "groupe"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, se proclame héritière de Viserys"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": true,
+   "role": "corps placé sur le bûcher funéraire"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "jure fidélité à Daenerys, premier de sa Garde Régine"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "name": "Mirri Maz Duur",
+   "present": true,
+   "role": "liée au bûcher"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": true,
+   "role": "refuse de devenir ko de Daenerys"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "refuse de devenir ko de Daenerys"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "promet une fidélité limitée"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "doreah",
+   "name": "Doreah",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "dothrakis-restants",
+   "name": "les Dothrakis restants",
+   "present": true,
+   "role": "moins d'une centaine, s'inclinent devant Daenerys",
+   "kind": "groupe"
+  },
+  {
+   "id": "dragons-de-daenerys",
+   "name": "les trois dragons",
+   "present": true,
+   "role": "nés du bûcher",
+   "kind": "groupe"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère mort de Daenerys"
+  },
+  {
+   "id": "khal-ogo",
+   "name": "Khal Ogo",
+   "present": false,
+   "role": "tué par Drogo, arakh placé sur le bûcher"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon",
+   "present": false,
+   "role": "comparé à Daenerys pour la taille de son premier ost"
+  },
+  {
+   "id": "dosh-khaleen",
+   "name": "le dosh khaleen",
+   "present": false,
+   "role": "devineresses de Vaes Dothrak",
+   "kind": "groupe"
+  }
  ],
  "facts": [
-  {"subject": "khal-drogo", "type": "événement", "text": "Le corps de Drogo est lavé, coiffé, paré de ses clochettes et de sa veste favorite, puis placé sur un bûcher orienté d'est en ouest, la tête tournée vers la Mère des Montagnes.", "quote": "Jhogo et Aggo s’en chargèrent, la précédant sous l’œil muet des Dothrakis"},
-  {"subject": "khal-drogo", "type": "trait", "text": "Les trésors de Drogo, dont sa tente, ses selles, le fouet offert par son père, l'arakh qui a tué Khal Ogo et son fils, et un arc en os de dragon, sont brûlés avec lui.", "quote": "l ’arakh qui avait tué Khal Ogo et son fils, un arc formidable en os de dragon"},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Daenerys se proclame héritière de Viserys, dernier du sang Targaryen, et se fait appeler reine.", "quote": "Mon frère est mort. Je suis son héritière, l’ultime descendante du sang Targaryen."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys affranchit les esclaves qui restent et déclare que ceux qui la suivent seront son khalasar, traités en frères et sœurs.", "quote": "Ceux d’entre vous qui sont esclaves, je les affranchis."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys offre à Jhogo, Aggo et Rakharo ses cadeaux de noces pour les nommer ko, mais tous trois refusent de devenir ses sang-coureurs, car une femme ne peut conduire un khalasar.", "quote": "Seul un homme peut conduire un khalasar et nommer un ko."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys jure à Jorah de ne pas mourir avec Drogo, puis fait attacher Mirri Maz Duur au bûcher et l'arrose d'huile.", "quote": "Ser Jorah, prenez cette femme et ligotez-la au bûcher."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys jette une torche dans le bûcher, entre dans les flammes et en ressort indemne mais sans cheveux, avec trois dragons nés des œufs.", "quote": "Bercés au creux des bras, le dragon crème-et-or lui tétait le sein gauche, le vert-et-bronze le sein droit."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Daenerys refuse de vendre les œufs de dragon et les place elle-même sur le corps de Drogo : le noir sous le bras, le vert près de la tête, le crème-et-or à l'entrejambe.", "quote": "On ne me les a pas donnés pour que je les vende"},
-  {"subject": "daenerys-targaryen", "type": "relation", "text": "Daenerys reçoit des Dothrakis et de ses servantes l'allégeance « sang de mon sang », qu'ils ne donnaient pas à Drogo avec une telle conviction.", "quote": "lui appartenaient comme jamais ils n’avaient appartenu à Drogo"},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Jorah mettant un genou en terre jure à Daenerys, qu'il appelle reine, de la servir, de lui obéir et de mourir pour elle ; elle fait de lui le premier de sa Garde Régine.", "quote": "Je jure de vous servir, de vous obéir et de mourir, s’il le faut, pour vous."},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Jorah déclare que son cœur n'a jamais appartenu à Viserys et lui offre de partir vers l'est, vers Yi Ti, Qarth, la mer de Jade et Asshai, plutôt que vers Vaes Dothrak.", "quote": "Et mon cœur aussi, qui ne fut jamais sien."},
-  {"subject": "jorah-mormont", "type": "statut", "text": "Jorah a perdu sa femme, qu'il adorait, et ne l'a pas suivie dans la mort.", "quote": "j’avais beau adorer ma femme, je ne l’ai pas suivie dans la mort"},
-  {"subject": "rakharo", "type": "relation", "text": "Rakharo promet de chevaucher près de Daenerys jusqu'à ce qu'elle prenne sa place à Vaes Dothrak parmi les devineresses du dosh khaleen.", "quote": "Vous promettre davantage m’est impossible."},
-  {"subject": "jhogo", "type": "relation", "text": "Jhogo juge indigne d'être sang-coureur d'une femme.", "quote": "Sang-coureur d’une femme, je me couvrirais d’opprobre..."},
-  {"subject": "aggo", "type": "relation", "text": "Aggo accepte l'arc en os de dragon mais refuse de prêter le serment de ko.", "quote": "Je ne saurais prononcer ce serment."},
-  {"subject": "mirri-maz-duur", "type": "événement", "text": "Mirri Maz Duur affirme que le sang seul ne suffit pas, que « maegi » signifie sage, et que Daenerys n'a ni la formule ni la sagesse ; elle est fouettée par Jhogo sur ordre de Daenerys.", "quote": "Maegi signifie sage, voilà tout, et tu le prononces comme une insulte"},
-  {"subject": "mirri-maz-duur", "type": "événement", "text": "Mirri Maz Duur est liée au bûcher parmi les trésors de Drogo, arrosée d'huile et brûlée vive ; elle chante puis crie.", "quote": "Tu ne m’entendras pas crier, prévint la maegi"},
-  {"subject": "dragons-de-daenerys", "type": "événement", "text": "Les trois œufs de dragon éclosent dans le brasier ; trois dragons, un crème-et-or, un vert-et-bronze et un écarlate-et-noir, naissent et tètent Daenerys ou s'enroulent autour de ses épaules.", "quote": "Lové autour de ses épaules, l’écarlate-et-noir lui coulait sous le menton son long col sinueux."},
-  {"subject": "dothrakis-restants", "type": "statut", "text": "Moins d'une centaine de Dothrakis restent, et ils trouvent d'abord Daenerys folle avant de s'incliner.", "quote": "Moins d’une centaine, mais combien d’hommes Aegon commandait-il au départ ?"},
-  {"subject": "irri", "type": "trait", "text": "Irri aide Daenerys à se baigner avant le bûcher.", "quote": "aidée d’Irri, elle s’y plongea"}
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Le corps de Drogo est lavé, coiffé, paré de ses clochettes et de sa veste favorite, puis placé sur un bûcher orienté d'est en ouest, la tête tournée vers la Mère des Montagnes.",
+   "quote": "Jhogo et Aggo s’en chargèrent, la précédant sous l’œil muet des Dothrakis"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "trait",
+   "text": "Les trésors de Drogo, dont sa tente, ses selles, le fouet offert par son père, l'arakh qui a tué Khal Ogo et son fils, et un arc en os de dragon, sont brûlés avec lui.",
+   "quote": "l ’arakh qui avait tué Khal Ogo et son fils, un arc formidable en os de dragon"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Daenerys se proclame héritière de Viserys, dernier du sang Targaryen, et se fait appeler reine.",
+   "quote": "Mon frère est mort. Je suis son héritière, l’ultime descendante du sang Targaryen."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys affranchit les esclaves qui restent et déclare que ceux qui la suivent seront son khalasar, traités en frères et sœurs.",
+   "quote": "Ceux d’entre vous qui sont esclaves, je les affranchis."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys offre à Jhogo, Aggo et Rakharo ses cadeaux de noces pour les nommer ko, mais tous trois refusent de devenir ses sang-coureurs, car une femme ne peut conduire un khalasar.",
+   "quote": "Seul un homme peut conduire un khalasar et nommer un ko."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys jure à Jorah de ne pas mourir avec Drogo, puis fait attacher Mirri Maz Duur au bûcher et l'arrose d'huile.",
+   "quote": "Ser Jorah, prenez cette femme et ligotez-la au bûcher."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys jette une torche dans le bûcher, entre dans les flammes et en ressort indemne mais sans cheveux, avec trois dragons nés des œufs.",
+   "quote": "Bercés au creux des bras, le dragon crème-et-or lui tétait le sein gauche, le vert-et-bronze le sein droit."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Daenerys refuse de vendre les œufs de dragon et les place elle-même sur le corps de Drogo : le noir sous le bras, le vert près de la tête, le crème-et-or à l'entrejambe.",
+   "quote": "On ne me les a pas donnés pour que je les vende"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Daenerys reçoit des Dothrakis et de ses servantes l'allégeance « sang de mon sang », qu'ils ne donnaient pas à Drogo avec une telle conviction.",
+   "quote": "lui appartenaient comme jamais ils n’avaient appartenu à Drogo"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Jorah mettant un genou en terre jure à Daenerys, qu'il appelle reine, de la servir, de lui obéir et de mourir pour elle ; elle fait de lui le premier de sa Garde Régine.",
+   "quote": "Je jure de vous servir, de vous obéir et de mourir, s’il le faut, pour vous."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Jorah déclare que son cœur n'a jamais appartenu à Viserys et lui offre de partir vers l'est, vers Yi Ti, Qarth, la mer de Jade et Asshai, plutôt que vers Vaes Dothrak.",
+   "quote": "Et mon cœur aussi, qui ne fut jamais sien."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Jorah a perdu sa femme, qu'il adorait, et ne l'a pas suivie dans la mort.",
+   "quote": "j’avais beau adorer ma femme, je ne l’ai pas suivie dans la mort"
+  },
+  {
+   "subject": "rakharo",
+   "type": "relation",
+   "text": "Rakharo promet de chevaucher près de Daenerys jusqu'à ce qu'elle prenne sa place à Vaes Dothrak parmi les devineresses du dosh khaleen.",
+   "quote": "Vous promettre davantage m’est impossible."
+  },
+  {
+   "subject": "jhogo",
+   "type": "relation",
+   "text": "Jhogo juge indigne d'être sang-coureur d'une femme.",
+   "quote": "Sang-coureur d’une femme, je me couvrirais d’opprobre..."
+  },
+  {
+   "subject": "aggo",
+   "type": "relation",
+   "text": "Aggo accepte l'arc en os de dragon mais refuse de prêter le serment de ko.",
+   "quote": "Je ne saurais prononcer ce serment."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "événement",
+   "text": "Mirri Maz Duur affirme que le sang seul ne suffit pas, que « maegi » signifie sage, et que Daenerys n'a ni la formule ni la sagesse ; elle est fouettée par Jhogo sur ordre de Daenerys.",
+   "quote": "Maegi signifie sage, voilà tout, et tu le prononces comme une insulte"
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "événement",
+   "text": "Mirri Maz Duur est liée au bûcher parmi les trésors de Drogo, arrosée d'huile et brûlée vive ; elle chante puis crie.",
+   "quote": "Tu ne m’entendras pas crier, prévint la maegi"
+  },
+  {
+   "subject": "dragons-de-daenerys",
+   "type": "événement",
+   "text": "Les trois œufs de dragon éclosent dans le brasier ; trois dragons, un crème-et-or, un vert-et-bronze et un écarlate-et-noir, naissent et tètent Daenerys ou s'enroulent autour de ses épaules.",
+   "quote": "Lové autour de ses épaules, l’écarlate-et-noir lui coulait sous le menton son long col sinueux."
+  },
+  {
+   "subject": "dothrakis-restants",
+   "type": "statut",
+   "text": "Moins d'une centaine de Dothrakis restent, et ils trouvent d'abord Daenerys folle avant de s'incliner.",
+   "quote": "Moins d’une centaine, mais combien d’hommes Aegon commandait-il au départ ?"
+  },
+  {
+   "subject": "irri",
+   "type": "trait",
+   "text": "Irri aide Daenerys à se baigner avant le bûcher.",
+   "quote": "aidée d’Irri, elle s’y plongea"
+  }
  ],
  "houses": [
-  {"id": "targaryen", "fact": "Daenerys se déclare héritière de tout ce qui revenait à Viserys et ultime descendante du sang Targaryen.", "quote": "Mon frère est mort. Je suis son héritière, l’ultime descendante du sang Targaryen."}
+  {
+   "id": "targaryen",
+   "fact": "Daenerys se déclare héritière de tout ce qui revenait à Viserys et ultime descendante du sang Targaryen.",
+   "quote": "Mon frère est mort. Je suis son héritière, l’ultime descendante du sang Targaryen."
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "À la première étoile, une comète rouge sang à queue de dragon se lève à l'est, que Daenerys prend pour un présage favorable.", "quote": "la première étoile était une comète rutilante. Rouge sang, rouge feu, avec une queue de dragon."},
-  {"text": "Daenerys dit que le feu est sien et se proclame sœur, femme et mère de dragons, appelant ses enfants dans les flammes.", "quote": "Je suis Daenerys du Typhon, sœur de dragons, femme de dragons, mère de dragons, voyez !"}
+  {
+   "text": "À la première étoile, une comète rouge sang à queue de dragon se lève à l'est, que Daenerys prend pour un présage favorable.",
+   "quote": "la première étoile était une comète rutilante. Rouge sang, rouge feu, avec une queue de dragon."
+  },
+  {
+   "text": "Daenerys dit que le feu est sien et se proclame sœur, femme et mère de dragons, appelant ses enfants dans les flammes.",
+   "quote": "Je suis Daenerys du Typhon, sœur de dragons, femme de dragons, mère de dragons, voyez !"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "Mon frère est mort. Je suis son héritière, l’ultime descendante du sang Targaryen."
+  }
+ ]
 }

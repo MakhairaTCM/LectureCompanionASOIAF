@@ -7,136 +7,835 @@
  "summary_short": "Pendant le banquet de noces d'Edmure et de Roslin aux Jumeaux, les Frey et des hommes en armes massacrent Robb et sa suite. Catelyn tente un échange de otages avant d'être elle-même frappée.",
  "summary": "Dans la grand-salle des Jumeaux, le banquet de noces bat son plein, avec une musique assourdissante et beaucoup de boisson. Catelyn, assise entre ser Ryman Frey et Roose Bolton, observe Robb qui danse avec les filles de lord Walder et Edmure qui s'occupe de Roslin. Lord Walder a refusé que Vent Gris entre dans la salle, et Robb a cédé. Robb demande où est Olyvar, et ser Ryman répond évasivement ; plusieurs Frey absents sont signalés à Catelyn. Au moment du coucher des mariés, la cohue pousse les hommes vers l'estrade, tandis que l'orchestre joue Les pluies de Castamere. Catelyn remarque que le comportement d'Edwyn Frey est étrange et sent des mailles sous sa manche. Aussitôt, des arbalétriers placés dans la tribune tirent sur Robb, et des Frey et des hommes du Nord en armes attaquent les invités. Robb est touché de plusieurs carreaux, puis tué par un homme au manteau rose qui prétend venir de la part de Jaime Lannister. Catelyn menace Aegon Frey d'un poignard pour sauver Robb, échoue à négocier avec lord Walder, et tient sa promesse après la mort de son fils. Elle est ensuite frappée, et le chapitre s'achève sur la sensation d'une lame à sa gorge.",
  "locations": [
-  {"place_id": "grande-salle-des-jumeaux", "name": "la grande salle des Jumeaux", "role": "principal", "precision": "exacte", "quote": "du haut de la tribune juchée au bas bout de la grande salle"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "principal", "precision": "exacte", "quote": "à l'intérieur des Jumeaux, l'atmosphère était épaisse et suffocante"},
-  {"place_id": "verfurque", "name": "la Verfurque", "role": "mentionné", "precision": "zone", "quote": "aussi pressés, dedans, que la Verfurque elle-même, dehors"},
-  {"place_id": "camp-de-robb-aux-jumeaux", "name": "les camps", "role": "mentionné", "precision": "zone", "quote": "voire, jusqu'aux camps"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "aux épousailles de Vivesaigues et des Jumeaux"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "destination", "precision": "exacte", "quote": "contre les Fer-nés, à Moat Cailin"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "On l'imaginait mal déambuler à Fort-Terreur"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "sa mère avait déjà pu atteindre le Neck"},
-  {"place_id": "castamere", "name": "Castamere", "role": "mentionné", "precision": "exacte", "quote": "reconnut là Les pluies de Castamere"}
+  {
+   "place_id": "grande-salle-des-jumeaux",
+   "name": "la grande salle des Jumeaux",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "du haut de la tribune juchée au bas bout de la grande salle"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "à l'intérieur des Jumeaux, l'atmosphère était épaisse et suffocante"
+  },
+  {
+   "place_id": "verfurque",
+   "name": "la Verfurque",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "aussi pressés, dedans, que la Verfurque elle-même, dehors"
+  },
+  {
+   "place_id": "camp-de-robb-aux-jumeaux",
+   "name": "les camps",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "voire, jusqu'aux camps"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "aux épousailles de Vivesaigues et des Jumeaux"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "contre les Fer-nés, à Moat Cailin"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "On l'imaginait mal déambuler à Fort-Terreur"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "sa mère avait déjà pu atteindre le Neck"
+  },
+  {
+   "place_id": "castamere",
+   "name": "Castamere",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "reconnut là Les pluies de Castamere"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, mère de Robb et sœur d'Edmure"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "roi du Nord, invité au banquet"},
-  {"id": "edmure", "name": "Edmure", "present": true, "role": "marié du jour"},
-  {"id": "roslin-frey", "name": "Roslin", "present": true, "role": "mariée du jour"},
-  {"id": "walder-frey", "name": "lord Walder", "present": true, "role": "seigneur des Jumeaux"},
-  {"id": "aegon-tintinnabul", "name": "Tintinnabul", "present": true, "role": "petit-fils simple d'esprit de lord Walder"},
-  {"id": "ryman-frey", "name": "ser Ryman", "present": true, "role": "héritier des Jumeaux, assis près de Catelyn"},
-  {"id": "edwyn-frey", "name": "Edwyn Frey", "present": true, "role": "fils de ser Ryman"},
-  {"id": "walder-le-noir", "name": "Walder le Noir", "present": true, "role": "Frey qui prend part à l'attaque"},
-  {"id": "petyr-boutonneux", "name": "Petyr Boutonneux", "present": true, "role": "Frey ivre, endormi"},
-  {"id": "merrett-frey", "name": "Merrett", "present": true, "role": "fils de lord Walder"},
-  {"id": "whalen-frey", "name": "ser Whalen Frey", "present": true, "role": "Frey ivre, endormi"},
-  {"id": "hosteen-frey", "name": "ser Hosteen", "present": true, "role": "Frey qui attaque les invités"},
-  {"id": "benfrey-frey", "name": "le jeune ser Benfrey", "present": true, "role": "frère de Roslin, prend part à l'attaque"},
-  {"id": "aenys-frey", "name": "ser Aenys", "present": true, "role": "Frey qui relaie le geste de lord Walder"},
-  {"id": "lothar-frey", "name": "Lothar le Boiteux", "present": true, "role": "Frey, participe au signal"},
-  {"id": "raymund-frey", "name": "ser Raymund Frey", "present": true, "role": "Frey frappé par P'tit-Jon"},
-  {"id": "danwell-frey", "name": "ser Danwell", "present": true, "role": "Frey qui joue à boire"},
-  {"id": "alyx-frey", "name": "Alyx", "present": true, "role": "fille de Symond Frey, danse avec Robin Flint"},
-  {"id": "walda-la-belle", "name": "Walda la Belle", "present": true, "role": "fille Frey assise près de Robb"},
-  {"id": "ami-frey", "name": "Ami", "present": true, "role": "jeune veuve Frey qui danse avec Robb"},
-  {"id": "shorei-frey", "name": "Shorei", "present": true, "role": "dernière-née de lord Walder, environ six ans"},
-  {"id": "jumelles-serra-et-sarra", "name": "Serra et Sarra", "present": true, "role": "jumelles Frey boutonneuses", "kind": "groupe"},
-  {"id": "huitieme-epouse-de-walder", "name": "la huitième lady Frey", "present": true, "role": "danse avec Robb"},
-  {"id": "lady-walda", "name": "lady Bolton", "present": true, "role": "Walda la Grosse, épouse de Roose Bolton"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": true, "role": "seigneur de Fort-Terreur, quitte la salle"},
-  {"id": "lord-omble", "name": "le Lard-Jon", "present": true, "role": "seigneur du Nord, ivre"},
-  {"id": "p-tit-jon-omble", "name": "P'tit-Jon Omble", "present": true, "role": "garde de Robb"},
-  {"id": "robin-flint", "name": "Robin Flint", "present": true, "role": "garde de Robb"},
-  {"id": "patrek-mallister", "name": "Patrek Mallister", "present": true, "role": "garde de Robb"},
-  {"id": "dacey-mormont", "name": "Dacey Mormont", "present": true, "role": "garde et compagnon de Robb"},
-  {"id": "wendel-manderly", "name": "ser Wendel Manderly", "present": true, "role": "mange un gigot d'agneau"},
-  {"id": "marq-piper", "name": "ser Marq Piper", "present": true, "role": "invité de Robb"},
-  {"id": "lucas-nerbosc", "name": "Lucas Nerbosc", "present": true, "role": "invité de Robb"},
-  {"id": "owen-norroit", "name": "Owen Norroit", "present": true, "role": "invité de Robb"},
-  {"id": "donnel-locke", "name": "Donnel Locke", "present": true, "role": "invité de Robb"},
-  {"id": "harys-haigh", "name": "ser Harys Haigh", "present": true, "role": "Frey allié qui prend part à l'attaque"},
-  {"id": "un-vance-blesse", "name": "un Vance", "present": true, "role": "invité de Robb"},
-  {"id": "musiciens-des-jumeaux", "name": "les musiciens", "present": true, "role": "orchestre dans la tribune, certains armés d'arbalètes", "kind": "groupe"},
-  {"id": "hommes-d-armes-frey-aux-haches", "name": "une quinzaine d'hommes d'armes Frey", "present": true, "role": "attaquants avec des haches à long manche", "kind": "groupe"},
-  {"id": "assaillants-en-fourrure-du-nord", "name": "des hommes en manteaux de fourrure", "present": true, "role": "hommes en maille entrant par toutes les portes", "kind": "groupe"},
-  {"id": "assassin-de-robb", "name": "un homme revêtu d'une armure sombre", "present": true, "role": "manteau rose pâle, tue Robb"},
-  {"id": "vent-gris", "name": "Vent Gris", "present": false, "role": "loup-garou de Robb, enfermé hors de la salle"},
-  {"id": "olyvar-frey", "name": "Olyvar", "present": false, "role": "ancien écuyer de Robb, absent"},
-  {"id": "perwyn-frey", "name": "Perwyn", "present": false, "role": "absent"},
-  {"id": "alesander-frey", "name": "Alesander", "present": false, "role": "Frey chanteur, absent"},
-  {"id": "maege-mormont", "name": "lady Maege", "present": false, "role": "mère de Dacey, partie vers le Neck"},
-  {"id": "jeyne-westerling", "name": "Jeyne", "present": false, "role": "épouse de Robb, évoquée"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "cité par l'assassin de Robb"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "fille de Catelyn, mariée au Lutin"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "époux de Sansa"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "défunt mari de Catelyn"},
-  {"id": "lord-dustin", "name": "lord Dustin", "present": false, "role": "mort après avoir accompagné Ned dans le sud"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "enfant évoqué par Catelyn"},
-  {"id": "rickon-stark", "name": "Rickon", "present": false, "role": "enfant évoqué par Catelyn"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "enfant évoquée par Catelyn"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, mère de Robb et sœur d'Edmure"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "roi du Nord, invité au banquet"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": true,
+   "role": "marié du jour"
+  },
+  {
+   "id": "roslin-frey",
+   "name": "Roslin",
+   "present": true,
+   "role": "mariée du jour"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": true,
+   "role": "seigneur des Jumeaux"
+  },
+  {
+   "id": "aegon-tintinnabul",
+   "name": "Tintinnabul",
+   "present": true,
+   "role": "petit-fils simple d'esprit de lord Walder"
+  },
+  {
+   "id": "ryman-frey",
+   "name": "ser Ryman",
+   "present": true,
+   "role": "héritier des Jumeaux, assis près de Catelyn"
+  },
+  {
+   "id": "edwyn-frey",
+   "name": "Edwyn Frey",
+   "present": true,
+   "role": "fils de ser Ryman"
+  },
+  {
+   "id": "walder-le-noir",
+   "name": "Walder le Noir",
+   "present": true,
+   "role": "Frey qui prend part à l'attaque"
+  },
+  {
+   "id": "petyr-boutonneux",
+   "name": "Petyr Boutonneux",
+   "present": true,
+   "role": "Frey ivre, endormi"
+  },
+  {
+   "id": "merrett-frey",
+   "name": "Merrett",
+   "present": true,
+   "role": "fils de lord Walder"
+  },
+  {
+   "id": "whalen-frey",
+   "name": "ser Whalen Frey",
+   "present": true,
+   "role": "Frey ivre, endormi"
+  },
+  {
+   "id": "hosteen-frey",
+   "name": "ser Hosteen",
+   "present": true,
+   "role": "Frey qui attaque les invités"
+  },
+  {
+   "id": "benfrey-frey",
+   "name": "le jeune ser Benfrey",
+   "present": true,
+   "role": "frère de Roslin, prend part à l'attaque"
+  },
+  {
+   "id": "aenys-frey",
+   "name": "ser Aenys",
+   "present": true,
+   "role": "Frey qui relaie le geste de lord Walder"
+  },
+  {
+   "id": "lothar-frey",
+   "name": "Lothar le Boiteux",
+   "present": true,
+   "role": "Frey, participe au signal"
+  },
+  {
+   "id": "raymund-frey",
+   "name": "ser Raymund Frey",
+   "present": true,
+   "role": "Frey frappé par P'tit-Jon"
+  },
+  {
+   "id": "danwell-frey",
+   "name": "ser Danwell",
+   "present": true,
+   "role": "Frey qui joue à boire"
+  },
+  {
+   "id": "alyx-frey",
+   "name": "Alyx",
+   "present": true,
+   "role": "fille de Symond Frey, danse avec Robin Flint"
+  },
+  {
+   "id": "walda-la-belle",
+   "name": "Walda la Belle",
+   "present": true,
+   "role": "fille Frey assise près de Robb"
+  },
+  {
+   "id": "ami-frey",
+   "name": "Ami",
+   "present": true,
+   "role": "jeune veuve Frey qui danse avec Robb"
+  },
+  {
+   "id": "shorei-frey",
+   "name": "Shorei",
+   "present": true,
+   "role": "dernière-née de lord Walder, environ six ans"
+  },
+  {
+   "id": "jumelles-serra-et-sarra",
+   "name": "Serra et Sarra",
+   "present": true,
+   "role": "jumelles Frey boutonneuses",
+   "kind": "groupe"
+  },
+  {
+   "id": "huitieme-epouse-de-walder",
+   "name": "la huitième lady Frey",
+   "present": true,
+   "role": "danse avec Robb"
+  },
+  {
+   "id": "lady-walda",
+   "name": "lady Bolton",
+   "present": true,
+   "role": "Walda la Grosse, épouse de Roose Bolton"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": true,
+   "role": "seigneur de Fort-Terreur, quitte la salle"
+  },
+  {
+   "id": "lord-omble",
+   "name": "le Lard-Jon",
+   "present": true,
+   "role": "seigneur du Nord, ivre"
+  },
+  {
+   "id": "p-tit-jon-omble",
+   "name": "P'tit-Jon Omble",
+   "present": true,
+   "role": "garde de Robb"
+  },
+  {
+   "id": "robin-flint",
+   "name": "Robin Flint",
+   "present": true,
+   "role": "garde de Robb"
+  },
+  {
+   "id": "patrek-mallister",
+   "name": "Patrek Mallister",
+   "present": true,
+   "role": "garde de Robb"
+  },
+  {
+   "id": "dacey-mormont",
+   "name": "Dacey Mormont",
+   "present": true,
+   "role": "garde et compagnon de Robb"
+  },
+  {
+   "id": "wendel-manderly",
+   "name": "ser Wendel Manderly",
+   "present": true,
+   "role": "mange un gigot d'agneau"
+  },
+  {
+   "id": "marq-piper",
+   "name": "ser Marq Piper",
+   "present": true,
+   "role": "invité de Robb"
+  },
+  {
+   "id": "lucas-nerbosc",
+   "name": "Lucas Nerbosc",
+   "present": true,
+   "role": "invité de Robb"
+  },
+  {
+   "id": "owen-norroit",
+   "name": "Owen Norroit",
+   "present": true,
+   "role": "invité de Robb"
+  },
+  {
+   "id": "donnel-locke",
+   "name": "Donnel Locke",
+   "present": true,
+   "role": "invité de Robb"
+  },
+  {
+   "id": "harys-haigh",
+   "name": "ser Harys Haigh",
+   "present": true,
+   "role": "Frey allié qui prend part à l'attaque"
+  },
+  {
+   "id": "un-vance-blesse",
+   "name": "un Vance",
+   "present": true,
+   "role": "invité de Robb"
+  },
+  {
+   "id": "musiciens-des-jumeaux",
+   "name": "les musiciens",
+   "present": true,
+   "role": "orchestre dans la tribune, certains armés d'arbalètes",
+   "kind": "groupe"
+  },
+  {
+   "id": "hommes-d-armes-frey-aux-haches",
+   "name": "une quinzaine d'hommes d'armes Frey",
+   "present": true,
+   "role": "attaquants avec des haches à long manche",
+   "kind": "groupe"
+  },
+  {
+   "id": "assaillants-en-fourrure-du-nord",
+   "name": "des hommes en manteaux de fourrure",
+   "present": true,
+   "role": "hommes en maille entrant par toutes les portes",
+   "kind": "groupe"
+  },
+  {
+   "id": "assassin-de-robb",
+   "name": "un homme revêtu d'une armure sombre",
+   "present": true,
+   "role": "manteau rose pâle, tue Robb"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": false,
+   "role": "loup-garou de Robb, enfermé hors de la salle"
+  },
+  {
+   "id": "olyvar-frey",
+   "name": "Olyvar",
+   "present": false,
+   "role": "ancien écuyer de Robb, absent"
+  },
+  {
+   "id": "perwyn-frey",
+   "name": "Perwyn",
+   "present": false,
+   "role": "absent"
+  },
+  {
+   "id": "alesander-frey",
+   "name": "Alesander",
+   "present": false,
+   "role": "Frey chanteur, absent"
+  },
+  {
+   "id": "maege-mormont",
+   "name": "lady Maege",
+   "present": false,
+   "role": "mère de Dacey, partie vers le Neck"
+  },
+  {
+   "id": "jeyne-westerling",
+   "name": "Jeyne",
+   "present": false,
+   "role": "épouse de Robb, évoquée"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "cité par l'assassin de Robb"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "fille de Catelyn, mariée au Lutin"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "époux de Sansa"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "défunt mari de Catelyn"
+  },
+  {
+   "id": "lord-dustin",
+   "name": "lord Dustin",
+   "present": false,
+   "role": "mort après avoir accompagné Ned dans le sud"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "enfant évoqué par Catelyn"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "enfant évoqué par Catelyn"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "enfant évoquée par Catelyn"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "statut", "text": "Catelyn souffre d'une migraine et boit pour tenir ; elle est assise sur l'estrade entre ser Ryman Frey et Roose Bolton.", "quote": "Comme elle se trouvait placée entre ser Ryman Frey et Roose Bolton"},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle se souvient qu'à son propre mariage elle a passé le banquet à regarder Ned et à se demander quel homme il était.", "quote": "N'ai-je pas plutôt passé tout mon temps à dévisager Ned"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle gifle Edwyn Frey après avoir senti des mailles sous sa manche de soie et pensé aux absents.", "quote": "Alors, elle le gifla si violemment qu'il en eut la lèvre fendue."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle prend Aegon Frey (Tintinnabul) en otage avec un poignard et propose à lord Walder d'échanger fils pour fils contre Robb ; il refuse, et elle tue Aegon quand Robb est tué.", "quote": "Si Robb avait manqué à sa parole, sa mère tint la sienne."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "À la fin du chapitre, elle est prise de visions, puis une lame lui touche la gorge.", "quote": "Et puis l'acier toucha sa gorge, et la morsure en fut rouge et glacée."},
-  {"subject": "sansa-stark", "type": "statut", "text": "Catelyn pense que Sansa est forcée d'épouser le Lutin.", "quote": "sa malheureuse Sansa, forcée d'épouser le Lutin"},
-  {"subject": "robb-stark", "type": "événement", "text": "Robb s'acquitte royalement de ses devoirs de roi invité, dansant avec les filles Frey, la mariée et la dame de Bolton.", "quote": "Robb avait royalement accompli ses devoirs."},
-  {"subject": "robb-stark", "type": "statut", "text": "Robb doit repartir le lendemain combattre les Fer-nés à Moat Cailin.", "quote": "contre les Fer-nés, à Moat Cailin"},
-  {"subject": "robb-stark", "type": "événement", "text": "Robb est touché par plusieurs carreaux d'arbalète, puis tué par un homme qui lui plonge une épée dans le cœur.", "quote": "Il lui plongea son épée au travers du cœur puis se débina."},
-  {"subject": "assassin-de-robb", "type": "événement", "text": "Un homme en armure sombre, au manteau rose pâle taché de sang, s'avance vers Robb et le tue.", "quote": "Un homme revêtu d'une armure sombre et dont le manteau rose pâle était maculé de sang s'avança vers Robb."},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon l'homme qui tue Robb, Jaime Lannister l'a chargé de transmettre ses salutations.", "quote": "Jaime Lannister m'a chargé de vous transmettre ses salutations."},
-  {"subject": "walder-frey", "type": "événement", "text": "Lord Walder refuse que Vent Gris assiste au banquet, disant que sous son toit sa loi s'applique ; Robb doit choisir entre son loup et les noces.", "quote": "mais moi, sous mon toit, ma loi."},
-  {"subject": "walder-frey", "type": "événement", "text": "Lord Walder réclame que l'on mette les mariés au lit, puis lève la main pour faire taire la musique et savoure le carnage depuis son siège.", "quote": "le sire du Pont se gorgeait du carnage, l'œil émoustillé."},
-  {"subject": "walder-frey", "type": "événement", "text": "Lord Walder refuse la proposition de Catelyn de laisser partir Robb, la juge peu crédible et dit avoir « tué quelques-uns » des gens de Robb.", "quote": "Il faudrait être idiot pour croire à ces sornettes."},
-  {"subject": "walder-frey", "type": "trait", "text": "Lord Walder ne lésine pas sur la boisson mais nourrit mal ses hôtes ; Catelyn l'appelle lord Tardif.", "quote": "il ne lésinait pas sur le chapitre de la boisson"},
-  {"subject": "ryman-frey", "type": "événement", "text": "Ser Ryman, ivre et amer, quitte la salle puis reparaît en armure complète à la tête d'une quinzaine d'hommes d'armes à haches, et tue Dacey Mormont.", "quote": "ser Ryman Frey, heaume en tête, en franchir le seuil, intégralement revêtu d'acier"},
-  {"subject": "ryman-frey", "type": "statut", "text": "Interrogé sur Olyvar, ser Ryman répond qu'il est parti en mission, puis esquive les questions sur d'autres absents.", "quote": "Parti… parti des châteaux. Mission."},
-  {"subject": "edwyn-frey", "type": "événement", "text": "Edwyn rembarre Dacey Mormont qui lui demandait de danser, porte une cotte de mailles sous sa manche de soie, et pousse Catelyn de côté.", "quote": "sous la manche de soie, jouer les maillons de fer"},
-  {"subject": "walder-le-noir", "type": "événement", "text": "Walder le Noir prend part à l'attaque et taillade les jarrets d'un Vance.", "quote": "Elle vit Walder le Noir taillader les jarrets d'un Vance"},
-  {"subject": "hosteen-frey", "type": "événement", "text": "Ser Hosteen Frey frappe Lucas Nerbosc, qui tombe.", "quote": "Elle vit Lucas Nerbosc tomber sous les coups de ser Hosteen Frey."},
-  {"subject": "benfrey-frey", "type": "événement", "text": "Ser Benfrey immobilise un bras de Dacey Mormont pendant l'attaque.", "quote": "Le jeune ser Benfrey avait immobilisé l'un des bras de Dacey Mormont"},
-  {"subject": "aenys-frey", "type": "événement", "text": "Ser Aenys et ser Hosteen relaient le claquement de mains de lord Walder en martelant la table, ce qui fait taire les musiciens avant la demande de coucher.", "quote": "ser Aenys et ser Hosteen surprirent le geste et se mirent à marteler la table avec leurs coupes"},
-  {"subject": "merrett-frey", "type": "trait", "text": "Merrett, fils de lord Walder, boit coupe pour coupe avec le Lard-Jon.", "quote": "Le fils de lord Walder, Merrett, lui tenait encore tête"},
-  {"subject": "whalen-frey", "type": "statut", "text": "Ser Whalen Frey s'est écroulé ivre.", "quote": "ser Whalen Frey n'était arrivé qu'à s'écrouler"},
-  {"subject": "alyx-frey", "type": "trait", "text": "Alyx est la sœur d'Alesander, fille de Symond ; elle plaisante grossièrement avec Marq Piper.", "quote": "Alesander. Le fils de Symond. Alyx est sa sœur."},
-  {"subject": "alesander-frey", "type": "statut", "text": "Alesander, le cousin chanteur de ser Ryman, est absent du banquet.", "quote": "Pas lui. Il est absent."},
-  {"subject": "walda-la-belle", "type": "trait", "text": "Walda la Belle a près de dix-neuf ans et n'est pas encore mariée ; on attendait que Roose la choisisse.", "quote": "ma cousine est toujours à prendre"},
-  {"subject": "lady-walda", "type": "trait", "text": "Walda la Grosse, épouse de Roose Bolton, est très corpulente, aux cheveux jaune filasse et à la voix suraiguë ; Roose l'a choisie parce que sa dot était calculée au poids.", "quote": "c'est moi que Roose a choisie."},
-  {"subject": "roose-bolton", "type": "événement", "text": "Roose Bolton porte un toast et rappelle que Walder et Walder sont aux bons soins de son bâtard, ce que lord Walder comprend comme une menace ; il quitte ensuite la salle.", "quote": "Roose Bolton s'esquiva en quête de lieux d'aisances."},
-  {"subject": "roose-bolton", "type": "trait", "text": "Il préfère l'hypocras au vin ou à l'hydromel et grignote à peine.", "quote": "Au vin pur ou à l'hydromel il préférait l'hypocras et ne faisait que grignoter."},
-  {"subject": "lord-omble", "type": "trait", "text": "Le Lard-Jon, déjà soûl, chante bruyamment et porte Roslin sur son épaule lors du coucher.", "quote": "Le Lard-Jon était déjà fin rugissant soûl."},
-  {"subject": "p-tit-jon-omble", "type": "événement", "text": "P'tit-Jon renverse une table pour protéger Robb, frappe ser Raymund d'un gigot, est atteint par un carreau, puis décapité.", "quote": "trancher la tête au P'tit-Jon en deux coups de hache"},
-  {"subject": "robin-flint", "type": "événement", "text": "Robin Flint est encerclé par des Frey armés de poignards.", "quote": "Robin Flint était cerné de Frey dont les poignards se levaient, s'abattaient."},
-  {"subject": "patrek-mallister", "type": "statut", "text": "Patrek Mallister, avec P'tit-Jon, Robin Flint et Dacey Mormont, assure la garde de Robb pendant le banquet.", "quote": "ils assuraient ce soir la garde de son fils"},
-  {"subject": "dacey-mormont", "type": "événement", "text": "Dacey Mormont, fille aînée de lady Maege, danse avec Robb ; elle brise une carafe sur Benfrey pour fuir, mais ser Ryman la tue d'un coup de hache.", "quote": "Ser Ryman enfouit le fer de sa hache dans le ventre de Dacey."},
-  {"subject": "wendel-manderly", "type": "événement", "text": "Ser Wendel Manderly est tué d'un carreau d'arbalète tandis qu'il mange son gigot.", "quote": "Un carreau pénétra dans sa bouche ouverte et lui ressortit par la nuque."},
-  {"subject": "marq-piper", "type": "événement", "text": "Ser Marq Piper participe au chahut du coucher et retire une chaussure à Roslin.", "quote": "ser Marq Piper la dépouillait de l'une de ses chaussures"},
-  {"subject": "lucas-nerbosc", "type": "statut", "text": "Lucas Nerbosc tombe sous les coups d'un Frey pendant l'attaque.", "quote": "Elle vit Lucas Nerbosc tomber sous les coups de ser Hosteen Frey."},
-  {"subject": "owen-norroit", "type": "statut", "text": "Owen Norroit est abattu par les arbalétriers.", "quote": "Elle vit les arbalétriers descendre Owen Norroit, Donnel Locke et une demi-douzaine d'autres."},
-  {"subject": "donnel-locke", "type": "statut", "text": "Donnel Locke est abattu par les arbalétriers.", "quote": "Elle vit les arbalétriers descendre Owen Norroit, Donnel Locke et une demi-douzaine d'autres."},
-  {"subject": "edmure", "type": "événement", "text": "Edmure est déshabillé par les femmes et emporté pour le coucher ; Catelyn ignore s'il a été tué.", "quote": "Gardez-moi en otage, et Edmure aussi, si vous ne l'avez tué."},
-  {"subject": "roslin-frey", "type": "trait", "text": "Roslin, livide et en pleurs, se cramponne au Lard-Jon qui l'emporte sur son épaule pour le coucher.", "quote": "Roslin, tétanisée par la terreur, se cramponnait au Lard-Jon"},
-  {"subject": "musiciens-des-jumeaux", "type": "événement", "text": "Les musiciens jouent Les pluies de Castamere, puis la moitié d'entre eux sortent des arbalètes et tirent sur Robb et ses gens.", "quote": "la moitié des musiciens brandissaient désormais des arbalètes au lieu de frapper des tambours ou de pincer des luths"},
-  {"subject": "assaillants-en-fourrure-du-nord", "type": "événement", "text": "Des hommes en maille et manteaux de fourrure entrent par toutes les portes ; Catelyn croit d'abord qu'ils viennent au secours de Robb, mais ils tuent P'tit-Jon.", "quote": "Des gens du Nord !"},
-  {"subject": "vent-gris", "type": "statut", "text": "Lord Walder a refusé que Vent Gris soit admis dans la salle ; pendant le massacre, on entend hurler un loup au loin.", "quote": "les sauvages hurlements d'un loup"},
-  {"subject": "olyvar-frey", "type": "statut", "text": "Olyvar, ancien écuyer de Robb, est absent, et Robb voulait en faire son écuyer pour le Nord.", "quote": "J'avais espéré prier Olyvar de me servir d'écuyer durant notre expédition vers le nord"},
-  {"subject": "maege-mormont", "type": "statut", "text": "Lady Maege est partie vers le Neck avec ses autres filles.", "quote": "Celle-ci avait entraîné ses autres filles dans son équipée"},
-  {"subject": "lord-dustin", "type": "statut", "text": "Lord Dustin a accompagné Ned dans le sud et n'en est jamais revenu.", "quote": "Il n'avait accompagné Ned dans le sud que pour n'en jamais revenir."}
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Catelyn souffre d'une migraine et boit pour tenir ; elle est assise sur l'estrade entre ser Ryman Frey et Roose Bolton.",
+   "quote": "Comme elle se trouvait placée entre ser Ryman Frey et Roose Bolton"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle se souvient qu'à son propre mariage elle a passé le banquet à regarder Ned et à se demander quel homme il était.",
+   "quote": "N'ai-je pas plutôt passé tout mon temps à dévisager Ned"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle gifle Edwyn Frey après avoir senti des mailles sous sa manche de soie et pensé aux absents.",
+   "quote": "Alors, elle le gifla si violemment qu'il en eut la lèvre fendue."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle prend Aegon Frey (Tintinnabul) en otage avec un poignard et propose à lord Walder d'échanger fils pour fils contre Robb ; il refuse, et elle tue Aegon quand Robb est tué.",
+   "quote": "Si Robb avait manqué à sa parole, sa mère tint la sienne."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "À la fin du chapitre, elle est prise de visions, puis une lame lui touche la gorge.",
+   "quote": "Et puis l'acier toucha sa gorge, et la morsure en fut rouge et glacée."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Catelyn pense que Sansa est forcée d'épouser le Lutin.",
+   "quote": "sa malheureuse Sansa, forcée d'épouser le Lutin"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Robb s'acquitte royalement de ses devoirs de roi invité, dansant avec les filles Frey, la mariée et la dame de Bolton.",
+   "quote": "Robb avait royalement accompli ses devoirs."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Robb doit repartir le lendemain combattre les Fer-nés à Moat Cailin.",
+   "quote": "contre les Fer-nés, à Moat Cailin"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Robb est touché par plusieurs carreaux d'arbalète, puis tué par un homme qui lui plonge une épée dans le cœur.",
+   "quote": "Il lui plongea son épée au travers du cœur puis se débina."
+  },
+  {
+   "subject": "assassin-de-robb",
+   "type": "événement",
+   "text": "Un homme en armure sombre, au manteau rose pâle taché de sang, s'avance vers Robb et le tue.",
+   "quote": "Un homme revêtu d'une armure sombre et dont le manteau rose pâle était maculé de sang s'avança vers Robb."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon l'homme qui tue Robb, Jaime Lannister l'a chargé de transmettre ses salutations.",
+   "quote": "Jaime Lannister m'a chargé de vous transmettre ses salutations."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "événement",
+   "text": "Lord Walder refuse que Vent Gris assiste au banquet, disant que sous son toit sa loi s'applique ; Robb doit choisir entre son loup et les noces.",
+   "quote": "mais moi, sous mon toit, ma loi."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "événement",
+   "text": "Lord Walder réclame que l'on mette les mariés au lit, puis lève la main pour faire taire la musique et savoure le carnage depuis son siège.",
+   "quote": "le sire du Pont se gorgeait du carnage, l'œil émoustillé."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "événement",
+   "text": "Lord Walder refuse la proposition de Catelyn de laisser partir Robb, la juge peu crédible et dit avoir « tué quelques-uns » des gens de Robb.",
+   "quote": "Il faudrait être idiot pour croire à ces sornettes."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Lord Walder ne lésine pas sur la boisson mais nourrit mal ses hôtes ; Catelyn l'appelle lord Tardif.",
+   "quote": "il ne lésinait pas sur le chapitre de la boisson"
+  },
+  {
+   "subject": "ryman-frey",
+   "type": "événement",
+   "text": "Ser Ryman, ivre et amer, quitte la salle puis reparaît en armure complète à la tête d'une quinzaine d'hommes d'armes à haches, et tue Dacey Mormont.",
+   "quote": "ser Ryman Frey, heaume en tête, en franchir le seuil, intégralement revêtu d'acier"
+  },
+  {
+   "subject": "ryman-frey",
+   "type": "statut",
+   "text": "Interrogé sur Olyvar, ser Ryman répond qu'il est parti en mission, puis esquive les questions sur d'autres absents.",
+   "quote": "Parti… parti des châteaux. Mission."
+  },
+  {
+   "subject": "edwyn-frey",
+   "type": "événement",
+   "text": "Edwyn rembarre Dacey Mormont qui lui demandait de danser, porte une cotte de mailles sous sa manche de soie, et pousse Catelyn de côté.",
+   "quote": "sous la manche de soie, jouer les maillons de fer"
+  },
+  {
+   "subject": "walder-le-noir",
+   "type": "événement",
+   "text": "Walder le Noir prend part à l'attaque et taillade les jarrets d'un Vance.",
+   "quote": "Elle vit Walder le Noir taillader les jarrets d'un Vance"
+  },
+  {
+   "subject": "hosteen-frey",
+   "type": "événement",
+   "text": "Ser Hosteen Frey frappe Lucas Nerbosc, qui tombe.",
+   "quote": "Elle vit Lucas Nerbosc tomber sous les coups de ser Hosteen Frey."
+  },
+  {
+   "subject": "benfrey-frey",
+   "type": "événement",
+   "text": "Ser Benfrey immobilise un bras de Dacey Mormont pendant l'attaque.",
+   "quote": "Le jeune ser Benfrey avait immobilisé l'un des bras de Dacey Mormont"
+  },
+  {
+   "subject": "aenys-frey",
+   "type": "événement",
+   "text": "Ser Aenys et ser Hosteen relaient le claquement de mains de lord Walder en martelant la table, ce qui fait taire les musiciens avant la demande de coucher.",
+   "quote": "ser Aenys et ser Hosteen surprirent le geste et se mirent à marteler la table avec leurs coupes"
+  },
+  {
+   "subject": "merrett-frey",
+   "type": "trait",
+   "text": "Merrett, fils de lord Walder, boit coupe pour coupe avec le Lard-Jon.",
+   "quote": "Le fils de lord Walder, Merrett, lui tenait encore tête"
+  },
+  {
+   "subject": "whalen-frey",
+   "type": "statut",
+   "text": "Ser Whalen Frey s'est écroulé ivre.",
+   "quote": "ser Whalen Frey n'était arrivé qu'à s'écrouler"
+  },
+  {
+   "subject": "alyx-frey",
+   "type": "trait",
+   "text": "Alyx est la sœur d'Alesander, fille de Symond ; elle plaisante grossièrement avec Marq Piper.",
+   "quote": "Alesander. Le fils de Symond. Alyx est sa sœur."
+  },
+  {
+   "subject": "alesander-frey",
+   "type": "statut",
+   "text": "Alesander, le cousin chanteur de ser Ryman, est absent du banquet.",
+   "quote": "Pas lui. Il est absent."
+  },
+  {
+   "subject": "walda-la-belle",
+   "type": "trait",
+   "text": "Walda la Belle a près de dix-neuf ans et n'est pas encore mariée ; on attendait que Roose la choisisse.",
+   "quote": "ma cousine est toujours à prendre"
+  },
+  {
+   "subject": "lady-walda",
+   "type": "trait",
+   "text": "Walda la Grosse, épouse de Roose Bolton, est très corpulente, aux cheveux jaune filasse et à la voix suraiguë ; Roose l'a choisie parce que sa dot était calculée au poids.",
+   "quote": "c'est moi que Roose a choisie."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Roose Bolton porte un toast et rappelle que Walder et Walder sont aux bons soins de son bâtard, ce que lord Walder comprend comme une menace ; il quitte ensuite la salle.",
+   "quote": "Roose Bolton s'esquiva en quête de lieux d'aisances."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "trait",
+   "text": "Il préfère l'hypocras au vin ou à l'hydromel et grignote à peine.",
+   "quote": "Au vin pur ou à l'hydromel il préférait l'hypocras et ne faisait que grignoter."
+  },
+  {
+   "subject": "lord-omble",
+   "type": "trait",
+   "text": "Le Lard-Jon, déjà soûl, chante bruyamment et porte Roslin sur son épaule lors du coucher.",
+   "quote": "Le Lard-Jon était déjà fin rugissant soûl."
+  },
+  {
+   "subject": "p-tit-jon-omble",
+   "type": "événement",
+   "text": "P'tit-Jon renverse une table pour protéger Robb, frappe ser Raymund d'un gigot, est atteint par un carreau, puis décapité.",
+   "quote": "trancher la tête au P'tit-Jon en deux coups de hache"
+  },
+  {
+   "subject": "robin-flint",
+   "type": "événement",
+   "text": "Robin Flint est encerclé par des Frey armés de poignards.",
+   "quote": "Robin Flint était cerné de Frey dont les poignards se levaient, s'abattaient."
+  },
+  {
+   "subject": "patrek-mallister",
+   "type": "statut",
+   "text": "Patrek Mallister, avec P'tit-Jon, Robin Flint et Dacey Mormont, assure la garde de Robb pendant le banquet.",
+   "quote": "ils assuraient ce soir la garde de son fils"
+  },
+  {
+   "subject": "dacey-mormont",
+   "type": "événement",
+   "text": "Dacey Mormont, fille aînée de lady Maege, danse avec Robb ; elle brise une carafe sur Benfrey pour fuir, mais ser Ryman la tue d'un coup de hache.",
+   "quote": "Ser Ryman enfouit le fer de sa hache dans le ventre de Dacey."
+  },
+  {
+   "subject": "wendel-manderly",
+   "type": "événement",
+   "text": "Ser Wendel Manderly est tué d'un carreau d'arbalète tandis qu'il mange son gigot.",
+   "quote": "Un carreau pénétra dans sa bouche ouverte et lui ressortit par la nuque."
+  },
+  {
+   "subject": "marq-piper",
+   "type": "événement",
+   "text": "Ser Marq Piper participe au chahut du coucher et retire une chaussure à Roslin.",
+   "quote": "ser Marq Piper la dépouillait de l'une de ses chaussures"
+  },
+  {
+   "subject": "lucas-nerbosc",
+   "type": "statut",
+   "text": "Lucas Nerbosc tombe sous les coups d'un Frey pendant l'attaque.",
+   "quote": "Elle vit Lucas Nerbosc tomber sous les coups de ser Hosteen Frey."
+  },
+  {
+   "subject": "owen-norroit",
+   "type": "statut",
+   "text": "Owen Norroit est abattu par les arbalétriers.",
+   "quote": "Elle vit les arbalétriers descendre Owen Norroit, Donnel Locke et une demi-douzaine d'autres."
+  },
+  {
+   "subject": "donnel-locke",
+   "type": "statut",
+   "text": "Donnel Locke est abattu par les arbalétriers.",
+   "quote": "Elle vit les arbalétriers descendre Owen Norroit, Donnel Locke et une demi-douzaine d'autres."
+  },
+  {
+   "subject": "edmure",
+   "type": "événement",
+   "text": "Edmure est déshabillé par les femmes et emporté pour le coucher ; Catelyn ignore s'il a été tué.",
+   "quote": "Gardez-moi en otage, et Edmure aussi, si vous ne l'avez tué."
+  },
+  {
+   "subject": "roslin-frey",
+   "type": "trait",
+   "text": "Roslin, livide et en pleurs, se cramponne au Lard-Jon qui l'emporte sur son épaule pour le coucher.",
+   "quote": "Roslin, tétanisée par la terreur, se cramponnait au Lard-Jon"
+  },
+  {
+   "subject": "musiciens-des-jumeaux",
+   "type": "événement",
+   "text": "Les musiciens jouent Les pluies de Castamere, puis la moitié d'entre eux sortent des arbalètes et tirent sur Robb et ses gens.",
+   "quote": "la moitié des musiciens brandissaient désormais des arbalètes au lieu de frapper des tambours ou de pincer des luths"
+  },
+  {
+   "subject": "assaillants-en-fourrure-du-nord",
+   "type": "événement",
+   "text": "Des hommes en maille et manteaux de fourrure entrent par toutes les portes ; Catelyn croit d'abord qu'ils viennent au secours de Robb, mais ils tuent P'tit-Jon.",
+   "quote": "Des gens du Nord !"
+  },
+  {
+   "subject": "vent-gris",
+   "type": "statut",
+   "text": "Lord Walder a refusé que Vent Gris soit admis dans la salle ; pendant le massacre, on entend hurler un loup au loin.",
+   "quote": "les sauvages hurlements d'un loup"
+  },
+  {
+   "subject": "olyvar-frey",
+   "type": "statut",
+   "text": "Olyvar, ancien écuyer de Robb, est absent, et Robb voulait en faire son écuyer pour le Nord.",
+   "quote": "J'avais espéré prier Olyvar de me servir d'écuyer durant notre expédition vers le nord"
+  },
+  {
+   "subject": "maege-mormont",
+   "type": "statut",
+   "text": "Lady Maege est partie vers le Neck avec ses autres filles.",
+   "quote": "Celle-ci avait entraîné ses autres filles dans son équipée"
+  },
+  {
+   "subject": "lord-dustin",
+   "type": "statut",
+   "text": "Lord Dustin a accompagné Ned dans le sud et n'en est jamais revenu.",
+   "quote": "Il n'avait accompagné Ned dans le sud que pour n'en jamais revenir."
+  }
  ],
  "houses": [
-  {"id": "frey", "fact": "Lord Walder a logé ses enfants nés hors mariage et leur marmaille dans le second château, sur l'autre rive ; les gens du Nord parlent de « tablée bâtarde ».", "quote": "Lord Walder ayant exilé là-bas, sur la rive opposée, ses rejetons de la main gauche et toute leur marmaille", "seat": "les-jumeaux"},
-  {"id": "bolton", "fact": "Roose Bolton a épousé Walda Frey ; son fils bâtard garde Walder et Walder.", "quote": "c'est moi que Roose a choisie."},
-  {"id": "tully", "fact": "Edmure a été enveloppé dans un manteau frappé du poisson de sa maison lors du mariage.", "quote": "lord Edmure envelopper ma petite chérie dans un manteau frappé du poisson"}
+  {
+   "id": "frey",
+   "fact": "Lord Walder a logé ses enfants nés hors mariage et leur marmaille dans le second château, sur l'autre rive ; les gens du Nord parlent de « tablée bâtarde ».",
+   "quote": "Lord Walder ayant exilé là-bas, sur la rive opposée, ses rejetons de la main gauche et toute leur marmaille",
+   "seat": "les-jumeaux"
+  },
+  {
+   "id": "bolton",
+   "fact": "Roose Bolton a épousé Walda Frey ; son fils bâtard garde Walder et Walder.",
+   "quote": "c'est moi que Roose a choisie."
+  },
+  {
+   "id": "tully",
+   "fact": "Edmure a été enveloppé dans un manteau frappé du poisson de sa maison lors du mariage.",
+   "quote": "lord Edmure envelopper ma petite chérie dans un manteau frappé du poisson"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Dans le délire final de Catelyn, des vers rouges rampent sur ses bras et des corbeaux lui déchirent le visage.", "quote": "Des vers, des vers rouges, se mirent à ramper lentement le long de ses bras, sous ses vêtements, partout."}
+  {
+   "text": "Dans le délire final de Catelyn, des vers rouges rampent sur ses bras et des corbeaux lui déchirent le visage.",
+   "quote": "Des vers, des vers rouges, se mirent à ramper lentement le long de ses bras, sous ses vêtements, partout."
+  }
  ],
  "reader_inferences": [
-  {"text": "Le manteau rose pâle de l'assassin de Robb est de la couleur que portent les hommes de Roose Bolton, qui avait quitté la salle plus tôt.", "subjects": ["assassin-de-robb", "roose-bolton"], "evidence": ["B3C50", "B3C51"], "note": "Le texte ne nomme pas l'assassin ; seul le manteau est décrit."}
+  {
+   "text": "Le manteau rose pâle de l'assassin de Robb est de la couleur que portent les hommes de Roose Bolton, qui avait quitté la salle plus tôt.",
+   "subjects": [
+    "assassin-de-robb",
+    "roose-bolton"
+   ],
+   "evidence": [
+    "B3C50",
+    "B3C51"
+   ],
+   "note": "Le texte ne nomme pas l'assassin ; seul le manteau est décrit."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "N'ai-je pas plutôt passé tout mon temps à dévisager Ned"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "conjoint",
+   "b": "eddard-stark",
+   "note": "veuve",
+   "text": "Catelyn a épousé Ned.",
+   "quote": "N'ai-je pas plutôt passé tout mon temps à dévisager Ned"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "edmure",
+   "text": "Edmure est le frère de Catelyn.",
+   "quote": "N'ai-je pas plutôt passé tout mon temps à dévisager Ned"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Sansa est la fille de Catelyn.",
+   "quote": "sa malheureuse Sansa, forcée d'épouser le Lutin"
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "conjoint",
+   "b": "tyrion-lannister",
+   "text": "Sansa est mariée de force au Lutin.",
+   "quote": "sa malheureuse Sansa, forcée d'épouser le Lutin"
+  },
+  {
+   "a": "edmure",
+   "rel": "conjoint",
+   "b": "roslin-frey",
+   "text": "Edmure et Roslin sont les mariés du jour.",
+   "quote": "Gardez-moi en otage, et Edmure aussi, si vous ne l'avez tué."
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "merrett-frey",
+   "text": "Merrett est un fils de lord Walder.",
+   "quote": "Le fils de lord Walder, Merrett, lui tenait encore tête"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "shorei-frey",
+   "text": "Shorei est la dernière-née de lord Walder.",
+   "quote": "le sire du Pont se gorgeait du carnage, l'œil émoustillé."
+  },
+  {
+   "a": "roose-bolton",
+   "rel": "conjoint",
+   "b": "lady-walda",
+   "text": "Walda la Grosse est l'épouse de Roose Bolton.",
+   "quote": "c'est moi que Roose a choisie."
+  },
+  {
+   "a": "ryman-frey",
+   "rel": "parent",
+   "b": "edwyn-frey",
+   "text": "Edwyn est le fils de ser Ryman.",
+   "quote": "Ser Ryman enfouit le fer de sa hache dans le ventre de Dacey."
+  },
+  {
+   "a": "benfrey-frey",
+   "rel": "fratrie",
+   "b": "roslin-frey",
+   "text": "Ser Benfrey est le frère de Roslin.",
+   "quote": "Ser Ryman enfouit le fer de sa hache dans le ventre de Dacey."
+  },
+  {
+   "a": "alyx-frey",
+   "rel": "fratrie",
+   "b": "alesander-frey",
+   "text": "Alyx est la sœur d'Alesander.",
+   "quote": "Alesander. Le fils de Symond. Alyx est sa sœur."
+  },
+  {
+   "a": "maege-mormont",
+   "rel": "parent",
+   "b": "dacey-mormont",
+   "text": "Dacey est la fille aînée de lady Maege.",
+   "quote": "Celle-ci avait entraîné ses autres filles dans son équipée"
+  }
+ ]
 }

@@ -7,93 +7,549 @@
  "summary_short": "Jaime, affaibli par sa main perdue, est mené avec Brienne à Harrenhal par les Braves Compaings. Roose Bolton les recueille et Qyburn soigne le moignon de Jaime.",
  "summary": "Jaime souffre de sa main coupée et de la fièvre, attaché à Brienne et malmené par les Braves Compaings. Après une tentative désespérée avec l'épée d'un Dornien, il se laisse dire par Brienne qu'il ne doit pas se laisser mourir, et se force à manger pour vivre. Quand certains Braves Compaings veulent s'en prendre à Brienne, il crie le mot saphirs pour attirer Varshé Hèvre, qui fait garder les captifs. Brienne l'en remercie, et Jaime prétend rembourser une dette. À l'approche d'Harrenhal, les captifs sont exhibés devant des hommes du Nord et des Frey, qui évoquent la trahison de Robb Stark. Roose Bolton, qui commande le château, empêche Varshé Hèvre de disposer de Jaime et le fait conduire chez Qyburn. Bolton annonce aussi que l'armée de Stannis a été détruite à la Néra par les Lannister et les Tyrell. Qyburn soigne le moignon gangréné de Jaime malgré ses refus d'amputation. Jaime lui parle ensuite de Brienne, et Qyburn promet de la soigner aussi.",
  "locations": [
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "destination", "precision": "exacte", "quote": "monstrueux château d'Harren le Noir"},
-  {"place_id": "route-vers-harrenhal", "name": "la route vers Harrenhal", "role": "principal", "precision": "zone", "quote": "obligea ses captifs à démonter à une lieue des portes d'Harrenhal"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "souvenir", "precision": "exacte", "quote": "dans le septuaire de Castral Roc"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Une fois à Port-Réal, je me ferai forger une nouvelle main"},
-  {"place_id": "bois-aux-murmures", "name": "le Bois-aux-Murmures", "role": "souvenir", "precision": "exacte", "quote": "qui l'avait battu au Bois-aux-Murmures"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "le sire de Fort-Terreur"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "Renvoyez-le à Vivesaigues contre rançon"},
-  {"place_id": "nera", "name": "la Néra", "role": "mentionné", "precision": "zone", "quote": "La bataille de la Néra a tout bouleversé."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "De Winterfell, intervint Brienne."}
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "monstrueux château d'Harren le Noir"
+  },
+  {
+   "place_id": "route-vers-harrenhal",
+   "name": "la route vers Harrenhal",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "obligea ses captifs à démonter à une lieue des portes d'Harrenhal"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "dans le septuaire de Castral Roc"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Une fois à Port-Réal, je me ferai forger une nouvelle main"
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "le Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "qui l'avait battu au Bois-aux-Murmures"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le sire de Fort-Terreur"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Renvoyez-le à Vivesaigues contre rançon"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "La bataille de la Néra a tout bouleversé."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "De Winterfell, intervint Brienne."
+  }
  ],
- "movement": {"character": "jaime-lannister", "from": "route-vers-harrenhal", "to": "harrenhal", "note": "mené captif par les Braves Compaings"},
+ "movement": {
+  "character": "jaime-lannister",
+  "from": "route-vers-harrenhal",
+  "to": "harrenhal",
+  "note": "mené captif par les Braves Compaings"
+ },
  "characters": [
-  {"id": "jaime-lannister", "name": "Jaime", "present": true, "role": "POV, captif amputé de la main droite"},
-  {"id": "brienne-de-torth", "name": "Brienne", "present": true, "role": "escorte de Jaime, captive"},
-  {"id": "varshe-hevre", "name": "Varshé Hèvre", "present": true, "role": "chef des Braves Compaings"},
-  {"id": "loyal-ursywck", "name": "Urswyck", "present": true, "role": "Brave Compaing"},
-  {"id": "rorge", "name": "Rorge", "present": true, "role": "Brave Compaing, frappe Jaime"},
-  {"id": "huppe-le-louf", "name": "Huppé le Louf", "present": true, "role": "fou des Braves Compaings"},
-  {"id": "zollo", "name": "Zollo", "present": true, "role": "Dothraki des Braves Compaings, coupeur de main"},
-  {"id": "timeon", "name": "Timeon", "present": true, "role": "Dornien des Braves Compaings"},
-  {"id": "braves-compaings", "name": "les Braves Compaings", "present": true, "role": "bande de reîtres", "kind": "groupe"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": true, "role": "tient Harrenhal"},
-  {"id": "qyburn", "name": "Qyburn", "present": true, "role": "ancien mestre qui soigne Jaime"},
-  {"id": "danwell-frey", "name": "ser Danwell", "present": true, "role": "fils de lord Walder"},
-  {"id": "aenys-frey", "name": "ser Aenys", "present": true, "role": "fils de lord Walder"},
-  {"id": "hosteen-frey", "name": "ser Hosteen", "present": true, "role": "fils de lord Walder"},
-  {"id": "walton-pelote-d-acier", "name": "Walton", "present": false, "role": "chargé par Bolton de s'occuper de Jaime"},
-  {"id": "matrone-amabel", "name": "Amabel", "present": false, "role": "chargée de loger Brienne"},
-  {"id": "cleos-frey", "name": "ser Cleos", "present": false, "role": "neveu des Frey, tué par des brigands"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "sœur de Jaime, évoquée"},
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": false, "role": "frère de Jaime, évoqué"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "père de Jaime, évoqué"},
-  {"id": "aerys-targaryen", "name": "Aerys", "present": false, "role": "roi qui a refusé à Jaime de jouter"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "roi du Nord, évoqué"},
-  {"id": "catelyn-stark", "name": "lady Catelyn", "present": false, "role": "a ordonné à Brienne de remettre Jaime"},
-  {"id": "edmure", "name": "Edmure Tully", "present": false, "role": "a gardé Jaime en fers"},
-  {"id": "rickard-karstark", "name": "lord Karstark", "present": false, "role": "exécuté par Robb, selon Bolton"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "armée détruite à la Néra, selon Bolton"},
-  {"id": "ryger", "name": "Robin Ryger", "present": false, "role": "tué par des rochers"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "aimé par Brienne, selon Jaime"},
-  {"id": "selwyn-etoile-du-soir", "name": "lord Selwyn", "present": false, "role": "père de Brienne"},
-  {"id": "eddard-stark", "name": "Ned Stark", "present": false, "role": "évoqué"},
-  {"id": "rickard-stark", "name": "lord Rickard", "present": false, "role": "mort sous les yeux de Jaime"},
-  {"id": "brandon-stark", "name": "Brandon", "present": false, "role": "mort sous les yeux de Jaime"},
-  {"id": "joffrey", "name": "le roi Joffrey", "present": false, "role": "fiancé à Sansa, selon Brienne"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "dite fiancée au roi, selon Brienne"},
-  {"id": "walder-frey", "name": "lord Walder", "present": false, "role": "père des Frey présents"}
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "POV, captif amputé de la main droite"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "escorte de Jaime, captive"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "Varshé Hèvre",
+   "present": true,
+   "role": "chef des Braves Compaings"
+  },
+  {
+   "id": "loyal-ursywck",
+   "name": "Urswyck",
+   "present": true,
+   "role": "Brave Compaing"
+  },
+  {
+   "id": "rorge",
+   "name": "Rorge",
+   "present": true,
+   "role": "Brave Compaing, frappe Jaime"
+  },
+  {
+   "id": "huppe-le-louf",
+   "name": "Huppé le Louf",
+   "present": true,
+   "role": "fou des Braves Compaings"
+  },
+  {
+   "id": "zollo",
+   "name": "Zollo",
+   "present": true,
+   "role": "Dothraki des Braves Compaings, coupeur de main"
+  },
+  {
+   "id": "timeon",
+   "name": "Timeon",
+   "present": true,
+   "role": "Dornien des Braves Compaings"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": true,
+   "role": "bande de reîtres",
+   "kind": "groupe"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": true,
+   "role": "tient Harrenhal"
+  },
+  {
+   "id": "qyburn",
+   "name": "Qyburn",
+   "present": true,
+   "role": "ancien mestre qui soigne Jaime"
+  },
+  {
+   "id": "danwell-frey",
+   "name": "ser Danwell",
+   "present": true,
+   "role": "fils de lord Walder"
+  },
+  {
+   "id": "aenys-frey",
+   "name": "ser Aenys",
+   "present": true,
+   "role": "fils de lord Walder"
+  },
+  {
+   "id": "hosteen-frey",
+   "name": "ser Hosteen",
+   "present": true,
+   "role": "fils de lord Walder"
+  },
+  {
+   "id": "walton-pelote-d-acier",
+   "name": "Walton",
+   "present": false,
+   "role": "chargé par Bolton de s'occuper de Jaime"
+  },
+  {
+   "id": "matrone-amabel",
+   "name": "Amabel",
+   "present": false,
+   "role": "chargée de loger Brienne"
+  },
+  {
+   "id": "cleos-frey",
+   "name": "ser Cleos",
+   "present": false,
+   "role": "neveu des Frey, tué par des brigands"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "sœur de Jaime, évoquée"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": false,
+   "role": "frère de Jaime, évoqué"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Jaime, évoqué"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "roi qui a refusé à Jaime de jouter"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "roi du Nord, évoqué"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "a ordonné à Brienne de remettre Jaime"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure Tully",
+   "present": false,
+   "role": "a gardé Jaime en fers"
+  },
+  {
+   "id": "rickard-karstark",
+   "name": "lord Karstark",
+   "present": false,
+   "role": "exécuté par Robb, selon Bolton"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "armée détruite à la Néra, selon Bolton"
+  },
+  {
+   "id": "ryger",
+   "name": "Robin Ryger",
+   "present": false,
+   "role": "tué par des rochers"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "aimé par Brienne, selon Jaime"
+  },
+  {
+   "id": "selwyn-etoile-du-soir",
+   "name": "lord Selwyn",
+   "present": false,
+   "role": "père de Brienne"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned Stark",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "richard-stark",
+   "name": "lord Rickard",
+   "present": false,
+   "role": "mort sous les yeux de Jaime"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon",
+   "present": false,
+   "role": "mort sous les yeux de Jaime"
+  },
+  {
+   "id": "joffrey",
+   "name": "le roi Joffrey",
+   "present": false,
+   "role": "fiancé à Sansa, selon Brienne"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "dite fiancée au roi, selon Brienne"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": false,
+   "role": "père des Frey présents"
+  }
  ],
  "facts": [
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il souffre de la perte de sa main droite et de la fièvre ; il porte sa main coupée en sautoir au cou.", "quote": "Urswyck la lui avait suspendue en sautoir au cou"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il est ligoté à Brienne pendant la route et malmené par les Braves Compaings.", "quote": "on l'avait sévèrement ligoté à Brienne de Torth"},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Il porte une balafre à l'œil droit que lui a faite Brienne ; elle s'est envenimée.", "quote": "La balafre que lui avait faite Brienne à l'œil droit s'était envenimée"},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il tente d'arracher une épée à un Dornien pour mourir en combattant et est ridiculisé par Huppé le Louf.", "quote": "un accès de démence l'emporta jusqu'à arracher du fourreau"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Après avoir été traité de lâche par Brienne, il décide de vivre pour Cersei, Tyrion et sa vengeance.", "quote": "vivre pour Cersei, vivre pour Tyrion. Vivre pour me venger."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il crie saphirs pour alerter Varshé Hèvre quand Rorge et Zollo menacent Brienne.", "quote": "Il gueula : « SAPHIRS ! » le plus fort qu'il put."},
-  {"subject": "jaime-lannister", "type": "relation", "text": "Il dit à Brienne que ce geste rembourse une dette liée à leur équipée sur la rivière et aux rochers lancés sur Robin Ryger.", "quote": "Un Lannister paie toujours ses dettes."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il avait été revêtu du manteau blanc à Harrenhal, lors du tournoi de lord Whent, à quinze ans, sans avoir pu jouter selon Aerys.", "quote": "C'est à Harrenhal qu'on m'a revêtu du manteau blanc"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il refuse l'amputation du bras et le lait de pavot, et supporte les soins de Qyburn en hurlant.", "quote": "Je gueulerai d'autant plus fort."},
-  {"subject": "brienne-de-torth", "type": "statut", "text": "Elle est liée par serment à la maison Stark et dit avoir reçu l'ordre de lady Catelyn de remettre Jaime à Port-Réal.", "quote": "liée par serment comme vous-mêmes à la maison Stark"},
-  {"subject": "brienne-de-torth", "type": "relation", "text": "Elle dit à Jaime qu'il a le devoir de vivre et le traite de lâche.", "quote": "Seriez-vous si lâche ?"},
-  {"subject": "brienne-de-torth", "type": "statut", "text": "Elle est installée sous la protection de Bolton après avoir dit que des hommes ont tenté de la violer.", "quote": "À Harrenhal, vous vous trouvez sous ma protection."},
-  {"subject": "varshe-hevre", "type": "statut", "text": "Il fait garder les captifs de nuit pour protéger Brienne, qu'il juge de valeur.", "quote": "Elle vaut çon pezant de çaphirs !"},
-  {"subject": "varshe-hevre", "type": "événement", "text": "Il présente Jaime à Harrenhal en triomphe et propose de le renvoyer par morceaux à lord Tywin contre cent mille dragons.", "quote": "ze lui renverrai çon Réziçide de filç morçeau par morçeau"},
-  {"subject": "rorge", "type": "statut", "text": "Il est un Brave Compaing au nez coupé qui malmène les captifs.", "quote": "le sans-pif Rorge"},
-  {"subject": "loyal-ursywck", "type": "relation", "text": "Il dit à Harrenhal que Brienne essayait de noyer Jaime quand on les a pris.", "quote": "Elle essayait de le noyer quand on les a pincés"},
-  {"subject": "roose-bolton", "type": "statut", "text": "Il tient Harrenhal et rappelle aux Frey qu'il y est le maître tant qu'il n'est pas reparti pour le Nord.", "quote": "ce n'est point vous le maître, à Harrenhal."},
-  {"subject": "roose-bolton", "type": "trait", "text": "Il a des yeux très pâles, une voix basse et un calme inquiétant.", "quote": "Roose Bolton parlait si bas qu'on faisait silence pour l'entendre."},
-  {"subject": "roose-bolton", "type": "événement", "text": "Il fait emporter la main de Jaime à Varshé Hèvre et envoie Jaime chez Qyburn.", "quote": "Emmenez ser Jaime auprès de Qyburn."},
-  {"subject": "roose-bolton", "type": "rumeur", "text": "Il annonce que Robb a fait exécuter lord Karstark, que Tywin est à Port-Réal pour un mariage de Joffrey avec une damoiselle de Hautjardin, et que Stannis a été anéanti à la Néra.", "quote": "La rose y a fait cause commune avec le lion pour anéantir l'armée de Stannis Baratheon"},
-  {"subject": "qyburn", "type": "statut", "text": "Ancien mestre de la Citadelle, il sert d'ordinaire de mestre à Harrenhal ; la Citadelle lui a retiré sa chaîne.", "quote": "La Citadelle m'a retiré ma chaîne."},
-  {"subject": "qyburn", "type": "événement", "text": "Il nettoie et recoud le moignon de Jaime sans amputer le bras, avec du vin bouillant et un emplâtre.", "quote": "Je ne vais couper que la chair corrompue, pas plus."},
-  {"subject": "qyburn", "type": "relation", "text": "Il promet de s'enquérir du sort de la fillette qui a blessé l'œil de Jaime.", "quote": "Je vais m'inquiéter de son sort."},
-  {"subject": "aenys-frey", "type": "statut", "text": "Il crache aux pieds de Brienne en déclarant que Robb Stark a trahi la foi des Frey.", "quote": "Nous nous sommes fiés à la parole de Robb Stark"},
-  {"subject": "danwell-frey", "type": "relation", "text": "Il suggère de renvoyer Jaime à Vivesaigues contre rançon.", "quote": "Renvoyez-le à Vivesaigues contre rançon"},
-  {"subject": "cleos-frey", "type": "événement", "text": "Il aurait été criblé de flèches par des brigands, dépouillé par Urswyck et les autres, puis abandonné aux loups.", "quote": "avant que des brigands ne le criblent de flèches"},
-  {"subject": "cleos-frey", "type": "relation", "text": "Il est le neveu de ser Danwell, ser Aenys et ser Hosteen.", "quote": "Pour votre neveu, ser Cleos"},
-  {"subject": "huppe-le-louf", "type": "trait", "text": "Fou en costume arlequiné qui chante et fait des saltos.", "quote": "Au terme d'un saut périlleux tout arlequiné de gris et de rose"},
-  {"subject": "zollo", "type": "trait", "text": "Gros Dothraki connu comme le coupeur de main.", "quote": "ce gros-lard de Dothraki Zollo, le coupeur de main"},
-  {"subject": "robb-stark", "type": "rumeur", "text": "Selon ser Aenys, il a trahi la confiance des Frey.", "quote": "il a récompensé notre foi par une trahison"},
-  {"subject": "rickard-karstark", "type": "événement", "text": "Selon Bolton, il a été raccourci d'une tête par le roi Robb pour meurtre et félonie.", "quote": "Le roi Robb nous l'a raccourci d'une tête pour meurtre et pour félonie."},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon Bolton et Qyburn, son armée et sa flotte ont été détruites à la Néra par les Lannister et les Tyrell, avec un feu allumé par le Lutin.", "quote": "On dit que le Lutin avait embrasé jusqu'à la Néra."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Selon Bolton, il est à Port-Réal jusqu'au Nouvel An, date du mariage de son petit-fils.", "quote": "il se trouve pour l'heure à Port-Réal"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Selon Bolton, il est vivant mais blessé par la bataille.", "quote": "bien qu'il ait été blessé durant la bataille"}
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il souffre de la perte de sa main droite et de la fièvre ; il porte sa main coupée en sautoir au cou.",
+   "quote": "Urswyck la lui avait suspendue en sautoir au cou"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il est ligoté à Brienne pendant la route et malmené par les Braves Compaings.",
+   "quote": "on l'avait sévèrement ligoté à Brienne de Torth"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il porte une balafre à l'œil droit que lui a faite Brienne ; elle s'est envenimée.",
+   "quote": "La balafre que lui avait faite Brienne à l'œil droit s'était envenimée"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il tente d'arracher une épée à un Dornien pour mourir en combattant et est ridiculisé par Huppé le Louf.",
+   "quote": "un accès de démence l'emporta jusqu'à arracher du fourreau"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Après avoir été traité de lâche par Brienne, il décide de vivre pour Cersei, Tyrion et sa vengeance.",
+   "quote": "vivre pour Cersei, vivre pour Tyrion. Vivre pour me venger."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il crie saphirs pour alerter Varshé Hèvre quand Rorge et Zollo menacent Brienne.",
+   "quote": "Il gueula : « SAPHIRS ! » le plus fort qu'il put."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Il dit à Brienne que ce geste rembourse une dette liée à leur équipée sur la rivière et aux rochers lancés sur Robin Ryger.",
+   "quote": "Un Lannister paie toujours ses dettes."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il avait été revêtu du manteau blanc à Harrenhal, lors du tournoi de lord Whent, à quinze ans, sans avoir pu jouter selon Aerys.",
+   "quote": "C'est à Harrenhal qu'on m'a revêtu du manteau blanc"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il refuse l'amputation du bras et le lait de pavot, et supporte les soins de Qyburn en hurlant.",
+   "quote": "Je gueulerai d'autant plus fort."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle est liée par serment à la maison Stark et dit avoir reçu l'ordre de lady Catelyn de remettre Jaime à Port-Réal.",
+   "quote": "liée par serment comme vous-mêmes à la maison Stark"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "relation",
+   "text": "Elle dit à Jaime qu'il a le devoir de vivre et le traite de lâche.",
+   "quote": "Seriez-vous si lâche ?"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle est installée sous la protection de Bolton après avoir dit que des hommes ont tenté de la violer.",
+   "quote": "À Harrenhal, vous vous trouvez sous ma protection."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "statut",
+   "text": "Il fait garder les captifs de nuit pour protéger Brienne, qu'il juge de valeur.",
+   "quote": "Elle vaut çon pezant de çaphirs !"
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "événement",
+   "text": "Il présente Jaime à Harrenhal en triomphe et propose de le renvoyer par morceaux à lord Tywin contre cent mille dragons.",
+   "quote": "ze lui renverrai çon Réziçide de filç morçeau par morçeau"
+  },
+  {
+   "subject": "rorge",
+   "type": "statut",
+   "text": "Il est un Brave Compaing au nez coupé qui malmène les captifs.",
+   "quote": "le sans-pif Rorge"
+  },
+  {
+   "subject": "loyal-ursywck",
+   "type": "relation",
+   "text": "Il dit à Harrenhal que Brienne essayait de noyer Jaime quand on les a pris.",
+   "quote": "Elle essayait de le noyer quand on les a pincés"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Il tient Harrenhal et rappelle aux Frey qu'il y est le maître tant qu'il n'est pas reparti pour le Nord.",
+   "quote": "ce n'est point vous le maître, à Harrenhal."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "trait",
+   "text": "Il a des yeux très pâles, une voix basse et un calme inquiétant.",
+   "quote": "Roose Bolton parlait si bas qu'on faisait silence pour l'entendre."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Il fait emporter la main de Jaime à Varshé Hèvre et envoie Jaime chez Qyburn.",
+   "quote": "Emmenez ser Jaime auprès de Qyburn."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Il annonce que Robb a fait exécuter lord Karstark, que Tywin est à Port-Réal pour un mariage de Joffrey avec une damoiselle de Hautjardin, et que Stannis a été anéanti à la Néra.",
+   "quote": "La rose y a fait cause commune avec le lion pour anéantir l'armée de Stannis Baratheon"
+  },
+  {
+   "subject": "qyburn",
+   "type": "statut",
+   "text": "Ancien mestre de la Citadelle, il sert d'ordinaire de mestre à Harrenhal ; la Citadelle lui a retiré sa chaîne.",
+   "quote": "La Citadelle m'a retiré ma chaîne."
+  },
+  {
+   "subject": "qyburn",
+   "type": "événement",
+   "text": "Il nettoie et recoud le moignon de Jaime sans amputer le bras, avec du vin bouillant et un emplâtre.",
+   "quote": "Je ne vais couper que la chair corrompue, pas plus."
+  },
+  {
+   "subject": "qyburn",
+   "type": "relation",
+   "text": "Il promet de s'enquérir du sort de la fillette qui a blessé l'œil de Jaime.",
+   "quote": "Je vais m'inquiéter de son sort."
+  },
+  {
+   "subject": "aenys-frey",
+   "type": "statut",
+   "text": "Il crache aux pieds de Brienne en déclarant que Robb Stark a trahi la foi des Frey.",
+   "quote": "Nous nous sommes fiés à la parole de Robb Stark"
+  },
+  {
+   "subject": "danwell-frey",
+   "type": "relation",
+   "text": "Il suggère de renvoyer Jaime à Vivesaigues contre rançon.",
+   "quote": "Renvoyez-le à Vivesaigues contre rançon"
+  },
+  {
+   "subject": "cleos-frey",
+   "type": "événement",
+   "text": "Il aurait été criblé de flèches par des brigands, dépouillé par Urswyck et les autres, puis abandonné aux loups.",
+   "quote": "avant que des brigands ne le criblent de flèches"
+  },
+  {
+   "subject": "cleos-frey",
+   "type": "relation",
+   "text": "Il est le neveu de ser Danwell, ser Aenys et ser Hosteen.",
+   "quote": "Pour votre neveu, ser Cleos"
+  },
+  {
+   "subject": "huppe-le-louf",
+   "type": "trait",
+   "text": "Fou en costume arlequiné qui chante et fait des saltos.",
+   "quote": "Au terme d'un saut périlleux tout arlequiné de gris et de rose"
+  },
+  {
+   "subject": "zollo",
+   "type": "trait",
+   "text": "Gros Dothraki connu comme le coupeur de main.",
+   "quote": "ce gros-lard de Dothraki Zollo, le coupeur de main"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon ser Aenys, il a trahi la confiance des Frey.",
+   "quote": "il a récompensé notre foi par une trahison"
+  },
+  {
+   "subject": "rickard-karstark",
+   "type": "événement",
+   "text": "Selon Bolton, il a été raccourci d'une tête par le roi Robb pour meurtre et félonie.",
+   "quote": "Le roi Robb nous l'a raccourci d'une tête pour meurtre et pour félonie."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Bolton et Qyburn, son armée et sa flotte ont été détruites à la Néra par les Lannister et les Tyrell, avec un feu allumé par le Lutin.",
+   "quote": "On dit que le Lutin avait embrasé jusqu'à la Néra."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Selon Bolton, il est à Port-Réal jusqu'au Nouvel An, date du mariage de son petit-fils.",
+   "quote": "il se trouve pour l'heure à Port-Réal"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Selon Bolton, il est vivant mais blessé par la bataille.",
+   "quote": "bien qu'il ait été blessé durant la bataille"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Jaime.",
+   "quote": "Un Lannister paie toujours ses dettes."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Tyrion est le frère de Jaime.",
+   "quote": "Un Lannister paie toujours ses dettes."
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Lord Tywin est le père de Jaime.",
+   "quote": "il se trouve pour l'heure à Port-Réal"
+  },
+  {
+   "a": "selwyn-etoile-du-soir",
+   "rel": "parent",
+   "b": "brienne-de-torth",
+   "text": "Lord Selwyn est le père de Brienne.",
+   "quote": "Seriez-vous si lâche ?"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "danwell-frey",
+   "text": "Ser Danwell est fils de lord Walder.",
+   "quote": "Renvoyez-le à Vivesaigues contre rançon"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "aenys-frey",
+   "text": "Ser Aenys est fils de lord Walder.",
+   "quote": "Pour votre neveu, ser Cleos"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "hosteen-frey",
+   "text": "Ser Hosteen est fils de lord Walder.",
+   "quote": "Pour votre neveu, ser Cleos"
+  }
+ ]
 }

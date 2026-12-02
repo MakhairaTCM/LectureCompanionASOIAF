@@ -1,65 +1,360 @@
 {
- "id": "B1C35", "book": 1, "chapter": 35, "pov": "Eddard", "pov_label": "Eddard",
+ "id": "B1C35",
+ "book": 1,
+ "chapter": 35,
+ "pov": "Eddard",
+ "pov_label": "Eddard",
  "summary_short": "Ned découvre au bordel de Chataya une nouvelle fille bâtarde de Robert. Au retour, Jaime Lannister lui barre la route pour venger la capture de Tyrion et fait massacrer ses hommes ; Ned a la jambe brisée.",
  "summary": "Guidé par Littlefinger, Ned rend visite dans un bordel de luxe de Port-Réal à une très jeune pensionnaire qui vient d'avoir de Robert une petite fille, Barra. Il lui promet que l'enfant ne manquera de rien, et se remémore les avertissements de Lyanna sur l'inconstance de Robert. Sur le chemin du retour, sous une pluie battante, Littlefinger lui raconte ce qu'il sait d'autres bâtards du roi, dont un garçon reconnu à Accalmie. Ned se demande pourquoi Jon Arryn s'intéressait à ces enfants. Soudain, une trentaine de soldats Lannister bloquent la rue, menés par Jaime, qui cherche son frère. Ned reconnaît avoir fait arrêter Tyrion et prévient que Catelyn le ferait exécuter s'il était tué. Jaime épargne Ned mais ordonne de tuer ses hommes avant de s'éloigner. Dans la mêlée, le cheval de Ned s'abat sur lui et lui brise la jambe. Il reprend connaissance seul parmi les cadavres ; Littlefinger et le guet le retrouvent, et Pycelle le soigne au Donjon Rouge.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "note": "un bordel de luxe, puis les rues sous la pluie, puis le Donjon Rouge", "quote": "Les rues de Port-Réal étaient sombres et désertes."},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "pendant la nuit de noces de lord Stannis, à Accalmie"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "des jumeaux à une fille d’auberge de Castral Roc"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "un bordel de luxe, puis les rues sous la pluie, puis le Donjon Rouge",
+   "quote": "Les rues de Port-Réal étaient sombres et désertes."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pendant la nuit de noces de lord Stannis, à Accalmie"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "des jumeaux à une fille d’auberge de Castral Roc"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "eddard-stark", "name": "Ned", "present": true, "role": "POV, attaqué par Jaime, jambe brisée"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "guide Ned au bordel, va chercher le guet"},
-  {"id": "jory-cassel", "name": "Jory Cassel", "present": true, "role": "garde de Ned, abattu"},
-  {"id": "heward", "name": "Heward", "present": true, "role": "garde de Ned, frappé d'une pique"},
-  {"id": "wyl", "name": "Wyl", "present": true, "role": "jeune garde de Ned"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": true, "role": "barre la route à Ned, fait tuer ses hommes"},
-  {"id": "tregar", "name": "Tregar", "present": true, "role": "capitaine des hommes de Jaime"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "soigne Ned"},
-  {"id": "mere-de-barra", "name": "la fille", "present": false, "role": "jeune pensionnaire, mère d'une fille de Robert (souvenir de la visite)"},
-  {"id": "barra", "name": "Barra", "present": false, "role": "nouveau-née, fille de Robert (souvenir de la visite)"},
-  {"id": "chataya", "name": "Chataya", "present": false, "role": "tient le bordel"},
-  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "souvenir de Ned"},
-  {"id": "fille-du-val", "name": "un enfant d’une fille du Val", "present": false, "role": "première-née de Robert"},
-  {"id": "batard-accalmie", "name": "le gosse", "present": false, "role": "bâtard reconnu du roi"},
-  {"id": "selyse", "name": "lady Selyse", "present": false, "role": "épouse de Stannis"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "évoqué par Littlefinger"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "a reçu le bâtard d'Accalmie"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "objet d'une rumeur"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "père de plusieurs bâtards"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "s'intéressait aux bâtards du roi"},
-  {"id": "tyrion-lannister", "name": "mon frère", "present": false, "role": "recherché par Jaime"},
-  {"id": "catelyn-stark", "name": "Catelyn", "present": false, "role": "détient Tyrion"}
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": true,
+   "role": "POV, attaqué par Jaime, jambe brisée"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "guide Ned au bordel, va chercher le guet"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory Cassel",
+   "present": true,
+   "role": "garde de Ned, abattu"
+  },
+  {
+   "id": "heward",
+   "name": "Heward",
+   "present": true,
+   "role": "garde de Ned, frappé d'une pique"
+  },
+  {
+   "id": "wyl",
+   "name": "Wyl",
+   "present": true,
+   "role": "jeune garde de Ned"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": true,
+   "role": "barre la route à Ned, fait tuer ses hommes"
+  },
+  {
+   "id": "tregar",
+   "name": "Tregar",
+   "present": true,
+   "role": "capitaine des hommes de Jaime"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "soigne Ned"
+  },
+  {
+   "id": "mere-de-barra",
+   "name": "la fille",
+   "present": false,
+   "role": "jeune pensionnaire, mère d'une fille de Robert (souvenir de la visite)"
+  },
+  {
+   "id": "barra",
+   "name": "Barra",
+   "present": false,
+   "role": "nouveau-née, fille de Robert (souvenir de la visite)"
+  },
+  {
+   "id": "chataya",
+   "name": "Chataya",
+   "present": false,
+   "role": "tient le bordel"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "souvenir de Ned"
+  },
+  {
+   "id": "fille-du-val",
+   "name": "un enfant d’une fille du Val",
+   "present": false,
+   "role": "première-née de Robert"
+  },
+  {
+   "id": "batard-accalmie",
+   "name": "le gosse",
+   "present": false,
+   "role": "bâtard reconnu du roi"
+  },
+  {
+   "id": "selyse",
+   "name": "lady Selyse",
+   "present": false,
+   "role": "épouse de Stannis"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "évoqué par Littlefinger"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "a reçu le bâtard d'Accalmie"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "objet d'une rumeur"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "père de plusieurs bâtards"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "s'intéressait aux bâtards du roi"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "mon frère",
+   "present": false,
+   "role": "recherché par Jaime"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": false,
+   "role": "détient Tyrion"
+  }
  ],
  "facts": [
-  {"subject": "eddard-stark", "type": "événement", "text": "Rend visite, dans le bordel de Chataya, à une jeune mère qui vient d'avoir une fille de Robert ; il lui promet que l'enfant ne manquera de rien.", "quote": "Je le lui dirai, petite, et je te promets que Barra ne manquera de rien."},
-  {"subject": "eddard-stark", "type": "trait", "text": "Tient toujours sa parole ; il a fait des promesses à Lyanna sur son lit de mort, qui lui ont coûté cher.", "quote": "les promesses arrachées par Lyanna sur son lit de mort"},
-  {"subject": "eddard-stark", "type": "statut", "text": "Déclare qu'il n'est plus Main du Roi.", "quote": "Et je ne suis plus Main du Roi."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Face à Jaime, reconnaît avoir ordonné la capture de Tyrion ; il avertit que Catelyn le ferait exécuter s'il était tué.", "quote": "Il a été capturé sur mes ordres, afin de répondre de ses crimes."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Son cheval s'abat sur lui pendant le combat : il a la jambe brisée, l'os sortant du mollet. Ramené au Donjon Rouge, il reçoit du lait de pavot.", "quote": "Il eut juste le temps d’apercevoir l’os brisé poindre de son mollet"},
-  {"subject": "petyr-baelish", "type": "trait", "text": "A aidé Ned à trouver le bordel ; il songe à racheter l'établissement de Chataya, plus rentable selon lui que des navires.", "quote": "Je songe plus ou moins à l’acheter."},
-  {"subject": "petyr-baelish", "type": "événement", "text": "S'éclipse quand Jaime le lui conseille, en promettant de ramener le guet ; il retrouve Ned après le massacre.", "quote": "Je ramène le guet"},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Bloque la rue avec une trentaine d'hommes pour obtenir des nouvelles de son frère ; il épargne Ned mais ordonne de tuer ses hommes.", "quote": "tuez-lui ses hommes."},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon Jaime, son père est très fâché de ce qui est arrivé à Tyrion.", "quote": "Mon père en est extrêmement fâché."},
-  {"subject": "jory-cassel", "type": "événement", "text": "Abattu par les hommes de Jaime après avoir chargé ; Ned le retrouve inanimé dans ses bras.", "quote": "berçant dans ses bras Jory Cassel inanimé"},
-  {"subject": "heward", "type": "événement", "text": "Garde de Ned, frappé au ventre d'un coup de pique pendant le combat.", "quote": "quand un coup de pique lui creva le ventre"},
-  {"subject": "wyl", "type": "événement", "text": "Jeune garde de Ned, jeté à bas de son cheval mourant pendant l'attaque.", "quote": "Wyl se débattait en jurant tandis qu’on le jetait à bas de sa monture moribonde"},
-  {"subject": "tregar", "type": "événement", "text": "Capitaine des hommes de Jaime ; Ned lui fend le heaume d'un coup d'épée.", "quote": "Tregar s’affaissa sur les genoux, son cimier léonin fendu par le milieu"},
-  {"subject": "mere-de-barra", "type": "trait", "text": "Très jeune pensionnaire rousse ; elle dit n'avoir connu que Robert et attend son retour, avec six mois de congé accordés par Chataya.", "quote": "Chataya m’a accordé un congé de six mois pour nourrir la petite"},
-  {"subject": "barra", "type": "relation", "text": "Nouveau-née aux cheveux sombres, fille de Robert et de la jeune pensionnaire.", "quote": "Je l’ai nommée Barra, dit-elle en la contemplant téter."},
-  {"subject": "chataya", "type": "trait", "text": "Dirige un bordel de luxe de Port-Réal.", "quote": "L’établissement que dirige cette Chataya est de tout premier ordre"},
-  {"subject": "lyanna-stark", "type": "relation", "text": "Son père avait accordé sa main au jeune seigneur d'Accalmie, Robert ; elle ne se faisait pas d'illusions sur sa fidélité.", "quote": "où leur père avait accordé sa main au jeune seigneur d’Accalmie"},
-  {"subject": "fille-du-val", "type": "relation", "text": "Première-née de Robert, eue d'une fille du Val avant ses fiançailles ; Ned l'a tenue dans ses bras à sa naissance.", "quote": "Il a eu, je le sais, un enfant d’une fille du Val."},
-  {"subject": "batard-accalmie", "type": "rumeur", "text": "Selon Littlefinger, Robert l'a engendré pendant la nuit de noces de Stannis avec une Florent, nièce de lady Selyse ; Stannis l'a envoyé à Renly.", "quote": "Née Florent, la mère était la propre nièce de lady Selyse et l’une de ses dames d’atours."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon des rumeurs rapportées par Littlefinger, elle aurait fait tuer des jumeaux nés de Robert et d'une fille d'auberge de Castral Roc, et vendu la mère.", "quote": "Cersei les aurait fait tuer et vendu la mère à un marchand d’esclaves de passage."},
-  {"subject": "jon-arryn", "type": "rumeur", "text": "Selon Ned, Jon Arryn s'intéressait aux enfants illégitimes du roi, ce qui n'expliquerait pas à lui seul son assassinat.", "quote": "Cela ne suffirait pas à expliquer son assassinat."},
-  {"subject": "mestre-pycelle", "type": "événement", "text": "Donne du lait de pavot à Ned blessé.", "quote": "Du lait de pavot, pour vous empêcher de souffrir."}
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Rend visite, dans le bordel de Chataya, à une jeune mère qui vient d'avoir une fille de Robert ; il lui promet que l'enfant ne manquera de rien.",
+   "quote": "Je le lui dirai, petite, et je te promets que Barra ne manquera de rien."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Tient toujours sa parole ; il a fait des promesses à Lyanna sur son lit de mort, qui lui ont coûté cher.",
+   "quote": "les promesses arrachées par Lyanna sur son lit de mort"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Déclare qu'il n'est plus Main du Roi.",
+   "quote": "Et je ne suis plus Main du Roi."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Face à Jaime, reconnaît avoir ordonné la capture de Tyrion ; il avertit que Catelyn le ferait exécuter s'il était tué.",
+   "quote": "Il a été capturé sur mes ordres, afin de répondre de ses crimes."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Son cheval s'abat sur lui pendant le combat : il a la jambe brisée, l'os sortant du mollet. Ramené au Donjon Rouge, il reçoit du lait de pavot.",
+   "quote": "Il eut juste le temps d’apercevoir l’os brisé poindre de son mollet"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "A aidé Ned à trouver le bordel ; il songe à racheter l'établissement de Chataya, plus rentable selon lui que des navires.",
+   "quote": "Je songe plus ou moins à l’acheter."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "S'éclipse quand Jaime le lui conseille, en promettant de ramener le guet ; il retrouve Ned après le massacre.",
+   "quote": "Je ramène le guet"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Bloque la rue avec une trentaine d'hommes pour obtenir des nouvelles de son frère ; il épargne Ned mais ordonne de tuer ses hommes.",
+   "quote": "tuez-lui ses hommes."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon Jaime, son père est très fâché de ce qui est arrivé à Tyrion.",
+   "quote": "Mon père en est extrêmement fâché."
+  },
+  {
+   "subject": "jory-cassel",
+   "type": "événement",
+   "text": "Abattu par les hommes de Jaime après avoir chargé ; Ned le retrouve inanimé dans ses bras.",
+   "quote": "berçant dans ses bras Jory Cassel inanimé"
+  },
+  {
+   "subject": "heward",
+   "type": "événement",
+   "text": "Garde de Ned, frappé au ventre d'un coup de pique pendant le combat.",
+   "quote": "quand un coup de pique lui creva le ventre"
+  },
+  {
+   "subject": "wyl",
+   "type": "événement",
+   "text": "Jeune garde de Ned, jeté à bas de son cheval mourant pendant l'attaque.",
+   "quote": "Wyl se débattait en jurant tandis qu’on le jetait à bas de sa monture moribonde"
+  },
+  {
+   "subject": "tregar",
+   "type": "événement",
+   "text": "Capitaine des hommes de Jaime ; Ned lui fend le heaume d'un coup d'épée.",
+   "quote": "Tregar s’affaissa sur les genoux, son cimier léonin fendu par le milieu"
+  },
+  {
+   "subject": "mere-de-barra",
+   "type": "trait",
+   "text": "Très jeune pensionnaire rousse ; elle dit n'avoir connu que Robert et attend son retour, avec six mois de congé accordés par Chataya.",
+   "quote": "Chataya m’a accordé un congé de six mois pour nourrir la petite"
+  },
+  {
+   "subject": "barra",
+   "type": "relation",
+   "text": "Nouveau-née aux cheveux sombres, fille de Robert et de la jeune pensionnaire.",
+   "quote": "Je l’ai nommée Barra, dit-elle en la contemplant téter."
+  },
+  {
+   "subject": "chataya",
+   "type": "trait",
+   "text": "Dirige un bordel de luxe de Port-Réal.",
+   "quote": "L’établissement que dirige cette Chataya est de tout premier ordre"
+  },
+  {
+   "subject": "lyanna-stark",
+   "type": "relation",
+   "text": "Son père avait accordé sa main au jeune seigneur d'Accalmie, Robert ; elle ne se faisait pas d'illusions sur sa fidélité.",
+   "quote": "où leur père avait accordé sa main au jeune seigneur d’Accalmie"
+  },
+  {
+   "subject": "fille-du-val",
+   "type": "relation",
+   "text": "Première-née de Robert, eue d'une fille du Val avant ses fiançailles ; Ned l'a tenue dans ses bras à sa naissance.",
+   "quote": "Il a eu, je le sais, un enfant d’une fille du Val."
+  },
+  {
+   "subject": "batard-accalmie",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, Robert l'a engendré pendant la nuit de noces de Stannis avec une Florent, nièce de lady Selyse ; Stannis l'a envoyé à Renly.",
+   "quote": "Née Florent, la mère était la propre nièce de lady Selyse et l’une de ses dames d’atours."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon des rumeurs rapportées par Littlefinger, elle aurait fait tuer des jumeaux nés de Robert et d'une fille d'auberge de Castral Roc, et vendu la mère.",
+   "quote": "Cersei les aurait fait tuer et vendu la mère à un marchand d’esclaves de passage."
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "rumeur",
+   "text": "Selon Ned, Jon Arryn s'intéressait aux enfants illégitimes du roi, ce qui n'expliquerait pas à lui seul son assassinat.",
+   "quote": "Cela ne suffirait pas à expliquer son assassinat."
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "événement",
+   "text": "Donne du lait de pavot à Ned blessé.",
+   "quote": "Du lait de pavot, pour vous empêcher de souffrir."
+  }
  ],
  "houses": [
-  {"id": "florent", "fact": "Selon Littlefinger, la mère du bâtard d'Accalmie est une Florent, nièce de lady Selyse.", "quote": "Née Florent, la mère était la propre nièce de lady Selyse"}
+  {
+   "id": "florent",
+   "fact": "Selon Littlefinger, la mère du bâtard d'Accalmie est une Florent, nièce de lady Selyse.",
+   "quote": "Née Florent, la mère était la propre nièce de lady Selyse"
+  }
  ],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "barra",
+   "note": "bâtard",
+   "text": "Barra est la fille de Robert.",
+   "quote": "Je l’ai nommée Barra, dit-elle en la contemplant téter."
+  },
+  {
+   "a": "mere-de-barra",
+   "rel": "parent",
+   "b": "barra",
+   "text": "Barra est la fille de la jeune pensionnaire.",
+   "quote": "Je l’ai nommée Barra, dit-elle en la contemplant téter."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "fille-du-val",
+   "note": "bâtard",
+   "text": "Première-née de Robert, eue d'une fille du Val.",
+   "quote": "Il a eu, je le sais, un enfant d’une fille du Val."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "batard-accalmie",
+   "note": "bâtard",
+   "text": "Bâtard reconnu de Robert.",
+   "quote": "Née Florent, la mère était la propre nièce de lady Selyse et l’une de ses dames d’atours."
+  },
+  {
+   "a": "lyanna-stark",
+   "rel": "fiance",
+   "b": "robert-baratheon",
+   "text": "Le père de Lyanna avait accordé sa main au jeune seigneur d'Accalmie, Robert.",
+   "quote": "où leur père avait accordé sa main au jeune seigneur d’Accalmie"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Jaime cherche des nouvelles de son frère Tyrion.",
+   "quote": "tuez-lui ses hommes."
+  }
+ ],
+ "identity_links": []
 }

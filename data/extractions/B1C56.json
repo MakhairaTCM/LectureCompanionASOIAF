@@ -7,131 +7,753 @@
  "summary_short": "Tyrion rejoint l'armée de son père au carrefour avec cinq chefs de clans des montagnes. Lord Tywin lui apprend l'état de la guerre, puis décide de marcher contre Robb Stark.",
  "summary": "Tyrion, qui mène près de trois cents hommes des clans des montagnes, apprend de l'éclaireuse Chella qu'une armée lannister campe au carrefour. Il s'y rend avec Bronn et cinq chefs de clans, et passe le camp de vingt mille hommes avant d'être conduit par ser Flement Brax à l'auberge où loge son père. Lord Tywin l'accueille froidement et lui reproche d'avoir causé l'ouverture des hostilités. Avec ser Kevan, il lui expose la campagne : Jaime assiège Vivesaigues, les seigneurs du Conflans sont dispersés, et seuls les Mallister et Walder Frey n'ont pas cédé. Tyrion apprend alors que Robert Baratheon est mort et que son neveu règne à Port-Réal ; Tywin lui confie la tâche d'écarter Marq Piper, Karyl Vance, Béric Dondarrion et Thoros. Shagga fait irruption dans la salle avec les autres chefs de clans, et Tyrion les présente à son père. Un messager de ser Addam annonce que l'armée des Stark est en marche, et Tywin ordonne de la harceler pour l'attirer vers le sud. Il propose aux clans de se joindre à lui, et tous acceptent, à condition que Tyrion les accompagne tant que leur rançon n'est pas payée.",
  "locations": [
-  {"place_id": "montagnes-de-la-lune", "name": "les montagnes de la Lune", "role": "souvenir", "precision": "zone", "note": "Pays des clans que Tyrion quitte avec sa troupe.", "quote": "dans les montagnes de la Lune"},
-  {"place_id": "auberge-carrefour", "name": "l’auberge du carrefour", "role": "principal", "precision": "exacte", "note": "Quartiers de lord Tywin ; un gibet a été dressé dans la cour.", "quote": "Il a pris ses quartiers à l’auberge du carrefour."},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "lord Nerbosc s’est replié sur Vivesaigues"},
-  {"place_id": "dent-d-or", "name": "la Dent d’Or", "role": "mentionné", "precision": "exacte", "quote": "Il a écrasé les lords Vance et Piper à la Dent d’Or"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "lady Whent a rendu Harrenhal"},
-  {"place_id": "raventree", "name": "Raventree", "role": "mentionné", "precision": "exacte", "quote": "la chute de Raventree n’a pas fait un pli"},
-  {"place_id": "salvemer", "name": "Salvemer", "role": "mentionné", "precision": "exacte", "quote": "Les Mallister tiennent toujours Salvemer"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "mentionné", "precision": "exacte", "quote": "Walder Frey concentre ses troupes aux Jumeaux"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "il campe à Moat Cailin avec des troupes conséquentes"},
-  {"place_id": "val-d-arryn", "name": "le Val d’Arryn", "role": "mentionné", "precision": "zone", "quote": "transfigurer le Val d’Arryn en un désert fumant"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Ton neveu règne à Port-Réal."},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Tywin Lannister, sire de Castral Roc et gouverneur de l’Ouest"},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "bouclier de Port-Lannis"},
-  {"place_id": "verfurque", "name": "la Verfurque du Trident", "role": "mentionné", "precision": "zone", "quote": "vers le Conflans et la Verfurque du Trident"}
+  {
+   "place_id": "montagnes-de-la-lune",
+   "name": "les montagnes de la Lune",
+   "role": "souvenir",
+   "precision": "zone",
+   "note": "Pays des clans que Tyrion quitte avec sa troupe.",
+   "quote": "dans les montagnes de la Lune"
+  },
+  {
+   "place_id": "auberge-carrefour",
+   "name": "l’auberge du carrefour",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "Quartiers de lord Tywin ; un gibet a été dressé dans la cour.",
+   "quote": "Il a pris ses quartiers à l’auberge du carrefour."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lord Nerbosc s’est replié sur Vivesaigues"
+  },
+  {
+   "place_id": "dent-d-or",
+   "name": "la Dent d’Or",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il a écrasé les lords Vance et Piper à la Dent d’Or"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lady Whent a rendu Harrenhal"
+  },
+  {
+   "place_id": "raventree",
+   "name": "Raventree",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la chute de Raventree n’a pas fait un pli"
+  },
+  {
+   "place_id": "salvemer",
+   "name": "Salvemer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Les Mallister tiennent toujours Salvemer"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Walder Frey concentre ses troupes aux Jumeaux"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "il campe à Moat Cailin avec des troupes conséquentes"
+  },
+  {
+   "place_id": "val-d-arryn",
+   "name": "le Val d’Arryn",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "transfigurer le Val d’Arryn en un désert fumant"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ton neveu règne à Port-Réal."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tywin Lannister, sire de Castral Roc et gouverneur de l’Ouest"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "bouclier de Port-Lannis"
+  },
+  {
+   "place_id": "verfurque",
+   "name": "la Verfurque du Trident",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "vers le Conflans et la Verfurque du Trident"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "montagnes-de-la-lune", "to": "auberge-carrefour", "note": "Tyrion descend des montagnes avec ses chefs de clans jusqu'au camp lannister du carrefour."},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "montagnes-de-la-lune",
+  "to": "auberge-carrefour",
+  "note": "Tyrion descend des montagnes avec ses chefs de clans jusqu'au camp lannister du carrefour."
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, fils de Tywin, chef ou prisonnier des clans"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "reître au service de Tyrion"},
-  {"id": "shagga", "name": "Shagga, fils de Dolf", "present": true, "role": "chef freux"},
-  {"id": "conn", "name": "Conn, fils de Coratt", "present": true, "role": "chef freux"},
-  {"id": "chella", "name": "Chella, fille de Cheyk", "present": true, "role": "éclaireuse des Oreilles Noires"},
-  {"id": "ulf", "name": "Ulf, fils d’Umar", "present": true, "role": "chef des Sélénites"},
-  {"id": "timett", "name": "Timett, fils de Timett", "present": true, "role": "main rouge des Faces Brûlées"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "père de Tyrion, sire de Castral Roc"},
-  {"id": "kevan-lannister", "name": "ser Kevan", "present": true, "role": "frère de Tywin"},
-  {"id": "flement-brax", "name": "ser Flement Brax", "present": true, "role": "chevalier du camp lannister"},
-  {"id": "capitaine-de-faction", "name": "le capitaine de faction", "present": true, "role": "garde de l'auberge, jeté contre la cheminée"},
-  {"id": "gardes-lannister", "name": "une couple de gardes en manteau rouge", "present": true, "role": "gardes de l'auberge", "kind": "groupe"},
-  {"id": "messager-ser-addam", "name": "un messager", "present": true, "role": "envoyé par ser Addam"},
-  {"id": "ser-addam", "name": "ser Addam", "present": false, "role": "officier lannister qui surveille les Stark"},
-  {"id": "gunthor", "name": "Gunthor, fils de Gurn", "present": false, "role": "chef freux, soulève les autres clans"},
-  {"id": "faces-brulees", "name": "les Faces Brûlées", "present": true, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "selenites", "name": "les Sélénites", "present": true, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "oreilles-noires", "name": "les Oreilles Noires", "present": true, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "freux", "name": "les Freux", "present": true, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère de Tyrion, assiège Vivesaigues"},
-  {"id": "edmure", "name": "ser Edmure", "present": false, "role": "frère de Catelyn, défend le Conflans"},
-  {"id": "lord-nerbosc", "name": "lord Nerbosc", "present": false, "role": "seigneur du Conflans replié sur Vivesaigues"},
-  {"id": "marq-piper", "name": "Marq Piper", "present": false, "role": "harcèle les arrières lannister"},
-  {"id": "karyl-vance", "name": "Karyl Vance", "present": false, "role": "harcèle les arrières lannister"},
-  {"id": "beric", "name": "Béric Dondarrion", "present": false, "role": "seigneur qui harcèle les fourrageurs"},
-  {"id": "thoros-de-myr", "name": "Thoros", "present": false, "role": "prêtre compagnon de lord Béric"},
-  {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "convoque le ban, qualifié de marmot par Tywin"},
-  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "otage au Donjon Rouge"},
-  {"id": "robert-baratheon", "name": "Robert Baratheon", "present": false, "role": "roi, mort"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "gouverne à Port-Réal selon Tyrion"},
-  {"id": "morrec", "name": "Morrec", "present": false, "role": "homme de Tyrion, tué"},
-  {"id": "gregor-clegane", "name": "ser Gregor", "present": false, "role": "ravage les terres du Conflans"},
-  {"id": "walder-frey", "name": "Walder Frey", "present": false, "role": "concentre ses troupes aux Jumeaux"},
-  {"id": "jason-mallister", "name": "Jason Mallister", "present": false, "role": "tient Salvemer"},
-  {"id": "lady-whent", "name": "lady Whent", "present": false, "role": "a rendu Harrenhal"},
-  {"id": "stannis", "name": "Stannis Baratheon", "present": false, "role": "adversaire que Tywin veut régler ensuite"},
-  {"id": "masha-heddle", "name": "l’aubergiste", "present": false, "role": "aubergiste du carrefour, pendu selon Tyrion"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, fils de Tywin, chef ou prisonnier des clans"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "reître au service de Tyrion"
+  },
+  {
+   "id": "shagga",
+   "name": "Shagga, fils de Dolf",
+   "present": true,
+   "role": "chef freux"
+  },
+  {
+   "id": "conn",
+   "name": "Conn, fils de Coratt",
+   "present": true,
+   "role": "chef freux"
+  },
+  {
+   "id": "chella",
+   "name": "Chella, fille de Cheyk",
+   "present": true,
+   "role": "éclaireuse des Oreilles Noires"
+  },
+  {
+   "id": "ulf",
+   "name": "Ulf, fils d’Umar",
+   "present": true,
+   "role": "chef des Sélénites"
+  },
+  {
+   "id": "timett",
+   "name": "Timett, fils de Timett",
+   "present": true,
+   "role": "main rouge des Faces Brûlées"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "père de Tyrion, sire de Castral Roc"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": true,
+   "role": "frère de Tywin"
+  },
+  {
+   "id": "flement-brax",
+   "name": "ser Flement Brax",
+   "present": true,
+   "role": "chevalier du camp lannister"
+  },
+  {
+   "id": "capitaine-de-faction",
+   "name": "le capitaine de faction",
+   "present": true,
+   "role": "garde de l'auberge, jeté contre la cheminée"
+  },
+  {
+   "id": "gardes-lannister",
+   "name": "une couple de gardes en manteau rouge",
+   "present": true,
+   "role": "gardes de l'auberge",
+   "kind": "groupe"
+  },
+  {
+   "id": "messager-ser-addam",
+   "name": "un messager",
+   "present": true,
+   "role": "envoyé par ser Addam"
+  },
+  {
+   "id": "ser-addam",
+   "name": "ser Addam",
+   "present": false,
+   "role": "officier lannister qui surveille les Stark"
+  },
+  {
+   "id": "gunthor",
+   "name": "Gunthor, fils de Gurn",
+   "present": false,
+   "role": "chef freux, soulève les autres clans"
+  },
+  {
+   "id": "faces-brulees",
+   "name": "les Faces Brûlées",
+   "present": true,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "selenites",
+   "name": "les Sélénites",
+   "present": true,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "oreilles-noires",
+   "name": "les Oreilles Noires",
+   "present": true,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "freux",
+   "name": "les Freux",
+   "present": true,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Tyrion, assiège Vivesaigues"
+  },
+  {
+   "id": "edmure",
+   "name": "ser Edmure",
+   "present": false,
+   "role": "frère de Catelyn, défend le Conflans"
+  },
+  {
+   "id": "lord-nerbosc",
+   "name": "lord Nerbosc",
+   "present": false,
+   "role": "seigneur du Conflans replié sur Vivesaigues"
+  },
+  {
+   "id": "marq-piper",
+   "name": "Marq Piper",
+   "present": false,
+   "role": "harcèle les arrières lannister"
+  },
+  {
+   "id": "karyl-vance",
+   "name": "Karyl Vance",
+   "present": false,
+   "role": "harcèle les arrières lannister"
+  },
+  {
+   "id": "beric",
+   "name": "Béric Dondarrion",
+   "present": false,
+   "role": "seigneur qui harcèle les fourrageurs"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros",
+   "present": false,
+   "role": "prêtre compagnon de lord Béric"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "convoque le ban, qualifié de marmot par Tywin"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "otage au Donjon Rouge"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert Baratheon",
+   "present": false,
+   "role": "roi, mort"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "gouverne à Port-Réal selon Tyrion"
+  },
+  {
+   "id": "morrec",
+   "name": "Morrec",
+   "present": false,
+   "role": "homme de Tyrion, tué"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor",
+   "present": false,
+   "role": "ravage les terres du Conflans"
+  },
+  {
+   "id": "walder-frey",
+   "name": "Walder Frey",
+   "present": false,
+   "role": "concentre ses troupes aux Jumeaux"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "Jason Mallister",
+   "present": false,
+   "role": "tient Salvemer"
+  },
+  {
+   "id": "lady-whent",
+   "name": "lady Whent",
+   "present": false,
+   "role": "a rendu Harrenhal"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis Baratheon",
+   "present": false,
+   "role": "adversaire que Tywin veut régler ensuite"
+  },
+  {
+   "id": "masha-heddle",
+   "name": "l’aubergiste",
+   "present": false,
+   "role": "aubergiste du carrefour, pendu selon Tyrion"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il dirige près de trois cents hommes de plusieurs clans, noyau de l'armée qu'il espère former ; lui-même ne sait s'il est leur chef ou leur prisonnier.", "quote": "Qu’était-il au juste, leur chef ou leur prisonnier ?"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il promet sa parole de Lannister à Shagga qu'il reviendra, et laisse le reste des clans attendre son signal.", "quote": "Je t’en donne ma parole de Lannister, je reviendrai, Shagga."},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Devant son père, il est torturé par le sentiment de sa difformité.", "quote": "le torturait le sentiment global et détaillé de ses tares et de sa difformité"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il projette de transformer le Val d'Arryn en un désert fumant, avec l'aide des clans.", "quote": "transfigurer le Val d’Arryn en un désert fumant"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il réclame à son père plus de trois mille heaumes et autant de hauberts, ainsi que des armes et des fourgons, pour tenir ses engagements envers les clans.", "quote": "Il me faut, en plus de trois mille heaumes et autant de hauberts"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Les clans le tiennent pour redevable : il a acheté sa vie avec des promesses et doit accompagner l'armée tant que la rançon n'est pas payée.", "quote": "Il a acheté sa vie avec des promesses."},
-  {"subject": "bronn", "type": "trait", "text": "Tyrion le présente comme un reître sans affidation décidée, qui a déjà changé deux fois de camp.", "quote": "Il a déjà changé deux fois de camp depuis le peu de temps que j’ai le privilège de le connaître"},
-  {"subject": "shagga", "type": "événement", "text": "Il brise l'épée du capitaine de faction et menace de le châtrer ; il avait refusé de confier son cheval aux palefreniers.", "quote": "Shagga lui brisait en deux son épée"},
-  {"subject": "shagga", "type": "trait", "text": "Interrogé sur ce qui l'a fait descendre des montagnes, il répond : des chevaux.", "quote": "Chevaux, dit Shagga."},
-  {"subject": "conn", "type": "trait", "text": "Beau sous la crasse, il revendique pour les hommes libres un siège aux conseils de guerre et accepte de marcher avec les Faces Brûlées.", "quote": "les hommes libres siègent de droit aux conseils de guerre"},
-  {"subject": "chella", "type": "trait", "text": "Petite, sèche et pinte comme un garçon, elle est fille de Cheyk, des Oreilles Noires ; elle a vu l'armée campée au carrefour, forte d'environ vingt mille hommes.", "quote": "Chella, fille de Cheyk, de la tribu des Oreilles Noires"},
-  {"subject": "chella", "type": "trait", "text": "Ses fils ont déjà totalisé cinquante oreilles.", "quote": "Mes fils ont déjà totalisé cinquante oreilles."},
-  {"subject": "chella", "type": "événement", "text": "Elle pose la condition que Tyrion accompagne les clans tant que la rançon n'est pas payée.", "quote": "Aussi longtemps que nous ne tiendrons pas l’acier de sa rançon, sa vie continue de nous appartenir."},
-  {"subject": "ulf", "type": "trait", "text": "Il parle pour les Sélénites et refuse d'être payé avec leur propre argent : les promesses du fils leur suffisent.", "quote": "Quel besoin avons-nous des promesses du père quand nous avons celles du fils ?"},
-  {"subject": "timett", "type": "trait", "text": "Redouté même des siens, il s'est crevé l'œil gauche à l'adolescence avec la pointe incandescente de son poignard ; on l'a nommé main rouge, c'est-à-dire premier couteau des Faces Brûlées.", "quote": "en se faisant sauter l’œil gauche avec la pointe incandescente de son poignard"},
-  {"subject": "timett", "type": "trait", "text": "Il a moins de vingt ans et dit que les Faces Brûlées n'ont peur de rien ; il accompagnera les lions.", "quote": "du haut de ses moins de vingt ans"},
-  {"subject": "faces-brulees", "type": "rumeur", "text": "Dans les montagnes, on dit que les Faces Brûlées, qui mortifient leur chair au fer rouge, agrémentent leurs festins de bébés rôtis.", "quote": "passaient pour agrémenter leurs festins de bébés rôtis"},
-  {"subject": "gunthor", "type": "événement", "text": "Il s'attache à soulever les autres clans pendant l'absence de Tyrion.", "quote": "Gunthor, fils de Gurn, s’attachait pour l’heure à les soulever"},
-  {"subject": "tywin-lannister", "type": "trait", "text": "À cinquante-cinq ans environ, il a la verdeur d'un homme de vingt, le crâne tondu, des favoris dorés et des yeux vert pâle pailletés d'or.", "quote": "en dépit de ses quelque cinquante-cinq ans, la verdeur d’un homme de vingt"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Il commande une armée d'environ vingt mille hommes campée au carrefour et loge à l'auberge ; Tyrion le présente comme sire de Castral Roc, gouverneur de l'Ouest, bouclier de Port-Lannis, ancienne et future Main du Roi.", "quote": "ancienne et future Main du Roi"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il accueille froidement son fils, lui reproche d'avoir provoqué la guerre en se laissant capturer, et dit que l'honneur de sa maison l'obligeait à sauter en selle.", "quote": "Nul ne verse impunément le sang Lannister."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Tywin, la guerre est déjà gagnée tant que les Stark et les Arryn n'interviennent pas ; il juge que Frey et Mallister se rendront dès que Jaime aura pris Vivesaigues.", "quote": "je considère d’ores et déjà la guerre comme gagnée"},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Tywin, le jeune Stark n'est qu'un marmot qui manque d'estomac pour la boucherie.", "quote": "Le petit Stark n’est qu’un marmot."},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il confie à Tyrion la tâche de régler Marq Piper, Karyl Vance, Béric Dondarrion et Thoros, qui harcèlent ses arrières.", "quote": "j’ai du travail pour toi"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il ordonne à ser Addam de se replier et de harceler les flancs pour attirer l'armée stark vers le sud, puis fait battre la générale et prévenir Jaime qu'il marche contre Robb Stark.", "quote": "Fais battre la générale et avertis Jaime que je marche contre Robb Stark."},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il propose aux clans de le suivre contre ses ennemis, en présentant les hommes de l'hiver comme faits de glace et de fer, et en promettant plus que son fils.", "quote": "les hommes de l’hiver sont faits de glace et de fer"},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Tywin, après les Stark il compte régler son compte à Stannis Baratheon.", "quote": "plus tôt j’aurai les mains libres pour régler son compte à Stannis Baratheon"},
-  {"subject": "kevan-lannister", "type": "trait", "text": "Massif, demi-chauve, barbu d'une éteule jaune, il est le seul frère qui reste à Tywin.", "quote": "l’unique frère qui lui restât, ser Kevan"},
-  {"subject": "kevan-lannister", "type": "événement", "text": "Il explique que Tywin et lui ont anéanti tour à tour les troupes qu'Edmure avait dispersées, puis conseille d'attendre les Stark dans les fosses du camp.", "quote": "laisse-les venir et se briser d’eux-mêmes contre nous"},
-  {"subject": "flement-brax", "type": "événement", "text": "Chevalier à la licorne en armure d'argent et améthystes, il reconnaît Tyrion, lui dit qu'on le croyait mort, puis le fait passer au camp.", "quote": "Set Flement Brax releva sa visière."},
-  {"subject": "capitaine-de-faction", "type": "événement", "text": "Il est projeté contre la cheminée quand Shagga fait irruption.", "quote": "le capitaine de faction volait littéralement à travers la pièce s’écraser contre la cheminée"},
-  {"subject": "gardes-lannister", "type": "trait", "text": "Des gardes en manteau rouge et heaume à mufle de lion veillent au seuil de l'auberge.", "quote": "Une couple de gardes en manteau rouge et heaume à mufle de lion"},
-  {"subject": "messager-ser-addam", "type": "événement", "text": "Il rapporte de la part de ser Addam que l'armée des Stark s'est mise en mouvement par la grand-route.", "quote": "L’ost des Stark s’est mis en mouvement par la grand-route."},
-  {"subject": "ser-addam", "type": "statut", "text": "Il surveille les mouvements des Stark pour Tywin.", "quote": "Ser Addam m’envoie vous avertir, messire."},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon Tywin, Jaime a écrasé les lords Vance et Piper à la Dent d'Or, battu les Tully sous Vivesaigues et assiège la ville.", "quote": "lord Nerbosc s’est replié sur Vivesaigues, et Jaime les y assiège."},
-  {"subject": "edmure", "type": "rumeur", "text": "Selon Tywin, ser Edmure et nombre de ses chevaliers et bannerets ont été faits prisonniers.", "quote": "il a fait prisonniers ser Edmure et nombre de ses chevaliers et bannerets"},
-  {"subject": "lord-nerbosc", "type": "rumeur", "text": "Selon Tywin, lord Nerbosc s'est replié sur Vivesaigues avec les rares rescapés du Conflans.", "quote": "Avec les rares rescapés, lord Nerbosc s’est replié sur Vivesaigues"},
-  {"subject": "marq-piper", "type": "événement", "text": "Selon Tywin, il vadrouille sur les arrières des Lannister et asticote leurs terres.", "quote": "Marq Piper et Karyl Vance vadrouillent sur nos arrières"},
-  {"subject": "karyl-vance", "type": "événement", "text": "Selon Tywin, il harcèle les terres lannister aux côtés de Marq Piper.", "quote": "asticotent nos terres"},
-  {"subject": "beric", "type": "rumeur", "text": "Selon Tywin, ce hobereau est l'un des deux arrérages de Ned Stark qui harcèlent les fourrageurs lannister.", "quote": "Nous avons aussi deux arrérages de Ned Stark qui jouent les nuisibles en harcelant nos fourrageurs."},
-  {"subject": "thoros-de-myr", "type": "rumeur", "text": "Selon Tywin, c'est un prêtre adipeux et charlatan qui cabotine avec un brandon d'épée ; Tyrion le nomme Thoros.", "quote": "ce charlatan de prêtre adipeux qui cabotine avec un brandon d’épée"},
-  {"subject": "robb-stark", "type": "rumeur", "text": "Selon ser Kevan, Robb a convoqué le ban et campe à Moat Cailin avec des troupes conséquentes.", "quote": "il campe à Moat Cailin avec des troupes conséquentes"},
-  {"subject": "eddard-stark", "type": "statut", "text": "Selon Tywin, lord Eddard est l'otage des Lannister et pourrit dans un cachot du Donjon Rouge.", "quote": "Tant qu’il pourrit dans son cachot du Donjon Rouge"},
-  {"subject": "robert-baratheon", "type": "statut", "text": "Robert Baratheon est mort.", "quote": "Robert Baratheon est mort, l’avisa son père."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Tyrion, Cersei gouverne désormais à la place de son mari.", "quote": "Avec Cersei gouvernant aux lieu et place de son mari"},
-  {"subject": "morrec", "type": "statut", "text": "Selon Tyrion, Morrec a été tué.", "quote": "Morrec et Jyck ont été tués."},
-  {"subject": "gregor-clegane", "type": "rumeur", "text": "Selon ser Kevan, ser Gregor a brûlé les terres des Piper et des Bracken.", "quote": "Ser Gregor a brûlé les Piper, les Bracken"},
-  {"subject": "walder-frey", "type": "rumeur", "text": "Selon ser Kevan, il concentre ses troupes aux Jumeaux ; Tywin juge qu'il n'entre en campagne que quand la victoire est certaine.", "quote": "Frey n’entre jamais en campagne qu’il n’ait d’abord subodoré les effluves de la victoire"},
-  {"subject": "jason-mallister", "type": "rumeur", "text": "Selon ser Kevan, les Mallister tiennent toujours Salvemer ; Tywin le juge trop faible pour se battre seul.", "quote": "Les Mallister tiennent toujours Salvemer"},
-  {"subject": "lady-whent", "type": "rumeur", "text": "Selon ser Kevan, lady Whent a rendu Harrenhal faute d'hommes pour le défendre.", "quote": "lady Whent a rendu Harrenhal, faute d’hommes pour le défendre"},
-  {"subject": "stannis", "type": "rumeur", "text": "Tywin prévoit de régler son compte à Stannis Baratheon une fois les Stark écartés.", "quote": "régler son compte à Stannis Baratheon"},
-  {"subject": "masha-heddle", "type": "événement", "text": "Tyrion déplore que Tywin ait fait pendre l'aubergiste du carrefour.", "quote": "A déplorer que Père ait pendu l’aubergiste."}
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il dirige près de trois cents hommes de plusieurs clans, noyau de l'armée qu'il espère former ; lui-même ne sait s'il est leur chef ou leur prisonnier.",
+   "quote": "Qu’était-il au juste, leur chef ou leur prisonnier ?"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il promet sa parole de Lannister à Shagga qu'il reviendra, et laisse le reste des clans attendre son signal.",
+   "quote": "Je t’en donne ma parole de Lannister, je reviendrai, Shagga."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Devant son père, il est torturé par le sentiment de sa difformité.",
+   "quote": "le torturait le sentiment global et détaillé de ses tares et de sa difformité"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il projette de transformer le Val d'Arryn en un désert fumant, avec l'aide des clans.",
+   "quote": "transfigurer le Val d’Arryn en un désert fumant"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il réclame à son père plus de trois mille heaumes et autant de hauberts, ainsi que des armes et des fourgons, pour tenir ses engagements envers les clans.",
+   "quote": "Il me faut, en plus de trois mille heaumes et autant de hauberts"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Les clans le tiennent pour redevable : il a acheté sa vie avec des promesses et doit accompagner l'armée tant que la rançon n'est pas payée.",
+   "quote": "Il a acheté sa vie avec des promesses."
+  },
+  {
+   "subject": "bronn",
+   "type": "trait",
+   "text": "Tyrion le présente comme un reître sans affidation décidée, qui a déjà changé deux fois de camp.",
+   "quote": "Il a déjà changé deux fois de camp depuis le peu de temps que j’ai le privilège de le connaître"
+  },
+  {
+   "subject": "shagga",
+   "type": "événement",
+   "text": "Il brise l'épée du capitaine de faction et menace de le châtrer ; il avait refusé de confier son cheval aux palefreniers.",
+   "quote": "Shagga lui brisait en deux son épée"
+  },
+  {
+   "subject": "shagga",
+   "type": "trait",
+   "text": "Interrogé sur ce qui l'a fait descendre des montagnes, il répond : des chevaux.",
+   "quote": "Chevaux, dit Shagga."
+  },
+  {
+   "subject": "conn",
+   "type": "trait",
+   "text": "Beau sous la crasse, il revendique pour les hommes libres un siège aux conseils de guerre et accepte de marcher avec les Faces Brûlées.",
+   "quote": "les hommes libres siègent de droit aux conseils de guerre"
+  },
+  {
+   "subject": "chella",
+   "type": "trait",
+   "text": "Petite, sèche et pinte comme un garçon, elle est fille de Cheyk, des Oreilles Noires ; elle a vu l'armée campée au carrefour, forte d'environ vingt mille hommes.",
+   "quote": "Chella, fille de Cheyk, de la tribu des Oreilles Noires"
+  },
+  {
+   "subject": "chella",
+   "type": "trait",
+   "text": "Ses fils ont déjà totalisé cinquante oreilles.",
+   "quote": "Mes fils ont déjà totalisé cinquante oreilles."
+  },
+  {
+   "subject": "chella",
+   "type": "événement",
+   "text": "Elle pose la condition que Tyrion accompagne les clans tant que la rançon n'est pas payée.",
+   "quote": "Aussi longtemps que nous ne tiendrons pas l’acier de sa rançon, sa vie continue de nous appartenir."
+  },
+  {
+   "subject": "ulf",
+   "type": "trait",
+   "text": "Il parle pour les Sélénites et refuse d'être payé avec leur propre argent : les promesses du fils leur suffisent.",
+   "quote": "Quel besoin avons-nous des promesses du père quand nous avons celles du fils ?"
+  },
+  {
+   "subject": "timett",
+   "type": "trait",
+   "text": "Redouté même des siens, il s'est crevé l'œil gauche à l'adolescence avec la pointe incandescente de son poignard ; on l'a nommé main rouge, c'est-à-dire premier couteau des Faces Brûlées.",
+   "quote": "en se faisant sauter l’œil gauche avec la pointe incandescente de son poignard"
+  },
+  {
+   "subject": "timett",
+   "type": "trait",
+   "text": "Il a moins de vingt ans et dit que les Faces Brûlées n'ont peur de rien ; il accompagnera les lions.",
+   "quote": "du haut de ses moins de vingt ans"
+  },
+  {
+   "subject": "faces-brulees",
+   "type": "rumeur",
+   "text": "Dans les montagnes, on dit que les Faces Brûlées, qui mortifient leur chair au fer rouge, agrémentent leurs festins de bébés rôtis.",
+   "quote": "passaient pour agrémenter leurs festins de bébés rôtis"
+  },
+  {
+   "subject": "gunthor",
+   "type": "événement",
+   "text": "Il s'attache à soulever les autres clans pendant l'absence de Tyrion.",
+   "quote": "Gunthor, fils de Gurn, s’attachait pour l’heure à les soulever"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "À cinquante-cinq ans environ, il a la verdeur d'un homme de vingt, le crâne tondu, des favoris dorés et des yeux vert pâle pailletés d'or.",
+   "quote": "en dépit de ses quelque cinquante-cinq ans, la verdeur d’un homme de vingt"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il commande une armée d'environ vingt mille hommes campée au carrefour et loge à l'auberge ; Tyrion le présente comme sire de Castral Roc, gouverneur de l'Ouest, bouclier de Port-Lannis, ancienne et future Main du Roi.",
+   "quote": "ancienne et future Main du Roi"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il accueille froidement son fils, lui reproche d'avoir provoqué la guerre en se laissant capturer, et dit que l'honneur de sa maison l'obligeait à sauter en selle.",
+   "quote": "Nul ne verse impunément le sang Lannister."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tywin, la guerre est déjà gagnée tant que les Stark et les Arryn n'interviennent pas ; il juge que Frey et Mallister se rendront dès que Jaime aura pris Vivesaigues.",
+   "quote": "je considère d’ores et déjà la guerre comme gagnée"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tywin, le jeune Stark n'est qu'un marmot qui manque d'estomac pour la boucherie.",
+   "quote": "Le petit Stark n’est qu’un marmot."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il confie à Tyrion la tâche de régler Marq Piper, Karyl Vance, Béric Dondarrion et Thoros, qui harcèlent ses arrières.",
+   "quote": "j’ai du travail pour toi"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il ordonne à ser Addam de se replier et de harceler les flancs pour attirer l'armée stark vers le sud, puis fait battre la générale et prévenir Jaime qu'il marche contre Robb Stark.",
+   "quote": "Fais battre la générale et avertis Jaime que je marche contre Robb Stark."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il propose aux clans de le suivre contre ses ennemis, en présentant les hommes de l'hiver comme faits de glace et de fer, et en promettant plus que son fils.",
+   "quote": "les hommes de l’hiver sont faits de glace et de fer"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tywin, après les Stark il compte régler son compte à Stannis Baratheon.",
+   "quote": "plus tôt j’aurai les mains libres pour régler son compte à Stannis Baratheon"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "trait",
+   "text": "Massif, demi-chauve, barbu d'une éteule jaune, il est le seul frère qui reste à Tywin.",
+   "quote": "l’unique frère qui lui restât, ser Kevan"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "événement",
+   "text": "Il explique que Tywin et lui ont anéanti tour à tour les troupes qu'Edmure avait dispersées, puis conseille d'attendre les Stark dans les fosses du camp.",
+   "quote": "laisse-les venir et se briser d’eux-mêmes contre nous"
+  },
+  {
+   "subject": "flement-brax",
+   "type": "événement",
+   "text": "Chevalier à la licorne en armure d'argent et améthystes, il reconnaît Tyrion, lui dit qu'on le croyait mort, puis le fait passer au camp.",
+   "quote": "Set Flement Brax releva sa visière."
+  },
+  {
+   "subject": "capitaine-de-faction",
+   "type": "événement",
+   "text": "Il est projeté contre la cheminée quand Shagga fait irruption.",
+   "quote": "le capitaine de faction volait littéralement à travers la pièce s’écraser contre la cheminée"
+  },
+  {
+   "subject": "gardes-lannister",
+   "type": "trait",
+   "text": "Des gardes en manteau rouge et heaume à mufle de lion veillent au seuil de l'auberge.",
+   "quote": "Une couple de gardes en manteau rouge et heaume à mufle de lion"
+  },
+  {
+   "subject": "messager-ser-addam",
+   "type": "événement",
+   "text": "Il rapporte de la part de ser Addam que l'armée des Stark s'est mise en mouvement par la grand-route.",
+   "quote": "L’ost des Stark s’est mis en mouvement par la grand-route."
+  },
+  {
+   "subject": "ser-addam",
+   "type": "statut",
+   "text": "Il surveille les mouvements des Stark pour Tywin.",
+   "quote": "Ser Addam m’envoie vous avertir, messire."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon Tywin, Jaime a écrasé les lords Vance et Piper à la Dent d'Or, battu les Tully sous Vivesaigues et assiège la ville.",
+   "quote": "lord Nerbosc s’est replié sur Vivesaigues, et Jaime les y assiège."
+  },
+  {
+   "subject": "edmure",
+   "type": "rumeur",
+   "text": "Selon Tywin, ser Edmure et nombre de ses chevaliers et bannerets ont été faits prisonniers.",
+   "quote": "il a fait prisonniers ser Edmure et nombre de ses chevaliers et bannerets"
+  },
+  {
+   "subject": "lord-nerbosc",
+   "type": "rumeur",
+   "text": "Selon Tywin, lord Nerbosc s'est replié sur Vivesaigues avec les rares rescapés du Conflans.",
+   "quote": "Avec les rares rescapés, lord Nerbosc s’est replié sur Vivesaigues"
+  },
+  {
+   "subject": "marq-piper",
+   "type": "événement",
+   "text": "Selon Tywin, il vadrouille sur les arrières des Lannister et asticote leurs terres.",
+   "quote": "Marq Piper et Karyl Vance vadrouillent sur nos arrières"
+  },
+  {
+   "subject": "karyl-vance",
+   "type": "événement",
+   "text": "Selon Tywin, il harcèle les terres lannister aux côtés de Marq Piper.",
+   "quote": "asticotent nos terres"
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Selon Tywin, ce hobereau est l'un des deux arrérages de Ned Stark qui harcèlent les fourrageurs lannister.",
+   "quote": "Nous avons aussi deux arrérages de Ned Stark qui jouent les nuisibles en harcelant nos fourrageurs."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "rumeur",
+   "text": "Selon Tywin, c'est un prêtre adipeux et charlatan qui cabotine avec un brandon d'épée ; Tyrion le nomme Thoros.",
+   "quote": "ce charlatan de prêtre adipeux qui cabotine avec un brandon d’épée"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon ser Kevan, Robb a convoqué le ban et campe à Moat Cailin avec des troupes conséquentes.",
+   "quote": "il campe à Moat Cailin avec des troupes conséquentes"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Selon Tywin, lord Eddard est l'otage des Lannister et pourrit dans un cachot du Donjon Rouge.",
+   "quote": "Tant qu’il pourrit dans son cachot du Donjon Rouge"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Robert Baratheon est mort.",
+   "quote": "Robert Baratheon est mort, l’avisa son père."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, Cersei gouverne désormais à la place de son mari.",
+   "quote": "Avec Cersei gouvernant aux lieu et place de son mari"
+  },
+  {
+   "subject": "morrec",
+   "type": "statut",
+   "text": "Selon Tyrion, Morrec a été tué.",
+   "quote": "Morrec et Jyck ont été tués."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "rumeur",
+   "text": "Selon ser Kevan, ser Gregor a brûlé les terres des Piper et des Bracken.",
+   "quote": "Ser Gregor a brûlé les Piper, les Bracken"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "rumeur",
+   "text": "Selon ser Kevan, il concentre ses troupes aux Jumeaux ; Tywin juge qu'il n'entre en campagne que quand la victoire est certaine.",
+   "quote": "Frey n’entre jamais en campagne qu’il n’ait d’abord subodoré les effluves de la victoire"
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "rumeur",
+   "text": "Selon ser Kevan, les Mallister tiennent toujours Salvemer ; Tywin le juge trop faible pour se battre seul.",
+   "quote": "Les Mallister tiennent toujours Salvemer"
+  },
+  {
+   "subject": "lady-whent",
+   "type": "rumeur",
+   "text": "Selon ser Kevan, lady Whent a rendu Harrenhal faute d'hommes pour le défendre.",
+   "quote": "lady Whent a rendu Harrenhal, faute d’hommes pour le défendre"
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Tywin prévoit de régler son compte à Stannis Baratheon une fois les Stark écartés.",
+   "quote": "régler son compte à Stannis Baratheon"
+  },
+  {
+   "subject": "masha-heddle",
+   "type": "événement",
+   "text": "Tyrion déplore que Tywin ait fait pendre l'aubergiste du carrefour.",
+   "quote": "A déplorer que Père ait pendu l’aubergiste."
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Tywin est sire de Castral Roc et gouverneur de l'Ouest.", "quote": "Tywin Lannister, sire de Castral Roc et gouverneur de l’Ouest", "seat": "castral-roc"},
-  {"id": "lannister", "fact": "Devise des Lannister : « Je rugis ».", "quote": "Je rugis"},
-  {"id": "mallister", "fact": "Les Mallister tiennent toujours Salvemer.", "quote": "Les Mallister tiennent toujours Salvemer", "seat": "salvemer"},
-  {"id": "whent", "fact": "Lady Whent a rendu Harrenhal, faute d'hommes.", "quote": "lady Whent a rendu Harrenhal, faute d’hommes pour le défendre", "seat": "harrenhal"},
-  {"id": "brax", "fact": "Ser Flement Brax porte une licorne sur son bouclier.", "quote": "Une licorne figurait sur son bouclier"},
-  {"id": "prester", "fact": "Sa bannière, un bœuf rouge, flotte dans le camp de Tywin.", "quote": "le bœuf rouge Prester"},
-  {"id": "crakehall", "fact": "Sa bannière, un sanglier moucheté, flotte dans le camp de Tywin.", "quote": "le sanglier moucheté Crakehall"},
-  {"id": "marpheux", "fact": "Sa bannière, un arbre embrasé, flotte dans le camp de Tywin.", "quote": "l’arbre embrasé Marpheux"},
-  {"id": "lydden", "fact": "Sa bannière, un blaireau, flotte dans le camp de Tywin.", "quote": "le blaireau Lydden"}
+  {
+   "id": "lannister",
+   "fact": "Tywin est sire de Castral Roc et gouverneur de l'Ouest.",
+   "quote": "Tywin Lannister, sire de Castral Roc et gouverneur de l’Ouest",
+   "seat": "castral-roc"
+  },
+  {
+   "id": "lannister",
+   "fact": "Devise des Lannister : « Je rugis ».",
+   "quote": "Je rugis"
+  },
+  {
+   "id": "mallister",
+   "fact": "Les Mallister tiennent toujours Salvemer.",
+   "quote": "Les Mallister tiennent toujours Salvemer",
+   "seat": "salvemer"
+  },
+  {
+   "id": "whent",
+   "fact": "Lady Whent a rendu Harrenhal, faute d'hommes.",
+   "quote": "lady Whent a rendu Harrenhal, faute d’hommes pour le défendre",
+   "seat": "harrenhal"
+  },
+  {
+   "id": "brax",
+   "fact": "Ser Flement Brax porte une licorne sur son bouclier.",
+   "quote": "Une licorne figurait sur son bouclier"
+  },
+  {
+   "id": "prester",
+   "fact": "Sa bannière, un bœuf rouge, flotte dans le camp de Tywin.",
+   "quote": "le bœuf rouge Prester"
+  },
+  {
+   "id": "crakehall",
+   "fact": "Sa bannière, un sanglier moucheté, flotte dans le camp de Tywin.",
+   "quote": "le sanglier moucheté Crakehall"
+  },
+  {
+   "id": "marpheux",
+   "fact": "Sa bannière, un arbre embrasé, flotte dans le camp de Tywin.",
+   "quote": "l’arbre embrasé Marpheux"
+  },
+  {
+   "id": "lydden",
+   "fact": "Sa bannière, un blaireau, flotte dans le camp de Tywin.",
+   "quote": "le blaireau Lydden"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Le cadavre du gibet de la cour est peut-être celui de l'aubergiste que Tyrion dit regretter.", "subjects": ["masha-heddle"], "evidence": ["B1C56"], "note": "Le texte ne relie pas explicitement le pendu à l'aubergiste."},
-  {"text": "Robb a donc quitté Moat Cailin et descend vers le sud selon le plan qu'il exposait à sa mère, ce que Tywin cherche à exploiter.", "subjects": ["robb-stark"], "evidence": ["B1C55", "B1C56"], "note": "Le texte parle de « l'ost des Stark » en mouvement, sans nommer Robb."}
+  {
+   "text": "Le cadavre du gibet de la cour est peut-être celui de l'aubergiste que Tyrion dit regretter.",
+   "subjects": [
+    "masha-heddle"
+   ],
+   "evidence": [
+    "B1C56"
+   ],
+   "note": "Le texte ne relie pas explicitement le pendu à l'aubergiste."
+  },
+  {
+   "text": "Robb a donc quitté Moat Cailin et descend vers le sud selon le plan qu'il exposait à sa mère, ce que Tywin cherche à exploiter.",
+   "subjects": [
+    "robb-stark"
+   ],
+   "evidence": [
+    "B1C55",
+    "B1C56"
+   ],
+   "note": "Le texte parle de « l'ost des Stark » en mouvement, sans nommer Robb."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Tywin accueille froidement son fils Tyrion.",
+   "quote": "Nul ne verse impunément le sang Lannister."
+  },
+  {
+   "a": "kevan-lannister",
+   "rel": "fratrie",
+   "b": "tywin-lannister",
+   "text": "Ser Kevan est le seul frère qui reste à Tywin.",
+   "quote": "l’unique frère qui lui restât, ser Kevan"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "le torturait le sentiment global et détaillé de ses tares et de sa difformité"
+  }
+ ]
 }

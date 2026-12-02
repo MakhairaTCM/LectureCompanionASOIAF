@@ -7,122 +7,696 @@
  "summary_short": "Daenerys, maîtresse de Meereen, reçoit un émissaire d'Astapor qui lui propose un mariage, puis réintègre ser Barristan et bannit ser Jorah pour trahison. Elle décide de rester à Meereen pour gouverner.",
  "summary": "Daenerys prend son repas dans le jardin suspendu de la Grande Pyramide de Meereen et se souvient de la prise de la ville, des cent soixante-trois meneurs qu'elle a fait clouer sur des poteaux et des lois qu'elle a imposées contre le pillage. En audience, un émissaire d'Astapor lui annonce que le Conseil qu'elle y avait installé a été renversé par un roi nommé Cleon, ancien boucher, qui propose une alliance contre Yunkaï et un mariage avec elle. Un capitaine marchand de Qarth lui décrit une Astapor ravagée et lui demande des esclaves ; Daenerys autorise la vente volontaire de soi-même, interdit celle des enfants et des épouses, et fixe une taxe d'un dixième. Elle fait ensuite comparaître ser Barristan et ser Jorah, qui ont aidé à prendre la ville par les égouts. Barristan lui explique ses choix passés et sa réserve sur la folie du roi son père, puis il prête serment et reçoit une épée de sa main. Jorah avoue avoir espionné pour l'eunuque ; Daenerys refuse de lui pardonner et le bannit sous peine de mort. La nuit, elle dort mal, s'interroge sur la confiance qu'elle peut accorder à quiconque et cherche en vain depuis sa terrasse une maison à porte rouge. Au matin, elle réunit ses capitaines et annonce qu'elle ne reprendra pas la route et restera à Meereen pour gouverner.",
  "locations": [
-  {"place_id": "meereen", "name": "Meereen", "role": "principal", "precision": "exacte", "quote": "Des pyramides, Meereen en possédait une vingtaine d'autres"},
-  {"place_id": "grande-pyramide", "name": "la Grande Pyramide", "role": "principal", "precision": "exacte", "quote": "dans le ciel de la Grande Pyramide"},
-  {"place_id": "salle-d-audiences-de-meereen", "name": "la salle d'audiences", "role": "principal", "precision": "exacte", "quote": "Sa salle d'audiences, vraie chambre d'écho grâce à la hauteur du plafond"},
-  {"place_id": "plaza-de-meereen", "name": "la plaza de la Grande Pyramide", "role": "mentionné", "precision": "exacte", "quote": "Sur la plaza que dominait la Grande Pyramide étaient amassés les Meereeniens au désespoir"},
-  {"place_id": "fosses-de-meereen", "name": "les fosses à combat", "role": "mentionné", "precision": "zone", "quote": "les vastes cercles rouges des fosses à combat"},
-  {"place_id": "egouts-de-meereen", "name": "les égouts", "role": "souvenir", "precision": "zone", "quote": "Lorsque je vous ai fait descendre dans les égouts"},
-  {"place_id": "astapor", "name": "Astapor", "role": "mentionné", "precision": "exacte", "quote": "les salutations de Sa Majesté Cleon, Cleon d'Astapor le Grand"},
-  {"place_id": "plaza-du-chatiment", "name": "la plaza du Châtiment", "role": "souvenir", "precision": "exacte", "quote": "de la plaza du Châtiment"},
-  {"place_id": "yunkai", "name": "Yunkaï", "role": "mentionné", "precision": "exacte", "quote": "les Judicieux de Yunkaï"},
-  {"place_id": "naath", "name": "Naath", "role": "mentionné", "precision": "zone", "quote": "les Pacifiques de Naath"},
-  {"place_id": "la-nouvelle-ghis", "name": "La Nouvelle-Ghis", "role": "mentionné", "precision": "exacte", "quote": "à La Nouvelle-Ghis et à Volantis"},
-  {"place_id": "volantis", "name": "Volantis", "role": "mentionné", "precision": "exacte", "quote": "à La Nouvelle-Ghis et à Volantis"},
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "mentionné", "precision": "exacte", "quote": "dépêcher des cavaliers à Vaes Dothrak"},
-  {"place_id": "qarth", "name": "Qarth", "role": "souvenir", "precision": "exacte", "quote": "offerte à Qarth la Fraternité Tourmaline"},
-  {"place_id": "lys", "name": "Lys", "role": "mentionné", "precision": "exacte", "quote": "vendre à Lys et à Volantis"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Retournez à vos maîtres de Port-Réal"},
-  {"place_id": "baie-des-serfs", "name": "la baie des Serfs", "role": "mentionné", "precision": "zone", "quote": "mort et que ruine à la baie des Serfs"},
-  {"place_id": "yi-ti", "name": "Yi Ti", "role": "souvenir", "precision": "zone", "quote": "pour Yi Ti et la mer de Jade"},
-  {"place_id": "mer-de-jade", "name": "la mer de Jade", "role": "souvenir", "precision": "zone", "quote": "pour Yi Ti et la mer de Jade"}
+  {
+   "place_id": "meereen",
+   "name": "Meereen",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Des pyramides, Meereen en possédait une vingtaine d'autres"
+  },
+  {
+   "place_id": "grande-pyramide",
+   "name": "la Grande Pyramide",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "dans le ciel de la Grande Pyramide"
+  },
+  {
+   "place_id": "salle-d-audiences-de-meereen",
+   "name": "la salle d'audiences",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Sa salle d'audiences, vraie chambre d'écho grâce à la hauteur du plafond"
+  },
+  {
+   "place_id": "plaza-de-meereen",
+   "name": "la plaza de la Grande Pyramide",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Sur la plaza que dominait la Grande Pyramide étaient amassés les Meereeniens au désespoir"
+  },
+  {
+   "place_id": "fosses-de-meereen",
+   "name": "les fosses à combat",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les vastes cercles rouges des fosses à combat"
+  },
+  {
+   "place_id": "egouts-de-meereen",
+   "name": "les égouts",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Lorsque je vous ai fait descendre dans les égouts"
+  },
+  {
+   "place_id": "astapor",
+   "name": "Astapor",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les salutations de Sa Majesté Cleon, Cleon d'Astapor le Grand"
+  },
+  {
+   "place_id": "plaza-du-chatiment",
+   "name": "la plaza du Châtiment",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "de la plaza du Châtiment"
+  },
+  {
+   "place_id": "yunkai",
+   "name": "Yunkaï",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les Judicieux de Yunkaï"
+  },
+  {
+   "place_id": "naath",
+   "name": "Naath",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les Pacifiques de Naath"
+  },
+  {
+   "place_id": "la-nouvelle-ghis",
+   "name": "La Nouvelle-Ghis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "à La Nouvelle-Ghis et à Volantis"
+  },
+  {
+   "place_id": "volantis",
+   "name": "Volantis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "à La Nouvelle-Ghis et à Volantis"
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dépêcher des cavaliers à Vaes Dothrak"
+  },
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "offerte à Qarth la Fraternité Tourmaline"
+  },
+  {
+   "place_id": "lys",
+   "name": "Lys",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "vendre à Lys et à Volantis"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Retournez à vos maîtres de Port-Réal"
+  },
+  {
+   "place_id": "baie-des-serfs",
+   "name": "la baie des Serfs",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "mort et que ruine à la baie des Serfs"
+  },
+  {
+   "place_id": "yi-ti",
+   "name": "Yi Ti",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "pour Yi Ti et la mer de Jade"
+  },
+  {
+   "place_id": "mer-de-jade",
+   "name": "la mer de Jade",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "pour Yi Ti et la mer de Jade"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, reine de Meereen"},
-  {"id": "missandei", "name": "Missandei", "present": true, "role": "interprète de Daenerys"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "camériste dothrakie"},
-  {"id": "ver-gris", "name": "Ver Gris", "present": true, "role": "officier des Immaculés"},
-  {"id": "brun-ben-prunh", "name": "Brun Ben Prünh", "present": true, "role": "capitaine des Puînés"},
-  {"id": "daario-naharis", "name": "Daario", "present": true, "role": "capitaine des Corbeaux Tornade"},
-  {"id": "ghael", "name": "Ghael", "present": true, "role": "émissaire d'Astapor"},
-  {"id": "cleon", "name": "Cleon", "present": false, "role": "roi d'Astapor, ancien boucher"},
-  {"id": "patron-de-l-etoile-indigo", "name": "le patron de L'Étoile indigo", "present": true, "role": "capitaine marchand de Qarth"},
-  {"id": "belwas-le-fort", "name": "Belwas le Fort", "present": true, "role": "garde de Daenerys"},
-  {"id": "barristan-selmy", "name": "ser Barristan", "present": true, "role": "chevalier de Daenerys"},
-  {"id": "jorah-mormont", "name": "ser Jorah", "present": true, "role": "chevalier banni"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "groleo", "name": "Groleo", "present": false, "role": "capitaine de navire, évoqué"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "frère de Daenerys, évoqué"},
-  {"id": "aerys-targaryen", "name": "le roi Aerys", "present": false, "role": "père de Daenerys, évoqué"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "frère de Daenerys, évoqué"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "ancien roi, évoqué"},
-  {"id": "varys", "name": "l'Araignée", "present": false, "role": "informateur évoqué"},
-  {"id": "marchand-de-vins", "name": "le marchand de vin", "present": false, "role": "empoisonneur évoqué"},
-  {"id": "rhaegal", "name": "Rhaegal", "present": true, "role": "dragon de Daenerys"},
-  {"id": "drogon", "name": "Drogon", "present": true, "role": "dragon de Daenerys"},
-  {"id": "viserion", "name": "Viserion", "present": true, "role": "dragon de Daenerys"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, reine de Meereen"
+  },
+  {
+   "id": "missandei",
+   "name": "Missandei",
+   "present": true,
+   "role": "interprète de Daenerys"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "camériste dothrakie"
+  },
+  {
+   "id": "ver-gris",
+   "name": "Ver Gris",
+   "present": true,
+   "role": "officier des Immaculés"
+  },
+  {
+   "id": "brun-ben-prunh",
+   "name": "Brun Ben Prünh",
+   "present": true,
+   "role": "capitaine des Puînés"
+  },
+  {
+   "id": "daario-naharis",
+   "name": "Daario",
+   "present": true,
+   "role": "capitaine des Corbeaux Tornade"
+  },
+  {
+   "id": "ghael",
+   "name": "Ghael",
+   "present": true,
+   "role": "émissaire d'Astapor"
+  },
+  {
+   "id": "cleon",
+   "name": "Cleon",
+   "present": false,
+   "role": "roi d'Astapor, ancien boucher"
+  },
+  {
+   "id": "patron-de-l-etoile-indigo",
+   "name": "le patron de L'Étoile indigo",
+   "present": true,
+   "role": "capitaine marchand de Qarth"
+  },
+  {
+   "id": "belwas-le-fort",
+   "name": "Belwas le Fort",
+   "present": true,
+   "role": "garde de Daenerys"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan",
+   "present": true,
+   "role": "chevalier de Daenerys"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah",
+   "present": true,
+   "role": "chevalier banni"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "groleo",
+   "name": "Groleo",
+   "present": false,
+   "role": "capitaine de navire, évoqué"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère de Daenerys, évoqué"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "le roi Aerys",
+   "present": false,
+   "role": "père de Daenerys, évoqué"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère de Daenerys, évoqué"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "ancien roi, évoqué"
+  },
+  {
+   "id": "varys",
+   "name": "l'Araignée",
+   "present": false,
+   "role": "informateur évoqué"
+  },
+  {
+   "id": "marchand-de-vins",
+   "name": "le marchand de vin",
+   "present": false,
+   "role": "empoisonneur évoqué"
+  },
+  {
+   "id": "rhaegal",
+   "name": "Rhaegal",
+   "present": true,
+   "role": "dragon de Daenerys"
+  },
+  {
+   "id": "drogon",
+   "name": "Drogon",
+   "present": true,
+   "role": "dragon de Daenerys"
+  },
+  {
+   "id": "viserion",
+   "name": "Viserion",
+   "present": true,
+   "role": "dragon de Daenerys"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle vit au sommet de la Grande Pyramide de Meereen, dont elle a fait abattre la harpie de bronze, et déjeune dans le jardin suspendu.", "quote": "à présent découronnée de sa monumentale harpie de bronze"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle a pris Meereen en une journée en faisant transformer les bateaux en béliers ; les esclaves se sont soulevés et ses Immaculés ont écrasé les dernières résistances.", "quote": "pris Meereen avec un cloaque à rats et quelques coquilles de bois"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Après la prise de la ville, elle a exigé cent soixante-trois meneurs meereeniens et les a fait clouer sur des poteaux tout autour de la plaza.", "quote": "Et elle les avait fait clouer sur des poteaux de bois tout autour de la plaza"},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle a décrété que les assassins seraient pendus, les pillards amputés d'une main et les violeurs châtrés ; huit tueurs ont été pendus au rempart.", "quote": "les assassins seraient inexorablement pendus"},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle a fait détruire le trône en forme de harpie et ne siège plus que sur un banc d'ébène.", "quote": "Jamais je ne m'assiérai dans le giron de la harpie."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle porte une robe de brocart violet et la couronne à dragon tricéphale offerte à Qarth par la Fraternité Tourmaline, et se trouve toujours l'air d'une petite fille.", "quote": "la couronne à dragon tricéphale que lui avait offerte à Qarth la Fraternité Tourmaline"},
-  {"subject": "daenerys-targaryen", "type": "relation", "text": "Elle s'est attachée à Missandei et lui promet de la ramener un jour chez elle, à Naath.", "quote": "Un jour, je te ramènerai chez toi, Missandei"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle décide qu'un homme ou une femme peut se vendre volontairement comme esclave, mais que les parents ne peuvent pas vendre leurs enfants ni un mari sa femme, et qu'un dixième du prix sera prélevé sur chaque vente.", "quote": "Tout homme qui veut spontanément se vendre comme esclave est autorisé à le faire."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle ordonne de bouillir les dépouilles des pendus pour rendre les os aux familles et charge Ver Gris de débarrasser la plaza des cadavres.", "quote": "Tu veux bien t'en occuper, Ver Gris ?"},
-  {"subject": "daenerys-targaryen", "type": "rumeur", "text": "Daenerys estime qu'elle ne peut plus se fier à personne et que la fuite des esclaves vers l'ouest risque d'être pire que Meereen ; l'idée de revoir Jorah lui soulève le cœur.", "quote": "il n'était personne au monde en qui elle pût se fier"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle porte les titres de Daenerys du Typhon, l'Imbrûlée, khaleesi, reine et Mère des Dragons, tueuse de conjurateurs et briseuse de chaînes.", "quote": "tueuse de conjurateurs et briseuse de chaînes"},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Rhaego, son fils, est mort dans son ventre.", "quote": "Rhaego, son fils, y avait péri."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle lit un livre de chansons et de chroniques de Westeros que Jorah lui avait offert le jour de ses noces avec Drogo.", "quote": "C'est ser Jorah qui me l'avait offert, à moi personnellement, le jour de mes noces avec Khal Drogo."},
-  {"subject": "daenerys-targaryen", "type": "relation", "text": "Elle prend Irri dans son lit pour la première fois depuis le bateau, mais pense à Drogo et à Daario.", "quote": "elle prit Irri dans son lit, pour la première fois depuis le bateau"},
-  {"subject": "daenerys-targaryen", "type": "rumeur", "text": "Selon Barristan, elle est l'héritière légitime des Sept Couronnes.", "quote": "Vous êtes l'héritière légitime des Sept Couronnes"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle annonce à ses capitaines qu'elle ne reprendra pas la route : elle restera à Meereen pour gouverner en reine.", "quote": "Rester, dit-elle. Gouverner. Et me comporter en reine."},
-  {"subject": "missandei", "type": "relation", "text": "Missandei dit être contente de rester auprès de Daenerys, comme sa nouvelle Naath ; elle décrit Naath comme une île dont les habitants font de la musique plutôt que la guerre.", "quote": "jouaient de la musique au lieu de guerroyer"},
-  {"subject": "missandei", "type": "événement", "text": "Elle conseille de rendre les os des défunts à leurs familles, selon la coutume des Ghiscaris.", "quote": "les Ghiscaris ensevelissent leurs vénérables défunts dans des caveaux"},
-  {"subject": "irri", "type": "trait", "text": "Irri est experte, mais ses baisers ont pour Daenerys un goût d'obligation.", "quote": "ses baisers n'en avaient pas moins tous comme un arrière-goût d'obligation"},
-  {"subject": "ver-gris", "type": "statut", "text": "Ver Gris porte le simple uniforme des Immaculés et obéit à la reine.", "quote": "La reine commande, ceux que voici obéissent."},
-  {"subject": "brun-ben-prunh", "type": "trait", "text": "Brun Ben Prünh a les cheveux gris-blanc et la face ravinée ; Daenerys le juge solide.", "quote": "la solidité même"},
-  {"subject": "brun-ben-prunh", "type": "événement", "text": "Il conseille de ne pas rester à Meereen et remet à Barristan une épée.", "quote": "Il n'y a aucune raison de rester, dit Brun Ben Prünh."},
-  {"subject": "daario-naharis", "type": "trait", "text": "Daario s'est teint barbe et boucles en violet sombre.", "quote": "se reteignant barbe et boucles en un somptueux violet sombre"},
-  {"subject": "daario-naharis", "type": "événement", "text": "Il propose de collecter la taxe avec les Corbeaux Tornade et d'exécuter Jorah d'un simple signe.", "quote": "votre Daario vous apportera sa vilaine tête"},
-  {"subject": "ghael", "type": "événement", "text": "Ghael vient de la part de Cleon et propose un pacte avec Astapor contre Yunkaï ainsi qu'un mariage entre Cleon et Daenerys.", "quote": "Il propose un pacte entre Astapor et Meereen contre les Yunkaïis."},
-  {"subject": "ghael", "type": "rumeur", "text": "Selon Ghael, les Yunkaïis lèvent des troupes, construisent des vaisseaux de guerre, cherchent des alliés à La Nouvelle-Ghis et à Volantis et ont envoyé des cavaliers à Vaes Dothrak.", "quote": "ils sont en train de construire des vaisseaux de guerre"},
-  {"subject": "ghael", "type": "rumeur", "text": "Selon Ghael, le Conseil d'Astapor tramait de rétablir les maîtres ; Cleon l'a abattu et a été couronné roi.", "quote": "Grand Cleon dévoila leurs manigances et leur débita la tête au fendoir"},
-  {"subject": "cleon", "type": "trait", "text": "Selon Missandei, Cleon était boucher dans les cuisines de Grazdan mo Ullhor.", "quote": "Il était boucher dans les cuisines de Grazdan"},
-  {"subject": "cleon", "type": "statut", "text": "Il se fait appeler Sa Majesté Cleon, Cleon d'Astapor le Grand, et a trois filles de sa première femme ; deux épouses plus récentes sont enceintes.", "quote": "Grand Cleon a eu trois filles de sa première femme."},
-  {"subject": "patron-de-l-etoile-indigo", "type": "rumeur", "text": "Selon le capitaine marchand, Astapor est un champ de morts sans sépulture, et les gens du roi ont saisi les garçons bien nés pour reconstituer des Immaculés.", "quote": "La ville saigne."},
-  {"subject": "patron-de-l-etoile-indigo", "type": "événement", "text": "Il demande à échanger ses marchandises contre des esclaves qu'il vendra à Lys et à Volantis.", "quote": "Des esclaves, répondit-il."},
-  {"subject": "belwas-le-fort", "type": "statut", "text": "Belwas conduit Barristan et Jorah devant Daenerys, puis escorte Jorah dehors ; elle le charge de le décapiter s'il reste à Meereen après l'aube.", "quote": "je confierai à Belwas le Fort le soin de vous trancher la tête"},
-  {"subject": "barristan-selmy", "type": "trait", "text": "Il a rasé sa barbe blanche et paraît rajeuni de dix ans.", "quote": "Le vieil homme avait rasé sa barbe blanche"},
-  {"subject": "barristan-selmy", "type": "relation", "text": "Daenerys rappelle qu'il a protégé son père pendant des années, combattu au Trident aux côtés de Rhaegar, puis plié le genou devant l'Usurpateur.", "quote": "Vous avez protégé mon père bien des années"},
-  {"subject": "barristan-selmy", "type": "rumeur", "text": "Barristan explique qu'il a servi l'Usurpateur parce que Robert avait épargné sa vie et que Viserys n'était qu'un enfant.", "quote": "Il a épargné ma vie"},
-  {"subject": "barristan-selmy", "type": "événement", "text": "Il avoue avoir utilisé un faux nom pour tromper les Lannister et avoir voulu étudier Daenerys avant de lui engager son épée.", "quote": "je voulais vous étudier à loisir avant de vous engager mon épée"},
-  {"subject": "barristan-selmy", "type": "relation", "text": "Il a connu le roi Jaehaerys, grand-père de Daenerys, qui lui parlait de démence et de grandeur chez les Targaryens.", "quote": "Il a connu mon grand-père"},
-  {"subject": "barristan-selmy", "type": "statut", "text": "Il a jeté son épée aux pieds de Joffrey et n'accepte désormais qu'une épée venant de sa souveraine ; Daenerys lui en remet une et il lui jure fidélité.", "quote": "J'ai jeté la mienne aux pieds de Joffrey"},
-  {"subject": "barristan-selmy", "type": "événement", "text": "Il propose de répondre à ses questions sur le roi son père ; Daenerys reporte, et il promet de lui dire tout le jour où elle sera prête.", "quote": "Le jour où vous serez prête, je vous dirai tout."},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Daenerys lui reproche d'avoir menti sur son identité et d'avoir vendu ses secrets aux gens qui ont tué son père et volé le trône de son frère.", "quote": "Vous avez vendu mes secrets aux gens qui ont tué mon père et volé le trône à mon frère."},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Jorah avoue avoir pris l'or de l'eunuque et espionné Daenerys pendant un temps, jusqu'à un dernier rapport envoyé de Qarth.", "quote": "J'ai pris l'or de l'eunuque, oui."},
-  {"subject": "jorah-mormont", "type": "rumeur", "text": "Selon Barristan, Jorah est la source qui a appris au Conseil de Robert que Daenerys était enceinte ; Jorah nie.", "quote": "Vous étiez la source, ser."},
-  {"subject": "jorah-mormont", "type": "rumeur", "text": "Jorah affirme qu'il a empêché Daenerys de boire le vin empoisonné parce que Varys l'avait prévenu de tentatives, et qu'il voulait la protéger.", "quote": "La caravane avait apporté une lettre où Varys me prévenait"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Il a participé à la prise de la ville par les égouts avec Barristan et Belwas.", "quote": "Ser Jorah, ser Barristan et Belwas le Fort n'avaient plus eu dès lors qu'à se faufiler sous l'eau brune"},
-  {"subject": "jorah-mormont", "type": "statut", "text": "Daenerys le bannit : il a jusqu'à l'aube pour quitter la ville, sous peine d'être décapité.", "quote": "Vous avez jusqu'à l'aube pour rassembler vos affaires et quitter la ville."},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Avant de partir, Jorah dit à Daenerys qu'il l'a aimée.", "quote": "je vous ai aimée"},
-  {"subject": "rakharo", "type": "événement", "text": "Rakharo demande à Daenerys ce qu'elle compte faire.", "quote": "demanda Rakharo"},
-  {"subject": "groleo", "type": "statut", "text": "Groleo ne se console pas de la perte de son navire, détruit pour la prise de la ville.", "quote": "Il n'arrivait pas à se consoler de la perte de son navire"},
-  {"subject": "viserys-targaryen", "type": "rumeur", "text": "Selon Barristan, Viserys s'était souvent montré le fils de son père ; Daenerys se souvient qu'il la trouvait d'une bêtise insondable.", "quote": "votre frère Viserys s'était souvent montré le fils de son père"},
-  {"subject": "aerys-targaryen", "type": "rumeur", "text": "Selon Viserys, la folie du roi Aerys n'était qu'un subterfuge de l'Usurpateur ; Barristan dit qu'à Westeros on le surnomme le Fol et qu'il avait toujours eu un grain de folie.", "quote": "cette prétendue folie n'était qu'un subterfuge de l'Usurpateur"},
-  {"subject": "rhaegar", "type": "rumeur", "text": "Selon Barristan, Rhaegar n'était pas le fils de son père au sens où l'était Viserys.", "quote": "n'avait jamais été le cas de Rhaegar"},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Barristan, Robert a décrété que Daenerys et son enfant devaient périr quand l'eunuque a informé le Conseil.", "quote": "Robert décréta que Sa Grâce et son enfant devaient périr"},
-  {"subject": "varys", "type": "rumeur", "text": "Selon Jorah, Varys voulait Daenerys sous surveillance mais ne voulait pas qu'on lui fasse du mal.", "quote": "Il vous voulait sous surveillance, oui, mais pas qu'on vous fasse du mal."},
-  {"subject": "marchand-de-vins", "type": "événement", "text": "Daenerys a fait traîner le marchand de vin derrière son cheval jusqu'à sa mort.", "quote": "traîné le marchand de vin derrière son cheval jusqu'à ce qu'il ne subsiste plus rien de lui"},
-  {"subject": "rhaegal", "type": "trait", "text": "Rhaegal dort au soleil au bord de la piscine de la terrasse.", "quote": "Rhaegal y dormait en plein soleil"},
-  {"subject": "drogon", "type": "trait", "text": "Drogon se perche sur le piédestal de la harpie abattue, au sommet de la pyramide.", "quote": "Drogon s'était perché tout en haut de la pyramide"},
-  {"subject": "viserion", "type": "trait", "text": "Viserion chasse au loin au-dessus de la rivière ; les dragons s'enhardissent de jour en jour.", "quote": "Il est en train de chasser."}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle vit au sommet de la Grande Pyramide de Meereen, dont elle a fait abattre la harpie de bronze, et déjeune dans le jardin suspendu.",
+   "quote": "à présent découronnée de sa monumentale harpie de bronze"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle a pris Meereen en une journée en faisant transformer les bateaux en béliers ; les esclaves se sont soulevés et ses Immaculés ont écrasé les dernières résistances.",
+   "quote": "pris Meereen avec un cloaque à rats et quelques coquilles de bois"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Après la prise de la ville, elle a exigé cent soixante-trois meneurs meereeniens et les a fait clouer sur des poteaux tout autour de la plaza.",
+   "quote": "Et elle les avait fait clouer sur des poteaux de bois tout autour de la plaza"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle a décrété que les assassins seraient pendus, les pillards amputés d'une main et les violeurs châtrés ; huit tueurs ont été pendus au rempart.",
+   "quote": "les assassins seraient inexorablement pendus"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle a fait détruire le trône en forme de harpie et ne siège plus que sur un banc d'ébène.",
+   "quote": "Jamais je ne m'assiérai dans le giron de la harpie."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle porte une robe de brocart violet et la couronne à dragon tricéphale offerte à Qarth par la Fraternité Tourmaline, et se trouve toujours l'air d'une petite fille.",
+   "quote": "la couronne à dragon tricéphale que lui avait offerte à Qarth la Fraternité Tourmaline"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Elle s'est attachée à Missandei et lui promet de la ramener un jour chez elle, à Naath.",
+   "quote": "Un jour, je te ramènerai chez toi, Missandei"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle décide qu'un homme ou une femme peut se vendre volontairement comme esclave, mais que les parents ne peuvent pas vendre leurs enfants ni un mari sa femme, et qu'un dixième du prix sera prélevé sur chaque vente.",
+   "quote": "Tout homme qui veut spontanément se vendre comme esclave est autorisé à le faire."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle ordonne de bouillir les dépouilles des pendus pour rendre les os aux familles et charge Ver Gris de débarrasser la plaza des cadavres.",
+   "quote": "Tu veux bien t'en occuper, Ver Gris ?"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "rumeur",
+   "text": "Daenerys estime qu'elle ne peut plus se fier à personne et que la fuite des esclaves vers l'ouest risque d'être pire que Meereen ; l'idée de revoir Jorah lui soulève le cœur.",
+   "quote": "il n'était personne au monde en qui elle pût se fier"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle porte les titres de Daenerys du Typhon, l'Imbrûlée, khaleesi, reine et Mère des Dragons, tueuse de conjurateurs et briseuse de chaînes.",
+   "quote": "tueuse de conjurateurs et briseuse de chaînes"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Rhaego, son fils, est mort dans son ventre.",
+   "quote": "Rhaego, son fils, y avait péri."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle lit un livre de chansons et de chroniques de Westeros que Jorah lui avait offert le jour de ses noces avec Drogo.",
+   "quote": "C'est ser Jorah qui me l'avait offert, à moi personnellement, le jour de mes noces avec Khal Drogo."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Elle prend Irri dans son lit pour la première fois depuis le bateau, mais pense à Drogo et à Daario.",
+   "quote": "elle prit Irri dans son lit, pour la première fois depuis le bateau"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Barristan, elle est l'héritière légitime des Sept Couronnes.",
+   "quote": "Vous êtes l'héritière légitime des Sept Couronnes"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle annonce à ses capitaines qu'elle ne reprendra pas la route : elle restera à Meereen pour gouverner en reine.",
+   "quote": "Rester, dit-elle. Gouverner. Et me comporter en reine."
+  },
+  {
+   "subject": "missandei",
+   "type": "relation",
+   "text": "Missandei dit être contente de rester auprès de Daenerys, comme sa nouvelle Naath ; elle décrit Naath comme une île dont les habitants font de la musique plutôt que la guerre.",
+   "quote": "jouaient de la musique au lieu de guerroyer"
+  },
+  {
+   "subject": "missandei",
+   "type": "événement",
+   "text": "Elle conseille de rendre les os des défunts à leurs familles, selon la coutume des Ghiscaris.",
+   "quote": "les Ghiscaris ensevelissent leurs vénérables défunts dans des caveaux"
+  },
+  {
+   "subject": "irri",
+   "type": "trait",
+   "text": "Irri est experte, mais ses baisers ont pour Daenerys un goût d'obligation.",
+   "quote": "ses baisers n'en avaient pas moins tous comme un arrière-goût d'obligation"
+  },
+  {
+   "subject": "ver-gris",
+   "type": "statut",
+   "text": "Ver Gris porte le simple uniforme des Immaculés et obéit à la reine.",
+   "quote": "La reine commande, ceux que voici obéissent."
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "trait",
+   "text": "Brun Ben Prünh a les cheveux gris-blanc et la face ravinée ; Daenerys le juge solide.",
+   "quote": "la solidité même"
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "événement",
+   "text": "Il conseille de ne pas rester à Meereen et remet à Barristan une épée.",
+   "quote": "Il n'y a aucune raison de rester, dit Brun Ben Prünh."
+  },
+  {
+   "subject": "daario-naharis",
+   "type": "trait",
+   "text": "Daario s'est teint barbe et boucles en violet sombre.",
+   "quote": "se reteignant barbe et boucles en un somptueux violet sombre"
+  },
+  {
+   "subject": "daario-naharis",
+   "type": "événement",
+   "text": "Il propose de collecter la taxe avec les Corbeaux Tornade et d'exécuter Jorah d'un simple signe.",
+   "quote": "votre Daario vous apportera sa vilaine tête"
+  },
+  {
+   "subject": "ghael",
+   "type": "événement",
+   "text": "Ghael vient de la part de Cleon et propose un pacte avec Astapor contre Yunkaï ainsi qu'un mariage entre Cleon et Daenerys.",
+   "quote": "Il propose un pacte entre Astapor et Meereen contre les Yunkaïis."
+  },
+  {
+   "subject": "ghael",
+   "type": "rumeur",
+   "text": "Selon Ghael, les Yunkaïis lèvent des troupes, construisent des vaisseaux de guerre, cherchent des alliés à La Nouvelle-Ghis et à Volantis et ont envoyé des cavaliers à Vaes Dothrak.",
+   "quote": "ils sont en train de construire des vaisseaux de guerre"
+  },
+  {
+   "subject": "ghael",
+   "type": "rumeur",
+   "text": "Selon Ghael, le Conseil d'Astapor tramait de rétablir les maîtres ; Cleon l'a abattu et a été couronné roi.",
+   "quote": "Grand Cleon dévoila leurs manigances et leur débita la tête au fendoir"
+  },
+  {
+   "subject": "cleon",
+   "type": "trait",
+   "text": "Selon Missandei, Cleon était boucher dans les cuisines de Grazdan mo Ullhor.",
+   "quote": "Il était boucher dans les cuisines de Grazdan"
+  },
+  {
+   "subject": "cleon",
+   "type": "statut",
+   "text": "Il se fait appeler Sa Majesté Cleon, Cleon d'Astapor le Grand, et a trois filles de sa première femme ; deux épouses plus récentes sont enceintes.",
+   "quote": "Grand Cleon a eu trois filles de sa première femme."
+  },
+  {
+   "subject": "patron-de-l-etoile-indigo",
+   "type": "rumeur",
+   "text": "Selon le capitaine marchand, Astapor est un champ de morts sans sépulture, et les gens du roi ont saisi les garçons bien nés pour reconstituer des Immaculés.",
+   "quote": "La ville saigne."
+  },
+  {
+   "subject": "patron-de-l-etoile-indigo",
+   "type": "événement",
+   "text": "Il demande à échanger ses marchandises contre des esclaves qu'il vendra à Lys et à Volantis.",
+   "quote": "Des esclaves, répondit-il."
+  },
+  {
+   "subject": "belwas-le-fort",
+   "type": "statut",
+   "text": "Belwas conduit Barristan et Jorah devant Daenerys, puis escorte Jorah dehors ; elle le charge de le décapiter s'il reste à Meereen après l'aube.",
+   "quote": "je confierai à Belwas le Fort le soin de vous trancher la tête"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "trait",
+   "text": "Il a rasé sa barbe blanche et paraît rajeuni de dix ans.",
+   "quote": "Le vieil homme avait rasé sa barbe blanche"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "relation",
+   "text": "Daenerys rappelle qu'il a protégé son père pendant des années, combattu au Trident aux côtés de Rhaegar, puis plié le genou devant l'Usurpateur.",
+   "quote": "Vous avez protégé mon père bien des années"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "rumeur",
+   "text": "Barristan explique qu'il a servi l'Usurpateur parce que Robert avait épargné sa vie et que Viserys n'était qu'un enfant.",
+   "quote": "Il a épargné ma vie"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Il avoue avoir utilisé un faux nom pour tromper les Lannister et avoir voulu étudier Daenerys avant de lui engager son épée.",
+   "quote": "je voulais vous étudier à loisir avant de vous engager mon épée"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "relation",
+   "text": "Il a connu le roi Jaehaerys, grand-père de Daenerys, qui lui parlait de démence et de grandeur chez les Targaryens.",
+   "quote": "Il a connu mon grand-père"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Il a jeté son épée aux pieds de Joffrey et n'accepte désormais qu'une épée venant de sa souveraine ; Daenerys lui en remet une et il lui jure fidélité.",
+   "quote": "J'ai jeté la mienne aux pieds de Joffrey"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Il propose de répondre à ses questions sur le roi son père ; Daenerys reporte, et il promet de lui dire tout le jour où elle sera prête.",
+   "quote": "Le jour où vous serez prête, je vous dirai tout."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Daenerys lui reproche d'avoir menti sur son identité et d'avoir vendu ses secrets aux gens qui ont tué son père et volé le trône de son frère.",
+   "quote": "Vous avez vendu mes secrets aux gens qui ont tué mon père et volé le trône à mon frère."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Jorah avoue avoir pris l'or de l'eunuque et espionné Daenerys pendant un temps, jusqu'à un dernier rapport envoyé de Qarth.",
+   "quote": "J'ai pris l'or de l'eunuque, oui."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "rumeur",
+   "text": "Selon Barristan, Jorah est la source qui a appris au Conseil de Robert que Daenerys était enceinte ; Jorah nie.",
+   "quote": "Vous étiez la source, ser."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "rumeur",
+   "text": "Jorah affirme qu'il a empêché Daenerys de boire le vin empoisonné parce que Varys l'avait prévenu de tentatives, et qu'il voulait la protéger.",
+   "quote": "La caravane avait apporté une lettre où Varys me prévenait"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il a participé à la prise de la ville par les égouts avec Barristan et Belwas.",
+   "quote": "Ser Jorah, ser Barristan et Belwas le Fort n'avaient plus eu dès lors qu'à se faufiler sous l'eau brune"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Daenerys le bannit : il a jusqu'à l'aube pour quitter la ville, sous peine d'être décapité.",
+   "quote": "Vous avez jusqu'à l'aube pour rassembler vos affaires et quitter la ville."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Avant de partir, Jorah dit à Daenerys qu'il l'a aimée.",
+   "quote": "je vous ai aimée"
+  },
+  {
+   "subject": "rakharo",
+   "type": "événement",
+   "text": "Rakharo demande à Daenerys ce qu'elle compte faire.",
+   "quote": "demanda Rakharo"
+  },
+  {
+   "subject": "groleo",
+   "type": "statut",
+   "text": "Groleo ne se console pas de la perte de son navire, détruit pour la prise de la ville.",
+   "quote": "Il n'arrivait pas à se consoler de la perte de son navire"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Barristan, Viserys s'était souvent montré le fils de son père ; Daenerys se souvient qu'il la trouvait d'une bêtise insondable.",
+   "quote": "votre frère Viserys s'était souvent montré le fils de son père"
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Viserys, la folie du roi Aerys n'était qu'un subterfuge de l'Usurpateur ; Barristan dit qu'à Westeros on le surnomme le Fol et qu'il avait toujours eu un grain de folie.",
+   "quote": "cette prétendue folie n'était qu'un subterfuge de l'Usurpateur"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "rumeur",
+   "text": "Selon Barristan, Rhaegar n'était pas le fils de son père au sens où l'était Viserys.",
+   "quote": "n'avait jamais été le cas de Rhaegar"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Barristan, Robert a décrété que Daenerys et son enfant devaient périr quand l'eunuque a informé le Conseil.",
+   "quote": "Robert décréta que Sa Grâce et son enfant devaient périr"
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Jorah, Varys voulait Daenerys sous surveillance mais ne voulait pas qu'on lui fasse du mal.",
+   "quote": "Il vous voulait sous surveillance, oui, mais pas qu'on vous fasse du mal."
+  },
+  {
+   "subject": "marchand-de-vins",
+   "type": "événement",
+   "text": "Daenerys a fait traîner le marchand de vin derrière son cheval jusqu'à sa mort.",
+   "quote": "traîné le marchand de vin derrière son cheval jusqu'à ce qu'il ne subsiste plus rien de lui"
+  },
+  {
+   "subject": "rhaegal",
+   "type": "trait",
+   "text": "Rhaegal dort au soleil au bord de la piscine de la terrasse.",
+   "quote": "Rhaegal y dormait en plein soleil"
+  },
+  {
+   "subject": "drogon",
+   "type": "trait",
+   "text": "Drogon se perche sur le piédestal de la harpie abattue, au sommet de la pyramide.",
+   "quote": "Drogon s'était perché tout en haut de la pyramide"
+  },
+  {
+   "subject": "viserion",
+   "type": "trait",
+   "text": "Viserion chasse au loin au-dessus de la rivière ; les dragons s'enhardissent de jour en jour.",
+   "quote": "Il est en train de chasser."
+  }
  ],
  "houses": [
-  {"id": "targaryen", "fact": "Selon Barristan, les Targaryens ont toujours dansé trop près de la démence.", "quote": "les Targaryens ont toujours dansé trop près de la démence"}
+  {
+   "id": "targaryen",
+   "fact": "Selon Barristan, les Targaryens ont toujours dansé trop près de la démence.",
+   "quote": "les Targaryens ont toujours dansé trop près de la démence"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Daenerys se rappelle : trois trahisons te faut vivre, l'une pour le sang, l'une pour l'or, l'une pour l'amour.", "quote": "Trois trahisons te faut vivre. L'une pour le sang, l'une pour l'or, l'une pour l'amour."},
-  {"text": "Elle fait des cauchemars qui la réveillent à trois reprises, dont elle garde un souvenir confus.", "quote": "des cauchemars qui la réveillèrent à trois reprises"}
+  {
+   "text": "Daenerys se rappelle : trois trahisons te faut vivre, l'une pour le sang, l'une pour l'or, l'une pour l'amour.",
+   "quote": "Trois trahisons te faut vivre. L'une pour le sang, l'une pour l'or, l'une pour l'amour."
+  },
+  {
+   "text": "Elle fait des cauchemars qui la réveillent à trois reprises, dont elle garde un souvenir confus.",
+   "quote": "des cauchemars qui la réveillèrent à trois reprises"
+  }
  ],
  "reader_inferences": [
-  {"text": "Daenerys semble voir dans la trahison de Jorah l'une des trois trahisons dont elle se souvient.", "subjects": ["daenerys-targaryen", "jorah-mormont"], "evidence": ["B3C71"], "note": "Le texte ne le dit pas explicitement."},
-  {"text": "La maison à la porte rouge que Daenerys cherche dans Meereen semble être celle de son enfance à Braavos.", "subjects": ["daenerys-targaryen"], "evidence": ["B1C03", "B3C71"], "note": "Elle ne la nomme pas ici."}
+  {
+   "text": "Daenerys semble voir dans la trahison de Jorah l'une des trois trahisons dont elle se souvient.",
+   "subjects": [
+    "daenerys-targaryen",
+    "jorah-mormont"
+   ],
+   "evidence": [
+    "B3C71"
+   ],
+   "note": "Le texte ne le dit pas explicitement."
+  },
+  {
+   "text": "La maison à la porte rouge que Daenerys cherche dans Meereen semble être celle de son enfance à Braavos.",
+   "subjects": [
+    "daenerys-targaryen"
+   ],
+   "evidence": [
+    "B1C03",
+    "B3C71"
+   ],
+   "note": "Elle ne la nomme pas ici."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "la couronne à dragon tricéphale que lui avait offerte à Qarth la Fraternité Tourmaline"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "rhaegar",
+   "text": "Rhaegar est le frère de Daenerys.",
+   "quote": "Vous avez vendu mes secrets aux gens qui ont tué mon père et volé le trône à mon frère."
+  },
+  {
+   "a": "aerys-targaryen",
+   "rel": "parent",
+   "b": "daenerys-targaryen",
+   "text": "Le roi Aerys est le père de Daenerys.",
+   "quote": "Vous avez protégé mon père bien des années"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "parent",
+   "b": "rhaego",
+   "text": "Rhaego est le fils de Daenerys.",
+   "quote": "Rhaego, son fils, y avait péri."
+  }
+ ]
 }

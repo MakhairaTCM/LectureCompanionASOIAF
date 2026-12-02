@@ -7,113 +7,627 @@
  "summary_short": "La bande de lord Béric attaque et détruit au petit matin un septistère tenu par les Braves Compaings. Gendry est adoubé, Arya apprend que Béric a été ramené à la vie six fois par Thoros, et le Limier reparaît pour réclamer son or.",
  "summary": "À l'aube, Arya regarde de loin la bande de lord Béric attaquer un septistère occupé par une troupe de mercenaires que le texte nomme les Pitres, soutenue par des archers qui tuent les sentinelles puis les fuyards. Béric et Thoros combattent avec leurs épées ardentes ; deux Dothrakis s'enfuient volontairement épargnés pour porter la nouvelle à Harrenhal. Les prisonniers sont jugés, puis pendus avec septon Utt, que les brigands accusent d'enlever des enfants. Les huit frères bruns survivants racontent le pillage de leur communauté. La nuit, Béric explique à Arya que Thoros l'a ramené six fois à la vie, mais qu'il perd peu à peu ses souvenirs, et promet de la rendre à sa mère contre rançon. Gendry demande à rester forger pour la bande et est adoubé chevalier de la colline creuse, ce qui blesse Arya. Le Limier, brûlé au bras, reparaît pour réclamer son or, que Béric a déjà envoyé au sud, puis repart sans l'obtenir. Arya serre la pièce de fer de Jaqen et récite sa liste de noms avant de s'endormir, puis la bande reprend la route le lendemain.",
  "locations": [
-  {"place_id": "septistere-des-freres-bruns", "name": "le septistère", "role": "principal", "precision": "zone", "note": "septistère des frères bruns, avec moulin, brasserie et écuries", "quote": "le septistère, le moulin, la brasserie, les écuries"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "Laissez-les rapporter la nouvelle à Harrenhal"},
-  {"place_id": "colline-creuse", "name": "la colline creuse", "role": "souvenir", "precision": "zone", "quote": "à quelques milles de la colline creuse"},
-  {"place_id": "la-mander", "name": "la Mander", "role": "mentionné", "precision": "zone", "quote": "pour acheter grains et semences au-delà de la Mander"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "je serai à Vivesaigues, auprès de mon frère"},
-  {"place_id": "havrenoir", "name": "Havrenoir", "role": "mentionné", "precision": "exacte", "quote": "mon propre château de Havrenoir"}
+  {
+   "place_id": "septistere-des-freres-bruns",
+   "name": "le septistère",
+   "role": "principal",
+   "precision": "zone",
+   "note": "septistère des frères bruns, avec moulin, brasserie et écuries",
+   "quote": "le septistère, le moulin, la brasserie, les écuries"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Laissez-les rapporter la nouvelle à Harrenhal"
+  },
+  {
+   "place_id": "colline-creuse",
+   "name": "la colline creuse",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "à quelques milles de la colline creuse"
+  },
+  {
+   "place_id": "la-mander",
+   "name": "la Mander",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "pour acheter grains et semences au-delà de la Mander"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "je serai à Vivesaigues, auprès de mon frère"
+  },
+  {
+   "place_id": "havrenoir",
+   "name": "Havrenoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "mon propre château de Havrenoir"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, prisonnière-otage de la bande"},
-  {"id": "gendry", "name": "Gendry", "present": true, "role": "apprenti armurier, adoubé"},
-  {"id": "beric", "name": "lord Béric", "present": true, "role": "chef de la bande, seigneur la Foudre"},
-  {"id": "thoros-de-myr", "name": "Thoros de Myr", "present": true, "role": "prêtre rouge"},
-  {"id": "lim-limonbure", "name": "Lim Limonbure", "present": true, "role": "membre de la bande"},
-  {"id": "harwin", "name": "Harwin", "present": true, "role": "membre de la bande"},
-  {"id": "jack-bonne-chance", "name": "Jack-bonne-chance", "present": true, "role": "membre de la bande"},
-  {"id": "anguy-l-archer", "name": "Anguy", "present": true, "role": "archer de la bande"},
-  {"id": "coche", "name": "Coche", "present": true, "role": "archer de la bande"},
-  {"id": "kyle", "name": "Kyle", "present": true, "role": "archer, tué"},
-  {"id": "watty-le-meunier", "name": "Watty le Meunier", "present": true, "role": "archer de la bande"},
-  {"id": "merrit-de-lunebourg", "name": "Merrit de Lunebourg", "present": true, "role": "membre de la bande"},
-  {"id": "tom-sept-cordes", "name": "Tom Sept-cordes", "present": true, "role": "chanteur de la bande"},
-  {"id": "ned-l-ecuyer", "name": "Ned", "present": true, "role": "jeune écuyer de lord Béric"},
-  {"id": "mudge", "name": "Mudge", "present": true, "role": "garde d'Arya"},
-  {"id": "gros-glabre", "name": "Gros-Glabre", "present": true, "role": "garde d'Arya"},
-  {"id": "luc-probable", "name": "Luc Probable", "present": true, "role": "éclaireur"},
-  {"id": "pied-de-flan", "name": "Pied-de-flan", "present": true, "role": "sentinelle"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane, le Limier", "present": true, "role": "libéré, réclame son or"},
-  {"id": "septon-utt", "name": "septon Utt", "present": true, "role": "faux septon prisonnier, pendu"},
-  {"id": "vieux-frere-brun", "name": "le plus vieux des frères bruns", "present": true, "role": "survivant du septistère, voué au Ferrant"},
-  {"id": "freres-bruns", "name": "les huit frères bruns", "present": true, "role": "rescapés du septistère", "kind": "groupe"},
-  {"id": "braves-compaings", "name": "les Braves Compaings", "present": true, "role": "occupants du septistère, tués ou pendus", "kind": "groupe"},
-  {"id": "catelyn-stark", "name": "Mère", "present": false, "role": "mère d'Arya"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère d'Arya, roi du Nord"},
-  {"id": "septa-mordane", "name": "septa Mordane", "present": false, "role": "ancienne septa, souvenir"},
-  {"id": "lady-petibois", "name": "lady Petibois", "present": false, "role": "a donné une robe à Arya"},
-  {"id": "jaqen-h-ghar", "name": "Jaqen H'ghar", "present": false, "role": "a donné une pièce de fer à Arya"},
-  {"id": "yoren", "name": "Yoren", "present": false, "role": "avait promis de ramener Arya"},
-  {"id": "gregor-clegane", "name": "la Montagne", "present": false, "role": "a poignardé Béric, d'après lui"},
-  {"id": "burton-crakehall", "name": "ser Burton Crakehall", "present": false, "role": "a fracassé le crâne de Béric, d'après lui"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, prisonnière-otage de la bande"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "apprenti armurier, adoubé"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric",
+   "present": true,
+   "role": "chef de la bande, seigneur la Foudre"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros de Myr",
+   "present": true,
+   "role": "prêtre rouge"
+  },
+  {
+   "id": "lim-limonbure",
+   "name": "Lim Limonbure",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "jack-bonne-chance",
+   "name": "Jack-bonne-chance",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "anguy",
+   "name": "Anguy",
+   "present": true,
+   "role": "archer de la bande"
+  },
+  {
+   "id": "coche",
+   "name": "Coche",
+   "present": true,
+   "role": "archer de la bande"
+  },
+  {
+   "id": "kyle",
+   "name": "Kyle",
+   "present": true,
+   "role": "archer, tué"
+  },
+  {
+   "id": "watty-le-meunier",
+   "name": "Watty le Meunier",
+   "present": true,
+   "role": "archer de la bande"
+  },
+  {
+   "id": "merrit-de-lunebourg",
+   "name": "Merrit de Lunebourg",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "tom-sept-cordes",
+   "name": "Tom Sept-cordes",
+   "present": true,
+   "role": "chanteur de la bande"
+  },
+  {
+   "id": "ned-l-ecuyer",
+   "name": "Ned",
+   "present": true,
+   "role": "jeune écuyer de lord Béric"
+  },
+  {
+   "id": "mudge",
+   "name": "Mudge",
+   "present": true,
+   "role": "garde d'Arya"
+  },
+  {
+   "id": "gros-glabre",
+   "name": "Gros-Glabre",
+   "present": true,
+   "role": "garde d'Arya"
+  },
+  {
+   "id": "luc-probable",
+   "name": "Luc Probable",
+   "present": true,
+   "role": "éclaireur"
+  },
+  {
+   "id": "pied-de-flan",
+   "name": "Pied-de-flan",
+   "present": true,
+   "role": "sentinelle"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane, le Limier",
+   "present": true,
+   "role": "libéré, réclame son or"
+  },
+  {
+   "id": "septon-utt",
+   "name": "septon Utt",
+   "present": true,
+   "role": "faux septon prisonnier, pendu"
+  },
+  {
+   "id": "vieux-frere-brun",
+   "name": "le plus vieux des frères bruns",
+   "present": true,
+   "role": "survivant du septistère, voué au Ferrant"
+  },
+  {
+   "id": "freres-bruns",
+   "name": "les huit frères bruns",
+   "present": true,
+   "role": "rescapés du septistère",
+   "kind": "groupe"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": true,
+   "role": "occupants du septistère, tués ou pendus",
+   "kind": "groupe"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Mère",
+   "present": false,
+   "role": "mère d'Arya"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère d'Arya, roi du Nord"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": false,
+   "role": "ancienne septa, souvenir"
+  },
+  {
+   "id": "lady-petibois",
+   "name": "lady Petibois",
+   "present": false,
+   "role": "a donné une robe à Arya"
+  },
+  {
+   "id": "jaqen-h-ghar",
+   "name": "Jaqen H'ghar",
+   "present": false,
+   "role": "a donné une pièce de fer à Arya"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": false,
+   "role": "avait promis de ramener Arya"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "la Montagne",
+   "present": false,
+   "role": "a poignardé Béric, d'après lui"
+  },
+  {
+   "id": "burton-crakehall",
+   "name": "ser Burton Crakehall",
+   "present": false,
+   "role": "a fracassé le crâne de Béric, d'après lui"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "événement", "text": "Elle suit l'attaque à cheval depuis un revers boisé, gardée par Gros-Glabre et Mudge sur ordre de lord Béric, en dépit de son envie de combattre.", "quote": "lord Béric l'avait plantée là sous la garde de Gros-Glabre et de Mudge"},
-  {"subject": "arya-stark", "type": "trait", "text": "Elle décide d'apprendre à tirer à l'arc après avoir vu les poinçons d'Anguy percer l'armure.", "quote": "Je vais apprendre à tirer à l'arc"},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle reconnaît septon Utt, qu'elle a vu à Harrenhal, et se réjouit de sa pendaison ; elle regrette que le Limier n'ait pas été pendu.", "quote": "elle jubilait littéralement que septon Utt fût mort"},
-  {"subject": "arya-stark", "type": "statut", "text": "Béric lui promet de la renvoyer saine et sauve à sa mère contre rançon payée par Robb ; Arya craint que Robb refuse et que son apparence déçoive sa mère.", "quote": "je me fais fort au moins de te renvoyer saine et sauve dans les bras de ta mère"},
-  {"subject": "arya-stark", "type": "relation", "text": "Elle est blessée que Gendry reste avec la bande ; elle pense que lui aussi l'abandonne.", "quote": "Lui aussi veut m'abandonner."},
-  {"subject": "arya-stark", "type": "trait", "text": "Elle ment sur son âge au Limier et dit qu'elle pourrait être chevalier ; elle lui jure de le tuer lui et son frère.", "quote": "J'ai douze ans ! mentit-elle avec véhémence"},
-  {"subject": "arya-stark", "type": "trait", "text": "Elle garde la pièce de fer de Jaqen H'ghar et récite chaque nuit une liste de noms qu'elle veut voir morts, dont ser Gregor, Dunsen, Polliver, Raff, Titilleur, le Limier, ser Ilyn, ser Meryn, le roi Joffrey et la reine Cersei.", "quote": "Ser Gregor, Dunsen, Polliver, Raff Tout-miel"},
-  {"subject": "arya-stark", "type": "relation", "text": "Elle se souvient que Lommy, Yoren, Syrio Forel et son père sont morts, que Jaqen est parti, que Tourte l'a abandonnée et que Gendry l'abandonne.", "quote": "Lommy était mort, Yoren était mort, Syrio Forel était mort, Père lui-même était mort"},
-  {"subject": "gendry", "type": "événement", "text": "Il demande à Béric de forger pour la bande et est adoubé ser Gendry, chevalier de la colline creuse.", "quote": "Relève-toi, ser Gendry, chevalier de la colline creuse"},
-  {"subject": "gendry", "type": "trait", "text": "Il sait ferrer les chevaux, remmailler les hauberts, décabosser la plate et se croit capable de forger des épées.", "quote": "Je sais ferrer les chevaux, remmailler les hauberts et décabosser la plate."},
-  {"subject": "gendry", "type": "statut", "text": "Il choisit de rester parce que la bande lui plaît : elle accorde un procès au Limier, contrairement à lord Bolton, lord Tywin ou ser Amory.", "quote": "Ça m'a plu, quand vous avez accordé ce procès au Limier."},
-  {"subject": "beric", "type": "événement", "text": "Il dirige l'attaque du septistère, épargne deux Dothrakis pour qu'ils portent la nouvelle à Harrenhal, fait juger les prisonniers et pendre les survivants.", "quote": "Laissez-les rapporter la nouvelle à Harrenhal"},
-  {"subject": "beric", "type": "trait", "text": "Il ne mange pas, dort peu et garde son armure ; Arya voit son crâne défoncé, son œil perdu et le sombre anneau de son cou.", "quote": "Arya ne l'avait jamais vu manger, du reste"},
-  {"subject": "beric", "type": "statut", "text": "Selon Thoros, il a été ramené six fois à la vie, chaque fois plus difficilement, et une septième mort pourrait signifier la perte de tous deux.", "quote": "Combien de fois cela fait-il déjà, Thoros, que tu me ramènes ?"},
-  {"subject": "beric", "type": "événement", "text": "Il évoque ses morts : le crâne fracassé par la masse de ser Burton Crakehall, le cou marqué par la pendaison aux Cataractes, l'œil perdu par le poignard de la Montagne ; c'était, dit-il, sa troisième mort des mains de la maison Clegane.", "quote": "Voici la marque laissée par la manticore aux Cataractes."},
-  {"subject": "beric", "type": "trait", "text": "Il perd ses souvenirs : il ne retrouve plus le château qu'il tenait dans les Marches ni la couleur des cheveux de la femme qu'il devait épouser.", "quote": "je ne saurais aujourd'hui retrouver ce château ni te dire de quelle teinte était la chevelure de cette femme"},
-  {"subject": "beric", "type": "statut", "text": "Il explique que l'or du Limier a été envoyé au sud avec Barbeverte et le Veneur pour acheter grains et semences ; la bande manque d'or et de bons chevaux.", "quote": "Je l'ai expédié au sud, avec Barbeverte et le Veneur, pour acheter grains et semences au-delà de la Mander."},
-  {"subject": "beric", "type": "événement", "text": "Il refuse de tuer le Limier, qui a gagné sa vie sous la colline creuse, mais ordonne d'abattre son cheval s'il suit trop près.", "quote": "Il s'est acquis la vie, sous la colline creuse."},
-  {"subject": "beric", "type": "relation", "text": "Il dit qu'Harwin lui a beaucoup parlé du père d'Arya, qu'il juge un honnête homme.", "quote": "Ton père était un honnête homme"},
-  {"subject": "thoros-de-myr", "type": "statut", "text": "Il affirme ne pas pratiquer la magie mais prier ; il aurait donné à Béric le dernier baiser en lui insufflant le feu, et dit que c'est le Maître qui l'a ressuscité.", "quote": "Ce n'est pas moi qui le ressuscitai, madame, c'est le Maître."},
-  {"subject": "thoros-de-myr", "type": "statut", "text": "Il croit que le Maître de la Lumière a épargné le Limier et n'a pas fini avec lui.", "quote": "Le Maître de la Lumière vous a fait grâce de la vie"},
-  {"subject": "thoros-de-myr", "type": "rumeur", "text": "Selon Thoros, le Limier ne peut retourner chez les Lannister, ni chez le Jeune Loup, ni chez son frère ; l'or était tout ce qui lui restait.", "quote": "Il ne peut revenir vers les Lannister"},
-  {"subject": "lim-limonbure", "type": "événement", "text": "Il tue le meurtrier de Kyle, défend la foi de Thoros contre un novice et justifie le butin de la bande comme du fourrage.", "quote": "Lim abattit le tueur de Kyle."},
-  {"subject": "lim-limonbure", "type": "relation", "text": "Il a pris le couteau d'Arya.", "quote": "Lim m'a pris mon couteau."},
-  {"subject": "kyle", "type": "événement", "text": "Il est tué d'un coup de lance à l'estomac pendant l'assaut.", "quote": "Kyle encochait fébrilement une nouvelle flèche quand un homme vêtu de maille noire lui jeta une lance dans l'estomac."},
-  {"subject": "coche", "type": "trait", "text": "Archer de la bande, il tire sur une sentinelle avec Kyle et propose d'emplumer le Limier pour le décourager.", "quote": "Kyle et Coche tirèrent simultanément."},
-  {"subject": "anguy-l-archer", "type": "trait", "text": "Archer qui munit ses flèches de poinçons capables de percer la plate ; il tire le premier coup de l'attaque ; il a gagné un magot à un tournoi à Port-Réal et l'a dépensé auprès de trois filles.", "quote": "Anguy munissait ses flèches aussi bien de poinçons que de têtes larges."},
-  {"subject": "watty-le-meunier", "type": "événement", "text": "Touché pendant l'assaut, il laisse tomber son arc, mais il survit.", "quote": "Watty s'affaissa avec un grognement, son arc lui glissa de la main."},
-  {"subject": "merrit-de-lunebourg", "type": "événement", "text": "Il entre dans le septistère en flammes avec Jack et Harwin et en sort en portant un frère brun faible.", "quote": "Jack-bonne-chance, Harwin et Merrit de Lunebourg bravèrent l'incendie"},
-  {"subject": "jack-bonne-chance", "type": "événement", "text": "Il retrouve septon Utt caché dans la cave.", "quote": "Planqué dans la cave il était, dessous l'escalier"},
-  {"subject": "harwin", "type": "événement", "text": "Il part en éclaireur avec Luc Probable et Watty le Meunier le lendemain.", "quote": "Harwin, Luc Probable et Watty le Meunier partirent en éclaireurs"},
-  {"subject": "tom-sept-cordes", "type": "événement", "text": "Il joue un air funèbre pour les pendus puis chante plusieurs chansons, dont Les pluies de Castamere.", "quote": "Tom Sept-cordes joua sur sa harpe un air bien funèbre en leur honneur"},
-  {"subject": "ned-l-ecuyer", "type": "événement", "text": "Il combat aux côtés de lord Béric.", "quote": "Elle repéra Ned également, combattant aux côtés de Béric Dondarrion."},
-  {"subject": "gros-glabre", "type": "statut", "text": "Garde d'Arya avec Mudge, puis chargé de couvrir les arrières avec Anguy.", "quote": "prends nos arrières avec Gros-Glabre"},
-  {"subject": "pied-de-flan", "type": "statut", "text": "Sentinelle retrouvée vivante, endormie, après le passage du Limier.", "quote": "Pied-de-flan ronflait à poings fermés, mais indemne."},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Il reparaît de nuit, bras brûlé en écharpe, et réclame son or ; il repart sans l'obtenir en traitant la bande de voleurs.", "quote": "Je veux l'or."},
-  {"subject": "sandor-clegane", "type": "statut", "text": "La bande lui a rendu son cheval, son armure et son épée après son procès, mais lui a pris son or.", "quote": "ne lui fauchant en tout et pour tout que son or"},
-  {"subject": "sandor-clegane", "type": "rumeur", "text": "Selon Anguy, il a gagné le tournoi de la Main à Port-Réal, d'où l'or.", "quote": "Il a gagné le tournoi de la Main."},
-  {"subject": "sandor-clegane", "type": "relation", "text": "Il dit à Arya, quand elle jure de tuer son frère aussi, que ce ne sera pas elle.", "quote": "Pas toi, ça."},
-  {"subject": "septon-utt", "type": "événement", "text": "Jugé après l'assaut, accusé d'avoir enlevé des enfants, il est pendu à un orme, nu.", "quote": "Septon Utt ne fut pas long à pendre sous un grand orme"},
-  {"subject": "septon-utt", "type": "rumeur", "text": "Selon Huppé le Louf, rapporté par Arya, il pleurait et implorait le pardon après chaque enfant tué, et se faisait flageller par ses compagnons.", "quote": "il ne manquait jamais de chialer et d'implorer pardon dans ses prières après avoir assassiné un gamin de plus"},
-  {"subject": "vieux-frere-brun", "type": "statut", "text": "Voué au culte du Ferrant, il raconte que la communauté comptait quarante-quatre frères avant la guerre ; il a révélé la cache d'or sous la torture d'un monstre.", "quote": "Avant la guerre, nous étions quarante-quatre"},
-  {"subject": "freres-bruns", "type": "statut", "text": "Les huit frères bruns survivants creusent des tombes ; Béric leur laisse une bourse de cerfs d'argent pour rebâtir.", "quote": "lord Béric leur remit une bourse de cerfs d'argent pour les aider à rebâtir"},
-  {"subject": "braves-compaings", "type": "rumeur", "text": "Selon des brigands témoins, ils ont saccagé des villes et villages, brûlé des récoltes, violé et massacré des femmes, torturé et mutilé des hommes.", "quote": "villes et villages saccagés, récoltes brûlées, femmes violées et massacrées"},
-  {"subject": "braves-compaings", "type": "événement", "text": "Les survivants sont dénudés puis pendus un à un, certains en résistant.", "quote": "Les Braves Compaings survivants l'imitèrent un à un."},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Arya, sa mère aurait toujours voulu qu'elle ressemble à Sansa, qu'elle chante, danse, couse et soigne ses manières.", "quote": "Lady Catelyn avait toujours souhaité la voir ressembler à Sansa"},
-  {"subject": "robb-stark", "type": "statut", "text": "Arya s'aperçoit qu'il est roi, plus le garçon laissé à Winterfell.", "quote": "Il était roi, maintenant, pas le gamin qu'elle avait laissé à Winterfell"},
-  {"subject": "septa-mordane", "type": "trait", "text": "Elle disait qu'Arya avait des pattes de forgeron pour la couture.", "quote": "Septa Mordane disait toujours que j'avais des pattes de forgeron."},
-  {"subject": "lady-petibois", "type": "relation", "text": "Elle a donné une robe à Arya ; Béric proposerait de l'y envoyer si Robb refusait de payer.", "quote": "je t'enverrai quelque temps chez lady Petibois"},
-  {"subject": "jaqen-h-ghar", "type": "événement", "text": "Il a donné à Arya une pièce de fer avant de disparaître.", "quote": "Jaqen lui avait donné ce stupide liard de fer avant de s'évaporer"},
-  {"subject": "yoren", "type": "relation", "text": "Il avait promis de ramener Arya chez elle avant d'être tué.", "quote": "Yoren aussi lui avait promis de la ramener chez elle, au lieu de quoi il s'était fait tuer."},
-  {"subject": "gregor-clegane", "type": "rumeur", "text": "Selon Béric, la Montagne lui a planté un poignard à travers la visière.", "quote": "C'est ici que la Montagne planta son poignard à travers la visière."},
-  {"subject": "burton-crakehall", "type": "rumeur", "text": "Selon Béric, sa masse a fracassé son heaume et son crâne.", "quote": "la masse de ser Burton Crakehall a démoli le heaume et le crâne"}
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle suit l'attaque à cheval depuis un revers boisé, gardée par Gros-Glabre et Mudge sur ordre de lord Béric, en dépit de son envie de combattre.",
+   "quote": "lord Béric l'avait plantée là sous la garde de Gros-Glabre et de Mudge"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle décide d'apprendre à tirer à l'arc après avoir vu les poinçons d'Anguy percer l'armure.",
+   "quote": "Je vais apprendre à tirer à l'arc"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle reconnaît septon Utt, qu'elle a vu à Harrenhal, et se réjouit de sa pendaison ; elle regrette que le Limier n'ait pas été pendu.",
+   "quote": "elle jubilait littéralement que septon Utt fût mort"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Béric lui promet de la renvoyer saine et sauve à sa mère contre rançon payée par Robb ; Arya craint que Robb refuse et que son apparence déçoive sa mère.",
+   "quote": "je me fais fort au moins de te renvoyer saine et sauve dans les bras de ta mère"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "relation",
+   "text": "Elle est blessée que Gendry reste avec la bande ; elle pense que lui aussi l'abandonne.",
+   "quote": "Lui aussi veut m'abandonner."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle ment sur son âge au Limier et dit qu'elle pourrait être chevalier ; elle lui jure de le tuer lui et son frère.",
+   "quote": "J'ai douze ans ! mentit-elle avec véhémence"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle garde la pièce de fer de Jaqen H'ghar et récite chaque nuit une liste de noms qu'elle veut voir morts, dont ser Gregor, Dunsen, Polliver, Raff, Titilleur, le Limier, ser Ilyn, ser Meryn, le roi Joffrey et la reine Cersei.",
+   "quote": "Ser Gregor, Dunsen, Polliver, Raff Tout-miel"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "relation",
+   "text": "Elle se souvient que Lommy, Yoren, Syrio Forel et son père sont morts, que Jaqen est parti, que Tourte l'a abandonnée et que Gendry l'abandonne.",
+   "quote": "Lommy était mort, Yoren était mort, Syrio Forel était mort, Père lui-même était mort"
+  },
+  {
+   "subject": "gendry",
+   "type": "événement",
+   "text": "Il demande à Béric de forger pour la bande et est adoubé ser Gendry, chevalier de la colline creuse.",
+   "quote": "Relève-toi, ser Gendry, chevalier de la colline creuse"
+  },
+  {
+   "subject": "gendry",
+   "type": "trait",
+   "text": "Il sait ferrer les chevaux, remmailler les hauberts, décabosser la plate et se croit capable de forger des épées.",
+   "quote": "Je sais ferrer les chevaux, remmailler les hauberts et décabosser la plate."
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "Il choisit de rester parce que la bande lui plaît : elle accorde un procès au Limier, contrairement à lord Bolton, lord Tywin ou ser Amory.",
+   "quote": "Ça m'a plu, quand vous avez accordé ce procès au Limier."
+  },
+  {
+   "subject": "beric",
+   "type": "événement",
+   "text": "Il dirige l'attaque du septistère, épargne deux Dothrakis pour qu'ils portent la nouvelle à Harrenhal, fait juger les prisonniers et pendre les survivants.",
+   "quote": "Laissez-les rapporter la nouvelle à Harrenhal"
+  },
+  {
+   "subject": "beric",
+   "type": "trait",
+   "text": "Il ne mange pas, dort peu et garde son armure ; Arya voit son crâne défoncé, son œil perdu et le sombre anneau de son cou.",
+   "quote": "Arya ne l'avait jamais vu manger, du reste"
+  },
+  {
+   "subject": "beric",
+   "type": "statut",
+   "text": "Selon Thoros, il a été ramené six fois à la vie, chaque fois plus difficilement, et une septième mort pourrait signifier la perte de tous deux.",
+   "quote": "Combien de fois cela fait-il déjà, Thoros, que tu me ramènes ?"
+  },
+  {
+   "subject": "beric",
+   "type": "événement",
+   "text": "Il évoque ses morts : le crâne fracassé par la masse de ser Burton Crakehall, le cou marqué par la pendaison aux Cataractes, l'œil perdu par le poignard de la Montagne ; c'était, dit-il, sa troisième mort des mains de la maison Clegane.",
+   "quote": "Voici la marque laissée par la manticore aux Cataractes."
+  },
+  {
+   "subject": "beric",
+   "type": "trait",
+   "text": "Il perd ses souvenirs : il ne retrouve plus le château qu'il tenait dans les Marches ni la couleur des cheveux de la femme qu'il devait épouser.",
+   "quote": "je ne saurais aujourd'hui retrouver ce château ni te dire de quelle teinte était la chevelure de cette femme"
+  },
+  {
+   "subject": "beric",
+   "type": "statut",
+   "text": "Il explique que l'or du Limier a été envoyé au sud avec Barbeverte et le Veneur pour acheter grains et semences ; la bande manque d'or et de bons chevaux.",
+   "quote": "Je l'ai expédié au sud, avec Barbeverte et le Veneur, pour acheter grains et semences au-delà de la Mander."
+  },
+  {
+   "subject": "beric",
+   "type": "événement",
+   "text": "Il refuse de tuer le Limier, qui a gagné sa vie sous la colline creuse, mais ordonne d'abattre son cheval s'il suit trop près.",
+   "quote": "Il s'est acquis la vie, sous la colline creuse."
+  },
+  {
+   "subject": "beric",
+   "type": "relation",
+   "text": "Il dit qu'Harwin lui a beaucoup parlé du père d'Arya, qu'il juge un honnête homme.",
+   "quote": "Ton père était un honnête homme"
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "statut",
+   "text": "Il affirme ne pas pratiquer la magie mais prier ; il aurait donné à Béric le dernier baiser en lui insufflant le feu, et dit que c'est le Maître qui l'a ressuscité.",
+   "quote": "Ce n'est pas moi qui le ressuscitai, madame, c'est le Maître."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "statut",
+   "text": "Il croit que le Maître de la Lumière a épargné le Limier et n'a pas fini avec lui.",
+   "quote": "Le Maître de la Lumière vous a fait grâce de la vie"
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "rumeur",
+   "text": "Selon Thoros, le Limier ne peut retourner chez les Lannister, ni chez le Jeune Loup, ni chez son frère ; l'or était tout ce qui lui restait.",
+   "quote": "Il ne peut revenir vers les Lannister"
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "événement",
+   "text": "Il tue le meurtrier de Kyle, défend la foi de Thoros contre un novice et justifie le butin de la bande comme du fourrage.",
+   "quote": "Lim abattit le tueur de Kyle."
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "relation",
+   "text": "Il a pris le couteau d'Arya.",
+   "quote": "Lim m'a pris mon couteau."
+  },
+  {
+   "subject": "kyle",
+   "type": "événement",
+   "text": "Il est tué d'un coup de lance à l'estomac pendant l'assaut.",
+   "quote": "Kyle encochait fébrilement une nouvelle flèche quand un homme vêtu de maille noire lui jeta une lance dans l'estomac."
+  },
+  {
+   "subject": "coche",
+   "type": "trait",
+   "text": "Archer de la bande, il tire sur une sentinelle avec Kyle et propose d'emplumer le Limier pour le décourager.",
+   "quote": "Kyle et Coche tirèrent simultanément."
+  },
+  {
+   "subject": "anguy",
+   "type": "trait",
+   "text": "Archer qui munit ses flèches de poinçons capables de percer la plate ; il tire le premier coup de l'attaque ; il a gagné un magot à un tournoi à Port-Réal et l'a dépensé auprès de trois filles.",
+   "quote": "Anguy munissait ses flèches aussi bien de poinçons que de têtes larges."
+  },
+  {
+   "subject": "watty-le-meunier",
+   "type": "événement",
+   "text": "Touché pendant l'assaut, il laisse tomber son arc, mais il survit.",
+   "quote": "Watty s'affaissa avec un grognement, son arc lui glissa de la main."
+  },
+  {
+   "subject": "merrit-de-lunebourg",
+   "type": "événement",
+   "text": "Il entre dans le septistère en flammes avec Jack et Harwin et en sort en portant un frère brun faible.",
+   "quote": "Jack-bonne-chance, Harwin et Merrit de Lunebourg bravèrent l'incendie"
+  },
+  {
+   "subject": "jack-bonne-chance",
+   "type": "événement",
+   "text": "Il retrouve septon Utt caché dans la cave.",
+   "quote": "Planqué dans la cave il était, dessous l'escalier"
+  },
+  {
+   "subject": "harwin",
+   "type": "événement",
+   "text": "Il part en éclaireur avec Luc Probable et Watty le Meunier le lendemain.",
+   "quote": "Harwin, Luc Probable et Watty le Meunier partirent en éclaireurs"
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "événement",
+   "text": "Il joue un air funèbre pour les pendus puis chante plusieurs chansons, dont Les pluies de Castamere.",
+   "quote": "Tom Sept-cordes joua sur sa harpe un air bien funèbre en leur honneur"
+  },
+  {
+   "subject": "ned-l-ecuyer",
+   "type": "événement",
+   "text": "Il combat aux côtés de lord Béric.",
+   "quote": "Elle repéra Ned également, combattant aux côtés de Béric Dondarrion."
+  },
+  {
+   "subject": "gros-glabre",
+   "type": "statut",
+   "text": "Garde d'Arya avec Mudge, puis chargé de couvrir les arrières avec Anguy.",
+   "quote": "prends nos arrières avec Gros-Glabre"
+  },
+  {
+   "subject": "pied-de-flan",
+   "type": "statut",
+   "text": "Sentinelle retrouvée vivante, endormie, après le passage du Limier.",
+   "quote": "Pied-de-flan ronflait à poings fermés, mais indemne."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Il reparaît de nuit, bras brûlé en écharpe, et réclame son or ; il repart sans l'obtenir en traitant la bande de voleurs.",
+   "quote": "Je veux l'or."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "La bande lui a rendu son cheval, son armure et son épée après son procès, mais lui a pris son or.",
+   "quote": "ne lui fauchant en tout et pour tout que son or"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "rumeur",
+   "text": "Selon Anguy, il a gagné le tournoi de la Main à Port-Réal, d'où l'or.",
+   "quote": "Il a gagné le tournoi de la Main."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "relation",
+   "text": "Il dit à Arya, quand elle jure de tuer son frère aussi, que ce ne sera pas elle.",
+   "quote": "Pas toi, ça."
+  },
+  {
+   "subject": "septon-utt",
+   "type": "événement",
+   "text": "Jugé après l'assaut, accusé d'avoir enlevé des enfants, il est pendu à un orme, nu.",
+   "quote": "Septon Utt ne fut pas long à pendre sous un grand orme"
+  },
+  {
+   "subject": "septon-utt",
+   "type": "rumeur",
+   "text": "Selon Huppé le Louf, rapporté par Arya, il pleurait et implorait le pardon après chaque enfant tué, et se faisait flageller par ses compagnons.",
+   "quote": "il ne manquait jamais de chialer et d'implorer pardon dans ses prières après avoir assassiné un gamin de plus"
+  },
+  {
+   "subject": "vieux-frere-brun",
+   "type": "statut",
+   "text": "Voué au culte du Ferrant, il raconte que la communauté comptait quarante-quatre frères avant la guerre ; il a révélé la cache d'or sous la torture d'un monstre.",
+   "quote": "Avant la guerre, nous étions quarante-quatre"
+  },
+  {
+   "subject": "freres-bruns",
+   "type": "statut",
+   "text": "Les huit frères bruns survivants creusent des tombes ; Béric leur laisse une bourse de cerfs d'argent pour rebâtir.",
+   "quote": "lord Béric leur remit une bourse de cerfs d'argent pour les aider à rebâtir"
+  },
+  {
+   "subject": "braves-compaings",
+   "type": "rumeur",
+   "text": "Selon des brigands témoins, ils ont saccagé des villes et villages, brûlé des récoltes, violé et massacré des femmes, torturé et mutilé des hommes.",
+   "quote": "villes et villages saccagés, récoltes brûlées, femmes violées et massacrées"
+  },
+  {
+   "subject": "braves-compaings",
+   "type": "événement",
+   "text": "Les survivants sont dénudés puis pendus un à un, certains en résistant.",
+   "quote": "Les Braves Compaings survivants l'imitèrent un à un."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Arya, sa mère aurait toujours voulu qu'elle ressemble à Sansa, qu'elle chante, danse, couse et soigne ses manières.",
+   "quote": "Lady Catelyn avait toujours souhaité la voir ressembler à Sansa"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Arya s'aperçoit qu'il est roi, plus le garçon laissé à Winterfell.",
+   "quote": "Il était roi, maintenant, pas le gamin qu'elle avait laissé à Winterfell"
+  },
+  {
+   "subject": "septa-mordane",
+   "type": "trait",
+   "text": "Elle disait qu'Arya avait des pattes de forgeron pour la couture.",
+   "quote": "Septa Mordane disait toujours que j'avais des pattes de forgeron."
+  },
+  {
+   "subject": "lady-petibois",
+   "type": "relation",
+   "text": "Elle a donné une robe à Arya ; Béric proposerait de l'y envoyer si Robb refusait de payer.",
+   "quote": "je t'enverrai quelque temps chez lady Petibois"
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "événement",
+   "text": "Il a donné à Arya une pièce de fer avant de disparaître.",
+   "quote": "Jaqen lui avait donné ce stupide liard de fer avant de s'évaporer"
+  },
+  {
+   "subject": "yoren",
+   "type": "relation",
+   "text": "Il avait promis de ramener Arya chez elle avant d'être tué.",
+   "quote": "Yoren aussi lui avait promis de la ramener chez elle, au lieu de quoi il s'était fait tuer."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "rumeur",
+   "text": "Selon Béric, la Montagne lui a planté un poignard à travers la visière.",
+   "quote": "C'est ici que la Montagne planta son poignard à travers la visière."
+  },
+  {
+   "subject": "burton-crakehall",
+   "type": "rumeur",
+   "text": "Selon Béric, sa masse a fracassé son heaume et son crâne.",
+   "quote": "la masse de ser Burton Crakehall a démoli le heaume et le crâne"
+  }
  ],
  "houses": [
-  {"id": "dondarrion", "fact": "Béric parle de son château de Havrenoir ; sa foudre orne son bouclier, son corselet et son manteau.", "quote": "mon propre château de Havrenoir", "seat": "havrenoir"},
-  {"id": "clegane", "fact": "Selon Béric, c'est la troisième fois qu'il meurt des mains de la maison Clegane.", "quote": "C'était la troisième fois que je mourais des mains de la maison Clegane."}
+  {
+   "id": "dondarrion",
+   "fact": "Béric parle de son château de Havrenoir ; sa foudre orne son bouclier, son corselet et son manteau.",
+   "quote": "mon propre château de Havrenoir",
+   "seat": "havrenoir"
+  },
+  {
+   "id": "clegane",
+   "fact": "Selon Béric, c'est la troisième fois qu'il meurt des mains de la maison Clegane.",
+   "quote": "C'était la troisième fois que je mourais des mains de la maison Clegane."
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Thoros dit avoir ressuscité lord Béric six fois en lui insufflant le feu de R'hllor ; le Maître n'en aurait pas fini avec lui.", "quote": "R'hllor n'en a pas encore terminé avec lui."}
+  {
+   "text": "Thoros dit avoir ressuscité lord Béric six fois en lui insufflant le feu de R'hllor ; le Maître n'en aurait pas fini avec lui.",
+   "quote": "R'hllor n'en a pas encore terminé avec lui."
+  }
  ],
  "reader_inferences": [
-  {"text": "Le texte désigne tantôt les occupants du septistère par « les Pitres », tantôt par « les Braves Compaings » : il s'agit apparemment de la même bande.", "subjects": ["braves-compaings", "pitres-sanglants"], "evidence": ["B3C39"], "note": "Le chapitre ne l'écrit pas explicitement."},
-  {"text": "Béric perd des souvenirs à mesure qu'il est ramené, ce que le texte lie à ses morts répétées sans l'affirmer.", "subjects": ["beric", "thoros-de-myr"], "evidence": ["B3C39"], "note": "Béric dit que ses souvenirs s'estompent ; Thoros parle de retours plus difficiles."}
+  {
+   "text": "Le texte désigne tantôt les occupants du septistère par « les Pitres », tantôt par « les Braves Compaings » : il s'agit apparemment de la même bande.",
+   "subjects": [
+    "braves-compaings",
+    "pitres-sanglants"
+   ],
+   "evidence": [
+    "B3C39"
+   ],
+   "note": "Le chapitre ne l'écrit pas explicitement."
+  },
+  {
+   "text": "Béric perd des souvenirs à mesure qu'il est ramené, ce que le texte lie à ses morts répétées sans l'affirmer.",
+   "subjects": [
+    "beric",
+    "thoros-de-myr"
+   ],
+   "evidence": [
+    "B3C39"
+   ],
+   "note": "Béric dit que ses souvenirs s'estompent ; Thoros parle de retours plus difficiles."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Catelyn est la mère d'Arya.",
+   "quote": "je me fais fort au moins de te renvoyer saine et sauve dans les bras de ta mère"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Eddard est le père d'Arya.",
+   "quote": "Ton père était un honnête homme"
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Robb est le frère d'Arya.",
+   "quote": "je me fais fort au moins de te renvoyer saine et sauve dans les bras de ta mère"
+  }
+ ]
 }

@@ -7,86 +7,478 @@
  "summary_short": "Sansa trouve un billet anonyme lui donnant rendez-vous au bois sacré. Profitant d'une alerte, elle y rencontre ser Dontos, qui jure de la ramener chez elle, puis croise le Limier ivre.",
  "summary": "Sansa découvre sous son oreiller un billet sans signature lui proposant de rentrer chez elle si elle se rend la nuit au bois sacré. Elle redoute un piège de Joffrey ou de la reine, brûle le billet et soupçonne la servante venue allumer son feu. Une clameur monte du château ; ser Preston quitte le pont-levis pour aider Joffrey à s'armer, et Sansa sort, un couteau à viande sous son manteau. Au bois sacré, elle reconnaît ser Dontos, ivre, qui se dit prêt à redevenir chevalier pour elle. Il jure sur l'arbre-cœur de la renvoyer chez elle, mais demande qu'ils ne se parlent qu'au bois sacré et qu'ils feignent la cruauté ailleurs. Sansa l'embrasse et l'appelle son Florian. Sur l'escalier, elle heurte le Limier, ivre, qui la raccompagne à la citadelle de Maegor. Elle lui ment sur sa présence dans le bois sacré. Il lui explique pourquoi il préfère les chiens aux chevaliers, lui dit qu'il tirera un jour une chanson d'elle et la juge mauvaise menteuse.",
  "locations": [
-  {"place_id": "citadelle-de-maegor", "name": "la citadelle de Maegor", "role": "principal", "precision": "exacte", "quote": "sorte à une heure aussi avancée de la citadelle de Maegor"},
-  {"place_id": "bois-sacre-du-donjon-rouge", "name": "le bois sacré", "role": "principal", "precision": "exacte", "quote": "Rendez-vous au bois sacré cette nuit même"},
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "principal", "precision": "exacte", "quote": "Les pierres du Donjon Rouge ont toutes des oreilles."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "L’agitation de Port-Réal défrayait tous les commérages"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "le Lutin venait d’expédier lord Slynt au Mur"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Arya devait être maintenant de retour à Winterfell"},
-  {"place_id": "castral-roc", "name": "le Roc", "role": "mentionné", "precision": "exacte", "quote": "Le père de mon père était maître piqueux au Roc."}
+  {
+   "place_id": "citadelle-de-maegor",
+   "name": "la citadelle de Maegor",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "sorte à une heure aussi avancée de la citadelle de Maegor"
+  },
+  {
+   "place_id": "bois-sacre-du-donjon-rouge",
+   "name": "le bois sacré",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Rendez-vous au bois sacré cette nuit même"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Les pierres du Donjon Rouge ont toutes des oreilles."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "L’agitation de Port-Réal défrayait tous les commérages"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le Lutin venait d’expédier lord Slynt au Mur"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Arya devait être maintenant de retour à Winterfell"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "le Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le père de mon père était maître piqueux au Roc."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, otage de Joffrey"},
-  {"id": "cameriere-brune", "name": "la camérière brune", "present": true, "role": "servante de Sansa"},
-  {"id": "preston-greenfield", "name": "ser Preston", "present": true, "role": "chevalier de la Garde"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "roi, s'arme dans la cour"},
-  {"id": "dontos", "name": "ser Dontos", "present": true, "role": "ancien chevalier devenu bouffon"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": true, "role": "chien du roi, membre de la Garde"},
-  {"id": "boros", "name": "ser Boros Blount", "present": true, "role": "chevalier de la Garde"},
-  {"id": "meryn", "name": "ser Meryn", "present": false, "role": "a frappé Sansa"},
-  {"id": "janos-slynt", "name": "lord Slynt", "present": false, "role": "envoyé au Mur"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "a expédié Slynt au Mur"},
-  {"id": "cersei-lannister", "name": "la reine", "present": false, "role": "fait changer les servantes de Sansa"},
-  {"id": "varys", "name": "Varys", "present": false, "role": "espion possible"},
-  {"id": "ilyn-payne", "name": "ser Ilyn", "present": false, "role": "bourreau du roi"},
-  {"id": "jumeaux-redwyne", "name": "les jumeaux Redwyne", "present": false, "role": "sauveurs imaginés"},
-  {"id": "balon-swann", "name": "ser Balon Swann", "present": false, "role": "sauveur imaginé"},
-  {"id": "beric", "name": "Béric Dondarrion", "present": false, "role": "sauveur imaginé"},
-  {"id": "jeyne-poole", "name": "Jeyne", "present": false, "role": "amie de Sansa, disparue"},
-  {"id": "septa-mordane", "name": "septa Mordane", "present": false, "role": "ancienne gouvernante, exécutée"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Sansa"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "frère de Sansa"},
-  {"id": "rickon-stark", "name": "Petit Rickon", "present": false, "role": "frère de Sansa"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "père de Sansa, exécuté"},
-  {"id": "lady", "name": "Lady", "present": false, "role": "louve de Sansa, morte"},
-  {"id": "lunarion", "name": "Lunarion", "present": false, "role": "fou du roi"},
-  {"id": "florian", "name": "Florian", "present": false, "role": "bouffon devenu chevalier des chansons"},
-  {"id": "jonquil", "name": "Jonquil", "present": false, "role": "héroïne de la chanson de Florian"},
-  {"id": "ryam-redwyne", "name": "Ryam Redwyne", "present": false, "role": "héros cité"},
-  {"id": "barristan-selmy", "name": "Barristan le Hardi", "present": false, "role": "héros cité"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "prétendant possible"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "prétendant possible"},
-  {"id": "tyrek", "name": "Tyrek", "present": false, "role": "dont on prépare les noces"},
-  {"id": "tytos-lannister", "name": "lord Tytos", "present": false, "role": "seigneur du récit du Limier"},
-  {"id": "grand-pere-du-limier", "name": "le père du père du Limier", "present": false, "role": "maître piqueux au Roc"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, otage de Joffrey"
+  },
+  {
+   "id": "cameriere-brune",
+   "name": "la camérière brune",
+   "present": true,
+   "role": "servante de Sansa"
+  },
+  {
+   "id": "preston-greenfield",
+   "name": "ser Preston",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "roi, s'arme dans la cour"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos",
+   "present": true,
+   "role": "ancien chevalier devenu bouffon"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": true,
+   "role": "chien du roi, membre de la Garde"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn",
+   "present": false,
+   "role": "a frappé Sansa"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "lord Slynt",
+   "present": false,
+   "role": "envoyé au Mur"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "a expédié Slynt au Mur"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine",
+   "present": false,
+   "role": "fait changer les servantes de Sansa"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "espion possible"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn",
+   "present": false,
+   "role": "bourreau du roi"
+  },
+  {
+   "id": "jumeaux-redwyne",
+   "name": "les jumeaux Redwyne",
+   "present": false,
+   "role": "sauveurs imaginés"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": false,
+   "role": "sauveur imaginé"
+  },
+  {
+   "id": "beric",
+   "name": "Béric Dondarrion",
+   "present": false,
+   "role": "sauveur imaginé"
+  },
+  {
+   "id": "jeyne-poole",
+   "name": "Jeyne",
+   "present": false,
+   "role": "amie de Sansa, disparue"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": false,
+   "role": "ancienne gouvernante, exécutée"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Sansa"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "frère de Sansa"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Petit Rickon",
+   "present": false,
+   "role": "frère de Sansa"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "père de Sansa, exécuté"
+  },
+  {
+   "id": "lady",
+   "name": "Lady",
+   "present": false,
+   "role": "louve de Sansa, morte"
+  },
+  {
+   "id": "lunarion",
+   "name": "Lunarion",
+   "present": false,
+   "role": "fou du roi"
+  },
+  {
+   "id": "florian",
+   "name": "Florian",
+   "present": false,
+   "role": "bouffon devenu chevalier des chansons"
+  },
+  {
+   "id": "jonquil",
+   "name": "Jonquil",
+   "present": false,
+   "role": "héroïne de la chanson de Florian"
+  },
+  {
+   "id": "ryam-redwyne",
+   "name": "Ryam Redwyne",
+   "present": false,
+   "role": "héros cité"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "Barristan le Hardi",
+   "present": false,
+   "role": "héros cité"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "prétendant possible"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "prétendant possible"
+  },
+  {
+   "id": "tyrek",
+   "name": "Tyrek",
+   "present": false,
+   "role": "dont on prépare les noces"
+  },
+  {
+   "id": "tytos-lannister",
+   "name": "lord Tytos",
+   "present": false,
+   "role": "seigneur du récit du Limier"
+  },
+  {
+   "id": "grand-pere-du-limier",
+   "name": "le père du père du Limier",
+   "present": false,
+   "role": "maître piqueux au Roc"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle trouve sous son oreiller un billet anonyme lui donnant rendez-vous au bois sacré pour rentrer chez elle ; elle le brûle.", "quote": "Rendez-vous au bois sacré cette nuit même, si vous souhaitez rentrer chez vous."},
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle porte une contusion jaunâtre laissée par le poing maillé de ser Meryn, après avoir lâché une exclamation sur le départ de lord Slynt.", "quote": "la contusion qu’y avait faite le poing maillé de ser Meryn restait douloureuse"},
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle peut circuler dans le château avec la permission de la reine, mais ne monte à cheval que dans la cour.", "quote": "par permission expresse de la reine, toute latitude de circuler dans le château"},
-  {"subject": "sansa-stark", "type": "relation", "text": "Elle regrette septa Mordane et Jeyne, dont elle ignore le sort, et songe parfois à sa sœur Arya.", "quote": "Il lui arrivait même, de-ci de-là, de regretter sa sœur."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle sort de la citadelle de Maegor avec un couteau à viande caché sous son manteau, profitant de l'absence de sentinelle sur le pont-levis.", "quote": "saisit au passage le couteau qui lui servait à découper sa viande"},
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle préfère les dieux de sa mère à ceux de son père, mais trouve du charme au bois sacré la nuit.", "quote": "Elle avait plus volontiers sacrifié aux dieux de sa mère qu’à ceux de son père."},
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle menace ser Dontos de son couteau, puis lui promet de venir au bois sacré, seul lieu où ils pourront se parler.", "quote": "Qu’ici, dit-elle. Je m’en souviendrai."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle embrasse Dontos sur la joue et l'appelle son Florian.", "quote": "Mon Florian, chuchota-t-elle. Les dieux m’ont entendue."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle ment au Limier et à ser Boros en disant avoir prié pour la sécurité du roi dans le bois sacré.", "quote": "Je suis allée dans le bois sacré prier pour la sécurité du roi."},
-  {"subject": "cameriere-brune", "type": "statut", "text": "Les femmes qui servent Sansa sont changées tous les quinze jours sur ordre de la reine.", "quote": "la reine veillait à ce que les femmes attachées au service de sa prisonnière changent tous les quinze jours"},
-  {"subject": "cersei-lannister", "type": "statut", "text": "Elle fait changer les servantes de Sansa tous les quinze jours pour éviter toute complicité.", "quote": "Pour supprimer tout risque de connivence ou de sympathie"},
-  {"subject": "preston-greenfield", "type": "événement", "text": "Il quitte le pont-levis pour aider Joffrey à endosser son armure lors de l'alerte nocturne.", "quote": "ser Preston et trois de ses compères en manteaux blêmes comme la lune aidaient Joffrey à endosser son armure"},
-  {"subject": "joffrey", "type": "événement", "text": "Il mène une sortie contre une foule massée à la porte, qui la fait déguerpir.", "quote": "Une sortie conduite par Sa Majesté les a fait déguerpir."},
-  {"subject": "joffrey", "type": "rumeur", "text": "Selon Boros, la foule croyait qu'on devait aussi la nourrir lors du festin de noces de Tyrek ; la sortie du roi l'a dispersée. Le Limier juge son courage douteux.", "quote": "Courageux de sa part"},
-  {"subject": "joffrey", "type": "événement", "text": "Il a jadis forcé Sansa à monter voir sur les remparts la tête de son père.", "quote": "le jour où il l’avait forcée de monter voir sur les remparts la tête de Père"},
-  {"subject": "dontos", "type": "statut", "text": "Joffrey l'a déclaré indigne du titre de chevalier et condamné à n'être qu'un bouffon.", "quote": "Joffrey l’avait décrété indigne de ce titre et condamné à n’être qu’un bouffon"},
-  {"subject": "dontos", "type": "trait", "text": "Ivre, le teint marbré de veines éclatées, il dit avoir bu une coupe pour se donner du courage.", "quote": "Rien qu’une coupe. Pour me donner du courage."},
-  {"subject": "dontos", "type": "événement", "text": "Il jure sur l'arbre-cœur, devant les dieux du père de Sansa, de la renvoyer chez elle.", "quote": "je jure de vous renvoyer chez vous"},
-  {"subject": "dontos", "type": "événement", "text": "Il affirme avoir laissé assassiner lord Eddard sans rien dire, puis avoir été ramené à ses devoirs par Sansa.", "quote": "je le leur ai lâchement laissé assassiner"},
-  {"subject": "dontos", "type": "statut", "text": "Il impose que leurs rencontres aient lieu au seul bois sacré, jugé sûr, et qu'ils paraissent cruels ou indifférents ailleurs.", "quote": "Nous ne devons nous voir nulle part ailleurs."},
-  {"subject": "dontos", "type": "rumeur", "text": "Il déclare que personne ne l'a envoyé, sur son honneur de chevalier ; il dit aussi que lui aussi est surveillé.", "quote": "Personne, gente dame. Je vous le jure sur mon honneur de chevalier."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Il est ivre, se dit chien du roi et non chevalier, et refuse qu'on l'appelle ser.", "quote": "Je suis le chien du roi, l’oublies ?"},
-  {"subject": "sandor-clegane", "type": "statut", "text": "Il raccompagne Sansa à la citadelle de Maegor après l'avoir rattrapée dans l'escalier.", "quote": "Retour à ta cage, petit oiseau. T’y ramène."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Il reproche à ser Boros d'avoir failli à protéger le roi cette nuit-là, tandis que lui s'abreuvait.", "quote": "Le chien s’abreuvait."},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Il raconte que son grand-père, maître piqueux au Roc, a perdu une jambe en sauvant lord Tytos d'une lionne, et que les chiens morts figurent sur la bannière de sa maison.", "quote": "Les trois chiens qui figurent sur notre bannière sont ceux qui succombèrent"},
-  {"subject": "sandor-clegane", "type": "relation", "text": "Il veut tirer un jour une chanson de Sansa et la juge mauvaise menteuse.", "quote": "un jour, je tirerai une chanson de toi, que tu le veuilles ou pas"},
-  {"subject": "boros", "type": "statut", "text": "Il garde le pont de la citadelle de Maegor et interroge Sansa sur sa présence dehors.", "quote": "D’où vient que vous ne soyez pas dans vos appartements à cette heure, dame ?"},
-  {"subject": "janos-slynt", "type": "événement", "text": "Il a été expédié au Mur par Tyrion.", "quote": "le Lutin venait d’expédier lord Slynt au Mur"},
-  {"subject": "lady", "type": "statut", "text": "La louve de Sansa est morte, tuée par son père à cause d'Arya selon Sansa.", "quote": "elle était morte, Père l’avait tuée, par la faute d’Arya"}
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle trouve sous son oreiller un billet anonyme lui donnant rendez-vous au bois sacré pour rentrer chez elle ; elle le brûle.",
+   "quote": "Rendez-vous au bois sacré cette nuit même, si vous souhaitez rentrer chez vous."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle porte une contusion jaunâtre laissée par le poing maillé de ser Meryn, après avoir lâché une exclamation sur le départ de lord Slynt.",
+   "quote": "la contusion qu’y avait faite le poing maillé de ser Meryn restait douloureuse"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle peut circuler dans le château avec la permission de la reine, mais ne monte à cheval que dans la cour.",
+   "quote": "par permission expresse de la reine, toute latitude de circuler dans le château"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Elle regrette septa Mordane et Jeyne, dont elle ignore le sort, et songe parfois à sa sœur Arya.",
+   "quote": "Il lui arrivait même, de-ci de-là, de regretter sa sœur."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle sort de la citadelle de Maegor avec un couteau à viande caché sous son manteau, profitant de l'absence de sentinelle sur le pont-levis.",
+   "quote": "saisit au passage le couteau qui lui servait à découper sa viande"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle préfère les dieux de sa mère à ceux de son père, mais trouve du charme au bois sacré la nuit.",
+   "quote": "Elle avait plus volontiers sacrifié aux dieux de sa mère qu’à ceux de son père."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle menace ser Dontos de son couteau, puis lui promet de venir au bois sacré, seul lieu où ils pourront se parler.",
+   "quote": "Qu’ici, dit-elle. Je m’en souviendrai."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle embrasse Dontos sur la joue et l'appelle son Florian.",
+   "quote": "Mon Florian, chuchota-t-elle. Les dieux m’ont entendue."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle ment au Limier et à ser Boros en disant avoir prié pour la sécurité du roi dans le bois sacré.",
+   "quote": "Je suis allée dans le bois sacré prier pour la sécurité du roi."
+  },
+  {
+   "subject": "cameriere-brune",
+   "type": "statut",
+   "text": "Les femmes qui servent Sansa sont changées tous les quinze jours sur ordre de la reine.",
+   "quote": "la reine veillait à ce que les femmes attachées au service de sa prisonnière changent tous les quinze jours"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Elle fait changer les servantes de Sansa tous les quinze jours pour éviter toute complicité.",
+   "quote": "Pour supprimer tout risque de connivence ou de sympathie"
+  },
+  {
+   "subject": "preston-greenfield",
+   "type": "événement",
+   "text": "Il quitte le pont-levis pour aider Joffrey à endosser son armure lors de l'alerte nocturne.",
+   "quote": "ser Preston et trois de ses compères en manteaux blêmes comme la lune aidaient Joffrey à endosser son armure"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il mène une sortie contre une foule massée à la porte, qui la fait déguerpir.",
+   "quote": "Une sortie conduite par Sa Majesté les a fait déguerpir."
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon Boros, la foule croyait qu'on devait aussi la nourrir lors du festin de noces de Tyrek ; la sortie du roi l'a dispersée. Le Limier juge son courage douteux.",
+   "quote": "Courageux de sa part"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il a jadis forcé Sansa à monter voir sur les remparts la tête de son père.",
+   "quote": "le jour où il l’avait forcée de monter voir sur les remparts la tête de Père"
+  },
+  {
+   "subject": "dontos",
+   "type": "statut",
+   "text": "Joffrey l'a déclaré indigne du titre de chevalier et condamné à n'être qu'un bouffon.",
+   "quote": "Joffrey l’avait décrété indigne de ce titre et condamné à n’être qu’un bouffon"
+  },
+  {
+   "subject": "dontos",
+   "type": "trait",
+   "text": "Ivre, le teint marbré de veines éclatées, il dit avoir bu une coupe pour se donner du courage.",
+   "quote": "Rien qu’une coupe. Pour me donner du courage."
+  },
+  {
+   "subject": "dontos",
+   "type": "événement",
+   "text": "Il jure sur l'arbre-cœur, devant les dieux du père de Sansa, de la renvoyer chez elle.",
+   "quote": "je jure de vous renvoyer chez vous"
+  },
+  {
+   "subject": "dontos",
+   "type": "événement",
+   "text": "Il affirme avoir laissé assassiner lord Eddard sans rien dire, puis avoir été ramené à ses devoirs par Sansa.",
+   "quote": "je le leur ai lâchement laissé assassiner"
+  },
+  {
+   "subject": "dontos",
+   "type": "statut",
+   "text": "Il impose que leurs rencontres aient lieu au seul bois sacré, jugé sûr, et qu'ils paraissent cruels ou indifférents ailleurs.",
+   "quote": "Nous ne devons nous voir nulle part ailleurs."
+  },
+  {
+   "subject": "dontos",
+   "type": "rumeur",
+   "text": "Il déclare que personne ne l'a envoyé, sur son honneur de chevalier ; il dit aussi que lui aussi est surveillé.",
+   "quote": "Personne, gente dame. Je vous le jure sur mon honneur de chevalier."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Il est ivre, se dit chien du roi et non chevalier, et refuse qu'on l'appelle ser.",
+   "quote": "Je suis le chien du roi, l’oublies ?"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "Il raccompagne Sansa à la citadelle de Maegor après l'avoir rattrapée dans l'escalier.",
+   "quote": "Retour à ta cage, petit oiseau. T’y ramène."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Il reproche à ser Boros d'avoir failli à protéger le roi cette nuit-là, tandis que lui s'abreuvait.",
+   "quote": "Le chien s’abreuvait."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Il raconte que son grand-père, maître piqueux au Roc, a perdu une jambe en sauvant lord Tytos d'une lionne, et que les chiens morts figurent sur la bannière de sa maison.",
+   "quote": "Les trois chiens qui figurent sur notre bannière sont ceux qui succombèrent"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "relation",
+   "text": "Il veut tirer un jour une chanson de Sansa et la juge mauvaise menteuse.",
+   "quote": "un jour, je tirerai une chanson de toi, que tu le veuilles ou pas"
+  },
+  {
+   "subject": "boros",
+   "type": "statut",
+   "text": "Il garde le pont de la citadelle de Maegor et interroge Sansa sur sa présence dehors.",
+   "quote": "D’où vient que vous ne soyez pas dans vos appartements à cette heure, dame ?"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Il a été expédié au Mur par Tyrion.",
+   "quote": "le Lutin venait d’expédier lord Slynt au Mur"
+  },
+  {
+   "subject": "lady",
+   "type": "statut",
+   "text": "La louve de Sansa est morte, tuée par son père à cause d'Arya selon Sansa.",
+   "quote": "elle était morte, Père l’avait tuée, par la faute d’Arya"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Le billet n'étant pas signé, c'est la rencontre qui révèle son auteur : Dontos, qui répète ne pas avoir été envoyé.", "subjects": ["dontos", "sansa-stark"], "evidence": ["B2C18"], "note": "Le texte ne confirme pas son affirmation d'agir seul."}
+  {
+   "text": "Le billet n'étant pas signé, c'est la rencontre qui révèle son auteur : Dontos, qui répète ne pas avoir été envoyé.",
+   "subjects": [
+    "dontos",
+    "sansa-stark"
+   ],
+   "evidence": [
+    "B2C18"
+   ],
+   "note": "Le texte ne confirme pas son affirmation d'agir seul."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Sansa.",
+   "quote": "Il lui arrivait même, de-ci de-là, de regretter sa sœur."
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "bran-stark",
+   "text": "Bran est le frère de Sansa.",
+   "quote": "Il lui arrivait même, de-ci de-là, de regretter sa sœur."
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est le frère de Sansa.",
+   "quote": "Il lui arrivait même, de-ci de-là, de regretter sa sœur."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Eddard est le père de Sansa.",
+   "quote": "Elle avait plus volontiers sacrifié aux dieux de sa mère qu’à ceux de son père."
+  }
+ ]
 }

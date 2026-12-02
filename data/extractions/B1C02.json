@@ -302,5 +302,107 @@
   }
  ],
  "reader_inferences": [],
- "control": []
+ "control": [],
+ "kinship": [
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Catelyn est la fille de lord Hoster Tully.",
+   "quote": "les ceux filles de lord Hoster Tully"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "soeur-catelyn",
+   "text": "La sœur de Catelyn est aussi fille de lord Hoster.",
+   "quote": "les ceux filles de lord Hoster Tully"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "soeur-catelyn",
+   "text": "Catelyn et sa sœur sont les deux filles de Hoster.",
+   "quote": "les ceux filles de lord Hoster Tully"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "conjoint",
+   "b": "eddard-stark",
+   "text": "Catelyn a épousé Ned.",
+   "quote": "les ceux filles de lord Hoster Tully"
+  },
+  {
+   "a": "soeur-catelyn",
+   "rel": "conjoint",
+   "b": "jon-arryn",
+   "note": "veuve",
+   "text": "La sœur de Catelyn a épousé Jon Arryn ; elle est sa veuve.",
+   "quote": "les ceux filles de lord Hoster Tully"
+  },
+  {
+   "a": "soeur-catelyn",
+   "rel": "parent",
+   "b": "fils-jon-arryn",
+   "text": "La veuve de Jon Arryn est rentrée aux Eyrié avec son fils.",
+   "quote": "ils vont bien et qu’ils ont regagné les Eyrié"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "benjen-stark",
+   "text": "Benjen est le frère de Ned.",
+   "quote": "Et Ben écrit, soupira-t-il, que les effectifs de la Garde de Nuit sont tombés à moins de mille hommes."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "conjoint",
+   "b": "cersei-lannister",
+   "text": "Le roi voyage avec la reine Cersei.",
+   "quote": "Le roi est en route pour Winterfell."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "tommen-baratheon",
+   "text": "Tommen est le fils du roi.",
+   "quote": "Le roi est en route pour Winterfell."
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "tommen-baratheon",
+   "text": "Le roi voyage avec la reine et leurs enfants.",
+   "quote": "Le roi est en route pour Winterfell."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Enfant de Ned.",
+   "quote": "eu égard à l’aversion que se vouaient Ned et la famille de la reine"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Enfant de Ned.",
+   "quote": "eu égard à l’aversion que se vouaient Ned et la famille de la reine"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "rickon-stark",
+   "text": "Enfant de Ned.",
+   "quote": "eu égard à l’aversion que se vouaient Ned et la famille de la reine"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Enfant de Ned.",
+   "quote": "eu égard à l’aversion que se vouaient Ned et la famille de la reine"
+  }
+ ],
+ "identity_links": []
 }

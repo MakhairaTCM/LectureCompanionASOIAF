@@ -7,73 +7,396 @@
  "summary_short": "Le convoi de Yoren s'enfonce par des chemins de traverse vers l'ouest de l'Œildieu. Il découvre un village incendié, où il recueille une femme mourante et une fillette. Arya croise une meute de loups pendant la nuit.",
  "summary": "Pour éviter les manteaux d'or, Yoren fait quitter la grand-route à son convoi, qui avance lentement par des sentiers étroits. Arya reste sur ses gardes, tandis que Lommy et les autres orphelins traitent Gendry avec une espèce d'égards depuis que la reine veut sa tête. Lommy croit que Gendry est un bâtard de lord Stark, ce qu'Arya réfute. Les vivres s'épuisent, des paysans réclament de l'argent et le convoi contourne l'Œildieu par l'ouest en évitant un campement de soldats blessés. Il trouve ensuite un fort et un village incendiés, dont les survivants sont une fillette et une femme au bras coupé. La femme meurt à l'aube. Arya, effrayée, se perd la nuit près d'une meute de loups qui l'épargne. Yoren lui explique qu'il n'a perdu que trois hommes en trente ans, et qu'il y a plus à craindre des hommes que des loups. Elle exprime son désir de rentrer chez elle.",
  "locations": [
-  {"place_id": "chemins-ouest-oeildieu", "name": "Sentiers à l'ouest de l'Œildieu", "role": "principal", "precision": "zone", "quote": "Va donc contourner l’ lac par sa rive ouest."},
-  {"place_id": "blanchepine", "name": "Blanchépine", "role": "mentionné", "precision": "zone", "quote": "Aux abords d’un fort nommé Blanchépine"},
-  {"place_id": "village-incendie-conflans", "name": "Le village incendié", "role": "principal", "precision": "zone", "quote": "Les champs alentour n’étaient, sur des milles et des milles, que désert calciné"},
-  {"place_id": "oeildieu", "name": "L’Œildieu", "role": "mentionné", "precision": "zone", "quote": "Va donc contourner l’ lac par sa rive ouest."},
-  {"place_id": "gue-du-trident", "name": "Le Trident", "role": "destination", "precision": "zone", "quote": "La route royale s’ra dangereuse jusque c’ qu’on a traversé l’ Trident."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "souvenir", "precision": "exacte", "quote": "De la masse des provisions emportées de Port-Réal"},
-  {"place_id": "le-mur", "name": "Le Mur", "role": "destination", "precision": "exacte", "quote": "Près d’ trente ans que j’ mène des types au Mur."}
+  {
+   "place_id": "chemins-ouest-oeildieu",
+   "name": "Sentiers à l'ouest de l'Œildieu",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Va donc contourner l’ lac par sa rive ouest."
+  },
+  {
+   "place_id": "blanchepine",
+   "name": "Blanchépine",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Aux abords d’un fort nommé Blanchépine"
+  },
+  {
+   "place_id": "village-incendie-conflans",
+   "name": "Le village incendié",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Les champs alentour n’étaient, sur des milles et des milles, que désert calciné"
+  },
+  {
+   "place_id": "oeildieu",
+   "name": "L’Œildieu",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Va donc contourner l’ lac par sa rive ouest."
+  },
+  {
+   "place_id": "gue-du-trident",
+   "name": "Le Trident",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "La route royale s’ra dangereuse jusque c’ qu’on a traversé l’ Trident."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "De la masse des provisions emportées de Port-Réal"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Près d’ trente ans que j’ mène des types au Mur."
+  }
  ],
- "movement": {"character": "arya-stark", "from": "route-royale-nord-de-port-real", "to": "village-incendie-conflans", "note": "Le convoi quitte la grand-route, contourne l'Œildieu par l'ouest et atteint un village incendié."},
+ "movement": {
+  "character": "arya-stark",
+  "from": "route-royale-nord-de-port-real",
+  "to": "village-incendie-conflans",
+  "note": "Le convoi quitte la grand-route, contourne l'Œildieu par l'ouest et atteint un village incendié."
+ },
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, déguisée en garçon"},
-  {"id": "yoren", "name": "Yoren", "present": true, "role": "frère noir qui conduit le convoi"},
-  {"id": "gendry", "name": "Gendry", "present": true, "role": "garçon du convoi, nommé Taureau, recherché par la reine"},
-  {"id": "tourte-chaude", "name": "Tourte", "present": true, "role": "recrue"},
-  {"id": "lommy-mains-vertes", "name": "Lommy Mains-vertes", "present": true, "role": "recrue"},
-  {"id": "koss", "name": "Koss", "present": true, "role": "braconnier, éclaireur et chasseur du convoi"},
-  {"id": "kurz", "name": "Kurz", "present": true, "role": "braconnier, chasseur du convoi"},
-  {"id": "cutjack", "name": "Cutjack", "present": true, "role": "tailleur de pierre du convoi"},
-  {"id": "murch", "name": "Murch", "present": true, "role": "homme du convoi"},
-  {"id": "dobber", "name": "Dobber", "present": true, "role": "homme du convoi"},
-  {"id": "reysen", "name": "Reysen", "present": true, "role": "vieil homme du convoi"},
-  {"id": "jaqen-h-ghar", "name": "Jaqen H'ghar", "present": true, "role": "prisonnier enchaîné"},
-  {"id": "rorge", "name": "Rorge", "present": true, "role": "prisonnier enchaîné"},
-  {"id": "mordeur", "name": "Mordeur", "present": true, "role": "prisonnier enchaîné"},
-  {"id": "femme-manchote", "name": "la femme manchote", "present": true, "role": "survivante du village, morte à l'aube"},
-  {"id": "fillette-du-village", "name": "la fillette", "present": true, "role": "enfant trouvée dans le village"},
-  {"id": "paysans-de-blanchepine", "name": "les paysans de Blanchépine", "present": true, "role": "paysans qui réclament de l'argent", "kind": "groupe"},
-  {"id": "maitre-mott", "name": "maître Mott", "present": false, "role": "armurier qui a envoyé Gendry au Mur"},
-  {"id": "nymeria", "name": "Nymeria", "present": false, "role": "louve d'Arya, abandonnée"},
-  {"id": "jory-cassel", "name": "Jory", "present": false, "role": "a aidé Arya à chasser Nymeria"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "décapité"},
-  {"id": "jon-snow", "name": "Jon", "present": false, "role": "bâtard d'Eddard"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, déguisée en garçon"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": true,
+   "role": "frère noir qui conduit le convoi"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "garçon du convoi, nommé Taureau, recherché par la reine"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte",
+   "present": true,
+   "role": "recrue"
+  },
+  {
+   "id": "lommy-mains-vertes",
+   "name": "Lommy Mains-vertes",
+   "present": true,
+   "role": "recrue"
+  },
+  {
+   "id": "koss",
+   "name": "Koss",
+   "present": true,
+   "role": "braconnier, éclaireur et chasseur du convoi"
+  },
+  {
+   "id": "kurz",
+   "name": "Kurz",
+   "present": true,
+   "role": "braconnier, chasseur du convoi"
+  },
+  {
+   "id": "cutjack",
+   "name": "Cutjack",
+   "present": true,
+   "role": "tailleur de pierre du convoi"
+  },
+  {
+   "id": "murch",
+   "name": "Murch",
+   "present": true,
+   "role": "homme du convoi"
+  },
+  {
+   "id": "dobber",
+   "name": "Dobber",
+   "present": true,
+   "role": "homme du convoi"
+  },
+  {
+   "id": "reysen",
+   "name": "Reysen",
+   "present": true,
+   "role": "vieil homme du convoi"
+  },
+  {
+   "id": "jaqen-h-ghar",
+   "name": "Jaqen H'ghar",
+   "present": true,
+   "role": "prisonnier enchaîné"
+  },
+  {
+   "id": "rorge",
+   "name": "Rorge",
+   "present": true,
+   "role": "prisonnier enchaîné"
+  },
+  {
+   "id": "mordeur",
+   "name": "Mordeur",
+   "present": true,
+   "role": "prisonnier enchaîné"
+  },
+  {
+   "id": "femme-manchote",
+   "name": "la femme manchote",
+   "present": true,
+   "role": "survivante du village, morte à l'aube"
+  },
+  {
+   "id": "fillette-du-village",
+   "name": "la fillette",
+   "present": true,
+   "role": "enfant trouvée dans le village"
+  },
+  {
+   "id": "paysans-de-blanchepine",
+   "name": "les paysans de Blanchépine",
+   "present": true,
+   "role": "paysans qui réclament de l'argent",
+   "kind": "groupe"
+  },
+  {
+   "id": "tobho-mott",
+   "name": "maître Mott",
+   "present": false,
+   "role": "armurier qui a envoyé Gendry au Mur"
+  },
+  {
+   "id": "nymeria",
+   "name": "Nymeria",
+   "present": false,
+   "role": "louve d'Arya, abandonnée"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory",
+   "present": false,
+   "role": "a aidé Arya à chasser Nymeria"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "décapité"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "bâtard d'Eddard"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "trait", "text": "Silencieuse, elle se faufile entre les sentinelles la nuit et a pu passer, perchée dans un arbre, au-dessus de la tête de Lommy sans qu'il s'en aperçoive.", "quote": "parvint, sans qu’il s’avisât de rien, juste au-dessus de sa tête"},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle tue un lapin d'un coup de latte et partage sa cuisse avec Gendry.", "quote": "elle l’assomma d’un bon coup de latte"},
-  {"subject": "arya-stark", "type": "relation", "text": "Elle rejette l'idée que Gendry soit un bâtard d'Eddard, car son père n'avait qu'un bâtard, Jon.", "quote": "Père n’avait qu’un bâtard, Jon."},
-  {"subject": "arya-stark", "type": "statut", "text": "Elle voudrait rentrer chez elle, et se sent par moments juste une petite fille.", "quote": "Je voudrais être à la maison"},
-  {"subject": "arya-stark", "type": "événement", "text": "La nuit, elle croise une meute d'une douzaine de loups, qui ne l'attaque pas.", "quote": "deux, quatre, huit, douze – toute une meute..."},
-  {"subject": "nymeria", "type": "événement", "text": "Arya et Jory ont chassé Nymeria à coups de pierres pour qu'elle ne soit pas tuée par la reine ; Arya estime qu'elle aurait empêché la mort de son père.", "quote": "Jory et moi lui avons lancé des cailloux jusqu’à ce qu’elle se sauve"},
-  {"subject": "gendry", "type": "trait", "text": "Il polit sans cesse un heaume à cornes qu'il ne porte jamais ; il dit avoir été apprenti armurier, envoyé à la Garde de Nuit par maître Mott sans savoir pourquoi.", "quote": "Je devais être armurier, puis v’là que maître Mott me dit"},
-  {"subject": "gendry", "type": "statut", "text": "La reine veut sa tête ; il nie avoir jamais rien fait contre elle, ce qui lui vaut des égards des orphelins.", "quote": "J’ai jamais rien fait à aucune reine"},
-  {"subject": "gendry", "type": "rumeur", "text": "Selon Lommy, Gendry serait un bâtard de lord Stark, tranché sur les marches de Baelor.", "quote": "Parierais que c’ ’t un bâtard de c’ traître"},
-  {"subject": "gendry", "type": "événement", "text": "Il coiffe son heaume étincelant devant le village incendié.", "quote": "il portait son heaume étincelant d’acier aux grandes cornes en lyre"},
-  {"subject": "yoren", "type": "statut", "text": "Il fait contourner l'Œildieu par l'ouest et quitter la route royale, jugée dangereuse jusqu'à la traversée du Trident.", "quote": "La route royale s’ra dangereuse jusque c’ qu’on a traversé l’ Trident."},
-  {"subject": "yoren", "type": "événement", "text": "Il fait un détour de plusieurs milles pour éviter un campement de soldats blessés, craignant qu'ils veuillent leurs montures.", "quote": "Faut passer au large."},
-  {"subject": "yoren", "type": "événement", "text": "Il paye les paysans de Blanchépine qui menacent le convoi avec leurs faux.", "quote": "Yoren préféra leur jeter quelques sols."},
-  {"subject": "yoren", "type": "trait", "text": "Il mène des hommes au Mur depuis près de trente ans et n'en a perdu que trois.", "quote": "Près d’ trente ans que j’ mène des types au Mur."},
-  {"subject": "yoren", "type": "trait", "text": "Il dit que les loups à craindre portent une peau d'homme, comme ceux qui ont détruit le village.", "quote": "Les seuls loups qu’on aye à r’douter portent un’ peau d’homme"},
-  {"subject": "yoren", "type": "événement", "text": "Il porte lui-même une fillette trouvée dans le village incendié et fait installer dans un fourgon une femme grièvement blessée.", "quote": "Yoren portait une fillette dans ses bras"},
-  {"subject": "koss", "type": "événement", "text": "Éclaireur et chasseur, il repère un campement de soldats blessés portant un ocelot jaune et noir sur champ d'ocre.", "quote": "Ocelot jaune et noir, sur champ d’ocre."},
-  {"subject": "kurz", "type": "trait", "text": "Ancien braconnier, il chasse pour le convoi avec Koss.", "quote": "Koss et Kurz, qui s’étaient naguère fait prendre à braconner"},
-  {"subject": "murch", "type": "trait", "text": "Il accompagne Yoren dans le village et rabroue Rorge et Mordeur.", "quote": "jusqu’à ce que Murch les injurie et leur gueule de la fermer"},
-  {"subject": "tourte-chaude", "type": "trait", "text": "Il avoue sa peur, n'ayant jamais battu personne à mort et n'ayant fait que vendre des tourtes à sa mère ; il porte maintenant une épée courte.", "quote": "J’ vendais juste les tourtes à Maman, c’ tout."},
-  {"subject": "rorge", "type": "trait", "text": "Le sans-nez se moque des cris de la blessée et affuble Arya du surnom de Tue-connil.", "quote": "Face-à-cloques Tête-à-cloques Tue-connil"},
-  {"subject": "jaqen-h-ghar", "type": "trait", "text": "Il remercie poliment Arya du lapin.", "quote": "Jaqen H’ghar la remercia poliment"},
-  {"subject": "femme-manchote", "type": "événement", "text": "Survivante du village, le bras droit sectionné au coude, elle ne répète que le mot pitié et meurt à l'aube.", "quote": "La femme mourut à l’aube."},
-  {"subject": "fillette-du-village", "type": "trait", "text": "Fillette de deux ans environ, trouvée dans le village, qui pousse des cris inarticulés.", "quote": "qui avait tout au plus deux ans"},
-  {"subject": "paysans-de-blanchepine", "type": "événement", "text": "Ils encerclent le convoi dans un champ de maïs pour lui réclamer le prix des épis cueillis.", "quote": "des paysans les cernèrent dans un champ de maïs pour leur réclamer le prix des quenouilles"}
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Silencieuse, elle se faufile entre les sentinelles la nuit et a pu passer, perchée dans un arbre, au-dessus de la tête de Lommy sans qu'il s'en aperçoive.",
+   "quote": "parvint, sans qu’il s’avisât de rien, juste au-dessus de sa tête"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle tue un lapin d'un coup de latte et partage sa cuisse avec Gendry.",
+   "quote": "elle l’assomma d’un bon coup de latte"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "relation",
+   "text": "Elle rejette l'idée que Gendry soit un bâtard d'Eddard, car son père n'avait qu'un bâtard, Jon.",
+   "quote": "Père n’avait qu’un bâtard, Jon."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle voudrait rentrer chez elle, et se sent par moments juste une petite fille.",
+   "quote": "Je voudrais être à la maison"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "La nuit, elle croise une meute d'une douzaine de loups, qui ne l'attaque pas.",
+   "quote": "deux, quatre, huit, douze – toute une meute..."
+  },
+  {
+   "subject": "nymeria",
+   "type": "événement",
+   "text": "Arya et Jory ont chassé Nymeria à coups de pierres pour qu'elle ne soit pas tuée par la reine ; Arya estime qu'elle aurait empêché la mort de son père.",
+   "quote": "Jory et moi lui avons lancé des cailloux jusqu’à ce qu’elle se sauve"
+  },
+  {
+   "subject": "gendry",
+   "type": "trait",
+   "text": "Il polit sans cesse un heaume à cornes qu'il ne porte jamais ; il dit avoir été apprenti armurier, envoyé à la Garde de Nuit par maître Mott sans savoir pourquoi.",
+   "quote": "Je devais être armurier, puis v’là que maître Mott me dit"
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "La reine veut sa tête ; il nie avoir jamais rien fait contre elle, ce qui lui vaut des égards des orphelins.",
+   "quote": "J’ai jamais rien fait à aucune reine"
+  },
+  {
+   "subject": "gendry",
+   "type": "rumeur",
+   "text": "Selon Lommy, Gendry serait un bâtard de lord Stark, tranché sur les marches de Baelor.",
+   "quote": "Parierais que c’ ’t un bâtard de c’ traître"
+  },
+  {
+   "subject": "gendry",
+   "type": "événement",
+   "text": "Il coiffe son heaume étincelant devant le village incendié.",
+   "quote": "il portait son heaume étincelant d’acier aux grandes cornes en lyre"
+  },
+  {
+   "subject": "yoren",
+   "type": "statut",
+   "text": "Il fait contourner l'Œildieu par l'ouest et quitter la route royale, jugée dangereuse jusqu'à la traversée du Trident.",
+   "quote": "La route royale s’ra dangereuse jusque c’ qu’on a traversé l’ Trident."
+  },
+  {
+   "subject": "yoren",
+   "type": "événement",
+   "text": "Il fait un détour de plusieurs milles pour éviter un campement de soldats blessés, craignant qu'ils veuillent leurs montures.",
+   "quote": "Faut passer au large."
+  },
+  {
+   "subject": "yoren",
+   "type": "événement",
+   "text": "Il paye les paysans de Blanchépine qui menacent le convoi avec leurs faux.",
+   "quote": "Yoren préféra leur jeter quelques sols."
+  },
+  {
+   "subject": "yoren",
+   "type": "trait",
+   "text": "Il mène des hommes au Mur depuis près de trente ans et n'en a perdu que trois.",
+   "quote": "Près d’ trente ans que j’ mène des types au Mur."
+  },
+  {
+   "subject": "yoren",
+   "type": "trait",
+   "text": "Il dit que les loups à craindre portent une peau d'homme, comme ceux qui ont détruit le village.",
+   "quote": "Les seuls loups qu’on aye à r’douter portent un’ peau d’homme"
+  },
+  {
+   "subject": "yoren",
+   "type": "événement",
+   "text": "Il porte lui-même une fillette trouvée dans le village incendié et fait installer dans un fourgon une femme grièvement blessée.",
+   "quote": "Yoren portait une fillette dans ses bras"
+  },
+  {
+   "subject": "koss",
+   "type": "événement",
+   "text": "Éclaireur et chasseur, il repère un campement de soldats blessés portant un ocelot jaune et noir sur champ d'ocre.",
+   "quote": "Ocelot jaune et noir, sur champ d’ocre."
+  },
+  {
+   "subject": "kurz",
+   "type": "trait",
+   "text": "Ancien braconnier, il chasse pour le convoi avec Koss.",
+   "quote": "Koss et Kurz, qui s’étaient naguère fait prendre à braconner"
+  },
+  {
+   "subject": "murch",
+   "type": "trait",
+   "text": "Il accompagne Yoren dans le village et rabroue Rorge et Mordeur.",
+   "quote": "jusqu’à ce que Murch les injurie et leur gueule de la fermer"
+  },
+  {
+   "subject": "tourte-chaude",
+   "type": "trait",
+   "text": "Il avoue sa peur, n'ayant jamais battu personne à mort et n'ayant fait que vendre des tourtes à sa mère ; il porte maintenant une épée courte.",
+   "quote": "J’ vendais juste les tourtes à Maman, c’ tout."
+  },
+  {
+   "subject": "rorge",
+   "type": "trait",
+   "text": "Le sans-nez se moque des cris de la blessée et affuble Arya du surnom de Tue-connil.",
+   "quote": "Face-à-cloques Tête-à-cloques Tue-connil"
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "trait",
+   "text": "Il remercie poliment Arya du lapin.",
+   "quote": "Jaqen H’ghar la remercia poliment"
+  },
+  {
+   "subject": "femme-manchote",
+   "type": "événement",
+   "text": "Survivante du village, le bras droit sectionné au coude, elle ne répète que le mot pitié et meurt à l'aube.",
+   "quote": "La femme mourut à l’aube."
+  },
+  {
+   "subject": "fillette-du-village",
+   "type": "trait",
+   "text": "Fillette de deux ans environ, trouvée dans le village, qui pousse des cris inarticulés.",
+   "quote": "qui avait tout au plus deux ans"
+  },
+  {
+   "subject": "paysans-de-blanchepine",
+   "type": "événement",
+   "text": "Ils encerclent le convoi dans un champ de maïs pour lui réclamer le prix des épis cueillis.",
+   "quote": "des paysans les cernèrent dans un champ de maïs pour leur réclamer le prix des quenouilles"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Après l'enterrement de la femme, Arya croit entendre les branches du saule murmurer pitié.", "quote": "la malheureuse entendait les longues branches murmurer"}
+  {
+   "text": "Après l'enterrement de la femme, Arya croit entendre les branches du saule murmurer pitié.",
+   "quote": "la malheureuse entendait les longues branches murmurer"
+  }
  ],
  "reader_inferences": [
-  {"text": "La meute de loups croisée par Arya pourrait être celle de la louve dont parlaient les clients de l'auberge, donc peut-être Nymeria.", "subjects": ["nymeria", "arya-stark"], "evidence": ["B2C05", "B2C09"], "note": "Arya pense à Nymeria juste après avoir croisé les loups, mais le texte ne l'affirme pas."}
+  {
+   "text": "La meute de loups croisée par Arya pourrait être celle de la louve dont parlaient les clients de l'auberge, donc peut-être Nymeria.",
+   "subjects": [
+    "arya-stark",
+    "nymeria"
+   ],
+   "evidence": [
+    "B2C05",
+    "B2C09"
+   ],
+   "note": "Arya pense à Nymeria juste après avoir croisé les loups, mais le texte ne l'affirme pas."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Jon est le bâtard d'Eddard.",
+   "quote": "Père n’avait qu’un bâtard, Jon."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Eddard est le père d'Arya.",
+   "quote": "Père n’avait qu’un bâtard, Jon."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "gendry",
+   "note": "bâtard",
+   "rumeur": true,
+   "text": "Selon Lommy, Gendry serait un bâtard de lord Stark.",
+   "quote": "Parierais que c’ ’t un bâtard de c’ traître"
+  }
+ ]
 }

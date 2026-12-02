@@ -7,90 +7,482 @@
  "summary_short": "À Winterfell, Bran, devenu prince héritier, écoute les loups-garous hurler à la comète et se dispute avec mestre Luwin au sujet des petits Frey. Un rêve de loup l'emporte dans le bois sacré.",
  "summary": "Bran, infirme, passe ses soirées à la fenêtre de sa chambre, à Winterfell, et écoute Eté et Broussaille hurler à la comète. Chacun à Winterfell interprète ce signe à sa manière, de la lune pour mestre Luwin au sang et feu pour Osha, ou au sang et à l'épée selon septon Chayle. Bran se met à hurler lui aussi et, pressé par mestre Luwin d'aller se coucher, réclame le départ des deux petits Walder Frey, pupilles de sa mère. Il rappelle comment Broussaille a mordu Petit Walder pendant leur jeu du seigneur du pont, et comment Rickon s'est finalement lié d'amitié avec eux. Il dit à Luwin qu'il préférerait être un loup pour retrouver ses sœurs et combattre aux côtés de Robb. Le mestre lui fait boire un somnifère pour dormir sans rêves. Osha lui suggère qu'il parle peut-être à l'arbre-cœur et que les dieux lui répondent. Bran s'endort pourtant et rêve qu'il marche dans le bois sacré, éclairé par la comète, dans la peau de son loup.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "quote": "sa chambre était une cellule, et Winterfell une prison"},
-  {"place_id": "bois-sacre-de-winterfell", "name": "Le bois sacré", "role": "principal", "precision": "exacte", "quote": "il se retrouva dans le bois sacré"},
-  {"place_id": "cryptes-de-winterfell", "name": "Les cryptes de Winterfell", "role": "mentionné", "precision": "exacte", "quote": "au fin fond des cryptes sombres de Winterfell"},
-  {"place_id": "bois-aux-loups", "name": "Le Bois-aux-Loups", "role": "mentionné", "precision": "zone", "quote": "Le Bois-aux-Loups n’est plus sûr du tout"},
-  {"place_id": "les-jumeaux", "name": "Les Jumeaux", "role": "souvenir", "precision": "exacte", "quote": "Quand les Walder étaient arrivés des Jumeaux"},
-  {"place_id": "villevieille", "name": "Villevieille", "role": "mentionné", "precision": "exacte", "quote": "le corbeau blanc grâce auquel Villevieille annonçait l’automne"},
-  {"place_id": "le-mur", "name": "Le Mur", "role": "mentionné", "precision": "exacte", "quote": "Jon le bâtard serait-il tombé du Mur?"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "qui avait péri avec Père à Port-Réal"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "sa chambre était une cellule, et Winterfell une prison"
+  },
+  {
+   "place_id": "bois-sacre-de-winterfell",
+   "name": "Le bois sacré",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "il se retrouva dans le bois sacré"
+  },
+  {
+   "place_id": "cryptes-de-winterfell",
+   "name": "Les cryptes de Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "au fin fond des cryptes sombres de Winterfell"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "Le Bois-aux-Loups",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Le Bois-aux-Loups n’est plus sûr du tout"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "Les Jumeaux",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Quand les Walder étaient arrivés des Jumeaux"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le corbeau blanc grâce auquel Villevieille annonçait l’automne"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Jon le bâtard serait-il tombé du Mur?"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "qui avait péri avec Père à Port-Réal"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, prince héritier infirme"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "mestre de Winterfell"},
-  {"id": "osha", "name": "Osha", "present": true, "role": "sauvageonne au service de Winterfell"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": false, "role": "gouverneur de Winterfell en l'absence de Catelyn"},
-  {"id": "farlen", "name": "Farlen", "present": false, "role": "maître piqueux"},
-  {"id": "gage", "name": "Gage", "present": false, "role": "cuisinier"},
-  {"id": "chayle", "name": "septon Chayle", "present": false, "role": "septon de Winterfell"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "très vieille conteuse, quasi aveugle"},
-  {"id": "hodor", "name": "Hodor", "present": false, "role": "serviteur de Bran"},
-  {"id": "bille-de-foin", "name": "Bille-de-foin", "present": true, "role": "garde devant la chambre de Bran"},
-  {"id": "ete", "name": "Eté", "present": false, "role": "loup-garou de Bran"},
-  {"id": "broussaille", "name": "Broussaille", "present": false, "role": "loup-garou de Rickon"},
-  {"id": "rickon-stark", "name": "Rickon", "present": false, "role": "petit frère de Bran, quatre ans"},
-  {"id": "petit-walder", "name": "Petit Walder", "present": false, "role": "pupille Frey, fils de Merrett"},
-  {"id": "grand-walder", "name": "Grand Walder", "present": false, "role": "pupille Frey, fils de Jammos"},
-  {"id": "turneps", "name": "Turneps", "present": false, "role": "marmiton, joue avec les Frey"},
-  {"id": "bendy", "name": "Bendy", "present": false, "role": "fille de Joseth"},
-  {"id": "syra", "name": "Syra", "present": false, "role": "fille de Joseth"},
-  {"id": "palla", "name": "Palla", "present": false, "role": "fille du chenil"},
-  {"id": "calon", "name": "Calon", "present": false, "role": "garçon de Cayn"},
-  {"id": "tom-aussi", "name": "Tom Aussi", "present": false, "role": "fils du Gros Tom"},
-  {"id": "gros-tom", "name": "le Gros Tom", "present": false, "role": "mort avec Eddard à Port-Réal"},
-  {"id": "mikken", "name": "Mikken", "present": false, "role": "forgeron, a posé des pitons de fer dans la chambre de Bran"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "mort, son effigie est en préparation dans les cryptes"},
-  {"id": "jon-snow", "name": "Jon", "present": false, "role": "frère de Bran, au Mur"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "roi du Nord"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Bran, au loin"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "sœur de Bran, au loin"},
-  {"id": "walder-frey", "name": "lord Walder Frey", "present": false, "role": "grand-père des pupilles Frey"}
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, prince héritier infirme"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "mestre de Winterfell"
+  },
+  {
+   "id": "osha",
+   "name": "Osha",
+   "present": true,
+   "role": "sauvageonne au service de Winterfell"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": false,
+   "role": "gouverneur de Winterfell en l'absence de Catelyn"
+  },
+  {
+   "id": "farlen",
+   "name": "Farlen",
+   "present": false,
+   "role": "maître piqueux"
+  },
+  {
+   "id": "gage",
+   "name": "Gage",
+   "present": false,
+   "role": "cuisinier"
+  },
+  {
+   "id": "chayle",
+   "name": "septon Chayle",
+   "present": false,
+   "role": "septon de Winterfell"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "très vieille conteuse, quasi aveugle"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": false,
+   "role": "serviteur de Bran"
+  },
+  {
+   "id": "bille-de-foin",
+   "name": "Bille-de-foin",
+   "present": true,
+   "role": "garde devant la chambre de Bran"
+  },
+  {
+   "id": "ete",
+   "name": "Eté",
+   "present": false,
+   "role": "loup-garou de Bran"
+  },
+  {
+   "id": "broussaille",
+   "name": "Broussaille",
+   "present": false,
+   "role": "loup-garou de Rickon"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "petit frère de Bran, quatre ans"
+  },
+  {
+   "id": "petit-walder",
+   "name": "Petit Walder",
+   "present": false,
+   "role": "pupille Frey, fils de Merrett"
+  },
+  {
+   "id": "grand-walder",
+   "name": "Grand Walder",
+   "present": false,
+   "role": "pupille Frey, fils de Jammos"
+  },
+  {
+   "id": "turneps",
+   "name": "Turneps",
+   "present": false,
+   "role": "marmiton, joue avec les Frey"
+  },
+  {
+   "id": "bendy",
+   "name": "Bendy",
+   "present": false,
+   "role": "fille de Joseth"
+  },
+  {
+   "id": "syra",
+   "name": "Syra",
+   "present": false,
+   "role": "fille de Joseth"
+  },
+  {
+   "id": "palla",
+   "name": "Palla",
+   "present": false,
+   "role": "fille du chenil"
+  },
+  {
+   "id": "calon",
+   "name": "Calon",
+   "present": false,
+   "role": "garçon de Cayn"
+  },
+  {
+   "id": "tom-aussi",
+   "name": "Tom Aussi",
+   "present": false,
+   "role": "fils du Gros Tom"
+  },
+  {
+   "id": "gros-tom",
+   "name": "le Gros Tom",
+   "present": false,
+   "role": "mort avec Eddard à Port-Réal"
+  },
+  {
+   "id": "mikken",
+   "name": "Mikken",
+   "present": false,
+   "role": "forgeron, a posé des pitons de fer dans la chambre de Bran"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "mort, son effigie est en préparation dans les cryptes"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "frère de Bran, au Mur"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "roi du Nord"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Bran, au loin"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "sœur de Bran, au loin"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder Frey",
+   "present": false,
+   "role": "grand-père des pupilles Frey"
+  }
  ],
  "facts": [
-  {"subject": "bran-stark", "type": "statut", "text": "Infirme depuis sa chute, il préfère la banquette de la fenêtre à son lit et se déplace à la force des bras grâce à des pitons de fer.", "quote": "Certes, il ne pouvait plus ni marcher ni grimper ni chasser ni manier une épée de bois"},
-  {"subject": "bran-stark", "type": "statut", "text": "Il est tenu pour le prince héritier, héritier de Robb, roi du Nord.", "quote": "tout héritier de Robb qu’il était, et tout roi du Nord qu’était à présent Robb"},
-  {"subject": "bran-stark", "type": "trait", "text": "Il n'a aucun souvenir de sa chute.", "quote": "Il ne se souvenait pas de sa chute"},
-  {"subject": "bran-stark", "type": "statut", "text": "Il voudrait être un loup pour retrouver Arya et Sansa et combattre aux côtés de Robb.", "quote": "Je pourrais vivre dans les bois, dormir quand ça me chante et aller retrouver Arya et Sansa."},
-  {"subject": "bran-stark", "type": "relation", "text": "Il déteste les petits Frey et exige leur renvoi, car il juge qu'à cause d'eux on l'a privé d'Eté et qu'ils prennent la place de Jon.", "quote": "Je les déteste !"},
-  {"subject": "bran-stark", "type": "événement", "text": "Un corbeau blanc de Villevieille arrive à Winterfell pour annoncer l'automne.", "quote": "survint le corbeau blanc grâce auquel Villevieille annonçait l’automne"},
-  {"subject": "bran-stark", "type": "événement", "text": "Il aide septon Chayle à inventorier les rares manuscrits sauvés de l'incendie de la bibliothèque.", "quote": "les rares manuscrits arrachés à l’incendie de la bibliothèque"},
-  {"subject": "ser-rodrik", "type": "statut", "text": "Il gouverne Winterfell en l'absence de Catelyn et a relégué les loups dans le bois sacré après que Broussaille a mordu Petit Walder.", "quote": "En l’absence de Mère, ses tâches de gouverneur ne lui laissaient guère de loisir"},
-  {"subject": "ser-rodrik", "type": "relation", "text": "Il a logé les Frey dans l'ancienne chambre de Jon Snow.", "quote": "Ser Rodrik leur avait attribué l’ancienne chambre de Jon Snow"},
-  {"subject": "mestre-luwin", "type": "statut", "text": "Il refuse de renvoyer les Frey, pupilles de Catelyn, qui a donné des ordres exprès, et juge le Bois-aux-Loups trop dangereux pour Bran.", "quote": "Les Frey sont les pupilles de dame ta mère."},
-  {"subject": "mestre-luwin", "type": "événement", "text": "Il prépare un somnifère pour que Bran dorme sans rêves.", "quote": "Je t’ai confectionné un somnifère."},
-  {"subject": "osha", "type": "trait", "text": "Très grande et puissamment bâtie pour une femme, elle porte Bran jusqu'à son lit.", "quote": "Elle était très grande pour une femme et puissamment bâtie."},
-  {"subject": "osha", "type": "rumeur", "text": "Selon Osha, Bran parle à l'arbre-cœur et les dieux essaient peut-être de lui répondre.", "quote": "Je te vois parler à l’arbre-cœur. Peut-être que les dieux essaient de te répondre."},
-  {"subject": "farlen", "type": "trait", "text": "Maître piqueux, il partage l'aversion de ses chiens pour les loups-garous.", "quote": "Farlen, le maître piqueux, qui partageait l’aversion de ses chiens pour eux"},
-  {"subject": "vieille-nan", "type": "trait", "text": "Elle a vécu beaucoup plus longtemps que quiconque ; presque aveugle, elle prétend sentir la comète.", "quote": "qui avait vécu beaucoup plus d’années que quiconque"},
-  {"subject": "bille-de-foin", "type": "trait", "text": "Garde posté devant la porte de Bran, il a une loupe sur le nez.", "quote": "Il aventura dans l’entrebail la loupe qui ornait son nez"},
-  {"subject": "mikken", "type": "événement", "text": "Il a fixé des pitons de fer aux murs de la chambre de Bran pour qu'il s'y déplace.", "quote": "Mikken avait fixé aux murs des tas de pitons de fer"},
-  {"subject": "ete", "type": "statut", "text": "Eté et Broussaille sont les deux seuls loups-garous restants ; Luwin rappelle qu'Eté a un jour égorgé un homme à Winterfell.", "quote": "les deux seuls restants des six d’autrefois"},
-  {"subject": "broussaille", "type": "événement", "text": "Il a mordu Petit Walder, puis a de nouveau bondi, quand Petit Walder a frappé Rickon d'un bâton.", "quote": "le loup noir volait par-dessus la bûche, que l’eau rougissait de sang"},
-  {"subject": "broussaille", "type": "trait", "text": "Il est si sauvage que Bran lui-même le craint parfois.", "quote": "Le gros loup noir de Rickon était si sauvage qu’il effrayait même Bran, par moments."},
-  {"subject": "rickon-stark", "type": "trait", "text": "Il a quatre ans ; après le premier incident, il se lie d'amitié avec les Walder et les emmène visiter les cryptes.", "quote": "Rickon les initia même au noir dédale des souterrains"},
-  {"subject": "petit-walder", "type": "trait", "text": "Il est fils de Merrett, petit-fils de lord Walder Frey, rougeaud et à la bedaine ronde ; il précède Grand Walder dans la succession.", "quote": "Lui, c’est Walder, fils de Merrett."},
-  {"subject": "grand-walder", "type": "trait", "text": "Il est fils de Jammos, maigrichon et pointu de museau, plus âgé de cinquante-deux jours que Petit Walder ; il se croit destiné à hériter des Jumeaux.", "quote": "Moi, c’est Walder, fils de Jammos."},
-  {"subject": "walder-frey", "type": "trait", "text": "Lord Walder Frey a tant de descendants que beaucoup ont été baptisés Walder pour lui complaire.", "quote": "tous baptisés ainsi pour complaire à Grand-Père, lord Walder Frey"},
-  {"subject": "gros-tom", "type": "événement", "text": "Il a péri avec Eddard à Port-Réal.", "quote": "Tom Aussi, fils du Gros Tom qui avait péri avec Père à Port-Réal"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Un tailleur de pierre sculpte son effigie dans le granit des cryptes de Winterfell.", "quote": "un tailleur de pierre était en train de sculpter l’effigie dans le granit"},
-  {"subject": "jon-snow", "type": "statut", "text": "On le tient pour définitivement perdu à la Garde de Nuit, et les Frey ont pris sa chambre.", "quote": "celui-ci appartenait désormais à la Garde de Nuit et n’en reviendrait plus"}
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Infirme depuis sa chute, il préfère la banquette de la fenêtre à son lit et se déplace à la force des bras grâce à des pitons de fer.",
+   "quote": "Certes, il ne pouvait plus ni marcher ni grimper ni chasser ni manier une épée de bois"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Il est tenu pour le prince héritier, héritier de Robb, roi du Nord.",
+   "quote": "tout héritier de Robb qu’il était, et tout roi du Nord qu’était à présent Robb"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il n'a aucun souvenir de sa chute.",
+   "quote": "Il ne se souvenait pas de sa chute"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Il voudrait être un loup pour retrouver Arya et Sansa et combattre aux côtés de Robb.",
+   "quote": "Je pourrais vivre dans les bois, dormir quand ça me chante et aller retrouver Arya et Sansa."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "relation",
+   "text": "Il déteste les petits Frey et exige leur renvoi, car il juge qu'à cause d'eux on l'a privé d'Eté et qu'ils prennent la place de Jon.",
+   "quote": "Je les déteste !"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Un corbeau blanc de Villevieille arrive à Winterfell pour annoncer l'automne.",
+   "quote": "survint le corbeau blanc grâce auquel Villevieille annonçait l’automne"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Il aide septon Chayle à inventorier les rares manuscrits sauvés de l'incendie de la bibliothèque.",
+   "quote": "les rares manuscrits arrachés à l’incendie de la bibliothèque"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "statut",
+   "text": "Il gouverne Winterfell en l'absence de Catelyn et a relégué les loups dans le bois sacré après que Broussaille a mordu Petit Walder.",
+   "quote": "En l’absence de Mère, ses tâches de gouverneur ne lui laissaient guère de loisir"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "relation",
+   "text": "Il a logé les Frey dans l'ancienne chambre de Jon Snow.",
+   "quote": "Ser Rodrik leur avait attribué l’ancienne chambre de Jon Snow"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "statut",
+   "text": "Il refuse de renvoyer les Frey, pupilles de Catelyn, qui a donné des ordres exprès, et juge le Bois-aux-Loups trop dangereux pour Bran.",
+   "quote": "Les Frey sont les pupilles de dame ta mère."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Il prépare un somnifère pour que Bran dorme sans rêves.",
+   "quote": "Je t’ai confectionné un somnifère."
+  },
+  {
+   "subject": "osha",
+   "type": "trait",
+   "text": "Très grande et puissamment bâtie pour une femme, elle porte Bran jusqu'à son lit.",
+   "quote": "Elle était très grande pour une femme et puissamment bâtie."
+  },
+  {
+   "subject": "osha",
+   "type": "rumeur",
+   "text": "Selon Osha, Bran parle à l'arbre-cœur et les dieux essaient peut-être de lui répondre.",
+   "quote": "Je te vois parler à l’arbre-cœur. Peut-être que les dieux essaient de te répondre."
+  },
+  {
+   "subject": "farlen",
+   "type": "trait",
+   "text": "Maître piqueux, il partage l'aversion de ses chiens pour les loups-garous.",
+   "quote": "Farlen, le maître piqueux, qui partageait l’aversion de ses chiens pour eux"
+  },
+  {
+   "subject": "vieille-nan",
+   "type": "trait",
+   "text": "Elle a vécu beaucoup plus longtemps que quiconque ; presque aveugle, elle prétend sentir la comète.",
+   "quote": "qui avait vécu beaucoup plus d’années que quiconque"
+  },
+  {
+   "subject": "bille-de-foin",
+   "type": "trait",
+   "text": "Garde posté devant la porte de Bran, il a une loupe sur le nez.",
+   "quote": "Il aventura dans l’entrebail la loupe qui ornait son nez"
+  },
+  {
+   "subject": "mikken",
+   "type": "événement",
+   "text": "Il a fixé des pitons de fer aux murs de la chambre de Bran pour qu'il s'y déplace.",
+   "quote": "Mikken avait fixé aux murs des tas de pitons de fer"
+  },
+  {
+   "subject": "ete",
+   "type": "statut",
+   "text": "Eté et Broussaille sont les deux seuls loups-garous restants ; Luwin rappelle qu'Eté a un jour égorgé un homme à Winterfell.",
+   "quote": "les deux seuls restants des six d’autrefois"
+  },
+  {
+   "subject": "broussaille",
+   "type": "événement",
+   "text": "Il a mordu Petit Walder, puis a de nouveau bondi, quand Petit Walder a frappé Rickon d'un bâton.",
+   "quote": "le loup noir volait par-dessus la bûche, que l’eau rougissait de sang"
+  },
+  {
+   "subject": "broussaille",
+   "type": "trait",
+   "text": "Il est si sauvage que Bran lui-même le craint parfois.",
+   "quote": "Le gros loup noir de Rickon était si sauvage qu’il effrayait même Bran, par moments."
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "trait",
+   "text": "Il a quatre ans ; après le premier incident, il se lie d'amitié avec les Walder et les emmène visiter les cryptes.",
+   "quote": "Rickon les initia même au noir dédale des souterrains"
+  },
+  {
+   "subject": "petit-walder",
+   "type": "trait",
+   "text": "Il est fils de Merrett, petit-fils de lord Walder Frey, rougeaud et à la bedaine ronde ; il précède Grand Walder dans la succession.",
+   "quote": "Lui, c’est Walder, fils de Merrett."
+  },
+  {
+   "subject": "grand-walder",
+   "type": "trait",
+   "text": "Il est fils de Jammos, maigrichon et pointu de museau, plus âgé de cinquante-deux jours que Petit Walder ; il se croit destiné à hériter des Jumeaux.",
+   "quote": "Moi, c’est Walder, fils de Jammos."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Lord Walder Frey a tant de descendants que beaucoup ont été baptisés Walder pour lui complaire.",
+   "quote": "tous baptisés ainsi pour complaire à Grand-Père, lord Walder Frey"
+  },
+  {
+   "subject": "gros-tom",
+   "type": "événement",
+   "text": "Il a péri avec Eddard à Port-Réal.",
+   "quote": "Tom Aussi, fils du Gros Tom qui avait péri avec Père à Port-Réal"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Un tailleur de pierre sculpte son effigie dans le granit des cryptes de Winterfell.",
+   "quote": "un tailleur de pierre était en train de sculpter l’effigie dans le granit"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "On le tient pour définitivement perdu à la Garde de Nuit, et les Frey ont pris sa chambre.",
+   "quote": "celui-ci appartenait désormais à la Garde de Nuit et n’en reviendrait plus"
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Les Stark ont, selon Vieille Nan, du sang de loup, mais pas avec la même force chez tous.", "quote": "les Stark avaient, eux, du sang de loup"},
-  {"id": "frey", "fact": "Les Frey ont aux Jumeaux de nombreux Walder, descendants de lord Walder ; ceux de Winterfell sont pupilles de Catelyn.", "quote": "il y avait aux Jumeaux des flopées d’autres Walder"}
+  {
+   "id": "stark",
+   "fact": "Les Stark ont, selon Vieille Nan, du sang de loup, mais pas avec la même force chez tous.",
+   "quote": "les Stark avaient, eux, du sang de loup"
+  },
+  {
+   "id": "frey",
+   "fact": "Les Frey ont aux Jumeaux de nombreux Walder, descendants de lord Walder ; ceux de Winterfell sont pupilles de Catelyn.",
+   "quote": "il y avait aux Jumeaux des flopées d’autres Walder"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Interrogée sur la comète, Osha répond qu'elle annonce sang et feu.", "quote": "Sang et feu, mon gars, tout sauf des douceurs."},
-  {"text": "Pour septon Chayle, la comète est l'épée meurtrière de la saison.", "quote": "Elle est l’épée meurtrière de la saison"},
-  {"text": "Vieille Nan affirme sentir des dragons.", "quote": "Dragons, mon petit."},
-  {"text": "Bran se change en loup quand il dort et rêve d'un arbre barral qui l'appelle.", "quote": "Quand je dors, je me change en loup."},
-  {"text": "Sous somnifère, Bran rêve qu'il marche dans le bois sacré, éclairé par la comète, avec quatre jambes.", "quote": "il se retrouva dans le bois sacré"}
+  {
+   "text": "Interrogée sur la comète, Osha répond qu'elle annonce sang et feu.",
+   "quote": "Sang et feu, mon gars, tout sauf des douceurs."
+  },
+  {
+   "text": "Pour septon Chayle, la comète est l'épée meurtrière de la saison.",
+   "quote": "Elle est l’épée meurtrière de la saison"
+  },
+  {
+   "text": "Vieille Nan affirme sentir des dragons.",
+   "quote": "Dragons, mon petit."
+  },
+  {
+   "text": "Bran se change en loup quand il dort et rêve d'un arbre barral qui l'appelle.",
+   "quote": "Quand je dors, je me change en loup."
+  },
+  {
+   "text": "Sous somnifère, Bran rêve qu'il marche dans le bois sacré, éclairé par la comète, avec quatre jambes.",
+   "quote": "il se retrouva dans le bois sacré"
+  }
  ],
  "reader_inferences": [
-  {"text": "Dans son rêve, Bran semble percevoir par les sens de son loup Eté, et sentir la présence de Broussaille.", "subjects": ["bran-stark", "ete", "broussaille"], "evidence": ["B2C04"], "note": "Le rêve parle de lui-même et de son frère, un loup noir, qui court le long des murs."}
+  {
+   "text": "Dans son rêve, Bran semble percevoir par les sens de son loup Eté, et sentir la présence de Broussaille.",
+   "subjects": [
+    "bran-stark",
+    "broussaille",
+    "ete"
+   ],
+   "evidence": [
+    "B2C04"
+   ],
+   "note": "Le rêve parle de lui-même et de son frère, un loup noir, qui court le long des murs."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est le petit frère de Bran.",
+   "quote": "tout héritier de Robb qu’il était, et tout roi du Nord qu’était à présent Robb"
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "jon-snow",
+   "text": "Jon est le frère de Bran.",
+   "quote": "Je les déteste !"
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Bran.",
+   "quote": "Je les déteste !"
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "sansa-stark",
+   "text": "Sansa est la sœur de Bran.",
+   "quote": "Je les déteste !"
+  }
+ ]
 }

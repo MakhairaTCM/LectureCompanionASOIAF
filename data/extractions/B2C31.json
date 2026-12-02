@@ -126,7 +126,7 @@
    "role": "se proclame roi, frère aîné de Renly"
   },
   {
-   "id": "pretresse-rouge",
+   "id": "melisandre",
    "name": "la prêtresse rouge",
    "present": true,
    "role": "porte-enseigne de Stannis"
@@ -204,7 +204,7 @@
    "role": "homme de l’escorte de Catelyn"
   },
   {
-   "id": "cortnay-penrose",
+   "id": "ser-cortnay",
    "name": "ser Cortnay Penrose",
    "present": false,
    "role": "gouverneur d’Accalmie"
@@ -344,7 +344,7 @@
    "quote": "Tu possèdes moins de quatre cents chevaux, je le tiens de mes éclaireurs"
   },
   {
-   "subject": "pretresse-rouge",
+   "subject": "melisandre",
    "type": "relation",
    "text": "Une prêtresse rouge, entièrement vêtue de rouge, porte la bannière de Stannis et lance à Renly de méditer ses péchés.",
    "quote": "Méditez vos péchés, lord Renly"
@@ -428,7 +428,7 @@
    "quote": "Laissez lord Stannis s’en offrir le siège."
   },
   {
-   "subject": "cortnay-penrose",
+   "subject": "ser-cortnay",
    "type": "statut",
    "text": "Ser Cortnay Penrose gouverne Accalmie, qui possède une solide garnison et beaucoup de vivres.",
    "quote": "ser Cortnay Penrose n’a plus à prouver ses mérites de gouverneur"
@@ -490,5 +490,64 @@
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "stannis",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le frère cadet de Stannis.",
+   "quote": "si c’est Accalmie que tu veux, prends-le"
+  },
+  {
+   "a": "renly",
+   "rel": "conjoint",
+   "b": "margaery-tyrell",
+   "text": "Renly a épousé Margaery.",
+   "quote": "Le sanglier a eu Robert et moi Margaery"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "conjoint",
+   "b": "catelyn-stark",
+   "note": "veuve",
+   "text": "Ned est le mari défunt de Catelyn.",
+   "quote": "Robb m’a envoyée le représenter dans le sud, et je l’y représenterai."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "Robb m’a envoyée le représenter dans le sud, et je l’y représenterai."
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Lord Hoster est le père de Catelyn.",
+   "quote": "Ma place est à Vivesaigues, au chevet de Père"
+  },
+  {
+   "a": "yohn-royce",
+   "rel": "parent",
+   "b": "robar-royce",
+   "text": "Ser Robar est l'un des fils de Yohn le Bronzé.",
+   "quote": "l’un des fils de Yohn le Bronzé"
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Tyrion est le frère de Cersei.",
+   "quote": "c’est au frère de Cersei, Tyrion, qu’elle l’imputa"
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est le fils de Cersei.",
+   "quote": "Cersei et son fils tiennent Port-Réal"
+  }
+ ]
 }

@@ -7,84 +7,458 @@
  "summary_short": "Alité, Eddard reçoit Pycelle puis Littlefinger, et mesure sa solitude à Port-Réal. Il convoque secrètement la reine Cersei dans le bois sacré pour lui exposer ce qu'il sait et lui conseiller l'exil.",
  "summary": "Le Grand Mestre Pycelle rapporte à Eddard que lord Tywin est furieux de l'envoi d'hommes contre ser Gregor. Eddard répond que le roi soutient la justice. Il se rappelle ensuite comment les mots de Sansa lui ont révélé la vérité qu'il cherchait sur la mort de Jon Arryn. Littlefinger passe lui annoncer que Joffrey est de retour de la chasse et que des rumeurs inquiétantes viennent de l'ouest. Eddard compte désormais ses alliés sur les doigts d'une main et fixe le départ de ses filles dans trois jours. Hanté par un cauchemar, il veut avant tout trouver un moyen de sauver les enfants de la vengeance du roi. En fin d'après-midi, il fait porter un message par Tomard puis attend dans le bois sacré. La reine Cersei le rejoint seule, une ecchymose au visage, et il lui dit ce qu'il a compris. Elle ne nie rien, tente de le séduire, puis le gifle quand il la renvoie à ses actes. Eddard lui annonce qu'il révélera tout au roi à son retour et lui conseille de fuir avec ses enfants.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "il ne pouvait, dans cette maudite ville, se reposer sur personne"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "quote": "Elles atteindraient Winterfell avant la moisson."},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Castral Roc voit affluer reîtres et francs-coureurs"},
-  {"place_id": "iles-d-ete", "name": "îles d’Eté", "role": "mentionné", "precision": "zone", "quote": "les îles d’Eté ou le port d’Ibben"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "il ne pouvait, dans cette maudite ville, se reposer sur personne"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Elles atteindraient Winterfell avant la moisson."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Castral Roc voit affluer reîtres et francs-coureurs"
+  },
+  {
+   "place_id": "iles-d-ete",
+   "name": "îles d’Eté",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les îles d’Eté ou le port d’Ibben"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "eddard-stark", "name": "Eddard", "present": true, "role": "POV, Main du roi, jambe cassée"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "visite Eddard, porte les menaces de lord Tywin"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "visite Eddard, apporte des nouvelles"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine, rencontre Eddard dans le bois sacré"},
-  {"id": "tomard", "name": "Tomard", "present": true, "role": "commande la garde privée d'Eddard"},
-  {"id": "varly", "name": "Varly", "present": true, "role": "soutient Eddard avec Tomard"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "père de Cersei, courroucé"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "frère de Cersei, auprès de son père"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi, parti chasser"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "ancienne Main du roi, mort"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "revenu avec Joffrey"},
-  {"id": "gregor-clegane", "name": "Gregor", "present": false, "role": "poursuivi par lord Béric"},
-  {"id": "beric", "name": "lord Béric", "present": false, "role": "chevauche sous la bannière du roi"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "revenu de la chasse"},
-  {"id": "varys", "name": "Varys", "present": false, "role": "rapporte des rumeurs de l'ouest"},
-  {"id": "grand-mestre-malleon", "name": "le Grand Mestre Malleon", "present": false, "role": "auteur d'une somme généalogique"},
-  {"id": "lady-tanda", "name": "lady Tanda", "present": false, "role": "invite Littlefinger à déjeuner"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "fils d'Eddard, évoqué"},
-  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "sœur d'Eddard, nom prononcé par Robert selon Cersei"},
-  {"id": "ashara-dayne", "name": "lady Ashara", "present": false, "role": "évoquée par Cersei"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "dont les mots ont éclairé Eddard"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "doit partir avec Sansa"},
-  {"id": "poole", "name": "Vayon Poole", "present": false, "role": "a organisé le départ des filles"}
+  {
+   "id": "eddard-stark",
+   "name": "Eddard",
+   "present": true,
+   "role": "POV, Main du roi, jambe cassée"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "visite Eddard, porte les menaces de lord Tywin"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "visite Eddard, apporte des nouvelles"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine, rencontre Eddard dans le bois sacré"
+  },
+  {
+   "id": "tomard",
+   "name": "Tomard",
+   "present": true,
+   "role": "commande la garde privée d'Eddard"
+  },
+  {
+   "id": "varly",
+   "name": "Varly",
+   "present": true,
+   "role": "soutient Eddard avec Tomard"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Cersei, courroucé"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "frère de Cersei, auprès de son père"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi, parti chasser"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "ancienne Main du roi, mort"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "revenu avec Joffrey"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "Gregor",
+   "present": false,
+   "role": "poursuivi par lord Béric"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric",
+   "present": false,
+   "role": "chevauche sous la bannière du roi"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "revenu de la chasse"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "rapporte des rumeurs de l'ouest"
+  },
+  {
+   "id": "grand-mestre-malleon",
+   "name": "le Grand Mestre Malleon",
+   "present": false,
+   "role": "auteur d'une somme généalogique"
+  },
+  {
+   "id": "lady-tanda",
+   "name": "lady Tanda",
+   "present": false,
+   "role": "invite Littlefinger à déjeuner"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "fils d'Eddard, évoqué"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "sœur d'Eddard, nom prononcé par Robert selon Cersei"
+  },
+  {
+   "id": "ashara-dayne",
+   "name": "lady Ashara",
+   "present": false,
+   "role": "évoquée par Cersei"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "dont les mots ont éclairé Eddard"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "doit partir avec Sansa"
+  },
+  {
+   "id": "poole",
+   "name": "Vayon Poole",
+   "present": false,
+   "role": "a organisé le départ des filles"
+  }
  ],
  "facts": [
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il a écrit à la reine et est très courroucé par l'envoi d'hommes contre ser Gregor.", "quote": "Votre décision d’envoyer des hommes contre ser Gregor a grandement courroucé lord Tywin"},
-  {"subject": "eddard-stark", "type": "statut", "text": "Il affirme que lord Béric agit sous la bannière du roi et que Robert réagira à toute entrave à la justice.", "quote": "quand lord Béric chevauche sous la bannière personnelle du roi"},
-  {"subject": "mestre-pycelle", "type": "rumeur", "text": "Selon Eddard, le Grand Mestre devient chaque jour davantage la créature de Cersei.", "quote": "Le Grand Mestre, lui, se montrait davantage de jour en jour la créature de Cersei."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il comprend la vérité sur la mort de Jon Arryn à partir de ce que Sansa a lancé dans sa colère.", "quote": "La voilà, l’épée qui tua Jon Arryn, comprit-il alors"},
-  {"subject": "jon-arryn", "type": "événement", "text": "Il étudiait la généalogie des grandes maisons quand il est tombé malade ; Eddard lit encore ce volume.", "quote": "Jon Arryn en faisait son étude quand il tomba malade"},
-  {"subject": "jon-arryn", "type": "rumeur", "text": "Selon Eddard, Jon Arryn est peut-être mort pour avoir agi.", "quote": "A moins qu’il ne fut mort pour avoir agi..."},
-  {"subject": "jon-arryn", "type": "événement", "text": "Il a protesté jusque dans son agonie que la graine est vigoureuse.", "quote": "La graine est vigoureuse"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il a relevé dans les généalogies que les enfants nés d'unions entre cerfs et lions ont les cheveux noirs, signe qui l'aide à conclure.", "quote": "l’or le cédait au jais"},
-  {"subject": "grand-mestre-malleon", "type": "trait", "text": "Il est l'auteur de La Généalogie et l'histoire des grandes maisons des Sept Couronnes, que lit Eddard.", "quote": "la somme du Grand Mestre Malleon"},
-  {"subject": "petyr-baelish", "type": "relation", "text": "Eddard lui reproche de l'avoir aidé dans son enquête mais d'avoir protégé sa peau lors du guet-apens, et ne s'ouvre pas à lui.", "quote": "Littlefinger avait eu beau le seconder dans son enquête et cacher Catelyn"},
-  {"subject": "varys", "type": "rumeur", "text": "Selon Littlefinger, Varys a surpris des rumeurs alarmantes venues de l'ouest, où des mercenaires affluent à Castral Roc.", "quote": "Varys a surpris des rumeurs alarmantes du côté de l’ouest."},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Selon Littlefinger, le cerf blanc a été retrouvé réduit à ses restes par des loups, et Robert poursuit maintenant un énorme sanglier.", "quote": "on a débuché le cerf blanc..., ses restes, du moins."},
-  {"subject": "joffrey", "type": "événement", "text": "Il est de retour à Port-Réal avec les Royce, ser Balon Swann et une vingtaine d'autres.", "quote": "Joffrey nous est revenu ce matin, avec les Royce, ser Balon Swann et une vingtaine d’autres."},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Il est rentré avec Joffrey puis s'est rendu directement chez la reine.", "quote": "Oh, rentré sur les talons du prince, puis droit chez la reine."},
-  {"subject": "sandor-clegane", "type": "relation", "text": "Gregor Clegane est son frère ; lord Béric va le tuer. Selon Littlefinger, les terres de Gregor écherront à Sandor.", "quote": "lord Béric était en route afin de lui décoller son frère"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Ser Jaime s'est réfugié auprès de son père.", "quote": "ser Jaime s’était réfugié auprès de son père"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il compte envoyer ses filles par bateau dans trois jours, avec l'aide de Vayon Poole.", "quote": "Dans trois jours, la Charmeuse du Vent prendrait le large"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il a envoyé la moitié de ses hommes, dont ses meilleures lames, contre Gregor Clegane.", "quote": "avant d’expédier la moitié de ses gens"},
-  {"subject": "eddard-stark", "type": "trait", "text": "Il veut avant tout sauver les enfants d'une nouvelle vengeance meurtrière.", "quote": "Il fallait coûte que coûte trouver un moyen de sauver les enfants."},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Il sait se montrer clément envers ses anciens ennemis, selon Eddard, qui craint pourtant qu'il ne pardonne pas cette fois.", "quote": "Robert savait se montrer clément."},
-  {"subject": "tomard", "type": "statut", "text": "Appelé Gros Tom par les enfants, il commande désormais la garde privée d'Eddard, à près de cinquante ans.", "quote": "du fait de la mort de Jory et du départ d’Alyn, au commandement de la garde privée"},
-  {"subject": "tomard", "type": "événement", "text": "Eddard lui ordonne de doubler la garde de la tour et de porter un pli scellé.", "quote": "Tu doubleras la garde de la tour"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il fait venir la reine seule dans le bois sacré, pour que les dieux soient témoins.", "quote": "Pour que les dieux en soient témoins."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il dit à Cersei qu'il révélera la vérité au roi à son retour et lui conseille l'exil avec ses trois enfants.", "quote": "j’irai de ce pas lui révéler la vérité"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Cersei, Eddard a lui-même un bâtard.", "quote": "Vous avez vous-même un bâtard"},
-  {"subject": "ashara-dayne", "type": "rumeur", "text": "Selon Cersei, lady Ashara se serait jetée dans la mer.", "quote": "la lady Ashara qui, m’a-t-on dit, se précipita dans la mer"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle porte une ecchymose au visage ; elle dit que son mari l'avait déjà frappée une ou deux fois, mais pas au visage.", "quote": "Une ou deux fois, dit-elle en s’écartant un peu."},
-  {"subject": "cersei-lannister", "type": "relation", "text": "Elle reconnaît que Jaime est son frère et son amant depuis l'enfance.", "quote": "Depuis notre plus tendre enfance."},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle confirme à Eddard que ses trois enfants sont de Jaime.", "quote": "Dieux merci."},
-  {"subject": "bran-stark", "type": "événement", "text": "Selon Cersei, Bran les a vus, Jaime et elle.", "quote": "Il nous vit."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Robert l'a rendue enceinte une fois, elle a mis fin à la grossesse à son insu, et elle évite sa couche depuis des années.", "quote": "Votre Robert m’a bien engrossée, une fois"},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Cersei, Robert a prononcé le nom de Lyanna pendant leur nuit de noces, ce qui lui a valu sa haine.", "quote": "Lyanna – le nom de votre sœur"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle propose à Eddard de s'entendre avec elle pour gouverner, puis le gifle quand il lui demande si elle a fait la même offre à Jon Arryn.", "quote": "Sois bon pour moi, Ned, et je te jure que tu n’auras pas à le regretter."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Jaime lui a raconté qu'Eddard l'avait contraint à descendre du Trône de Fer, et qu'Eddard aurait dû prendre la couronne.", "quote": "vous l’aviez contraint d’en descendre"},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Elle estime qu'au jeu des trônes il faut vaincre ou périr.", "quote": "il faut vaincre ou périr, il n’y a pas de moyen terme"}
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il a écrit à la reine et est très courroucé par l'envoi d'hommes contre ser Gregor.",
+   "quote": "Votre décision d’envoyer des hommes contre ser Gregor a grandement courroucé lord Tywin"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Il affirme que lord Béric agit sous la bannière du roi et que Robert réagira à toute entrave à la justice.",
+   "quote": "quand lord Béric chevauche sous la bannière personnelle du roi"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "rumeur",
+   "text": "Selon Eddard, le Grand Mestre devient chaque jour davantage la créature de Cersei.",
+   "quote": "Le Grand Mestre, lui, se montrait davantage de jour en jour la créature de Cersei."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il comprend la vérité sur la mort de Jon Arryn à partir de ce que Sansa a lancé dans sa colère.",
+   "quote": "La voilà, l’épée qui tua Jon Arryn, comprit-il alors"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "événement",
+   "text": "Il étudiait la généalogie des grandes maisons quand il est tombé malade ; Eddard lit encore ce volume.",
+   "quote": "Jon Arryn en faisait son étude quand il tomba malade"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "rumeur",
+   "text": "Selon Eddard, Jon Arryn est peut-être mort pour avoir agi.",
+   "quote": "A moins qu’il ne fut mort pour avoir agi..."
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "événement",
+   "text": "Il a protesté jusque dans son agonie que la graine est vigoureuse.",
+   "quote": "La graine est vigoureuse"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il a relevé dans les généalogies que les enfants nés d'unions entre cerfs et lions ont les cheveux noirs, signe qui l'aide à conclure.",
+   "quote": "l’or le cédait au jais"
+  },
+  {
+   "subject": "grand-mestre-malleon",
+   "type": "trait",
+   "text": "Il est l'auteur de La Généalogie et l'histoire des grandes maisons des Sept Couronnes, que lit Eddard.",
+   "quote": "la somme du Grand Mestre Malleon"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Eddard lui reproche de l'avoir aidé dans son enquête mais d'avoir protégé sa peau lors du guet-apens, et ne s'ouvre pas à lui.",
+   "quote": "Littlefinger avait eu beau le seconder dans son enquête et cacher Catelyn"
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, Varys a surpris des rumeurs alarmantes venues de l'ouest, où des mercenaires affluent à Castral Roc.",
+   "quote": "Varys a surpris des rumeurs alarmantes du côté de l’ouest."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Selon Littlefinger, le cerf blanc a été retrouvé réduit à ses restes par des loups, et Robert poursuit maintenant un énorme sanglier.",
+   "quote": "on a débuché le cerf blanc..., ses restes, du moins."
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il est de retour à Port-Réal avec les Royce, ser Balon Swann et une vingtaine d'autres.",
+   "quote": "Joffrey nous est revenu ce matin, avec les Royce, ser Balon Swann et une vingtaine d’autres."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Il est rentré avec Joffrey puis s'est rendu directement chez la reine.",
+   "quote": "Oh, rentré sur les talons du prince, puis droit chez la reine."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "relation",
+   "text": "Gregor Clegane est son frère ; lord Béric va le tuer. Selon Littlefinger, les terres de Gregor écherront à Sandor.",
+   "quote": "lord Béric était en route afin de lui décoller son frère"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Ser Jaime s'est réfugié auprès de son père.",
+   "quote": "ser Jaime s’était réfugié auprès de son père"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il compte envoyer ses filles par bateau dans trois jours, avec l'aide de Vayon Poole.",
+   "quote": "Dans trois jours, la Charmeuse du Vent prendrait le large"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il a envoyé la moitié de ses hommes, dont ses meilleures lames, contre Gregor Clegane.",
+   "quote": "avant d’expédier la moitié de ses gens"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Il veut avant tout sauver les enfants d'une nouvelle vengeance meurtrière.",
+   "quote": "Il fallait coûte que coûte trouver un moyen de sauver les enfants."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Il sait se montrer clément envers ses anciens ennemis, selon Eddard, qui craint pourtant qu'il ne pardonne pas cette fois.",
+   "quote": "Robert savait se montrer clément."
+  },
+  {
+   "subject": "tomard",
+   "type": "statut",
+   "text": "Appelé Gros Tom par les enfants, il commande désormais la garde privée d'Eddard, à près de cinquante ans.",
+   "quote": "du fait de la mort de Jory et du départ d’Alyn, au commandement de la garde privée"
+  },
+  {
+   "subject": "tomard",
+   "type": "événement",
+   "text": "Eddard lui ordonne de doubler la garde de la tour et de porter un pli scellé.",
+   "quote": "Tu doubleras la garde de la tour"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il fait venir la reine seule dans le bois sacré, pour que les dieux soient témoins.",
+   "quote": "Pour que les dieux en soient témoins."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il dit à Cersei qu'il révélera la vérité au roi à son retour et lui conseille l'exil avec ses trois enfants.",
+   "quote": "j’irai de ce pas lui révéler la vérité"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Cersei, Eddard a lui-même un bâtard.",
+   "quote": "Vous avez vous-même un bâtard"
+  },
+  {
+   "subject": "ashara-dayne",
+   "type": "rumeur",
+   "text": "Selon Cersei, lady Ashara se serait jetée dans la mer.",
+   "quote": "la lady Ashara qui, m’a-t-on dit, se précipita dans la mer"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle porte une ecchymose au visage ; elle dit que son mari l'avait déjà frappée une ou deux fois, mais pas au visage.",
+   "quote": "Une ou deux fois, dit-elle en s’écartant un peu."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "relation",
+   "text": "Elle reconnaît que Jaime est son frère et son amant depuis l'enfance.",
+   "quote": "Depuis notre plus tendre enfance."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle confirme à Eddard que ses trois enfants sont de Jaime.",
+   "quote": "Dieux merci."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Selon Cersei, Bran les a vus, Jaime et elle.",
+   "quote": "Il nous vit."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Robert l'a rendue enceinte une fois, elle a mis fin à la grossesse à son insu, et elle évite sa couche depuis des années.",
+   "quote": "Votre Robert m’a bien engrossée, une fois"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Cersei, Robert a prononcé le nom de Lyanna pendant leur nuit de noces, ce qui lui a valu sa haine.",
+   "quote": "Lyanna – le nom de votre sœur"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle propose à Eddard de s'entendre avec elle pour gouverner, puis le gifle quand il lui demande si elle a fait la même offre à Jon Arryn.",
+   "quote": "Sois bon pour moi, Ned, et je te jure que tu n’auras pas à le regretter."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Jaime lui a raconté qu'Eddard l'avait contraint à descendre du Trône de Fer, et qu'Eddard aurait dû prendre la couronne.",
+   "quote": "vous l’aviez contraint d’en descendre"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Elle estime qu'au jeu des trônes il faut vaincre ou périr.",
+   "quote": "il faut vaincre ou périr, il n’y a pas de moyen terme"
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Le sceau de Cersei est une lionne.", "quote": "Une vraie lionne, ainsi que l’indiquait son sceau."},
-  {"id": "targaryen", "fact": "Selon Cersei, les Targaryens ont préservé la pureté de leur sang par des mariages entre frère et sœur pendant trois siècles.", "quote": "Trois siècles durant, les Targaryens ont bien préservé la pureté de leur sang par des mariages entre frère et sœur"}
+  {
+   "id": "lannister",
+   "fact": "Le sceau de Cersei est une lionne.",
+   "quote": "Une vraie lionne, ainsi que l’indiquait son sceau."
+  },
+  {
+   "id": "targaryen",
+   "fact": "Selon Cersei, les Targaryens ont préservé la pureté de leur sang par des mariages entre frère et sœur pendant trois siècles.",
+   "quote": "Trois siècles durant, les Targaryens ont bien préservé la pureté de leur sang par des mariages entre frère et sœur"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Eddard fait un cauchemar où lord Tywin dépose au pied du Trône de Fer les cadavres des enfants de Rhaegar.", "quote": "Lord Tywin avait fait déposer au pied du Trône de Fer"}
+  {
+   "text": "Eddard fait un cauchemar où lord Tywin dépose au pied du Trône de Fer les cadavres des enfants de Rhaegar.",
+   "quote": "Lord Tywin avait fait déposer au pied du Trône de Fer"
+  }
  ],
  "reader_inferences": [],
  "identity_links": [
-  {"from": "gros-tom", "to": "tomard", "text": "Gros Tom est le surnom donné par les enfants à Tomard.", "quote": "les enfants appelaient Gros Tom et qui, de son vrai nom Tomard"}
+  {
+   "from": "gros-tom",
+   "to": "tomard",
+   "text": "Gros Tom est le surnom donné par les enfants à Tomard.",
+   "quote": "les enfants appelaient Gros Tom et qui, de son vrai nom Tomard"
+  }
+ ],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "cersei-lannister",
+   "text": "Lord Tywin est le père de Cersei.",
+   "quote": "Depuis notre plus tendre enfance."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Jaime est le frère de Cersei.",
+   "quote": "Depuis notre plus tendre enfance."
+  },
+  {
+   "a": "gregor-clegane",
+   "rel": "fratrie",
+   "b": "sandor-clegane",
+   "text": "Gregor est le frère du Limier.",
+   "quote": "lord Béric était en route afin de lui décoller son frère"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "lyanna-stark",
+   "text": "Lyanna est la sœur d'Eddard.",
+   "quote": "l’or le cédait au jais"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Bran est le fils d'Eddard.",
+   "quote": "l’or le cédait au jais"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "conjoint",
+   "b": "cersei-lannister",
+   "text": "Cersei dit que son mari l'avait déjà frappée.",
+   "quote": "Une ou deux fois, dit-elle en s’écartant un peu."
+  }
  ]
 }

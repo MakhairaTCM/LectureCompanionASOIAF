@@ -283,7 +283,7 @@
    "role": "premier fiancé de Catelyn, mort"
   },
   {
-   "id": "rickard-stark",
+   "id": "richard-stark",
    "name": "lord Rickard",
    "present": false,
    "role": "père de Brandon, mort par le feu"
@@ -483,7 +483,7 @@
    "quote": "il apprit, pour Lyanna, et se dérouta sur Port-Réal"
   },
   {
-   "subject": "rickard-stark",
+   "subject": "richard-stark",
    "type": "événement",
    "text": "Réclama un duel judiciaire et fut brûlé vif dans la salle du Trône par les pyromants d'Aerys.",
    "quote": "Lord Rickard réclama un duel judiciaire, et le roi le lui accorda."
@@ -540,5 +540,100 @@
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Lord Hoster est le père de Catelyn.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "a": "lysa",
+   "rel": "fratrie",
+   "b": "catelyn-stark",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Bran est le fils de Catelyn.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "rickon-stark",
+   "text": "Rickon est le fils de Catelyn.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Sansa est la fille de Catelyn.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Arya est la fille de Catelyn.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "conjoint",
+   "b": "catelyn-stark",
+   "note": "veuve",
+   "text": "Ned est le défunt époux de Catelyn.",
+   "quote": "Je n’ai personne à qui parler, Père"
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "fratrie",
+   "b": "jaime-lannister",
+   "text": "Cersei est la sœur de Jaime.",
+   "quote": "Joffrey est de moi."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "rumeur": true,
+   "text": "Selon Jaime, Joffrey est son fils.",
+   "quote": "Joffrey est de moi."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Tyrion est le frère de Jaime.",
+   "quote": "C’est moi qui l’ai précipité du haut d’une fenêtre."
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Lord Tywin est le père de Jaime.",
+   "quote": "C’est moi qui l’ai précipité du haut d’une fenêtre."
+  },
+  {
+   "a": "richard-stark",
+   "rel": "parent",
+   "b": "brandon-stark",
+   "text": "Lord Rickard est le père de Brandon.",
+   "quote": "il apprit, pour Lyanna, et se dérouta sur Port-Réal"
+  },
+  {
+   "a": "brandon-stark",
+   "rel": "fiance",
+   "b": "catelyn-stark",
+   "text": "Brandon était le fiancé de Catelyn.",
+   "quote": "il apprit, pour Lyanna, et se dérouta sur Port-Réal"
+  }
+ ]
 }

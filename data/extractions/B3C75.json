@@ -7,131 +7,748 @@
  "summary_short": "Sam est de retour à Châteaunoir avec Vère après la victoire de Stannis sur les sauvageons. Il retrouve ses frères, apprend ce qui s'est passé et suit l'élection, bloquée, du nouveau lord Commandant, où lord Janos gagne du terrain.",
  "summary": "À Châteaunoir, Vère allaite le fils de Mance Rayder sous le regard de Val et de Jon, que Sam voit sourire pour la première fois depuis son retour. Sam raconte son voyage jusqu'au Mur et le choc de retrouver le château rempli de soldats du roi Stannis, qui a écrasé l'armée de Mance et capturé celui-ci. Les frères lui apprennent l'existence de la femme rouge, Mélisandre d'Asshaï, et son rôle auprès du roi. Val demande à voir Mance, mais seul mestre Aemon y est autorisé. Jon, relevé de ses fonctions et toujours traité de tourne-casaque par ser Alliser, s'entraîne seul ou avec la bleusaille. Sam confie à Jon qu'il voudrait envoyer Vère à Corcolline en la faisant passer pour la mère de son bâtard, mais sait qu'il ne peut pas lui avouer le secret dont il a juré le silence. Sam aide ensuite mestre Aemon à compter les jetons du scrutin : après neuf jours, aucun candidat ne s'approche des deux tiers, mais lord Janos progresse et Bowen Marsh se retire en sa faveur. Dans la cellule de Pyp, Sam suggère qu'on persuade ser Denys Mallister ou Cotter Pyke de soutenir l'autre, mais se sent trop lâche pour le faire.",
  "locations": [
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "principal", "precision": "exacte", "quote": "ce qu'il découvrit à Châteaunoir"},
-  {"place_id": "tour-du-roi-chateaunoir", "name": "la tour du Roi", "role": "principal", "precision": "exacte", "quote": "un roi occupait la tour du Roi"},
-  {"place_id": "appartements-du-mestre-chateaunoir", "name": "les appartements du mestre", "role": "principal", "precision": "zone", "quote": "Stannis avait également posté des gardes à la porte du mestre."},
-  {"place_id": "roukerie-chateaunoir", "name": "la roukerie", "role": "principal", "precision": "exacte", "quote": "En montant à la roukerie"},
-  {"place_id": "salle-a-manger-chateaunoir", "name": "la salle à manger voûtée", "role": "principal", "precision": "zone", "quote": "dans la salle de pierre voûtée comme une caverne où les frères prenaient à présent leurs repas"},
-  {"place_id": "cour-d-entrainement-chateaunoir", "name": "l'armurerie et le terrain d'exercice", "role": "mentionné", "precision": "zone", "quote": "vers l'armurerie et le terrain d'exercice"},
-  {"place_id": "fort-nox", "name": "Fort-Nox", "role": "souvenir", "precision": "exacte", "quote": "De Fort-Nox, ils avaient marché jusqu'à Noirlac"},
-  {"place_id": "noirlac", "name": "Noirlac", "role": "souvenir", "precision": "exacte", "quote": "depuis Noirlac jusqu'à Porte Reine"},
-  {"place_id": "porte-reine", "name": "Porte Reine", "role": "souvenir", "precision": "exacte", "quote": "depuis Noirlac jusqu'à Porte Reine"},
-  {"place_id": "fortin-de-craster", "name": "le manoir de Craster", "role": "souvenir", "precision": "exacte", "quote": "après sa fuite de chez Craster"},
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing des Premiers Hommes", "role": "souvenir", "precision": "exacte", "quote": "la nuit d'horreur vécue sur le Poing des Premiers Hommes"},
-  {"place_id": "pont-des-cranes", "name": "le pont des Crânes", "role": "souvenir", "precision": "zone", "quote": "les rescapés de l'affaire du pont des Crânes"},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "ramenait de Tour Ombreuse"},
-  {"place_id": "fort-levant", "name": "Fort Levant", "role": "mentionné", "precision": "exacte", "quote": "Stannis a débarqué ses chevaliers à Fort Levant"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "qu'elle a brûlé vif un type, à Peyredragon"},
-  {"place_id": "corcolline", "name": "Corcolline", "role": "mentionné", "precision": "exacte", "quote": "je pourrais l'envoyer à Corcolline"},
-  {"place_id": "cryptes-de-winterfell", "name": "les cryptes de Winterfell", "role": "mentionné", "precision": "zone", "quote": "Je rêve uniquement de cryptes et de nos rois de pierre sur leurs trônes"}
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "ce qu'il découvrit à Châteaunoir"
+  },
+  {
+   "place_id": "tour-du-roi-chateaunoir",
+   "name": "la tour du Roi",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "un roi occupait la tour du Roi"
+  },
+  {
+   "place_id": "appartements-du-mestre-chateaunoir",
+   "name": "les appartements du mestre",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Stannis avait également posté des gardes à la porte du mestre."
+  },
+  {
+   "place_id": "roukerie-chateaunoir",
+   "name": "la roukerie",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "En montant à la roukerie"
+  },
+  {
+   "place_id": "salle-a-manger-chateaunoir",
+   "name": "la salle à manger voûtée",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "dans la salle de pierre voûtée comme une caverne où les frères prenaient à présent leurs repas"
+  },
+  {
+   "place_id": "cour-d-entrainement-chateaunoir",
+   "name": "l'armurerie et le terrain d'exercice",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "vers l'armurerie et le terrain d'exercice"
+  },
+  {
+   "place_id": "fort-nox",
+   "name": "Fort-Nox",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "De Fort-Nox, ils avaient marché jusqu'à Noirlac"
+  },
+  {
+   "place_id": "noirlac",
+   "name": "Noirlac",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "depuis Noirlac jusqu'à Porte Reine"
+  },
+  {
+   "place_id": "porte-reine",
+   "name": "Porte Reine",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "depuis Noirlac jusqu'à Porte Reine"
+  },
+  {
+   "place_id": "fortin-de-craster",
+   "name": "le manoir de Craster",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "après sa fuite de chez Craster"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "la nuit d'horreur vécue sur le Poing des Premiers Hommes"
+  },
+  {
+   "place_id": "pont-des-cranes",
+   "name": "le pont des Crânes",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "les rescapés de l'affaire du pont des Crânes"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ramenait de Tour Ombreuse"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort Levant",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Stannis a débarqué ses chevaliers à Fort Levant"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "qu'elle a brûlé vif un type, à Peyredragon"
+  },
+  {
+   "place_id": "corcolline",
+   "name": "Corcolline",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "je pourrais l'envoyer à Corcolline"
+  },
+  {
+   "place_id": "cryptes-de-winterfell",
+   "name": "les cryptes de Winterfell",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Je rêve uniquement de cryptes et de nos rois de pierre sur leurs trônes"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "samwell-tarly", "name": "Sam", "present": true, "role": "POV, frère de la Garde de Nuit"},
-  {"id": "vere", "name": "Vère", "present": true, "role": "nourrice du fils de Mance"},
-  {"id": "val", "name": "Val", "present": true, "role": "sœur de Della, surnommée la princesse sauvageonne"},
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "frère de la Garde de Nuit"},
-  {"id": "fils-de-mance", "name": "le fils de Mance", "present": true, "role": "nouveau-né, prisonnier"},
-  {"id": "enfant-de-vere", "name": "le petit de Vère", "present": false, "role": "fils de Vère"},
-  {"id": "pyp", "name": "Pyp", "present": true, "role": "frère de la Garde de Nuit"},
-  {"id": "grenn", "name": "Grenn", "present": true, "role": "frère de la Garde de Nuit"},
-  {"id": "geant", "name": "Géant", "present": false, "role": "patrouilleur rentré de Tour Ombreuse"},
-  {"id": "eddison-tallett", "name": "Edd-la-Douleur", "present": true, "role": "frère de la Garde de Nuit"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": true, "role": "dépouille les votes"},
-  {"id": "clydas", "name": "Clydas", "present": true, "role": "assistant de mestre Aemon"},
-  {"id": "janos-slynt", "name": "lord Janos Slynt", "present": true, "role": "candidat au poste de lord Commandant"},
-  {"id": "bowen-marsh", "name": "Bowen Marsh", "present": true, "role": "candidat qui se retire"},
-  {"id": "alliser-thorne", "name": "ser Alliser Thorne", "present": true, "role": "frère de la Garde, hostile à Jon"},
-  {"id": "denys-mallister", "name": "ser Denys Mallister", "present": true, "role": "candidat, commandant de Tour Ombreuse"},
-  {"id": "cotter-pyke", "name": "Cotter Pyke", "present": true, "role": "candidat, commandant de Fort Levant"},
-  {"id": "othell-yarwick", "name": "Othell Yarwick", "present": true, "role": "candidat"},
-  {"id": "hobb-trois-doigts", "name": "Hobb Trois-Doigts", "present": true, "role": "cuisinier et candidat"},
-  {"id": "owen-ballot", "name": "Owen Ballot", "present": true, "role": "aide au scrutin"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "prisonnier de Stannis"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "roi occupant Châteaunoir"},
-  {"id": "melisandre", "name": "Mélisandre d'Asshaï", "present": false, "role": "la femme rouge, évoquée"},
-  {"id": "selyse", "name": "la reine", "present": false, "role": "restée à Fort Levant"},
-  {"id": "hommes-de-la-reine", "name": "les gens de la reine", "present": true, "role": "soldats de Stannis"},
-  {"id": "gens-du-roi", "name": "les gens du roi", "present": true, "role": "soldats de Stannis"},
-  {"id": "craster", "name": "Craster", "present": false, "role": "père de l'enfant de Vère"},
-  {"id": "randyll-tarly", "name": "lord Randyll", "present": false, "role": "père de Sam"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "vivant selon Sam"},
-  {"id": "jojen-reed", "name": "Jojen Reed", "present": false, "role": "évoqué"},
-  {"id": "cavalier-a-l-orignac", "name": "Mains-froides", "present": false, "role": "sauveur de Sam"},
-  {"id": "donal-noye", "name": "Donal Noye", "present": false, "role": "mort"},
-  {"id": "rast", "name": "Rast", "present": false, "role": "mort"},
-  {"id": "sourd-dick-follard", "name": "Sourd-Dick", "present": false, "role": "mort"},
-  {"id": "alyn-le-rouge", "name": "Alyn le Rouge", "present": false, "role": "mort"},
-  {"id": "harma-la-truffe", "name": "Harma la Truffe", "present": false, "role": "morte"},
-  {"id": "watt-de-lonlac", "name": "Watt de Lonlac", "present": false, "role": "mort"},
-  {"id": "ser-endrew-torth", "name": "ser Endrew", "present": false, "role": "mort"},
-  {"id": "tommen-baratheon", "name": "le petit roi Tommen", "present": false, "role": "évoqué"}
+  {
+   "id": "samwell-tarly",
+   "name": "Sam",
+   "present": true,
+   "role": "POV, frère de la Garde de Nuit"
+  },
+  {
+   "id": "vere",
+   "name": "Vère",
+   "present": true,
+   "role": "nourrice du fils de Mance"
+  },
+  {
+   "id": "val",
+   "name": "Val",
+   "present": true,
+   "role": "sœur de Della, surnommée la princesse sauvageonne"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "frère de la Garde de Nuit"
+  },
+  {
+   "id": "fils-de-mance",
+   "name": "le fils de Mance",
+   "present": true,
+   "role": "nouveau-né, prisonnier"
+  },
+  {
+   "id": "enfant-de-vere",
+   "name": "le petit de Vère",
+   "present": false,
+   "role": "fils de Vère"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": true,
+   "role": "frère de la Garde de Nuit"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "frère de la Garde de Nuit"
+  },
+  {
+   "id": "bedwyck-geant",
+   "name": "Géant",
+   "present": false,
+   "role": "patrouilleur rentré de Tour Ombreuse"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Edd-la-Douleur",
+   "present": true,
+   "role": "frère de la Garde de Nuit"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": true,
+   "role": "dépouille les votes"
+  },
+  {
+   "id": "clydas",
+   "name": "Clydas",
+   "present": true,
+   "role": "assistant de mestre Aemon"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "lord Janos Slynt",
+   "present": true,
+   "role": "candidat au poste de lord Commandant"
+  },
+  {
+   "id": "bowen-marsh",
+   "name": "Bowen Marsh",
+   "present": true,
+   "role": "candidat qui se retire"
+  },
+  {
+   "id": "alliser-thorne",
+   "name": "ser Alliser Thorne",
+   "present": true,
+   "role": "frère de la Garde, hostile à Jon"
+  },
+  {
+   "id": "denys-mallister",
+   "name": "ser Denys Mallister",
+   "present": true,
+   "role": "candidat, commandant de Tour Ombreuse"
+  },
+  {
+   "id": "cotter-pyke",
+   "name": "Cotter Pyke",
+   "present": true,
+   "role": "candidat, commandant de Fort Levant"
+  },
+  {
+   "id": "othell-yarwick",
+   "name": "Othell Yarwick",
+   "present": true,
+   "role": "candidat"
+  },
+  {
+   "id": "hobb-trois-doigts",
+   "name": "Hobb Trois-Doigts",
+   "present": true,
+   "role": "cuisinier et candidat"
+  },
+  {
+   "id": "owen-ballot",
+   "name": "Owen Ballot",
+   "present": true,
+   "role": "aide au scrutin"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "prisonnier de Stannis"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "roi occupant Châteaunoir"
+  },
+  {
+   "id": "melisandre",
+   "name": "Mélisandre d'Asshaï",
+   "present": false,
+   "role": "la femme rouge, évoquée"
+  },
+  {
+   "id": "selyse",
+   "name": "la reine",
+   "present": false,
+   "role": "restée à Fort Levant"
+  },
+  {
+   "id": "hommes-de-la-reine",
+   "name": "les gens de la reine",
+   "present": true,
+   "role": "soldats de Stannis"
+  },
+  {
+   "id": "gens-du-roi",
+   "name": "les gens du roi",
+   "present": true,
+   "role": "soldats de Stannis"
+  },
+  {
+   "id": "craster",
+   "name": "Craster",
+   "present": false,
+   "role": "père de l'enfant de Vère"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Randyll",
+   "present": false,
+   "role": "père de Sam"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "vivant selon Sam"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen Reed",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "cavalier-a-l-orignac",
+   "name": "Mains-froides",
+   "present": false,
+   "role": "sauveur de Sam"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donal Noye",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "rast",
+   "name": "Rast",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "sourd-dick-follard",
+   "name": "Sourd-Dick",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "alyn-le-rouge",
+   "name": "Alyn le Rouge",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "harma-la-truffe",
+   "name": "Harma la Truffe",
+   "present": false,
+   "role": "morte"
+  },
+  {
+   "id": "watt-de-lonlac",
+   "name": "Watt de Lonlac",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "ser-endrew-torth",
+   "name": "ser Endrew",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "le petit roi Tommen",
+   "present": false,
+   "role": "évoqué"
+  }
  ],
  "facts": [
-  {"subject": "samwell-tarly", "type": "trait", "text": "Sam a pleuré en retrouvant ses frères au retour de Fort-Nox, par Noirlac et Porte Reine, et de Craster.", "quote": "pour craquer comme une mauviette en fondant en larmes"},
-  {"subject": "samwell-tarly", "type": "relation", "text": "Sam aime Vère, mais veut l'envoyer à Corcolline, où elle dirait que l'enfant est le sien.", "quote": "je pourrais l'envoyer à Corcolline"},
-  {"subject": "samwell-tarly", "type": "statut", "text": "Sam a juré trois fois, à Bran, à Jojen et à Mains-froides, de garder le secret sur le fait que Bran est vivant.", "quote": "À trois reprises, il avait juré de garder inviolablement le secret"},
-  {"subject": "samwell-tarly", "type": "trait", "text": "On l'appelle Sam l'Égorgeur pour avoir tué un Autre, mais il répète que c'est le verredragon qui l'a eu.", "quote": "c'est le verredragon qui l'a eu"},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Sam compte les jetons du scrutin avec Clydas pour mestre Aemon.", "quote": "Sam et Clydas dénombraient le contenu des piles"},
-  {"subject": "samwell-tarly", "type": "statut", "text": "Sam estime qu'il faut convaincre Mallister ou Pyke de soutenir l'autre, mais se juge trop lâche pour le faire.", "quote": "si je n'étais trop lâche pour les affronter"},
-  {"subject": "vere", "type": "relation", "text": "Vère allaite le fils de Mance en plus du sien ; Jon note que la fille de Craster nourrit le fils de Mance.", "quote": "Il est plus goulu que le mien."},
-  {"subject": "vere", "type": "relation", "text": "Vère a dit à Sam qu'elle lui tiendrait lieu d'épouse, mais Sam lui a parlé de ses vœux.", "quote": "Vère disait qu'elle me tiendrait lieu d'épouse"},
-  {"subject": "val", "type": "trait", "text": "Val est blonde ; les frères noirs la surnomment la princesse sauvageonne ; elle veut présenter à Mance son fils.", "quote": "Je veux lui présenter son fils."},
-  {"subject": "fils-de-mance", "type": "trait", "text": "Le fils de Mance est un garçon sans nom, selon la coutume sauvageonne, que les frères noirs appellent le petit prince.", "quote": "le petit prince"},
-  {"subject": "jon-snow", "type": "trait", "text": "Jon sourit tristement, a une cicatrice près de l'œil et pleure Ygrid et ses frères.", "quote": "Il pleure sa sauvageonne, et il pleure ses frères."},
-  {"subject": "jon-snow", "type": "événement", "text": "Après la déroute des sauvageons, Jon a protégé Val et le bébé contre des pillards jusqu'à l'arrivée des patrouilleurs.", "quote": "Je n'ai rien fait d'autre que protéger Val et le poupon contre des pillards"},
-  {"subject": "jon-snow", "type": "statut", "text": "Bowen Marsh l'a relevé de toutes ses fonctions de peur qu'il ne soit encore un tourne-casaque.", "quote": "Marsh m'a relevé de toutes mes fonctions"},
-  {"subject": "jon-snow", "type": "événement", "text": "Jon s'entraîne beaucoup et forme la bleusaille, faute de maître d'armes à Châteaunoir.", "quote": "Jon avait-il pris sur lui de travailler avec la bleusaille"},
-  {"subject": "jon-snow", "type": "rumeur", "text": "Jon prédit que Janos Slynt sera élu lord Commandant, disant que cela se prépare depuis des jours.", "quote": "Voilà des jours que c'est en train de se faire."},
-  {"subject": "alliser-thorne", "type": "rumeur", "text": "Selon Jon, ser Alliser répand que Jon n'a pas tué Mance parce qu'ils étaient de mèche et qu'il n'a tiré l'épée que pour défendre des ennemis.", "quote": "Je n'ai pas réussi à tuer Mance Rayder parce que nous étions de mèche"},
-  {"subject": "alliser-thorne", "type": "statut", "text": "Ser Alliser, noble chevalier détesté de la plupart de ses élèves, s'est retiré de l'élection pour soutenir Janos Slynt.", "quote": "il s'était retiré pour appuyer la candidature de lord Janos Slynt"},
-  {"subject": "alliser-thorne", "type": "relation", "text": "Pyp le voit chuchoter avec Othell Yarwick au souper.", "quote": "le ser Alliser qui te fait des chuchoteries avec Othell Yarwick"},
-  {"subject": "mance-rayder", "type": "statut", "text": "Mance a été capturé par les hommes de Stannis ; on lui a tué un millier de ses meilleurs guerriers.", "quote": "Mance Rayder a été fait prisonnier, on lui a tué un millier de ses meilleurs guerriers, Harma la Truffe incluse."},
-  {"subject": "harma-la-truffe", "type": "statut", "text": "Harma la Truffe est morte dans la bataille.", "quote": "Harma la Truffe incluse."},
-  {"subject": "stannis", "type": "événement", "text": "Stannis a débarqué ses chevaliers à Fort Levant ; ils ont écrasé les sauvageons ; son armée occupe Châteaunoir.", "quote": "Stannis a débarqué ses chevaliers à Fort Levant"},
-  {"subject": "stannis", "type": "statut", "text": "Stannis tient bien ses hommes : peu de sauvageonnes ont été violées, et les coupables ont été châtrés.", "quote": "Le roi Stannis tient bien ses hommes en main"},
-  {"subject": "melisandre", "type": "rumeur", "text": "Mélisandre est la seule femme que Stannis ait amenée ; on dit qu'elle a brûlé un homme à Peyredragon pour avoir des vents favorables.", "quote": "On dit qu'elle a brûlé vif un type, à Peyredragon"},
-  {"subject": "melisandre", "type": "rumeur", "text": "Selon Grenn, Mélisandre a donné à Stannis une épée magique, Illumination, qui luit.", "quote": "c'est encore elle qui lui a filé son épée magique"},
-  {"subject": "melisandre", "type": "rumeur", "text": "Selon les gens de la reine, la femme rouge veut donner Mance au feu quand il sera rétabli.", "quote": "la femme rouge veut donner Mance au feu"},
-  {"subject": "selyse", "type": "relation", "text": "La reine, sa fille et la flotte sont restées à Fort Levant.", "quote": "Stannis l'a laissée à Fort Levant, avec leur fille et sa flotte."},
-  {"subject": "hommes-de-la-reine", "type": "trait", "text": "Les gens de la reine portent un cœur ardent sur leur vareuse et sont d'une ferveur bigote envers Mélisandre et le Maître de la Lumière.", "quote": "poussaient la ferveur à l'endroit de leur Mélisandre d'Asshaï et de son Maître de la Lumière jusqu'à la bigoterie"},
-  {"subject": "gens-du-roi", "type": "trait", "text": "Les gens du roi sont aussi truculents et impies que tous les soudards.", "quote": "Eux se montraient aussi truculents et impies que tous les soudards du monde"},
-  {"subject": "bowen-marsh", "type": "événement", "text": "Bowen Marsh, la tête pansée, retire sa candidature et demande à tous de soutenir lord Janos, ancien commandant des manteaux d'or.", "quote": "je vous prierai de retirer mon nom de cette élection"},
-  {"subject": "janos-slynt", "type": "statut", "text": "Le nombre de voix de lord Janos progresse jour après jour.", "quote": "Seul lord Janos grimpait jour après jour et jour après jour."},
-  {"subject": "denys-mallister", "type": "statut", "text": "Ser Denys, qui a ramené les rescapés de l'affaire du pont des Crânes avec Bowen Marsh, est en tête du scrutin avec 213 voix, avant de redescendre à 203.", "quote": "Ser Denys Mallister venait en tête, avec deux cent treize suffrages"},
-  {"subject": "cotter-pyke", "type": "événement", "text": "Cotter Pyke a fait emprunter aux chevaliers de Stannis les itinéraires de patrouilleurs pour surprendre les sauvageons.", "quote": "Cotter Pyke leur a fait emprunter des itinéraires de patrouilleurs"},
-  {"subject": "othell-yarwick", "type": "statut", "text": "Othell Yarwick est candidat et totalise soixante-douze voix au décompte de Sam.", "quote": "Soixante-douze pour Othell Yarwick."},
-  {"subject": "hobb-trois-doigts", "type": "statut", "text": "Hobb a des voix et a promis du gigot de mammouth rôti peut-être pour en gagner.", "quote": "Hobb Trois-Doigts leur avait promis pour ce soir du gigot de mammouth rôti"},
-  {"subject": "eddison-tallett", "type": "événement", "text": "Edd dit qu'il ferait un épouvantable lord Commandant, comme les autres candidats.", "quote": "je ferais indiscutablement un épouvantable lord Commandant"},
-  {"subject": "pyp", "type": "relation", "text": "Pyp accueille Sam en l'appelant Sam l'Égorgeur et plaisante ; Grenn l'étreint.", "quote": "v'là Sam l'Égorgeur qu'a quitté sa tombe"},
-  {"subject": "mestre-aemon", "type": "événement", "text": "Mestre Aemon trie les jetons du scrutin ; Jon n'a pas voté ; il juge que dix jours n'ont rien d'excessif.", "quote": "Il fallut une fois près de deux ans pour aboutir, et quelque sept cents tours de scrutin."},
-  {"subject": "clydas", "type": "événement", "text": "Clydas donne cent soixante-huit voix à Pyke dans son décompte.", "quote": "Moi, j'ai cent soixante-huit pour Pyke, dit Clydas."},
-  {"subject": "craster", "type": "relation", "text": "Selon Sam, Craster est le véritable père de l'enfant de Vère.", "quote": "Craster est son véritable père."},
-  {"subject": "randyll-tarly", "type": "relation", "text": "Le père de Sam a rallié la maison Tarly à la cause de Tommen et croyait que Sam mourrait puceau.", "quote": "son père avait rallié la maison Tarly à la cause du mouflet juché sur le Trône de Fer"},
-  {"subject": "tommen-baratheon", "type": "statut", "text": "Ni Joffrey ni Tommen n'ont secouru la Garde malgré ses appels.", "quote": "ni le roi Joffrey ni le petit roi Tommen n'avaient bougé leurs fesses pour secourir la Garde"},
-  {"subject": "bran-stark", "type": "statut", "text": "Sam sait que Bran est vivant, avec des amis, et qu'il va au nord retrouver la corneille à trois yeux.", "quote": "retrouver la corneille à trois yeux, tout au fond de la forêt hantée"},
-  {"subject": "jojen-reed", "type": "relation", "text": "Sam a juré le silence à Jojen Reed.", "quote": "ce déconcertant de Jojen Reed"},
-  {"subject": "cavalier-a-l-orignac", "type": "relation", "text": "Mains-froides a fait jurer à Sam de se taire, pour que personne ne les pourchasse.", "quote": "Il ne faudrait pour rien au monde que l'on nous pourchasse."},
-  {"subject": "donal-noye", "type": "statut", "text": "Donal Noye est mort.", "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"},
-  {"subject": "rast", "type": "statut", "text": "Rast est mort.", "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"},
-  {"subject": "sourd-dick-follard", "type": "statut", "text": "Sourd-Dick est mort.", "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"},
-  {"subject": "alyn-le-rouge", "type": "statut", "text": "Alyn le Rouge est mort.", "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"},
-  {"subject": "watt-de-lonlac", "type": "statut", "text": "Watt de Lonlac est mort d'une hache dans le crâne au pont des Crânes.", "quote": "Il était déjà mort, avec cette hache en plein crâne."},
-  {"subject": "ser-endrew-torth", "type": "statut", "text": "Ser Endrew est mort, et Châteaunoir n'a plus de maître d'armes.", "quote": "Ser Endrew étant mort et ser Alliser s'en fichant éperdument"}
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "Sam a pleuré en retrouvant ses frères au retour de Fort-Nox, par Noirlac et Porte Reine, et de Craster.",
+   "quote": "pour craquer comme une mauviette en fondant en larmes"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "relation",
+   "text": "Sam aime Vère, mais veut l'envoyer à Corcolline, où elle dirait que l'enfant est le sien.",
+   "quote": "je pourrais l'envoyer à Corcolline"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Sam a juré trois fois, à Bran, à Jojen et à Mains-froides, de garder le secret sur le fait que Bran est vivant.",
+   "quote": "À trois reprises, il avait juré de garder inviolablement le secret"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "On l'appelle Sam l'Égorgeur pour avoir tué un Autre, mais il répète que c'est le verredragon qui l'a eu.",
+   "quote": "c'est le verredragon qui l'a eu"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Sam compte les jetons du scrutin avec Clydas pour mestre Aemon.",
+   "quote": "Sam et Clydas dénombraient le contenu des piles"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Sam estime qu'il faut convaincre Mallister ou Pyke de soutenir l'autre, mais se juge trop lâche pour le faire.",
+   "quote": "si je n'étais trop lâche pour les affronter"
+  },
+  {
+   "subject": "vere",
+   "type": "relation",
+   "text": "Vère allaite le fils de Mance en plus du sien ; Jon note que la fille de Craster nourrit le fils de Mance.",
+   "quote": "Il est plus goulu que le mien."
+  },
+  {
+   "subject": "vere",
+   "type": "relation",
+   "text": "Vère a dit à Sam qu'elle lui tiendrait lieu d'épouse, mais Sam lui a parlé de ses vœux.",
+   "quote": "Vère disait qu'elle me tiendrait lieu d'épouse"
+  },
+  {
+   "subject": "val",
+   "type": "trait",
+   "text": "Val est blonde ; les frères noirs la surnomment la princesse sauvageonne ; elle veut présenter à Mance son fils.",
+   "quote": "Je veux lui présenter son fils."
+  },
+  {
+   "subject": "fils-de-mance",
+   "type": "trait",
+   "text": "Le fils de Mance est un garçon sans nom, selon la coutume sauvageonne, que les frères noirs appellent le petit prince.",
+   "quote": "le petit prince"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Jon sourit tristement, a une cicatrice près de l'œil et pleure Ygrid et ses frères.",
+   "quote": "Il pleure sa sauvageonne, et il pleure ses frères."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Après la déroute des sauvageons, Jon a protégé Val et le bébé contre des pillards jusqu'à l'arrivée des patrouilleurs.",
+   "quote": "Je n'ai rien fait d'autre que protéger Val et le poupon contre des pillards"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Bowen Marsh l'a relevé de toutes ses fonctions de peur qu'il ne soit encore un tourne-casaque.",
+   "quote": "Marsh m'a relevé de toutes mes fonctions"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Jon s'entraîne beaucoup et forme la bleusaille, faute de maître d'armes à Châteaunoir.",
+   "quote": "Jon avait-il pris sur lui de travailler avec la bleusaille"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "rumeur",
+   "text": "Jon prédit que Janos Slynt sera élu lord Commandant, disant que cela se prépare depuis des jours.",
+   "quote": "Voilà des jours que c'est en train de se faire."
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "rumeur",
+   "text": "Selon Jon, ser Alliser répand que Jon n'a pas tué Mance parce qu'ils étaient de mèche et qu'il n'a tiré l'épée que pour défendre des ennemis.",
+   "quote": "Je n'ai pas réussi à tuer Mance Rayder parce que nous étions de mèche"
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "statut",
+   "text": "Ser Alliser, noble chevalier détesté de la plupart de ses élèves, s'est retiré de l'élection pour soutenir Janos Slynt.",
+   "quote": "il s'était retiré pour appuyer la candidature de lord Janos Slynt"
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "relation",
+   "text": "Pyp le voit chuchoter avec Othell Yarwick au souper.",
+   "quote": "le ser Alliser qui te fait des chuchoteries avec Othell Yarwick"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "statut",
+   "text": "Mance a été capturé par les hommes de Stannis ; on lui a tué un millier de ses meilleurs guerriers.",
+   "quote": "Mance Rayder a été fait prisonnier, on lui a tué un millier de ses meilleurs guerriers, Harma la Truffe incluse."
+  },
+  {
+   "subject": "harma-la-truffe",
+   "type": "statut",
+   "text": "Harma la Truffe est morte dans la bataille.",
+   "quote": "Harma la Truffe incluse."
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Stannis a débarqué ses chevaliers à Fort Levant ; ils ont écrasé les sauvageons ; son armée occupe Châteaunoir.",
+   "quote": "Stannis a débarqué ses chevaliers à Fort Levant"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Stannis tient bien ses hommes : peu de sauvageonnes ont été violées, et les coupables ont été châtrés.",
+   "quote": "Le roi Stannis tient bien ses hommes en main"
+  },
+  {
+   "subject": "melisandre",
+   "type": "rumeur",
+   "text": "Mélisandre est la seule femme que Stannis ait amenée ; on dit qu'elle a brûlé un homme à Peyredragon pour avoir des vents favorables.",
+   "quote": "On dit qu'elle a brûlé vif un type, à Peyredragon"
+  },
+  {
+   "subject": "melisandre",
+   "type": "rumeur",
+   "text": "Selon Grenn, Mélisandre a donné à Stannis une épée magique, Illumination, qui luit.",
+   "quote": "c'est encore elle qui lui a filé son épée magique"
+  },
+  {
+   "subject": "melisandre",
+   "type": "rumeur",
+   "text": "Selon les gens de la reine, la femme rouge veut donner Mance au feu quand il sera rétabli.",
+   "quote": "la femme rouge veut donner Mance au feu"
+  },
+  {
+   "subject": "selyse",
+   "type": "relation",
+   "text": "La reine, sa fille et la flotte sont restées à Fort Levant.",
+   "quote": "Stannis l'a laissée à Fort Levant, avec leur fille et sa flotte."
+  },
+  {
+   "subject": "hommes-de-la-reine",
+   "type": "trait",
+   "text": "Les gens de la reine portent un cœur ardent sur leur vareuse et sont d'une ferveur bigote envers Mélisandre et le Maître de la Lumière.",
+   "quote": "poussaient la ferveur à l'endroit de leur Mélisandre d'Asshaï et de son Maître de la Lumière jusqu'à la bigoterie"
+  },
+  {
+   "subject": "gens-du-roi",
+   "type": "trait",
+   "text": "Les gens du roi sont aussi truculents et impies que tous les soudards.",
+   "quote": "Eux se montraient aussi truculents et impies que tous les soudards du monde"
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "événement",
+   "text": "Bowen Marsh, la tête pansée, retire sa candidature et demande à tous de soutenir lord Janos, ancien commandant des manteaux d'or.",
+   "quote": "je vous prierai de retirer mon nom de cette élection"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "statut",
+   "text": "Le nombre de voix de lord Janos progresse jour après jour.",
+   "quote": "Seul lord Janos grimpait jour après jour et jour après jour."
+  },
+  {
+   "subject": "denys-mallister",
+   "type": "statut",
+   "text": "Ser Denys, qui a ramené les rescapés de l'affaire du pont des Crânes avec Bowen Marsh, est en tête du scrutin avec 213 voix, avant de redescendre à 203.",
+   "quote": "Ser Denys Mallister venait en tête, avec deux cent treize suffrages"
+  },
+  {
+   "subject": "cotter-pyke",
+   "type": "événement",
+   "text": "Cotter Pyke a fait emprunter aux chevaliers de Stannis les itinéraires de patrouilleurs pour surprendre les sauvageons.",
+   "quote": "Cotter Pyke leur a fait emprunter des itinéraires de patrouilleurs"
+  },
+  {
+   "subject": "othell-yarwick",
+   "type": "statut",
+   "text": "Othell Yarwick est candidat et totalise soixante-douze voix au décompte de Sam.",
+   "quote": "Soixante-douze pour Othell Yarwick."
+  },
+  {
+   "subject": "hobb-trois-doigts",
+   "type": "statut",
+   "text": "Hobb a des voix et a promis du gigot de mammouth rôti peut-être pour en gagner.",
+   "quote": "Hobb Trois-Doigts leur avait promis pour ce soir du gigot de mammouth rôti"
+  },
+  {
+   "subject": "eddison-tallett",
+   "type": "événement",
+   "text": "Edd dit qu'il ferait un épouvantable lord Commandant, comme les autres candidats.",
+   "quote": "je ferais indiscutablement un épouvantable lord Commandant"
+  },
+  {
+   "subject": "pyp",
+   "type": "relation",
+   "text": "Pyp accueille Sam en l'appelant Sam l'Égorgeur et plaisante ; Grenn l'étreint.",
+   "quote": "v'là Sam l'Égorgeur qu'a quitté sa tombe"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "événement",
+   "text": "Mestre Aemon trie les jetons du scrutin ; Jon n'a pas voté ; il juge que dix jours n'ont rien d'excessif.",
+   "quote": "Il fallut une fois près de deux ans pour aboutir, et quelque sept cents tours de scrutin."
+  },
+  {
+   "subject": "clydas",
+   "type": "événement",
+   "text": "Clydas donne cent soixante-huit voix à Pyke dans son décompte.",
+   "quote": "Moi, j'ai cent soixante-huit pour Pyke, dit Clydas."
+  },
+  {
+   "subject": "craster",
+   "type": "relation",
+   "text": "Selon Sam, Craster est le véritable père de l'enfant de Vère.",
+   "quote": "Craster est son véritable père."
+  },
+  {
+   "subject": "randyll-tarly",
+   "type": "relation",
+   "text": "Le père de Sam a rallié la maison Tarly à la cause de Tommen et croyait que Sam mourrait puceau.",
+   "quote": "son père avait rallié la maison Tarly à la cause du mouflet juché sur le Trône de Fer"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "statut",
+   "text": "Ni Joffrey ni Tommen n'ont secouru la Garde malgré ses appels.",
+   "quote": "ni le roi Joffrey ni le petit roi Tommen n'avaient bougé leurs fesses pour secourir la Garde"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Sam sait que Bran est vivant, avec des amis, et qu'il va au nord retrouver la corneille à trois yeux.",
+   "quote": "retrouver la corneille à trois yeux, tout au fond de la forêt hantée"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "relation",
+   "text": "Sam a juré le silence à Jojen Reed.",
+   "quote": "ce déconcertant de Jojen Reed"
+  },
+  {
+   "subject": "cavalier-a-l-orignac",
+   "type": "relation",
+   "text": "Mains-froides a fait jurer à Sam de se taire, pour que personne ne les pourchasse.",
+   "quote": "Il ne faudrait pour rien au monde que l'on nous pourchasse."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "statut",
+   "text": "Donal Noye est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "subject": "rast",
+   "type": "statut",
+   "text": "Rast est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "subject": "sourd-dick-follard",
+   "type": "statut",
+   "text": "Sourd-Dick est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "subject": "alyn-le-rouge",
+   "type": "statut",
+   "text": "Alyn le Rouge est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "subject": "watt-de-lonlac",
+   "type": "statut",
+   "text": "Watt de Lonlac est mort d'une hache dans le crâne au pont des Crânes.",
+   "quote": "Il était déjà mort, avec cette hache en plein crâne."
+  },
+  {
+   "subject": "ser-endrew-torth",
+   "type": "statut",
+   "text": "Ser Endrew est mort, et Châteaunoir n'a plus de maître d'armes.",
+   "quote": "Ser Endrew étant mort et ser Alliser s'en fichant éperdument"
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "La bannière d'or frappée d'un cerf noir est l'étendard royal de la maison Baratheon.", "quote": "celui d'or frappé d'un cerf noir, c'est l'étendard royal de la maison Baratheon"},
-  {"id": "florent", "fact": "Le renard aux guirlandes est l'emblème Florent.", "quote": "Le renard aux guirlandes est l'emblème Florent."},
-  {"id": "estremont", "fact": "La tortue désigne Estremont.", "quote": "La tortue désigne Estremont"},
-  {"id": "bar-emmon", "fact": "L'espadon est l'emblème de Bar Emmon.", "quote": "l'espadon, lui, c'est Bar Emmon"},
-  {"id": "wensington", "fact": "Les trompettes croisées sont l'emblème Wensington.", "quote": "les trompettes croisées Wensington"}
+  {
+   "id": "baratheon",
+   "fact": "La bannière d'or frappée d'un cerf noir est l'étendard royal de la maison Baratheon.",
+   "quote": "celui d'or frappé d'un cerf noir, c'est l'étendard royal de la maison Baratheon"
+  },
+  {
+   "id": "florent",
+   "fact": "Le renard aux guirlandes est l'emblème Florent.",
+   "quote": "Le renard aux guirlandes est l'emblème Florent."
+  },
+  {
+   "id": "estremont",
+   "fact": "La tortue désigne Estremont.",
+   "quote": "La tortue désigne Estremont"
+  },
+  {
+   "id": "bar-emmon",
+   "fact": "L'espadon est l'emblème de Bar Emmon.",
+   "quote": "l'espadon, lui, c'est Bar Emmon"
+  },
+  {
+   "id": "wensington",
+   "fact": "Les trompettes croisées sont l'emblème Wensington.",
+   "quote": "les trompettes croisées Wensington"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Jon ne rêve plus de Fantôme ; il rêve de cryptes et de rois de pierre, et entend des voix de Robb et de son père comme à travers un banquet.", "quote": "Je rêve uniquement de cryptes et de nos rois de pierre sur leurs trônes"}
+  {
+   "text": "Jon ne rêve plus de Fantôme ; il rêve de cryptes et de rois de pierre, et entend des voix de Robb et de son père comme à travers un banquet.",
+   "quote": "Je rêve uniquement de cryptes et de nos rois de pierre sur leurs trônes"
+  }
  ],
  "reader_inferences": [
-  {"text": "Le sauveur de Sam, les amis de Bran et Jojen semblent ne faire qu'un groupe voyageant vers le nord ; Sam a juré de ne pas révéler que Bran est vivant.", "subjects": ["samwell-tarly", "bran-stark"], "evidence": ["B3C75"], "note": "Sam y fait seulement allusion."}
+  {
+   "text": "Le sauveur de Sam, les amis de Bran et Jojen semblent ne faire qu'un groupe voyageant vers le nord ; Sam a juré de ne pas révéler que Bran est vivant.",
+   "subjects": [
+    "bran-stark",
+    "samwell-tarly"
+   ],
+   "evidence": [
+    "B3C75"
+   ],
+   "note": "Sam y fait seulement allusion."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "vere",
+   "rel": "parent",
+   "b": "enfant-de-vere",
+   "text": "Le petit de Vère est le fils de Vère.",
+   "quote": "Il est plus goulu que le mien."
+  },
+  {
+   "a": "craster",
+   "rel": "parent",
+   "b": "enfant-de-vere",
+   "text": "Craster est le véritable père de l'enfant de Vère.",
+   "quote": "Craster est son véritable père."
+  },
+  {
+   "a": "craster",
+   "rel": "parent",
+   "b": "vere",
+   "text": "Vère est la fille de Craster.",
+   "quote": "Il est plus goulu que le mien."
+  },
+  {
+   "a": "randyll-tarly",
+   "rel": "parent",
+   "b": "samwell-tarly",
+   "text": "Lord Randyll est le père de Sam.",
+   "quote": "son père avait rallié la maison Tarly à la cause du mouflet juché sur le Trône de Fer"
+  },
+  {
+   "a": "mance-rayder",
+   "rel": "parent",
+   "b": "fils-de-mance",
+   "text": "Le fils de Mance est son fils nouveau-né.",
+   "quote": "le petit prince"
+  }
+ ]
 }

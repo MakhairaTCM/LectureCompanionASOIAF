@@ -7,111 +7,633 @@
  "summary_short": "Envoyé par Slynt et Thorne comme émissaire auprès de Mance Rayder, avec ordre de le tuer, Jon apprend que le roi-d'au-delà-du-Mur possède le Cor de l'Hiver. Pendant leur entretien, une armée surgit et attaque le camp sauvageon au cri de « Stannis ».",
  "summary": "Jon descend du haut du Mur dans la cage, après quatre jours passés dans une cellule de glace. Janos Slynt et ser Alliser Thorne l'ont choisi comme émissaire auprès de Mance Rayder, avec pour mission cachée de le tuer. Au pied du Mur, Tormund l'accueille, trinque à la mémoire des morts et le conduit au camp. Mance le reçoit sous sa tente, devant Della près d'accoucher et sa sœur Val, et lui montre le Cor de l'Hiver. Il explique qu'il pourrait enlever les châteaux du Mur mais veut épargner le sang de son peuple, que les Autres menacent. Il offre le cor aux hommes de la Garde s'ils laissent passer le peuple libre, sinon Tormund le sonnera dans trois jours. La conversation est interrompue par un cor d'éclaireur annonçant une armée qui approche par l'est. Varamyr voit des bannières d'or, puis s'effondre en hurlant tandis que son aigle prend feu. Mance charge à la tête de ses hommes, la bataille tourne en déroute et les assaillants crient le nom de Stannis. Jon rentre dans la tente.",
  "locations": [
-  {"place_id": "le-mur", "name": "le Mur", "role": "principal", "precision": "exacte", "quote": "Il enfilait le haut du Mur avec des hululements stridents"},
-  {"place_id": "champ-de-carnage-sous-le-mur", "name": "le champ de carnage", "role": "principal", "precision": "zone", "quote": "Au-delà du champ de carnage se discernait le clignotement d'innombrables feux de camp"},
-  {"place_id": "camp-sauvageon-devant-le-mur", "name": "le camp sauvageon", "role": "principal", "precision": "zone", "quote": "Rien que de familier dans l'aspect du camp sauvageon"},
-  {"place_id": "tente-de-mance-rayder", "name": "la tente de Mance Rayder", "role": "principal", "precision": "exacte", "quote": "la tente en fourrures blanches de Mance Rayder était néanmoins dressée"},
-  {"place_id": "cellule-de-glace-chateaunoir", "name": "la cellule de glace", "role": "souvenir", "precision": "exacte", "quote": "une cellule de cinq pieds sur cinq et haute de cinq"},
-  {"place_id": "tour-du-roi-chateaunoir", "name": "la tour du Roi", "role": "souvenir", "precision": "exacte", "quote": "pour l'emmener à la tour du Roi comparaître une nouvelle fois"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "mentionné", "precision": "exacte", "quote": "J'ai poussé la garnison de Châteaunoir à s'éloigner"},
-  {"place_id": "fort-levant", "name": "Fort Levant", "role": "mentionné", "precision": "exacte", "quote": "combien d'hommes sont arrivés de Fort Levant"},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "Il me serait également possible d'enlever Tour Ombreuse"},
-  {"place_id": "baie-des-phoques", "name": "la baie des Phoques", "role": "mentionné", "precision": "zone", "quote": "contourner Fort Levant par la baie des Phoques"},
-  {"place_id": "longtertre", "name": "Longtertre", "role": "souvenir", "precision": "zone", "quote": "il a pincé le seigneur des Os à Longtertre"},
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing des Premiers Hommes", "role": "souvenir", "precision": "exacte", "quote": "Tu as vu le Poing des Premiers Hommes"},
-  {"place_id": "crocgivre", "name": "les Crocgivre", "role": "souvenir", "precision": "zone", "quote": "avait dit Qhorin Mimain dans les Crocgivre"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "dans les ruines de Winterfell"},
-  {"place_id": "bois-aux-loups", "name": "le Bois-aux-Loups", "role": "mentionné", "precision": "zone", "quote": "Des cannibales dans le Bois-aux-Loups"},
-  {"place_id": "blancport", "name": "Blancport", "role": "mentionné", "precision": "exacte", "quote": "des orfèvres de Blancport"},
-  {"place_id": "les-roches", "name": "les Roches", "role": "mentionné", "precision": "zone", "quote": "les poissonnières des Roches"}
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il enfilait le haut du Mur avec des hululements stridents"
+  },
+  {
+   "place_id": "champ-de-carnage-sous-le-mur",
+   "name": "le champ de carnage",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Au-delà du champ de carnage se discernait le clignotement d'innombrables feux de camp"
+  },
+  {
+   "place_id": "camp-sauvageon-devant-le-mur",
+   "name": "le camp sauvageon",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Rien que de familier dans l'aspect du camp sauvageon"
+  },
+  {
+   "place_id": "tente-de-mance-rayder",
+   "name": "la tente de Mance Rayder",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "la tente en fourrures blanches de Mance Rayder était néanmoins dressée"
+  },
+  {
+   "place_id": "cellule-de-glace-chateaunoir",
+   "name": "la cellule de glace",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "une cellule de cinq pieds sur cinq et haute de cinq"
+  },
+  {
+   "place_id": "tour-du-roi-chateaunoir",
+   "name": "la tour du Roi",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "pour l'emmener à la tour du Roi comparaître une nouvelle fois"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "J'ai poussé la garnison de Châteaunoir à s'éloigner"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort Levant",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "combien d'hommes sont arrivés de Fort Levant"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il me serait également possible d'enlever Tour Ombreuse"
+  },
+  {
+   "place_id": "baie-des-phoques",
+   "name": "la baie des Phoques",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "contourner Fort Levant par la baie des Phoques"
+  },
+  {
+   "place_id": "longtertre",
+   "name": "Longtertre",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "il a pincé le seigneur des Os à Longtertre"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Tu as vu le Poing des Premiers Hommes"
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "avait dit Qhorin Mimain dans les Crocgivre"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans les ruines de Winterfell"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "le Bois-aux-Loups",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Des cannibales dans le Bois-aux-Loups"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "des orfèvres de Blancport"
+  },
+  {
+   "place_id": "les-roches",
+   "name": "les Roches",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les poissonnières des Roches"
+  }
  ],
- "movement": {"character": "jon-snow", "from": "le-mur", "to": "camp-sauvageon-devant-le-mur", "note": "Jon descend du haut du Mur dans la cage, traverse le champ de carnage et gagne le camp sauvageon avec Tormund."},
+ "movement": {
+  "character": "jon-snow",
+  "from": "le-mur",
+  "to": "camp-sauvageon-devant-le-mur",
+  "note": "Jon descend du haut du Mur dans la cage, traverse le champ de carnage et gagne le camp sauvageon avec Tormund."
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, envoyé comme émissaire"},
-  {"id": "janos-slynt", "name": "Janos Slynt", "present": true, "role": "commande à Châteaunoir"},
-  {"id": "alliser-thorne", "name": "ser Alliser Thorne", "present": true, "role": "frère de la Garde de Nuit"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": false, "role": "défend Jon, évoqué"},
-  {"id": "cotter-pyke", "name": "Cotter Pyke", "present": false, "role": "commandant de Fort Levant, évoqué"},
-  {"id": "tormund", "name": "Tormund Fléau-d'Ogres", "present": true, "role": "chef sauvageon"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": true, "role": "roi-d'au-delà-du-Mur"},
-  {"id": "harma-la-truffe", "name": "Harma la Truffe", "present": true, "role": "chef de razzieurs"},
-  {"id": "varamyr-sixpeaux", "name": "Varamyr Sixpeaux", "present": true, "role": "mutant, homme-bête"},
-  {"id": "della", "name": "Della", "present": true, "role": "épouse de Mance, près d'accoucher"},
-  {"id": "val", "name": "Val", "present": true, "role": "sœur de Della"},
-  {"id": "quenn", "name": "Quenn", "present": true, "role": "lieutenant de Mance"},
-  {"id": "corbeau-du-champ-de-carnage", "name": "un corbeau", "present": true, "role": "oiseau sur le champ de carnage"},
-  {"id": "ygrid", "name": "Ygrid", "present": false, "role": "morte, évoquée"},
-  {"id": "munda", "name": "Munda", "present": false, "role": "fille de Tormund"},
-  {"id": "toregg", "name": "Toregg", "present": false, "role": "fils de Tormund"},
-  {"id": "torwynd", "name": "Torwynd", "present": false, "role": "fils de Tormund"},
-  {"id": "echalas-ryk", "name": "Échalas Ryk", "present": false, "role": "évoqué"},
-  {"id": "mag-le-puissant", "name": "Mag le Puissant", "present": false, "role": "mort, évoqué"},
-  {"id": "donal-noye", "name": "Donal Noye", "present": false, "role": "forgeron mort, évoqué"},
-  {"id": "styr-le-magnar", "name": "le Magnar de Thenn", "present": false, "role": "mort, évoqué"},
-  {"id": "jarl", "name": "Jarl", "present": false, "role": "mort, évoqué"},
-  {"id": "joramun", "name": "Joramun", "present": false, "role": "évoqué"},
-  {"id": "qhorin", "name": "Qhorin Mimain", "present": false, "role": "mort, cité"},
-  {"id": "bowen-marsh", "name": "Bowen Marsh", "present": false, "role": "évoqué"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "dont le nom est crié par les assaillants"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, envoyé comme émissaire"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "Janos Slynt",
+   "present": true,
+   "role": "commande à Châteaunoir"
+  },
+  {
+   "id": "alliser-thorne",
+   "name": "ser Alliser Thorne",
+   "present": true,
+   "role": "frère de la Garde de Nuit"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "défend Jon, évoqué"
+  },
+  {
+   "id": "cotter-pyke",
+   "name": "Cotter Pyke",
+   "present": false,
+   "role": "commandant de Fort Levant, évoqué"
+  },
+  {
+   "id": "tormund",
+   "name": "Tormund Fléau-d'Ogres",
+   "present": true,
+   "role": "chef sauvageon"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": true,
+   "role": "roi-d'au-delà-du-Mur"
+  },
+  {
+   "id": "harma-la-truffe",
+   "name": "Harma la Truffe",
+   "present": true,
+   "role": "chef de razzieurs"
+  },
+  {
+   "id": "varamyr-sixpeaux",
+   "name": "Varamyr Sixpeaux",
+   "present": true,
+   "role": "mutant, homme-bête"
+  },
+  {
+   "id": "della",
+   "name": "Della",
+   "present": true,
+   "role": "épouse de Mance, près d'accoucher"
+  },
+  {
+   "id": "val",
+   "name": "Val",
+   "present": true,
+   "role": "sœur de Della"
+  },
+  {
+   "id": "quenn",
+   "name": "Quenn",
+   "present": true,
+   "role": "lieutenant de Mance"
+  },
+  {
+   "id": "corbeau-du-champ-de-carnage",
+   "name": "un corbeau",
+   "present": true,
+   "role": "oiseau sur le champ de carnage"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": false,
+   "role": "morte, évoquée"
+  },
+  {
+   "id": "munda",
+   "name": "Munda",
+   "present": false,
+   "role": "fille de Tormund"
+  },
+  {
+   "id": "toregg",
+   "name": "Toregg",
+   "present": false,
+   "role": "fils de Tormund"
+  },
+  {
+   "id": "torwynd",
+   "name": "Torwynd",
+   "present": false,
+   "role": "fils de Tormund"
+  },
+  {
+   "id": "echalas-ryk",
+   "name": "Échalas Ryk",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "mag-le-puissant",
+   "name": "Mag le Puissant",
+   "present": false,
+   "role": "mort, évoqué"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donal Noye",
+   "present": false,
+   "role": "forgeron mort, évoqué"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "le Magnar de Thenn",
+   "present": false,
+   "role": "mort, évoqué"
+  },
+  {
+   "id": "jarl",
+   "name": "Jarl",
+   "present": false,
+   "role": "mort, évoqué"
+  },
+  {
+   "id": "joramun",
+   "name": "Joramun",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "mort, cité"
+  },
+  {
+   "id": "bowen-marsh",
+   "name": "Bowen Marsh",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "dont le nom est crié par les assaillants"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "événement", "text": "Jon a été retenu quatre jours dans une cellule de glace sur ordre de ser Alliser, puis conduit devant Slynt.", "quote": "après quatre jours à croupir dans la glace"},
-  {"subject": "jon-snow", "type": "événement", "text": "Slynt et Thorne l'envoient comme émissaire auprès de Mance Rayder, avec pour mission réelle de le tuer ; Jon y voit un piège sans issue.", "quote": "On t'envoie pour que tu le tues."},
-  {"subject": "jon-snow", "type": "trait", "text": "Il porte une épée bâtarde, Grand-Griffe, et boite d'une blessure à la jambe causée par une flèche, peut-être d'Ygrid.", "quote": "Une flèche. Une d'Ygrid, je crois."},
-  {"subject": "jon-snow", "type": "relation", "text": "Jon ignore lequel de ses frères de la Garde a tué Ygrid et espère ne jamais l'apprendre.", "quote": "Il ignorait lequel d'entre eux et espérait bien ne jamais l'apprendre."},
-  {"subject": "jon-snow", "type": "rumeur", "text": "Selon Jon, Mance l'a soupçonné dès le premier regard et sa seule vue l'irritera.", "quote": "Mance m'a soupçonné dès le premier regard"},
-  {"subject": "jon-snow", "type": "événement", "text": "Quand le camp est attaqué, Jon retourne dans la tente de Mance, où se trouve le Cor de l'Hiver.", "quote": "Jon fit demi-tour et rentra dans la tente."},
-  {"subject": "janos-slynt", "type": "événement", "text": "Slynt dit qu'il ne peut pas pendre Jon, car mestre Aemon a écrit à Cotter Pyke qu'il n'est pas un tourne-casaque ; il lui donne une dernière chance.", "quote": "J'ai décidé de te donner une dernière chance de prouver que t'es aussi loyal que tu prétends"},
-  {"subject": "alliser-thorne", "type": "trait", "text": "Ser Alliser est jugé par Jon plus malin que Slynt.", "quote": "Thorne était de loin le plus malin des deux"},
-  {"subject": "alliser-thorne", "type": "rumeur", "text": "Selon ser Alliser, l'esprit de mestre Aemon a sombré comme sa vision.", "quote": "Son esprit a sombré comme sa vision."},
-  {"subject": "mestre-aemon", "type": "statut", "text": "Jon pense à lui comme à Aemon Targaryen, fils de roi, frère de roi, roi lui-même s'il l'avait voulu.", "quote": "Pour Aemon Targaryen, fils de roi, frère de roi, roi lui-même s'il l'avait voulu."},
-  {"subject": "mestre-aemon", "type": "événement", "text": "Mestre Aemon a écrit à Cotter Pyke pour défendre l'innocence de Jon.", "quote": "Il a écrit à Cotter Pyke"},
-  {"subject": "tormund", "type": "trait", "text": "Tormund est courtaud et trapu, avec des torques d'or aux bras et une barbe blanche jusqu'au torse.", "quote": "Des torques d'or miroitaient sur les bras épais"},
-  {"subject": "tormund", "type": "rumeur", "text": "Tormund prétend que les défenseurs du Mur ont tué deux cents sauvageons et une douzaine de géants, dont Mag.", "quote": "Deux cents morts, et une douzaine de géants."},
-  {"subject": "tormund", "type": "relation", "text": "Tormund est le père de Munda, Toregg et Torwynd et trinque avec Jon à Donal Noye, Mag le Puissant et Ygrid.", "quote": "Munda, ma petite pomme d'automne à moi."},
-  {"subject": "tormund", "type": "événement", "text": "Mance annonce que, si les hommes de la Garde refusent son offre, Tormund sonnera le Cor de l'Hiver dans trois jours, à l'aube.", "quote": "Tormund Fléau-d'Ogres sonnera le Cor de l'Hiver dans trois jours, à l'aube"},
-  {"subject": "munda", "type": "relation", "text": "Munda, fille de Tormund, a été prise sous sa tente par Échalas, auquel elle a mordu la lèvre et griffé le dos ; elle semble l'aimer bien.", "quote": "Elle, c'est mon propre sang, dit fièrement Tormund."},
-  {"subject": "toregg", "type": "trait", "text": "Toregg, fils de Tormund, ne s'est pas réveillé quand Munda a été prise.", "quote": "Toregg, il s'est même pas réveillé"},
-  {"subject": "torwynd", "type": "trait", "text": "Torwynd, fils de Tormund, est surnommé Torwynd Toutou.", "quote": "Torwynd Toutou"},
-  {"subject": "echalas-ryk", "type": "relation", "text": "Selon Tormund, Échalas a pris sa fille Munda sous sa tente, malgré la présence de ses frères.", "quote": "Ce salaud d'Échalas m'a fauché ma fille."},
-  {"subject": "ygrid", "type": "statut", "text": "Ygrid est morte au combat, lors de l'assaut d'un château ennemi, d'après Jon.", "quote": "Tu es morte en brave, au combat, lors de l'assaut d'un château ennemi."},
-  {"subject": "mag-le-puissant", "type": "statut", "text": "Mag est mort sous l'épée de Donal Noye, entré dans la porte et jamais ressorti.", "quote": "Il est mort sous l'épée d'un brave appelé Donal Noye."},
-  {"subject": "donal-noye", "type": "trait", "text": "Donal Noye est un forgeron manchot qui a tué Mag le Puissant.", "quote": "Un forgeron. Il n'avait qu'un bras."},
-  {"subject": "styr-le-magnar", "type": "statut", "text": "Selon Jon, un pan du Mur est tombé sur le Magnar de Thenn ; Tormund le décrit sans barbe, sans oreilles et sans poil.", "quote": "pas de barbe et pas d'oreilles"},
-  {"subject": "jarl", "type": "statut", "text": "Jarl est tombé en grimpant ; Val dit qu'il grimpait toujours trop vite.", "quote": "Il grimpait toujours trop vite."},
-  {"subject": "mance-rayder", "type": "événement", "text": "Mance montre à Jon le Cor de l'Hiver et offre de le donner à la Garde de Nuit si elle laisse passer le peuple libre ; sinon Tormund le sonnera dans trois jours.", "quote": "S'ils le font, je leur donnerai le Cor de l'Hiver, et le Mur tiendra jusqu'à la fin des temps."},
-  {"subject": "mance-rayder", "type": "trait", "text": "Mance dit qu'il n'a jamais porté couronne ni eu de trône, qu'il est de naissance vile et qu'il est son propre champion, bouffon et harpiste ; on ne devient pas roi-d'au-delà-du-Mur par naissance.", "quote": "On ne devient pas roi-d'au-delà-du-Mur parce que son papa l'était."},
-  {"subject": "mance-rayder", "type": "événement", "text": "Il avoue avoir menti à Jon sur le cor et ne lui avoir jamais fait confiance ; il avait tué les trois autres prétendants au titre de roi.", "quote": "Pour avoir ma confiance, encore faut-il la gagner."},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon Mance, plus les jours raccourcissent, plus les Autres sont forts, et ni les géants, ni les Thenns, ni lui n'ont pu leur tenir tête.", "quote": "Plus se raccourcissent les jours, plus se refroidissent les nuits, et plus ils deviennent forts, eux."},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Mance dit pouvoir prendre Fort Levant avec dix mille hommes sur des radeaux, enlever Tour Ombreuse et rouvrir les portes des châteaux abandonnés, mais préférer épargner le sang de son peuple.", "quote": "Il me serait possible de poursuivre ici l'assaut tout en envoyant dix mille hommes sur des radeaux"},
-  {"subject": "mance-rayder", "type": "événement", "text": "Il prend la tête de ses hommes pour affronter l'attaque et disparaît dans la mêlée, submergé par les chevaliers.", "quote": "la marée d'acier submergea le roi"},
-  {"subject": "bowen-marsh", "type": "rumeur", "text": "Selon Mance, Bowen Marsh a mordu à l'appât des raids et des attaques secondaires, éloignant la garnison de Châteaunoir.", "quote": "Bowen Marsh a gobé l'appât comme je savais qu'il allait le faire"},
-  {"subject": "cotter-pyke", "type": "rumeur", "text": "Selon Mance, Cotter Pyke a plus de tripes que de sens commun et aurait capturé le seigneur des Os à Longtertre.", "quote": "Cotter Pyke a toujours eu plus de tripes que de sens commun"},
-  {"subject": "della", "type": "trait", "text": "Della, épouse de Mance, est livide et en nage ; son terme approche.", "quote": "Le terme approche, pour Della"},
-  {"subject": "della", "type": "événement", "text": "Elle objecte qu'une fois le Mur effondré, rien n'arrêterait les Autres, et Mance la salue comme une véritable reine.", "quote": "C'est une femme sage que j'ai trouvée là. Une véritable reine."},
-  {"subject": "val", "type": "relation", "text": "Val est la sœur de Della ; elle a des yeux gris pâle et des cheveux de miel en natte.", "quote": "ses cheveux de miel noués en une natte épaisse"},
-  {"subject": "harma-la-truffe", "type": "événement", "text": "Harma veut tuer Jon pour avoir changé de côté, puis charge les patrouilleurs ; elle est tuée dans la déroute.", "quote": "la tête d'Harma s'agitait au bout d'une pique"},
-  {"subject": "varamyr-sixpeaux", "type": "trait", "text": "Varamyr est un petit homme chauve au regard de loup ; il a pour compagnons un lynx et deux loups gris.", "quote": "Varamyr n'était qu'un souriceau d'homme à regard de loup"},
-  {"subject": "varamyr-sixpeaux", "type": "rumeur", "text": "Varamyr affirme avoir pris l'aigle d'Orell, qui vit désormais en lui et déteste Jon, et pouvoir survoler le Mur avec des yeux d'aigle.", "quote": "Orell vit dedans moi, maintenant"},
-  {"subject": "varamyr-sixpeaux", "type": "événement", "text": "Il annonce l'arrivée d'hommes à cheval et de bannières d'or, puis s'effondre en convulsions tandis que son aigle prend feu dans le ciel.", "quote": "l'aigle s'embraser"},
-  {"subject": "quenn", "type": "événement", "text": "Mance charge Quenn de ramener les imbéciles à leur poste.", "quote": "Quenn, ramène-moi ces imbéciles au poste qui est le leur."},
-  {"subject": "corbeau-du-champ-de-carnage", "type": "trait", "text": "Un corbeau qui becquette des restes sur le champ de carnage crie le nom de Snow avant de s'envoler.", "quote": "Il releva la tête pour examiner l'intrus d'un air curieux."},
-  {"subject": "joramun", "type": "rumeur", "text": "Selon Mance, Joramun a sonné jadis le Cor de l'Hiver pour réveiller les géants du sommeil de la terre.", "quote": "Celui-là même que Joramun sonna jadis pour réveiller les géants du sommeil de la terre"},
-  {"subject": "qhorin", "type": "statut", "text": "Qhorin Mimain a dit aux Crocgivre que l'honneur compte moins que la sauvegarde du royaume.", "quote": "Notre honneur est aussi dépourvu de valeur que nos jours, quand il s'agit de sauvegarder le royaume"},
-  {"subject": "stannis", "type": "événement", "text": "Une armée de chevaliers et d'archers surgit par l'est et attaque le camp sauvageon ; les chevaliers crient le nom de Stannis.", "quote": "le nom qu'ils crièrent était"}
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Jon a été retenu quatre jours dans une cellule de glace sur ordre de ser Alliser, puis conduit devant Slynt.",
+   "quote": "après quatre jours à croupir dans la glace"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Slynt et Thorne l'envoient comme émissaire auprès de Mance Rayder, avec pour mission réelle de le tuer ; Jon y voit un piège sans issue.",
+   "quote": "On t'envoie pour que tu le tues."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il porte une épée bâtarde, Grand-Griffe, et boite d'une blessure à la jambe causée par une flèche, peut-être d'Ygrid.",
+   "quote": "Une flèche. Une d'Ygrid, je crois."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Jon ignore lequel de ses frères de la Garde a tué Ygrid et espère ne jamais l'apprendre.",
+   "quote": "Il ignorait lequel d'entre eux et espérait bien ne jamais l'apprendre."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "rumeur",
+   "text": "Selon Jon, Mance l'a soupçonné dès le premier regard et sa seule vue l'irritera.",
+   "quote": "Mance m'a soupçonné dès le premier regard"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Quand le camp est attaqué, Jon retourne dans la tente de Mance, où se trouve le Cor de l'Hiver.",
+   "quote": "Jon fit demi-tour et rentra dans la tente."
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Slynt dit qu'il ne peut pas pendre Jon, car mestre Aemon a écrit à Cotter Pyke qu'il n'est pas un tourne-casaque ; il lui donne une dernière chance.",
+   "quote": "J'ai décidé de te donner une dernière chance de prouver que t'es aussi loyal que tu prétends"
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "trait",
+   "text": "Ser Alliser est jugé par Jon plus malin que Slynt.",
+   "quote": "Thorne était de loin le plus malin des deux"
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "rumeur",
+   "text": "Selon ser Alliser, l'esprit de mestre Aemon a sombré comme sa vision.",
+   "quote": "Son esprit a sombré comme sa vision."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "statut",
+   "text": "Jon pense à lui comme à Aemon Targaryen, fils de roi, frère de roi, roi lui-même s'il l'avait voulu.",
+   "quote": "Pour Aemon Targaryen, fils de roi, frère de roi, roi lui-même s'il l'avait voulu."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "événement",
+   "text": "Mestre Aemon a écrit à Cotter Pyke pour défendre l'innocence de Jon.",
+   "quote": "Il a écrit à Cotter Pyke"
+  },
+  {
+   "subject": "tormund",
+   "type": "trait",
+   "text": "Tormund est courtaud et trapu, avec des torques d'or aux bras et une barbe blanche jusqu'au torse.",
+   "quote": "Des torques d'or miroitaient sur les bras épais"
+  },
+  {
+   "subject": "tormund",
+   "type": "rumeur",
+   "text": "Tormund prétend que les défenseurs du Mur ont tué deux cents sauvageons et une douzaine de géants, dont Mag.",
+   "quote": "Deux cents morts, et une douzaine de géants."
+  },
+  {
+   "subject": "tormund",
+   "type": "relation",
+   "text": "Tormund est le père de Munda, Toregg et Torwynd et trinque avec Jon à Donal Noye, Mag le Puissant et Ygrid.",
+   "quote": "Munda, ma petite pomme d'automne à moi."
+  },
+  {
+   "subject": "tormund",
+   "type": "événement",
+   "text": "Mance annonce que, si les hommes de la Garde refusent son offre, Tormund sonnera le Cor de l'Hiver dans trois jours, à l'aube.",
+   "quote": "Tormund Fléau-d'Ogres sonnera le Cor de l'Hiver dans trois jours, à l'aube"
+  },
+  {
+   "subject": "munda",
+   "type": "relation",
+   "text": "Munda, fille de Tormund, a été prise sous sa tente par Échalas, auquel elle a mordu la lèvre et griffé le dos ; elle semble l'aimer bien.",
+   "quote": "Elle, c'est mon propre sang, dit fièrement Tormund."
+  },
+  {
+   "subject": "toregg",
+   "type": "trait",
+   "text": "Toregg, fils de Tormund, ne s'est pas réveillé quand Munda a été prise.",
+   "quote": "Toregg, il s'est même pas réveillé"
+  },
+  {
+   "subject": "torwynd",
+   "type": "trait",
+   "text": "Torwynd, fils de Tormund, est surnommé Torwynd Toutou.",
+   "quote": "Torwynd Toutou"
+  },
+  {
+   "subject": "echalas-ryk",
+   "type": "relation",
+   "text": "Selon Tormund, Échalas a pris sa fille Munda sous sa tente, malgré la présence de ses frères.",
+   "quote": "Ce salaud d'Échalas m'a fauché ma fille."
+  },
+  {
+   "subject": "ygrid",
+   "type": "statut",
+   "text": "Ygrid est morte au combat, lors de l'assaut d'un château ennemi, d'après Jon.",
+   "quote": "Tu es morte en brave, au combat, lors de l'assaut d'un château ennemi."
+  },
+  {
+   "subject": "mag-le-puissant",
+   "type": "statut",
+   "text": "Mag est mort sous l'épée de Donal Noye, entré dans la porte et jamais ressorti.",
+   "quote": "Il est mort sous l'épée d'un brave appelé Donal Noye."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "trait",
+   "text": "Donal Noye est un forgeron manchot qui a tué Mag le Puissant.",
+   "quote": "Un forgeron. Il n'avait qu'un bras."
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "statut",
+   "text": "Selon Jon, un pan du Mur est tombé sur le Magnar de Thenn ; Tormund le décrit sans barbe, sans oreilles et sans poil.",
+   "quote": "pas de barbe et pas d'oreilles"
+  },
+  {
+   "subject": "jarl",
+   "type": "statut",
+   "text": "Jarl est tombé en grimpant ; Val dit qu'il grimpait toujours trop vite.",
+   "quote": "Il grimpait toujours trop vite."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Mance montre à Jon le Cor de l'Hiver et offre de le donner à la Garde de Nuit si elle laisse passer le peuple libre ; sinon Tormund le sonnera dans trois jours.",
+   "quote": "S'ils le font, je leur donnerai le Cor de l'Hiver, et le Mur tiendra jusqu'à la fin des temps."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "trait",
+   "text": "Mance dit qu'il n'a jamais porté couronne ni eu de trône, qu'il est de naissance vile et qu'il est son propre champion, bouffon et harpiste ; on ne devient pas roi-d'au-delà-du-Mur par naissance.",
+   "quote": "On ne devient pas roi-d'au-delà-du-Mur parce que son papa l'était."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Il avoue avoir menti à Jon sur le cor et ne lui avoir jamais fait confiance ; il avait tué les trois autres prétendants au titre de roi.",
+   "quote": "Pour avoir ma confiance, encore faut-il la gagner."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Mance, plus les jours raccourcissent, plus les Autres sont forts, et ni les géants, ni les Thenns, ni lui n'ont pu leur tenir tête.",
+   "quote": "Plus se raccourcissent les jours, plus se refroidissent les nuits, et plus ils deviennent forts, eux."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Mance dit pouvoir prendre Fort Levant avec dix mille hommes sur des radeaux, enlever Tour Ombreuse et rouvrir les portes des châteaux abandonnés, mais préférer épargner le sang de son peuple.",
+   "quote": "Il me serait possible de poursuivre ici l'assaut tout en envoyant dix mille hommes sur des radeaux"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Il prend la tête de ses hommes pour affronter l'attaque et disparaît dans la mêlée, submergé par les chevaliers.",
+   "quote": "la marée d'acier submergea le roi"
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "rumeur",
+   "text": "Selon Mance, Bowen Marsh a mordu à l'appât des raids et des attaques secondaires, éloignant la garnison de Châteaunoir.",
+   "quote": "Bowen Marsh a gobé l'appât comme je savais qu'il allait le faire"
+  },
+  {
+   "subject": "cotter-pyke",
+   "type": "rumeur",
+   "text": "Selon Mance, Cotter Pyke a plus de tripes que de sens commun et aurait capturé le seigneur des Os à Longtertre.",
+   "quote": "Cotter Pyke a toujours eu plus de tripes que de sens commun"
+  },
+  {
+   "subject": "della",
+   "type": "trait",
+   "text": "Della, épouse de Mance, est livide et en nage ; son terme approche.",
+   "quote": "Le terme approche, pour Della"
+  },
+  {
+   "subject": "della",
+   "type": "événement",
+   "text": "Elle objecte qu'une fois le Mur effondré, rien n'arrêterait les Autres, et Mance la salue comme une véritable reine.",
+   "quote": "C'est une femme sage que j'ai trouvée là. Une véritable reine."
+  },
+  {
+   "subject": "val",
+   "type": "relation",
+   "text": "Val est la sœur de Della ; elle a des yeux gris pâle et des cheveux de miel en natte.",
+   "quote": "ses cheveux de miel noués en une natte épaisse"
+  },
+  {
+   "subject": "harma-la-truffe",
+   "type": "événement",
+   "text": "Harma veut tuer Jon pour avoir changé de côté, puis charge les patrouilleurs ; elle est tuée dans la déroute.",
+   "quote": "la tête d'Harma s'agitait au bout d'une pique"
+  },
+  {
+   "subject": "varamyr-sixpeaux",
+   "type": "trait",
+   "text": "Varamyr est un petit homme chauve au regard de loup ; il a pour compagnons un lynx et deux loups gris.",
+   "quote": "Varamyr n'était qu'un souriceau d'homme à regard de loup"
+  },
+  {
+   "subject": "varamyr-sixpeaux",
+   "type": "rumeur",
+   "text": "Varamyr affirme avoir pris l'aigle d'Orell, qui vit désormais en lui et déteste Jon, et pouvoir survoler le Mur avec des yeux d'aigle.",
+   "quote": "Orell vit dedans moi, maintenant"
+  },
+  {
+   "subject": "varamyr-sixpeaux",
+   "type": "événement",
+   "text": "Il annonce l'arrivée d'hommes à cheval et de bannières d'or, puis s'effondre en convulsions tandis que son aigle prend feu dans le ciel.",
+   "quote": "l'aigle s'embraser"
+  },
+  {
+   "subject": "quenn",
+   "type": "événement",
+   "text": "Mance charge Quenn de ramener les imbéciles à leur poste.",
+   "quote": "Quenn, ramène-moi ces imbéciles au poste qui est le leur."
+  },
+  {
+   "subject": "corbeau-du-champ-de-carnage",
+   "type": "trait",
+   "text": "Un corbeau qui becquette des restes sur le champ de carnage crie le nom de Snow avant de s'envoler.",
+   "quote": "Il releva la tête pour examiner l'intrus d'un air curieux."
+  },
+  {
+   "subject": "joramun",
+   "type": "rumeur",
+   "text": "Selon Mance, Joramun a sonné jadis le Cor de l'Hiver pour réveiller les géants du sommeil de la terre.",
+   "quote": "Celui-là même que Joramun sonna jadis pour réveiller les géants du sommeil de la terre"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "statut",
+   "text": "Qhorin Mimain a dit aux Crocgivre que l'honneur compte moins que la sauvegarde du royaume.",
+   "quote": "Notre honneur est aussi dépourvu de valeur que nos jours, quand il s'agit de sauvegarder le royaume"
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Une armée de chevaliers et d'archers surgit par l'est et attaque le camp sauvageon ; les chevaliers crient le nom de Stannis.",
+   "quote": "le nom qu'ils crièrent était"
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Une grande bannière d'or martelé porte un cerf noir.", "quote": "sur lequel caracolait un cerf noir"},
-  {"id": "baratheon", "fact": "Une autre bannière jaune porte des banderoles frappées d'un cœur ardent.", "quote": "frappées d'un cœur ardent"}
+  {
+   "id": "baratheon",
+   "fact": "Une grande bannière d'or martelé porte un cerf noir.",
+   "quote": "sur lequel caracolait un cerf noir"
+  },
+  {
+   "id": "baratheon",
+   "fact": "Une autre bannière jaune porte des banderoles frappées d'un cœur ardent.",
+   "quote": "frappées d'un cœur ardent"
+  }
  ],
  "control": [
-  {"region": "au-dela-du-mur", "house": "peuple-libre", "holder": "mance-rayder", "text": "Mance est désigné comme roi-d'au-delà-du-Mur, roi du peuple libre.", "quote": "Le roi-d'au-delà-du-Mur attendait devant"}
+  {
+   "region": "au-dela-du-mur",
+   "house": "peuple-libre",
+   "holder": "mance-rayder",
+   "text": "Mance est désigné comme roi-d'au-delà-du-Mur, roi du peuple libre.",
+   "quote": "Le roi-d'au-delà-du-Mur attendait devant"
+  }
  ],
  "omens": [
-  {"text": "Selon les chansons, si Mance sonne le Cor de l'Hiver, le Mur s'effondrera.", "quote": "Si je sonne le Cor de l'Hiver, le Mur s'effondrera."}
+  {
+   "text": "Selon les chansons, si Mance sonne le Cor de l'Hiver, le Mur s'effondrera.",
+   "quote": "Si je sonne le Cor de l'Hiver, le Mur s'effondrera."
+  }
  ],
  "reader_inferences": [
-  {"text": "Thorne et Slynt semblent chercher à se débarrasser de Jon en l'envoyant tuer Mance, quoi qu'il arrive.", "subjects": ["jon-snow", "alliser-thorne", "janos-slynt"], "evidence": ["B3C73"], "note": "Jon le formule comme un piège ; le texte ne dit pas leurs intentions."}
+  {
+   "text": "Thorne et Slynt semblent chercher à se débarrasser de Jon en l'envoyant tuer Mance, quoi qu'il arrive.",
+   "subjects": [
+    "alliser-thorne",
+    "janos-slynt",
+    "jon-snow"
+   ],
+   "evidence": [
+    "B3C73"
+   ],
+   "note": "Jon le formule comme un piège ; le texte ne dit pas leurs intentions."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tormund",
+   "rel": "parent",
+   "b": "munda",
+   "text": "Munda est la fille de Tormund.",
+   "quote": "Munda, ma petite pomme d'automne à moi."
+  },
+  {
+   "a": "tormund",
+   "rel": "parent",
+   "b": "toregg",
+   "text": "Toregg est le fils de Tormund.",
+   "quote": "Toregg, il s'est même pas réveillé"
+  },
+  {
+   "a": "tormund",
+   "rel": "parent",
+   "b": "torwynd",
+   "text": "Torwynd est le fils de Tormund.",
+   "quote": "Torwynd Toutou"
+  },
+  {
+   "a": "mance-rayder",
+   "rel": "conjoint",
+   "b": "della",
+   "text": "Della est l'épouse de Mance.",
+   "quote": "Le terme approche, pour Della"
+  },
+  {
+   "a": "della",
+   "rel": "fratrie",
+   "b": "val",
+   "text": "Val est la sœur de Della.",
+   "quote": "ses cheveux de miel noués en une natte épaisse"
+  }
+ ]
 }

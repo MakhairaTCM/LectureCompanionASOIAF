@@ -7,57 +7,264 @@
  "summary_short": "Bran, Hodor et les Reed s'abritent d'un orage dans un fortin sur un lac, dans les terres du Neufdon. La nuit, des hommes armés envahissent le village abandonné, et Bran apaise Hodor en se joignant à lui avant de s'enfuir dans le corps d'Été.",
  "summary": "Bran, porté par Hodor, avance avec Meera et Jojen dans les herbages du Neufdon, vers le Mur. Dans un village ruiné, Bran leur rappelle l'histoire de ces terres données à la Garde de Nuit et leur indique une chaussée cachée sous l'eau menant à un fortin sur une île. Ils s'y installent, et Jojen annonce un orage. Ils discutent de l'opportunité de passer par Châteaunoir, où Bran espère retrouver son oncle et Jon, que Jojen veut éviter. Ils aperçoivent un cavalier isolé se réfugier dans l'auberge en ruine. Une fois la nuit tombée, l'orage terrifie Hodor, qui crie sans cesse, et Bran le calme en se joignant brièvement à lui. Jojen voit alors des hommes armés dans le village et l'un d'eux semble pointer le doigt vers la tour. Bran quitte son corps pour rejoindre Été, qui sent l'odeur des hommes et leur peur.",
  "locations": [
-  {"place_id": "fortin-du-lac-neufdon", "name": "le fortin du lac et son village", "role": "principal", "precision": "zone", "note": "fortin sur une île, village abandonné au bord du lac, dans le Neufdon", "quote": "la tour se dressait sur une île"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "destination", "precision": "exacte", "quote": "Nous ferions mieux d'aller tout simplement à Châteaunoir"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "destination", "precision": "exacte", "quote": "D'ici, j'espérais que nous verrions le Mur"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "exacte", "quote": "Il y a dans le Neck des arbres deux fois plus hauts"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "À Winterfell, les gros orages avaient toujours affolé les chiens"}
+  {
+   "place_id": "fortin-du-lac-neufdon",
+   "name": "le fortin du lac et son village",
+   "role": "principal",
+   "precision": "zone",
+   "note": "fortin sur une île, village abandonné au bord du lac, dans le Neufdon",
+   "quote": "la tour se dressait sur une île"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Nous ferions mieux d'aller tout simplement à Châteaunoir"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "D'ici, j'espérais que nous verrions le Mur"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il y a dans le Neck des arbres deux fois plus hauts"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "À Winterfell, les gros orages avaient toujours affolé les chiens"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, prince de Winterfell, porté par Hodor"},
-  {"id": "hodor", "name": "Hodor", "present": true, "role": "porteur de Bran, terrifié par l'orage"},
-  {"id": "meera-reed", "name": "Meera", "present": true, "role": "paludière, éclaireuse et chasseuse"},
-  {"id": "jojen-reed", "name": "Jojen", "present": true, "role": "paludier, prévoit l'orage"},
-  {"id": "ete", "name": "Été", "present": true, "role": "loup-garou de Bran"},
-  {"id": "cavalier-solitaire", "name": "l'homme à cheval", "present": true, "role": "inconnu réfugié dans l'auberge en ruine"},
-  {"id": "hommes-armes-du-lac", "name": "les hommes armés du village", "present": true, "role": "inconnus arrivant de nuit", "kind": "groupe"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": false, "role": "a enseigné l'histoire à Bran"},
-  {"id": "benjen-stark", "name": "Oncle Benjen", "present": false, "role": "premier patrouilleur, disparu"},
-  {"id": "jon-snow", "name": "Jon", "present": false, "role": "bâtard de Ned, que Bran croit à Châteaunoir"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "conteuse de Winterfell"},
-  {"id": "brandon-le-batisseur", "name": "Brandon le Bâtisseur", "present": false, "role": "a offert le Don à la Garde de Nuit"},
-  {"id": "alysanne", "name": "la reine Alysanne", "present": false, "role": "a doublé le Don"}
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, prince de Winterfell, porté par Hodor"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": true,
+   "role": "porteur de Bran, terrifié par l'orage"
+  },
+  {
+   "id": "meera-reed",
+   "name": "Meera",
+   "present": true,
+   "role": "paludière, éclaireuse et chasseuse"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen",
+   "present": true,
+   "role": "paludier, prévoit l'orage"
+  },
+  {
+   "id": "ete",
+   "name": "Été",
+   "present": true,
+   "role": "loup-garou de Bran"
+  },
+  {
+   "id": "cavalier-solitaire",
+   "name": "l'homme à cheval",
+   "present": true,
+   "role": "inconnu réfugié dans l'auberge en ruine"
+  },
+  {
+   "id": "hommes-armes-du-lac",
+   "name": "les hommes armés du village",
+   "present": true,
+   "role": "inconnus arrivant de nuit",
+   "kind": "groupe"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "a enseigné l'histoire à Bran"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Oncle Benjen",
+   "present": false,
+   "role": "premier patrouilleur, disparu"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "bâtard de Ned, que Bran croit à Châteaunoir"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse de Winterfell"
+  },
+  {
+   "id": "brandon-le-batisseur",
+   "name": "Brandon le Bâtisseur",
+   "present": false,
+   "role": "a offert le Don à la Garde de Nuit"
+  },
+  {
+   "id": "alysanne",
+   "name": "la reine Alysanne",
+   "present": false,
+   "role": "a doublé le Don"
+  }
  ],
  "facts": [
-  {"subject": "bran-stark", "type": "trait", "text": "Il se souvient de l'histoire du Don enseignée par mestre Luwin : Brandon le Bâtisseur donna à la Garde de Nuit les terres au sud du Mur, puis la reine Alysanne les doubla, d'où le Neufdon.", "quote": "Mesure Luwin lui avait enseigné l'histoire."},
-  {"subject": "bran-stark", "type": "statut", "text": "Il propose d'aller à Châteaunoir demander passage au lord Commandant, espérant y retrouver Jon et son oncle.", "quote": "Nous ferions mieux d'aller tout simplement à Châteaunoir"},
-  {"subject": "bran-stark", "type": "trait", "text": "Il détache une grille rouillée en s'y suspendant, ce qui montre à Meera qu'il est plus costaud qu'Hodor.", "quote": "Voyez-moi ça, mon prince, dit-elle, vous êtes plus costaud qu'Hodor !"},
-  {"subject": "bran-stark", "type": "événement", "text": "Il calme Hodor en se joignant brièvement à lui, comme il le fait avec Été ; cela le terrorise.", "quote": "Je me suis joint à lui comme je me joins à Été."},
-  {"subject": "bran-stark", "type": "événement", "text": "Il quitte son corps de garçon pour celui d'Été, qui sent l'odeur des hommes sous la pluie.", "quote": "sa peau de garçon lui glissa des épaules comme un manteau tandis qu'il quittait la tour"},
-  {"subject": "bran-stark", "type": "événement", "text": "Il raconte à ses compagnons l'histoire d'un nouveau Brandon Stark, dit le Caréneur, qui aimait tant les navires qu'il se perdit au-delà des mers.", "quote": "un nouveau Brandon Stark, le Brandon dit le Caréneur"},
-  {"subject": "hodor", "type": "trait", "text": "Terrifié par les éclairs et le tonnerre, il hurle son nom sans arrêt, rafle son épée et envoie valser Meera, puis s'assoit docilement quand Bran se joint à lui.", "quote": "Hodor tituba, ferma sa grande gueule"},
-  {"subject": "hodor", "type": "trait", "text": "Il manque tomber sur la chaussée glissante et porte Bran dans sa hotte ; il hisse les Reed puis rejoint le groupe en empilant des rochers.", "quote": "À deux reprises, Hodor manqua perdre pied"},
-  {"subject": "meera-reed", "type": "trait", "text": "Armée d'un trident et d'un filet, elle explore en éclaireuse ; elle redoute le terrain découvert du Neufdon et a attrapé un canard la veille.", "quote": "Je me sens nue, confessa-t-elle."},
-  {"subject": "jojen-reed", "type": "trait", "text": "Il annonce l'orage avant les autres, attentif à une musique qu'il est seul à entendre ; il impose habituellement sa façon de voir au groupe.", "quote": "Il imposa sa façon de voir ; il l'imposait toujours."},
-  {"subject": "jojen-reed", "type": "statut", "text": "Il veut éviter Châteaunoir, où un seul homme enclin au parjure pourrait vendre le secret de Bran aux Fer-nés ou au bâtard Bolton, et où la Garde pourrait les retenir.", "quote": "nous devons éviter Châteaunoir comme nous avons évité la grand-route"},
-  {"subject": "ete", "type": "événement", "text": "Il chasse des daims rouges, puis effrayé par l'orage se cache à l'abri des fourrés près du village.", "quote": "Bran perçut l'effroi d'Été."},
-  {"subject": "cavalier-solitaire", "type": "statut", "text": "Homme seul sur un cheval fourbu, il se réfugie dans les ruines de l'auberge et semble y allumer un feu.", "quote": "Il s'est réfugié dans les ruines de l'auberge"},
-  {"subject": "hommes-armes-du-lac", "type": "rumeur", "text": "Selon Jojen, de nombreux hommes à pied, armés de haches et de piques, avancent sous les arbres du village la nuit ; l'un d'eux semble pointer le doigt vers la tour. Bran suppose des Omble, des Knott, Flint ou Norroit, ou des frères de la Garde de Nuit.", "quote": "C'est l'éclair qui me les a fait entrevoir, progressant sous les arbres."},
-  {"subject": "mestre-luwin", "type": "relation", "text": "Il a fait apprendre à Bran l'histoire du Don et le nom des dix-neuf forts du Mur.", "quote": "Mestre Luwin avait un jour fait apprendre à Bran le nom de chacun des forts qui bordaient le Mur."},
-  {"subject": "benjen-stark", "type": "statut", "text": "Oncle de Bran, premier patrouilleur ; d'après les derniers frères noirs passés par Winterfell, il aurait disparu au cours d'une patrouille.", "quote": "avait disparu au cours d'une patrouille"},
-  {"subject": "jon-snow", "type": "rumeur", "text": "Selon Bran, Jon se trouverait à Châteaunoir.", "quote": "Et Jon se trouve aussi à Châteaunoir."},
-  {"subject": "vieille-nan", "type": "trait", "text": "Elle a raconté à Bran l'existence de la chaussée cachée et que le fort portait une couronne d'or pour la reine Alysanne.", "quote": "Non. Vieille Nan me l'a dit."},
-  {"subject": "brandon-le-batisseur", "type": "événement", "text": "Il aurait offert aux frères noirs les terres au sud du Mur sur vingt-cinq lieues, selon la leçon de Bran, bien que certains mestres disent que ce fut un autre Brandon.", "quote": "Brandon le Bâtisseur offrit aux frères noirs toutes les terres au sud du Mur"},
-  {"subject": "alysanne", "type": "événement", "text": "Elle a visité le Mur à dos de dragon, Vif-argent, et convaincu le Vieux Roi de doubler le Don.", "quote": "la Bonne Reine Alysanne rendit visite au Mur, chevauchant son dragon, Vif-argent"}
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il se souvient de l'histoire du Don enseignée par mestre Luwin : Brandon le Bâtisseur donna à la Garde de Nuit les terres au sud du Mur, puis la reine Alysanne les doubla, d'où le Neufdon.",
+   "quote": "Mesure Luwin lui avait enseigné l'histoire."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Il propose d'aller à Châteaunoir demander passage au lord Commandant, espérant y retrouver Jon et son oncle.",
+   "quote": "Nous ferions mieux d'aller tout simplement à Châteaunoir"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il détache une grille rouillée en s'y suspendant, ce qui montre à Meera qu'il est plus costaud qu'Hodor.",
+   "quote": "Voyez-moi ça, mon prince, dit-elle, vous êtes plus costaud qu'Hodor !"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Il calme Hodor en se joignant brièvement à lui, comme il le fait avec Été ; cela le terrorise.",
+   "quote": "Je me suis joint à lui comme je me joins à Été."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Il quitte son corps de garçon pour celui d'Été, qui sent l'odeur des hommes sous la pluie.",
+   "quote": "sa peau de garçon lui glissa des épaules comme un manteau tandis qu'il quittait la tour"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Il raconte à ses compagnons l'histoire d'un nouveau Brandon Stark, dit le Caréneur, qui aimait tant les navires qu'il se perdit au-delà des mers.",
+   "quote": "un nouveau Brandon Stark, le Brandon dit le Caréneur"
+  },
+  {
+   "subject": "hodor",
+   "type": "trait",
+   "text": "Terrifié par les éclairs et le tonnerre, il hurle son nom sans arrêt, rafle son épée et envoie valser Meera, puis s'assoit docilement quand Bran se joint à lui.",
+   "quote": "Hodor tituba, ferma sa grande gueule"
+  },
+  {
+   "subject": "hodor",
+   "type": "trait",
+   "text": "Il manque tomber sur la chaussée glissante et porte Bran dans sa hotte ; il hisse les Reed puis rejoint le groupe en empilant des rochers.",
+   "quote": "À deux reprises, Hodor manqua perdre pied"
+  },
+  {
+   "subject": "meera-reed",
+   "type": "trait",
+   "text": "Armée d'un trident et d'un filet, elle explore en éclaireuse ; elle redoute le terrain découvert du Neufdon et a attrapé un canard la veille.",
+   "quote": "Je me sens nue, confessa-t-elle."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "trait",
+   "text": "Il annonce l'orage avant les autres, attentif à une musique qu'il est seul à entendre ; il impose habituellement sa façon de voir au groupe.",
+   "quote": "Il imposa sa façon de voir ; il l'imposait toujours."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "statut",
+   "text": "Il veut éviter Châteaunoir, où un seul homme enclin au parjure pourrait vendre le secret de Bran aux Fer-nés ou au bâtard Bolton, et où la Garde pourrait les retenir.",
+   "quote": "nous devons éviter Châteaunoir comme nous avons évité la grand-route"
+  },
+  {
+   "subject": "ete",
+   "type": "événement",
+   "text": "Il chasse des daims rouges, puis effrayé par l'orage se cache à l'abri des fourrés près du village.",
+   "quote": "Bran perçut l'effroi d'Été."
+  },
+  {
+   "subject": "cavalier-solitaire",
+   "type": "statut",
+   "text": "Homme seul sur un cheval fourbu, il se réfugie dans les ruines de l'auberge et semble y allumer un feu.",
+   "quote": "Il s'est réfugié dans les ruines de l'auberge"
+  },
+  {
+   "subject": "hommes-armes-du-lac",
+   "type": "rumeur",
+   "text": "Selon Jojen, de nombreux hommes à pied, armés de haches et de piques, avancent sous les arbres du village la nuit ; l'un d'eux semble pointer le doigt vers la tour. Bran suppose des Omble, des Knott, Flint ou Norroit, ou des frères de la Garde de Nuit.",
+   "quote": "C'est l'éclair qui me les a fait entrevoir, progressant sous les arbres."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "relation",
+   "text": "Il a fait apprendre à Bran l'histoire du Don et le nom des dix-neuf forts du Mur.",
+   "quote": "Mestre Luwin avait un jour fait apprendre à Bran le nom de chacun des forts qui bordaient le Mur."
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "statut",
+   "text": "Oncle de Bran, premier patrouilleur ; d'après les derniers frères noirs passés par Winterfell, il aurait disparu au cours d'une patrouille.",
+   "quote": "avait disparu au cours d'une patrouille"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "rumeur",
+   "text": "Selon Bran, Jon se trouverait à Châteaunoir.",
+   "quote": "Et Jon se trouve aussi à Châteaunoir."
+  },
+  {
+   "subject": "vieille-nan",
+   "type": "trait",
+   "text": "Elle a raconté à Bran l'existence de la chaussée cachée et que le fort portait une couronne d'or pour la reine Alysanne.",
+   "quote": "Non. Vieille Nan me l'a dit."
+  },
+  {
+   "subject": "brandon-le-batisseur",
+   "type": "événement",
+   "text": "Il aurait offert aux frères noirs les terres au sud du Mur sur vingt-cinq lieues, selon la leçon de Bran, bien que certains mestres disent que ce fut un autre Brandon.",
+   "quote": "Brandon le Bâtisseur offrit aux frères noirs toutes les terres au sud du Mur"
+  },
+  {
+   "subject": "alysanne",
+   "type": "événement",
+   "text": "Elle a visité le Mur à dos de dragon, Vif-argent, et convaincu le Vieux Roi de doubler le Don.",
+   "quote": "la Bonne Reine Alysanne rendit visite au Mur, chevauchant son dragon, Vif-argent"
+  }
  ],
  "houses": [],
  "control": [
-  {"region": "nouveau-don", "house": "garde-de-nuit", "holder": "garde-de-nuit", "text": "Selon Bran, la Garde de Nuit tient le Don et le Neufdon, mais elle est moins forte qu'autrefois et la région est délaissée à cause des razzias de sauvageons.", "quote": "La Garde de Nuit, répondit Bran."}
+  {
+   "region": "nouveau-don",
+   "house": "garde-de-nuit",
+   "holder": "garde-de-nuit",
+   "text": "Selon Bran, la Garde de Nuit tient le Don et le Neufdon, mais elle est moins forte qu'autrefois et la région est délaissée à cause des razzias de sauvageons.",
+   "quote": "La Garde de Nuit, répondit Bran."
+  }
  ],
  "omens": [
-  {"text": "Jojen annonce un orage méchant, qui éclate ensuite.", "quote": "Il faut nous trouver un abri. Un orage approche."}
+  {
+   "text": "Jojen annonce un orage méchant, qui éclate ensuite.",
+   "quote": "Il faut nous trouver un abri. Un orage approche."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": []
 }

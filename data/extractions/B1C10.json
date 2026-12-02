@@ -7,44 +7,207 @@
  "summary_short": "Avant de partir pour le Mur, Jon force la porte de Catelyn pour dire adieu à Bran, toujours inconscient, puis fait ses adieux à Robb. Il offre à Arya une épée fine forgée pour elle, qu'ils baptisent Aiguille.",
  "summary": "Le jour du départ, Jon monte voir Bran, inconscient depuis près de deux semaines et veillé sans relâche par lady Stark. Catelyn lui ordonne de partir, mais il passe outre, parle à Bran et l'embrasse. Elle confie qu'elle avait prié pour que Ned ne lui enlève pas Bran, puis lui lance qu'il aurait dû être à la place de son fils, avant d'éclater en sanglots. Dans la cour où l'on charge les chariots, Robb, qui a pris de l'assurance, lui assure que Bran ne mourra pas ; les deux frères se disent adieu. Jon rejoint ensuite Arya, qui fait ses bagages pour le sud. Il lui offre une épée fine commandée au forgeron Mikken, sur le modèle de celles des spadassins des cités libres, et lui recommande de s'entraîner en secret. Ils la baptisent ensemble Aiguille, puis Jon part vers le nord avec son oncle Benjen.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell, la chambre de Bran, la cour et la chambre d'Arya", "role": "principal", "precision": "exacte", "quote": "Le retour dans la cour lui prit une éternité."},
-  {"place_id": "le-mur", "name": "le Mur", "role": "destination", "precision": "exacte", "quote": "Je dois aller vers le nord, au Mur. Dès aujourd’hui."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "note": "destination d'Arya", "quote": "Port-Réal est une vraie ville, mille fois plus vaste que Winterfell."},
-  {"place_id": "pentos", "name": "Pentos", "role": "mentionné", "precision": "exacte", "quote": "A Pentos, à Myr et dans les autres cités libres, les spadassins en utilisent d’analogues."},
-  {"place_id": "myr", "name": "Myr", "role": "mentionné", "precision": "exacte", "quote": "A Pentos, à Myr et dans les autres cités libres"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell, la chambre de Bran, la cour et la chambre d'Arya",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Le retour dans la cour lui prit une éternité."
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Je dois aller vers le nord, au Mur. Dès aujourd’hui."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "destination d'Arya",
+   "quote": "Port-Réal est une vraie ville, mille fois plus vaste que Winterfell."
+  },
+  {
+   "place_id": "pentos",
+   "name": "Pentos",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A Pentos, à Myr et dans les autres cités libres, les spadassins en utilisent d’analogues."
+  },
+  {
+   "place_id": "myr",
+   "name": "Myr",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A Pentos, à Myr et dans les autres cités libres"
+  }
  ],
- "movement": {"character": "jon-snow", "from": "winterfell", "to": "le-mur", "note": "départ avec Benjen à la fin du chapitre ; le voyage n'est pas raconté"},
+ "movement": {
+  "character": "jon-snow",
+  "from": "winterfell",
+  "to": "le-mur",
+  "note": "départ avec Benjen à la fin du chapitre ; le voyage n'est pas raconté"
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, fait ses adieux avant de partir au Mur"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup de Jon"},
-  {"id": "catelyn-stark", "name": "Lady Stark", "present": true, "role": "veille Bran"},
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "inconscient"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "dirige les préparatifs du départ"},
-  {"id": "vent-gris", "name": "Vent Gris", "present": true, "role": "loup de Robb"},
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "reçoit l'épée Aiguille"},
-  {"id": "nymeria", "name": "Nymeria", "present": true, "role": "louve d'Arya"},
-  {"id": "loup-de-bran", "name": "le loup que Bran n'avait pas eu le temps de nommer", "present": false, "role": "hurle sous la fenêtre"},
-  {"id": "benjen-stark", "name": "Oncle Ben", "present": false, "role": "attend Jon pour partir"},
-  {"id": "septa-mordane", "name": "Septa Mordane", "present": false, "role": "exige qu'Arya refasse ses bagages"},
-  {"id": "mikken", "name": "Mikken", "present": false, "role": "a forgé l'épée d'Arya"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "voulait emmener Bran"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "ne doit rien savoir de l'épée"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, fait ses adieux avant de partir au Mur"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup de Jon"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Lady Stark",
+   "present": true,
+   "role": "veille Bran"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "inconscient"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "dirige les préparatifs du départ"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": true,
+   "role": "loup de Robb"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "reçoit l'épée Aiguille"
+  },
+  {
+   "id": "nymeria",
+   "name": "Nymeria",
+   "present": true,
+   "role": "louve d'Arya"
+  },
+  {
+   "id": "loup-de-bran",
+   "name": "le loup que Bran n'avait pas eu le temps de nommer",
+   "present": false,
+   "role": "hurle sous la fenêtre"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Oncle Ben",
+   "present": false,
+   "role": "attend Jon pour partir"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "Septa Mordane",
+   "present": false,
+   "role": "exige qu'Arya refasse ses bagages"
+  },
+  {
+   "id": "mikken",
+   "name": "Mikken",
+   "present": false,
+   "role": "a forgé l'épée d'Arya"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "voulait emmener Bran"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "ne doit rien savoir de l'épée"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "événement", "text": "Malgré l'hostilité de lady Stark, il dit adieu à Bran et l'embrasse.", "quote": "Faites, riposta-t-il d’un air de défi. Vous ne m’empêcherez pas de le voir."},
-  {"subject": "jon-snow", "type": "événement", "text": "Fait ses adieux à Robb, qui lui promet de le revoir bientôt vêtu de noir.", "quote": "Quand nous nous reverrons, tu seras tout en noir."},
-  {"subject": "jon-snow", "type": "événement", "text": "Offre à Arya une épée fine commandée à Mikken ; ils la nomment Aiguille.", "quote": "Je l’avais commandée tout exprès à Mikken."},
-  {"subject": "jon-snow", "type": "événement", "text": "Part vers le nord pour le Mur avec son oncle Benjen.", "quote": "Tout au long de sa longue chevauchée vers le nord, le rire d’Arya lui tint chaud."},
-  {"subject": "catelyn-stark", "type": "statut", "text": "Veille Bran jour et nuit depuis près de deux semaines et le nourrit elle-même.", "quote": "Elle n’en avait pas bougé depuis près de deux semaines."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Dit avoir prié les sept faces du dieu pour garder Bran près d'elle, puis lance à Jon que c'est lui qui aurait dû tomber.", "quote": "C’aurait dû être toi"},
-  {"subject": "bran-stark", "type": "statut", "text": "Toujours inconscient et très amaigri, mais il respire.", "quote": "cet affreux saccage n’empêchait pas sa poitrine de se soulever et de s’affaisser"},
-  {"subject": "robb-stark", "type": "trait", "text": "Paraît avoir grandi depuis l'accident de Bran ; il dirige les hommes et croit que Bran vivra.", "quote": "Il ne mourra pas, reprit Robb. Je le sais."},
-  {"subject": "arya-stark", "type": "événement", "text": "Prépare ses bagages pour le sud ; elle reçoit de Jon l'épée Aiguille, qu'elle doit cacher à septa Mordane et à Sansa.", "quote": "Jamais... un seul mot... à Sansa !"},
-  {"subject": "loup-de-bran", "type": "statut", "text": "Hurle toujours sous la fenêtre de Bran, qui n'a pas eu le temps de le nommer.", "quote": "Le loup que Bran n’avait pas eu le temps de nommer."},
-  {"subject": "mikken", "type": "événement", "text": "A forgé pour Jon une lame fine destinée à Arya, à la manière des spadassins des cités libres.", "quote": "Je l’avais commandée tout exprès à Mikken."}
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Malgré l'hostilité de lady Stark, il dit adieu à Bran et l'embrasse.",
+   "quote": "Faites, riposta-t-il d’un air de défi. Vous ne m’empêcherez pas de le voir."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Fait ses adieux à Robb, qui lui promet de le revoir bientôt vêtu de noir.",
+   "quote": "Quand nous nous reverrons, tu seras tout en noir."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Offre à Arya une épée fine commandée à Mikken ; ils la nomment Aiguille.",
+   "quote": "Je l’avais commandée tout exprès à Mikken."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Part vers le nord pour le Mur avec son oncle Benjen.",
+   "quote": "Tout au long de sa longue chevauchée vers le nord, le rire d’Arya lui tint chaud."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Veille Bran jour et nuit depuis près de deux semaines et le nourrit elle-même.",
+   "quote": "Elle n’en avait pas bougé depuis près de deux semaines."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Dit avoir prié les sept faces du dieu pour garder Bran près d'elle, puis lance à Jon que c'est lui qui aurait dû tomber.",
+   "quote": "C’aurait dû être toi"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Toujours inconscient et très amaigri, mais il respire.",
+   "quote": "cet affreux saccage n’empêchait pas sa poitrine de se soulever et de s’affaisser"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Paraît avoir grandi depuis l'accident de Bran ; il dirige les hommes et croit que Bran vivra.",
+   "quote": "Il ne mourra pas, reprit Robb. Je le sais."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Prépare ses bagages pour le sud ; elle reçoit de Jon l'épée Aiguille, qu'elle doit cacher à septa Mordane et à Sansa.",
+   "quote": "Jamais... un seul mot... à Sansa !"
+  },
+  {
+   "subject": "loup-de-bran",
+   "type": "statut",
+   "text": "Hurle toujours sous la fenêtre de Bran, qui n'a pas eu le temps de le nommer.",
+   "quote": "Le loup que Bran n’avait pas eu le temps de nommer."
+  },
+  {
+   "subject": "mikken",
+   "type": "événement",
+   "text": "A forgé pour Jon une lame fine destinée à Arya, à la manière des spadassins des cités libres.",
+   "quote": "Je l’avais commandée tout exprès à Mikken."
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [],
+ "identity_links": []
 }

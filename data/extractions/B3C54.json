@@ -7,124 +7,720 @@
  "summary_short": "À Peyredragon, Stannis apprend la mort de Robb Stark ; Mélisandre, Selyse et ser Axell le pressent de lui livrer Edric Storm, mais Stannis résiste. Davos, devenu Main, apprend à lire et découvre une lettre de la Garde de Nuit que le roi n'a jamais vue.",
  "summary": "À Peyredragon, Sladhor Saan rapporte à Stannis la mort de Robb Stark, que l'on appelle les Noces pourpres. Mélisandre, la reine Selyse et ser Axell Florent y voient l'œuvre de R'hllor, tandis que Stannis y reconnaît la main de Walder Frey. Il envisage d'offrir son pardon aux Fer-nés et à Blancport, et Mélisandre lui annonce que de nouveaux faux rois se lèveront. Elle réclame ensuite Edric Storm, bâtard de Robert, pour un sacrifice censé éveiller le dragon de pierre. Davos plaide pour l'enfant et fait remarquer qu'il manque encore un roi mort pour prouver le pouvoir de R'hllor. Stannis refuse pour l'instant, mais reconnaît qu'il pourrait céder si Joffrey venait à mourir. Davos retrouve ensuite Sladhor Saan, qui l'avertit de l'hostilité des gens de la reine, puis prend sa leçon de lecture avec mestre Pylos, en présence de la princesse Shôren, de son fils Devan et d'Edric. En déchiffrant une lettre de la Garde de Nuit, il comprend qu'elle annonçait l'attaque de Mormont et l'arrivée du roi d'au-delà du Mur, et que Stannis n'en a jamais été informé. Il décide de ne pas la lui montrer.",
  "locations": [
-  {"place_id": "tour-tambour", "name": "la tour Tambour", "role": "principal", "precision": "exacte", "quote": "lorsqu'il sortit de la tour Tambour"},
-  {"place_id": "tour-mervouivre", "name": "la tour Mervouivre", "role": "principal", "precision": "exacte", "quote": "l'escalier de la tour Mervouivre"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "principal", "precision": "exacte", "quote": "J'ai treize cents hommes à Peyredragon"},
-  {"place_id": "jardin-d-aegon", "name": "le jardin d'Aegon", "role": "mentionné", "precision": "exacte", "quote": "dans le jardin d'Aegon"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "trois centaines d'autres à Accalmie"},
-  {"place_id": "blancport", "name": "Blancport", "role": "destination", "precision": "exacte", "quote": "des émissaires aux îles de Fer et à Blancport"},
-  {"place_id": "iles-de-fer", "name": "les îles de Fer", "role": "destination", "precision": "zone", "quote": "des émissaires aux îles de Fer et à Blancport"},
-  {"place_id": "nera", "name": "la Néra", "role": "souvenir", "precision": "exacte", "quote": "elle ne m'a pas mieux servi qu'une épée banale, à la Néra"},
-  {"place_id": "pince-isle", "name": "Pince-Isle", "role": "mentionné", "precision": "exacte", "quote": "Tout ce bon or de Pince-Isle"},
-  {"place_id": "fort-levant", "name": "Fort Levant", "role": "souvenir", "precision": "exacte", "quote": "ramener à Fort Levant par trois galères noires"},
-  {"place_id": "baie-des-phoques", "name": "la baie des Phoques", "role": "souvenir", "precision": "zone", "quote": "il s'était fait arraisonner dans la baie des Phoques"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "souvenir", "precision": "exacte", "quote": "La première fois qu'il avait vu le Mur"},
-  {"place_id": "lestival", "name": "Lestival", "role": "mentionné", "precision": "exacte", "quote": "regrouper leurs forces respectives à Lestival"}
+  {
+   "place_id": "tour-tambour",
+   "name": "la tour Tambour",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "lorsqu'il sortit de la tour Tambour"
+  },
+  {
+   "place_id": "tour-mervouivre",
+   "name": "la tour Mervouivre",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "l'escalier de la tour Mervouivre"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "J'ai treize cents hommes à Peyredragon"
+  },
+  {
+   "place_id": "jardin-d-aegon",
+   "name": "le jardin d'Aegon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans le jardin d'Aegon"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "trois centaines d'autres à Accalmie"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "des émissaires aux îles de Fer et à Blancport"
+  },
+  {
+   "place_id": "iles-de-fer",
+   "name": "les îles de Fer",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "des émissaires aux îles de Fer et à Blancport"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "elle ne m'a pas mieux servi qu'une épée banale, à la Néra"
+  },
+  {
+   "place_id": "pince-isle",
+   "name": "Pince-Isle",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tout ce bon or de Pince-Isle"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort Levant",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "ramener à Fort Levant par trois galères noires"
+  },
+  {
+   "place_id": "baie-des-phoques",
+   "name": "la baie des Phoques",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "il s'était fait arraisonner dans la baie des Phoques"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "La première fois qu'il avait vu le Mur"
+  },
+  {
+   "place_id": "lestival",
+   "name": "Lestival",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "regrouper leurs forces respectives à Lestival"
+  }
  ],
- "movement": {"character": "davos-mervault", "from": "tour-tambour", "to": "tour-mervouivre", "note": "Après l'entrevue avec Stannis, il monte chez le mestre pour sa leçon de lecture."},
+ "movement": {
+  "character": "davos-mervault",
+  "from": "tour-tambour",
+  "to": "tour-mervouivre",
+  "note": "Après l'entrevue avec Stannis, il monte chez le mestre pour sa leçon de lecture."
+ },
  "characters": [
-  {"id": "davos-mervault", "name": "Davos", "present": true, "role": "POV, Main du roi et lord du Bois-la-Pluie"},
-  {"id": "stannis", "name": "Stannis", "present": true, "role": "roi autoproclamé, à Peyredragon"},
-  {"id": "selyse", "name": "la reine Selyse", "present": true, "role": "épouse de Stannis, fervente de R'hllor"},
-  {"id": "melisandre", "name": "Mélisandre", "present": true, "role": "prêtresse rouge de R'hllor"},
-  {"id": "axell-florent", "name": "ser Axell Florent", "present": true, "role": "oncle de la reine, croyant de R'hllor"},
-  {"id": "sladhor-saan", "name": "Sladhor Saan", "present": true, "role": "pirate lysien, allié de Stannis"},
-  {"id": "pylos", "name": "mestre Pylos", "present": true, "role": "mestre de Peyredragon, enseigne la lecture"},
-  {"id": "shoren", "name": "la princesse Shôren", "present": true, "role": "fille de Stannis, élève de Pylos"},
-  {"id": "devan", "name": "Devan", "present": true, "role": "fils de Davos, écuyer du roi"},
-  {"id": "edric-storm", "name": "Edric Storm", "present": true, "role": "bâtard de Robert"},
-  {"id": "bariol", "name": "Bariol", "present": true, "role": "fou de la princesse Shôren"},
-  {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "annoncé assassiné"},
-  {"id": "catelyn-stark", "name": "dame la mère", "present": false, "role": "annoncée tuée"},
-  {"id": "walder-frey", "name": "lord Walder", "present": false, "role": "seigneur du Pont, accusé du meurtre"},
-  {"id": "balon-greyjoy", "name": "Balon Greyjoy", "present": false, "role": "tombé d'une passerelle selon la rumeur"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi sur le Trône de Fer, désigné par les prédictions"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "frère de Stannis, père d'Edric"},
-  {"id": "delena-florent", "name": "Delena", "present": false, "role": "cousine de la reine, mère d'Edric selon Selyse"},
-  {"id": "renly", "name": "lord Renly", "present": false, "role": "frère de Stannis, mort"},
-  {"id": "tywin-lannister", "name": "Tywin Lannister", "present": false, "role": "ancien Main évoqué par Stannis"},
-  {"id": "aerys-targaryen", "name": "Aerys", "present": false, "role": "roi déchu évoqué"},
-  {"id": "aerion", "name": "Aerion le Flamboyant", "present": false, "role": "prince mort à cause du grégeois"},
-  {"id": "aegon-iii", "name": "Aegon III", "present": false, "role": "roi dont les œufs n'éclorent pas"},
-  {"id": "aegon-iv", "name": "Aegon IV", "present": false, "role": "roi aux dragons de bois"},
-  {"id": "baelor-le-bienheureux", "name": "Baelor le Bienheureux", "present": false, "role": "roi qui pria sur un œuf"},
-  {"id": "daeron-premier", "name": "le roi Daeron Premier", "present": false, "role": "Jeune Dragon, conquérant de Dorne"},
-  {"id": "cressen", "name": "mestre Cressen", "present": false, "role": "ancien mestre de Stannis, mort"},
-  {"id": "alester-florent", "name": "lord Alester", "present": false, "role": "ancienne Main de Stannis"},
-  {"id": "mormont", "name": "lord Mormont", "present": false, "role": "lord Commandant de la Garde de Nuit"},
-  {"id": "mance-rayder", "name": "le roi d'au-delà du Mur", "present": false, "role": "meneur des sauvageons"},
-  {"id": "marya", "name": "Marya", "present": false, "role": "épouse de Davos"},
-  {"id": "lord-celtigar", "name": "lord Celtigar", "present": false, "role": "seigneur de Pince-Isle dépossédé"},
-  {"id": "gerald-gouer", "name": "ser Gerald Goüer", "present": false, "role": "chevalier sceptique envers R'hllor"},
-  {"id": "andrew-estremont", "name": "ser Andrew Estremont", "present": false, "role": "cousin du roi, vénère le Guerrier"},
-  {"id": "roro-uhoris", "name": "Roro Uhoris", "present": false, "role": "capitaine tyroshi exécuté par la Garde de Nuit"}
+  {
+   "id": "davos-mervault",
+   "name": "Davos",
+   "present": true,
+   "role": "POV, Main du roi et lord du Bois-la-Pluie"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": true,
+   "role": "roi autoproclamé, à Peyredragon"
+  },
+  {
+   "id": "selyse",
+   "name": "la reine Selyse",
+   "present": true,
+   "role": "épouse de Stannis, fervente de R'hllor"
+  },
+  {
+   "id": "melisandre",
+   "name": "Mélisandre",
+   "present": true,
+   "role": "prêtresse rouge de R'hllor"
+  },
+  {
+   "id": "axell-florent",
+   "name": "ser Axell Florent",
+   "present": true,
+   "role": "oncle de la reine, croyant de R'hllor"
+  },
+  {
+   "id": "sladhor-saan",
+   "name": "Sladhor Saan",
+   "present": true,
+   "role": "pirate lysien, allié de Stannis"
+  },
+  {
+   "id": "pylos",
+   "name": "mestre Pylos",
+   "present": true,
+   "role": "mestre de Peyredragon, enseigne la lecture"
+  },
+  {
+   "id": "shoren",
+   "name": "la princesse Shôren",
+   "present": true,
+   "role": "fille de Stannis, élève de Pylos"
+  },
+  {
+   "id": "devan",
+   "name": "Devan",
+   "present": true,
+   "role": "fils de Davos, écuyer du roi"
+  },
+  {
+   "id": "edric-storm",
+   "name": "Edric Storm",
+   "present": true,
+   "role": "bâtard de Robert"
+  },
+  {
+   "id": "bariol",
+   "name": "Bariol",
+   "present": true,
+   "role": "fou de la princesse Shôren"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "annoncé assassiné"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "dame la mère",
+   "present": false,
+   "role": "annoncée tuée"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": false,
+   "role": "seigneur du Pont, accusé du meurtre"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Balon Greyjoy",
+   "present": false,
+   "role": "tombé d'une passerelle selon la rumeur"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi sur le Trône de Fer, désigné par les prédictions"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "frère de Stannis, père d'Edric"
+  },
+  {
+   "id": "delena-florent",
+   "name": "Delena",
+   "present": false,
+   "role": "cousine de la reine, mère d'Edric selon Selyse"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": false,
+   "role": "frère de Stannis, mort"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "Tywin Lannister",
+   "present": false,
+   "role": "ancien Main évoqué par Stannis"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "roi déchu évoqué"
+  },
+  {
+   "id": "aerion",
+   "name": "Aerion le Flamboyant",
+   "present": false,
+   "role": "prince mort à cause du grégeois"
+  },
+  {
+   "id": "aegon-iii",
+   "name": "Aegon III",
+   "present": false,
+   "role": "roi dont les œufs n'éclorent pas"
+  },
+  {
+   "id": "aegon-iv",
+   "name": "Aegon IV",
+   "present": false,
+   "role": "roi aux dragons de bois"
+  },
+  {
+   "id": "baelor-le-bienheureux",
+   "name": "Baelor le Bienheureux",
+   "present": false,
+   "role": "roi qui pria sur un œuf"
+  },
+  {
+   "id": "daeren-targaryen",
+   "name": "le roi Daeron Premier",
+   "present": false,
+   "role": "Jeune Dragon, conquérant de Dorne"
+  },
+  {
+   "id": "cressen",
+   "name": "mestre Cressen",
+   "present": false,
+   "role": "ancien mestre de Stannis, mort"
+  },
+  {
+   "id": "alester-florent",
+   "name": "lord Alester",
+   "present": false,
+   "role": "ancienne Main de Stannis"
+  },
+  {
+   "id": "mormont",
+   "name": "lord Mormont",
+   "present": false,
+   "role": "lord Commandant de la Garde de Nuit"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "le roi d'au-delà du Mur",
+   "present": false,
+   "role": "meneur des sauvageons"
+  },
+  {
+   "id": "marya",
+   "name": "Marya",
+   "present": false,
+   "role": "épouse de Davos"
+  },
+  {
+   "id": "lord-celtigar",
+   "name": "lord Celtigar",
+   "present": false,
+   "role": "seigneur de Pince-Isle dépossédé"
+  },
+  {
+   "id": "gerald-gouer",
+   "name": "ser Gerald Goüer",
+   "present": false,
+   "role": "chevalier sceptique envers R'hllor"
+  },
+  {
+   "id": "andrew-estremont",
+   "name": "ser Andrew Estremont",
+   "present": false,
+   "role": "cousin du roi, vénère le Guerrier"
+  },
+  {
+   "id": "roro-uhoris",
+   "name": "Roro Uhoris",
+   "present": false,
+   "role": "capitaine tyroshi exécuté par la Garde de Nuit"
+  }
  ],
  "facts": [
-  {"subject": "davos-mervault", "type": "statut", "text": "Davos est lord et Main du roi, mais se sent trop haut placé : il ne sait ni lire ni écrire et pense que sa place est sur un navire.", "quote": "Pas maintenant que je suis lord et Main du roi."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Davos apprend à lire auprès de mestre Pylos, qui l'initie aussi à l'histoire royale ; il peine encore sur les mots.", "quote": "Je suis en train d'y initier votre fils, sur ordre du roi."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Davos plaide pour Edric Storm devant Stannis, en insistant sur son nom.", "quote": "Son nom est Edric Storm, Sire."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Davos choisit de ne pas montrer au roi ni à Mélisandre la lettre de la Garde de Nuit ; il craint que Mélisandre ne s'en serve.", "quote": "Non, trancha-t-il d'emblée."},
-  {"subject": "davos-mervault", "type": "statut", "text": "Davos a repéré et sélectionné des chevaliers et hobereaux de Peyredragon qui doutent de R'hllor et restent fidèles aux Sept, pour qu'ils veillent sur lui.", "quote": "Davos les avait repérés puis sélectionnés avec autant de soin"},
-  {"subject": "stannis", "type": "trait", "text": "Stannis refuse d'attribuer la mort de Robb à un dieu : il y voit l'œuvre de Walder Frey.", "quote": "Cette belle ouvrage porte plutôt la signature de Walder Frey que celle d'un dieu."},
-  {"subject": "stannis", "type": "statut", "text": "Stannis n'a que treize cents hommes à Peyredragon et trois cents à Accalmie, pas de flotte propre, pas d'argent ; le reste de Westeros est aux mains de ses adversaires.", "quote": "J'ai treize cents hommes à Peyredragon, trois centaines d'autres à Accalmie."},
-  {"subject": "stannis", "type": "événement", "text": "Stannis veut envoyer sur les bateaux de Sladhor Saan des émissaires aux îles de Fer et à Blancport pour offrir le pardon à ceux qui se repentiront.", "quote": "pour emmener des émissaires aux îles de Fer et à Blancport. J'offrirai le pardon."},
-  {"subject": "stannis", "type": "événement", "text": "Stannis refuse pour l'instant de livrer Edric à Mélisandre, car deux rois morts ne suffisent pas, mais admet que la mort de Joffrey pourrait changer sa décision.", "quote": "Deux ne font pas trois."},
-  {"subject": "stannis", "type": "trait", "text": "Stannis dit devoir son devoir au royaume et se demande ce que pèse la vie d'un petit bâtard face à celle d'un royaume.", "quote": "que pèse la vie d'un petit bâtard auprès de celle d'un royaume ?"},
-  {"subject": "stannis", "type": "trait", "text": "Stannis estime qu'Illumination ne l'a pas mieux servi qu'une épée banale à la Néra et pense qu'un dragon aurait retourné la bataille.", "quote": "elle ne m'a pas mieux servi qu'une épée banale, à la Néra"},
-  {"subject": "stannis", "type": "relation", "text": "Stannis a fait de Davos sa Main pour qu'il lui dise ce qu'il pense.", "quote": "Dans quel but vous figurez-vous que je vous ai fait Main, sinon pour prendre la parole ?"},
-  {"subject": "selyse", "type": "trait", "text": "La reine Selyse est pincée, dure et sèche, avec de grandes oreilles et une lèvre velue ; elle est dévote de R'hllor.", "quote": "plus pincée, dure et sèche que jamais, vastes oreilles et lèvre velue"},
-  {"subject": "selyse", "type": "rumeur", "text": "Selon Selyse, Robert et Delena ont profané son lit et jeté un sort sur son union, et Edric est le fruit de cette faute.", "quote": "Cet enfant est le fruit fétide de leurs fornications."},
-  {"subject": "joffrey", "type": "rumeur", "text": "Selon Selyse et ser Axell, Joffrey va mourir, ou est peut-être déjà mort.", "quote": "Joffrey va mourir, déclara la reine Selyse"},
-  {"subject": "axell-florent", "type": "rumeur", "text": "Selon ser Axell, la mort de Robb Stark est l'œuvre de R'hllor.", "quote": "C'est la colère du Maître qui l'a terrassé"},
-  {"subject": "melisandre", "type": "trait", "text": "Mélisandre est jeune et belle d'une beauté bizarre, avec un visage en cœur, des cheveux cuivrés, des yeux rouges et un rubis à la gorge.", "quote": "jeune, gironde et belle d'une beauté bizarre"},
-  {"subject": "melisandre", "type": "événement", "text": "Mélisandre réclame Edric Storm pour R'hllor, assurant que seule la mort peut payer la vie et que cela réveillera le dragon de pierre de Stannis.", "quote": "Seule la mort peut payer la vie, messire. À grand don grand sacrifice."},
-  {"subject": "melisandre", "type": "trait", "text": "Mélisandre admet avoir parfois pris un avertissement pour une prophétie, ou l'inverse, et en rejette la faute sur la lectrice.", "quote": "S'il m'est parfois arrivé de prendre à tort un avertissement pour une prophétie"},
-  {"subject": "sladhor-saan", "type": "événement", "text": "Sladhor Saan rapporte que, dans la ville, on appelle la mort de Robb les Noces pourpres, et que les lions dansent.", "quote": "Les Noces pourpres , la populace appelle ça."},
-  {"subject": "sladhor-saan", "type": "relation", "text": "Sladhor Saan a pardonné à Davos son entourloupette sur l'or de Pince-Isle sans l'oublier, et l'avertit que les gens de la reine ne l'aiment pas.", "quote": "Pardonné, oui. Oublié, non."},
-  {"subject": "robb-stark", "type": "rumeur", "text": "Selon Sladhor Saan, la populace dit que lord Frey a fait décapiter Robb et coudre sur ses épaules la tête de son loup-garou, avec une couronne clouée aux oreilles.", "quote": "lord Frey a fait raccourcir le garçon, coudre sur ses épaules la tête de son loup-garou, avec une couronne clouée aux oreilles"},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Sladhor Saan, dame la mère a été tuée aussi, puis jetée nue dans la rivière.", "quote": "Dame la mère a été tuée, elle aussi, puis jetée nue dans la rivière."},
-  {"subject": "balon-greyjoy", "type": "rumeur", "text": "Selon Davos, on dit que Balon Greyjoy est tombé d'une passerelle.", "quote": "nous avons ouï dire que Balon Greyjoy était tombé d'une passerelle"},
-  {"subject": "pylos", "type": "trait", "text": "Mestre Pylos est jeune ; le roi ne se fie pas à lui comme à Cressen. Il enseigne la lecture à Davos, à Devan, à Shôren et à Edric.", "quote": "Pylos ne manquait à l'évidence ni d'intelligence ni de diligence ni de bon vouloir, mais il était si jeune"},
-  {"subject": "pylos", "type": "événement", "text": "Pylos avait transmis à lord Alester une lettre de la Garde de Nuit annonçant l'attaque de Mormont ; il ne l'a jamais montrée au roi.", "quote": "Je l'ai transmise à lord Alester dès son arrivée."},
-  {"subject": "alester-florent", "type": "événement", "text": "Lord Alester, alors Main du roi, a écarté la lettre de la Garde de Nuit en disant que le roi n'avait pas un homme à gaspiller contre des sauvageons.", "quote": "il m'a prié poliment de ne pas faire l'imbécile"},
-  {"subject": "mormont", "type": "rumeur", "text": "D'après la lettre de la Garde de Nuit, Mormont, attaqué dans la forêt hantée, serait peut-être mort avec tout son détachement.", "quote": "Nous craignons que Mormont n'ait été tué avec tout son détachement"},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "D'après la lettre de la Garde de Nuit, le roi d'au-delà du Mur vient au sud avec une immense armée de sauvageons.", "quote": "une immense armée de sa… sau… sauvageons"},
-  {"subject": "shoren", "type": "trait", "text": "La princesse Shôren est une enfant triste, douce et gentille ; une léprose lui a laissé une croûte grise sur une joue et la moitié du cou.", "quote": "l'affligeant d'une léprose dès le berceau"},
-  {"subject": "bariol", "type": "trait", "text": "Bariol, fou de la princesse, a le visage tatoué de losanges rouges et verts et porte un heaume taillé dans un seau d'étain avec des andouillers et des clochettes.", "quote": "il portait un heaume taillé dans un seau d'étain où étaient plantés des andouillers de daim"},
-  {"subject": "devan", "type": "statut", "text": "Devan, presque douze ans, deviendra lord du Bois-la-Pluie ; il lit et écrit bien, est pieux envers R'hllor et prie pour ses quatre frères aînés morts.", "quote": "Mes frères sont montés prendre place aux côtés du Maître en la salle de la Lumière"},
-  {"subject": "edric-storm", "type": "trait", "text": "Edric Storm est grand et robuste, ressemble à Robert et à Renly, s'entraîne chaque matin à l'épée et a une mère Florent, dont il tient ses oreilles ; il est courtois.", "quote": "Edric Storm avait néanmoins trois pouces de plus que lui"},
-  {"subject": "edric-storm", "type": "rumeur", "text": "Selon Edric, son père n'a jamais été battu et avait remporté trois batailles en un jour ; mestre Pylos lui rappelle que Robert a connu la défaite.", "quote": "Mon père, personne ne l'a jamais battu."},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Selon mestre Pylos, Robert a été vaincu par lord Tyrell à Cendregué et a perdu des joutes.", "quote": "Il fut vaincu par lord Tyrell à Cendregué"},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Stannis, Robert aimait fabriquer des enfants, mais s'en désintéressait une fois nés.", "quote": "Les enfants, mon frère en aimait assez la fabrication"},
-  {"subject": "delena-florent", "type": "rumeur", "text": "Selon Selyse, sa cousine Delena et Robert ont profané son lit nuptial.", "quote": "Robert et Delena profanèrent notre couche"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Selon Stannis, lorsque lui et Robert étaient enfants, c'était Tywin, Main d'Aerys blessé sur le trône, qui occupait le Trône de Fer lors de leur visite à la cour.", "quote": "c'était, ce fameux matin-là, sa Main qui occupait sa place"},
-  {"subject": "aerion", "type": "événement", "text": "Le prince Aerion le Flamboyant est mort dans les hurlements après avoir bu du grégeois pour devenir un dragon.", "quote": "Aerion le Flamboyant se gorgea de grégeois pour opérer sa métamorphose"},
-  {"subject": "aegon-iv", "type": "événement", "text": "Aegon IV a fabriqué des dragons de bois bardé de fer, qui ont brûlé.", "quote": "Aegon IV fabriqua des dragons de bois bardé de fer"},
-  {"subject": "aegon-iii", "type": "événement", "text": "Neuf mages venus d'outre-mer ont tenté en vain de faire éclore les œufs de la cache d'Aegon III.", "quote": "Neuf mages furent mandés d'outre la mer à seule fin de faire éclore les œufs de la cache d'Aegon III."},
-  {"subject": "baelor-le-bienheureux", "type": "événement", "text": "Baelor le Bienheureux a prié une demi-année sur un œuf de dragon, sans effet.", "quote": "Baelor le Bienheureux s'abîma en oraisons sur le sien durant une demi-année."},
-  {"subject": "daeron-premier", "type": "événement", "text": "Daeron Premier, dit le Jeune Dragon, entra en guerre et conquit Dorne.", "quote": "Il entra en guerre et conquit Dorne."},
-  {"subject": "cressen", "type": "statut", "text": "Mestre Cressen, ancien mestre de Stannis, est mort après son conflit avec Mélisandre.", "quote": "Jusqu'à ce qu'il entre en collision avec Mélisandre et finisse par en mourir."},
-  {"subject": "lord-celtigar", "type": "statut", "text": "Lord Celtigar, dépossédé de Pince-Isle, possédait de nombreux vins fins et un cor magique qui faisait surgir les poulpes abyssaux, que Sladhor Saan aurait voulu.", "quote": "Lord Celtigar possédait quantité de vins fins"},
-  {"subject": "gerald-gouer", "type": "trait", "text": "Ser Gerald Goüer s'est bien battu à la Néra mais a dit que R'hllor devait être un dieu bien faible pour laisser ses adeptes vaincus.", "quote": "ce R'hllor devait être un dieu bien débile pour laisser balayer ses adeptes par un gnome et un mort"},
-  {"subject": "andrew-estremont", "type": "statut", "text": "Ser Andrew Estremont est un cousin du roi et son ancien écuyer ; commandant de l'arrière-garde, il a permis à Stannis de regagner les galères de Sladhor Saan.", "quote": "Ser Andrew Estremont n'était rien de moins qu'un cousin du roi"},
-  {"subject": "roro-uhoris", "type": "événement", "text": "Roro Uhoris, capitaine tyroshi surnommé le Bâtard aveugle, a été décapité à Fort Levant pour trafic d'armes avec les sauvageons.", "quote": "le Bâtard avait payé ce crime de sa tête, en plus de sa cargaison"},
-  {"subject": "marya", "type": "relation", "text": "Marya, épouse de Davos, vit au sud avec leurs deux plus jeunes fils.", "quote": "vers le sud où l'attendaient Marya et les deux petits derniers"}
+  {
+   "subject": "davos-mervault",
+   "type": "statut",
+   "text": "Davos est lord et Main du roi, mais se sent trop haut placé : il ne sait ni lire ni écrire et pense que sa place est sur un navire.",
+   "quote": "Pas maintenant que je suis lord et Main du roi."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Davos apprend à lire auprès de mestre Pylos, qui l'initie aussi à l'histoire royale ; il peine encore sur les mots.",
+   "quote": "Je suis en train d'y initier votre fils, sur ordre du roi."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Davos plaide pour Edric Storm devant Stannis, en insistant sur son nom.",
+   "quote": "Son nom est Edric Storm, Sire."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Davos choisit de ne pas montrer au roi ni à Mélisandre la lettre de la Garde de Nuit ; il craint que Mélisandre ne s'en serve.",
+   "quote": "Non, trancha-t-il d'emblée."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "statut",
+   "text": "Davos a repéré et sélectionné des chevaliers et hobereaux de Peyredragon qui doutent de R'hllor et restent fidèles aux Sept, pour qu'ils veillent sur lui.",
+   "quote": "Davos les avait repérés puis sélectionnés avec autant de soin"
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Stannis refuse d'attribuer la mort de Robb à un dieu : il y voit l'œuvre de Walder Frey.",
+   "quote": "Cette belle ouvrage porte plutôt la signature de Walder Frey que celle d'un dieu."
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Stannis n'a que treize cents hommes à Peyredragon et trois cents à Accalmie, pas de flotte propre, pas d'argent ; le reste de Westeros est aux mains de ses adversaires.",
+   "quote": "J'ai treize cents hommes à Peyredragon, trois centaines d'autres à Accalmie."
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Stannis veut envoyer sur les bateaux de Sladhor Saan des émissaires aux îles de Fer et à Blancport pour offrir le pardon à ceux qui se repentiront.",
+   "quote": "pour emmener des émissaires aux îles de Fer et à Blancport. J'offrirai le pardon."
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Stannis refuse pour l'instant de livrer Edric à Mélisandre, car deux rois morts ne suffisent pas, mais admet que la mort de Joffrey pourrait changer sa décision.",
+   "quote": "Deux ne font pas trois."
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Stannis dit devoir son devoir au royaume et se demande ce que pèse la vie d'un petit bâtard face à celle d'un royaume.",
+   "quote": "que pèse la vie d'un petit bâtard auprès de celle d'un royaume ?"
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Stannis estime qu'Illumination ne l'a pas mieux servi qu'une épée banale à la Néra et pense qu'un dragon aurait retourné la bataille.",
+   "quote": "elle ne m'a pas mieux servi qu'une épée banale, à la Néra"
+  },
+  {
+   "subject": "stannis",
+   "type": "relation",
+   "text": "Stannis a fait de Davos sa Main pour qu'il lui dise ce qu'il pense.",
+   "quote": "Dans quel but vous figurez-vous que je vous ai fait Main, sinon pour prendre la parole ?"
+  },
+  {
+   "subject": "selyse",
+   "type": "trait",
+   "text": "La reine Selyse est pincée, dure et sèche, avec de grandes oreilles et une lèvre velue ; elle est dévote de R'hllor.",
+   "quote": "plus pincée, dure et sèche que jamais, vastes oreilles et lèvre velue"
+  },
+  {
+   "subject": "selyse",
+   "type": "rumeur",
+   "text": "Selon Selyse, Robert et Delena ont profané son lit et jeté un sort sur son union, et Edric est le fruit de cette faute.",
+   "quote": "Cet enfant est le fruit fétide de leurs fornications."
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon Selyse et ser Axell, Joffrey va mourir, ou est peut-être déjà mort.",
+   "quote": "Joffrey va mourir, déclara la reine Selyse"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "rumeur",
+   "text": "Selon ser Axell, la mort de Robb Stark est l'œuvre de R'hllor.",
+   "quote": "C'est la colère du Maître qui l'a terrassé"
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Mélisandre est jeune et belle d'une beauté bizarre, avec un visage en cœur, des cheveux cuivrés, des yeux rouges et un rubis à la gorge.",
+   "quote": "jeune, gironde et belle d'une beauté bizarre"
+  },
+  {
+   "subject": "melisandre",
+   "type": "événement",
+   "text": "Mélisandre réclame Edric Storm pour R'hllor, assurant que seule la mort peut payer la vie et que cela réveillera le dragon de pierre de Stannis.",
+   "quote": "Seule la mort peut payer la vie, messire. À grand don grand sacrifice."
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Mélisandre admet avoir parfois pris un avertissement pour une prophétie, ou l'inverse, et en rejette la faute sur la lectrice.",
+   "quote": "S'il m'est parfois arrivé de prendre à tort un avertissement pour une prophétie"
+  },
+  {
+   "subject": "sladhor-saan",
+   "type": "événement",
+   "text": "Sladhor Saan rapporte que, dans la ville, on appelle la mort de Robb les Noces pourpres, et que les lions dansent.",
+   "quote": "Les Noces pourpres , la populace appelle ça."
+  },
+  {
+   "subject": "sladhor-saan",
+   "type": "relation",
+   "text": "Sladhor Saan a pardonné à Davos son entourloupette sur l'or de Pince-Isle sans l'oublier, et l'avertit que les gens de la reine ne l'aiment pas.",
+   "quote": "Pardonné, oui. Oublié, non."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon Sladhor Saan, la populace dit que lord Frey a fait décapiter Robb et coudre sur ses épaules la tête de son loup-garou, avec une couronne clouée aux oreilles.",
+   "quote": "lord Frey a fait raccourcir le garçon, coudre sur ses épaules la tête de son loup-garou, avec une couronne clouée aux oreilles"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Sladhor Saan, dame la mère a été tuée aussi, puis jetée nue dans la rivière.",
+   "quote": "Dame la mère a été tuée, elle aussi, puis jetée nue dans la rivière."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "rumeur",
+   "text": "Selon Davos, on dit que Balon Greyjoy est tombé d'une passerelle.",
+   "quote": "nous avons ouï dire que Balon Greyjoy était tombé d'une passerelle"
+  },
+  {
+   "subject": "pylos",
+   "type": "trait",
+   "text": "Mestre Pylos est jeune ; le roi ne se fie pas à lui comme à Cressen. Il enseigne la lecture à Davos, à Devan, à Shôren et à Edric.",
+   "quote": "Pylos ne manquait à l'évidence ni d'intelligence ni de diligence ni de bon vouloir, mais il était si jeune"
+  },
+  {
+   "subject": "pylos",
+   "type": "événement",
+   "text": "Pylos avait transmis à lord Alester une lettre de la Garde de Nuit annonçant l'attaque de Mormont ; il ne l'a jamais montrée au roi.",
+   "quote": "Je l'ai transmise à lord Alester dès son arrivée."
+  },
+  {
+   "subject": "alester-florent",
+   "type": "événement",
+   "text": "Lord Alester, alors Main du roi, a écarté la lettre de la Garde de Nuit en disant que le roi n'avait pas un homme à gaspiller contre des sauvageons.",
+   "quote": "il m'a prié poliment de ne pas faire l'imbécile"
+  },
+  {
+   "subject": "mormont",
+   "type": "rumeur",
+   "text": "D'après la lettre de la Garde de Nuit, Mormont, attaqué dans la forêt hantée, serait peut-être mort avec tout son détachement.",
+   "quote": "Nous craignons que Mormont n'ait été tué avec tout son détachement"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "D'après la lettre de la Garde de Nuit, le roi d'au-delà du Mur vient au sud avec une immense armée de sauvageons.",
+   "quote": "une immense armée de sa… sau… sauvageons"
+  },
+  {
+   "subject": "shoren",
+   "type": "trait",
+   "text": "La princesse Shôren est une enfant triste, douce et gentille ; une léprose lui a laissé une croûte grise sur une joue et la moitié du cou.",
+   "quote": "l'affligeant d'une léprose dès le berceau"
+  },
+  {
+   "subject": "bariol",
+   "type": "trait",
+   "text": "Bariol, fou de la princesse, a le visage tatoué de losanges rouges et verts et porte un heaume taillé dans un seau d'étain avec des andouillers et des clochettes.",
+   "quote": "il portait un heaume taillé dans un seau d'étain où étaient plantés des andouillers de daim"
+  },
+  {
+   "subject": "devan",
+   "type": "statut",
+   "text": "Devan, presque douze ans, deviendra lord du Bois-la-Pluie ; il lit et écrit bien, est pieux envers R'hllor et prie pour ses quatre frères aînés morts.",
+   "quote": "Mes frères sont montés prendre place aux côtés du Maître en la salle de la Lumière"
+  },
+  {
+   "subject": "edric-storm",
+   "type": "trait",
+   "text": "Edric Storm est grand et robuste, ressemble à Robert et à Renly, s'entraîne chaque matin à l'épée et a une mère Florent, dont il tient ses oreilles ; il est courtois.",
+   "quote": "Edric Storm avait néanmoins trois pouces de plus que lui"
+  },
+  {
+   "subject": "edric-storm",
+   "type": "rumeur",
+   "text": "Selon Edric, son père n'a jamais été battu et avait remporté trois batailles en un jour ; mestre Pylos lui rappelle que Robert a connu la défaite.",
+   "quote": "Mon père, personne ne l'a jamais battu."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Selon mestre Pylos, Robert a été vaincu par lord Tyrell à Cendregué et a perdu des joutes.",
+   "quote": "Il fut vaincu par lord Tyrell à Cendregué"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Stannis, Robert aimait fabriquer des enfants, mais s'en désintéressait une fois nés.",
+   "quote": "Les enfants, mon frère en aimait assez la fabrication"
+  },
+  {
+   "subject": "delena-florent",
+   "type": "rumeur",
+   "text": "Selon Selyse, sa cousine Delena et Robert ont profané son lit nuptial.",
+   "quote": "Robert et Delena profanèrent notre couche"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Selon Stannis, lorsque lui et Robert étaient enfants, c'était Tywin, Main d'Aerys blessé sur le trône, qui occupait le Trône de Fer lors de leur visite à la cour.",
+   "quote": "c'était, ce fameux matin-là, sa Main qui occupait sa place"
+  },
+  {
+   "subject": "aerion",
+   "type": "événement",
+   "text": "Le prince Aerion le Flamboyant est mort dans les hurlements après avoir bu du grégeois pour devenir un dragon.",
+   "quote": "Aerion le Flamboyant se gorgea de grégeois pour opérer sa métamorphose"
+  },
+  {
+   "subject": "aegon-iv",
+   "type": "événement",
+   "text": "Aegon IV a fabriqué des dragons de bois bardé de fer, qui ont brûlé.",
+   "quote": "Aegon IV fabriqua des dragons de bois bardé de fer"
+  },
+  {
+   "subject": "aegon-iii",
+   "type": "événement",
+   "text": "Neuf mages venus d'outre-mer ont tenté en vain de faire éclore les œufs de la cache d'Aegon III.",
+   "quote": "Neuf mages furent mandés d'outre la mer à seule fin de faire éclore les œufs de la cache d'Aegon III."
+  },
+  {
+   "subject": "baelor-le-bienheureux",
+   "type": "événement",
+   "text": "Baelor le Bienheureux a prié une demi-année sur un œuf de dragon, sans effet.",
+   "quote": "Baelor le Bienheureux s'abîma en oraisons sur le sien durant une demi-année."
+  },
+  {
+   "subject": "daeren-targaryen",
+   "type": "événement",
+   "text": "Daeron Premier, dit le Jeune Dragon, entra en guerre et conquit Dorne.",
+   "quote": "Il entra en guerre et conquit Dorne."
+  },
+  {
+   "subject": "cressen",
+   "type": "statut",
+   "text": "Mestre Cressen, ancien mestre de Stannis, est mort après son conflit avec Mélisandre.",
+   "quote": "Jusqu'à ce qu'il entre en collision avec Mélisandre et finisse par en mourir."
+  },
+  {
+   "subject": "lord-celtigar",
+   "type": "statut",
+   "text": "Lord Celtigar, dépossédé de Pince-Isle, possédait de nombreux vins fins et un cor magique qui faisait surgir les poulpes abyssaux, que Sladhor Saan aurait voulu.",
+   "quote": "Lord Celtigar possédait quantité de vins fins"
+  },
+  {
+   "subject": "gerald-gouer",
+   "type": "trait",
+   "text": "Ser Gerald Goüer s'est bien battu à la Néra mais a dit que R'hllor devait être un dieu bien faible pour laisser ses adeptes vaincus.",
+   "quote": "ce R'hllor devait être un dieu bien débile pour laisser balayer ses adeptes par un gnome et un mort"
+  },
+  {
+   "subject": "andrew-estremont",
+   "type": "statut",
+   "text": "Ser Andrew Estremont est un cousin du roi et son ancien écuyer ; commandant de l'arrière-garde, il a permis à Stannis de regagner les galères de Sladhor Saan.",
+   "quote": "Ser Andrew Estremont n'était rien de moins qu'un cousin du roi"
+  },
+  {
+   "subject": "roro-uhoris",
+   "type": "événement",
+   "text": "Roro Uhoris, capitaine tyroshi surnommé le Bâtard aveugle, a été décapité à Fort Levant pour trafic d'armes avec les sauvageons.",
+   "quote": "le Bâtard avait payé ce crime de sa tête, en plus de sa cargaison"
+  },
+  {
+   "subject": "marya",
+   "type": "relation",
+   "text": "Marya, épouse de Davos, vit au sud avec leurs deux plus jeunes fils.",
+   "quote": "vers le sud où l'attendaient Marya et les deux petits derniers"
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Le bâtard Edric Storm ressemble plus à Robert et à Renly que Stannis ne leur a jamais ressemblé.", "quote": "le petit bâtard leur ressemblait plus que ne leur avait jamais ressemblé Stannis"},
-  {"id": "florent", "fact": "La mère d'Edric Storm est une Florent, ce que rappellent ses oreilles.", "quote": "Seules ses oreilles vous rappelaient qu'il avait eu pour mère une Florent."},
-  {"id": "estremont", "fact": "Ser Andrew Estremont est cousin du roi Stannis.", "quote": "Ser Andrew Estremont n'était rien de moins qu'un cousin du roi"}
+  {
+   "id": "baratheon",
+   "fact": "Le bâtard Edric Storm ressemble plus à Robert et à Renly que Stannis ne leur a jamais ressemblé.",
+   "quote": "le petit bâtard leur ressemblait plus que ne leur avait jamais ressemblé Stannis"
+  },
+  {
+   "id": "florent",
+   "fact": "La mère d'Edric Storm est une Florent, ce que rappellent ses oreilles.",
+   "quote": "Seules ses oreilles vous rappelaient qu'il avait eu pour mère une Florent."
+  },
+  {
+   "id": "estremont",
+   "fact": "Ser Andrew Estremont est cousin du roi Stannis.",
+   "quote": "Ser Andrew Estremont n'était rien de moins qu'un cousin du roi"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Mélisandre annonce, d'après ses flammes, que de nouveaux faux rois vont se dresser pour les couronnes de ceux qui sont morts.", "quote": "C'est ce que j'ai vu dans les flammes."},
-  {"text": "Mélisandre promet qu'en lui livrant Edric Storm l'ancienne prophétie s'accomplira et que le dragon de pierre de Stannis se réveillera.", "quote": "l'ancienne prophétie se trouvera pleinement réalisée"},
-  {"text": "La veille, Stannis a vu dans les flammes un roi à la couronne de feu qui brûlait.", "quote": "J'ai vu un roi qui, le front ceint d'une couronne de feu, brûlait"},
-  {"text": "Mélisandre prédit que les ténèbres dévoreront tous les gens, la nuit qui ne finit jamais, et affirme que Stannis est désigné par des prophéties.", "quote": "Les ténèbres vont les dévorer tous, dit-elle. La nuit qui jamais ne finit."},
-  {"text": "Mélisandre avait dit que Celui dont le nom ne doit pas être prononcé concentre ses pouvoirs et que le froid et la nuit éternelle viendront bientôt.", "quote": "Celui dont le nom ne doit pas être prononcé concentre ses pouvoirs en ce moment même"},
-  {"text": "Stannis avait vu dans les flammes un cercle de torches au milieu de la neige, entouré d'horreur.", "quote": "un cercle de torches au milieu de la neige et, tout autour, l'horreur"},
-  {"text": "Selon la légende contée par Sladhor Saan, Azor Ahai trempa Illumination dans le sein de son épouse ; Davos craint qu'Edric ne doive jouer ce rôle.", "quote": "Azor Ahai avait trempé l'acier d'Illumination en le plongeant dans le sein de son épouse bien-aimée"}
+  {
+   "text": "Mélisandre annonce, d'après ses flammes, que de nouveaux faux rois vont se dresser pour les couronnes de ceux qui sont morts.",
+   "quote": "C'est ce que j'ai vu dans les flammes."
+  },
+  {
+   "text": "Mélisandre promet qu'en lui livrant Edric Storm l'ancienne prophétie s'accomplira et que le dragon de pierre de Stannis se réveillera.",
+   "quote": "l'ancienne prophétie se trouvera pleinement réalisée"
+  },
+  {
+   "text": "La veille, Stannis a vu dans les flammes un roi à la couronne de feu qui brûlait.",
+   "quote": "J'ai vu un roi qui, le front ceint d'une couronne de feu, brûlait"
+  },
+  {
+   "text": "Mélisandre prédit que les ténèbres dévoreront tous les gens, la nuit qui ne finit jamais, et affirme que Stannis est désigné par des prophéties.",
+   "quote": "Les ténèbres vont les dévorer tous, dit-elle. La nuit qui jamais ne finit."
+  },
+  {
+   "text": "Mélisandre avait dit que Celui dont le nom ne doit pas être prononcé concentre ses pouvoirs et que le froid et la nuit éternelle viendront bientôt.",
+   "quote": "Celui dont le nom ne doit pas être prononcé concentre ses pouvoirs en ce moment même"
+  },
+  {
+   "text": "Stannis avait vu dans les flammes un cercle de torches au milieu de la neige, entouré d'horreur.",
+   "quote": "un cercle de torches au milieu de la neige et, tout autour, l'horreur"
+  },
+  {
+   "text": "Selon la légende contée par Sladhor Saan, Azor Ahai trempa Illumination dans le sein de son épouse ; Davos craint qu'Edric ne doive jouer ce rôle.",
+   "quote": "Azor Ahai avait trempé l'acier d'Illumination en le plongeant dans le sein de son épouse bien-aimée"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "edric-storm",
+   "note": "bâtard",
+   "text": "Edric Storm est le fils bâtard de Robert.",
+   "quote": "Edric Storm avait néanmoins trois pouces de plus que lui"
+  },
+  {
+   "a": "delena-florent",
+   "rel": "parent",
+   "b": "edric-storm",
+   "rumeur": true,
+   "text": "Selon Selyse, Delena serait la mère d'Edric Storm.",
+   "quote": "Robert et Delena profanèrent notre couche"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Robert est le frère de Stannis.",
+   "quote": "pour emmener des émissaires aux îles de Fer et à Blancport. J'offrirai le pardon."
+  },
+  {
+   "a": "stannis",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le frère de Stannis.",
+   "quote": "Dans quel but vous figurez-vous que je vous ai fait Main, sinon pour prendre la parole ?"
+  },
+  {
+   "a": "stannis",
+   "rel": "conjoint",
+   "b": "selyse",
+   "text": "Selyse est l'épouse de Stannis.",
+   "quote": "Dans quel but vous figurez-vous que je vous ai fait Main, sinon pour prendre la parole ?"
+  },
+  {
+   "a": "stannis",
+   "rel": "parent",
+   "b": "shoren",
+   "text": "Shôren est la fille de Stannis.",
+   "quote": "l'affligeant d'une léprose dès le berceau"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "devan",
+   "text": "Devan est le fils de Davos.",
+   "quote": "Mes frères sont montés prendre place aux côtés du Maître en la salle de la Lumière"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "conjoint",
+   "b": "marya",
+   "text": "Marya est l'épouse de Davos.",
+   "quote": "vers le sud où l'attendaient Marya et les deux petits derniers"
+  }
+ ]
 }

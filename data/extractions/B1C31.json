@@ -7,71 +7,387 @@
  "summary_short": "Prisonnier de Catelyn, Tyrion découvre qu'elle l'emmène non pas à Winterfell mais vers le Val par la route de l'est. Dans les montagnes, le groupe est attaqué par un clan ; armé pour l'occasion, Tyrion se bat et sauve Catelyn.",
  "summary": "Tyrion revit son arrestation à l'auberge : face à une douzaine d'épées, il a accepté de suivre Catelyn, comptant être secouru sur la route de Winterfell. Encapuchonné et ligoté, il chevauche toute la nuit et découvre à l'aube qu'on l'a conduit sur la route de l'est, vers les montagnes des Arryn : Catelyn a trompé ses éventuels poursuivants. Après des jours de marche épuisante, il clame son innocence, affirme que la dague n'était pas à lui et accuse Littlefinger de mentir. La discussion est interrompue par l'arrivée d'une vingtaine de cavaliers d'un clan des montagnes. Tyrion obtient qu'on arme les prisonniers ; il tue plusieurs assaillants à la hache, broie les doigts de Marillion et sauve Catelyn acculée contre un rocher. Les brigands perdent neuf hommes, le groupe trois, dont Jyck. Catelyn laisse ses armes à Tyrion, sans lui accorder sa confiance, et il lui fait remarquer qu'il ne parie jamais contre sa famille.",
  "locations": [
-  {"place_id": "montagnes-de-la-lune", "name": "la route de l’est, dans les montagnes", "role": "principal", "precision": "zone", "note": "montagnes de la maison Arryn", "quote": "Ces montagnes étaient l’apanage de la maison Arryn"},
-  {"place_id": "auberge-carrefour", "name": "l’auberge", "role": "souvenir", "precision": "exacte", "quote": "se considérant suffisamment loin de l’auberge pour leur sécurité"},
-  {"place_id": "les-eyrie", "name": "le Val", "role": "destination", "precision": "zone", "quote": "Vous n’en pouvez attendre aucun secours jusqu’à votre arrivée au Val"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Vous aviez prétendu que nous allions à Winterfell !"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "nos poursuivants traversent, selon toute probabilité, le Neck"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "le franc-coureur allait filer comme une flèche à Castral Roc"}
+  {
+   "place_id": "montagnes-de-la-lune",
+   "name": "la route de l’est, dans les montagnes",
+   "role": "principal",
+   "precision": "zone",
+   "note": "montagnes de la maison Arryn",
+   "quote": "Ces montagnes étaient l’apanage de la maison Arryn"
+  },
+  {
+   "place_id": "auberge-carrefour",
+   "name": "l’auberge",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "se considérant suffisamment loin de l’auberge pour leur sécurité"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "le Val",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Vous n’en pouvez attendre aucun secours jusqu’à votre arrivée au Val"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Vous aviez prétendu que nous allions à Winterfell !"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "nos poursuivants traversent, selon toute probabilité, le Neck"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le franc-coureur allait filer comme une flèche à Castral Roc"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "auberge-carrefour", "to": "montagnes-de-la-lune", "note": "prisonnier de Catelyn, par la route de l'est vers le Val"},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "auberge-carrefour",
+  "to": "montagnes-de-la-lune",
+  "note": "prisonnier de Catelyn, par la route de l'est vers le Val"
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": true, "role": "POV, prisonnier de Catelyn"},
-  {"id": "catelyn-stark", "name": "la Stark", "present": true, "role": "conduit Tyrion vers le Val"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "escorte de Catelyn"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "reître engagé par Catelyn"},
-  {"id": "chiggen", "name": "Chiggen", "present": true, "role": "reître engagé par Catelyn"},
-  {"id": "willis-wode", "name": "ser Willis Wode", "present": true, "role": "chevalier au service de lady Whent"},
-  {"id": "kurleket", "name": "Kurleket", "present": true, "role": "homme de lord Bracken, tué"},
-  {"id": "mohor", "name": "Mohor", "present": true, "role": "homme de lord Bracken, tué"},
-  {"id": "lharys", "name": "Lharys", "present": true, "role": "guetteur"},
-  {"id": "jyck", "name": "Jyck", "present": true, "role": "homme de Tyrion, tué"},
-  {"id": "morrec", "name": "Morrec", "present": true, "role": "homme de Tyrion, archer"},
-  {"id": "marillion", "name": "Marillion", "present": true, "role": "chanteur, suit l'expédition"},
-  {"id": "clan-des-montagnes", "name": "les cavaliers du clan", "present": true, "role": "brigands des montagnes", "kind": "groupe"},
-  {"id": "masha-heddle", "name": "l’aubergiste", "present": false, "role": "souvenir de l'arrestation"},
-  {"id": "yoren", "name": "Yoren", "present": false, "role": "resté neutre à l'auberge"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère de Tyrion"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "père de Tyrion"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": false, "role": "accusé de mentir par Tyrion"},
-  {"id": "lysa", "name": "la dame Lysa", "present": false, "role": "sœur de Catelyn"},
-  {"id": "walder-frey", "name": "lord Walder", "present": false, "role": "seigneur des Frey"},
-  {"id": "loras-tyrell", "name": "le chevalier des Fleurs", "present": false, "role": "a démonté Jaime"},
-  {"id": "jonos-bracken", "name": "lord Jonos Bracken", "present": false, "role": "maître de Kurleket"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": true,
+   "role": "POV, prisonnier de Catelyn"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "la Stark",
+   "present": true,
+   "role": "conduit Tyrion vers le Val"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "escorte de Catelyn"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "reître engagé par Catelyn"
+  },
+  {
+   "id": "chiggen",
+   "name": "Chiggen",
+   "present": true,
+   "role": "reître engagé par Catelyn"
+  },
+  {
+   "id": "willis-wode",
+   "name": "ser Willis Wode",
+   "present": true,
+   "role": "chevalier au service de lady Whent"
+  },
+  {
+   "id": "kurleket",
+   "name": "Kurleket",
+   "present": true,
+   "role": "homme de lord Bracken, tué"
+  },
+  {
+   "id": "mohor",
+   "name": "Mohor",
+   "present": true,
+   "role": "homme de lord Bracken, tué"
+  },
+  {
+   "id": "lharys",
+   "name": "Lharys",
+   "present": true,
+   "role": "guetteur"
+  },
+  {
+   "id": "jyck",
+   "name": "Jyck",
+   "present": true,
+   "role": "homme de Tyrion, tué"
+  },
+  {
+   "id": "morrec",
+   "name": "Morrec",
+   "present": true,
+   "role": "homme de Tyrion, archer"
+  },
+  {
+   "id": "marillion",
+   "name": "Marillion",
+   "present": true,
+   "role": "chanteur, suit l'expédition"
+  },
+  {
+   "id": "clan-des-montagnes",
+   "name": "les cavaliers du clan",
+   "present": true,
+   "role": "brigands des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "masha-heddle",
+   "name": "l’aubergiste",
+   "present": false,
+   "role": "souvenir de l'arrestation"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": false,
+   "role": "resté neutre à l'auberge"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Tyrion"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Tyrion"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "accusé de mentir par Tyrion"
+  },
+  {
+   "id": "lysa",
+   "name": "la dame Lysa",
+   "present": false,
+   "role": "sœur de Catelyn"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": false,
+   "role": "seigneur des Frey"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "le chevalier des Fleurs",
+   "present": false,
+   "role": "a démonté Jaime"
+  },
+  {
+   "id": "jonos-bracken",
+   "name": "lord Jonos Bracken",
+   "present": false,
+   "role": "maître de Kurleket"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "événement", "text": "À l'auberge, il a accepté de suivre Catelyn plutôt que de risquer un massacre, comptant sur un secours en route ; on l'a emmené ligoté, un sac sur la tête.", "quote": "Si lady Stark croit devoir m’imputer ce crime, je la suivrai pour en répondre."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Découvre à l'aube que Catelyn l'a conduit sur la route de l'est, vers les terres des Arryn, et non vers Winterfell.", "quote": "Nous suivons la route de l’est. Vous aviez prétendu que nous allions à Winterfell !"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Au moins trente-trois ans : Jaime lui a offert pour cet anniversaire la jument qui vient de mourir et que ses gardiens mangent.", "quote": "Mon frère Jaime m’avait offert cette jument pour mon trente-troisième anniversaire"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Retient le nom de chacun de ses ravisseurs pour se venger plus tard.", "quote": "Un Lannister paie toujours ses dettes."},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Tyrion, il n'est pour rien dans l'attentat contre Bran, la dague n'était pas à lui, et il ne parie jamais contre sa famille, ce qui contredit le récit de Littlefinger.", "quote": "jamais je ne mise contre ma famille."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Lors de l'attaque, il obtient qu'on arme les prisonniers, tue à la hache un cheval et plusieurs hommes, et sauve Catelyn acculée par trois brigands. C'est son premier combat.", "quote": "il frappa le premier des hommes à la saignée du genou"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Écrase sous son talon les doigts de Marillion, coincé sous un cheval.", "quote": "Du talon, Tyrion l’écrasa lentement, tout à la satisfaction de la sentir craquer, jointure après jointure."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Récupère la dague de Kurleket ; Catelyn lui laisse dague et hache.", "quote": "Laissez-le-lui. » La Stark les toisait du haut de son cheval."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "A fait croire qu'elle ramenait Tyrion à Winterfell pour lancer d'éventuels poursuivants sur la mauvaise route.", "quote": "Ainsi vos amis nous poursuivront-ils de ce côté-là. Je leur souhaite bon vent."},
-  {"subject": "catelyn-stark", "type": "relation", "text": "Affirme que Petyr Baelish l'a aimée sincèrement quand il était jeune et voulait l'épouser.", "quote": "Petyr Baelish m’a aimée, jadis. Il n’était qu’un gamin."},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Catelyn, rapportant Petyr, Tyrion a gagné la dague par un pari au tournoi de l'anniversaire de Joffrey.", "quote": "Grâce à un pari gagné contre lui, lors du tournoi donné pour l’anniversaire du prince Joffrey."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Pendant l'attaque, acculée, elle tranche la gorge d'un assaillant ; elle doit renoncer à enterrer ses morts.", "quote": "la Stark survint, qui, par derrière, lui trancha la gorge"},
-  {"subject": "ser-rodrik", "type": "événement", "text": "Blessé au bras gauche et au dos pendant le combat.", "quote": "Il avait, au cours de la lutte, écopé d’une profonde entaille au bras gauche"},
-  {"subject": "bronn", "type": "trait", "text": "Reître maigre aux cheveux et yeux noirs, parmi ceux qui ont répondu à Catelyn ; il désarme les gens de Tyrion et se bat avec deux épées.", "quote": "guère plus qu’une ombre toute en os dans l’ombre, avec ses yeux noirs, ses cheveux noirs et son ombre de barbe"},
-  {"subject": "chiggen", "type": "trait", "text": "Reître aux dents jaunes ; il dépèce et mange la jument de Tyrion.", "quote": "Avec un grand sourire qui lui découvrit toutes ses dents jaunes, Chiggen goba la viande en deux bouchées."},
-  {"subject": "willis-wode", "type": "trait", "text": "Chevalier au service de lady Whent, le premier à s'être levé à l'auberge ; il combat au cri de « Harrenhal ».", "quote": "l’interlope ser Willis Wode, au service de lady Whent"},
-  {"subject": "kurleket", "type": "événement", "text": "Homme de lord Jonos Bracken, brutal envers Tyrion ; il est tué pendant l'attaque.", "quote": "Kurleket, un grand diable de godiche gras, quasi tondu, à groin de porc, au service, lui, de lord Jonos Bracken"},
-  {"subject": "mohor", "type": "événement", "text": "Homme d'armes de lord Bracken, tué pendant l'attaque.", "quote": "Eux-mêmes ne déploraient que trois morts ; deux des hommes d’armes de lord Bracken"},
-  {"subject": "lharys", "type": "rumeur", "text": "Guetteur qui repère les cavaliers ; selon lui, ce sont des Orvets ou des Sélènes.", "quote": "Orvets ou Sélènes, au pif"},
-  {"subject": "jyck", "type": "événement", "text": "Tué par-derrière après avoir chargé sans armure.", "quote": "Jyck fut abattu par-derrière alors qu’il taillait des croupières à l’homme qu’il affrontait"},
-  {"subject": "morrec", "type": "trait", "text": "Serviteur de Tyrion, meilleur archer que bretteur ; il tire pendant l'attaque.", "quote": "il était plus habile au tir qu’à l’épée"},
-  {"subject": "marillion", "type": "événement", "text": "S'est joint à l'expédition pour en tirer une chanson ; écrasé par un cheval, il a des côtes et quatre doigts brisés et sa harpe détruite, mais récupère le manteau de lynx du chef brigand.", "quote": "Il y a une merveilleuse chanson à tirer de notre aventure, et moi seul puis la composer."},
-  {"subject": "clan-des-montagnes", "type": "événement", "text": "Une vingtaine de cavaliers faméliques attaquent le groupe ; leur chef au manteau de lynx est tué et ils perdent neuf hommes.", "quote": "Guère étonnant que de tels bandits eussent perdu neuf hommes, après tout..."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Tyrion, son père se soucie peu de lui mais ne transige pas sur l'honneur de sa maison.", "quote": "lord Tywin Lannister se fichait pas mal de son gnome de fils, mais sur les égards dus à sa maison, là, il ne badinait pas"},
-  {"subject": "walder-frey", "type": "rumeur", "text": "Selon Tyrion, homme cauteleux qui s'est toujours rangé du côté du vainqueur.", "quote": "il n’avait si longtemps vécu qu’en s’assurant de se trouver toujours aux côtés du vainqueur"},
-  {"subject": "petyr-baelish", "type": "rumeur", "text": "Selon Tyrion, Littlefinger se vante à la Cour d'avoir pris la virginité de Catelyn ; elle dément.", "quote": "qui ne l’ait entendu conter comment il prit votre pucelage, madame"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "À l'auberge, il a accepté de suivre Catelyn plutôt que de risquer un massacre, comptant sur un secours en route ; on l'a emmené ligoté, un sac sur la tête.",
+   "quote": "Si lady Stark croit devoir m’imputer ce crime, je la suivrai pour en répondre."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Découvre à l'aube que Catelyn l'a conduit sur la route de l'est, vers les terres des Arryn, et non vers Winterfell.",
+   "quote": "Nous suivons la route de l’est. Vous aviez prétendu que nous allions à Winterfell !"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Au moins trente-trois ans : Jaime lui a offert pour cet anniversaire la jument qui vient de mourir et que ses gardiens mangent.",
+   "quote": "Mon frère Jaime m’avait offert cette jument pour mon trente-troisième anniversaire"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Retient le nom de chacun de ses ravisseurs pour se venger plus tard.",
+   "quote": "Un Lannister paie toujours ses dettes."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, il n'est pour rien dans l'attentat contre Bran, la dague n'était pas à lui, et il ne parie jamais contre sa famille, ce qui contredit le récit de Littlefinger.",
+   "quote": "jamais je ne mise contre ma famille."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Lors de l'attaque, il obtient qu'on arme les prisonniers, tue à la hache un cheval et plusieurs hommes, et sauve Catelyn acculée par trois brigands. C'est son premier combat.",
+   "quote": "il frappa le premier des hommes à la saignée du genou"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Écrase sous son talon les doigts de Marillion, coincé sous un cheval.",
+   "quote": "Du talon, Tyrion l’écrasa lentement, tout à la satisfaction de la sentir craquer, jointure après jointure."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Récupère la dague de Kurleket ; Catelyn lui laisse dague et hache.",
+   "quote": "Laissez-le-lui. » La Stark les toisait du haut de son cheval."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "A fait croire qu'elle ramenait Tyrion à Winterfell pour lancer d'éventuels poursuivants sur la mauvaise route.",
+   "quote": "Ainsi vos amis nous poursuivront-ils de ce côté-là. Je leur souhaite bon vent."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Affirme que Petyr Baelish l'a aimée sincèrement quand il était jeune et voulait l'épouser.",
+   "quote": "Petyr Baelish m’a aimée, jadis. Il n’était qu’un gamin."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Catelyn, rapportant Petyr, Tyrion a gagné la dague par un pari au tournoi de l'anniversaire de Joffrey.",
+   "quote": "Grâce à un pari gagné contre lui, lors du tournoi donné pour l’anniversaire du prince Joffrey."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Pendant l'attaque, acculée, elle tranche la gorge d'un assaillant ; elle doit renoncer à enterrer ses morts.",
+   "quote": "la Stark survint, qui, par derrière, lui trancha la gorge"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "Blessé au bras gauche et au dos pendant le combat.",
+   "quote": "Il avait, au cours de la lutte, écopé d’une profonde entaille au bras gauche"
+  },
+  {
+   "subject": "bronn",
+   "type": "trait",
+   "text": "Reître maigre aux cheveux et yeux noirs, parmi ceux qui ont répondu à Catelyn ; il désarme les gens de Tyrion et se bat avec deux épées.",
+   "quote": "guère plus qu’une ombre toute en os dans l’ombre, avec ses yeux noirs, ses cheveux noirs et son ombre de barbe"
+  },
+  {
+   "subject": "chiggen",
+   "type": "trait",
+   "text": "Reître aux dents jaunes ; il dépèce et mange la jument de Tyrion.",
+   "quote": "Avec un grand sourire qui lui découvrit toutes ses dents jaunes, Chiggen goba la viande en deux bouchées."
+  },
+  {
+   "subject": "willis-wode",
+   "type": "trait",
+   "text": "Chevalier au service de lady Whent, le premier à s'être levé à l'auberge ; il combat au cri de « Harrenhal ».",
+   "quote": "l’interlope ser Willis Wode, au service de lady Whent"
+  },
+  {
+   "subject": "kurleket",
+   "type": "événement",
+   "text": "Homme de lord Jonos Bracken, brutal envers Tyrion ; il est tué pendant l'attaque.",
+   "quote": "Kurleket, un grand diable de godiche gras, quasi tondu, à groin de porc, au service, lui, de lord Jonos Bracken"
+  },
+  {
+   "subject": "mohor",
+   "type": "événement",
+   "text": "Homme d'armes de lord Bracken, tué pendant l'attaque.",
+   "quote": "Eux-mêmes ne déploraient que trois morts ; deux des hommes d’armes de lord Bracken"
+  },
+  {
+   "subject": "lharys",
+   "type": "rumeur",
+   "text": "Guetteur qui repère les cavaliers ; selon lui, ce sont des Orvets ou des Sélènes.",
+   "quote": "Orvets ou Sélènes, au pif"
+  },
+  {
+   "subject": "jyck",
+   "type": "événement",
+   "text": "Tué par-derrière après avoir chargé sans armure.",
+   "quote": "Jyck fut abattu par-derrière alors qu’il taillait des croupières à l’homme qu’il affrontait"
+  },
+  {
+   "subject": "morrec",
+   "type": "trait",
+   "text": "Serviteur de Tyrion, meilleur archer que bretteur ; il tire pendant l'attaque.",
+   "quote": "il était plus habile au tir qu’à l’épée"
+  },
+  {
+   "subject": "marillion",
+   "type": "événement",
+   "text": "S'est joint à l'expédition pour en tirer une chanson ; écrasé par un cheval, il a des côtes et quatre doigts brisés et sa harpe détruite, mais récupère le manteau de lynx du chef brigand.",
+   "quote": "Il y a une merveilleuse chanson à tirer de notre aventure, et moi seul puis la composer."
+  },
+  {
+   "subject": "clan-des-montagnes",
+   "type": "événement",
+   "text": "Une vingtaine de cavaliers faméliques attaquent le groupe ; leur chef au manteau de lynx est tué et ils perdent neuf hommes.",
+   "quote": "Guère étonnant que de tels bandits eussent perdu neuf hommes, après tout..."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, son père se soucie peu de lui mais ne transige pas sur l'honneur de sa maison.",
+   "quote": "lord Tywin Lannister se fichait pas mal de son gnome de fils, mais sur les égards dus à sa maison, là, il ne badinait pas"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "rumeur",
+   "text": "Selon Tyrion, homme cauteleux qui s'est toujours rangé du côté du vainqueur.",
+   "quote": "il n’avait si longtemps vécu qu’en s’assurant de se trouver toujours aux côtés du vainqueur"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Selon Tyrion, Littlefinger se vante à la Cour d'avoir pris la virginité de Catelyn ; elle dément.",
+   "quote": "qui ne l’ait entendu conter comment il prit votre pucelage, madame"
+  }
  ],
  "houses": [
-  {"id": "arryn", "fact": "Les montagnes de la route de l'est leur appartiennent.", "quote": "Ces montagnes étaient l’apanage de la maison Arryn"},
-  {"id": "lannister", "fact": "Devise invoquée par Tyrion : un Lannister paie toujours ses dettes.", "quote": "Un Lannister paie toujours ses dettes."}
+  {
+   "id": "arryn",
+   "fact": "Les montagnes de la route de l'est leur appartiennent.",
+   "quote": "Ces montagnes étaient l’apanage de la maison Arryn"
+  },
+  {
+   "id": "lannister",
+   "fact": "Devise invoquée par Tyrion : un Lannister paie toujours ses dettes.",
+   "quote": "Un Lannister paie toujours ses dettes."
+  }
  ],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "tyrion-lannister",
+   "rel": "fratrie",
+   "b": "jaime-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "jamais je ne mise contre ma famille."
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "rumeur": true,
+   "text": "Selon Tyrion, lord Tywin est son père.",
+   "quote": "lord Tywin Lannister se fichait pas mal de son gnome de fils, mais sur les égards dus à sa maison, là, il ne badinait pas"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Petyr Baelish m’a aimée, jadis. Il n’était qu’un gamin."
+  }
+ ],
+ "identity_links": []
 }

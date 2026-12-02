@@ -7,62 +7,316 @@
  "summary_short": "Tyrion se réveille défiguré dans la citadelle de Maegor, où il apprend que son père est devenu Main du roi et que la ville a été sauvée par une armée arrivée sur les arrières de Stannis. Il charge Pod de lui ramener Bronn et mestre Frenken.",
  "summary": "Gravement blessé, Tyrion délire entre rêves de morts, de bûchers et souvenirs de Tysha. À son réveil, il découvre un bandage de plâtre sur le bas de son visage et comprend qu'on l'a relégué dans une chambre inconnue. Un mestre lui fait boire du lait de pavot. En s'emparant de la chaîne du mestre, il obtient qu'on retire le pansement et qu'on lui apporte un miroir. Il découvre une profonde balafre qui lui a emporté une grande part du nez et un morceau de lèvre. Le mestre Ballabar lui apprend qu'il se trouve dans la citadelle de Maegor, que son père est Main du roi depuis la nuit de la bataille et que la victoire est due à une armée venue par surprise derrière Stannis. Tyrion soupçonne sa sœur d'avoir payé ser Mandon pour l'assassiner. Il exige de revoir son écuyer Podrick, de trouver Bronn, fait chevalier, et de faire venir mestre Frenken à la place de Ballabar. Pod lui avoue que ser Mandon est noyé, et Tyrion lui ordonne de n'en rien dire.",
  "locations": [
-  {"place_id": "citadelle-de-maegor", "name": "citadelle de Maegor", "role": "principal", "precision": "exacte", "quote": "Dans la citadelle de Maegor, messire. Une chambre au-dessus du Bal de la Reine."},
-  {"place_id": "tour-de-la-main", "name": "tour de la Main", "role": "mentionné", "precision": "exacte", "quote": "lord Tywin s’est installé à la tour de la Main"},
-  {"place_id": "lices-de-port-real", "name": "les lices", "role": "souvenir", "precision": "zone", "quote": "D’innombrables cadavres jonchaient les lices."},
-  {"place_id": "pont-l-amer", "name": "Pont-l'Amer", "role": "mentionné", "precision": "exacte", "quote": "on t’a expédié à Pont-l’Amer, et tu n’es jamais revenu !"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "souvenir", "precision": "exacte", "quote": "Il était un Lannister, un Lannister de Castral Roc."}
+  {
+   "place_id": "citadelle-de-maegor",
+   "name": "citadelle de Maegor",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Dans la citadelle de Maegor, messire. Une chambre au-dessus du Bal de la Reine."
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "tour de la Main",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lord Tywin s’est installé à la tour de la Main"
+  },
+  {
+   "place_id": "lices-de-port-real",
+   "name": "les lices",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "D’innombrables cadavres jonchaient les lices."
+  },
+  {
+   "place_id": "pont-l-amer",
+   "name": "Pont-l'Amer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "on t’a expédié à Pont-l’Amer, et tu n’es jamais revenu !"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Il était un Lannister, un Lannister de Castral Roc."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, grièvement blessé"},
-  {"id": "mestre-ballabar", "name": "mestre Ballabar", "present": true, "role": "mestre qui soigne Tyrion"},
-  {"id": "podrick-payne", "name": "Podrick Payne", "present": true, "role": "écuyer de Tyrion"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "Main du roi depuis la bataille"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "sœur de Tyrion, soupçonnée"},
-  {"id": "mandon-moore", "name": "ser Mandon", "present": false, "role": "noyé, auteur de la tentative de meurtre"},
-  {"id": "bronn", "name": "Bronn", "present": false, "role": "fait chevalier"},
-  {"id": "mestre-frenken", "name": "mestre Frenken", "present": false, "role": "mestre de confiance de Tyrion"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère de Tyrion, évoqué"},
-  {"id": "shae", "name": "Shae", "present": false, "role": "évoquée en rêve"},
-  {"id": "tysha", "name": "Tysha", "present": false, "role": "souvenir de Tyrion"},
-  {"id": "varys", "name": "Varys", "present": false, "role": "vu dans le délire de Tyrion"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": false, "role": "dit parmi les vainqueurs"},
-  {"id": "mace-tyrell", "name": "lord Tyrell", "present": false, "role": "dit parmi les vainqueurs"},
-  {"id": "loras-tyrell", "name": "le chevalier des Fleurs", "present": false, "role": "dit parmi les vainqueurs"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "dont les petites gens disent que le fantôme a sauvé la ville"},
-  {"id": "marillion", "name": "Marillion", "present": false, "role": "vu dans un rêve de banquet"},
-  {"id": "boros", "name": "ser Boros", "present": false, "role": "membre de la Garde, âme damnée de Cersei"},
-  {"id": "meryn", "name": "ser Meryn", "present": false, "role": "membre de la Garde, âme damnée de Cersei"},
-  {"id": "soeurs-du-silence", "name": "les sœurs du Silence", "present": false, "role": "dépouillent les morts dans le rêve", "kind": "groupe"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, grièvement blessé"
+  },
+  {
+   "id": "mestre-ballabar",
+   "name": "mestre Ballabar",
+   "present": true,
+   "role": "mestre qui soigne Tyrion"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Podrick Payne",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "Main du roi depuis la bataille"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "sœur de Tyrion, soupçonnée"
+  },
+  {
+   "id": "mandon-moore",
+   "name": "ser Mandon",
+   "present": false,
+   "role": "noyé, auteur de la tentative de meurtre"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": false,
+   "role": "fait chevalier"
+  },
+  {
+   "id": "mestre-frenken",
+   "name": "mestre Frenken",
+   "present": false,
+   "role": "mestre de confiance de Tyrion"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Tyrion, évoqué"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": false,
+   "role": "évoquée en rêve"
+  },
+  {
+   "id": "tysha",
+   "name": "Tysha",
+   "present": false,
+   "role": "souvenir de Tyrion"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "vu dans le délire de Tyrion"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "dit parmi les vainqueurs"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "lord Tyrell",
+   "present": false,
+   "role": "dit parmi les vainqueurs"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "le chevalier des Fleurs",
+   "present": false,
+   "role": "dit parmi les vainqueurs"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "dont les petites gens disent que le fantôme a sauvé la ville"
+  },
+  {
+   "id": "marillion",
+   "name": "Marillion",
+   "present": false,
+   "role": "vu dans un rêve de banquet"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros",
+   "present": false,
+   "role": "membre de la Garde, âme damnée de Cersei"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn",
+   "present": false,
+   "role": "membre de la Garde, âme damnée de Cersei"
+  },
+  {
+   "id": "soeurs-du-silence",
+   "name": "les sœurs du Silence",
+   "present": false,
+   "role": "dépouillent les morts dans le rêve",
+   "kind": "groupe"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il sort d'un long délire, grièvement blessé : côte cassée, flèche à l'épaule traitée au vin bouillant et aux asticots, et une profonde balafre au visage.", "quote": "Vous aviez une côte cassée, vous devez vous en ressentir"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il garde une balafre en biais depuis sous l'œil gauche jusqu'au bas de la mâchoire à droite, a perdu les trois quarts de son nez et un copeau de lèvre ; son visage a été recousu au boyau de chat.", "quote": "Trois quarts de son nez avaient disparu, et un copeau de lèvre."},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Tyrion, c'est sa sœur Cersei qui a payé ser Mandon Moore pour l'assassiner ; il ne se souvient d'aucun tort fait à Moore.", "quote": "Cersei l’aura payé pour m’empêcher coûte que coûte d’en sortir vivant."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il étrangle à demi le mestre avec sa chaîne pour obtenir le retrait du pansement, puis exige un miroir, du vin plutôt que du pavot et son ancienne chambre.", "quote": "Apportez. Miroir."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il apprend qu'il n'est plus Main du roi : son père occupe la fonction et ses anciens appartements.", "quote": "La Main du roi s’est installée dans vos anciens appartements."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il est alité dans une chambre au-dessus du Bal de la Reine, dans la citadelle de Maegor, que Cersei a choisie pour le surveiller.", "quote": "Sa Grâce a voulu vous avoir tout près, pour veiller sur vous personnellement."},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Il rêve de Tysha et d'une petite maison au bord de la mer d'occident, et se répète qu'elle n'était qu'une pute payée par Jaime, malgré ses souvenirs de tendresse.", "quote": "une pute, la pute de Jaime, le cadeau de Jaime, ma dame de la menterie"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il ordonne à Pod de lui ramener Bronn, d'aller chercher Frenken plutôt que Ballabar et de ne rien dire à personne de ser Mandon.", "quote": "Dis rien. De lui. De moi. De tout ça. Rien."},
-  {"subject": "mestre-ballabar", "type": "statut", "text": "Mestre rose et flasque, à la barbe brune, qui lui administre du lait de pavot ; il craint la reine et obéit à regret.", "quote": "Je suis mestre Ballabar."},
-  {"subject": "mestre-ballabar", "type": "rumeur", "text": "Il rapporte que les petites gens attribuent la victoire au fantôme du roi Renly, mais que les hommes sensés l'attribuent à lord Tywin, lord Tyrell, ser Loras et lord Littlefinger, tombés sur les arrières de Stannis.", "quote": "Les petites gens disent que ce fut le fantôme du roi Renly"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Il est Main du roi depuis la nuit de la bataille, installé à la tour de la Main, pour aider la reine à rétablir la justice.", "quote": "Depuis la nuit de la bataille."},
-  {"subject": "podrick-payne", "type": "trait", "text": "Écuyer timide hors du champ de bataille, il a veillé Tyrion ; il avoue que ser Mandon est noyé.", "quote": "Noyé."},
-  {"subject": "podrick-payne", "type": "relation", "text": "Tyrion voit en lui celui qui lui a sauvé la vie sur le pont de bateaux.", "quote": "le gamin m’a sauvé la vie"},
-  {"subject": "bronn", "type": "statut", "text": "Bronn a été fait chevalier.", "quote": "On l’a fait chevalier."},
-  {"subject": "mandon-moore", "type": "événement", "text": "Il est mort noyé, d'après Pod.", "quote": "Noyé."},
-  {"subject": "mandon-moore", "type": "trait", "text": "Tyrion se rappelle que, selon Jaime, ser Mandon est le plus dangereux de la Garde à cause de ses yeux vides.", "quote": "ser Mandon était le membre de la Garde le plus dangereux"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il sort d'un long délire, grièvement blessé : côte cassée, flèche à l'épaule traitée au vin bouillant et aux asticots, et une profonde balafre au visage.",
+   "quote": "Vous aviez une côte cassée, vous devez vous en ressentir"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il garde une balafre en biais depuis sous l'œil gauche jusqu'au bas de la mâchoire à droite, a perdu les trois quarts de son nez et un copeau de lèvre ; son visage a été recousu au boyau de chat.",
+   "quote": "Trois quarts de son nez avaient disparu, et un copeau de lèvre."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, c'est sa sœur Cersei qui a payé ser Mandon Moore pour l'assassiner ; il ne se souvient d'aucun tort fait à Moore.",
+   "quote": "Cersei l’aura payé pour m’empêcher coûte que coûte d’en sortir vivant."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il étrangle à demi le mestre avec sa chaîne pour obtenir le retrait du pansement, puis exige un miroir, du vin plutôt que du pavot et son ancienne chambre.",
+   "quote": "Apportez. Miroir."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il apprend qu'il n'est plus Main du roi : son père occupe la fonction et ses anciens appartements.",
+   "quote": "La Main du roi s’est installée dans vos anciens appartements."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il est alité dans une chambre au-dessus du Bal de la Reine, dans la citadelle de Maegor, que Cersei a choisie pour le surveiller.",
+   "quote": "Sa Grâce a voulu vous avoir tout près, pour veiller sur vous personnellement."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Il rêve de Tysha et d'une petite maison au bord de la mer d'occident, et se répète qu'elle n'était qu'une pute payée par Jaime, malgré ses souvenirs de tendresse.",
+   "quote": "une pute, la pute de Jaime, le cadeau de Jaime, ma dame de la menterie"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il ordonne à Pod de lui ramener Bronn, d'aller chercher Frenken plutôt que Ballabar et de ne rien dire à personne de ser Mandon.",
+   "quote": "Dis rien. De lui. De moi. De tout ça. Rien."
+  },
+  {
+   "subject": "mestre-ballabar",
+   "type": "statut",
+   "text": "Mestre rose et flasque, à la barbe brune, qui lui administre du lait de pavot ; il craint la reine et obéit à regret.",
+   "quote": "Je suis mestre Ballabar."
+  },
+  {
+   "subject": "mestre-ballabar",
+   "type": "rumeur",
+   "text": "Il rapporte que les petites gens attribuent la victoire au fantôme du roi Renly, mais que les hommes sensés l'attribuent à lord Tywin, lord Tyrell, ser Loras et lord Littlefinger, tombés sur les arrières de Stannis.",
+   "quote": "Les petites gens disent que ce fut le fantôme du roi Renly"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il est Main du roi depuis la nuit de la bataille, installé à la tour de la Main, pour aider la reine à rétablir la justice.",
+   "quote": "Depuis la nuit de la bataille."
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "trait",
+   "text": "Écuyer timide hors du champ de bataille, il a veillé Tyrion ; il avoue que ser Mandon est noyé.",
+   "quote": "Noyé."
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "relation",
+   "text": "Tyrion voit en lui celui qui lui a sauvé la vie sur le pont de bateaux.",
+   "quote": "le gamin m’a sauvé la vie"
+  },
+  {
+   "subject": "bronn",
+   "type": "statut",
+   "text": "Bronn a été fait chevalier.",
+   "quote": "On l’a fait chevalier."
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "événement",
+   "text": "Il est mort noyé, d'après Pod.",
+   "quote": "Noyé."
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "trait",
+   "text": "Tyrion se rappelle que, selon Jaime, ser Mandon est le plus dangereux de la Garde à cause de ses yeux vides.",
+   "quote": "ser Mandon était le membre de la Garde le plus dangereux"
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Tyrion se répète qu'il doit être un lion, un Lannister de Castral Roc.", "quote": "Il était un Lannister, un Lannister de Castral Roc.", "seat": "castral-roc"}
+  {
+   "id": "lannister",
+   "fact": "Tyrion se répète qu'il doit être un lion, un Lannister de Castral Roc.",
+   "quote": "Il était un Lannister, un Lannister de Castral Roc.",
+   "seat": "castral-roc"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Dans un rêve gris de champ de morts et de sœurs du Silence, Tyrion, sans bouche, voit les portes de la ville se fermer devant lui.", "quote": "lorsqu’il atteignit les murs de la ville, on lui en ferma les portes"}
+  {
+   "text": "Dans un rêve gris de champ de morts et de sœurs du Silence, Tyrion, sans bouche, voit les portes de la ville se fermer devant lui.",
+   "quote": "lorsqu’il atteignit les murs de la ville, on lui en ferma les portes"
+  }
  ],
  "reader_inferences": [
-  {"text": "Le « fantôme de Renly » des petites gens recoupe le récit de ser Dontos sur l'avant-garde en armure verte, que le mestre met sur le compte de Tywin, de Tyrell, de ser Loras et de Littlefinger.", "subjects": ["renly", "mestre-ballabar", "dontos"], "evidence": ["B2C62", "B2C67"], "note": "Le texte ne dit pas qui portait l'armure de Renly."}
+  {
+   "text": "Le « fantôme de Renly » des petites gens recoupe le récit de ser Dontos sur l'avant-garde en armure verte, que le mestre met sur le compte de Tywin, de Tyrell, de ser Loras et de Littlefinger.",
+   "subjects": [
+    "dontos",
+    "mestre-ballabar",
+    "renly"
+   ],
+   "evidence": [
+    "B2C62",
+    "B2C67"
+   ],
+   "note": "Le texte ne dit pas qui portait l'armure de Renly."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tyrion-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Tyrion.",
+   "quote": "La Main du roi s’est installée dans vos anciens appartements."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "La Main du roi s’est installée dans vos anciens appartements."
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Lord Tywin est le père de Tyrion.",
+   "quote": "La Main du roi s’est installée dans vos anciens appartements."
+  }
+ ]
 }

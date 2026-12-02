@@ -7,80 +7,474 @@
  "summary_short": "Invitée à souper par Margaery Tyrell, Sansa se heurte à la froideur de ser Loras puis, sous la protection d'une chanson, avoue à lady Olenna que Joffrey est un monstre. Les Tyrell lui proposent alors de l'emmener à Hautjardin et de la marier à Willos.",
  "summary": "Sansa reçoit de Margaery Tyrell une invitation à souper qu'elle redoute, craignant un piège de Joffrey. Elle espère toujours que ser Dontos l'aidera à s'évader la nuit des noces. Ser Loras vient la chercher et se renferme quand elle évoque la rose qu'il lui avait offerte puis la mort de Renly et de ser Robar. Elle découvre la Crypte-aux-Vierges, où loge lord Mace Tyrell, et une douzaine de dames autour de lady Olenna, la reine des Épines. Olenna juge sévèrement son fils et la folie d'avoir couronné Renly, puis presse Sansa de dire la vérité sur Joffrey. Elle fait chanter le fou Beurbosses pour couvrir la conversation et Sansa avoue que Joffrey est un monstre. Olenna et Margaery proposent alors de la conduire à Hautjardin après les noces royales et de la marier à Willos, l'héritier infirme de la maison. Sansa, d'abord persuadée qu'il s'agit de Loras, accepte.",
  "locations": [
-  {"place_id": "crypte-aux-vierges", "name": "La Crypte-aux-Vierges", "role": "principal", "precision": "exacte", "quote": "portait le nom de Crypte-aux-Vierges depuis que Baelor le Bienheureux y avait relégué ses sœurs"},
-  {"place_id": "donjon-rouge", "name": "Le Donjon Rouge", "role": "principal", "precision": "exacte", "quote": "ceci se passait au Donjon Rouge, ceci se passait à Port-Réal"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "Elle avait assisté du haut du rempart à la longue ascension de la colline d'Aegon"},
-  {"place_id": "colline-d-aegon", "name": "La colline d'Aegon", "role": "mentionné", "precision": "exacte", "quote": "la longue ascension de la colline d'Aegon par Margaery Tyrell et son escorte"},
-  {"place_id": "porte-du-roi", "name": "La Porte du Roi", "role": "mentionné", "precision": "exacte", "quote": "lui faire les honneurs de la ville à la Porte du Roi"},
-  {"place_id": "citadelle-de-maegor", "name": "La porte de Maegor", "role": "mentionné", "precision": "exacte", "quote": "Ser Balon Swann gardait la porte de Maegor lorsqu'ils la franchirent."},
-  {"place_id": "bois-sacre-du-donjon-rouge", "name": "Le bois sacré", "role": "mentionné", "precision": "exacte", "quote": "Hors de l'enceinte du bois sacré, ne jamais parler librement."},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "destination", "precision": "exacte", "quote": "Quand vous irez à Hautjardin, après mes noces avec Joffrey."},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "Robar, je l'ai tué à Accalmie, madame."},
-  {"place_id": "pont-l-amer", "name": "Pont-l'Amer", "role": "mentionné", "precision": "exacte", "quote": "Elle se trouvait à Pont-l'Amer, cependant. Elle n'a pas vu."}
+  {
+   "place_id": "crypte-aux-vierges",
+   "name": "La Crypte-aux-Vierges",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "portait le nom de Crypte-aux-Vierges depuis que Baelor le Bienheureux y avait relégué ses sœurs"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "Le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "ceci se passait au Donjon Rouge, ceci se passait à Port-Réal"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Elle avait assisté du haut du rempart à la longue ascension de la colline d'Aegon"
+  },
+  {
+   "place_id": "colline-d-aegon",
+   "name": "La colline d'Aegon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la longue ascension de la colline d'Aegon par Margaery Tyrell et son escorte"
+  },
+  {
+   "place_id": "porte-du-roi",
+   "name": "La Porte du Roi",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lui faire les honneurs de la ville à la Porte du Roi"
+  },
+  {
+   "place_id": "citadelle-de-maegor",
+   "name": "La porte de Maegor",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ser Balon Swann gardait la porte de Maegor lorsqu'ils la franchirent."
+  },
+  {
+   "place_id": "bois-sacre-du-donjon-rouge",
+   "name": "Le bois sacré",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Hors de l'enceinte du bois sacré, ne jamais parler librement."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Quand vous irez à Hautjardin, après mes noces avec Joffrey."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Robar, je l'ai tué à Accalmie, madame."
+  },
+  {
+   "place_id": "pont-l-amer",
+   "name": "Pont-l'Amer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Elle se trouvait à Pont-l'Amer, cependant. Elle n'a pas vu."
+  }
  ],
- "movement": {"character": "sansa-stark", "from": "citadelle-de-maegor", "to": "crypte-aux-vierges", "note": "Sansa est escortée par ser Loras jusqu'à la Crypte-aux-Vierges pour souper."},
+ "movement": {
+  "character": "sansa-stark",
+  "from": "citadelle-de-maegor",
+  "to": "crypte-aux-vierges",
+  "note": "Sansa est escortée par ser Loras jusqu'à la Crypte-aux-Vierges pour souper."
+ },
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, invitée à souper"},
-  {"id": "margaery-tyrell", "name": "Margaery Tyrell", "present": true, "role": "future reine, hôtesse du souper"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": true, "role": "chevalier de la Garde, frère de Margaery"},
-  {"id": "olenna", "name": "lady Olenna", "present": true, "role": "grand-mère de Margaery, la reine des Épines"},
-  {"id": "alerie-tyrell", "name": "lady Alerie", "present": true, "role": "épouse de lord Mace"},
-  {"id": "dames-du-souper", "name": "les dames de la table de lady Olenna", "present": true, "role": "cousines, parentes et suivantes de Margaery", "kind": "groupe"},
-  {"id": "erryk-et-arryk", "name": "Dextre et Senestre", "present": true, "role": "gardes jumeaux de lady Olenna", "kind": "groupe"},
-  {"id": "beurbosses", "name": "Beurbosses", "present": true, "role": "fou à plumes qui chante"},
-  {"id": "garlan-tyrell", "name": "Garlan", "present": true, "role": "frère de Loras, s'entraîne dans la cour"},
-  {"id": "balon-swann", "name": "ser Balon Swann", "present": true, "role": "garde de la porte de Maegor"},
-  {"id": "mace-tyrell", "name": "lord Mace", "present": false, "role": "lord de Hautjardin, jugé balourd par sa mère"},
-  {"id": "willos-tyrell", "name": "Willos", "present": false, "role": "petit-fils d'Olenna, héritier de Hautjardin, infirme"},
-  {"id": "luthor-tyrell", "name": "lord Luthor", "present": false, "role": "défunt mari d'Olenna"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi, jugé monstre par Sansa"},
-  {"id": "renly", "name": "lord Renly", "present": false, "role": "défunt prétendant au trône"},
-  {"id": "robar-royce", "name": "ser Robar", "present": false, "role": "ancien garde de Renly, tué par Loras"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "parti après la bataille"},
-  {"id": "dontos", "name": "ser Dontos", "present": false, "role": "promet à Sansa de l'aider à s'évader"},
-  {"id": "varys", "name": "Varys", "present": false, "role": "a renseigné les Tyrell sur Sansa"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "décapité sur ordre de Joffrey"},
-  {"id": "hoster-tully", "name": "lord Hoster", "present": false, "role": "grand-père de Sansa, dit mourant"},
-  {"id": "oberyn-martell", "name": "Oberyn Martell", "present": false, "role": "accusé par Olenna de la blessure de Willos"},
-  {"id": "aegon-le-conquerant", "name": "Aegon le Dragon", "present": false, "role": "a battu le roi du Bief au Champ de Feu"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, invitée à souper"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery Tyrell",
+   "present": true,
+   "role": "future reine, hôtesse du souper"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": true,
+   "role": "chevalier de la Garde, frère de Margaery"
+  },
+  {
+   "id": "olenna",
+   "name": "lady Olenna",
+   "present": true,
+   "role": "grand-mère de Margaery, la reine des Épines"
+  },
+  {
+   "id": "alerie-tyrell",
+   "name": "lady Alerie",
+   "present": true,
+   "role": "épouse de lord Mace"
+  },
+  {
+   "id": "dames-du-souper",
+   "name": "les dames de la table de lady Olenna",
+   "present": true,
+   "role": "cousines, parentes et suivantes de Margaery",
+   "kind": "groupe"
+  },
+  {
+   "id": "erryk-et-arryk",
+   "name": "Dextre et Senestre",
+   "present": true,
+   "role": "gardes jumeaux de lady Olenna",
+   "kind": "groupe"
+  },
+  {
+   "id": "beurbosses",
+   "name": "Beurbosses",
+   "present": true,
+   "role": "fou à plumes qui chante"
+  },
+  {
+   "id": "garlan-tyrell",
+   "name": "Garlan",
+   "present": true,
+   "role": "frère de Loras, s'entraîne dans la cour"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": true,
+   "role": "garde de la porte de Maegor"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "lord Mace",
+   "present": false,
+   "role": "lord de Hautjardin, jugé balourd par sa mère"
+  },
+  {
+   "id": "willos-tyrell",
+   "name": "Willos",
+   "present": false,
+   "role": "petit-fils d'Olenna, héritier de Hautjardin, infirme"
+  },
+  {
+   "id": "luthor-tyrell",
+   "name": "lord Luthor",
+   "present": false,
+   "role": "défunt mari d'Olenna"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, jugé monstre par Sansa"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": false,
+   "role": "défunt prétendant au trône"
+  },
+  {
+   "id": "robar-royce",
+   "name": "ser Robar",
+   "present": false,
+   "role": "ancien garde de Renly, tué par Loras"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "parti après la bataille"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos",
+   "present": false,
+   "role": "promet à Sansa de l'aider à s'évader"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "a renseigné les Tyrell sur Sansa"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "décapité sur ordre de Joffrey"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": false,
+   "role": "grand-père de Sansa, dit mourant"
+  },
+  {
+   "id": "oberyn-martell",
+   "name": "Oberyn Martell",
+   "present": false,
+   "role": "accusé par Olenna de la blessure de Willos"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon le Dragon",
+   "present": false,
+   "role": "a battu le roi du Bief au Champ de Feu"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle espère que ser Dontos l'aidera à s'évader la nuit même des noces de Joffrey et n'a rien d'autre à faire d'ici là que patienter.", "quote": "Ser Dontos lui avait bien promis qu'elle s'évaderait, mais la nuit même des noces, pas avant."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle garde, cachée dans un coffre, le manteau blanc souillé laissé par le Limier quand il lui a proposé de l'emmener la nuit de la bataille ; elle avait refusé.", "quote": "il était venu dans sa chambre lui proposer de l'emmener, mais elle avait décliné l'offre"},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle avoue enfin à Olenna et Margaery que Joffrey est un monstre, cruel et pervers, qui l'a fait battre par sa Garde.", "quote": "Joffrey est un monstre."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle accepte d'épouser le petit-fils d'Olenna, Willos, pensant d'abord qu'il s'agit de Loras, et se verra emmenée à Hautjardin après les noces royales.", "quote": "Quand vous irez à Hautjardin, après mes noces avec Joffrey."},
-  {"subject": "sansa-stark", "type": "relation", "text": "Elle rappelle à ser Loras la rose rouge qu'il lui avait offerte au tournoi, qu'il ne semble pas se rappeler.", "quote": "Vous m'avez offert une rose."},
-  {"subject": "sandor-clegane", "type": "rumeur", "text": "On l'accuse de s'être dégonflé ; Sansa pense qu'il n'a pris peur que devant le feu.", "quote": "On accusait ouvertement Sandor Clegane de s'être dégonflé"},
-  {"subject": "loras-tyrell", "type": "trait", "text": "Chevalier de la Garde vêtu de blanc, il porte à son manteau une broche en forme de rose Tyrell ; il se montre aimable puis froid quand on évoque Renly.", "quote": "Renly est mort. Robar aussi. À quoi bon parler d'eux ?"},
-  {"subject": "robar-royce", "type": "événement", "text": "Il a été tué à Accalmie par Loras.", "quote": "Robar, je l'ai tué à Accalmie, madame."},
-  {"subject": "garlan-tyrell", "type": "trait", "text": "Frère de Loras, il s'entraîne à affronter trois ou quatre adversaires à la fois ; selon Loras, meilleure épée que lui et ne cédant qu'à la lance.", "quote": "Plus fine épée que moi, pour tout dire, et ne me cédant qu'à la lance."},
-  {"subject": "margaery-tyrell", "type": "trait", "text": "Seize ans, les yeux et les cheveux bruns, elle est acclamée par la foule de Port-Réal.", "quote": "elle avait seize ans, l'œil du même brun que sa chevelure"},
-  {"subject": "margaery-tyrell", "type": "événement", "text": "Elle invite Sansa à souper, l'appelle par son prénom et la presse de dire la vérité sur Joffrey.", "quote": "Continuez."},
-  {"subject": "olenna", "type": "trait", "text": "Veuve de lord Luthor Tyrell, on l'appelle la reine des Épines ; vieille dame menue et franche, elle juge son fils balourd.", "quote": "lady Olenna, veuve de Luthor Tyrell, sire de Hautjardin"},
-  {"subject": "olenna", "type": "relation", "text": "Elle juge Mace Tyrell balourd d'avoir poussé la maison à soutenir Renly et à viser le trône.", "quote": "Un grand balourd, dit la reine des Épines."},
-  {"subject": "olenna", "type": "événement", "text": "Elle fait chanter Beurbosses à pleine voix pour couvrir sa conversation avec Sansa, sachant que les murs du Donjon Rouge ont des oreilles.", "quote": "Hé bien, une chanson les régalera d'autant mieux pendant que nous autres, fillettes, causerons en toute liberté."},
-  {"subject": "olenna", "type": "rumeur", "text": "Selon Olenna, sans Hautjardin les Lannister n'ont aucun espoir de maintenir Joffrey sur le trône.", "quote": "Sans Hautjardin, les Lannister n'ont aucun espoir de maintenir Joffrey sur le trône."},
-  {"subject": "olenna", "type": "rumeur", "text": "Selon Olenna, l'héritier Willos a été estropié à cause d'Oberyn Martell et de son mestre.", "quote": "La faute à ce serpent de Dorne, cet Oberyn Martell."},
-  {"subject": "mace-tyrell", "type": "trait", "text": "Selon Olenna, il veut à tout prix que Margaery soit reine.", "quote": "lord Enfleur veut à tout prix que Margaery soit reine."},
-  {"subject": "alerie-tyrell", "type": "relation", "text": "Épouse de lord Mace, grande et digne, elle porte une longue natte argentée serrée d'anneaux.", "quote": "l'épouse de lord Tyrell, lady Alerie"},
-  {"subject": "willos-tyrell", "type": "statut", "text": "Héritier de Hautjardin, il n'a jamais prononcé de vœux ; sa jambe écrasée par son cheval en tournoi l'a laissé infirme.", "quote": "Il courait son premier tournoi comme écuyer lorsqu'il s'est blessé"},
-  {"subject": "beurbosses", "type": "trait", "text": "Fou énorme, paré de plumes vertes et jaunes, il jongle, bondit sur la table et chante bruyamment « La Belle et l'Ours ».", "quote": "Beurbosses, bouffonnement paré de plumes vertes et jaunes et d'une crête flasque"},
-  {"subject": "erryk-et-arryk", "type": "trait", "text": "Gardes jumeaux d'Olenna, géants de sept pieds que leur grand-mère ne distingue pas ; elle les appelle Dextre et Senestre.", "quote": "Leur mère les nommait Erryk et Arryk mais, faute de pouvoir les différencier, Grand-Mère ne les appelle que Dextre et Senestre."},
-  {"subject": "dames-du-souper", "type": "trait", "text": "Une douzaine de femmes sont à la table, parmi elles Megga, Alla, Elinor, lady Janna, lady Leonette, septa Nysterica, lady Graceford, lady Bulwer, Meredith Crane et lady Merryweather.", "quote": "Autour de la longue table volante avaient pris place une douzaine de femmes."},
-  {"subject": "renly", "type": "trait", "text": "Selon Olenna, charmant, impeccable et vaniteux, il s'est cru prédestiné à la royauté.", "quote": "Il savait s'habiller, il savait sourire et savait prendre un bain."},
-  {"subject": "varys", "type": "événement", "text": "Il a renseigné les Tyrell sur Sansa, notamment son goût pour les gâteaux au citron.", "quote": "En nous distillant le tuyau, cet animal de Varys avait l'air d'escompter notre gratitude."},
-  {"subject": "dontos", "type": "relation", "text": "Chevalier devenu fou, il est le protecteur secret de Sansa ; il lui a conseillé de ne parler librement que dans le bois sacré.", "quote": "Ser Dontos l'avait bien mise en garde. Hors de l'enceinte du bois sacré, ne jamais parler librement."},
-  {"subject": "joffrey", "type": "événement", "text": "Selon Sansa, il lui a promis la miséricorde puis a fait décapiter son père en la forçant à regarder.", "quote": "il a fait décapiter mon père"},
-  {"subject": "hoster-tully", "type": "rumeur", "text": "Selon Olenna, lord Hoster Tully se meurt.", "quote": "Il paraît que votre grand-père Tully se meurt aussi."},
-  {"subject": "aegon-le-conquerant", "type": "événement", "text": "Selon Olenna, Aegon le Dragon a fait rôtir le roi du Bief au Champ de Feu alors que les Tyrell n'étaient que des intendants.", "quote": "Aegon le Dragon survint rôtir au Champ de Feu le roi légitime du Bief"}
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle espère que ser Dontos l'aidera à s'évader la nuit même des noces de Joffrey et n'a rien d'autre à faire d'ici là que patienter.",
+   "quote": "Ser Dontos lui avait bien promis qu'elle s'évaderait, mais la nuit même des noces, pas avant."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle garde, cachée dans un coffre, le manteau blanc souillé laissé par le Limier quand il lui a proposé de l'emmener la nuit de la bataille ; elle avait refusé.",
+   "quote": "il était venu dans sa chambre lui proposer de l'emmener, mais elle avait décliné l'offre"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle avoue enfin à Olenna et Margaery que Joffrey est un monstre, cruel et pervers, qui l'a fait battre par sa Garde.",
+   "quote": "Joffrey est un monstre."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle accepte d'épouser le petit-fils d'Olenna, Willos, pensant d'abord qu'il s'agit de Loras, et se verra emmenée à Hautjardin après les noces royales.",
+   "quote": "Quand vous irez à Hautjardin, après mes noces avec Joffrey."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Elle rappelle à ser Loras la rose rouge qu'il lui avait offerte au tournoi, qu'il ne semble pas se rappeler.",
+   "quote": "Vous m'avez offert une rose."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "rumeur",
+   "text": "On l'accuse de s'être dégonflé ; Sansa pense qu'il n'a pris peur que devant le feu.",
+   "quote": "On accusait ouvertement Sandor Clegane de s'être dégonflé"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "trait",
+   "text": "Chevalier de la Garde vêtu de blanc, il porte à son manteau une broche en forme de rose Tyrell ; il se montre aimable puis froid quand on évoque Renly.",
+   "quote": "Renly est mort. Robar aussi. À quoi bon parler d'eux ?"
+  },
+  {
+   "subject": "robar-royce",
+   "type": "événement",
+   "text": "Il a été tué à Accalmie par Loras.",
+   "quote": "Robar, je l'ai tué à Accalmie, madame."
+  },
+  {
+   "subject": "garlan-tyrell",
+   "type": "trait",
+   "text": "Frère de Loras, il s'entraîne à affronter trois ou quatre adversaires à la fois ; selon Loras, meilleure épée que lui et ne cédant qu'à la lance.",
+   "quote": "Plus fine épée que moi, pour tout dire, et ne me cédant qu'à la lance."
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "trait",
+   "text": "Seize ans, les yeux et les cheveux bruns, elle est acclamée par la foule de Port-Réal.",
+   "quote": "elle avait seize ans, l'œil du même brun que sa chevelure"
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "événement",
+   "text": "Elle invite Sansa à souper, l'appelle par son prénom et la presse de dire la vérité sur Joffrey.",
+   "quote": "Continuez."
+  },
+  {
+   "subject": "olenna",
+   "type": "trait",
+   "text": "Veuve de lord Luthor Tyrell, on l'appelle la reine des Épines ; vieille dame menue et franche, elle juge son fils balourd.",
+   "quote": "lady Olenna, veuve de Luthor Tyrell, sire de Hautjardin"
+  },
+  {
+   "subject": "olenna",
+   "type": "relation",
+   "text": "Elle juge Mace Tyrell balourd d'avoir poussé la maison à soutenir Renly et à viser le trône.",
+   "quote": "Un grand balourd, dit la reine des Épines."
+  },
+  {
+   "subject": "olenna",
+   "type": "événement",
+   "text": "Elle fait chanter Beurbosses à pleine voix pour couvrir sa conversation avec Sansa, sachant que les murs du Donjon Rouge ont des oreilles.",
+   "quote": "Hé bien, une chanson les régalera d'autant mieux pendant que nous autres, fillettes, causerons en toute liberté."
+  },
+  {
+   "subject": "olenna",
+   "type": "rumeur",
+   "text": "Selon Olenna, sans Hautjardin les Lannister n'ont aucun espoir de maintenir Joffrey sur le trône.",
+   "quote": "Sans Hautjardin, les Lannister n'ont aucun espoir de maintenir Joffrey sur le trône."
+  },
+  {
+   "subject": "olenna",
+   "type": "rumeur",
+   "text": "Selon Olenna, l'héritier Willos a été estropié à cause d'Oberyn Martell et de son mestre.",
+   "quote": "La faute à ce serpent de Dorne, cet Oberyn Martell."
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "trait",
+   "text": "Selon Olenna, il veut à tout prix que Margaery soit reine.",
+   "quote": "lord Enfleur veut à tout prix que Margaery soit reine."
+  },
+  {
+   "subject": "alerie-tyrell",
+   "type": "relation",
+   "text": "Épouse de lord Mace, grande et digne, elle porte une longue natte argentée serrée d'anneaux.",
+   "quote": "l'épouse de lord Tyrell, lady Alerie"
+  },
+  {
+   "subject": "willos-tyrell",
+   "type": "statut",
+   "text": "Héritier de Hautjardin, il n'a jamais prononcé de vœux ; sa jambe écrasée par son cheval en tournoi l'a laissé infirme.",
+   "quote": "Il courait son premier tournoi comme écuyer lorsqu'il s'est blessé"
+  },
+  {
+   "subject": "beurbosses",
+   "type": "trait",
+   "text": "Fou énorme, paré de plumes vertes et jaunes, il jongle, bondit sur la table et chante bruyamment « La Belle et l'Ours ».",
+   "quote": "Beurbosses, bouffonnement paré de plumes vertes et jaunes et d'une crête flasque"
+  },
+  {
+   "subject": "erryk-et-arryk",
+   "type": "trait",
+   "text": "Gardes jumeaux d'Olenna, géants de sept pieds que leur grand-mère ne distingue pas ; elle les appelle Dextre et Senestre.",
+   "quote": "Leur mère les nommait Erryk et Arryk mais, faute de pouvoir les différencier, Grand-Mère ne les appelle que Dextre et Senestre."
+  },
+  {
+   "subject": "dames-du-souper",
+   "type": "trait",
+   "text": "Une douzaine de femmes sont à la table, parmi elles Megga, Alla, Elinor, lady Janna, lady Leonette, septa Nysterica, lady Graceford, lady Bulwer, Meredith Crane et lady Merryweather.",
+   "quote": "Autour de la longue table volante avaient pris place une douzaine de femmes."
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Selon Olenna, charmant, impeccable et vaniteux, il s'est cru prédestiné à la royauté.",
+   "quote": "Il savait s'habiller, il savait sourire et savait prendre un bain."
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Il a renseigné les Tyrell sur Sansa, notamment son goût pour les gâteaux au citron.",
+   "quote": "En nous distillant le tuyau, cet animal de Varys avait l'air d'escompter notre gratitude."
+  },
+  {
+   "subject": "dontos",
+   "type": "relation",
+   "text": "Chevalier devenu fou, il est le protecteur secret de Sansa ; il lui a conseillé de ne parler librement que dans le bois sacré.",
+   "quote": "Ser Dontos l'avait bien mise en garde. Hors de l'enceinte du bois sacré, ne jamais parler librement."
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Selon Sansa, il lui a promis la miséricorde puis a fait décapiter son père en la forçant à regarder.",
+   "quote": "il a fait décapiter mon père"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "rumeur",
+   "text": "Selon Olenna, lord Hoster Tully se meurt.",
+   "quote": "Il paraît que votre grand-père Tully se meurt aussi."
+  },
+  {
+   "subject": "aegon-le-conquerant",
+   "type": "événement",
+   "text": "Selon Olenna, Aegon le Dragon a fait rôtir le roi du Bief au Champ de Feu alors que les Tyrell n'étaient que des intendants.",
+   "quote": "Aegon le Dragon survint rôtir au Champ de Feu le roi légitime du Bief"
+  }
  ],
  "houses": [
-  {"id": "tyrell", "fact": "Les gardes d'Olenna portent la rose d'or de Hautjardin sur leur manteau vert.", "quote": "dont le sein portait la rose d'or de Hautjardin", "seat": "hautjardin"},
-  {"id": "tyrell", "fact": "Selon Olenna, les Tyrell n'étaient que des intendants quand Aegon conquit le Bief et leurs droits sur Hautjardin sont douteux.", "quote": "les Tyrell n'étaient rien mieux que des intendants"},
-  {"id": "baratheon", "fact": "Olenna juge que les Baratheon ont des lubies curieuses.", "quote": "Les Baratheon ont toujours eu de ces lubies curieuses"}
+  {
+   "id": "tyrell",
+   "fact": "Les gardes d'Olenna portent la rose d'or de Hautjardin sur leur manteau vert.",
+   "quote": "dont le sein portait la rose d'or de Hautjardin",
+   "seat": "hautjardin"
+  },
+  {
+   "id": "tyrell",
+   "fact": "Selon Olenna, les Tyrell n'étaient que des intendants quand Aegon conquit le Bief et leurs droits sur Hautjardin sont douteux.",
+   "quote": "les Tyrell n'étaient rien mieux que des intendants"
+  },
+  {
+   "id": "baratheon",
+   "fact": "Olenna juge que les Baratheon ont des lubies curieuses.",
+   "quote": "Les Baratheon ont toujours eu de ces lubies curieuses"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "margaery-tyrell",
+   "rel": "fratrie",
+   "b": "loras-tyrell",
+   "text": "Loras est le frère de Margaery.",
+   "quote": "Vous m'avez offert une rose."
+  },
+  {
+   "a": "loras-tyrell",
+   "rel": "fratrie",
+   "b": "garlan-tyrell",
+   "text": "Garlan est le frère de Loras.",
+   "quote": "Plus fine épée que moi, pour tout dire, et ne me cédant qu'à la lance."
+  },
+  {
+   "a": "olenna",
+   "rel": "parent",
+   "b": "mace-tyrell",
+   "text": "Mace Tyrell est le fils d'Olenna.",
+   "quote": "Un grand balourd, dit la reine des Épines."
+  },
+  {
+   "a": "olenna",
+   "rel": "conjoint",
+   "b": "luthor-tyrell",
+   "note": "veuve",
+   "text": "Olenna est la veuve de lord Luthor Tyrell.",
+   "quote": "lady Olenna, veuve de Luthor Tyrell, sire de Hautjardin"
+  },
+  {
+   "a": "mace-tyrell",
+   "rel": "conjoint",
+   "b": "alerie-tyrell",
+   "text": "Lady Alerie est l'épouse de lord Mace.",
+   "quote": "l'épouse de lord Tyrell, lady Alerie"
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fiance",
+   "b": "willos-tyrell",
+   "text": "Sansa accepte d'épouser Willos, petit-fils d'Olenna.",
+   "quote": "Quand vous irez à Hautjardin, après mes noces avec Joffrey."
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "margaery-tyrell",
+   "text": "Margaery doit épouser Joffrey.",
+   "quote": "Quand vous irez à Hautjardin, après mes noces avec Joffrey."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Eddard Stark est le père de Sansa.",
+   "quote": "il a fait décapiter mon père"
+  }
+ ]
 }

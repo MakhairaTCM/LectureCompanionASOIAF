@@ -587,5 +587,42 @@
   }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "craster",
+   "rel": "parent",
+   "b": "vere",
+   "text": "Vère est la fille de Craster.",
+   "quote": "Elle est sa fille, elle est sa femme."
+  },
+  {
+   "a": "craster",
+   "rel": "conjoint",
+   "b": "vere",
+   "text": "Vère est aussi l'épouse de Craster.",
+   "quote": "Elle est sa fille, elle est sa femme."
+  },
+  {
+   "a": "ferny",
+   "rel": "parent",
+   "b": "vere",
+   "text": "Ferny est la mère de Vère.",
+   "quote": "Elle est ma p'tiote"
+  },
+  {
+   "a": "mormont",
+   "rel": "parent",
+   "b": "jorah-mormont",
+   "text": "Jorah est le fils de lord Mormont.",
+   "quote": "Dis à mon fils. Jorah. Dis-lui, prendre le noir."
+  },
+  {
+   "a": "craster",
+   "rel": "conjoint",
+   "b": "nella",
+   "text": "Nella est une femme de Craster.",
+   "quote": "des dix-neuf femmes que possédait Craster"
+  }
+ ]
 }

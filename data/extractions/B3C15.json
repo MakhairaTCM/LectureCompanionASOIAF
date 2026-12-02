@@ -491,9 +491,9 @@
   {
    "text": "Mance a peut-être trouvé le cor de Joramun, que Tormund aurait pour tâche de sonner, ce qui expliquerait la présence des géants.",
    "subjects": [
+    "joramun",
     "mance-rayder",
-    "tormund",
-    "joramun"
+    "tormund"
    ],
    "evidence": [
     "B3C15"
@@ -501,5 +501,42 @@
    "note": "Hypothèse de Jon, sans confirmation dans le texte."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tormund",
+   "rel": "parent",
+   "b": "toregg",
+   "text": "Toregg est un fils de Tormund.",
+   "quote": "les basses profondes des fils de Tormund, Toregg et Dormund, ainsi que Munda, sa fille"
+  },
+  {
+   "a": "tormund",
+   "rel": "parent",
+   "b": "dormund",
+   "text": "Dormund est un fils de Tormund.",
+   "quote": "les basses profondes des fils de Tormund, Toregg et Dormund, ainsi que Munda, sa fille"
+  },
+  {
+   "a": "tormund",
+   "rel": "parent",
+   "b": "munda",
+   "text": "Munda est la fille de Tormund.",
+   "quote": "les basses profondes des fils de Tormund, Toregg et Dormund, ainsi que Munda, sa fille"
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "bran-stark",
+   "text": "Bran est un frère de Jon.",
+   "quote": "Jamais je n'engendrerai de bâtard."
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est un frère de Jon.",
+   "quote": "Jamais je n'engendrerai de bâtard."
+  }
+ ]
 }

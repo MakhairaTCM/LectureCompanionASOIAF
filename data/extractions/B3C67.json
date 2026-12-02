@@ -739,5 +739,36 @@
  "houses": [],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Tyrion est le frère de Jaime.",
+   "quote": "Tyrion a-t-il empoisonné mon neveu ?"
+  },
+  {
+   "a": "lyonel-selmy",
+   "rel": "parent",
+   "b": "barristan-selmy",
+   "text": "Barristan est le fils aîné de ser Lyonel Selmy.",
+   "quote": "trois tiges de blé, jaunes, sur champ brun"
+  },
+  {
+   "a": "balon-swann",
+   "rel": "fratrie",
+   "b": "donnel-swann",
+   "text": "Donnel Swann est le frère de ser Balon.",
+   "quote": "il s'est rendu à ser Elwood Harte"
+  },
+  {
+   "a": "loras-tyrell",
+   "rel": "fratrie",
+   "b": "garlan-tyrell",
+   "text": "Garlan est le frère de Loras.",
+   "quote": "alors qu'elle allait à Garlan comme un gant"
+  }
+ ],
+ "identity_links": []
 }

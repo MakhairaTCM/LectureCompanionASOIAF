@@ -7,77 +7,399 @@
  "summary_short": "Arya voyage avec Gendry et la bande de hors-la-loi, apprend d'Harwin l'histoire de lord Béric, puis comprend qu'on la mène à lui comme prisonnière. Sa fuite échoue : Harwin la rattrape.",
  "summary": "Arya et Gendry suivent la bande de Tom, Lim, Anguy, Harwin et Barbeverte, tandis que Tourte est resté à l'auberge. Arya remarque qu'ils vont vers le sud et non vers Vivesaigues, mais Gendry refuse de la croire. Harwin lui raconte comment lord Béric, envoyé par Eddard Stark, a été attaqué au Gué-Cabot par Gregor Clegane, puis a continué à se battre avec des hommes de toute condition. Le soir, dans un village abandonné, des villageois évoquent l'évasion du Régicide, et les hors-la-loi parlent de lord Béric, qui juge ses prisonniers avant de les pendre. Arya rêve de Winterfell envahi de loups. Le lendemain, la bande lui annonce qu'on la mène à lord Béric, qui la renverra peut-être à sa mère. Elle s'enfuit au galop à travers les bois, mais Harwin la rattrape et déclare qu'il est désormais l'homme de lord Béric et de ses frères, non plus de Robb.",
  "locations": [
-  {"place_id": "auberge-de-l-homme-a-genoux", "name": "l'auberge de Sherna", "role": "souvenir", "precision": "exacte", "quote": "Ici, y a de la bière à boire et du lapin à boulotter"},
-  {"place_id": "village-abandonne-des-hors-la-loi", "name": "un village abandonné", "role": "principal", "precision": "zone", "quote": "les noirs décombres d'un village abandonné"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "destination", "precision": "exacte", "quote": "Vivesaigues est là, entre les rivières."},
-  {"place_id": "trident", "name": "le Trident", "role": "mentionné", "precision": "zone", "quote": "Nous n'aurions jamais dû lâcher le Trident."},
-  {"place_id": "gue-cabot", "name": "le Gué-Cabot", "role": "souvenir", "precision": "exacte", "quote": "Gregor nous attendait au Gué-Cabot"},
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "souvenir", "precision": "exacte", "quote": "près des écuries du Donjon Rouge"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "souvenir", "precision": "exacte", "quote": "pour sortir d'Harrenhal"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "Elle rêva de la maison, pas Vivesaigues, Winterfell."}
+  {
+   "place_id": "auberge-de-l-homme-a-genoux",
+   "name": "l'auberge de Sherna",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Ici, y a de la bière à boire et du lapin à boulotter"
+  },
+  {
+   "place_id": "village-abandonne-des-hors-la-loi",
+   "name": "un village abandonné",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "les noirs décombres d'un village abandonné"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Vivesaigues est là, entre les rivières."
+  },
+  {
+   "place_id": "trident",
+   "name": "le Trident",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Nous n'aurions jamais dû lâcher le Trident."
+  },
+  {
+   "place_id": "gue-cabot",
+   "name": "le Gué-Cabot",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Gregor nous attendait au Gué-Cabot"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "près des écuries du Donjon Rouge"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "pour sortir d'Harrenhal"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Elle rêva de la maison, pas Vivesaigues, Winterfell."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, devenue prisonnière des hors-la-loi"},
-  {"id": "gendry", "name": "Gendry", "present": true, "role": "compagnon d'Arya"},
-  {"id": "harwin", "name": "Harwin", "present": true, "role": "homme de lord Béric, rattrape Arya"},
-  {"id": "tom-sept-cordes", "name": "Tom Sept-cordes", "present": true, "role": "chanteur de la bande"},
-  {"id": "lim-limonbure", "name": "Lim", "present": true, "role": "membre de la bande, nez cassé"},
-  {"id": "anguy-l-archer", "name": "Anguy", "present": true, "role": "archer de la bande"},
-  {"id": "tyroshi-barbe-verte", "name": "Barbeverte", "present": true, "role": "Tyroshi qui commande la bande"},
-  {"id": "jack-bonne-chance", "name": "Jack-bonne-chance", "present": true, "role": "borgne de la bande"},
-  {"id": "villageois-du-village-abandonne", "name": "les villageois", "present": true, "role": "habitants cachés qui accueillent la bande", "kind": "groupe"},
-  {"id": "tourte-chaude", "name": "Tourte", "present": false, "role": "resté à l'auberge de Sherna"},
-  {"id": "beric", "name": "lord Béric", "present": false, "role": "chef des hors-la-loi, dit messire la Foudre"},
-  {"id": "thoros-de-myr", "name": "Thoros", "present": false, "role": "prêtre rouge compagnon de lord Béric"},
-  {"id": "gregor-clegane", "name": "Gregor Clegane", "present": false, "role": "a attaqué lord Béric au Gué-Cabot"},
-  {"id": "raymun-darry", "name": "ser Raymun Darry", "present": false, "role": "tué au Gué-Cabot"},
-  {"id": "ser-gladden", "name": "ser Gladden Wylde", "present": false, "role": "tué au Gué-Cabot"},
-  {"id": "lord-lothar", "name": "lord Lothar Mallery", "present": false, "role": "noyé au Gué-Cabot"},
-  {"id": "aklyn", "name": "Aklyn", "present": false, "role": "dont les ordres ont sauvé la troupe"},
-  {"id": "hullen", "name": "Hullen", "present": false, "role": "père de Harwin, mort à Port-Réal"},
-  {"id": "jory-cassel", "name": "Jory", "present": false, "role": "tué à Port-Réal"},
-  {"id": "jaime-lannister", "name": "le Régicide", "present": false, "role": "évadé, recherché"},
-  {"id": "jaqen-h-ghar", "name": "Jaqen H'ghar", "present": false, "role": "souvenir d'Arya"},
-  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "mort"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère d'Arya, roi"},
-  {"id": "lyanna-stark", "name": "lady Lyanna", "present": false, "role": "tante d'Arya, évoquée"},
-  {"id": "nymeria", "name": "Nymeria", "present": false, "role": "louve d'Arya, chassée"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, devenue prisonnière des hors-la-loi"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "compagnon d'Arya"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "homme de lord Béric, rattrape Arya"
+  },
+  {
+   "id": "tom-sept-cordes",
+   "name": "Tom Sept-cordes",
+   "present": true,
+   "role": "chanteur de la bande"
+  },
+  {
+   "id": "lim-limonbure",
+   "name": "Lim",
+   "present": true,
+   "role": "membre de la bande, nez cassé"
+  },
+  {
+   "id": "anguy",
+   "name": "Anguy",
+   "present": true,
+   "role": "archer de la bande"
+  },
+  {
+   "id": "tyroshi-barbe-verte",
+   "name": "Barbeverte",
+   "present": true,
+   "role": "Tyroshi qui commande la bande"
+  },
+  {
+   "id": "jack-bonne-chance",
+   "name": "Jack-bonne-chance",
+   "present": true,
+   "role": "borgne de la bande"
+  },
+  {
+   "id": "villageois-du-village-abandonne",
+   "name": "les villageois",
+   "present": true,
+   "role": "habitants cachés qui accueillent la bande",
+   "kind": "groupe"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte",
+   "present": false,
+   "role": "resté à l'auberge de Sherna"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric",
+   "present": false,
+   "role": "chef des hors-la-loi, dit messire la Foudre"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros",
+   "present": false,
+   "role": "prêtre rouge compagnon de lord Béric"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "Gregor Clegane",
+   "present": false,
+   "role": "a attaqué lord Béric au Gué-Cabot"
+  },
+  {
+   "id": "raymun-darry",
+   "name": "ser Raymun Darry",
+   "present": false,
+   "role": "tué au Gué-Cabot"
+  },
+  {
+   "id": "ser-gladden",
+   "name": "ser Gladden Wylde",
+   "present": false,
+   "role": "tué au Gué-Cabot"
+  },
+  {
+   "id": "lord-lothar",
+   "name": "lord Lothar Mallery",
+   "present": false,
+   "role": "noyé au Gué-Cabot"
+  },
+  {
+   "id": "aklyn",
+   "name": "Aklyn",
+   "present": false,
+   "role": "dont les ordres ont sauvé la troupe"
+  },
+  {
+   "id": "hullen",
+   "name": "Hullen",
+   "present": false,
+   "role": "père de Harwin, mort à Port-Réal"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory",
+   "present": false,
+   "role": "tué à Port-Réal"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "évadé, recherché"
+  },
+  {
+   "id": "jaqen-h-ghar",
+   "name": "Jaqen H'ghar",
+   "present": false,
+   "role": "souvenir d'Arya"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère d'Arya, roi"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "lady Lyanna",
+   "present": false,
+   "role": "tante d'Arya, évoquée"
+  },
+  {
+   "id": "nymeria",
+   "name": "Nymeria",
+   "present": false,
+   "role": "louve d'Arya, chassée"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "événement", "text": "Elle s'aperçoit que la bande va vers le sud, loin du Trident et de Vivesaigues, et apprend qu'on la mène à lord Béric comme prisonnière.", "quote": "On y amène tous nos prisonniers de la haute"},
-  {"subject": "arya-stark", "type": "statut", "text": "Elle cache à Harwin les meurtres qu'elle a commis (un palefrenier, un garde d'Harrenhal) et ce qu'elle doit à Jaqen H'ghar ; elle garde sa pièce de fer et récite sa liste de noms.", "quote": "en omettant le palefrenier qu'elle avait tué avec Aiguille"},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle tente de fuir au galop mais est rattrapée par Harwin ; elle promet de rentrer dans le rang, pour l'instant.", "quote": "Sagement », dit-elle d'un ton morne. Pour l'instant."},
-  {"subject": "arya-stark", "type": "trait", "text": "Elle regrette Nymeria, qu'elle a dû chasser à coups de cailloux pour que la reine ne la tue pas.", "quote": "elle avait dû la chasser en lui lançant des cailloux"},
-  {"subject": "tourte-chaude", "type": "événement", "text": "Il est resté à l'auberge de Sherna pour y cuire le pain, las de la pluie, du mal de selle et de la peur.", "quote": "C'est Sherna qu'a besoin que j'y cuise son pain"},
-  {"subject": "harwin", "type": "statut", "text": "Il déclare appartenir désormais à lord Béric et à ses frères, et non plus à Robb ou à lord Eddard.", "quote": "Maintenant, j'appartiens à messire la Foudre et à mes frères."},
-  {"subject": "harwin", "type": "événement", "text": "Il dit avoir fait partie des vingt hommes de Winterfell envoyés avec lord Béric ; il raconte la bataille du Gué-Cabot, où Gregor a tendu une embuscade.", "quote": "Des six vingtaines qu'on était le matin, il n'en restait plus que deux sur le soir"},
-  {"subject": "harwin", "type": "relation", "text": "Fils de Hullen, il dit que son père voulait mourir dans une écurie ; il juge qu'Arya monte comme une femme du Nord, comme sa tante Lyanna.", "quote": "Il disait toujours qu'il mourrait dans une écurie"},
-  {"subject": "beric", "type": "événement", "text": "Envoyé par Eddard avec vingt de ses gardes et vingt hommes de Winterfell, il a été grièvement blessé au Gué-Cabot et a survécu à la nuit, soigné par Thoros.", "quote": "lord Béric était grièvement blessé"},
-  {"subject": "beric", "type": "rumeur", "text": "Selon Harwin, lord Béric s'est refusé à se rendre après la mort de Robert et d'Eddard et combat pour les sujets du roi massacrés par les lions.", "quote": "c'est pour eux que nous nous battrions, jusqu'à ce que nous soyons tous morts"},
-  {"subject": "beric", "type": "rumeur", "text": "Selon les bruits de Harrenhal, lord Béric aurait été tué plusieurs fois, par Varshé Hèvre, Amory Lorch et la Montagne.", "quote": "Lord Béric tué par Varshé Hèvre et, avant, par ser Amory Lorch"},
-  {"subject": "beric", "type": "statut", "text": "Selon Anguy, lord Béric accorde toujours un procès avant de pendre ses prisonniers.", "quote": "Lord Béric leur accorde toujours un procès, vous savez bien."},
-  {"subject": "thoros-de-myr", "type": "relation", "text": "Il a retiré un bon pied de lance de la poitrine de lord Béric et versé du vin bouillant dans la plaie.", "quote": "Thoros lui retira de la poitrine un bon pied de lance"},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Selon Harwin, lord Tywin lui a fait franchir la Ruffurque pour ravager le Conflans afin d'attirer Eddard dans l'ouest ; il a attendu lord Béric au Gué-Cabot et tué Raymun Darry d'un coup.", "quote": "Je l'ai vu de mes propres yeux tuer Raymun Darry d'un seul coup"},
-  {"subject": "raymun-darry", "type": "événement", "text": "Il est mort au Gué-Cabot, le bras tranché au coude et son cheval abattu.", "quote": "il lui a tranché le bras à hauteur du coude"},
-  {"subject": "ser-gladden", "type": "événement", "text": "Ser Gladden Wylde a péri au Gué-Cabot.", "quote": "Gladden Wylde a également péri là"},
-  {"subject": "lord-lothar", "type": "événement", "text": "Lord Mallery, jeté à bas de sa monture, s'est noyé au Gué-Cabot.", "quote": "lord Mallery qui, jeté à bas de sa monture, s'est noyé"},
-  {"subject": "jory-cassel", "type": "événement", "text": "Il a été tué lors de l'attaque du Régicide contre Eddard à Port-Réal.", "quote": "Et assassiné Jory."},
-  {"subject": "hullen", "type": "événement", "text": "Arya l'a trouvé mourant près des écuries du Donjon Rouge le jour de sa fuite.", "quote": "comment elle l'avait trouvé, mourant, près des écuries du Donjon Rouge"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Selon Harwin, sa jambe a été brisée par le cheval qui est tombé sur lui, ce qui l'a empêché de partir pour l'ouest.", "quote": "son cheval a brisé la jambe de votre père"},
-  {"subject": "jack-bonne-chance", "type": "trait", "text": "Borgne au bassinet rouillé, qui sonne du cor de chasse pour appeler les amis cachés ; il a goûté aux cachots de Vivesaigues.", "quote": "J'en ai tâté, de leurs cachots."},
-  {"subject": "tyroshi-barbe-verte", "type": "statut", "text": "Il commande la bande et décide de mener Arya à lord Béric ; il parle de Pello de Tyrosh, qui scrute le feu.", "quote": "en route pour aller voir, qu'il le veuille ou pas, messire la Foudre"},
-  {"subject": "lim-limonbure", "type": "trait", "text": "Il a le nez enflé et rouge, et il est de mauvaise humeur depuis qu'Arya le lui a cassé.", "quote": "Son pif avait tout d'une pomme écrasée"},
-  {"subject": "anguy-l-archer", "type": "trait", "text": "Il tire une oie pendant la chevauchée et plaisante sur les procès de lord Béric.", "quote": "Après , qu'il les pend."},
-  {"subject": "villageois-du-village-abandonne", "type": "rumeur", "text": "Des villageois disent que le Régicide s'est évadé et que des hommes le cherchaient par ici.", "quote": "Y s'est évadé."}
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle s'aperçoit que la bande va vers le sud, loin du Trident et de Vivesaigues, et apprend qu'on la mène à lord Béric comme prisonnière.",
+   "quote": "On y amène tous nos prisonniers de la haute"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle cache à Harwin les meurtres qu'elle a commis (un palefrenier, un garde d'Harrenhal) et ce qu'elle doit à Jaqen H'ghar ; elle garde sa pièce de fer et récite sa liste de noms.",
+   "quote": "en omettant le palefrenier qu'elle avait tué avec Aiguille"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle tente de fuir au galop mais est rattrapée par Harwin ; elle promet de rentrer dans le rang, pour l'instant.",
+   "quote": "Sagement », dit-elle d'un ton morne. Pour l'instant."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle regrette Nymeria, qu'elle a dû chasser à coups de cailloux pour que la reine ne la tue pas.",
+   "quote": "elle avait dû la chasser en lui lançant des cailloux"
+  },
+  {
+   "subject": "tourte-chaude",
+   "type": "événement",
+   "text": "Il est resté à l'auberge de Sherna pour y cuire le pain, las de la pluie, du mal de selle et de la peur.",
+   "quote": "C'est Sherna qu'a besoin que j'y cuise son pain"
+  },
+  {
+   "subject": "harwin",
+   "type": "statut",
+   "text": "Il déclare appartenir désormais à lord Béric et à ses frères, et non plus à Robb ou à lord Eddard.",
+   "quote": "Maintenant, j'appartiens à messire la Foudre et à mes frères."
+  },
+  {
+   "subject": "harwin",
+   "type": "événement",
+   "text": "Il dit avoir fait partie des vingt hommes de Winterfell envoyés avec lord Béric ; il raconte la bataille du Gué-Cabot, où Gregor a tendu une embuscade.",
+   "quote": "Des six vingtaines qu'on était le matin, il n'en restait plus que deux sur le soir"
+  },
+  {
+   "subject": "harwin",
+   "type": "relation",
+   "text": "Fils de Hullen, il dit que son père voulait mourir dans une écurie ; il juge qu'Arya monte comme une femme du Nord, comme sa tante Lyanna.",
+   "quote": "Il disait toujours qu'il mourrait dans une écurie"
+  },
+  {
+   "subject": "beric",
+   "type": "événement",
+   "text": "Envoyé par Eddard avec vingt de ses gardes et vingt hommes de Winterfell, il a été grièvement blessé au Gué-Cabot et a survécu à la nuit, soigné par Thoros.",
+   "quote": "lord Béric était grièvement blessé"
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Selon Harwin, lord Béric s'est refusé à se rendre après la mort de Robert et d'Eddard et combat pour les sujets du roi massacrés par les lions.",
+   "quote": "c'est pour eux que nous nous battrions, jusqu'à ce que nous soyons tous morts"
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Selon les bruits de Harrenhal, lord Béric aurait été tué plusieurs fois, par Varshé Hèvre, Amory Lorch et la Montagne.",
+   "quote": "Lord Béric tué par Varshé Hèvre et, avant, par ser Amory Lorch"
+  },
+  {
+   "subject": "beric",
+   "type": "statut",
+   "text": "Selon Anguy, lord Béric accorde toujours un procès avant de pendre ses prisonniers.",
+   "quote": "Lord Béric leur accorde toujours un procès, vous savez bien."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "relation",
+   "text": "Il a retiré un bon pied de lance de la poitrine de lord Béric et versé du vin bouillant dans la plaie.",
+   "quote": "Thoros lui retira de la poitrine un bon pied de lance"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Selon Harwin, lord Tywin lui a fait franchir la Ruffurque pour ravager le Conflans afin d'attirer Eddard dans l'ouest ; il a attendu lord Béric au Gué-Cabot et tué Raymun Darry d'un coup.",
+   "quote": "Je l'ai vu de mes propres yeux tuer Raymun Darry d'un seul coup"
+  },
+  {
+   "subject": "raymun-darry",
+   "type": "événement",
+   "text": "Il est mort au Gué-Cabot, le bras tranché au coude et son cheval abattu.",
+   "quote": "il lui a tranché le bras à hauteur du coude"
+  },
+  {
+   "subject": "ser-gladden",
+   "type": "événement",
+   "text": "Ser Gladden Wylde a péri au Gué-Cabot.",
+   "quote": "Gladden Wylde a également péri là"
+  },
+  {
+   "subject": "lord-lothar",
+   "type": "événement",
+   "text": "Lord Mallery, jeté à bas de sa monture, s'est noyé au Gué-Cabot.",
+   "quote": "lord Mallery qui, jeté à bas de sa monture, s'est noyé"
+  },
+  {
+   "subject": "jory-cassel",
+   "type": "événement",
+   "text": "Il a été tué lors de l'attaque du Régicide contre Eddard à Port-Réal.",
+   "quote": "Et assassiné Jory."
+  },
+  {
+   "subject": "hullen",
+   "type": "événement",
+   "text": "Arya l'a trouvé mourant près des écuries du Donjon Rouge le jour de sa fuite.",
+   "quote": "comment elle l'avait trouvé, mourant, près des écuries du Donjon Rouge"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Selon Harwin, sa jambe a été brisée par le cheval qui est tombé sur lui, ce qui l'a empêché de partir pour l'ouest.",
+   "quote": "son cheval a brisé la jambe de votre père"
+  },
+  {
+   "subject": "jack-bonne-chance",
+   "type": "trait",
+   "text": "Borgne au bassinet rouillé, qui sonne du cor de chasse pour appeler les amis cachés ; il a goûté aux cachots de Vivesaigues.",
+   "quote": "J'en ai tâté, de leurs cachots."
+  },
+  {
+   "subject": "tyroshi-barbe-verte",
+   "type": "statut",
+   "text": "Il commande la bande et décide de mener Arya à lord Béric ; il parle de Pello de Tyrosh, qui scrute le feu.",
+   "quote": "en route pour aller voir, qu'il le veuille ou pas, messire la Foudre"
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "trait",
+   "text": "Il a le nez enflé et rouge, et il est de mauvaise humeur depuis qu'Arya le lui a cassé.",
+   "quote": "Son pif avait tout d'une pomme écrasée"
+  },
+  {
+   "subject": "anguy",
+   "type": "trait",
+   "text": "Il tire une oie pendant la chevauchée et plaisante sur les procès de lord Béric.",
+   "quote": "Après , qu'il les pend."
+  },
+  {
+   "subject": "villageois-du-village-abandonne",
+   "type": "rumeur",
+   "text": "Des villageois disent que le Régicide s'est évadé et que des hommes le cherchaient par ici.",
+   "quote": "Y s'est évadé."
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Arya rêve de Winterfell qui se dissout en fumée dans la boue, entouré de loups, dont elle goûte le sang.", "quote": "Et, tout autour d'elle, il y avait des loups"}
+  {
+   "text": "Arya rêve de Winterfell qui se dissout en fumée dans la boue, entouré de loups, dont elle goûte le sang.",
+   "quote": "Et, tout autour d'elle, il y avait des loups"
+  }
  ],
  "reader_inferences": [
-  {"text": "Les hors-la-loi cherchent à retrouver et juger Jaime Lannister, ce qui explique leur intérêt pour Vivesaigues et la rivière.", "subjects": ["beric", "jaime-lannister"], "evidence": ["B3C11", "B3C17"], "note": "Le texte ne dit pas explicitement qu'ils savent où il est."}
+  {
+   "text": "Les hors-la-loi cherchent à retrouver et juger Jaime Lannister, ce qui explique leur intérêt pour Vivesaigues et la rivière.",
+   "subjects": [
+    "beric",
+    "jaime-lannister"
+   ],
+   "evidence": [
+    "B3C11",
+    "B3C17"
+   ],
+   "note": "Le texte ne dit pas explicitement qu'ils savent où il est."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "hullen",
+   "rel": "parent",
+   "b": "harwin",
+   "text": "Harwin est le fils de Hullen.",
+   "quote": "Il disait toujours qu'il mourrait dans une écurie"
+  }
+ ]
 }

@@ -7,70 +7,385 @@
  "summary_short": "Pendant la bataille, Cersei boit et distille ses leçons à Sansa dans le Bal de la Reine, tout en recevant les nouvelles du front. Elle révèle que ser Ilyn est là pour les tuer plutôt que de laisser Stannis les prendre vivantes.",
  "summary": "Dans le Bal de la Reine, le banquet se poursuit tandis qu'Osney Potaunoir vient rapporter à Cersei les nouvelles : les flottes sont aux prises, la chaîne est relevée, le feu grégeois couvre la Néra, Tyrion est sorti pour repousser l'assaut. Cersei boit beaucoup, se moque des larmes des femmes présentes et explique à Sansa ce qui l'attend si la citadelle tombe, avant d'évoquer en termes crus le pouvoir des femmes. Elle ordonne de tuer des serviteurs pris en train de fuir avec des chevaux, et de renvoyer les marchands qui demandent refuge. Elle confie son amertume d'avoir toujours été traitée différemment de Jaime, puis exige que Joffrey soit ramené en sécurité. Lorsque le rhapsode a chanté, elle accuse Sansa de prier pour la défaite des Lannister dans le bois sacré et la force à boire. Elle révèle enfin que ser Ilyn n'est pas là pour la défendre, mais pour qu'elle et les siens ne tombent pas vivants aux mains de Stannis. Elle rappelle à Sansa que les Stark n'auront aucune raison de fêter la chute des Lannister.",
  "locations": [
-  {"place_id": "citadelle-de-maegor", "name": "Bal de la Reine", "role": "principal", "precision": "exacte", "quote": "le Bal de la Reine baignait dans des flots de lumière argentée"},
-  {"place_id": "grand-septuaire-de-baelor", "name": "septuaire de Baelor", "role": "mentionné", "precision": "exacte", "quote": "Le septuaire de Baelor est bourré à craquer, tout ça prie."},
-  {"place_id": "culpucier", "name": "Culpucier", "role": "mentionné", "precision": "exacte", "quote": "Quèques saoulots d’scendus à Culpucier"},
-  {"place_id": "porte-du-roi", "name": "porte du Roi", "role": "mentionné", "precision": "exacte", "quote": "z-ont un bélier à la porte du Roi"},
-  {"place_id": "bois-sacre-du-donjon-rouge", "name": "bois sacré", "role": "mentionné", "precision": "exacte", "quote": "Tes petites manigances contre nous, dans le bois sacré, je suis au courant."},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "souvenir", "precision": "exacte", "quote": "Il était l’héritier de Castral Roc"},
-  {"place_id": "la-treille", "name": "La Treille", "role": "mentionné", "precision": "exacte", "quote": "un cru doré de La Treille, fort et fruité"}
+  {
+   "place_id": "citadelle-de-maegor",
+   "name": "Bal de la Reine",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "le Bal de la Reine baignait dans des flots de lumière argentée"
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "septuaire de Baelor",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le septuaire de Baelor est bourré à craquer, tout ça prie."
+  },
+  {
+   "place_id": "culpucier",
+   "name": "Culpucier",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Quèques saoulots d’scendus à Culpucier"
+  },
+  {
+   "place_id": "porte-du-roi",
+   "name": "porte du Roi",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "z-ont un bélier à la porte du Roi"
+  },
+  {
+   "place_id": "bois-sacre-du-donjon-rouge",
+   "name": "bois sacré",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tes petites manigances contre nous, dans le bois sacré, je suis au courant."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Il était l’héritier de Castral Roc"
+  },
+  {
+   "place_id": "la-treille",
+   "name": "La Treille",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "un cru doré de La Treille, fort et fruité"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, fiancée de Joffrey"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine régente, préside le banquet"},
-  {"id": "ilyn-payne", "name": "ser Ilyn Payne", "present": true, "role": "justice du roi, Glace à la main"},
-  {"id": "osney-potaunoir", "name": "Osney Potaunoir", "present": true, "role": "messager de la reine"},
-  {"id": "osfryd-potaunoir", "name": "Osfryd Potaunoir", "present": true, "role": "capitaine de la garde rouge"},
-  {"id": "osmund-potaunoir", "name": "ser Osmund", "present": false, "role": "frère des Potaunoir, remplace Clegane auprès de Joffrey"},
-  {"id": "lord-gyles", "name": "lord Gyles", "present": true, "role": "convive toussant, s'évanouit"},
-  {"id": "mestre-frenken", "name": "mestre Frenken", "present": true, "role": "administre du vinsonge à une convive"},
-  {"id": "lunarion", "name": "Lunarion", "present": true, "role": "bouffon sur échasses"},
-  {"id": "dontos", "name": "ser Dontos", "present": true, "role": "bouffon sur un balai"},
-  {"id": "lollys", "name": "Lollys Castelfoyer", "present": true, "role": "malade de peur, vomit"},
-  {"id": "lady-tanda", "name": "lady Tanda", "present": true, "role": "se retire avec ses filles"},
-  {"id": "epouse-de-chevalier-de-lancel", "name": "la jeune épouse d'un chevalier de ser Lancel", "present": true, "role": "fond en larmes, endormie au vinsonge"},
-  {"id": "rhapsode", "name": "le rhapsode", "present": true, "role": "chante des chansons tristes"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi, aux remparts et aux Putes"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "Main du roi, sorti repousser l'assaut"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "remplacé par ser Osmund"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère jumeau de Cersei"},
-  {"id": "jacelyn-predeaux", "name": "lord Prédeaux", "present": false, "role": "a envoyé les manteaux d'or contre les intrus"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "assaillant de la ville"},
-  {"id": "epois", "name": "les Épois", "present": false, "role": "prisonniers jetés à la rivière", "kind": "groupe"},
-  {"id": "grand-septon", "name": "le Grand Septon", "present": false, "role": "a béni Joffrey à Baelor"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, fiancée de Joffrey"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine régente, préside le banquet"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn Payne",
+   "present": true,
+   "role": "justice du roi, Glace à la main"
+  },
+  {
+   "id": "osney-potaunoir",
+   "name": "Osney Potaunoir",
+   "present": true,
+   "role": "messager de la reine"
+  },
+  {
+   "id": "osfryd-potaunoir",
+   "name": "Osfryd Potaunoir",
+   "present": true,
+   "role": "capitaine de la garde rouge"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund",
+   "present": false,
+   "role": "frère des Potaunoir, remplace Clegane auprès de Joffrey"
+  },
+  {
+   "id": "lord-gyles",
+   "name": "lord Gyles",
+   "present": true,
+   "role": "convive toussant, s'évanouit"
+  },
+  {
+   "id": "mestre-frenken",
+   "name": "mestre Frenken",
+   "present": true,
+   "role": "administre du vinsonge à une convive"
+  },
+  {
+   "id": "lunarion",
+   "name": "Lunarion",
+   "present": true,
+   "role": "bouffon sur échasses"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos",
+   "present": true,
+   "role": "bouffon sur un balai"
+  },
+  {
+   "id": "lollys",
+   "name": "Lollys Castelfoyer",
+   "present": true,
+   "role": "malade de peur, vomit"
+  },
+  {
+   "id": "lady-tanda",
+   "name": "lady Tanda",
+   "present": true,
+   "role": "se retire avec ses filles"
+  },
+  {
+   "id": "epouse-de-chevalier-de-lancel",
+   "name": "la jeune épouse d'un chevalier de ser Lancel",
+   "present": true,
+   "role": "fond en larmes, endormie au vinsonge"
+  },
+  {
+   "id": "rhapsode",
+   "name": "le rhapsode",
+   "present": true,
+   "role": "chante des chansons tristes"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, aux remparts et aux Putes"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "Main du roi, sorti repousser l'assaut"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "remplacé par ser Osmund"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère jumeau de Cersei"
+  },
+  {
+   "id": "jacelyn-predeaux",
+   "name": "lord Prédeaux",
+   "present": false,
+   "role": "a envoyé les manteaux d'or contre les intrus"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "assaillant de la ville"
+  },
+  {
+   "id": "epois",
+   "name": "les Épois",
+   "present": false,
+   "role": "prisonniers jetés à la rivière",
+   "kind": "groupe"
+  },
+  {
+   "id": "grand-septon",
+   "name": "le Grand Septon",
+   "present": false,
+   "role": "a béni Joffrey à Baelor"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle a toujours cru que l'amour valait mieux que la crainte pour s'attacher la loyauté ; elle se jure d'être aimée si elle devient reine.", "quote": "Si je suis jamais reine, je les forcerai à m’aimer."},
-  {"subject": "sansa-stark", "type": "relation", "text": "Elle se fie à ser Dontos, qu'elle appelle Florian ; elle redoute que Cersei ne sache rien de leurs rencontres dans le bois sacré.", "quote": "Dontos m’a juré sa foi, mon Florian ne saurait me tromper."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Cersei la force à vider une coupe de vin de prune puis lui caresse la nuque après lui avoir révélé le rôle de ser Ilyn.", "quote": "Au bord de la nausée, Sansa vida néanmoins la coupe"},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Elle boit sec sans que cela trouble sa lucidité, méprise les pleurs des femmes et enseigne à Sansa qu'une reine doit se faire craindre autant qu'aimer.", "quote": "la seule méthode consiste à vous assurer qu’ils vous redoutent encore plus que leurs ennemis"},
-  {"subject": "cersei-lannister", "type": "relation", "text": "Elle ressent comme injuste d'avoir été élevée pour plaire quand son frère jumeau Jaime apprenait à se battre ; ils se ressemblaient assez pour que leur père ne les distingue pas.", "quote": "quand on donna à Jaime sa première épée, il n’y eut pas d’épée pour moi"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle ordonne de faire exécuter par ser Ilyn deux filles de service et un valet d'écurie pris en fuite avec des chevaux du roi, et d'exposer leurs têtes devant l'écurie.", "quote": "Confiez-les à ser Ilyn et placez leurs têtes sur des piques devant l’écurie"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle ordonne de renvoyer les riches marchands qui demandent refuge, au besoin en en faisant tuer quelques-uns, et refuse toute sortie.", "quote": "Je ne veux voir à aucun prix s’ouvrir les portes."},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle ordonne de ramener Joffrey au château lorsqu'elle apprend qu'il est aux Putes pendant l'assaut contre la Gadoue.", "quote": "Dites à ser Osmund de le tirer de là immédiatement, c’est trop dangereux."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Sansa prie dans le bois sacré pour la défaite des Lannister et manigance contre eux ; Sansa nie.", "quote": "Tu pries pour notre défaite."},
-  {"subject": "cersei-lannister", "type": "statut", "text": "Elle dit avoir fait relâcher lord Gyles et le regrette.", "quote": "quelle folie à moi que d’avoir exigé sa relaxe"},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Elle affirme qu'elle ne se laissera pas juger par Stannis et que ser Ilyn est là pour qu'il ne l'ait pas vivante, elle et les siens.", "quote": "Je refuse qu’il nous ait vivantes."},
-  {"subject": "ilyn-payne", "type": "trait", "text": "Il tient Glace dégainée, dont l'acier est taché de sang séché, et ne répond que par un gargouillis ; Cersei traduit ses paroles.", "quote": "Du sang séchait sur l’acier moiré"},
-  {"subject": "osney-potaunoir", "type": "trait", "text": "Il vient chaque fois chuchoter à la reine les dernières nouvelles, sentant le cheval et portant des égratignures à la joue ; il est le frère d'Osfryd.", "quote": "Il puait le cheval, quatre fines égratignures déjà encroûtées lui sillonnaient la joue"},
-  {"subject": "osfryd-potaunoir", "type": "trait", "text": "Grand, moins jovial que son frère, aux longues moustaches noires et aux cheveux de jais, il rapporte à la reine les tentatives de fuite et les foules à la porte.", "quote": "avait de noires bacchantes tombantes"},
-  {"subject": "osmund-potaunoir", "type": "statut", "text": "Il remplace depuis peu Sandor Clegane auprès de Joffrey et fait la réputation des frères Potaunoir au château.", "quote": "qui remplaçait depuis peu Sandor Clegane auprès de Joffrey"},
-  {"subject": "lord-gyles", "type": "trait", "text": "Il tousse sans cesse, boit beaucoup et finit par s'évanouir.", "quote": "Lord Gyles, qui toussait, buvait, toussait, buvait, finit par tomber en syncope."},
-  {"subject": "mestre-frenken", "type": "statut", "text": "Cersei le charge d'endormir au vinsonge une jeune épouse en larmes.", "quote": "La reine chargea mestre Frenken d’aller coucher cette dernière"},
-  {"subject": "lollys", "type": "trait", "text": "Terrorisée, elle frissonne à table et finit par vomir sur sa sœur et sur elle-même.", "quote": "Lollys se rendit malade et vomit autant sur sa sœur que sur elle-même"},
-  {"subject": "jacelyn-predeaux", "type": "événement", "text": "Il a envoyé les manteaux d'or contre des ivrognes qui enfoncent des portes à Culpucier.", "quote": "mais lord Prédeaux a envoyé les manteaux d’or s’n occuper"},
-  {"subject": "joffrey", "type": "événement", "text": "Il est allé à Baelor pour la bénédiction du Grand Septon, puis parcourt le chemin de ronde avec la Main et la Garde, et se trouve aux Putes à jeter les Épois à la rivière.", "quote": "le roi s’ trouve avec mon frère aux Putes, à balancer dans la rivière l’s Epois"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il est sorti repousser les hommes de Stannis débarqués aux lices, qui attaquent la porte de la Gadoue et ont un bélier à la porte du Roi.", "quote": "Le Lutin est sorti les r’pousser."},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon Cersei, Jaime lui a dit un jour qu'il ne se sentait vraiment en vie que dans la bataille et au lit.", "quote": "Jaime m’a dit un jour ne se sentir vraiment en vie que dans la bataille et au lit."},
-  {"subject": "lady-tanda", "type": "événement", "text": "Elle quitte le banquet pour le septuaire avec ses filles après le repas.", "quote": "Entre autres s’esquivèrent ainsi lady Tanda et ses filles."}
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle a toujours cru que l'amour valait mieux que la crainte pour s'attacher la loyauté ; elle se jure d'être aimée si elle devient reine.",
+   "quote": "Si je suis jamais reine, je les forcerai à m’aimer."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Elle se fie à ser Dontos, qu'elle appelle Florian ; elle redoute que Cersei ne sache rien de leurs rencontres dans le bois sacré.",
+   "quote": "Dontos m’a juré sa foi, mon Florian ne saurait me tromper."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Cersei la force à vider une coupe de vin de prune puis lui caresse la nuque après lui avoir révélé le rôle de ser Ilyn.",
+   "quote": "Au bord de la nausée, Sansa vida néanmoins la coupe"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Elle boit sec sans que cela trouble sa lucidité, méprise les pleurs des femmes et enseigne à Sansa qu'une reine doit se faire craindre autant qu'aimer.",
+   "quote": "la seule méthode consiste à vous assurer qu’ils vous redoutent encore plus que leurs ennemis"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "relation",
+   "text": "Elle ressent comme injuste d'avoir été élevée pour plaire quand son frère jumeau Jaime apprenait à se battre ; ils se ressemblaient assez pour que leur père ne les distingue pas.",
+   "quote": "quand on donna à Jaime sa première épée, il n’y eut pas d’épée pour moi"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle ordonne de faire exécuter par ser Ilyn deux filles de service et un valet d'écurie pris en fuite avec des chevaux du roi, et d'exposer leurs têtes devant l'écurie.",
+   "quote": "Confiez-les à ser Ilyn et placez leurs têtes sur des piques devant l’écurie"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle ordonne de renvoyer les riches marchands qui demandent refuge, au besoin en en faisant tuer quelques-uns, et refuse toute sortie.",
+   "quote": "Je ne veux voir à aucun prix s’ouvrir les portes."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle ordonne de ramener Joffrey au château lorsqu'elle apprend qu'il est aux Putes pendant l'assaut contre la Gadoue.",
+   "quote": "Dites à ser Osmund de le tirer de là immédiatement, c’est trop dangereux."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Sansa prie dans le bois sacré pour la défaite des Lannister et manigance contre eux ; Sansa nie.",
+   "quote": "Tu pries pour notre défaite."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Elle dit avoir fait relâcher lord Gyles et le regrette.",
+   "quote": "quelle folie à moi que d’avoir exigé sa relaxe"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Elle affirme qu'elle ne se laissera pas juger par Stannis et que ser Ilyn est là pour qu'il ne l'ait pas vivante, elle et les siens.",
+   "quote": "Je refuse qu’il nous ait vivantes."
+  },
+  {
+   "subject": "ilyn-payne",
+   "type": "trait",
+   "text": "Il tient Glace dégainée, dont l'acier est taché de sang séché, et ne répond que par un gargouillis ; Cersei traduit ses paroles.",
+   "quote": "Du sang séchait sur l’acier moiré"
+  },
+  {
+   "subject": "osney-potaunoir",
+   "type": "trait",
+   "text": "Il vient chaque fois chuchoter à la reine les dernières nouvelles, sentant le cheval et portant des égratignures à la joue ; il est le frère d'Osfryd.",
+   "quote": "Il puait le cheval, quatre fines égratignures déjà encroûtées lui sillonnaient la joue"
+  },
+  {
+   "subject": "osfryd-potaunoir",
+   "type": "trait",
+   "text": "Grand, moins jovial que son frère, aux longues moustaches noires et aux cheveux de jais, il rapporte à la reine les tentatives de fuite et les foules à la porte.",
+   "quote": "avait de noires bacchantes tombantes"
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "statut",
+   "text": "Il remplace depuis peu Sandor Clegane auprès de Joffrey et fait la réputation des frères Potaunoir au château.",
+   "quote": "qui remplaçait depuis peu Sandor Clegane auprès de Joffrey"
+  },
+  {
+   "subject": "lord-gyles",
+   "type": "trait",
+   "text": "Il tousse sans cesse, boit beaucoup et finit par s'évanouir.",
+   "quote": "Lord Gyles, qui toussait, buvait, toussait, buvait, finit par tomber en syncope."
+  },
+  {
+   "subject": "mestre-frenken",
+   "type": "statut",
+   "text": "Cersei le charge d'endormir au vinsonge une jeune épouse en larmes.",
+   "quote": "La reine chargea mestre Frenken d’aller coucher cette dernière"
+  },
+  {
+   "subject": "lollys",
+   "type": "trait",
+   "text": "Terrorisée, elle frissonne à table et finit par vomir sur sa sœur et sur elle-même.",
+   "quote": "Lollys se rendit malade et vomit autant sur sa sœur que sur elle-même"
+  },
+  {
+   "subject": "jacelyn-predeaux",
+   "type": "événement",
+   "text": "Il a envoyé les manteaux d'or contre des ivrognes qui enfoncent des portes à Culpucier.",
+   "quote": "mais lord Prédeaux a envoyé les manteaux d’or s’n occuper"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il est allé à Baelor pour la bénédiction du Grand Septon, puis parcourt le chemin de ronde avec la Main et la Garde, et se trouve aux Putes à jeter les Épois à la rivière.",
+   "quote": "le roi s’ trouve avec mon frère aux Putes, à balancer dans la rivière l’s Epois"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il est sorti repousser les hommes de Stannis débarqués aux lices, qui attaquent la porte de la Gadoue et ont un bélier à la porte du Roi.",
+   "quote": "Le Lutin est sorti les r’pousser."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Jaime lui a dit un jour qu'il ne se sentait vraiment en vie que dans la bataille et au lit.",
+   "quote": "Jaime m’a dit un jour ne se sentir vraiment en vie que dans la bataille et au lit."
+  },
+  {
+   "subject": "lady-tanda",
+   "type": "événement",
+   "text": "Elle quitte le banquet pour le septuaire avec ses filles après le repas.",
+   "quote": "Entre autres s’esquivèrent ainsi lady Tanda et ses filles."
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Jaime, héritier de Castral Roc, a reçu une épée et une éducation de combattant, alors que Cersei fut élevée pour être mariée.", "quote": "Il était l’héritier de Castral Roc", "seat": "castral-roc"},
-  {"id": "stark", "fact": "Cersei promet que les Stark n'auront aucune raison de fêter la chute des Lannister.", "quote": "Les Stark n’auront aucun lieu, je te le garantis, aucun, de fêter la chute de la maison Lannister."}
+  {
+   "id": "lannister",
+   "fact": "Jaime, héritier de Castral Roc, a reçu une épée et une éducation de combattant, alors que Cersei fut élevée pour être mariée.",
+   "quote": "Il était l’héritier de Castral Roc",
+   "seat": "castral-roc"
+  },
+  {
+   "id": "stark",
+   "fact": "Cersei promet que les Stark n'auront aucune raison de fêter la chute des Lannister.",
+   "quote": "Les Stark n’auront aucun lieu, je te le garantis, aucun, de fêter la chute de la maison Lannister."
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "cersei-lannister",
+   "rel": "fratrie",
+   "b": "jaime-lannister",
+   "note": "jumeaux",
+   "text": "Jaime est le frère jumeau de Cersei.",
+   "quote": "quand on donna à Jaime sa première épée, il n’y eut pas d’épée pour moi"
+  },
+  {
+   "a": "osney-potaunoir",
+   "rel": "fratrie",
+   "b": "osfryd-potaunoir",
+   "text": "Osney est le frère d'Osfryd.",
+   "quote": "Il puait le cheval, quatre fines égratignures déjà encroûtées lui sillonnaient la joue"
+  },
+  {
+   "a": "osmund-potaunoir",
+   "rel": "fratrie",
+   "b": "osney-potaunoir",
+   "text": "Osmund fait partie des frères Potaunoir.",
+   "quote": "qui remplaçait depuis peu Sandor Clegane auprès de Joffrey"
+  },
+  {
+   "a": "osmund-potaunoir",
+   "rel": "fratrie",
+   "b": "osfryd-potaunoir",
+   "text": "Osmund fait partie des frères Potaunoir.",
+   "quote": "qui remplaçait depuis peu Sandor Clegane auprès de Joffrey"
+  },
+  {
+   "a": "lady-tanda",
+   "rel": "parent",
+   "b": "lollys",
+   "text": "Lollys est la fille de lady Tanda.",
+   "quote": "Entre autres s’esquivèrent ainsi lady Tanda et ses filles."
+  }
+ ]
 }

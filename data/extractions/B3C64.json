@@ -7,88 +7,469 @@
  "summary_short": "Les sauvageons de Mance Rayder attaquent le Mur de nuit, puis en bataille rangée au matin ; Jon, chargé du commandement par Donal Noye, repousse l'assaut. Dans le tunnel de la porte, Jon découvre que Noye et ses hommes sont morts, et mestre Aemon lui confie la défense.",
  "summary": "Jon rêve des cryptes de Winterfell, où des rois de pierre le renient, puis se réveille dans sa cellule de Châteaunoir, privé de Fantôme et hanté par la mort d'Ygrid. Des appels de cor l'appellent sur le Mur, où l'armurier Donal Noye dirige la défense avec les trébuchets et l'huile enflammée. Noye lui confie le commandement du Mur et part tenir le tunnel de la porte avec quelques hommes. Toute la nuit, les défenseurs tirent dans l'obscurité sur un ennemi invisible, avec des mammouths et des géants. À l'aube, l'armée de Mance Rayder se déploie en bataille, avec un bélier tiré par des géants. Jon galvanise ses hommes, ordonne le tir sur les porteurs du bélier et fait rouler des barils d'huile enflammée, ce qui provoque la déroute des mammouths et de l'armée. Il laisse Grenn au commandement du Mur et descend avec Pyp, mestre Aemon et Clydas inspecter le tunnel. Ils y trouvent Noye et ses hommes morts, tués par le géant Mag le Puissant, lui-même mort. Aemon, refusant de commander, désigne Jon pour mener la défense jusqu'au retour de la garnison.",
  "locations": [
-  {"place_id": "cellule-de-jon-chateaunoir", "name": "la cellule de Jon", "role": "principal", "precision": "exacte", "quote": "La cellule était sombre, et dur le lit sur lequel il gisait."},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "principal", "precision": "exacte", "quote": "Châteaunoir, Bowen Marsh l'avait laissé fort bien approvisionné en toutes choses"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "principal", "precision": "exacte", "quote": "Des feux brûlaient en ligne le long du Mur"},
-  {"place_id": "tunnel-de-la-porte-du-mur", "name": "le tunnel de la porte", "role": "destination", "precision": "exacte", "quote": "Encore le terme de porte ne servait-il à désigner qu'un tunnel sinueux au travers de la glace"},
-  {"place_id": "au-dela-du-mur", "name": "au nord du Mur", "role": "mentionné", "precision": "zone", "quote": "Au nord du Mur s'étendait comme à l'infini la houle des ténèbres."},
-  {"place_id": "cryptes-de-winterfell", "name": "les cryptes de Winterfell", "role": "souvenir", "precision": "exacte", "quote": "Les cryptes se faisaient de plus en plus noires."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "Dans son rêve, il était de retour à Winterfell"},
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing des Premiers Hommes", "role": "souvenir", "precision": "exacte", "quote": "Les propos tenus par leur roi sur le Poing des Premiers Hommes"},
-  {"place_id": "griposte", "name": "Griposte", "role": "souvenir", "precision": "exacte", "quote": "ainsi que venaient de le faire près de Griposte les commandos"},
-  {"place_id": "reine-couronne", "name": "Reine-Couronne", "role": "mentionné", "precision": "exacte", "quote": "leur agresseur de Reine-Couronne"}
+  {
+   "place_id": "cellule-de-jon-chateaunoir",
+   "name": "la cellule de Jon",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "La cellule était sombre, et dur le lit sur lequel il gisait."
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Châteaunoir, Bowen Marsh l'avait laissé fort bien approvisionné en toutes choses"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Des feux brûlaient en ligne le long du Mur"
+  },
+  {
+   "place_id": "tunnel-de-la-porte-du-mur",
+   "name": "le tunnel de la porte",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Encore le terme de porte ne servait-il à désigner qu'un tunnel sinueux au travers de la glace"
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "au nord du Mur",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Au nord du Mur s'étendait comme à l'infini la houle des ténèbres."
+  },
+  {
+   "place_id": "cryptes-de-winterfell",
+   "name": "les cryptes de Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Les cryptes se faisaient de plus en plus noires."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Dans son rêve, il était de retour à Winterfell"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Les propos tenus par leur roi sur le Poing des Premiers Hommes"
+  },
+  {
+   "place_id": "griposte",
+   "name": "Griposte",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "ainsi que venaient de le faire près de Griposte les commandos"
+  },
+  {
+   "place_id": "reine-couronne",
+   "name": "Reine-Couronne",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "leur agresseur de Reine-Couronne"
+  }
  ],
- "movement": {"character": "jon-snow", "from": "cellule-de-jon-chateaunoir", "to": "tunnel-de-la-porte-du-mur", "note": "Il monte sur le Mur par le treuil, tient le Mur toute la nuit et la matinée, puis descend inspecter le tunnel."},
+ "movement": {
+  "character": "jon-snow",
+  "from": "cellule-de-jon-chateaunoir",
+  "to": "tunnel-de-la-porte-du-mur",
+  "note": "Il monte sur le Mur par le treuil, tient le Mur toute la nuit et la matinée, puis descend inspecter le tunnel."
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, commande le Mur"},
-  {"id": "donal-noye", "name": "Donal Noye", "present": true, "role": "armurier, dirige la défense, meurt dans le tunnel"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": true, "role": "mestre de Châteaunoir"},
-  {"id": "pyp", "name": "Pyp", "present": true, "role": "frère de la Garde"},
-  {"id": "grenn", "name": "Grenn", "present": true, "role": "frère de la Garde, laissé en charge du Mur"},
-  {"id": "satin", "name": "Satin", "present": true, "role": "archer"},
-  {"id": "mully", "name": "Mully", "present": true, "role": "archer"},
-  {"id": "botte-en-rab", "name": "Botte-en-rab", "present": true, "role": "frère blessé à la jambe"},
-  {"id": "muids", "name": "Muids", "present": true, "role": "sonneur de cor"},
-  {"id": "owen-ballot", "name": "Owen Ballot", "present": true, "role": "frère, porte les vivres"},
-  {"id": "tocard", "name": "Harse, dit Tocard", "present": true, "role": "palefrenier, vient défendre le Mur"},
-  {"id": "zei", "name": "Zei", "present": true, "role": "arbalétrière, ancienne prostituée"},
-  {"id": "trois-orphelins", "name": "les trois orphelins de La Mole", "present": true, "role": "enfants du village de La Mole", "kind": "groupe"},
-  {"id": "clydas", "name": "Clydas", "present": true, "role": "assistant de mestre Aemon"},
-  {"id": "hobb-trois-doigts", "name": "Hobb Trois-Doigts", "present": true, "role": "cuisinier"},
-  {"id": "septon-celladar", "name": "septon Cellador", "present": true, "role": "septon ivre"},
-  {"id": "alyn-le-rouge", "name": "Alyn le Rouge", "present": true, "role": "sentinelle au cor"},
-  {"id": "pat-le-tavele", "name": "Pat le Tavelé", "present": false, "role": "mort dans le tunnel"},
-  {"id": "wynton-stout", "name": "ser Wynton Stout", "present": false, "role": "dernier chevalier de Châteaunoir"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "roi au-delà du Mur"},
-  {"id": "mag-le-puissant", "name": "Mag le Puissant", "present": false, "role": "roi des géants, mort dans le tunnel"},
-  {"id": "geants", "name": "les géants", "present": true, "role": "assaillants, montés sur mammouths", "kind": "groupe"},
-  {"id": "bowen-marsh", "name": "Bowen Marsh", "present": false, "role": "ancien second, évoqué"},
-  {"id": "ygrid", "name": "Ygrid", "present": false, "role": "morte, évoquée dans le souvenir de Jon"},
-  {"id": "fantome", "name": "Fantôme", "present": false, "role": "loup de Jon, absent"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "évoqué dans le rêve de Jon"},
-  {"id": "thenns", "name": "les Thenns", "present": false, "role": "assaillants précédents", "kind": "groupe"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, commande le Mur"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donal Noye",
+   "present": true,
+   "role": "armurier, dirige la défense, meurt dans le tunnel"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": true,
+   "role": "mestre de Châteaunoir"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "frère de la Garde, laissé en charge du Mur"
+  },
+  {
+   "id": "satin",
+   "name": "Satin",
+   "present": true,
+   "role": "archer"
+  },
+  {
+   "id": "mully",
+   "name": "Mully",
+   "present": true,
+   "role": "archer"
+  },
+  {
+   "id": "botte-en-rab",
+   "name": "Botte-en-rab",
+   "present": true,
+   "role": "frère blessé à la jambe"
+  },
+  {
+   "id": "muids",
+   "name": "Muids",
+   "present": true,
+   "role": "sonneur de cor"
+  },
+  {
+   "id": "owen-ballot",
+   "name": "Owen Ballot",
+   "present": true,
+   "role": "frère, porte les vivres"
+  },
+  {
+   "id": "tocard",
+   "name": "Harse, dit Tocard",
+   "present": true,
+   "role": "palefrenier, vient défendre le Mur"
+  },
+  {
+   "id": "zei",
+   "name": "Zei",
+   "present": true,
+   "role": "arbalétrière, ancienne prostituée"
+  },
+  {
+   "id": "trois-orphelins",
+   "name": "les trois orphelins de La Mole",
+   "present": true,
+   "role": "enfants du village de La Mole",
+   "kind": "groupe"
+  },
+  {
+   "id": "clydas",
+   "name": "Clydas",
+   "present": true,
+   "role": "assistant de mestre Aemon"
+  },
+  {
+   "id": "hobb-trois-doigts",
+   "name": "Hobb Trois-Doigts",
+   "present": true,
+   "role": "cuisinier"
+  },
+  {
+   "id": "septon-celladar",
+   "name": "septon Cellador",
+   "present": true,
+   "role": "septon ivre"
+  },
+  {
+   "id": "alyn-le-rouge",
+   "name": "Alyn le Rouge",
+   "present": true,
+   "role": "sentinelle au cor"
+  },
+  {
+   "id": "pat-le-tavele",
+   "name": "Pat le Tavelé",
+   "present": false,
+   "role": "mort dans le tunnel"
+  },
+  {
+   "id": "wynton-stout",
+   "name": "ser Wynton Stout",
+   "present": false,
+   "role": "dernier chevalier de Châteaunoir"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "roi au-delà du Mur"
+  },
+  {
+   "id": "mag-le-puissant",
+   "name": "Mag le Puissant",
+   "present": false,
+   "role": "roi des géants, mort dans le tunnel"
+  },
+  {
+   "id": "geants",
+   "name": "les géants",
+   "present": true,
+   "role": "assaillants, montés sur mammouths",
+   "kind": "groupe"
+  },
+  {
+   "id": "bowen-marsh",
+   "name": "Bowen Marsh",
+   "present": false,
+   "role": "ancien second, évoqué"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": false,
+   "role": "morte, évoquée dans le souvenir de Jon"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": false,
+   "role": "loup de Jon, absent"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "évoqué dans le rêve de Jon"
+  },
+  {
+   "id": "thenns",
+   "name": "les Thenns",
+   "present": false,
+   "role": "assaillants précédents",
+   "kind": "groupe"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "événement", "text": "Il a brûlé Ygrid de ses propres mains, comme elle l'aurait voulu.", "quote": "Ygrid, il l'avait brûlée de ses propres mains, comme elle aurait désiré l'être"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il porte une blessure à la jambe, marche à la béquille et est inculpé de désertion.", "quote": "Je ne suis encore qu'un bleu, qu'un novice, et je suis non seulement blessé mais inculpé de désertion."},
-  {"subject": "jon-snow", "type": "rumeur", "text": "D'après son rêve, Jon croit que le loup gris maculé de sang est celui de Bran, donc que Bran est mort.", "quote": "Alors, c'est Bran que lui-même avait perdu pour jamais, cette fois."},
-  {"subject": "jon-snow", "type": "événement", "text": "Il galvanise les défenseurs et dirige le tir sur les géants porteurs du bélier.", "quote": "Le Mur qui va les stopper. Le Mur se défend lui-même !"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il écarte les baisers de Zei : il en a fini avec cela.", "quote": "Fini, les baisers, moi."},
-  {"subject": "jon-snow", "type": "événement", "text": "Il confie le Mur à Grenn et descend inspecter le tunnel, où il apprend la mort de Noye.", "quote": "Grenn, tu prends le Mur."},
-  {"subject": "jon-snow", "type": "statut", "text": "Mestre Aemon lui confie la défense du Mur jusqu'au retour de la garnison.", "quote": "Le Mur t'appartient, Jon Snow."},
-  {"subject": "donal-noye", "type": "événement", "text": "Il fait charger les trébuchets de poix enflammée et délègue le commandement du Mur à Jon avant d'aller tenir le tunnel avec quatre hommes.", "quote": "À toi le Mur, Jon, jusqu'à mon retour."},
-  {"subject": "donal-noye", "type": "événement", "text": "Il est tué dans le tunnel, l'échine rompue par le géant.", "quote": "Le géant lui a rompu l'échine."},
-  {"subject": "mestre-aemon", "type": "statut", "text": "Aveugle, il refuse de commander : l'ordre des mestres conseille, il ne commande pas.", "quote": "Je ne suis qu'un mestre à chaîne et assermenté."},
-  {"subject": "mestre-aemon", "type": "trait", "text": "Il juge que ser Wynton Stout sourirait, hocherait la tête et oublierait ; il l'aurait voulu lord Commandant il y a trente ans.", "quote": "Il sourira, hochera la tête et oubliera."},
-  {"subject": "mestre-aemon", "type": "trait", "text": "Il est aveugle.", "quote": "Jon lui-même se surprit à envier la cécité de mestre Aemon"},
-  {"subject": "wynton-stout", "type": "statut", "text": "Il est le dernier chevalier de Châteaunoir.", "quote": "il est le dernier chevalier restant"},
-  {"subject": "pat-le-tavele", "type": "événement", "text": "Il a été décapité par le géant dans le tunnel.", "quote": "dévisser la tête à Pat le Tavelé"},
-  {"subject": "pat-le-tavele", "type": "relation", "text": "Il avait soutenu avec Muids la proposition de laisser le tunnel obstrué.", "quote": "Pat le Tavelé, Muids et certains autres du Génie s'étaient faits les ardents partisans de laisser les choses en l'état"},
-  {"subject": "mag-le-puissant", "type": "événement", "text": "Roi des géants, il est mort dans le tunnel après avoir tué Noye ; l'épée de Noye est enfoncée dans sa gorge.", "quote": "C'était Mag le Puissant. Le roi des géants."},
-  {"subject": "mance-rayder", "type": "trait", "text": "Il a rassemblé toute la barbarie du peuple libre pour emporter le Mur.", "quote": "toute l'étrange barbarie qu'avait enfin pu agglutiner Mance dans l'espoir d'emporter le Mur"},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon un souvenir de Jon, Mance a dit qu'on ne peut pas combattre les morts, car aucune arme ni mur ne vaut contre eux.", "quote": "Lorsque les morts marchent, il n'est épées ni pieux ni murs qui vaillent."},
-  {"subject": "geants", "type": "événement", "text": "Une centaine de mammouths montés par des géants et un bélier sur roues attaquent le Mur.", "quote": "chevauchés par des géants qui brandissaient des haches ou des masses de pierre énormes"},
-  {"subject": "grenn", "type": "statut", "text": "Jon le laisse au commandement du Mur, au grand étonnement de Pyp et de lui-même.", "quote": "M-m-mais, bégaya Grenn"},
-  {"subject": "satin", "type": "trait", "text": "Il s'effraie du nombre des sauvageons.", "quote": "Doit bien y en avoir cent mille…, geignit Satin."},
-  {"subject": "botte-en-rab", "type": "événement", "text": "Il est touché à la jambe de bois par une flèche sauvageonne.", "quote": "Ces putains de bougres, y-z-ont eu ma jambe."},
-  {"subject": "tocard", "type": "trait", "text": "Grand blond au visage chevalin, palefrenier, resté à Châteaunoir avec l'envie de prendre le noir.", "quote": "ce grand blondin d'Harse, que tout le monde appelait Tocard, à cause de sa formidable ganache"},
-  {"subject": "zei", "type": "trait", "text": "Ancienne prostituée, devenue arbalétrière douée, qui reste à Châteaunoir.", "quote": "la pute qui s'était révélée si douée à l'arbalète"},
-  {"subject": "trois-orphelins", "type": "statut", "text": "Trois jeunes orphelins de La Mole, dont les pères sont morts dans l'escalier, ont été gardés par Noye.", "quote": "plus les trois orphelins que Noye avait gardés, leurs pères ayant péri dans l'escalier"},
-  {"subject": "septon-celladar", "type": "trait", "text": "Il chante des prières d'ivrogne pendant la bataille.", "quote": "de sa voix tremblotante d'ivrogne pâteux"},
-  {"subject": "alyn-le-rouge", "type": "événement", "text": "Il sonne le cor de guetteur pendant l'attaque.", "quote": "Alyn le Rouge emboucha derechef son cor de guetteur."},
-  {"subject": "bowen-marsh", "type": "événement", "text": "Il a laissé Châteaunoir bien approvisionné et fait remettre les trébuchets en état.", "quote": "Châteaunoir, Bowen Marsh l'avait laissé fort bien approvisionné en toutes choses"},
-  {"subject": "clydas", "type": "événement", "text": "Il sert du vin épicé aux défenseurs et accompagne Aemon au tunnel.", "quote": "Clydas leur servit des coupes de vin aux épices bouillant"},
-  {"subject": "ygrid", "type": "statut", "text": "Elle est morte ; Jon la pleure et dort sans elle.", "quote": "Ygrid dormait à ses côtés"},
-  {"subject": "fantome", "type": "statut", "text": "Fantôme est absent et Jon ignore s'il est mort.", "quote": "Où es-tu, toi ?"},
-  {"subject": "thenns", "type": "événement", "text": "Après la bataille contre les Thenns, il a fallu près d'une journée pour déblayer le passage.", "quote": "Après la bataille contre les Thenns, il avait fallu près d'une journée pour déblayer"}
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il a brûlé Ygrid de ses propres mains, comme elle l'aurait voulu.",
+   "quote": "Ygrid, il l'avait brûlée de ses propres mains, comme elle aurait désiré l'être"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il porte une blessure à la jambe, marche à la béquille et est inculpé de désertion.",
+   "quote": "Je ne suis encore qu'un bleu, qu'un novice, et je suis non seulement blessé mais inculpé de désertion."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "rumeur",
+   "text": "D'après son rêve, Jon croit que le loup gris maculé de sang est celui de Bran, donc que Bran est mort.",
+   "quote": "Alors, c'est Bran que lui-même avait perdu pour jamais, cette fois."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il galvanise les défenseurs et dirige le tir sur les géants porteurs du bélier.",
+   "quote": "Le Mur qui va les stopper. Le Mur se défend lui-même !"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il écarte les baisers de Zei : il en a fini avec cela.",
+   "quote": "Fini, les baisers, moi."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il confie le Mur à Grenn et descend inspecter le tunnel, où il apprend la mort de Noye.",
+   "quote": "Grenn, tu prends le Mur."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Mestre Aemon lui confie la défense du Mur jusqu'au retour de la garnison.",
+   "quote": "Le Mur t'appartient, Jon Snow."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "événement",
+   "text": "Il fait charger les trébuchets de poix enflammée et délègue le commandement du Mur à Jon avant d'aller tenir le tunnel avec quatre hommes.",
+   "quote": "À toi le Mur, Jon, jusqu'à mon retour."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "événement",
+   "text": "Il est tué dans le tunnel, l'échine rompue par le géant.",
+   "quote": "Le géant lui a rompu l'échine."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "statut",
+   "text": "Aveugle, il refuse de commander : l'ordre des mestres conseille, il ne commande pas.",
+   "quote": "Je ne suis qu'un mestre à chaîne et assermenté."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "trait",
+   "text": "Il juge que ser Wynton Stout sourirait, hocherait la tête et oublierait ; il l'aurait voulu lord Commandant il y a trente ans.",
+   "quote": "Il sourira, hochera la tête et oubliera."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "trait",
+   "text": "Il est aveugle.",
+   "quote": "Jon lui-même se surprit à envier la cécité de mestre Aemon"
+  },
+  {
+   "subject": "wynton-stout",
+   "type": "statut",
+   "text": "Il est le dernier chevalier de Châteaunoir.",
+   "quote": "il est le dernier chevalier restant"
+  },
+  {
+   "subject": "pat-le-tavele",
+   "type": "événement",
+   "text": "Il a été décapité par le géant dans le tunnel.",
+   "quote": "dévisser la tête à Pat le Tavelé"
+  },
+  {
+   "subject": "pat-le-tavele",
+   "type": "relation",
+   "text": "Il avait soutenu avec Muids la proposition de laisser le tunnel obstrué.",
+   "quote": "Pat le Tavelé, Muids et certains autres du Génie s'étaient faits les ardents partisans de laisser les choses en l'état"
+  },
+  {
+   "subject": "mag-le-puissant",
+   "type": "événement",
+   "text": "Roi des géants, il est mort dans le tunnel après avoir tué Noye ; l'épée de Noye est enfoncée dans sa gorge.",
+   "quote": "C'était Mag le Puissant. Le roi des géants."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "trait",
+   "text": "Il a rassemblé toute la barbarie du peuple libre pour emporter le Mur.",
+   "quote": "toute l'étrange barbarie qu'avait enfin pu agglutiner Mance dans l'espoir d'emporter le Mur"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon un souvenir de Jon, Mance a dit qu'on ne peut pas combattre les morts, car aucune arme ni mur ne vaut contre eux.",
+   "quote": "Lorsque les morts marchent, il n'est épées ni pieux ni murs qui vaillent."
+  },
+  {
+   "subject": "geants",
+   "type": "événement",
+   "text": "Une centaine de mammouths montés par des géants et un bélier sur roues attaquent le Mur.",
+   "quote": "chevauchés par des géants qui brandissaient des haches ou des masses de pierre énormes"
+  },
+  {
+   "subject": "grenn",
+   "type": "statut",
+   "text": "Jon le laisse au commandement du Mur, au grand étonnement de Pyp et de lui-même.",
+   "quote": "M-m-mais, bégaya Grenn"
+  },
+  {
+   "subject": "satin",
+   "type": "trait",
+   "text": "Il s'effraie du nombre des sauvageons.",
+   "quote": "Doit bien y en avoir cent mille…, geignit Satin."
+  },
+  {
+   "subject": "botte-en-rab",
+   "type": "événement",
+   "text": "Il est touché à la jambe de bois par une flèche sauvageonne.",
+   "quote": "Ces putains de bougres, y-z-ont eu ma jambe."
+  },
+  {
+   "subject": "tocard",
+   "type": "trait",
+   "text": "Grand blond au visage chevalin, palefrenier, resté à Châteaunoir avec l'envie de prendre le noir.",
+   "quote": "ce grand blondin d'Harse, que tout le monde appelait Tocard, à cause de sa formidable ganache"
+  },
+  {
+   "subject": "zei",
+   "type": "trait",
+   "text": "Ancienne prostituée, devenue arbalétrière douée, qui reste à Châteaunoir.",
+   "quote": "la pute qui s'était révélée si douée à l'arbalète"
+  },
+  {
+   "subject": "trois-orphelins",
+   "type": "statut",
+   "text": "Trois jeunes orphelins de La Mole, dont les pères sont morts dans l'escalier, ont été gardés par Noye.",
+   "quote": "plus les trois orphelins que Noye avait gardés, leurs pères ayant péri dans l'escalier"
+  },
+  {
+   "subject": "septon-celladar",
+   "type": "trait",
+   "text": "Il chante des prières d'ivrogne pendant la bataille.",
+   "quote": "de sa voix tremblotante d'ivrogne pâteux"
+  },
+  {
+   "subject": "alyn-le-rouge",
+   "type": "événement",
+   "text": "Il sonne le cor de guetteur pendant l'attaque.",
+   "quote": "Alyn le Rouge emboucha derechef son cor de guetteur."
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "événement",
+   "text": "Il a laissé Châteaunoir bien approvisionné et fait remettre les trébuchets en état.",
+   "quote": "Châteaunoir, Bowen Marsh l'avait laissé fort bien approvisionné en toutes choses"
+  },
+  {
+   "subject": "clydas",
+   "type": "événement",
+   "text": "Il sert du vin épicé aux défenseurs et accompagne Aemon au tunnel.",
+   "quote": "Clydas leur servit des coupes de vin aux épices bouillant"
+  },
+  {
+   "subject": "ygrid",
+   "type": "statut",
+   "text": "Elle est morte ; Jon la pleure et dort sans elle.",
+   "quote": "Ygrid dormait à ses côtés"
+  },
+  {
+   "subject": "fantome",
+   "type": "statut",
+   "text": "Fantôme est absent et Jon ignore s'il est mort.",
+   "quote": "Où es-tu, toi ?"
+  },
+  {
+   "subject": "thenns",
+   "type": "événement",
+   "text": "Après la bataille contre les Thenns, il a fallu près d'une journée pour déblayer le passage.",
+   "quote": "Après la bataille contre les Thenns, il avait fallu près d'une journée pour déblayer"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Jon rêve que les rois de pierre de Winterfell lui disent qu'il n'est pas un Stark et n'a pas sa place là.", "quote": "Il n'y a pas de place pour toi en ces lieux. Va-t'en."},
-  {"text": "Dans son rêve apparaît un loup-garou gris maculé de sang aux yeux d'or.", "quote": "un épouvantable loup-garou gris maculé de sang"}
+  {
+   "text": "Jon rêve que les rois de pierre de Winterfell lui disent qu'il n'est pas un Stark et n'a pas sa place là.",
+   "quote": "Il n'y a pas de place pour toi en ces lieux. Va-t'en."
+  },
+  {
+   "text": "Dans son rêve apparaît un loup-garou gris maculé de sang aux yeux d'or.",
+   "quote": "un épouvantable loup-garou gris maculé de sang"
+  }
  ],
  "reader_inferences": [
-  {"text": "Jon croit Bran mort, mais le lecteur sait que Bran est vivant et voyage vers le nord.", "subjects": ["jon-snow", "bran-stark"], "evidence": ["B3C56"], "note": "Le chapitre de Bran montre qu'il est en vie."}
- ]
+  {
+   "text": "Jon croit Bran mort, mais le lecteur sait que Bran est vivant et voyage vers le nord.",
+   "subjects": [
+    "bran-stark",
+    "jon-snow"
+   ],
+   "evidence": [
+    "B3C56"
+   ],
+   "note": "Le chapitre de Bran montre qu'il est en vie."
+  }
+ ],
+ "kinship": [],
+ "identity_links": []
 }

@@ -7,108 +7,626 @@
  "summary_short": "Le chevalier tué au tournoi était ser Hugh, ancien écuyer de Jon Arryn. Après les finales et le festin, Varys rend visite à Ned en secret : il affirme qu'on voulait tuer le roi pendant la mêlée et que Jon Arryn a été empoisonné.",
  "summary": "À l'aube, Ned et ser Barristan se recueillent devant le corps du jeune chevalier tué la veille, ancien écuyer de Jon Arryn. Ned et Barristan dissuadent ensuite Robert, ivre et trop gros pour son armure, de prendre part à la mêlée. Seul avec Ned, le roi se confie : son mariage arrangé par Jon Arryn, son envie d'abdiquer, sa crainte de voir Joffrey régner. Aux finales, le Limier désarçonne Jaime, puis ser Loras renverse ser Gregor, qui tue son propre cheval et attaque Loras ; le Limier s'interpose et le roi met fin au combat. Loras cède la victoire au Limier. Thoros de Myr remporte la mêlée et un archer, Anguy, le concours de tir. Le soir, Ned conclut que Gendry est un bâtard de Robert, mais ne voit pas en quoi cela menaçait quelqu'un. Varys vient alors le voir en secret : il prétend qu'on comptait tuer le roi dans la mêlée, que Jon Arryn a été empoisonné, probablement par ser Hugh, et qu'il est mort parce qu'il posait des questions.",
  "locations": [
-  {"place_id": "port-real", "name": "le camp du tournoi au bord de la Néra", "role": "principal", "precision": "exacte", "note": "puis la tour de la Main au Donjon Rouge", "quote": "Le pavillon du roi se trouvant tout au bord de l’eau, les vapeurs qu’exhalait la Néra l’enveloppaient de volutes grises."},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "souvenir", "precision": "exacte", "note": "adolescence de Ned et Robert ; Lysa y est retranchée", "quote": "Retranchée derrière les remparts des Eyrié, Lysa demeurait muette."},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "l’homme qui gouvernait la place d’Accalmie au nom de Renly"},
-  {"place_id": "lys", "name": "Lys", "role": "mentionné", "precision": "exacte", "quote": "D’un poison qu’on appelle les larmes de Lys."},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "contre la puissance de Castral Roc"},
-  {"place_id": "gue-du-trident", "name": "le Trident", "role": "souvenir", "precision": "zone", "quote": "comme il avait écrasé Rhaegar Targa ryen au Trident"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "regagner Winterfell, retrouver la vie simple et propre d’un nord"}
+  {
+   "place_id": "port-real",
+   "name": "le camp du tournoi au bord de la Néra",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "puis la tour de la Main au Donjon Rouge",
+   "quote": "Le pavillon du roi se trouvant tout au bord de l’eau, les vapeurs qu’exhalait la Néra l’enveloppaient de volutes grises."
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "souvenir",
+   "precision": "exacte",
+   "note": "adolescence de Ned et Robert ; Lysa y est retranchée",
+   "quote": "Retranchée derrière les remparts des Eyrié, Lysa demeurait muette."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "l’homme qui gouvernait la place d’Accalmie au nom de Renly"
+  },
+  {
+   "place_id": "lys",
+   "name": "Lys",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "D’un poison qu’on appelle les larmes de Lys."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "contre la puissance de Castral Roc"
+  },
+  {
+   "place_id": "gue-du-trident",
+   "name": "le Trident",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "comme il avait écrasé Rhaegar Targa ryen au Trident"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "regagner Winterfell, retrouver la vie simple et propre d’un nord"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "eddard-stark", "name": "Ned", "present": true, "role": "POV, Main du Roi"},
-  {"id": "hugh-du-val", "name": "le jeune chevalier", "present": true, "role": "mort, veillé par ser Barristan"},
-  {"id": "barristan-selmy", "name": "ser Barristan Selmy", "present": true, "role": "commandant de la Garde"},
-  {"id": "soeurs-du-silence", "name": "les sœurs du Silence", "present": true, "role": "préparent les morts", "kind": "groupe"},
-  {"id": "robert-baratheon", "name": "Robert", "present": true, "role": "roi, veut combattre dans la mêlée"},
-  {"id": "lancel", "name": "Lancel", "present": true, "role": "écuyer du roi"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "assiste aux finales avec Ned"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane", "present": true, "role": "vainqueur des joutes"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": true, "role": "désarçonné par le Limier"},
-  {"id": "gregor-clegane", "name": "ser Gregor Clegane", "present": true, "role": "désarçonné par ser Loras"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": true, "role": "le chevalier des Fleurs"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "parie sur les joutes"},
-  {"id": "renly", "name": "lord Renly", "present": true, "role": "parie sur les joutes"},
-  {"id": "anguy", "name": "Anguy", "present": true, "role": "vainqueur du concours à l'arc"},
-  {"id": "balon-swann", "name": "Balon Swann", "present": true, "role": "battu au tir à l'arc"},
-  {"id": "jalabhar-xho", "name": "Jalabhar Xho", "present": true, "role": "battu au tir à l'arc"},
-  {"id": "thoros-de-myr", "name": "Thoros de Myr", "present": true, "role": "vainqueur de la mêlée"},
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "au festin"},
-  {"id": "jory-cassel", "name": "Jory", "present": true, "role": "amène Arya au festin"},
-  {"id": "harwin", "name": "Harwin", "present": true, "role": "garde la porte de Ned"},
-  {"id": "varys", "name": "lord Varys", "present": true, "role": "rend visite à Ned déguisé"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "absente des finales"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "Main défunte"},
-  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "souvenir de Robert"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "oncle des écuyers du roi"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "fils du roi"},
-  {"id": "viserys-targaryen", "name": "Viserys Targaryen", "present": false, "role": "évoqué par Robert"},
-  {"id": "fils-de-rhaegar", "name": "le dauphin, Aegon Targaryen", "present": false, "role": "tué lors de la prise de Port-Réal"},
-  {"id": "elia-de-dorne", "name": "la princesse Elia de Dorne", "present": false, "role": "mère du dauphin"},
-  {"id": "gendry", "name": "le maussade apprenti de l’armurier", "present": false, "role": "bâtard du roi selon Ned"},
-  {"id": "batard-accalmie", "name": "le gosse d’Accalmie", "present": false, "role": "bâtard reconnu du roi"},
-  {"id": "fille-du-val", "name": "la fille du Val", "present": false, "role": "fille bâtarde du roi"},
-  {"id": "margaery-tyrell", "name": "une sœur", "present": false, "role": "sœur de ser Loras"},
-  {"id": "syrio-forel", "name": "Syrio Forel", "present": false, "role": "maître d'Arya"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "toujours absent"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "retranchée aux Eyrié"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "a gagné la dague par un pari"},
-  {"id": "boros", "name": "ser Boros", "present": false, "role": "de la Garde royale"},
-  {"id": "meryn", "name": "ser Meryn", "present": false, "role": "de la Garde royale"},
-  {"id": "ilyn-payne", "name": "ser Ilyn", "present": false, "role": "bourreau"}
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": true,
+   "role": "POV, Main du Roi"
+  },
+  {
+   "id": "hugh-du-val",
+   "name": "le jeune chevalier",
+   "present": true,
+   "role": "mort, veillé par ser Barristan"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan Selmy",
+   "present": true,
+   "role": "commandant de la Garde"
+  },
+  {
+   "id": "soeurs-du-silence",
+   "name": "les sœurs du Silence",
+   "present": true,
+   "role": "préparent les morts",
+   "kind": "groupe"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": true,
+   "role": "roi, veut combattre dans la mêlée"
+  },
+  {
+   "id": "lancel",
+   "name": "Lancel",
+   "present": true,
+   "role": "écuyer du roi"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "assiste aux finales avec Ned"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane",
+   "present": true,
+   "role": "vainqueur des joutes"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": true,
+   "role": "désarçonné par le Limier"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor Clegane",
+   "present": true,
+   "role": "désarçonné par ser Loras"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": true,
+   "role": "le chevalier des Fleurs"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "parie sur les joutes"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": true,
+   "role": "parie sur les joutes"
+  },
+  {
+   "id": "anguy",
+   "name": "Anguy",
+   "present": true,
+   "role": "vainqueur du concours à l'arc"
+  },
+  {
+   "id": "balon-swann",
+   "name": "Balon Swann",
+   "present": true,
+   "role": "battu au tir à l'arc"
+  },
+  {
+   "id": "jalabhar-xho",
+   "name": "Jalabhar Xho",
+   "present": true,
+   "role": "battu au tir à l'arc"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros de Myr",
+   "present": true,
+   "role": "vainqueur de la mêlée"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "au festin"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory",
+   "present": true,
+   "role": "amène Arya au festin"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "garde la porte de Ned"
+  },
+  {
+   "id": "varys",
+   "name": "lord Varys",
+   "present": true,
+   "role": "rend visite à Ned déguisé"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "absente des finales"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "Main défunte"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "souvenir de Robert"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "oncle des écuyers du roi"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "fils du roi"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys Targaryen",
+   "present": false,
+   "role": "évoqué par Robert"
+  },
+  {
+   "id": "fils-de-rhaegar",
+   "name": "le dauphin, Aegon Targaryen",
+   "present": false,
+   "role": "tué lors de la prise de Port-Réal"
+  },
+  {
+   "id": "elia-de-dorne",
+   "name": "la princesse Elia de Dorne",
+   "present": false,
+   "role": "mère du dauphin"
+  },
+  {
+   "id": "gendry",
+   "name": "le maussade apprenti de l’armurier",
+   "present": false,
+   "role": "bâtard du roi selon Ned"
+  },
+  {
+   "id": "batard-accalmie",
+   "name": "le gosse d’Accalmie",
+   "present": false,
+   "role": "bâtard reconnu du roi"
+  },
+  {
+   "id": "fille-du-val",
+   "name": "la fille du Val",
+   "present": false,
+   "role": "fille bâtarde du roi"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "une sœur",
+   "present": false,
+   "role": "sœur de ser Loras"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio Forel",
+   "present": false,
+   "role": "maître d'Arya"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "toujours absent"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "retranchée aux Eyrié"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "a gagné la dague par un pari"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros",
+   "present": false,
+   "role": "de la Garde royale"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn",
+   "present": false,
+   "role": "de la Garde royale"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn",
+   "present": false,
+   "role": "bourreau"
+  }
  ],
  "facts": [
-  {"subject": "eddard-stark", "type": "trait", "text": "Se demande si ser Hugh est mort parce qu'il allait l'interroger, et fait renvoyer son armure à sa mère.", "quote": "N’était-ce pas pour lui qu’était mort ce garçon ?"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Avec ser Barristan, dissuade Robert de combattre dans la mêlée en touchant sa fierté.", "quote": "Il n’est pas un seul homme dans les Sept Couronnes qui oserait encourir ton déplaisir en te portant un coup."},
-  {"subject": "eddard-stark", "type": "trait", "text": "Espère prouver que les Lannister ont commandité l'attentat contre Bran et la mort de Jon Arryn, qu'il croit liés à la dague.", "quote": "Le poignard, l’accident de Bran, tout était, d’une manière ou d’une autre, lié au meurtre de Jon Arryn"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Propose à Anguy d'entrer dans sa garde, en vain, et s'inquiète des leçons de Syrio, qu'Arya veut garder.", "quote": "Ned dépêcha Alyn lui proposer un poste dans sa propre garde"},
-  {"subject": "hugh-du-val", "type": "événement", "text": "Le chevalier tué par ser Gregor était ser Hugh, écuyer de Jon Arryn pendant quatre ans, fait chevalier par le roi avant son départ pour le nord ; sans famille hormis sa mère, dans le Val.", "quote": "Il avait été l’écuyer de Jon Arryn pendant quatre ans, poursuivait Selmy."},
-  {"subject": "hugh-du-val", "type": "rumeur", "text": "Selon Varys, il devait tout à Jon Arryn mais est resté à Port-Réal et y a prospéré ; Varys laisse entendre qu'il a empoisonné son maître.", "quote": "Il devait faire galante mine, au tournoi, le mignon, dans son armure toute neuve"},
-  {"subject": "barristan-selmy", "type": "trait", "text": "A veillé le corps de ser Hugh. Ned le dit la plus fine lame des Sept Couronnes dans sa jeunesse.", "quote": "C’est moi qui ai monté la veillée funèbre, dit ser Barristan Selmy"},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Trop gros pour son armure ; il boit dès le matin et voulait combattre dans la mêlée.", "quote": "Ils n’y sont pour rien, dit-il, c’est toi qui es trop gras, Robert."},
-  {"subject": "robert-baratheon", "type": "relation", "text": "A épousé Cersei sur le conseil de Jon Arryn, pour avoir un héritier et l'alliance de lord Tywin contre Viserys ; il n'en voulait pas après la perte de Lyanna.", "quote": "Cersei Lannister serait un excellent parti, disait-il, elle me vaudrait l’alliance de lord Tywin"},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Rêve d'abdiquer mais redoute de voir Joffrey régner sous l'influence de Cersei ; il croit que Joffrey a menti au sujet du loup d'Arya.", "quote": "Mon fils mentait, j’en aurais mis mon âme au feu."},
-  {"subject": "robert-baratheon", "type": "relation", "text": "A passé son adolescence aux Eyrié avec Ned auprès de Jon Arryn. Il a reconnu un bâtard, un garçon de l'âge de Bran confié à Accalmie, et a eu jeune une fille dans le Val.", "quote": "Un garçon de l’âge de Bran, né d’une femme de haut parage"},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Arrête d'une voix tonnante le combat entre les frères Clegane et laisse partir Gregor.", "quote": "ARRETEZ CES FOLIES ! » couvrant le vacarme, « AU NOM DE VOTRE ROI !"},
-  {"subject": "lancel", "type": "relation", "text": "L'un des deux écuyers que Cersei a imposés au roi, cousins de la reine et neveux de lord Tywin.", "quote": "Ramasse-moi ça, Lancel, au lieu de rester bouche bée, ramasse !"},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Désarçonne Jaime, sauve ser Loras de son frère sans jamais frapper la tête de celui-ci, et remporte le tournoi par forfait de Loras.", "quote": "une main gantée de fer l’écartait sans ménagements du jeune homme"},
-  {"subject": "sandor-clegane", "type": "statut", "text": "Est entré au service des Lannister le jour où son frère a hérité des domaines familiaux ; selon les mauvaises langues, il n'y est jamais retourné.", "quote": "Sandor entrait comme mercenaire au service des Lannister"},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Désarçonné par le Limier, il ne peut plus retirer son heaume cabossé et doit être conduit chez un forgeron.", "quote": "sa chute avait tellement déformé son heaume à mufle de lion qu’il ne parvenait plus à s’en défaire"},
-  {"subject": "gregor-clegane", "type": "trait", "text": "Plus de sept pieds, solitaire, ne quitte ses terres que pour la guerre ou les tournois ; il a combattu à dix-sept ans à la prise de Port-Réal aux côtés de lord Tywin et contre la rébellion de Balon Greyjoy.", "quote": "Outre plus de sept pieds, plutôt huit, de haut"},
-  {"subject": "gregor-clegane", "type": "rumeur", "text": "Selon certains témoins, il a tué le dauphin Aegon Targaryen et, se chuchote-t-il, violé et tué sa mère, Elia de Dorne. D'autres rumeurs entourent la mort de ses deux épouses, de sa sœur et de son père.", "quote": "C’est lui qui, selon certains témoins, avait fracassé contre un mur la tête du dauphin, Aegon Targaryen"},
-  {"subject": "gregor-clegane", "type": "statut", "text": "Va se marier pour la troisième fois.", "quote": "Ser Gregor allait incessamment se marier pour la troisième fois, et de sombres rumeurs circulaient quant à la mort de ses deux premières épouses."},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Désarçonné par ser Loras, il tue son cheval d'un coup d'épée et attaque Loras, jusqu'à ce que le Limier puis le roi l'arrêtent.", "quote": "L’arme apportée, le géant tua la bête d’un coup, d’un seul"},
-  {"subject": "loras-tyrell", "type": "événement", "text": "Dans une armure ornée de myosotis de saphirs, il désarçonne Gregor ; sauvé par le Limier, il lui cède la victoire.", "quote": "Je vous dois la vie. Ce jour vous appartient, messer."},
-  {"subject": "loras-tyrell", "type": "relation", "text": "Selon Robert, il a désarçonné le Régicide au dernier tournoi ; selon Renly, il a une sœur de quatorze ans.", "quote": "quand il t’a flanqué le Régicide sur son cul doré"},
-  {"subject": "loras-tyrell", "type": "rumeur", "text": "Selon Littlefinger, il aurait choisi exprès une jument en chaleur pour affoler l'étalon de Gregor.", "quote": "Tyrell devait savoir que sa bête était en chaleur, disait le premier."},
-  {"subject": "margaery-tyrell", "type": "rumeur", "text": "Selon Renly, cité par Robert, la sœur de Loras a quatorze ans et est très belle.", "quote": "Et Renly dit qu’il a une sœur, quatorze ans, belle comme l’aurore..."},
-  {"subject": "petyr-baelish", "type": "événement", "text": "Parie cent dragons d'or sur le Régicide contre Renly, et perd.", "quote": "Cent dragons d’or sur le Régicide !"},
-  {"subject": "anguy", "type": "trait", "text": "Archer des marches de Dorne, sans blason ; il gagne le concours à deux cents pas et refuse l'offre de Ned.", "quote": "un certain Anguy, des marches de Dorne, un garçon de peu, sans blason"},
-  {"subject": "thoros-de-myr", "type": "événement", "text": "Remporte la mêlée, comme plusieurs fois auparavant, grâce à son épée de flammes.", "quote": "La victoire, en l’occurrence, échut à un fou, le prêtre rouge au crâne rasé Thoros de Myr."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Porte la rose de ser Loras aux finales et se montre gentille avec Arya au festin.", "quote": "il s’aperçut qu’elle portait la rose reçue la veille"},
-  {"subject": "arya-stark", "type": "événement", "text": "Syrio lui apprend à voir les yeux bandés, à faire des acrobaties, et bientôt à attraper des chats ; elle refuse un autre maître.", "quote": "Syrio m’enseigne à voir, avait-elle expliqué, avec mes oreilles, mon nez, ma peau !"},
-  {"subject": "jory-cassel", "type": "statut", "text": "Poursuit sans résultat la tournée des bordels.", "quote": "Et Jory poursuivait en vain la tournée des bordels."},
-  {"subject": "gendry", "type": "rumeur", "text": "Selon Ned, ses yeux, sa mâchoire et ses cheveux noirs en font un fils de Robert.", "quote": "Que le maussade apprenti de l’armurier fut le fils du roi, nul doute."},
-  {"subject": "fille-du-val", "type": "relation", "text": "Fille de Robert conçue dans le Val dans sa jeunesse, aujourd'hui âgée de dix-sept ou dix-huit ans ; il lui avait constitué une dot.", "quote": "Une fille en était issue, une jolie petite fille en faveur de qui il avait constitué une dot."},
-  {"subject": "batard-accalmie", "type": "relation", "text": "Bâtard reconnu de Robert, de l'âge de Bran, né d'une femme noble, qui doit devenir pupille de l'homme gouvernant Accalmie pour Renly.", "quote": "que devait incessamment prendre pour pupille l’homme qui gouvernait la place d’Accalmie au nom de Renly"},
-  {"subject": "varys", "type": "événement", "text": "Vient en secret voir Ned, déguisé en moine, par des passages connus de lui seul ; il lui demande de continuer à le traiter avec dédain en public.", "quote": "Il est, dans le Donjon Rouge, des voies connues des seuls fantômes et des araignées."},
-  {"subject": "varys", "type": "rumeur", "text": "Selon Varys, les Lannister espéraient tuer le roi dans la mêlée, et Cersei lui avait interdit de combattre pour l'y pousser.", "quote": "On espérait bien le tuer, à la faveur de la mêlée."},
-  {"subject": "varys", "type": "rumeur", "text": "Selon Varys, ser Boros et ser Meryn sont dévoués à la reine, et seul ser Barristan est fiable dans la Garde ; Ned est le seul vrai ami du roi.", "quote": "Ser Boros et ser Meryn sont jusqu’à l’os des créatures de la reine"},
-  {"subject": "jon-arryn", "type": "rumeur", "text": "Selon Varys, il a été empoisonné aux « larmes de Lys », poison sans trace, par un familier de sa table, et tué parce qu'il posait des questions.", "quote": "D’un poison qu’on appelle les larmes de Lys."},
-  {"subject": "lysa", "type": "statut", "text": "Reste muette, retranchée aux Eyrié.", "quote": "Retranchée derrière les remparts des Eyrié, Lysa demeurait muette."},
-  {"subject": "stannis", "type": "statut", "text": "Le tournoi ne l'a pas fait revenir à Port-Réal.", "quote": "Le tournoi n’avait pas ramené lord Stannis à Port-Réal."}
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Se demande si ser Hugh est mort parce qu'il allait l'interroger, et fait renvoyer son armure à sa mère.",
+   "quote": "N’était-ce pas pour lui qu’était mort ce garçon ?"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Avec ser Barristan, dissuade Robert de combattre dans la mêlée en touchant sa fierté.",
+   "quote": "Il n’est pas un seul homme dans les Sept Couronnes qui oserait encourir ton déplaisir en te portant un coup."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Espère prouver que les Lannister ont commandité l'attentat contre Bran et la mort de Jon Arryn, qu'il croit liés à la dague.",
+   "quote": "Le poignard, l’accident de Bran, tout était, d’une manière ou d’une autre, lié au meurtre de Jon Arryn"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Propose à Anguy d'entrer dans sa garde, en vain, et s'inquiète des leçons de Syrio, qu'Arya veut garder.",
+   "quote": "Ned dépêcha Alyn lui proposer un poste dans sa propre garde"
+  },
+  {
+   "subject": "hugh-du-val",
+   "type": "événement",
+   "text": "Le chevalier tué par ser Gregor était ser Hugh, écuyer de Jon Arryn pendant quatre ans, fait chevalier par le roi avant son départ pour le nord ; sans famille hormis sa mère, dans le Val.",
+   "quote": "Il avait été l’écuyer de Jon Arryn pendant quatre ans, poursuivait Selmy."
+  },
+  {
+   "subject": "hugh-du-val",
+   "type": "rumeur",
+   "text": "Selon Varys, il devait tout à Jon Arryn mais est resté à Port-Réal et y a prospéré ; Varys laisse entendre qu'il a empoisonné son maître.",
+   "quote": "Il devait faire galante mine, au tournoi, le mignon, dans son armure toute neuve"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "trait",
+   "text": "A veillé le corps de ser Hugh. Ned le dit la plus fine lame des Sept Couronnes dans sa jeunesse.",
+   "quote": "C’est moi qui ai monté la veillée funèbre, dit ser Barristan Selmy"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Trop gros pour son armure ; il boit dès le matin et voulait combattre dans la mêlée.",
+   "quote": "Ils n’y sont pour rien, dit-il, c’est toi qui es trop gras, Robert."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "relation",
+   "text": "A épousé Cersei sur le conseil de Jon Arryn, pour avoir un héritier et l'alliance de lord Tywin contre Viserys ; il n'en voulait pas après la perte de Lyanna.",
+   "quote": "Cersei Lannister serait un excellent parti, disait-il, elle me vaudrait l’alliance de lord Tywin"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Rêve d'abdiquer mais redoute de voir Joffrey régner sous l'influence de Cersei ; il croit que Joffrey a menti au sujet du loup d'Arya.",
+   "quote": "Mon fils mentait, j’en aurais mis mon âme au feu."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "relation",
+   "text": "A passé son adolescence aux Eyrié avec Ned auprès de Jon Arryn. Il a reconnu un bâtard, un garçon de l'âge de Bran confié à Accalmie, et a eu jeune une fille dans le Val.",
+   "quote": "Un garçon de l’âge de Bran, né d’une femme de haut parage"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Arrête d'une voix tonnante le combat entre les frères Clegane et laisse partir Gregor.",
+   "quote": "ARRETEZ CES FOLIES ! » couvrant le vacarme, « AU NOM DE VOTRE ROI !"
+  },
+  {
+   "subject": "lancel",
+   "type": "relation",
+   "text": "L'un des deux écuyers que Cersei a imposés au roi, cousins de la reine et neveux de lord Tywin.",
+   "quote": "Ramasse-moi ça, Lancel, au lieu de rester bouche bée, ramasse !"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Désarçonne Jaime, sauve ser Loras de son frère sans jamais frapper la tête de celui-ci, et remporte le tournoi par forfait de Loras.",
+   "quote": "une main gantée de fer l’écartait sans ménagements du jeune homme"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "Est entré au service des Lannister le jour où son frère a hérité des domaines familiaux ; selon les mauvaises langues, il n'y est jamais retourné.",
+   "quote": "Sandor entrait comme mercenaire au service des Lannister"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Désarçonné par le Limier, il ne peut plus retirer son heaume cabossé et doit être conduit chez un forgeron.",
+   "quote": "sa chute avait tellement déformé son heaume à mufle de lion qu’il ne parvenait plus à s’en défaire"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "trait",
+   "text": "Plus de sept pieds, solitaire, ne quitte ses terres que pour la guerre ou les tournois ; il a combattu à dix-sept ans à la prise de Port-Réal aux côtés de lord Tywin et contre la rébellion de Balon Greyjoy.",
+   "quote": "Outre plus de sept pieds, plutôt huit, de haut"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "rumeur",
+   "text": "Selon certains témoins, il a tué le dauphin Aegon Targaryen et, se chuchote-t-il, violé et tué sa mère, Elia de Dorne. D'autres rumeurs entourent la mort de ses deux épouses, de sa sœur et de son père.",
+   "quote": "C’est lui qui, selon certains témoins, avait fracassé contre un mur la tête du dauphin, Aegon Targaryen"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "statut",
+   "text": "Va se marier pour la troisième fois.",
+   "quote": "Ser Gregor allait incessamment se marier pour la troisième fois, et de sombres rumeurs circulaient quant à la mort de ses deux premières épouses."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Désarçonné par ser Loras, il tue son cheval d'un coup d'épée et attaque Loras, jusqu'à ce que le Limier puis le roi l'arrêtent.",
+   "quote": "L’arme apportée, le géant tua la bête d’un coup, d’un seul"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Dans une armure ornée de myosotis de saphirs, il désarçonne Gregor ; sauvé par le Limier, il lui cède la victoire.",
+   "quote": "Je vous dois la vie. Ce jour vous appartient, messer."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "relation",
+   "text": "Selon Robert, il a désarçonné le Régicide au dernier tournoi ; selon Renly, il a une sœur de quatorze ans.",
+   "quote": "quand il t’a flanqué le Régicide sur son cul doré"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, il aurait choisi exprès une jument en chaleur pour affoler l'étalon de Gregor.",
+   "quote": "Tyrell devait savoir que sa bête était en chaleur, disait le premier."
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "rumeur",
+   "text": "Selon Renly, cité par Robert, la sœur de Loras a quatorze ans et est très belle.",
+   "quote": "Et Renly dit qu’il a une sœur, quatorze ans, belle comme l’aurore..."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Parie cent dragons d'or sur le Régicide contre Renly, et perd.",
+   "quote": "Cent dragons d’or sur le Régicide !"
+  },
+  {
+   "subject": "anguy",
+   "type": "trait",
+   "text": "Archer des marches de Dorne, sans blason ; il gagne le concours à deux cents pas et refuse l'offre de Ned.",
+   "quote": "un certain Anguy, des marches de Dorne, un garçon de peu, sans blason"
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "événement",
+   "text": "Remporte la mêlée, comme plusieurs fois auparavant, grâce à son épée de flammes.",
+   "quote": "La victoire, en l’occurrence, échut à un fou, le prêtre rouge au crâne rasé Thoros de Myr."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Porte la rose de ser Loras aux finales et se montre gentille avec Arya au festin.",
+   "quote": "il s’aperçut qu’elle portait la rose reçue la veille"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Syrio lui apprend à voir les yeux bandés, à faire des acrobaties, et bientôt à attraper des chats ; elle refuse un autre maître.",
+   "quote": "Syrio m’enseigne à voir, avait-elle expliqué, avec mes oreilles, mon nez, ma peau !"
+  },
+  {
+   "subject": "jory-cassel",
+   "type": "statut",
+   "text": "Poursuit sans résultat la tournée des bordels.",
+   "quote": "Et Jory poursuivait en vain la tournée des bordels."
+  },
+  {
+   "subject": "gendry",
+   "type": "rumeur",
+   "text": "Selon Ned, ses yeux, sa mâchoire et ses cheveux noirs en font un fils de Robert.",
+   "quote": "Que le maussade apprenti de l’armurier fut le fils du roi, nul doute."
+  },
+  {
+   "subject": "fille-du-val",
+   "type": "relation",
+   "text": "Fille de Robert conçue dans le Val dans sa jeunesse, aujourd'hui âgée de dix-sept ou dix-huit ans ; il lui avait constitué une dot.",
+   "quote": "Une fille en était issue, une jolie petite fille en faveur de qui il avait constitué une dot."
+  },
+  {
+   "subject": "batard-accalmie",
+   "type": "relation",
+   "text": "Bâtard reconnu de Robert, de l'âge de Bran, né d'une femme noble, qui doit devenir pupille de l'homme gouvernant Accalmie pour Renly.",
+   "quote": "que devait incessamment prendre pour pupille l’homme qui gouvernait la place d’Accalmie au nom de Renly"
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Vient en secret voir Ned, déguisé en moine, par des passages connus de lui seul ; il lui demande de continuer à le traiter avec dédain en public.",
+   "quote": "Il est, dans le Donjon Rouge, des voies connues des seuls fantômes et des araignées."
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Varys, les Lannister espéraient tuer le roi dans la mêlée, et Cersei lui avait interdit de combattre pour l'y pousser.",
+   "quote": "On espérait bien le tuer, à la faveur de la mêlée."
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Varys, ser Boros et ser Meryn sont dévoués à la reine, et seul ser Barristan est fiable dans la Garde ; Ned est le seul vrai ami du roi.",
+   "quote": "Ser Boros et ser Meryn sont jusqu’à l’os des créatures de la reine"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "rumeur",
+   "text": "Selon Varys, il a été empoisonné aux « larmes de Lys », poison sans trace, par un familier de sa table, et tué parce qu'il posait des questions.",
+   "quote": "D’un poison qu’on appelle les larmes de Lys."
+  },
+  {
+   "subject": "lysa",
+   "type": "statut",
+   "text": "Reste muette, retranchée aux Eyrié.",
+   "quote": "Retranchée derrière les remparts des Eyrié, Lysa demeurait muette."
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Le tournoi ne l'a pas fait revenir à Port-Réal.",
+   "quote": "Le tournoi n’avait pas ramené lord Stannis à Port-Réal."
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Emblème du roi : le cerf couronné.", "quote": "un gigantesque écu de fer frappé du cerf couronné"},
-  {"id": "caron", "fact": "Emblème : des rossignols.", "quote": "rossignols Caron"},
-  {"id": "lannister", "fact": "Emblème : le lion, sur l'écu d'or de Jaime.", "quote": "l’écu d’or frappé du lion"},
-  {"id": "clegane", "fact": "Gregor a hérité du donjon, de l'or et des domaines familiaux.", "quote": "le jour même où Gregor héritait du donjon, de l’or et des domaines familiaux"}
+  {
+   "id": "baratheon",
+   "fact": "Emblème du roi : le cerf couronné.",
+   "quote": "un gigantesque écu de fer frappé du cerf couronné"
+  },
+  {
+   "id": "caron",
+   "fact": "Emblème : des rossignols.",
+   "quote": "rossignols Caron"
+  },
+  {
+   "id": "lannister",
+   "fact": "Emblème : le lion, sur l'écu d'or de Jaime.",
+   "quote": "l’écu d’or frappé du lion"
+  },
+  {
+   "id": "clegane",
+   "fact": "Gregor a hérité du donjon, de l'or et des domaines familiaux.",
+   "quote": "le jour même où Gregor héritait du donjon, de l’or et des domaines familiaux"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
  "identity_links": [
-  {"from": "chevalier-du-val-b1c29", "to": "hugh-du-val", "text": "Le jeune chevalier du Val tué par ser Gregor au tournoi était ser Hugh, l'ancien écuyer de Jon Arryn.", "quote": "L’écuyer, dit-il. Ser Hugh."}
+  {
+   "from": "chevalier-du-val-b1c29",
+   "to": "hugh-du-val",
+   "text": "Le jeune chevalier du Val tué par ser Gregor au tournoi était ser Hugh, l'ancien écuyer de Jon Arryn.",
+   "quote": "L’écuyer, dit-il. Ser Hugh."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "robert-baratheon",
+   "rel": "conjoint",
+   "b": "cersei-lannister",
+   "text": "Robert a épousé Cersei sur le conseil de Jon Arryn.",
+   "quote": "Cersei Lannister serait un excellent parti, disait-il, elle me vaudrait l’alliance de lord Tywin"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "gendry",
+   "note": "bâtard",
+   "rumeur": true,
+   "text": "Selon Ned, Gendry est un fils de Robert.",
+   "quote": "Que le maussade apprenti de l’armurier fut le fils du roi, nul doute."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "batard-accalmie",
+   "note": "bâtard",
+   "text": "Bâtard reconnu de Robert, confié à Accalmie.",
+   "quote": "que devait incessamment prendre pour pupille l’homme qui gouvernait la place d’Accalmie au nom de Renly"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "fille-du-val",
+   "note": "bâtard",
+   "text": "Fille de Robert conçue dans le Val.",
+   "quote": "Une fille en était issue, une jolie petite fille en faveur de qui il avait constitué une dot."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est le fils du roi.",
+   "quote": "Cersei Lannister serait un excellent parti, disait-il, elle me vaudrait l’alliance de lord Tywin"
+  },
+  {
+   "a": "loras-tyrell",
+   "rel": "fratrie",
+   "b": "margaery-tyrell",
+   "rumeur": true,
+   "text": "Selon Renly, Loras a une sœur de quatorze ans.",
+   "quote": "Et Renly dit qu’il a une sœur, quatorze ans, belle comme l’aurore..."
+  },
+  {
+   "a": "elia-de-dorne",
+   "rel": "parent",
+   "b": "fils-de-rhaegar",
+   "rumeur": true,
+   "text": "Elia de Dorne est la mère du dauphin Aegon.",
+   "quote": "C’est lui qui, selon certains témoins, avait fracassé contre un mur la tête du dauphin, Aegon Targaryen"
+  }
  ]
 }

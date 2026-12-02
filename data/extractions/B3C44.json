@@ -602,8 +602,8 @@
   {
    "text": "Les Pitres Sanglants et les Braves Compaings semblent désigner la même compagnie à Harrenhal.",
    "subjects": [
-    "pitres-sanglants",
-    "braves-compaings"
+    "braves-compaings",
+    "pitres-sanglants"
    ],
    "evidence": [
     "B3C44"
@@ -611,5 +611,35 @@
    "note": "Le texte parle indifféremment des Braves Compaings regroupés dans la cour et des Pitres à craindre."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Lord Tywin est le père de Jaime.",
+   "quote": "Aerys ne l'avait choisi qu'afin d'ulcérer son père"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Jaime.",
+   "quote": "Aerys ne l'avait choisi qu'afin d'ulcérer son père"
+  },
+  {
+   "a": "selwyn-etoile-du-soir",
+   "rel": "parent",
+   "b": "brienne-de-torth",
+   "text": "Selwyn Étoile-du-soir est le père de Brienne.",
+   "quote": "trois cents dragons"
+  },
+  {
+   "a": "tytos-lannister",
+   "rel": "parent",
+   "b": "tywin-lannister",
+   "text": "Lord Tytos est le père de Tywin.",
+   "quote": "lord Tytos était un lion d'un genre plus gracieux"
+  }
+ ]
 }

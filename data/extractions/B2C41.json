@@ -7,102 +7,594 @@
  "summary_short": "Myrcella part par mer vers Braavos puis Dorne, mais le cortège royal est pris dans une émeute du pain au retour. Tyrion rétablit l'ordre, apprend que la ville hait les Lannister et en particulier lui, et Bronn lui souffle une idée inquiétante.",
  "summary": "Myrcella embarque sur Le Véloce, escortée de plusieurs galères, vers Braavos puis Dorne ; Tyrion doute de la sécurité de ce plan mais Cersei a insisté. Au retour, le cortège royal remonte une rue de Port-Réal bordée d'une foule affamée. Une femme brandit le cadavre de son enfant, puis un projectile d'excrément atteint Joffrey ; celui-ci exige qu'on trouve le coupable et lance Sandor Clegane contre la foule. L'émeute éclate, le cortège fuit vers le Donjon Rouge ; plusieurs hommes sont tués, dont le Grand Septon, ser Preston Verchamps et ser Aron Santagar. Tyrion gifle et bouscule Joffrey, puis ordonne de retrouver Sansa, qui revient avec Sandor Clegane, blessée à la tête. Un incendie éclate à Culpucier ; Tyrion envoie Bronn, Clegane et les gardes rétablir l'ordre. Le soir, ser Jacelyn Prédeaux lui fait le bilan et lui avoue que la ville hait les Lannister, lui surtout. Bronn suggère enfin que Tommen ferait un meilleur roi, ce qui glace Tyrion.",
  "locations": [
-  {"place_id": "nera", "name": "La Néra", "role": "principal", "precision": "exacte", "quote": "Un regard en arrière vers l’embouchure de la Néra le rassura"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "on n’adore pas les Lannister, à Port-Réal"},
-  {"place_id": "colline-d-aegon", "name": "La colline d'Aegon", "role": "principal", "precision": "zone", "quote": "on tourna dans la rue Croche qui s’incurvait pour escalader la colline d’Aegon"},
-  {"place_id": "donjon-rouge", "name": "Le Donjon Rouge", "role": "destination", "precision": "exacte", "quote": "on avait laissé Pod au Donjon Rouge"},
-  {"place_id": "culpucier", "name": "Culpucier", "role": "mentionné", "precision": "exacte", "quote": "Culpucier flambe."},
-  {"place_id": "guilde-des-alchimistes", "name": "L'hôtel des Alchimistes", "role": "mentionné", "precision": "exacte", "quote": "l’incendie ne doit à aucun prix toucher l’hôtel des Alchimistes"},
-  {"place_id": "tour-de-la-main", "name": "La tour de la Main", "role": "mentionné", "precision": "exacte", "quote": "Deux Freux étaient de faction devant la tour de la Main."},
-  {"place_id": "demeure-de-shae", "name": "La maison de Shae", "role": "mentionné", "precision": "zone", "quote": "J’ai logé Shae dans une maison près de la porte de Fer."},
-  {"place_id": "braavos", "name": "Braavos", "role": "destination", "precision": "exacte", "quote": "cingler droit sur Braavos, de l’autre côté du détroit"},
-  {"place_id": "lancehelion", "name": "Lancehélion", "role": "destination", "precision": "exacte", "quote": "Que la petite fût capturée avant d’atteindre Lancehélion"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "rallier lord Stannis à Peyredragon"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "la flotte Baratheon mouillait toujours au large d’Accalmie"}
+  {
+   "place_id": "nera",
+   "name": "La Néra",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Un regard en arrière vers l’embouchure de la Néra le rassura"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "on n’adore pas les Lannister, à Port-Réal"
+  },
+  {
+   "place_id": "colline-d-aegon",
+   "name": "La colline d'Aegon",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "on tourna dans la rue Croche qui s’incurvait pour escalader la colline d’Aegon"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "Le Donjon Rouge",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "on avait laissé Pod au Donjon Rouge"
+  },
+  {
+   "place_id": "culpucier",
+   "name": "Culpucier",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Culpucier flambe."
+  },
+  {
+   "place_id": "guilde-des-alchimistes",
+   "name": "L'hôtel des Alchimistes",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "l’incendie ne doit à aucun prix toucher l’hôtel des Alchimistes"
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "La tour de la Main",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Deux Freux étaient de faction devant la tour de la Main."
+  },
+  {
+   "place_id": "demeure-de-shae",
+   "name": "La maison de Shae",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "J’ai logé Shae dans une maison près de la porte de Fer."
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "cingler droit sur Braavos, de l’autre côté du détroit"
+  },
+  {
+   "place_id": "lancehelion",
+   "name": "Lancehélion",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Que la petite fût capturée avant d’atteindre Lancehélion"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "rallier lord Stannis à Peyredragon"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la flotte Baratheon mouillait toujours au large d’Accalmie"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, Main du roi"},
-  {"id": "myrcella", "name": "Myrcella", "present": true, "role": "princesse envoyée à Dorne"},
-  {"id": "tommen-baratheon", "name": "Tommen", "present": true, "role": "prince, frère de Myrcella"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "roi, déclenche l'émeute"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine régente"},
-  {"id": "lancel", "name": "ser Lancel", "present": true, "role": "cousin de Cersei, accompagne la reine"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "fiancée de Joffrey"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": true, "role": "garde du roi, protège Sansa"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "homme de Tyrion"},
-  {"id": "jacelyn-predeaux", "name": "ser Jacelyn Prédeaux", "present": true, "role": "commandant du Guet"},
-  {"id": "mandon-moore", "name": "ser Mandon Moore", "present": true, "role": "garde du roi"},
-  {"id": "meryn", "name": "ser Meryn Trant", "present": true, "role": "garde du roi"},
-  {"id": "boros", "name": "ser Boros Blount", "present": true, "role": "garde du roi"},
-  {"id": "preston-verchamps", "name": "ser Preston Verchamps", "present": false, "role": "garde du roi, tué"},
-  {"id": "aron-santagar", "name": "ser Aron Santagar", "present": true, "role": "porte la bannière du roi, tué"},
-  {"id": "balon-swann", "name": "ser Balon Swann", "present": true, "role": "porte la bannière du roi"},
-  {"id": "arys-du-rouvre", "name": "ser Arys du Rouvre", "present": true, "role": "bouclier lige de Myrcella"},
-  {"id": "grand-septon", "name": "le Grand Septon", "present": true, "role": "bénit Myrcella, tué par la foule"},
-  {"id": "horas-redwyne", "name": "ser Horas Redwyne", "present": true, "role": "courtisan du cortège"},
-  {"id": "lady-tanda", "name": "lady Tanda", "present": true, "role": "dame de la cour"},
-  {"id": "lollys", "name": "Lollys", "present": false, "role": "fille de lady Tanda, agressée"},
-  {"id": "jalabhar-xho", "name": "Jalabhar Xho", "present": true, "role": "courtisan"},
-  {"id": "lord-gyles", "name": "lord Gyles", "present": true, "role": "courtisan"},
-  {"id": "tyrek", "name": "Tyrek Lannister", "present": false, "role": "écuyer, disparu"},
-  {"id": "shagga", "name": "Shagga", "present": true, "role": "homme de Tyrion, chargé de protéger Shae"},
-  {"id": "freux", "name": "les Freux", "present": true, "role": "gardes de Tyrion", "kind": "groupe"},
-  {"id": "shae", "name": "Shae", "present": false, "role": "logée près de la porte de Fer"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "membre du Conseil"},
-  {"id": "mestre-frenken", "name": "mestre Frenken", "present": true, "role": "soigne Sansa et le Limier"},
-  {"id": "podrick-payne", "name": "Pod", "present": false, "role": "écuyer de Tyrion"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": false, "role": "parti à Pont-l'Amer, sans nouvelle"},
-  {"id": "osmund-potaunoir", "name": "ser Osmund Potaunoir", "present": false, "role": "chevalier que Cersei fréquente"},
-  {"id": "osfryd-potaunoir", "name": "Osfryd Potaunoir", "present": false, "role": "frère d'Osmund"},
-  {"id": "osney-potaunoir", "name": "Osney Potaunoir", "present": false, "role": "frère d'Osmund"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "menace Port-Réal"},
-  {"id": "doran-martell", "name": "Doran Martell", "present": false, "role": "prince de Dorne, allié"},
-  {"id": "tygett-lannister", "name": "Tygett", "present": false, "role": "oncle de Tyrion, père de Tyrek, mort"},
-  {"id": "janos-slynt", "name": "Janos Slynt", "present": false, "role": "ancien commandant du Guet"},
-  {"id": "mestre-pycelle", "name": "Pycelle", "present": false, "role": "emprisonné"},
-  {"id": "ermesande", "name": "lady Ermesande", "present": false, "role": "épouse de Tyrek"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, Main du roi"
+  },
+  {
+   "id": "myrcella",
+   "name": "Myrcella",
+   "present": true,
+   "role": "princesse envoyée à Dorne"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": true,
+   "role": "prince, frère de Myrcella"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "roi, déclenche l'émeute"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine régente"
+  },
+  {
+   "id": "lancel",
+   "name": "ser Lancel",
+   "present": true,
+   "role": "cousin de Cersei, accompagne la reine"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "fiancée de Joffrey"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": true,
+   "role": "garde du roi, protège Sansa"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "homme de Tyrion"
+  },
+  {
+   "id": "jacelyn-predeaux",
+   "name": "ser Jacelyn Prédeaux",
+   "present": true,
+   "role": "commandant du Guet"
+  },
+  {
+   "id": "mandon-moore",
+   "name": "ser Mandon Moore",
+   "present": true,
+   "role": "garde du roi"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn Trant",
+   "present": true,
+   "role": "garde du roi"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": true,
+   "role": "garde du roi"
+  },
+  {
+   "id": "preston-verchamps",
+   "name": "ser Preston Verchamps",
+   "present": false,
+   "role": "garde du roi, tué"
+  },
+  {
+   "id": "aron-santagar",
+   "name": "ser Aron Santagar",
+   "present": true,
+   "role": "porte la bannière du roi, tué"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": true,
+   "role": "porte la bannière du roi"
+  },
+  {
+   "id": "arys-du-rouvre",
+   "name": "ser Arys du Rouvre",
+   "present": true,
+   "role": "bouclier lige de Myrcella"
+  },
+  {
+   "id": "grand-septon",
+   "name": "le Grand Septon",
+   "present": true,
+   "role": "bénit Myrcella, tué par la foule"
+  },
+  {
+   "id": "horas-redwyne",
+   "name": "ser Horas Redwyne",
+   "present": true,
+   "role": "courtisan du cortège"
+  },
+  {
+   "id": "lady-tanda",
+   "name": "lady Tanda",
+   "present": true,
+   "role": "dame de la cour"
+  },
+  {
+   "id": "lollys",
+   "name": "Lollys",
+   "present": false,
+   "role": "fille de lady Tanda, agressée"
+  },
+  {
+   "id": "jalabhar-xho",
+   "name": "Jalabhar Xho",
+   "present": true,
+   "role": "courtisan"
+  },
+  {
+   "id": "lord-gyles",
+   "name": "lord Gyles",
+   "present": true,
+   "role": "courtisan"
+  },
+  {
+   "id": "tyrek",
+   "name": "Tyrek Lannister",
+   "present": false,
+   "role": "écuyer, disparu"
+  },
+  {
+   "id": "shagga",
+   "name": "Shagga",
+   "present": true,
+   "role": "homme de Tyrion, chargé de protéger Shae"
+  },
+  {
+   "id": "freux",
+   "name": "les Freux",
+   "present": true,
+   "role": "gardes de Tyrion",
+   "kind": "groupe"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": false,
+   "role": "logée près de la porte de Fer"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "mestre-frenken",
+   "name": "mestre Frenken",
+   "present": true,
+   "role": "soigne Sansa et le Limier"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Pod",
+   "present": false,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "parti à Pont-l'Amer, sans nouvelle"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund Potaunoir",
+   "present": false,
+   "role": "chevalier que Cersei fréquente"
+  },
+  {
+   "id": "osfryd-potaunoir",
+   "name": "Osfryd Potaunoir",
+   "present": false,
+   "role": "frère d'Osmund"
+  },
+  {
+   "id": "osney-potaunoir",
+   "name": "Osney Potaunoir",
+   "present": false,
+   "role": "frère d'Osmund"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "menace Port-Réal"
+  },
+  {
+   "id": "doran-martell",
+   "name": "Doran Martell",
+   "present": false,
+   "role": "prince de Dorne, allié"
+  },
+  {
+   "id": "tygett-lannister",
+   "name": "Tygett",
+   "present": false,
+   "role": "oncle de Tyrion, père de Tyrek, mort"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "Janos Slynt",
+   "present": false,
+   "role": "ancien commandant du Guet"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "Pycelle",
+   "present": false,
+   "role": "emprisonné"
+  },
+  {
+   "id": "ermesande",
+   "name": "lady Ermesande",
+   "present": false,
+   "role": "épouse de Tyrek"
+  }
  ],
  "facts": [
-  {"subject": "myrcella", "type": "trait", "text": "Elle accepte son départ sans pleurer, en réconfortant Tommen, et part sur Le Véloce avec ser Arys du Rouvre comme bouclier lige.", "quote": "Jamais une larme, en dépit de son jeune âge."},
-  {"subject": "myrcella", "type": "statut", "text": "Elle est envoyée à Braavos puis à Lancehélion, où Doran Martell la reçoit ; le trajet par Braavos est choisi pour la sécurité.", "quote": "Non content de lui donner ser Arys du Rouvre pour bouclier lige"},
-  {"subject": "doran-martell", "type": "statut", "text": "Il a convoqué son ban mais reste en retrait de la guerre ; il promet, une fois Myrcella à Braavos, de porter ses forces vers les cols pour inquiéter les seigneurs des Marches.", "quote": "Doran Martell s’était jusqu’à présent contenté de convoquer son ban."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il fait construire des « tours à treuil » dont il espère l'achèvement avant l'arrivée de Stannis ; il n'a plus de nouvelles de Littlefinger.", "quote": "Une autre quinzaine, Stannis, voilà tout ce que je demande."},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il craint de trop dépendre de Varys et veut des informateurs à lui ; il se méfie de tous.", "quote": "Je me repose trop sur Varys"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Pendant l'émeute, il pousse le cortège vers le château, puis gifle, bouscule et botte Joffrey ; il ordonne de retrouver Sansa, couvre-feu au carillon du soir et confie Shae à Shagga.", "quote": "Le nain le gifla avec tant de force que sa couronne s’envola au diable."},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Il sait que Cersei recrute des mercenaires par les frères Potaunoir et suppose qu'ils l'escroquent ; Bronn les surveille.", "quote": "Trois tambours, voilà tout ce que Cersei était en définitive parvenue à s'acheter"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il redoute d'être détesté ; le Guet lui dit que la ville le blâme plus que quiconque, le trouvant coupable d'avoir peuplé Port-Réal de reîtres et d'avoir exilé Slynt et emprisonné Pycelle.", "quote": "Vous plus que tous, messire."},
-  {"subject": "joffrey", "type": "trait", "text": "Cruel et impulsif, il exige qu'on lui amène celui qui l'a éclaboussé d'excrément et lance Sandor Clegane sur la foule, déclenchant l'émeute.", "quote": "Qu’on me l’amène ! commanda-t-il, il léchera cette saloperie, ou j’aurai sa tête."},
-  {"subject": "joffrey", "type": "relation", "text": "Tyrion considère Joffrey comme le fils de Jaime autant que de Cersei, et refuse d'envisager qu'il soit remplacé par Tommen.", "quote": "Joffrey était son propre sang, le fils de Jaime autant que celui de Cersei."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle cite l'histoire à Tommen pour le consoler de ses larmes et murmure quelque chose au roi, qui jette alors une pièce à la femme éplorée.", "quote": "Le prince Aemon Chevalier-dragon pleura pourtant"},
-  {"subject": "sansa-stark", "type": "événement", "text": "Séparée du cortège pendant l'émeute, elle revient blessée au cuir chevelu, portée par le Limier, qui a tué un homme qui voulait la désarçonner.", "quote": "Un homme a voulu m’arracher de selle."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Il hait le feu, ce que Tyrion remarque quand il lui ordonne d'aider Bronn à Culpucier ; il dit n'y aller que pour récupérer son cheval.", "quote": "Dois récupérer mon cheval."},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Il a tué plusieurs émeutiers pendant l'émeute, dont un qui s'en prenait à Sansa.", "quote": "J’en ai étripé un."},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Elle ne manifeste aucune inquiétude, mise sur les airs bravaches et recrute des mercenaires par les Potaunoir ; elle traite durement ses gardes qui hésitent à sortir.", "quote": "elle avait toujours misé sur les airs bravaches."},
-  {"subject": "lancel", "type": "relation", "text": "Il accompagne constamment Cersei et lui a révélé ses rendez-vous avec les frères Potaunoir.", "quote": "Lancel avait craché le morceau"},
-  {"subject": "tommen-baratheon", "type": "trait", "text": "Il pleure au départ de sa sœur, malgré les reproches de Joffrey.", "quote": "c’est Tommen qui sanglotait, elle qui le réconfortait"},
-  {"subject": "boros", "type": "trait", "text": "Il rechigne à ressortir retrouver Sansa et à porter son manteau blanc, ce qui attire la colère de Tyrion et de Cersei.", "quote": "la vue de nos manteaux blancs risque d’exaspérer la tourbe"},
-  {"subject": "mandon-moore", "type": "trait", "text": "Il tranche la main d'un homme qui avait attrapé la jambe du roi, mais a laissé Sansa sans protection.", "quote": "En voyant les gens s’attrouper autour du Limier, je me suis d’abord préoccupé du roi."},
-  {"subject": "jacelyn-predeaux", "type": "statut", "text": "Commandant du Guet, il fait le bilan de l'émeute et prévient qu'il ne peut compter que sur la moitié de ses hommes.", "quote": "La moitié de ceux que j’ai ne m’inspirent déjà pas confiance."},
-  {"subject": "aron-santagar", "type": "événement", "text": "Désarçonné, il perd la bannière du roi et est retrouvé mort dans le caniveau.", "quote": "On avait retrouvé ser Aron Santagar dans le caniveau"},
-  {"subject": "preston-verchamps", "type": "événement", "text": "Il est retrouvé tué, poignardé et haché ; Jalabhar Xho croit l'avoir vu rebrousser chemin pour secourir le Grand Septon.", "quote": "On était passé cent fois devant le cadavre de ser Preston sans le remarquer"},
-  {"subject": "grand-septon", "type": "événement", "text": "Il est mis en pièces par la foule ; sa tiare en cristal a disparu.", "quote": "En tête des victimes figurait le Grand Septon"},
-  {"subject": "lollys", "type": "événement", "text": "Elle est retrouvée nue dans une rue après avoir été violentée par plusieurs hommes.", "quote": "Elle errait, nue, rue Pansetruie"},
-  {"subject": "tyrek", "type": "statut", "text": "Écuyer marié à lady Ermesande, surnommé Nounou, il est porté disparu ; c'est le fils de Tygett.", "quote": "Tyrek était toujours porté disparu"},
-  {"subject": "varys", "type": "trait", "text": "Il explique son absence par le service du roi ; Tyrion le soupçonne de loyauté douteuse.", "quote": "Service du roi, mon cher sire."},
-  {"subject": "bronn", "type": "relation", "text": "Il insinue que la vie serait plus facile si Tommen était roi à la place de Joffrey.", "quote": "Jamais imaginé combien l’existence serait facile, si l’autre était né le premier ?"},
-  {"subject": "bronn", "type": "trait", "text": "Il met en place des mercenaires dans la foule, mange le dîner de Tyrion et se montre insolent avec lui.", "quote": "Vous ne me sembliez pas d’humeur à le manger"},
-  {"subject": "shagga", "type": "relation", "text": "Chargé de protéger Shae, qu'il propose de ramener au château ; Tyrion refuse.", "quote": "Veille seulement qu’il ne lui advienne aucun mal."},
-  {"subject": "shae", "type": "statut", "text": "Elle est logée dans une maison près de la porte de Fer.", "quote": "J’ai logé Shae dans une maison près de la porte de Fer."},
-  {"subject": "osmund-potaunoir", "type": "trait", "text": "Chevalier à la réputation douteuse que Cersei rencontre avec ses frères Osfryd et Osney.", "quote": "ser Osmund Potaunoir et ses non moins ragoûtants de frères Osfryd et Osney"},
-  {"subject": "tygett-lannister", "type": "relation", "text": "Oncle défunt de Tyrion, père de Tyrek, qui l'a toujours bien traité.", "quote": "Le fils de feu mon oncle Tygett."}
+  {
+   "subject": "myrcella",
+   "type": "trait",
+   "text": "Elle accepte son départ sans pleurer, en réconfortant Tommen, et part sur Le Véloce avec ser Arys du Rouvre comme bouclier lige.",
+   "quote": "Jamais une larme, en dépit de son jeune âge."
+  },
+  {
+   "subject": "myrcella",
+   "type": "statut",
+   "text": "Elle est envoyée à Braavos puis à Lancehélion, où Doran Martell la reçoit ; le trajet par Braavos est choisi pour la sécurité.",
+   "quote": "Non content de lui donner ser Arys du Rouvre pour bouclier lige"
+  },
+  {
+   "subject": "doran-martell",
+   "type": "statut",
+   "text": "Il a convoqué son ban mais reste en retrait de la guerre ; il promet, une fois Myrcella à Braavos, de porter ses forces vers les cols pour inquiéter les seigneurs des Marches.",
+   "quote": "Doran Martell s’était jusqu’à présent contenté de convoquer son ban."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il fait construire des « tours à treuil » dont il espère l'achèvement avant l'arrivée de Stannis ; il n'a plus de nouvelles de Littlefinger.",
+   "quote": "Une autre quinzaine, Stannis, voilà tout ce que je demande."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il craint de trop dépendre de Varys et veut des informateurs à lui ; il se méfie de tous.",
+   "quote": "Je me repose trop sur Varys"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Pendant l'émeute, il pousse le cortège vers le château, puis gifle, bouscule et botte Joffrey ; il ordonne de retrouver Sansa, couvre-feu au carillon du soir et confie Shae à Shagga.",
+   "quote": "Le nain le gifla avec tant de force que sa couronne s’envola au diable."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Il sait que Cersei recrute des mercenaires par les frères Potaunoir et suppose qu'ils l'escroquent ; Bronn les surveille.",
+   "quote": "Trois tambours, voilà tout ce que Cersei était en définitive parvenue à s'acheter"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il redoute d'être détesté ; le Guet lui dit que la ville le blâme plus que quiconque, le trouvant coupable d'avoir peuplé Port-Réal de reîtres et d'avoir exilé Slynt et emprisonné Pycelle.",
+   "quote": "Vous plus que tous, messire."
+  },
+  {
+   "subject": "joffrey",
+   "type": "trait",
+   "text": "Cruel et impulsif, il exige qu'on lui amène celui qui l'a éclaboussé d'excrément et lance Sandor Clegane sur la foule, déclenchant l'émeute.",
+   "quote": "Qu’on me l’amène ! commanda-t-il, il léchera cette saloperie, ou j’aurai sa tête."
+  },
+  {
+   "subject": "joffrey",
+   "type": "relation",
+   "text": "Tyrion considère Joffrey comme le fils de Jaime autant que de Cersei, et refuse d'envisager qu'il soit remplacé par Tommen.",
+   "quote": "Joffrey était son propre sang, le fils de Jaime autant que celui de Cersei."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle cite l'histoire à Tommen pour le consoler de ses larmes et murmure quelque chose au roi, qui jette alors une pièce à la femme éplorée.",
+   "quote": "Le prince Aemon Chevalier-dragon pleura pourtant"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Séparée du cortège pendant l'émeute, elle revient blessée au cuir chevelu, portée par le Limier, qui a tué un homme qui voulait la désarçonner.",
+   "quote": "Un homme a voulu m’arracher de selle."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Il hait le feu, ce que Tyrion remarque quand il lui ordonne d'aider Bronn à Culpucier ; il dit n'y aller que pour récupérer son cheval.",
+   "quote": "Dois récupérer mon cheval."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Il a tué plusieurs émeutiers pendant l'émeute, dont un qui s'en prenait à Sansa.",
+   "quote": "J’en ai étripé un."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Elle ne manifeste aucune inquiétude, mise sur les airs bravaches et recrute des mercenaires par les Potaunoir ; elle traite durement ses gardes qui hésitent à sortir.",
+   "quote": "elle avait toujours misé sur les airs bravaches."
+  },
+  {
+   "subject": "lancel",
+   "type": "relation",
+   "text": "Il accompagne constamment Cersei et lui a révélé ses rendez-vous avec les frères Potaunoir.",
+   "quote": "Lancel avait craché le morceau"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "trait",
+   "text": "Il pleure au départ de sa sœur, malgré les reproches de Joffrey.",
+   "quote": "c’est Tommen qui sanglotait, elle qui le réconfortait"
+  },
+  {
+   "subject": "boros",
+   "type": "trait",
+   "text": "Il rechigne à ressortir retrouver Sansa et à porter son manteau blanc, ce qui attire la colère de Tyrion et de Cersei.",
+   "quote": "la vue de nos manteaux blancs risque d’exaspérer la tourbe"
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "trait",
+   "text": "Il tranche la main d'un homme qui avait attrapé la jambe du roi, mais a laissé Sansa sans protection.",
+   "quote": "En voyant les gens s’attrouper autour du Limier, je me suis d’abord préoccupé du roi."
+  },
+  {
+   "subject": "jacelyn-predeaux",
+   "type": "statut",
+   "text": "Commandant du Guet, il fait le bilan de l'émeute et prévient qu'il ne peut compter que sur la moitié de ses hommes.",
+   "quote": "La moitié de ceux que j’ai ne m’inspirent déjà pas confiance."
+  },
+  {
+   "subject": "aron-santagar",
+   "type": "événement",
+   "text": "Désarçonné, il perd la bannière du roi et est retrouvé mort dans le caniveau.",
+   "quote": "On avait retrouvé ser Aron Santagar dans le caniveau"
+  },
+  {
+   "subject": "preston-verchamps",
+   "type": "événement",
+   "text": "Il est retrouvé tué, poignardé et haché ; Jalabhar Xho croit l'avoir vu rebrousser chemin pour secourir le Grand Septon.",
+   "quote": "On était passé cent fois devant le cadavre de ser Preston sans le remarquer"
+  },
+  {
+   "subject": "grand-septon",
+   "type": "événement",
+   "text": "Il est mis en pièces par la foule ; sa tiare en cristal a disparu.",
+   "quote": "En tête des victimes figurait le Grand Septon"
+  },
+  {
+   "subject": "lollys",
+   "type": "événement",
+   "text": "Elle est retrouvée nue dans une rue après avoir été violentée par plusieurs hommes.",
+   "quote": "Elle errait, nue, rue Pansetruie"
+  },
+  {
+   "subject": "tyrek",
+   "type": "statut",
+   "text": "Écuyer marié à lady Ermesande, surnommé Nounou, il est porté disparu ; c'est le fils de Tygett.",
+   "quote": "Tyrek était toujours porté disparu"
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Il explique son absence par le service du roi ; Tyrion le soupçonne de loyauté douteuse.",
+   "quote": "Service du roi, mon cher sire."
+  },
+  {
+   "subject": "bronn",
+   "type": "relation",
+   "text": "Il insinue que la vie serait plus facile si Tommen était roi à la place de Joffrey.",
+   "quote": "Jamais imaginé combien l’existence serait facile, si l’autre était né le premier ?"
+  },
+  {
+   "subject": "bronn",
+   "type": "trait",
+   "text": "Il met en place des mercenaires dans la foule, mange le dîner de Tyrion et se montre insolent avec lui.",
+   "quote": "Vous ne me sembliez pas d’humeur à le manger"
+  },
+  {
+   "subject": "shagga",
+   "type": "relation",
+   "text": "Chargé de protéger Shae, qu'il propose de ramener au château ; Tyrion refuse.",
+   "quote": "Veille seulement qu’il ne lui advienne aucun mal."
+  },
+  {
+   "subject": "shae",
+   "type": "statut",
+   "text": "Elle est logée dans une maison près de la porte de Fer.",
+   "quote": "J’ai logé Shae dans une maison près de la porte de Fer."
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "trait",
+   "text": "Chevalier à la réputation douteuse que Cersei rencontre avec ses frères Osfryd et Osney.",
+   "quote": "ser Osmund Potaunoir et ses non moins ragoûtants de frères Osfryd et Osney"
+  },
+  {
+   "subject": "tygett-lannister",
+   "type": "relation",
+   "text": "Oncle défunt de Tyrion, père de Tyrek, qui l'a toujours bien traité.",
+   "quote": "Le fils de feu mon oncle Tygett."
+  }
  ],
  "houses": [
-  {"id": "martell", "fact": "Doran Martell accueillera Myrcella à Lancehélion et reste neutre.", "quote": "Doran Martell s’était jusqu’à présent contenté de convoquer son ban."},
-  {"id": "lannister", "fact": "On n'aime pas les Lannister à Port-Réal, on se souvient du sac de la ville par lord Tywin.", "quote": "on n’adore pas les Lannister, à Port-Réal"}
+  {
+   "id": "martell",
+   "fact": "Doran Martell accueillera Myrcella à Lancehélion et reste neutre.",
+   "quote": "Doran Martell s’était jusqu’à présent contenté de convoquer son ban."
+  },
+  {
+   "id": "lannister",
+   "fact": "On n'aime pas les Lannister à Port-Réal, on se souvient du sac de la ville par lord Tywin.",
+   "quote": "on n’adore pas les Lannister, à Port-Réal"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est le fils de Cersei.",
+   "quote": "Joffrey était son propre sang, le fils de Jaime autant que celui de Cersei."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est le fils de Jaime.",
+   "quote": "Joffrey était son propre sang, le fils de Jaime autant que celui de Cersei."
+  },
+  {
+   "a": "tommen-baratheon",
+   "rel": "fratrie",
+   "b": "myrcella",
+   "text": "Tommen est le frère de Myrcella.",
+   "quote": "c’est Tommen qui sanglotait, elle qui le réconfortait"
+  },
+  {
+   "a": "tygett-lannister",
+   "rel": "parent",
+   "b": "tyrek",
+   "text": "Tyrek est le fils de Tygett.",
+   "quote": "Le fils de feu mon oncle Tygett."
+  },
+  {
+   "a": "tyrek",
+   "rel": "conjoint",
+   "b": "ermesande",
+   "text": "Tyrek est marié à lady Ermesande.",
+   "quote": "Tyrek était toujours porté disparu"
+  },
+  {
+   "a": "osmund-potaunoir",
+   "rel": "fratrie",
+   "b": "osfryd-potaunoir",
+   "text": "Osfryd est le frère d'Osmund Potaunoir.",
+   "quote": "ser Osmund Potaunoir et ses non moins ragoûtants de frères Osfryd et Osney"
+  },
+  {
+   "a": "osmund-potaunoir",
+   "rel": "fratrie",
+   "b": "osney-potaunoir",
+   "text": "Osney est le frère d'Osmund Potaunoir.",
+   "quote": "ser Osmund Potaunoir et ses non moins ragoûtants de frères Osfryd et Osney"
+  }
+ ]
 }

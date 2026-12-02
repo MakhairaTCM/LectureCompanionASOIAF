@@ -7,130 +7,783 @@
  "summary_short": "Envoyée par Robb auprès de Renly, Catelyn atteint son immense camp de Pont-l'Amer, assiste à un tournoi puis à un festin. Renly lui offre de confirmer Robb dans ses domaines s'il lui rend hommage, jusqu'à l'arrivée d'une estafette annonçant que Stannis assiège Accalmie.",
  "summary": "Catelyn, lasse, chevauche vers le sud avec une escorte de Winterfell pour proposer à Renly Baratheon l'alliance de Robb, mission qu'elle accepte à contrecœur en laissant son père mourant à Vivesaigues. Interceptée par ser Colen d'Etanverts, elle est menée au camp de Renly, établi autour de Pont-l'Amer, et découvre une armée de chevaliers du Sud, avec les bannières de nombreuses maisons. Un tournoi s'y achève, et la lutte finale oppose ser Loras Tyrell à une chevalière en armure bleue, Brienne de Torth, qui le désarçonne et remporte la mêlée. Renly, jeune homme de vingt et un ans qui rappelle Robert, accueille Catelyn avec sa reine Margaery, et Brienne obtient d'entrer dans sa garde Arc-en-ciel. Catelyn tient à ce que Robb soit appelé roi du Nord, et plusieurs seigneurs se montrent hostiles à Robb. Au festin donné au château de lord Caswell, elle observe la jeunesse bruyante des chevaliers. Renly la mène sur le toit pour lui montrer les feux de son armée et lui propose de confirmer Robb dans ses domaines et son titre, à condition qu'il lui rende hommage. Une estafette annonce alors que Stannis, qui se proclame roi, assiège Accalmie.",
  "locations": [
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "souvenir", "precision": "exacte", "quote": "A Vivesaigues, elle n’avait cessé de répéter à Robb"},
-  {"place_id": "nera", "name": "la Néra", "role": "mentionné", "precision": "zone", "quote": "Une fois franchie la Néra, le pire se trouvait derrière."},
-  {"place_id": "la-mander", "name": "la Mander", "role": "destination", "precision": "zone", "quote": "Nous devrions atteindre la Mander aujourd’hui, madame"},
-  {"place_id": "route-de-la-rose", "name": "la route de la Rose", "role": "mentionné", "precision": "zone", "quote": "point où la route de la Rose franchissait la Mander"},
-  {"place_id": "pont-l-amer", "name": "Pont-l’Amer", "role": "principal", "precision": "exacte", "quote": "Son armée campe aux abords de Pont-l’Amer."},
-  {"place_id": "chateau-caswell", "name": "le château de lord Caswell", "role": "principal", "precision": "zone", "quote": "lord Caswell a eu l’extrême obligeance de m’abandonner son château"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "Il veut te voir danser à Harrenhal"},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "mentionné", "precision": "exacte", "quote": "Combien d’oiseaux avons-nous expédiés aux Eyrié, quatre ?"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "A Hautjardin, Mace Tyrell en a conservé dix mille autres"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "D’Accalmie. On nous assiège, Sire"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "qui tient sous sa coupe, outre Peyredragon, les seigneurs du détroit"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Dès que j’aurai pris Port-Réal, vous recevrez la tête de Cersei."},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "votre fils a traversé le Neck à la tête de vingt mille épées"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Il pourra régir Winterfell à son gré."}
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "A Vivesaigues, elle n’avait cessé de répéter à Robb"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Une fois franchie la Néra, le pire se trouvait derrière."
+  },
+  {
+   "place_id": "la-mander",
+   "name": "la Mander",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Nous devrions atteindre la Mander aujourd’hui, madame"
+  },
+  {
+   "place_id": "route-de-la-rose",
+   "name": "la route de la Rose",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "point où la route de la Rose franchissait la Mander"
+  },
+  {
+   "place_id": "pont-l-amer",
+   "name": "Pont-l’Amer",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Son armée campe aux abords de Pont-l’Amer."
+  },
+  {
+   "place_id": "chateau-caswell",
+   "name": "le château de lord Caswell",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "lord Caswell a eu l’extrême obligeance de m’abandonner son château"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il veut te voir danser à Harrenhal"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Combien d’oiseaux avons-nous expédiés aux Eyrié, quatre ?"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A Hautjardin, Mace Tyrell en a conservé dix mille autres"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "D’Accalmie. On nous assiège, Sire"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "qui tient sous sa coupe, outre Peyredragon, les seigneurs du détroit"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Dès que j’aurai pris Port-Réal, vous recevrez la tête de Cersei."
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "votre fils a traversé le Neck à la tête de vingt mille épées"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il pourra régir Winterfell à son gré."
+  }
  ],
- "movement": {"character": "catelyn-stark", "from": "vivesaigues", "to": "pont-l-amer", "note": "Chevauche vers le sud, franchit la Néra, puis atteint le camp de Renly près de la Mander."},
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "vivesaigues",
+  "to": "pont-l-amer",
+  "note": "Chevauche vers le sud, franchit la Néra, puis atteint le camp de Renly près de la Mander."
+ },
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, émissaire de Robb auprès de Renly"},
-  {"id": "shadd", "name": "Shadd", "present": true, "role": "garde d'escorte originaire de Winterfell"},
-  {"id": "wendel-manderly", "name": "ser Wendel", "present": true, "role": "chevalier de l'escorte"},
-  {"id": "hallis-mollen", "name": "Hal Mollen", "present": true, "role": "porte la bannière de l'escorte"},
-  {"id": "robin-flint", "name": "Robin Flint", "present": true, "role": "éclaireur de l'escorte"},
-  {"id": "perwyn-frey", "name": "ser Perwyn Frey", "present": true, "role": "seigneur de l'escorte"},
-  {"id": "lucas-nerbosc", "name": "Lucas Nerbosc", "present": true, "role": "seigneur de l'escorte"},
-  {"id": "colen-d-etanverts", "name": "ser Colen d’Etanverts", "present": true, "role": "chevalier de Renly, escorte Catelyn au camp"},
-  {"id": "renly", "name": "Renly Baratheon", "present": true, "role": "se proclame roi, reçoit Catelyn"},
-  {"id": "margaery-tyrell", "name": "la reine Margaery", "present": true, "role": "épouse de Renly"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": true, "role": "chevalier des Fleurs, frère de la reine"},
-  {"id": "brienne-de-torth", "name": "Brienne de Torth", "present": true, "role": "chevalière victorieuse de la mêlée"},
-  {"id": "selwyn-etoile-du-soir", "name": "l’Etoile-du-Soir, lord Selwyn", "present": false, "role": "père de Brienne"},
-  {"id": "ronnet-le-rouge", "name": "Ronnet le Rouge", "present": true, "role": "combattant du tournoi"},
-  {"id": "lord-rowan", "name": "lord Mathis Rowan", "present": true, "role": "seigneur du camp de Renly"},
-  {"id": "lady-du-rouvre", "name": "lady du Rouvre", "present": true, "role": "dame du camp de Renly"},
-  {"id": "randyll-tarly", "name": "lord Randyll Tarly", "present": true, "role": "seigneur de Corcolline"},
-  {"id": "lord-caswell", "name": "lord Caswell", "present": true, "role": "hôte de Renly"},
-  {"id": "jon-fossovoie", "name": "ser Jon Fossovoie", "present": true, "role": "voisin de table de Catelyn"},
-  {"id": "tanton-fossovoie", "name": "ser Tanton Fossovoie", "present": true, "role": "convive du festin"},
-  {"id": "estafette-d-accalmie", "name": "l'estafette à heaume ailé", "present": true, "role": "messager venu d'Accalmie"},
-  {"id": "ser-cortnay", "name": "ser Cortnay", "present": false, "role": "défend Accalmie"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "roi du Nord, fils de Catelyn"},
-  {"id": "hoster-tully", "name": "lord Hoster", "present": false, "role": "père de Catelyn, mourant"},
-  {"id": "edmure", "name": "le frère de Catelyn", "present": false, "role": "doit garder Vivesaigues"},
-  {"id": "brynden-tully", "name": "oncle Brynden", "present": false, "role": "oncle de Catelyn, le Silure"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "sœur de Catelyn, aux Eyrié"},
-  {"id": "lord-omble", "name": "le Lard-Jon", "present": false, "role": "seigneur du Nord, bras droit de Robb"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "à Harrenhal"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "captif à Vivesaigues"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "frère aîné de Renly, se proclame roi"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "époux défunt de Catelyn"},
-  {"id": "barristan-selmy", "name": "ser Barristan Selmy", "present": false, "role": "ancien commandant de la Garde"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "a hérité du manteau de la Garde"},
-  {"id": "mace-tyrell", "name": "lord Mace Tyrell", "present": false, "role": "père de la reine Margaery"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, émissaire de Robb auprès de Renly"
+  },
+  {
+   "id": "shadd",
+   "name": "Shadd",
+   "present": true,
+   "role": "garde d'escorte originaire de Winterfell"
+  },
+  {
+   "id": "wendel-manderly",
+   "name": "ser Wendel",
+   "present": true,
+   "role": "chevalier de l'escorte"
+  },
+  {
+   "id": "hallis-mollen",
+   "name": "Hal Mollen",
+   "present": true,
+   "role": "porte la bannière de l'escorte"
+  },
+  {
+   "id": "robin-flint",
+   "name": "Robin Flint",
+   "present": true,
+   "role": "éclaireur de l'escorte"
+  },
+  {
+   "id": "perwyn-frey",
+   "name": "ser Perwyn Frey",
+   "present": true,
+   "role": "seigneur de l'escorte"
+  },
+  {
+   "id": "lucas-nerbosc",
+   "name": "Lucas Nerbosc",
+   "present": true,
+   "role": "seigneur de l'escorte"
+  },
+  {
+   "id": "colen-d-etanverts",
+   "name": "ser Colen d’Etanverts",
+   "present": true,
+   "role": "chevalier de Renly, escorte Catelyn au camp"
+  },
+  {
+   "id": "renly",
+   "name": "Renly Baratheon",
+   "present": true,
+   "role": "se proclame roi, reçoit Catelyn"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "la reine Margaery",
+   "present": true,
+   "role": "épouse de Renly"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": true,
+   "role": "chevalier des Fleurs, frère de la reine"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne de Torth",
+   "present": true,
+   "role": "chevalière victorieuse de la mêlée"
+  },
+  {
+   "id": "selwyn-etoile-du-soir",
+   "name": "l’Etoile-du-Soir, lord Selwyn",
+   "present": false,
+   "role": "père de Brienne"
+  },
+  {
+   "id": "ronnet-le-rouge",
+   "name": "Ronnet le Rouge",
+   "present": true,
+   "role": "combattant du tournoi"
+  },
+  {
+   "id": "lord-rowan",
+   "name": "lord Mathis Rowan",
+   "present": true,
+   "role": "seigneur du camp de Renly"
+  },
+  {
+   "id": "lady-du-rouvre",
+   "name": "lady du Rouvre",
+   "present": true,
+   "role": "dame du camp de Renly"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Randyll Tarly",
+   "present": true,
+   "role": "seigneur de Corcolline"
+  },
+  {
+   "id": "lord-caswell",
+   "name": "lord Caswell",
+   "present": true,
+   "role": "hôte de Renly"
+  },
+  {
+   "id": "jon-fossovoie",
+   "name": "ser Jon Fossovoie",
+   "present": true,
+   "role": "voisin de table de Catelyn"
+  },
+  {
+   "id": "tanton-fossovoie",
+   "name": "ser Tanton Fossovoie",
+   "present": true,
+   "role": "convive du festin"
+  },
+  {
+   "id": "estafette-d-accalmie",
+   "name": "l'estafette à heaume ailé",
+   "present": true,
+   "role": "messager venu d'Accalmie"
+  },
+  {
+   "id": "ser-cortnay",
+   "name": "ser Cortnay",
+   "present": false,
+   "role": "défend Accalmie"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "roi du Nord, fils de Catelyn"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": false,
+   "role": "père de Catelyn, mourant"
+  },
+  {
+   "id": "edmure",
+   "name": "le frère de Catelyn",
+   "present": false,
+   "role": "doit garder Vivesaigues"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "oncle Brynden",
+   "present": false,
+   "role": "oncle de Catelyn, le Silure"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn, aux Eyrié"
+  },
+  {
+   "id": "lord-omble",
+   "name": "le Lard-Jon",
+   "present": false,
+   "role": "seigneur du Nord, bras droit de Robb"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "à Harrenhal"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "captif à Vivesaigues"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "frère aîné de Renly, se proclame roi"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "époux défunt de Catelyn"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan Selmy",
+   "present": false,
+   "role": "ancien commandant de la Garde"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "a hérité du manteau de la Garde"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "lord Mace Tyrell",
+   "present": false,
+   "role": "père de la reine Margaery"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "trait", "text": "Épuisée par les chevauchées et ses devoirs, elle aspire à pleurer et à se laisser réconforter, mais se refuse la faiblesse.", "quote": "Je suis tellement éreintée d’être forte."},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Ses doigts gardent les cicatrices de morsures d'acier valyrien.", "quote": "Il suffisait d’un coup d’œil sur leurs cicatrices pour se rappeler ce que valaient les morsures de l’acier valyrien."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Accomplit contre son gré la mission d'émissaire auprès de Renly, après avoir préféré rester au chevet de son père ; elle a écrit à Rickon et Bran la veille du départ.", "quote": "Cette mission, Catelyn l’accomplissait contre son gré."},
-  {"subject": "catelyn-stark", "type": "statut", "text": "Elle estime que Robb ne pliera jamais le genou devant Renly, qu'il juge sans droit au trône.", "quote": "Robb ne plierait jamais le genou devant un homme auquel il déniait tout droit au trône."},
-  {"subject": "catelyn-stark", "type": "relation", "text": "Elle avait croisé Renly pour la dernière fois alors qu'il n'était pas plus vieux que Bran ; elle ne le connaît pas.", "quote": "La dernière fois que je l’ai croisé, Renly n’était pas plus vieux que Bran."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Insiste devant Renly pour que Robb soit appelé roi du Nord, et refuse de lui révéler les plans de guerre de son fils.", "quote": "Je ne siège pas aux conseils de guerre de mon fils, messire."},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle plaint les jeunes chevaliers du camp, qu'elle juge ignorants de la guerre ; pour elle, ce sont des chevaliers d'été et l'hiver vient.", "quote": "Parce qu’ils sont des chevaliers d’été, et que l’hiver vient."},
-  {"subject": "shadd", "type": "trait", "text": "Originaire de Winterfell, Shadd est l'un des vingt guerriers d'élite chargés par Robb d'escorter sa mère, avec cinq seigneurs de haute naissance.", "quote": "Originaire de Winterfell, Shadd était l’un des vingt guerriers d’élite"},
-  {"subject": "wendel-manderly", "type": "trait", "text": "Énorme, goinfre et gourmand, il tient pourtant plus à son honneur qu'à son ventre.", "quote": "son ventre lui tenait tout de même moins à cœur que l’honneur"},
-  {"subject": "hallis-mollen", "type": "événement", "text": "Chevauche aux côtés de Catelyn en portant la bannière au loup-garou gris sur champ de neige.", "quote": "A ses côtés chevauchait Hal Mollen, brandissant la bannière au loup-garou gris sur champ de neige immaculé."},
-  {"subject": "hallis-mollen", "type": "trait", "text": "Il ne manque jamais d'énoncer une évidence.", "quote": "Mollen qui ne ratait jamais une évidence"},
-  {"subject": "robin-flint", "type": "événement", "text": "Parti en éclaireur, il annonce la présence d'un guetteur dans un moulin à vent, déjà disparu à l'arrivée de la troupe.", "quote": "Parti en éclaireur, Robin Flint revint au galop annoncer la présence d’un guetteur"},
-  {"subject": "robb-stark", "type": "trait", "text": "Robb a quinze ans ; Catelyn trouve qu'il commence à parler en roi.", "quote": "Voici qu’il commence à parler en roi."},
-  {"subject": "robb-stark", "type": "statut", "text": "Il veut se remettre en campagne plutôt que d'attendre la paix ; il voit son armée fondre et les gens du Nord s'impatienter.", "quote": "Il m’est impossible d’attendre ici que la paix se conclue."},
-  {"subject": "robb-stark", "type": "événement", "text": "Il a envoyé sa mère comme émissaire auprès de Renly, en la poussant à accepter par une remarque sur l'envoi du Lard-Jon.", "quote": "serez-vous mon émissaire auprès de Renly, ou dois-je envoyer le Lard-Jon ?"},
-  {"subject": "robb-stark", "type": "rumeur", "text": "Selon Renly, Robb a traversé le Neck à la tête de vingt mille épées et en commanderait peut-être quarante mille ; Catelyn pense que ses forces sont bien moindres.", "quote": "votre fils a traversé le Neck à la tête de vingt mille épées"},
-  {"subject": "lysa", "type": "rumeur", "text": "Selon Robb, quatre oiseaux ont été envoyés aux Eyrié et Lysa n'a pas porté secours à Robb.", "quote": "Si Lysa venait à notre aide, nous le saurions déjà."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Catelyn, lord Tywin veut attirer Robb à Harrenhal.", "quote": "Il veut te voir danser à Harrenhal"},
-  {"subject": "hoster-tully", "type": "trait", "text": "Mourant, il ne reconnaît plus sa fille Catelyn, qu'il appelle Minisa, et réclame les enfants.", "quote": "il ne la reconnut même pas, l’appela Minisa"},
-  {"subject": "edmure", "type": "statut", "text": "Robb a besoin du frère de Catelyn pour garder Vivesaigues quand l'armée marchera.", "quote": "Votre frère, j’en ai besoin pour garder Vivesaigues quand nous marcherons"},
-  {"subject": "brynden-tully", "type": "statut", "text": "Robb ne veut pas se priver du Silure, qu'il tient pour ses yeux et ses oreilles.", "quote": "Je n’ose me priver du Silure, il est mes yeux et mes oreilles."},
-  {"subject": "lord-omble", "type": "trait", "text": "Le Lard-Jon est jugé par Robb et Catelyn inapte à traiter avec Renly.", "quote": "lord Omble était exactement l’homme qu’il ne fallait pas pour traiter avec un Renly Baratheon"},
-  {"subject": "colen-d-etanverts", "type": "trait", "text": "Chevalier grisonnant et barbu au surcot orné de geais bleus, il commande une vingtaine de patrouilleurs de Renly et escorte Catelyn au camp.", "quote": "un grison de chevalier barbu dont le surcot s’ornait de geais bleus"},
-  {"subject": "colen-d-etanverts", "type": "rumeur", "text": "Selon ser Colen, Renly est le suzerain consacré de l'ensemble des Sept Couronnes.", "quote": "Sa Majesté Renly est le suzerain consacré de l’ensemble des Sept Couronnes"},
-  {"subject": "renly", "type": "trait", "text": "Renly a vingt et un ans et ressemble à Robert : même carrure, mêmes cheveux noirs et mêmes yeux bleu sombre ; il porte un diadème de roses d'or orné d'un cerf.", "quote": "A vingt et un ans, Renly était beau comme Robert l’avait été"},
-  {"subject": "renly", "type": "relation", "text": "Renly a épousé la fille de lord Mace Tyrell, scellant ainsi l'alliance des seigneurs du Sud.", "quote": "par son mariage avec la propre fille de lord Mace Tyrell"},
-  {"subject": "renly", "type": "événement", "text": "Il campe avec une immense armée autour de Pont-l'Amer et fait tenir un tournoi ; il loge dans le château de lord Caswell, et donne à Catelyn son propre pavillon.", "quote": "Lady Catelyn occupera mon propre pavillon dont je n’ai que faire"},
-  {"subject": "renly", "type": "statut", "text": "Il accorde à Brienne, vainqueur de la mêlée, une place dans sa garde Arc-en-ciel.", "quote": "Accordé, dit-il. Levez-vous et retirez votre heaume."},
-  {"subject": "renly", "type": "trait", "text": "Catelyn le juge affable avec tous, sobre dans ses excès et très complice avec ser Loras ; il se dit fidèle à Margaery.", "quote": "Ma douce reine est la seule femme que je désire."},
-  {"subject": "renly", "type": "événement", "text": "Promet à Catelyn que, dès qu'il aura pris Port-Réal, elle recevra la tête de Cersei.", "quote": "Dès que j’aurai pris Port-Réal, vous recevrez la tête de Cersei."},
-  {"subject": "renly", "type": "rumeur", "text": "Selon Renly, il a deux fois plus d'hommes que Robb sur place, dix mille autres à Hautjardin, une garnison à Accalmie, et Dorne le rejoindra bientôt.", "quote": "les gens de Dorne ne tarderont pas à me grossir de toutes leurs troupes"},
-  {"subject": "renly", "type": "événement", "text": "Propose de confirmer Robb dans ses domaines et même dans son titre de roi du Nord, à condition qu'il lui rende hommage et l'avoue pour suzerain.", "quote": "pourvu toutefois qu’il ploie le genou en hommage et m’avoue pour son suzerain"},
-  {"subject": "renly", "type": "trait", "text": "Pour lui la légitimité vient de la force : Robert s'est adjugé le trône avec sa masse d'armes et son armée est sa légitimité.", "quote": "C’est avec sa masse d’armes que Robert s’adjugea le trône."},
-  {"subject": "renly", "type": "statut", "text": "Il veut être roi d'un royaume entier et non d'un royaume en miettes.", "quote": "J’entends être roi, madame, et pas d’un royaume en miettes."},
-  {"subject": "renly", "type": "rumeur", "text": "Selon Renly, Stannis ferait un roi épouvantable, respecté et craint mais peu aimé.", "quote": "Stannis ferait un roi épouvantable."},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Renly, il avait offert à Ned une centaine de lames pour s'assurer de Joffrey, mais Ned refusa, ce qui contraignit Renly à fuir.", "quote": "En me repoussant, lord Eddard ne me laissait d’autre solution que la fuite."},
-  {"subject": "barristan-selmy", "type": "rumeur", "text": "Selon Renly, les Lannister ont déclaré ser Barristan trop vieux ; il aurait quitté Port-Réal pour servir le roi légitime et n'a pas rejoint Hautjardin.", "quote": "Je me suis laissé dire qu’il avait quitté Port-Réal en jurant d’aller se mettre au service du roi légitime."},
-  {"subject": "sandor-clegane", "type": "rumeur", "text": "Selon Renly, le Limier a hérité du manteau de commandant de la Garde après ser Barristan.", "quote": "le Limier a hérité de son manteau"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Jaime Lannister est enfermé dans un cachot de Vivesaigues, vivant, ce qui stupéfie Renly et lord Rowan.", "quote": "Jaime Lannister se trouve à Vivesaigues dans un cachot."},
-  {"subject": "stannis", "type": "événement", "text": "Selon l'estafette, lord Stannis assiège Accalmie et se fait appeler roi.", "quote": "Le roi Stannis, comme il s’intitule à présent."},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon Renly, Stannis tient Peyredragon et les seigneurs du détroit.", "quote": "qui tient sous sa coupe, outre Peyredragon, les seigneurs du détroit"},
-  {"subject": "ser-cortnay", "type": "statut", "text": "Ser Cortnay défend Accalmie face au siège de Stannis.", "quote": "ser Cortnay tient bon"},
-  {"subject": "margaery-tyrell", "type": "trait", "text": "Margaery a l'âge de Robb ; elle est ravissante, avec de longues boucles brunes et des yeux de biche.", "quote": "Du même âge que Robb, la reine Margaery était du reste ravissante"},
-  {"subject": "margaery-tyrell", "type": "relation", "text": "Margaery est la sœur de ser Loras ; Renly est son époux.", "quote": "Et sans doute aussi avenant que la reine, sa sœur"},
-  {"subject": "loras-tyrell", "type": "trait", "text": "Très jeune, deux ans de plus que Robb au plus ; favori du roi et du peuple, il manie une hache à long manche, monté sur un étalon blanc, et porte un panache de roses d'or.", "quote": "Deux ans de plus que Robb, au pis."},
-  {"subject": "loras-tyrell", "type": "événement", "text": "Désarçonné par Brienne lors de la mêlée finale, il doit s'avouer vaincu et demande grâce.", "quote": "le mot : grâce"},
-  {"subject": "brienne-de-torth", "type": "trait", "text": "Femme grande, aux grands yeux bleus, au visage couvert de taches de son, aux traits que Catelyn juge disgracieux ; on l'appelle Brienne la Belle derrière son dos.", "quote": "Des milliers de taches de son mouchetaient ses joues et son front"},
-  {"subject": "brienne-de-torth", "type": "événement", "text": "Elle remporte la grande mêlée de Pont-l'Amer, dernière des cent seize chevaliers en lice, et demande à entrer dans la garde Arc-en-ciel de Renly.", "quote": "dernière montée des cent seize chevaliers en lice"},
-  {"subject": "brienne-de-torth", "type": "événement", "text": "Elle jure d'être le bouclier de Renly ; à table, elle se prétend prête à le protéger, mais il lui ordonne de rester assise.", "quote": "Je serai dorénavant votre bouclier, je le jure par les dieux anciens et nouveaux."},
-  {"subject": "brienne-de-torth", "type": "rumeur", "text": "Selon Brienne, pour des gens comme elle l'hiver ne viendra jamais, car les chansons parlent toujours d'été.", "quote": "Pour nos pareils, l’hiver ne viendra jamais."},
-  {"subject": "selwyn-etoile-du-soir", "type": "relation", "text": "Lord Selwyn l'Etoile-du-Soir est le père de Brienne de Torth.", "quote": "Brienne de Torth, fille de l’Etoile-du-Soir, lord Selwyn"},
-  {"subject": "ronnet-le-rouge", "type": "événement", "text": "La foule le donne pour perdu face au chevalier bleu.", "quote": "v’là qu’est foutu Ronnet le Rouge !"},
-  {"subject": "lord-rowan", "type": "trait", "text": "Lord Mathis Rowan, bruyant et rubicond, porte un arbre d'or sur son pourpoint blanc ; il fait remarquer la jeunesse des convives.", "quote": "sous l’arbre d’or qui barrait son pourpoint blanc"},
-  {"subject": "lady-du-rouvre", "type": "trait", "text": "Lady du Rouvre, frêle et délicate, commente avec acidité que la clémence des Lannister est plus saumâtre que la mer.", "quote": "lady du Rouvre, frêle et délicate"},
-  {"subject": "randyll-tarly", "type": "trait", "text": "Lord Randyll Tarly de Corcolline, à la barbiche grise, est réputé mufle ; il tient Robb pour pusillanime de ne pas être venu rendre hommage en personne.", "quote": "J’appelle ça de la pusillanimité !"},
-  {"subject": "lord-caswell", "type": "événement", "text": "Lord Caswell, jeune homme mince, a abandonné son château à Renly et a deux filles.", "quote": "Ce qui est à moi est à vous."},
-  {"subject": "jon-fossovoie", "type": "trait", "text": "Affable, il est de la branche Fossovoie pomme-verte et s'enquiert poliment de la famille de Catelyn.", "quote": "l’affable ser Jon Fossovoie, de la branche Fossovoie pomme-verte"},
-  {"subject": "tanton-fossovoie", "type": "événement", "text": "Ser Tanton, de la branche pomme-rouge, jure de tuer Sandor Clegane en combat singulier.", "quote": "jura solennellement de tuer Sandor Clegane en combat singulier"}
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Épuisée par les chevauchées et ses devoirs, elle aspire à pleurer et à se laisser réconforter, mais se refuse la faiblesse.",
+   "quote": "Je suis tellement éreintée d’être forte."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Ses doigts gardent les cicatrices de morsures d'acier valyrien.",
+   "quote": "Il suffisait d’un coup d’œil sur leurs cicatrices pour se rappeler ce que valaient les morsures de l’acier valyrien."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Accomplit contre son gré la mission d'émissaire auprès de Renly, après avoir préféré rester au chevet de son père ; elle a écrit à Rickon et Bran la veille du départ.",
+   "quote": "Cette mission, Catelyn l’accomplissait contre son gré."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Elle estime que Robb ne pliera jamais le genou devant Renly, qu'il juge sans droit au trône.",
+   "quote": "Robb ne plierait jamais le genou devant un homme auquel il déniait tout droit au trône."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Elle avait croisé Renly pour la dernière fois alors qu'il n'était pas plus vieux que Bran ; elle ne le connaît pas.",
+   "quote": "La dernière fois que je l’ai croisé, Renly n’était pas plus vieux que Bran."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Insiste devant Renly pour que Robb soit appelé roi du Nord, et refuse de lui révéler les plans de guerre de son fils.",
+   "quote": "Je ne siège pas aux conseils de guerre de mon fils, messire."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle plaint les jeunes chevaliers du camp, qu'elle juge ignorants de la guerre ; pour elle, ce sont des chevaliers d'été et l'hiver vient.",
+   "quote": "Parce qu’ils sont des chevaliers d’été, et que l’hiver vient."
+  },
+  {
+   "subject": "shadd",
+   "type": "trait",
+   "text": "Originaire de Winterfell, Shadd est l'un des vingt guerriers d'élite chargés par Robb d'escorter sa mère, avec cinq seigneurs de haute naissance.",
+   "quote": "Originaire de Winterfell, Shadd était l’un des vingt guerriers d’élite"
+  },
+  {
+   "subject": "wendel-manderly",
+   "type": "trait",
+   "text": "Énorme, goinfre et gourmand, il tient pourtant plus à son honneur qu'à son ventre.",
+   "quote": "son ventre lui tenait tout de même moins à cœur que l’honneur"
+  },
+  {
+   "subject": "hallis-mollen",
+   "type": "événement",
+   "text": "Chevauche aux côtés de Catelyn en portant la bannière au loup-garou gris sur champ de neige.",
+   "quote": "A ses côtés chevauchait Hal Mollen, brandissant la bannière au loup-garou gris sur champ de neige immaculé."
+  },
+  {
+   "subject": "hallis-mollen",
+   "type": "trait",
+   "text": "Il ne manque jamais d'énoncer une évidence.",
+   "quote": "Mollen qui ne ratait jamais une évidence"
+  },
+  {
+   "subject": "robin-flint",
+   "type": "événement",
+   "text": "Parti en éclaireur, il annonce la présence d'un guetteur dans un moulin à vent, déjà disparu à l'arrivée de la troupe.",
+   "quote": "Parti en éclaireur, Robin Flint revint au galop annoncer la présence d’un guetteur"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Robb a quinze ans ; Catelyn trouve qu'il commence à parler en roi.",
+   "quote": "Voici qu’il commence à parler en roi."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il veut se remettre en campagne plutôt que d'attendre la paix ; il voit son armée fondre et les gens du Nord s'impatienter.",
+   "quote": "Il m’est impossible d’attendre ici que la paix se conclue."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il a envoyé sa mère comme émissaire auprès de Renly, en la poussant à accepter par une remarque sur l'envoi du Lard-Jon.",
+   "quote": "serez-vous mon émissaire auprès de Renly, ou dois-je envoyer le Lard-Jon ?"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon Renly, Robb a traversé le Neck à la tête de vingt mille épées et en commanderait peut-être quarante mille ; Catelyn pense que ses forces sont bien moindres.",
+   "quote": "votre fils a traversé le Neck à la tête de vingt mille épées"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon Robb, quatre oiseaux ont été envoyés aux Eyrié et Lysa n'a pas porté secours à Robb.",
+   "quote": "Si Lysa venait à notre aide, nous le saurions déjà."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Catelyn, lord Tywin veut attirer Robb à Harrenhal.",
+   "quote": "Il veut te voir danser à Harrenhal"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "trait",
+   "text": "Mourant, il ne reconnaît plus sa fille Catelyn, qu'il appelle Minisa, et réclame les enfants.",
+   "quote": "il ne la reconnut même pas, l’appela Minisa"
+  },
+  {
+   "subject": "edmure",
+   "type": "statut",
+   "text": "Robb a besoin du frère de Catelyn pour garder Vivesaigues quand l'armée marchera.",
+   "quote": "Votre frère, j’en ai besoin pour garder Vivesaigues quand nous marcherons"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "statut",
+   "text": "Robb ne veut pas se priver du Silure, qu'il tient pour ses yeux et ses oreilles.",
+   "quote": "Je n’ose me priver du Silure, il est mes yeux et mes oreilles."
+  },
+  {
+   "subject": "lord-omble",
+   "type": "trait",
+   "text": "Le Lard-Jon est jugé par Robb et Catelyn inapte à traiter avec Renly.",
+   "quote": "lord Omble était exactement l’homme qu’il ne fallait pas pour traiter avec un Renly Baratheon"
+  },
+  {
+   "subject": "colen-d-etanverts",
+   "type": "trait",
+   "text": "Chevalier grisonnant et barbu au surcot orné de geais bleus, il commande une vingtaine de patrouilleurs de Renly et escorte Catelyn au camp.",
+   "quote": "un grison de chevalier barbu dont le surcot s’ornait de geais bleus"
+  },
+  {
+   "subject": "colen-d-etanverts",
+   "type": "rumeur",
+   "text": "Selon ser Colen, Renly est le suzerain consacré de l'ensemble des Sept Couronnes.",
+   "quote": "Sa Majesté Renly est le suzerain consacré de l’ensemble des Sept Couronnes"
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Renly a vingt et un ans et ressemble à Robert : même carrure, mêmes cheveux noirs et mêmes yeux bleu sombre ; il porte un diadème de roses d'or orné d'un cerf.",
+   "quote": "A vingt et un ans, Renly était beau comme Robert l’avait été"
+  },
+  {
+   "subject": "renly",
+   "type": "relation",
+   "text": "Renly a épousé la fille de lord Mace Tyrell, scellant ainsi l'alliance des seigneurs du Sud.",
+   "quote": "par son mariage avec la propre fille de lord Mace Tyrell"
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Il campe avec une immense armée autour de Pont-l'Amer et fait tenir un tournoi ; il loge dans le château de lord Caswell, et donne à Catelyn son propre pavillon.",
+   "quote": "Lady Catelyn occupera mon propre pavillon dont je n’ai que faire"
+  },
+  {
+   "subject": "renly",
+   "type": "statut",
+   "text": "Il accorde à Brienne, vainqueur de la mêlée, une place dans sa garde Arc-en-ciel.",
+   "quote": "Accordé, dit-il. Levez-vous et retirez votre heaume."
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Catelyn le juge affable avec tous, sobre dans ses excès et très complice avec ser Loras ; il se dit fidèle à Margaery.",
+   "quote": "Ma douce reine est la seule femme que je désire."
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Promet à Catelyn que, dès qu'il aura pris Port-Réal, elle recevra la tête de Cersei.",
+   "quote": "Dès que j’aurai pris Port-Réal, vous recevrez la tête de Cersei."
+  },
+  {
+   "subject": "renly",
+   "type": "rumeur",
+   "text": "Selon Renly, il a deux fois plus d'hommes que Robb sur place, dix mille autres à Hautjardin, une garnison à Accalmie, et Dorne le rejoindra bientôt.",
+   "quote": "les gens de Dorne ne tarderont pas à me grossir de toutes leurs troupes"
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Propose de confirmer Robb dans ses domaines et même dans son titre de roi du Nord, à condition qu'il lui rende hommage et l'avoue pour suzerain.",
+   "quote": "pourvu toutefois qu’il ploie le genou en hommage et m’avoue pour son suzerain"
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Pour lui la légitimité vient de la force : Robert s'est adjugé le trône avec sa masse d'armes et son armée est sa légitimité.",
+   "quote": "C’est avec sa masse d’armes que Robert s’adjugea le trône."
+  },
+  {
+   "subject": "renly",
+   "type": "statut",
+   "text": "Il veut être roi d'un royaume entier et non d'un royaume en miettes.",
+   "quote": "J’entends être roi, madame, et pas d’un royaume en miettes."
+  },
+  {
+   "subject": "renly",
+   "type": "rumeur",
+   "text": "Selon Renly, Stannis ferait un roi épouvantable, respecté et craint mais peu aimé.",
+   "quote": "Stannis ferait un roi épouvantable."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Renly, il avait offert à Ned une centaine de lames pour s'assurer de Joffrey, mais Ned refusa, ce qui contraignit Renly à fuir.",
+   "quote": "En me repoussant, lord Eddard ne me laissait d’autre solution que la fuite."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "rumeur",
+   "text": "Selon Renly, les Lannister ont déclaré ser Barristan trop vieux ; il aurait quitté Port-Réal pour servir le roi légitime et n'a pas rejoint Hautjardin.",
+   "quote": "Je me suis laissé dire qu’il avait quitté Port-Réal en jurant d’aller se mettre au service du roi légitime."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "rumeur",
+   "text": "Selon Renly, le Limier a hérité du manteau de commandant de la Garde après ser Barristan.",
+   "quote": "le Limier a hérité de son manteau"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Jaime Lannister est enfermé dans un cachot de Vivesaigues, vivant, ce qui stupéfie Renly et lord Rowan.",
+   "quote": "Jaime Lannister se trouve à Vivesaigues dans un cachot."
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Selon l'estafette, lord Stannis assiège Accalmie et se fait appeler roi.",
+   "quote": "Le roi Stannis, comme il s’intitule à présent."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Renly, Stannis tient Peyredragon et les seigneurs du détroit.",
+   "quote": "qui tient sous sa coupe, outre Peyredragon, les seigneurs du détroit"
+  },
+  {
+   "subject": "ser-cortnay",
+   "type": "statut",
+   "text": "Ser Cortnay défend Accalmie face au siège de Stannis.",
+   "quote": "ser Cortnay tient bon"
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "trait",
+   "text": "Margaery a l'âge de Robb ; elle est ravissante, avec de longues boucles brunes et des yeux de biche.",
+   "quote": "Du même âge que Robb, la reine Margaery était du reste ravissante"
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "relation",
+   "text": "Margaery est la sœur de ser Loras ; Renly est son époux.",
+   "quote": "Et sans doute aussi avenant que la reine, sa sœur"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "trait",
+   "text": "Très jeune, deux ans de plus que Robb au plus ; favori du roi et du peuple, il manie une hache à long manche, monté sur un étalon blanc, et porte un panache de roses d'or.",
+   "quote": "Deux ans de plus que Robb, au pis."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Désarçonné par Brienne lors de la mêlée finale, il doit s'avouer vaincu et demande grâce.",
+   "quote": "le mot : grâce"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Femme grande, aux grands yeux bleus, au visage couvert de taches de son, aux traits que Catelyn juge disgracieux ; on l'appelle Brienne la Belle derrière son dos.",
+   "quote": "Des milliers de taches de son mouchetaient ses joues et son front"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "événement",
+   "text": "Elle remporte la grande mêlée de Pont-l'Amer, dernière des cent seize chevaliers en lice, et demande à entrer dans la garde Arc-en-ciel de Renly.",
+   "quote": "dernière montée des cent seize chevaliers en lice"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "événement",
+   "text": "Elle jure d'être le bouclier de Renly ; à table, elle se prétend prête à le protéger, mais il lui ordonne de rester assise.",
+   "quote": "Je serai dorénavant votre bouclier, je le jure par les dieux anciens et nouveaux."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "rumeur",
+   "text": "Selon Brienne, pour des gens comme elle l'hiver ne viendra jamais, car les chansons parlent toujours d'été.",
+   "quote": "Pour nos pareils, l’hiver ne viendra jamais."
+  },
+  {
+   "subject": "selwyn-etoile-du-soir",
+   "type": "relation",
+   "text": "Lord Selwyn l'Etoile-du-Soir est le père de Brienne de Torth.",
+   "quote": "Brienne de Torth, fille de l’Etoile-du-Soir, lord Selwyn"
+  },
+  {
+   "subject": "ronnet-le-rouge",
+   "type": "événement",
+   "text": "La foule le donne pour perdu face au chevalier bleu.",
+   "quote": "v’là qu’est foutu Ronnet le Rouge !"
+  },
+  {
+   "subject": "lord-rowan",
+   "type": "trait",
+   "text": "Lord Mathis Rowan, bruyant et rubicond, porte un arbre d'or sur son pourpoint blanc ; il fait remarquer la jeunesse des convives.",
+   "quote": "sous l’arbre d’or qui barrait son pourpoint blanc"
+  },
+  {
+   "subject": "lady-du-rouvre",
+   "type": "trait",
+   "text": "Lady du Rouvre, frêle et délicate, commente avec acidité que la clémence des Lannister est plus saumâtre que la mer.",
+   "quote": "lady du Rouvre, frêle et délicate"
+  },
+  {
+   "subject": "randyll-tarly",
+   "type": "trait",
+   "text": "Lord Randyll Tarly de Corcolline, à la barbiche grise, est réputé mufle ; il tient Robb pour pusillanime de ne pas être venu rendre hommage en personne.",
+   "quote": "J’appelle ça de la pusillanimité !"
+  },
+  {
+   "subject": "lord-caswell",
+   "type": "événement",
+   "text": "Lord Caswell, jeune homme mince, a abandonné son château à Renly et a deux filles.",
+   "quote": "Ce qui est à moi est à vous."
+  },
+  {
+   "subject": "jon-fossovoie",
+   "type": "trait",
+   "text": "Affable, il est de la branche Fossovoie pomme-verte et s'enquiert poliment de la famille de Catelyn.",
+   "quote": "l’affable ser Jon Fossovoie, de la branche Fossovoie pomme-verte"
+  },
+  {
+   "subject": "tanton-fossovoie",
+   "type": "événement",
+   "text": "Ser Tanton, de la branche pomme-rouge, jure de tuer Sandor Clegane en combat singulier.",
+   "quote": "jura solennellement de tuer Sandor Clegane en combat singulier"
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Les seigneurs de l'Orage sont les liges de la maison Baratheon, sires d'Accalmie ; l'étendard de Renly arbore le cerf couronné.", "quote": "bannerets personnels de Renly en tant que liges des Baratheon, sires d’Accalmie", "seat": "accalmie"},
-  {"id": "tyrell", "fact": "La rose d'or de Hautjardin est partout dans le camp de Renly.", "quote": "Partout se voyait la rose d’or de Hautjardin", "seat": "hautjardin"},
-  {"id": "tarly", "fact": "Lord Randyll Tarly est de Corcolline et porte une longue épée, Corvenin.", "quote": "lord Randyll Tarly de Corcolline", "seat": "corcolline"},
-  {"id": "stark", "fact": "La bannière des Stark est un loup-garou gris sur champ de neige.", "quote": "la bannière au loup-garou gris sur champ de neige immaculé"},
-  {"id": "rowan", "fact": "Les armes de la maison Rowan sont un arbre d'or sur champ blanc.", "quote": "sous l’arbre d’or qui barrait son pourpoint blanc"}
+  {
+   "id": "baratheon",
+   "fact": "Les seigneurs de l'Orage sont les liges de la maison Baratheon, sires d'Accalmie ; l'étendard de Renly arbore le cerf couronné.",
+   "quote": "bannerets personnels de Renly en tant que liges des Baratheon, sires d’Accalmie",
+   "seat": "accalmie"
+  },
+  {
+   "id": "tyrell",
+   "fact": "La rose d'or de Hautjardin est partout dans le camp de Renly.",
+   "quote": "Partout se voyait la rose d’or de Hautjardin",
+   "seat": "hautjardin"
+  },
+  {
+   "id": "tarly",
+   "fact": "Lord Randyll Tarly est de Corcolline et porte une longue épée, Corvenin.",
+   "quote": "lord Randyll Tarly de Corcolline",
+   "seat": "corcolline"
+  },
+  {
+   "id": "stark",
+   "fact": "La bannière des Stark est un loup-garou gris sur champ de neige.",
+   "quote": "la bannière au loup-garou gris sur champ de neige immaculé"
+  },
+  {
+   "id": "rowan",
+   "fact": "Les armes de la maison Rowan sont un arbre d'or sur champ blanc.",
+   "quote": "sous l’arbre d’or qui barrait son pourpoint blanc"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Catelyn rêve d'abord de ses enfants petits et de Ned souriant à ses côtés, avant que l'aube ne l'éveille.", "quote": "Parmi la houle des prairies qui cernaient les songes de Catelyn"}
+  {
+   "text": "Catelyn rêve d'abord de ses enfants petits et de Ned souriant à ses côtés, avant que l'aube ne l'éveille.",
+   "quote": "Parmi la houle des prairies qui cernaient les songes de Catelyn"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "renly",
+   "rel": "conjoint",
+   "b": "margaery-tyrell",
+   "text": "Renly a épousé Margaery, fille de lord Mace Tyrell.",
+   "quote": "par son mariage avec la propre fille de lord Mace Tyrell"
+  },
+  {
+   "a": "mace-tyrell",
+   "rel": "parent",
+   "b": "margaery-tyrell",
+   "text": "Margaery est la fille de lord Mace Tyrell.",
+   "quote": "par son mariage avec la propre fille de lord Mace Tyrell"
+  },
+  {
+   "a": "margaery-tyrell",
+   "rel": "fratrie",
+   "b": "loras-tyrell",
+   "text": "Margaery est la sœur de ser Loras.",
+   "quote": "Et sans doute aussi avenant que la reine, sa sœur"
+  },
+  {
+   "a": "selwyn-etoile-du-soir",
+   "rel": "parent",
+   "b": "brienne-de-torth",
+   "text": "Brienne est la fille de lord Selwyn l'Etoile-du-Soir.",
+   "quote": "Brienne de Torth, fille de l’Etoile-du-Soir, lord Selwyn"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "serez-vous mon émissaire auprès de Renly, ou dois-je envoyer le Lard-Jon ?"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Lord Hoster est le père de Catelyn.",
+   "quote": "il ne la reconnut même pas, l’appela Minisa"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "edmure",
+   "text": "Edmure est le frère de Catelyn.",
+   "quote": "Votre frère, j’en ai besoin pour garder Vivesaigues quand nous marcherons"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Cette mission, Catelyn l’accomplissait contre son gré."
+  },
+  {
+   "a": "renly",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Stannis est le frère aîné de Renly.",
+   "quote": "Stannis ferait un roi épouvantable."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "conjoint",
+   "b": "catelyn-stark",
+   "note": "veuve",
+   "text": "Ned est l'époux défunt de Catelyn.",
+   "quote": "Cette mission, Catelyn l’accomplissait contre son gré."
+  }
+ ]
 }

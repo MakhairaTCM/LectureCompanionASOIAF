@@ -1,78 +1,401 @@
 {
- "id": "B1C37", "book": 1, "chapter": 37, "pov": "Bran", "pov_label": "Bran",
+ "id": "B1C37",
+ "book": 1,
+ "chapter": 37,
+ "pov": "Bran",
+ "pov_label": "Bran",
  "summary_short": "Pour sa première sortie à cheval, Bran apprend de Robb la mort de Jory et la blessure de leur père. Laissé seul dans le Bois-aux-Loups, il est attaqué par des déserteurs et des sauvageons ; Robb, les loups et Theon le sauvent, et une sauvageonne, Osha, est faite prisonnière.",
  "summary": "Bran sort de Winterfell pour la première fois depuis son accident, sur une pouliche dressée pour lui et une selle conçue par Tyrion, avec Robb, Theon, mestre Luwin et quelques gardes. En chemin, Robb lui annonce qu'un message de Port-Réal rapporte la mort de Jory, Wyl et Heward, et que leur père a eu la jambe brisée. Theon pousse Robb à convoquer les vassaux. Dans le Bois-aux-Loups, Robb part rejoindre les loups et laisse Bran seul au bord d'un torrent. Une bande de six vagabonds en haillons, dont deux déserteurs de la Garde de Nuit, l'encercle et veut le dépouiller ; l'un d'eux lui entaille la jambe, qu'il ne sent pas. Robb revient, et les loups tuent plusieurs brigands. Le chef menace d'égorger Bran jusqu'à ce qu'une flèche de Theon l'abatte. Robb reproche à Theon d'avoir pris ce risque et ordonne qu'on renvoie au Mur les têtes des déserteurs. La dernière survivante, une sauvageonne nommée Osha, demande grâce et est emmenée à Winterfell pour être interrogée.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "note": "départ par la ville d'hiver", "quote": "C’était la première fois qu’il sortait de Winterfell depuis son accident"},
-  {"place_id": "bois-aux-loups", "name": "le Bois-aux-Loups", "role": "principal", "precision": "zone", "quote": "A quelque deux milles du bourg d’hiver, Bran rejoignit son frère sur la lisière du Bois-aux-Loups"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "Et il avait même été question de Moat Cailin, l’antique forteresse en ruine édifiée par les Premiers Hommes au débouché du Neck..."},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "mentionné", "precision": "exacte", "quote": "Le message envoyé par Mère depuis les Eyrié n’était pas moins alarmant"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Non, c’est Alyn. De Port-Réal."},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Coupe-leur la tête, on la renverra au Mur."}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "départ par la ville d'hiver",
+   "quote": "C’était la première fois qu’il sortait de Winterfell depuis son accident"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "le Bois-aux-Loups",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "A quelque deux milles du bourg d’hiver, Bran rejoignit son frère sur la lisière du Bois-aux-Loups"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Et il avait même été question de Moat Cailin, l’antique forteresse en ruine édifiée par les Premiers Hommes au débouché du Neck..."
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le message envoyé par Mère depuis les Eyrié n’était pas moins alarmant"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Non, c’est Alyn. De Port-Réal."
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Coupe-leur la tête, on la renverra au Mur."
+  }
  ],
- "movement": {"character": "bran-stark", "from": "winterfell", "to": "bois-aux-loups", "note": "promenade à cheval, retour prévu à Winterfell"},
+ "movement": {
+  "character": "bran-stark",
+  "from": "winterfell",
+  "to": "bois-aux-loups",
+  "note": "promenade à cheval, retour prévu à Winterfell"
+ },
  "characters": [
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, première sortie à cheval, attaqué"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "sauve Bran, fait Osha prisonnière"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": true, "role": "tue Stiv d'une flèche"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "soigne Bran"},
-  {"id": "joseth", "name": "Joseth", "present": true, "role": "maître d'écurie"},
-  {"id": "quent", "name": "Quent", "present": true, "role": "garde"},
-  {"id": "wayn", "name": "Wayn", "present": true, "role": "garde"},
-  {"id": "ete", "name": "Eté", "present": true, "role": "loup de Bran"},
-  {"id": "vent-gris", "name": "Vent Gris", "present": true, "role": "loup de Robb"},
-  {"id": "stiv", "name": "Stiv", "present": true, "role": "chef chauve des brigands, déserteur"},
-  {"id": "osha", "name": "Osha", "present": true, "role": "sauvageonne, faite prisonnière"},
-  {"id": "hali", "name": "Hali", "present": true, "role": "brigande, tuée par Eté"},
-  {"id": "wallen", "name": "Wallen", "present": true, "role": "déserteur de la bande, nommé par Osha"},
-  {"id": "brigands-bois-aux-loups", "name": "les hommes en loques", "present": true, "role": "autres membres de la bande", "kind": "groupe"},
-  {"id": "hallis-mollen", "name": "Hal Mollen", "present": false, "role": "a imposé une escorte"},
-  {"id": "alyn", "name": "Alyn", "present": false, "role": "a envoyé le message de Port-Réal"},
-  {"id": "jory-cassel", "name": "Jory Cassel", "present": false, "role": "mort"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "blessé à Port-Réal"},
-  {"id": "jaime-lannister", "name": "le Régicide", "present": false, "role": "accusé du meurtre de Jory"},
-  {"id": "catelyn-stark", "name": "Mère", "present": false, "role": "a écrit des Eyrié"},
-  {"id": "benjen-stark", "name": "Oncle Ben", "present": false, "role": "disparu"},
-  {"id": "mance-rayder", "name": "Mance", "present": false, "role": "évoqué par Osha"},
-  {"id": "marcheurs-blancs", "name": "les marcheurs blancs", "present": false, "role": "évoqués par Stiv", "kind": "groupe"},
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": false, "role": "a conçu la selle de Bran"}
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, première sortie à cheval, attaqué"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "sauve Bran, fait Osha prisonnière"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": true,
+   "role": "tue Stiv d'une flèche"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "soigne Bran"
+  },
+  {
+   "id": "joseth",
+   "name": "Joseth",
+   "present": true,
+   "role": "maître d'écurie"
+  },
+  {
+   "id": "quent",
+   "name": "Quent",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "wayn",
+   "name": "Wayn",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "ete",
+   "name": "Eté",
+   "present": true,
+   "role": "loup de Bran"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": true,
+   "role": "loup de Robb"
+  },
+  {
+   "id": "stiv",
+   "name": "Stiv",
+   "present": true,
+   "role": "chef chauve des brigands, déserteur"
+  },
+  {
+   "id": "osha",
+   "name": "Osha",
+   "present": true,
+   "role": "sauvageonne, faite prisonnière"
+  },
+  {
+   "id": "hali",
+   "name": "Hali",
+   "present": true,
+   "role": "brigande, tuée par Eté"
+  },
+  {
+   "id": "wallen",
+   "name": "Wallen",
+   "present": true,
+   "role": "déserteur de la bande, nommé par Osha"
+  },
+  {
+   "id": "brigands-bois-aux-loups",
+   "name": "les hommes en loques",
+   "present": true,
+   "role": "autres membres de la bande",
+   "kind": "groupe"
+  },
+  {
+   "id": "hallis-mollen",
+   "name": "Hal Mollen",
+   "present": false,
+   "role": "a imposé une escorte"
+  },
+  {
+   "id": "alyn",
+   "name": "Alyn",
+   "present": false,
+   "role": "a envoyé le message de Port-Réal"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory Cassel",
+   "present": false,
+   "role": "mort"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "blessé à Port-Réal"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "accusé du meurtre de Jory"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Mère",
+   "present": false,
+   "role": "a écrit des Eyrié"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Oncle Ben",
+   "present": false,
+   "role": "disparu"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance",
+   "present": false,
+   "role": "évoqué par Osha"
+  },
+  {
+   "id": "marcheurs-blancs",
+   "name": "les marcheurs blancs",
+   "present": false,
+   "role": "évoqués par Stiv",
+   "kind": "groupe"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": false,
+   "role": "a conçu la selle de Bran"
+  }
  ],
  "facts": [
-  {"subject": "bran-stark", "type": "trait", "text": "A désormais huit ans ; héritier de Winterfell après Robb.", "quote": "Mais j’ai huit ans, désormais !"},
-  {"subject": "bran-stark", "type": "événement", "text": "Sort à cheval pour la première fois depuis son accident, sur sa pouliche Danseuse, sanglé dans la selle conçue par Tyrion.", "quote": "Il l’avait baptisée Danseuse, elle avait seulement deux ans"},
-  {"subject": "bran-stark", "type": "trait", "text": "N'aime guère Theon, contrairement à Robb.", "quote": "Bran, lui, ne le portait guère dans son cœur."},
-  {"subject": "bran-stark", "type": "trait", "text": "Le nom de Lannister lui évoque une chose personnelle qu'il n'arrive pas à se rappeler.", "quote": "Il avait quelque chose à voir avec les Lannister, quelque chose de personnel et qu’il aurait dû se rappeler"},
-  {"subject": "bran-stark", "type": "événement", "text": "Attaqué par une bande de brigands, il a la jambe entaillée sans rien sentir.", "quote": "A la jambe, mais je n’ai rien senti."},
-  {"subject": "robb-stark", "type": "trait", "text": "Quinze ans, cheveux auburn, barbe rousse naissante.", "quote": "le poil rougeâtre qui commençait de lui ombrager la mâchoire démentait déjà ses quinze ans"},
-  {"subject": "robb-stark", "type": "statut", "text": "Après la nouvelle de la capture du Lutin, il a envoyé des ordres dans tout le Nord, et il a été question de Moat Cailin.", "quote": "avant de dépêcher les plus rapides de ses estafettes porter des ordres aux quatre coins du nord"},
-  {"subject": "robb-stark", "type": "relation", "text": "Theon lui conseille de convoquer le ban ; Robb dit écouter tous les avis.", "quote": "Theon me conseille de convoquer le ban."},
-  {"subject": "robb-stark", "type": "événement", "text": "Revient avec les loups, abat un brigand et blesse Osha ; il ordonne de renvoyer au Mur les têtes des déserteurs et emmène Osha à Winterfell.", "quote": "Coupe-leur la tête, on la renverra au Mur."},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Tue Stiv d'une flèche ; Robb lui reproche d'avoir risqué la vie de Bran et de s'être attardé.", "quote": "Beau à voir, énonça-t-il, un ennemi mort."},
-  {"subject": "jory-cassel", "type": "événement", "text": "Mort à Port-Réal, avec Wyl et Heward, selon le message d'Alyn ; Robb dit qu'ils ont été assassinés par le Régicide.", "quote": "Jory Cassel est mort. Et Wyl, et Heward aussi. Assassinés par le Régicide."},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon le message reçu, il s'est brisé la jambe sous son cheval et n'a pas encore repris connaissance.", "quote": "Pendant le combat, Père s’est trouvé pris sous son cheval et fracassé la jambe..."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "A écrit des Eyrié pour annoncer la capture du Lutin, sans dire quand elle rentrerait.", "quote": "il évoquait simplement la capture du Lutin"},
-  {"subject": "benjen-stark", "type": "statut", "text": "Le lord commandant de la Garde de Nuit a confirmé sa disparition.", "quote": "le lord commandant de la Garde de Nuit en confirmait la mystérieuse disparition"},
-  {"subject": "joseth", "type": "trait", "text": "Palefrenier promu maître d'écurie par Robb en l'absence de Hullen ; il a dressé la pouliche de Bran.", "quote": "Joseth, le palefrenier sec comme une trique promu par Robb maître d’écurie en l’absence de Hullen"},
-  {"subject": "mestre-luwin", "type": "événement", "text": "Soigne la plaie de Bran et conseille d'interroger Osha.", "quote": "Il serait bon de l’interroger..."},
-  {"subject": "stiv", "type": "événement", "text": "Chef chauve de la bande, déserteur de la Garde de Nuit ; il menace d'égorger Bran et meurt d'une flèche de Theon.", "quote": "Seul demeurait désormais le grand chauve, Stiv."},
-  {"subject": "wallen", "type": "statut", "text": "Déserteur du Mur avec Stiv, selon Osha.", "quote": "Stiv et Wallen se sont enfuis du Mur, moi non."},
-  {"subject": "osha", "type": "trait", "text": "Sauvageonne grande et maigre armée d'une pique ; elle voulait garder Bran vivant pour l'échanger auprès de Mance.", "quote": "Le propre sang de Benjen Stark en otage, Mance donnerait gros."},
-  {"subject": "osha", "type": "événement", "text": "Blessée à l'épaule par Robb, elle demande grâce et est emmenée prisonnière à Winterfell.", "quote": "Elle nous accompagne à Winterfell et... vivra ou mourra, selon la véracité de ses révélations."},
-  {"subject": "hali", "type": "événement", "text": "Brigande de la bande, tuée par Eté.", "quote": "lorsqu’Eté se réattabla devant le cadavre de Hali"},
-  {"subject": "ete", "type": "événement", "text": "Blessé au flanc par un couteau, il tue Hali.", "quote": "mais le couteau le blessa au flanc"},
-  {"subject": "vent-gris", "type": "événement", "text": "Tue deux des brigands, dont l'un dans le torrent.", "quote": "Vent Gris fondait sur lui, qui le projeta à la renverse dans le torrent"},
-  {"subject": "quent", "type": "trait", "text": "Le plus jeune des gardes, barbe brune.", "quote": "plaida Quent, le plus jeune, dont la barbe brune avait des frisotis soyeux"},
-  {"subject": "wayn", "type": "événement", "text": "Garde chargé de lier les mains d'Osha.", "quote": "Wayn. Attache-lui les mains."},
-  {"subject": "alyn", "type": "événement", "text": "A envoyé de Port-Réal le message annonçant les morts.", "quote": "Non, c’est Alyn. De Port-Réal."},
-  {"subject": "marcheurs-blancs", "type": "rumeur", "text": "Selon Stiv, les marcheurs blancs se moqueraient bien d'un otage ; il ne veut pas retourner au nord.", "quote": "S’y s’en foutraient, les marcheurs blancs, que t’aies ou que t’aies pas d’otage !"}
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "A désormais huit ans ; héritier de Winterfell après Robb.",
+   "quote": "Mais j’ai huit ans, désormais !"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Sort à cheval pour la première fois depuis son accident, sur sa pouliche Danseuse, sanglé dans la selle conçue par Tyrion.",
+   "quote": "Il l’avait baptisée Danseuse, elle avait seulement deux ans"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "N'aime guère Theon, contrairement à Robb.",
+   "quote": "Bran, lui, ne le portait guère dans son cœur."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Le nom de Lannister lui évoque une chose personnelle qu'il n'arrive pas à se rappeler.",
+   "quote": "Il avait quelque chose à voir avec les Lannister, quelque chose de personnel et qu’il aurait dû se rappeler"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Attaqué par une bande de brigands, il a la jambe entaillée sans rien sentir.",
+   "quote": "A la jambe, mais je n’ai rien senti."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Quinze ans, cheveux auburn, barbe rousse naissante.",
+   "quote": "le poil rougeâtre qui commençait de lui ombrager la mâchoire démentait déjà ses quinze ans"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Après la nouvelle de la capture du Lutin, il a envoyé des ordres dans tout le Nord, et il a été question de Moat Cailin.",
+   "quote": "avant de dépêcher les plus rapides de ses estafettes porter des ordres aux quatre coins du nord"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "relation",
+   "text": "Theon lui conseille de convoquer le ban ; Robb dit écouter tous les avis.",
+   "quote": "Theon me conseille de convoquer le ban."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Revient avec les loups, abat un brigand et blesse Osha ; il ordonne de renvoyer au Mur les têtes des déserteurs et emmène Osha à Winterfell.",
+   "quote": "Coupe-leur la tête, on la renverra au Mur."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Tue Stiv d'une flèche ; Robb lui reproche d'avoir risqué la vie de Bran et de s'être attardé.",
+   "quote": "Beau à voir, énonça-t-il, un ennemi mort."
+  },
+  {
+   "subject": "jory-cassel",
+   "type": "événement",
+   "text": "Mort à Port-Réal, avec Wyl et Heward, selon le message d'Alyn ; Robb dit qu'ils ont été assassinés par le Régicide.",
+   "quote": "Jory Cassel est mort. Et Wyl, et Heward aussi. Assassinés par le Régicide."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon le message reçu, il s'est brisé la jambe sous son cheval et n'a pas encore repris connaissance.",
+   "quote": "Pendant le combat, Père s’est trouvé pris sous son cheval et fracassé la jambe..."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "A écrit des Eyrié pour annoncer la capture du Lutin, sans dire quand elle rentrerait.",
+   "quote": "il évoquait simplement la capture du Lutin"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "statut",
+   "text": "Le lord commandant de la Garde de Nuit a confirmé sa disparition.",
+   "quote": "le lord commandant de la Garde de Nuit en confirmait la mystérieuse disparition"
+  },
+  {
+   "subject": "joseth",
+   "type": "trait",
+   "text": "Palefrenier promu maître d'écurie par Robb en l'absence de Hullen ; il a dressé la pouliche de Bran.",
+   "quote": "Joseth, le palefrenier sec comme une trique promu par Robb maître d’écurie en l’absence de Hullen"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Soigne la plaie de Bran et conseille d'interroger Osha.",
+   "quote": "Il serait bon de l’interroger..."
+  },
+  {
+   "subject": "stiv",
+   "type": "événement",
+   "text": "Chef chauve de la bande, déserteur de la Garde de Nuit ; il menace d'égorger Bran et meurt d'une flèche de Theon.",
+   "quote": "Seul demeurait désormais le grand chauve, Stiv."
+  },
+  {
+   "subject": "wallen",
+   "type": "statut",
+   "text": "Déserteur du Mur avec Stiv, selon Osha.",
+   "quote": "Stiv et Wallen se sont enfuis du Mur, moi non."
+  },
+  {
+   "subject": "osha",
+   "type": "trait",
+   "text": "Sauvageonne grande et maigre armée d'une pique ; elle voulait garder Bran vivant pour l'échanger auprès de Mance.",
+   "quote": "Le propre sang de Benjen Stark en otage, Mance donnerait gros."
+  },
+  {
+   "subject": "osha",
+   "type": "événement",
+   "text": "Blessée à l'épaule par Robb, elle demande grâce et est emmenée prisonnière à Winterfell.",
+   "quote": "Elle nous accompagne à Winterfell et... vivra ou mourra, selon la véracité de ses révélations."
+  },
+  {
+   "subject": "hali",
+   "type": "événement",
+   "text": "Brigande de la bande, tuée par Eté.",
+   "quote": "lorsqu’Eté se réattabla devant le cadavre de Hali"
+  },
+  {
+   "subject": "ete",
+   "type": "événement",
+   "text": "Blessé au flanc par un couteau, il tue Hali.",
+   "quote": "mais le couteau le blessa au flanc"
+  },
+  {
+   "subject": "vent-gris",
+   "type": "événement",
+   "text": "Tue deux des brigands, dont l'un dans le torrent.",
+   "quote": "Vent Gris fondait sur lui, qui le projeta à la renverse dans le torrent"
+  },
+  {
+   "subject": "quent",
+   "type": "trait",
+   "text": "Le plus jeune des gardes, barbe brune.",
+   "quote": "plaida Quent, le plus jeune, dont la barbe brune avait des frisotis soyeux"
+  },
+  {
+   "subject": "wayn",
+   "type": "événement",
+   "text": "Garde chargé de lier les mains d'Osha.",
+   "quote": "Wayn. Attache-lui les mains."
+  },
+  {
+   "subject": "alyn",
+   "type": "événement",
+   "text": "A envoyé de Port-Réal le message annonçant les morts.",
+   "quote": "Non, c’est Alyn. De Port-Réal."
+  },
+  {
+   "subject": "marcheurs-blancs",
+   "type": "rumeur",
+   "text": "Selon Stiv, les marcheurs blancs se moqueraient bien d'un otage ; il ne veut pas retourner au nord.",
+   "quote": "S’y s’en foutraient, les marcheurs blancs, que t’aies ou que t’aies pas d’otage !"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Selon mestre Luwin, le long été touche à sa fin et l'hiver est proche.", "quote": "Le long été s’achèverait incessamment. L’hiver vient."},
-  {"text": "Les loups ont hurlé et se sont agités la nuit précédente ; Robb se demande s'ils pressentent des choses.", "quote": "Parfois, je me dis qu’ils savent des choses..., pressentent des choses..."}
+  {
+   "text": "Selon mestre Luwin, le long été touche à sa fin et l'hiver est proche.",
+   "quote": "Le long été s’achèverait incessamment. L’hiver vient."
+  },
+  {
+   "text": "Les loups ont hurlé et se sont agités la nuit précédente ; Robb se demande s'ils pressentent des choses.",
+   "quote": "Parfois, je me dis qu’ils savent des choses..., pressentent des choses..."
+  }
  ],
  "reader_inferences": [
-  {"text": "Ce que Bran n'arrive pas à se rappeler au sujet des Lannister pourrait être ce qu'il a vu en haut de la tour avant sa chute : la reine avec un homme, qui l'a poussé.", "subjects": ["bran-stark", "homme-de-la-tour", "cersei-lannister"], "evidence": ["B1C08", "B1C37"], "note": "Le chapitre ne dit pas de quoi il s'agit."}
- ]
+  {
+   "text": "Ce que Bran n'arrive pas à se rappeler au sujet des Lannister pourrait être ce qu'il a vu en haut de la tour avant sa chute : la reine avec un homme, qui l'a poussé.",
+   "subjects": [
+    "bran-stark",
+    "cersei-lannister",
+    "homme-de-la-tour"
+   ],
+   "evidence": [
+    "B1C08",
+    "B1C37"
+   ],
+   "note": "Le chapitre ne dit pas de quoi il s'agit."
+  }
+ ],
+ "kinship": [],
+ "identity_links": []
 }

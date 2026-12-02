@@ -7,90 +7,508 @@
  "summary_short": "Bran préside le festin de la moisson à Winterfell et accueille Meera et Jojen Reed, enfants d'Howland Reed, qui renouvellent le serment de leur peuple. La nuit, il rêve qu'il rencontre les Reed dans le bois sacré sous la forme d'un loup.",
  "summary": "Pour le festin de la moisson, Bran, vêtu aux couleurs des Stark, est porté sur la cathèdre de ses aïeux et prononce le toast au nom de son frère Robb, avec ser Rodrik à sa gauche et Rickon à sa droite. Il se sent pourtant étranger à la fête et se remémore les absents : les filles captives, Jon au Mur, Robb et sa mère à la guerre, ceux qui sont morts. Il fait honneur aux seigneurs invités en leur dédiant des plats, notamment à lord Wyman, à lady Corbois, aux Omble et aux Frey, que mestre Luwin dit bientôt parents des Stark. Meera et Jojen Reed, enfants d'Howland Reed, arrivent du Neck et jurent fidélité aux Stark devant Bran, qui les accueille de son mieux. Jojen demande où sont les loups-garous, et sa sœur dit qu'il aimerait les voir. Puis vient la danse, que Bran regarde avec amertume, et il se fait reconduire dans sa chambre par Hodor. En s'endormant, il repense à un propos de son père sur ser Arthur Dayne et sur Howland Reed. Il rêve alors qu'il est un loup dans le bois sacré, où Meera et Jojen s'approchent de lui sans crainte, et Jojen le touche.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "quote": "dans la grande salle de Winterfell huit longues rangées de tables"},
-  {"place_id": "bois-sacre-de-winterfell", "name": "le bois sacré", "role": "souvenir", "precision": "exacte", "quote": "Il fait frais maintenant dans le bois sacré."},
-  {"place_id": "blancport", "name": "Blancport", "role": "mentionné", "precision": "exacte", "quote": "Lord Wyman avait apporté de Blancport vingt barils de poisson"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "Les gens des paluds. Dans le Neck."},
-  {"place_id": "griseaux", "name": "Griseaux", "role": "mentionné", "precision": "zone", "quote": "Et son frère, Jojen de Griseaux !"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Jon sur le Mur"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "dans la grande salle de Winterfell huit longues rangées de tables"
+  },
+  {
+   "place_id": "bois-sacre-de-winterfell",
+   "name": "le bois sacré",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Il fait frais maintenant dans le bois sacré."
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lord Wyman avait apporté de Blancport vingt barils de poisson"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Les gens des paluds. Dans le Neck."
+  },
+  {
+   "place_id": "griseaux",
+   "name": "Griseaux",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Et son frère, Jojen de Griseaux !"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Jon sur le Mur"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, hôte du festin de la moisson"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "conseiller de Bran"},
-  {"id": "beth-cassel", "name": "Beth", "present": true, "role": "fille de ser Rodrik"},
-  {"id": "rickon-stark", "name": "Rickon", "present": true, "role": "frère de Bran"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "mestre de Winterfell"},
-  {"id": "hodor", "name": "Hodor", "present": true, "role": "porte Bran"},
-  {"id": "osha", "name": "Osha", "present": true, "role": "sert à boire pendant le festin"},
-  {"id": "lord-manderly", "name": "lord Wyman", "present": true, "role": "seigneur invité, apporte du poisson de Blancport"},
-  {"id": "lady-corbois", "name": "lady Corbois", "present": true, "role": "invitée affligée"},
-  {"id": "hother-omble", "name": "Hother", "present": true, "role": "invité Omble"},
-  {"id": "mors-omble", "name": "Mors", "present": true, "role": "invité Omble"},
-  {"id": "cley-cerwyn", "name": "Cley Cerwyn", "present": true, "role": "seigneur invité"},
-  {"id": "petit-walder", "name": "Petit Walder", "present": true, "role": "frère adoptif de Bran, de la famille Frey"},
-  {"id": "grand-walder", "name": "Grand Walder", "present": true, "role": "frère adoptif de Bran, de la famille Frey"},
-  {"id": "joseth", "name": "Joseth", "present": true, "role": "maître d'écuries"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": true, "role": "convive"},
-  {"id": "bille-de-foin", "name": "Bille-de-foin", "present": true, "role": "nouveau serviteur de Winterfell"},
-  {"id": "meera-reed", "name": "lady Meera", "present": true, "role": "de la maison Reed, fille du seigneur de Griseaux"},
-  {"id": "jojen-reed", "name": "Jojen", "present": true, "role": "frère de Meera, de Griseaux"},
-  {"id": "howland-reed", "name": "Howland Reed", "present": false, "role": "ami d'Eddard, seigneur des paluds du Neck"},
-  {"id": "gens-des-paluds", "name": "les gens des paluds", "present": false, "role": "peuple du Neck", "kind": "groupe"},
-  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "père de Bran, mort"},
-  {"id": "arthur-dayne", "name": "ser Arthur Dayne", "present": false, "role": "chevalier de la Garde, évoqué par Eddard"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "roi du Nord, à la guerre"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Bran, captive"},
-  {"id": "jon-snow", "name": "Jon", "present": false, "role": "au Mur"},
-  {"id": "myrcella", "name": "la princesse Myrcella", "present": false, "role": "convive du festin de l'arrivée du roi"},
-  {"id": "jory-cassel", "name": "Jory", "present": false, "role": "parti avec Eddard, mort selon Bran"},
-  {"id": "hullen", "name": "Hullen", "present": false, "role": "ancien maître d'écuries, mort selon Bran"},
-  {"id": "septa-mordane", "name": "septa Mordane", "present": false, "role": "partie avec Eddard, morte selon Bran"},
-  {"id": "poole", "name": "Vayon Poole", "present": false, "role": "parti avec Eddard, mort selon Bran"},
-  {"id": "broussaille", "name": "Broussaille", "present": false, "role": "loup-garou de Rickon"},
-  {"id": "ete", "name": "Eté", "present": false, "role": "loup-garou de Bran"}
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, hôte du festin de la moisson"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "conseiller de Bran"
+  },
+  {
+   "id": "beth-cassel",
+   "name": "Beth",
+   "present": true,
+   "role": "fille de ser Rodrik"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": true,
+   "role": "frère de Bran"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "mestre de Winterfell"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": true,
+   "role": "porte Bran"
+  },
+  {
+   "id": "osha",
+   "name": "Osha",
+   "present": true,
+   "role": "sert à boire pendant le festin"
+  },
+  {
+   "id": "lord-manderly",
+   "name": "lord Wyman",
+   "present": true,
+   "role": "seigneur invité, apporte du poisson de Blancport"
+  },
+  {
+   "id": "donella-corbois",
+   "name": "lady Corbois",
+   "present": true,
+   "role": "invitée affligée"
+  },
+  {
+   "id": "hother-omble",
+   "name": "Hother",
+   "present": true,
+   "role": "invité Omble"
+  },
+  {
+   "id": "mors-omble",
+   "name": "Mors",
+   "present": true,
+   "role": "invité Omble"
+  },
+  {
+   "id": "cley-cerwyn",
+   "name": "Cley Cerwyn",
+   "present": true,
+   "role": "seigneur invité"
+  },
+  {
+   "id": "petit-walder",
+   "name": "Petit Walder",
+   "present": true,
+   "role": "frère adoptif de Bran, de la famille Frey"
+  },
+  {
+   "id": "grand-walder",
+   "name": "Grand Walder",
+   "present": true,
+   "role": "frère adoptif de Bran, de la famille Frey"
+  },
+  {
+   "id": "joseth",
+   "name": "Joseth",
+   "present": true,
+   "role": "maître d'écuries"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": true,
+   "role": "convive"
+  },
+  {
+   "id": "bille-de-foin",
+   "name": "Bille-de-foin",
+   "present": true,
+   "role": "nouveau serviteur de Winterfell"
+  },
+  {
+   "id": "meera-reed",
+   "name": "lady Meera",
+   "present": true,
+   "role": "de la maison Reed, fille du seigneur de Griseaux"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen",
+   "present": true,
+   "role": "frère de Meera, de Griseaux"
+  },
+  {
+   "id": "howland-reed",
+   "name": "Howland Reed",
+   "present": false,
+   "role": "ami d'Eddard, seigneur des paluds du Neck"
+  },
+  {
+   "id": "gens-des-paluds",
+   "name": "les gens des paluds",
+   "present": false,
+   "role": "peuple du Neck",
+   "kind": "groupe"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "père de Bran, mort"
+  },
+  {
+   "id": "arthur-dayne",
+   "name": "ser Arthur Dayne",
+   "present": false,
+   "role": "chevalier de la Garde, évoqué par Eddard"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "roi du Nord, à la guerre"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Bran, captive"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "au Mur"
+  },
+  {
+   "id": "myrcella",
+   "name": "la princesse Myrcella",
+   "present": false,
+   "role": "convive du festin de l'arrivée du roi"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory",
+   "present": false,
+   "role": "parti avec Eddard, mort selon Bran"
+  },
+  {
+   "id": "hullen",
+   "name": "Hullen",
+   "present": false,
+   "role": "ancien maître d'écuries, mort selon Bran"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": false,
+   "role": "partie avec Eddard, morte selon Bran"
+  },
+  {
+   "id": "poole",
+   "name": "Vayon Poole",
+   "present": false,
+   "role": "parti avec Eddard, mort selon Bran"
+  },
+  {
+   "id": "broussaille",
+   "name": "Broussaille",
+   "present": false,
+   "role": "loup-garou de Rickon"
+  },
+  {
+   "id": "ete",
+   "name": "Eté",
+   "present": false,
+   "role": "loup-garou de Bran"
+  }
  ],
  "facts": [
-  {"subject": "bran-stark", "type": "événement", "text": "Préside le festin de la moisson à la place de son frère, souhaite la bienvenue aux invités au nom du roi du Nord et porte le toast avec le gobelet d'argent de son père.", "quote": "Puissions-nous en fêter cent autres !"},
-  {"subject": "bran-stark", "type": "trait", "text": "Se sent étranger à la fête et aux visages qui l'entourent, comme s'il regardait toujours depuis sa fenêtre.", "quote": "il se sentait néanmoins étranger à tous"},
-  {"subject": "bran-stark", "type": "statut", "text": "Se considère comme le Stark de Winterfell et l'héritier de Robb.", "quote": "le Stark de Winterfell, le fils de Père, l’héritier de Robb et presque un homme, désormais"},
-  {"subject": "bran-stark", "type": "trait", "text": "Désire devenir chevalier, mais ne peut pas danser ; on le hisse dans sa hotte sur le dos de Hodor.", "quote": "Je veux être chevalier."},
-  {"subject": "bran-stark", "type": "trait", "text": "Voit les danses avec chagrin, parce qu'il ne pourra jamais les faire.", "quote": "Encore une chose que jamais il ne pourrait faire."},
-  {"subject": "ser-rodrik", "type": "trait", "text": "Vieux chevalier à la moustache blanche, il siège à la gauche de Bran, avec sa fille Beth, et le félicite pour ses audiences et le festin.", "quote": "Tu feras un jour, je pense, un seigneur d’exception."},
-  {"subject": "rickon-stark", "type": "trait", "text": "Sa tignasse auburn a tellement poussé qu'il refuse de la faire couper tant que sa mère ne sera pas de retour ; il a mordu la dernière personne qui s'y est essayée.", "quote": "refusait de la laisser couper tant que Mère ne serait pas de retour"},
-  {"subject": "lord-manderly", "type": "trait", "text": "Seigneur très gras, jovial et gros mangeur, pour qui ser Rodrik a dû faire fabriquer un fauteuil spécial ; il a apporté vingt barils de poisson de Blancport.", "quote": "Il était si gras que ser Rodrik avait dû lui faire fabriquer d’urgence un fauteuil spécial"},
-  {"subject": "lady-corbois", "type": "trait", "text": "Lady Corbois, affligée, est pâle et figée comme un masque de pierre ; elle mange peu et se retire avant la danse.", "quote": "pâlotte et figée au point de sembler porter un masque de pierre"},
-  {"subject": "osha", "type": "événement", "text": "Brise un pichet sur la tête d'un homme de Leobald Tallhart qui lui avait mis la main sous la cotte.", "quote": "elle lui brisa son pichet sur le crâne"},
-  {"subject": "joseth", "type": "trait", "text": "Maître d'écuries, ni lord ni hôte de marque, il a dressé Danseuse pour que Bran puisse la monter.", "quote": "dressé Danseuse pour lui permettre de la monter"},
-  {"subject": "petit-walder", "type": "rumeur", "text": "Selon Petit Walder, les gens du Neck sont des voleurs et des pleutres aux dents vertes à force de manger des grenouilles.", "quote": "Ce sont des voleurs et des pleutres, et ils ont les dents vertes à force de manger des grenouilles."},
-  {"subject": "robb-stark", "type": "statut", "text": "Selon mestre Luwin, Robb doit épouser une tante des Walder, ce qui fait des Frey de futurs parents des Stark.", "quote": "Robb va épouser l’une de leurs tantes et Arya l’un de leurs oncles"},
-  {"subject": "arya-stark", "type": "statut", "text": "Selon mestre Luwin, Arya doit épouser un oncle des Walder ; Bran refuse cette idée.", "quote": "Robb va épouser l’une de leurs tantes et Arya l’un de leurs oncles"},
-  {"subject": "jon-snow", "type": "événement", "text": "Au festin de l'arrivée du roi Robert, Jon n'était pas à table parce qu'il est bâtard ; il est aujourd'hui au Mur.", "quote": "Parce qu’il est bâtard."},
-  {"subject": "myrcella", "type": "trait", "text": "Lors du festin d'accueil du roi, elle a couvé Robb d'un regard d'adoration.", "quote": "n’avait cessé, tout au long du repas, de couver Robb d’un air d’adoration"},
-  {"subject": "jory-cassel", "type": "statut", "text": "Selon Bran, Jory, Gros Tom, Porther, Alyn et Desmond, partis dans le sud avec Eddard, sont morts.", "quote": "Mort, Jory, morts, Gros Tom et Porther et Alyn et Desmond"},
-  {"subject": "hullen", "type": "statut", "text": "Selon Bran, Hullen, l'ancien maître d'écuries, et son fils Harwin sont morts.", "quote": "Hullen, l’ancien maître d’écuries, mort, son fils, Harwin"},
-  {"subject": "septa-mordane", "type": "statut", "text": "Selon Bran, septa Mordane est morte, ainsi que Vayon Poole.", "quote": "septa Mordane et Vayon Poole"},
-  {"subject": "meera-reed", "type": "trait", "text": "Meera Reed est mince comme un garçon et a l'âge de Robb ; elle porte un justaucorps d'écailles de bronze, un filet, un poignard de bronze, une pique à grenouilles et un grand heaume.", "quote": "Fluette comme un garçonnet, bien qu’elle eût l’âge à peu près de Robb"},
-  {"subject": "meera-reed", "type": "événement", "text": "Elle renouvelle devant Bran, au nom de son père, l'ancien serment de fidélité de son peuple au roi du Nord.", "quote": "Le seigneur mon père nous envoie renouveler, au nom de tous les nôtres, l’ancien serment."},
-  {"subject": "jojen-reed", "type": "trait", "text": "Jojen, beaucoup plus jeune que sa sœur, est entièrement vêtu de vert, sans arme ; ses yeux ont la couleur de la mousse.", "quote": "il était entièrement vêtu de vert, y inclus le cuir de ses bottes"},
-  {"subject": "jojen-reed", "type": "événement", "text": "Jure fidélité aux Stark par la terre et l'eau et demande où sont les loups-garous.", "quote": "Où sont les loups-garous ?"},
-  {"subject": "howland-reed", "type": "relation", "text": "Howland Reed était un grand ami d'Eddard Stark et l'un de ses plus fermes compagnons durant la guerre qui a valu le trône à Robert.", "quote": "Howland Reed était un grand ami de ton père"},
-  {"subject": "howland-reed", "type": "événement", "text": "Selon Eddard, Howland Reed est intervenu pour l'empêcher d'être tué par ser Arthur Dayne.", "quote": "il m’aurait tué, sans l’intervention d’Howland Reed"},
-  {"subject": "gens-des-paluds", "type": "trait", "text": "Les gens des paluds du Neck sortent rarement de leurs marais ; pêcheurs et chasseurs de grenouilles, ils vivent pauvrement sur des îles flottantes.", "quote": "Pêcheurs et chasseurs de grenouilles, ils cachaient leur pauvreté sur des îles flottantes"},
-  {"subject": "gens-des-paluds", "type": "rumeur", "text": "On les taxe de couardise parce qu'ils emploieraient des armes empoisonnées et préféreraient l'embuscade au combat ouvert.", "quote": "On les taxait de couardise, car ils se servaient, disait-on, d’armes empoisonnées"},
-  {"subject": "arthur-dayne", "type": "trait", "text": "Eddard n'a connu aucun chevalier de la Garde plus parfait que ser Arthur Dayne, surnommé l'Epée du Matin.", "quote": "Je n’en ai pas connu de plus parfait que ser Arthur Dayne"},
-  {"subject": "arthur-dayne", "type": "rumeur", "text": "Selon Eddard, l'épée de ser Arthur, Aube, a été forgée dans le cœur d'une étoile tombée du ciel.", "quote": "dont l’épée, Aube, avait été forgée dans le cœur même d’une étoile tombée du ciel"}
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Préside le festin de la moisson à la place de son frère, souhaite la bienvenue aux invités au nom du roi du Nord et porte le toast avec le gobelet d'argent de son père.",
+   "quote": "Puissions-nous en fêter cent autres !"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Se sent étranger à la fête et aux visages qui l'entourent, comme s'il regardait toujours depuis sa fenêtre.",
+   "quote": "il se sentait néanmoins étranger à tous"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Se considère comme le Stark de Winterfell et l'héritier de Robb.",
+   "quote": "le Stark de Winterfell, le fils de Père, l’héritier de Robb et presque un homme, désormais"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Désire devenir chevalier, mais ne peut pas danser ; on le hisse dans sa hotte sur le dos de Hodor.",
+   "quote": "Je veux être chevalier."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Voit les danses avec chagrin, parce qu'il ne pourra jamais les faire.",
+   "quote": "Encore une chose que jamais il ne pourrait faire."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "trait",
+   "text": "Vieux chevalier à la moustache blanche, il siège à la gauche de Bran, avec sa fille Beth, et le félicite pour ses audiences et le festin.",
+   "quote": "Tu feras un jour, je pense, un seigneur d’exception."
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "trait",
+   "text": "Sa tignasse auburn a tellement poussé qu'il refuse de la faire couper tant que sa mère ne sera pas de retour ; il a mordu la dernière personne qui s'y est essayée.",
+   "quote": "refusait de la laisser couper tant que Mère ne serait pas de retour"
+  },
+  {
+   "subject": "lord-manderly",
+   "type": "trait",
+   "text": "Seigneur très gras, jovial et gros mangeur, pour qui ser Rodrik a dû faire fabriquer un fauteuil spécial ; il a apporté vingt barils de poisson de Blancport.",
+   "quote": "Il était si gras que ser Rodrik avait dû lui faire fabriquer d’urgence un fauteuil spécial"
+  },
+  {
+   "subject": "donella-corbois",
+   "type": "trait",
+   "text": "Lady Corbois, affligée, est pâle et figée comme un masque de pierre ; elle mange peu et se retire avant la danse.",
+   "quote": "pâlotte et figée au point de sembler porter un masque de pierre"
+  },
+  {
+   "subject": "osha",
+   "type": "événement",
+   "text": "Brise un pichet sur la tête d'un homme de Leobald Tallhart qui lui avait mis la main sous la cotte.",
+   "quote": "elle lui brisa son pichet sur le crâne"
+  },
+  {
+   "subject": "joseth",
+   "type": "trait",
+   "text": "Maître d'écuries, ni lord ni hôte de marque, il a dressé Danseuse pour que Bran puisse la monter.",
+   "quote": "dressé Danseuse pour lui permettre de la monter"
+  },
+  {
+   "subject": "petit-walder",
+   "type": "rumeur",
+   "text": "Selon Petit Walder, les gens du Neck sont des voleurs et des pleutres aux dents vertes à force de manger des grenouilles.",
+   "quote": "Ce sont des voleurs et des pleutres, et ils ont les dents vertes à force de manger des grenouilles."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Selon mestre Luwin, Robb doit épouser une tante des Walder, ce qui fait des Frey de futurs parents des Stark.",
+   "quote": "Robb va épouser l’une de leurs tantes et Arya l’un de leurs oncles"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Selon mestre Luwin, Arya doit épouser un oncle des Walder ; Bran refuse cette idée.",
+   "quote": "Robb va épouser l’une de leurs tantes et Arya l’un de leurs oncles"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Au festin de l'arrivée du roi Robert, Jon n'était pas à table parce qu'il est bâtard ; il est aujourd'hui au Mur.",
+   "quote": "Parce qu’il est bâtard."
+  },
+  {
+   "subject": "myrcella",
+   "type": "trait",
+   "text": "Lors du festin d'accueil du roi, elle a couvé Robb d'un regard d'adoration.",
+   "quote": "n’avait cessé, tout au long du repas, de couver Robb d’un air d’adoration"
+  },
+  {
+   "subject": "jory-cassel",
+   "type": "statut",
+   "text": "Selon Bran, Jory, Gros Tom, Porther, Alyn et Desmond, partis dans le sud avec Eddard, sont morts.",
+   "quote": "Mort, Jory, morts, Gros Tom et Porther et Alyn et Desmond"
+  },
+  {
+   "subject": "hullen",
+   "type": "statut",
+   "text": "Selon Bran, Hullen, l'ancien maître d'écuries, et son fils Harwin sont morts.",
+   "quote": "Hullen, l’ancien maître d’écuries, mort, son fils, Harwin"
+  },
+  {
+   "subject": "septa-mordane",
+   "type": "statut",
+   "text": "Selon Bran, septa Mordane est morte, ainsi que Vayon Poole.",
+   "quote": "septa Mordane et Vayon Poole"
+  },
+  {
+   "subject": "meera-reed",
+   "type": "trait",
+   "text": "Meera Reed est mince comme un garçon et a l'âge de Robb ; elle porte un justaucorps d'écailles de bronze, un filet, un poignard de bronze, une pique à grenouilles et un grand heaume.",
+   "quote": "Fluette comme un garçonnet, bien qu’elle eût l’âge à peu près de Robb"
+  },
+  {
+   "subject": "meera-reed",
+   "type": "événement",
+   "text": "Elle renouvelle devant Bran, au nom de son père, l'ancien serment de fidélité de son peuple au roi du Nord.",
+   "quote": "Le seigneur mon père nous envoie renouveler, au nom de tous les nôtres, l’ancien serment."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "trait",
+   "text": "Jojen, beaucoup plus jeune que sa sœur, est entièrement vêtu de vert, sans arme ; ses yeux ont la couleur de la mousse.",
+   "quote": "il était entièrement vêtu de vert, y inclus le cuir de ses bottes"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "événement",
+   "text": "Jure fidélité aux Stark par la terre et l'eau et demande où sont les loups-garous.",
+   "quote": "Où sont les loups-garous ?"
+  },
+  {
+   "subject": "howland-reed",
+   "type": "relation",
+   "text": "Howland Reed était un grand ami d'Eddard Stark et l'un de ses plus fermes compagnons durant la guerre qui a valu le trône à Robert.",
+   "quote": "Howland Reed était un grand ami de ton père"
+  },
+  {
+   "subject": "howland-reed",
+   "type": "événement",
+   "text": "Selon Eddard, Howland Reed est intervenu pour l'empêcher d'être tué par ser Arthur Dayne.",
+   "quote": "il m’aurait tué, sans l’intervention d’Howland Reed"
+  },
+  {
+   "subject": "gens-des-paluds",
+   "type": "trait",
+   "text": "Les gens des paluds du Neck sortent rarement de leurs marais ; pêcheurs et chasseurs de grenouilles, ils vivent pauvrement sur des îles flottantes.",
+   "quote": "Pêcheurs et chasseurs de grenouilles, ils cachaient leur pauvreté sur des îles flottantes"
+  },
+  {
+   "subject": "gens-des-paluds",
+   "type": "rumeur",
+   "text": "On les taxe de couardise parce qu'ils emploieraient des armes empoisonnées et préféreraient l'embuscade au combat ouvert.",
+   "quote": "On les taxait de couardise, car ils se servaient, disait-on, d’armes empoisonnées"
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "trait",
+   "text": "Eddard n'a connu aucun chevalier de la Garde plus parfait que ser Arthur Dayne, surnommé l'Epée du Matin.",
+   "quote": "Je n’en ai pas connu de plus parfait que ser Arthur Dayne"
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "rumeur",
+   "text": "Selon Eddard, l'épée de ser Arthur, Aube, a été forgée dans le cœur d'une étoile tombée du ciel.",
+   "quote": "dont l’épée, Aube, avait été forgée dans le cœur même d’une étoile tombée du ciel"
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Les Stark règnent à Winterfell depuis huit mille ans.", "quote": "tous les Stark qui s’étaient succédé là depuis huit mille ans", "seat": "winterfell"},
-  {"id": "reed", "fact": "Jojen Reed est dit « de Griseaux ».", "quote": "Et son frère, Jojen de Griseaux !", "seat": "griseaux"},
-  {"id": "reed", "fact": "Le peuple des Reed jura fidélité au roi du Nord il y a des centaines et des milliers d'années.", "quote": "les années se sont écoulées par centaines et milliers depuis que mon peuple jura pour la première fois fidélité au roi du Nord"}
+  {
+   "id": "stark",
+   "fact": "Les Stark règnent à Winterfell depuis huit mille ans.",
+   "quote": "tous les Stark qui s’étaient succédé là depuis huit mille ans",
+   "seat": "winterfell"
+  },
+  {
+   "id": "reed",
+   "fact": "Jojen Reed est dit « de Griseaux ».",
+   "quote": "Et son frère, Jojen de Griseaux !",
+   "seat": "griseaux"
+  },
+  {
+   "id": "reed",
+   "fact": "Le peuple des Reed jura fidélité au roi du Nord il y a des centaines et des milliers d'années.",
+   "quote": "les années se sont écoulées par centaines et milliers depuis que mon peuple jura pour la première fois fidélité au roi du Nord"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Pendant le festin, Bran a la vision éveillée du bois sacré, de la vapeur des bassins chauds et du chant de son frère à la lune.", "quote": "Il fait frais maintenant dans le bois sacré."},
-  {"text": "Dans son rêve, Bran-loup voit Meera et Jojen venir à lui ; Jojen dit que le jour de sa mort n'est pas celui-ci puis le touche, et le bois s'évanouit.", "quote": "Le jour de ma mort n’est pas celui-ci."}
+  {
+   "text": "Pendant le festin, Bran a la vision éveillée du bois sacré, de la vapeur des bassins chauds et du chant de son frère à la lune.",
+   "quote": "Il fait frais maintenant dans le bois sacré."
+  },
+  {
+   "text": "Dans son rêve, Bran-loup voit Meera et Jojen venir à lui ; Jojen dit que le jour de sa mort n'est pas celui-ci puis le touche, et le bois s'évanouit.",
+   "quote": "Le jour de ma mort n’est pas celui-ci."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est le frère de Bran.",
+   "quote": "refusait de la laisser couper tant que Mère ne serait pas de retour"
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Bran.",
+   "quote": "Robb va épouser l’une de leurs tantes et Arya l’un de leurs oncles"
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Bran préside le festin à la place de son frère Robb.",
+   "quote": "Puissions-nous en fêter cent autres !"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Lord Eddard est le père de Bran.",
+   "quote": "le Stark de Winterfell, le fils de Père, l’héritier de Robb et presque un homme, désormais"
+  },
+  {
+   "a": "ser-rodrik",
+   "rel": "parent",
+   "b": "beth-cassel",
+   "text": "Beth est la fille de ser Rodrik.",
+   "quote": "Tu feras un jour, je pense, un seigneur d’exception."
+  },
+  {
+   "a": "meera-reed",
+   "rel": "fratrie",
+   "b": "jojen-reed",
+   "text": "Jojen est le frère de Meera.",
+   "quote": "il était entièrement vêtu de vert, y inclus le cuir de ses bottes"
+  },
+  {
+   "a": "hullen",
+   "rel": "parent",
+   "b": "harwin",
+   "text": "Harwin est le fils de Hullen.",
+   "quote": "Hullen, l’ancien maître d’écuries, mort, son fils, Harwin"
+  }
+ ]
 }

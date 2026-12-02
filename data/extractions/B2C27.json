@@ -7,75 +7,392 @@
  "summary_short": "Daenerys entre à Qarth avec son khalasar et ses dragons, courtisée par Pyat Pree, Xaro Xhoan Daxos et la mystérieuse Quaithe. Un capitaine lui apprend que Robert Baratheon est mort.",
  "summary": "Daenerys entre à Qarth, cité aux trois murs sculptés, accueillie par une garde d'honneur de chameliers et guidée par le conjurateur Pyat Pree. Le prince marchand Xaro Xhoan Daxos et Pyat se disputent ses faveurs, tandis que ser Jorah la met en garde contre les deux hommes. Daenerys accepte d'être logée dans le palais de Xaro, où elle dispose d'une aile entière. Quaithe, une femme masquée, l'avertit de se méfier de tous à cause de la convoitise qu'éveilleront ses dragons. Daenerys envoie Rakharo explorer la ville et ser Jorah s'enquérir des navires. Au soir, Jorah revient avec Quhuru Mo, capitaine d'un navire des îles d'Été, qui lui annonce la mort du roi Robert, l'avènement de Joffrey, le gouvernement des Lannister et la fuite des frères de Robert. Daenerys y voit un changement décisif, tandis que Jorah tempère son enthousiasme en rappelant qu'il lui faudra une flotte, de l'or, des armées et des alliances. Elle lui répond qu'elle n'est plus la fillette de Pentos et qu'elle est le sang du dragon.",
  "locations": [
-  {"place_id": "qarth", "name": "Qarth", "role": "principal", "precision": "exacte", "quote": "Les murs de Qarth saluaient sa venue"},
-  {"place_id": "palais-de-xaro", "name": "le palais de Xaro Xhoan Daxos", "role": "principal", "precision": "exacte", "quote": "Xaro Xhoan Daxos lui avait offert de l’héberger chez lui tant que durerait son séjour à Qarth."},
-  {"place_id": "vaes-tolorro", "name": "Vaes Tolorro", "role": "souvenir", "precision": "zone", "quote": "là-bas, parmi les ossements de Vaes Tolorro"},
-  {"place_id": "desert-rouge", "name": "le désert rouge", "role": "souvenir", "precision": "zone", "quote": "dans le désert rouge sur les traces de la comète"},
-  {"place_id": "villevieille", "name": "Villevieille", "role": "mentionné", "precision": "exacte", "quote": "voilà moins de six mois, j’ai fait escale à Villevieille"},
-  {"place_id": "bois-du-roi", "name": "le Bois-du-Roi", "role": "mentionné", "precision": "zone", "quote": "lors d’une chasse dans le Bois-du-Roi"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Le seul palais que je désire est le château rouge de Port-Réal"}
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Les murs de Qarth saluaient sa venue"
+  },
+  {
+   "place_id": "palais-de-xaro",
+   "name": "le palais de Xaro Xhoan Daxos",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Xaro Xhoan Daxos lui avait offert de l’héberger chez lui tant que durerait son séjour à Qarth."
+  },
+  {
+   "place_id": "vaes-tolorro",
+   "name": "Vaes Tolorro",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "là-bas, parmi les ossements de Vaes Tolorro"
+  },
+  {
+   "place_id": "desert-rouge",
+   "name": "le désert rouge",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "dans le désert rouge sur les traces de la comète"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "voilà moins de six mois, j’ai fait escale à Villevieille"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "le Bois-du-Roi",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "lors d’une chasse dans le Bois-du-Roi"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le seul palais que je désire est le château rouge de Port-Réal"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, Mère des Dragons"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "chevalier, conseiller de Daenerys"},
-  {"id": "pyat-pree", "name": "Pyat Pree", "present": true, "role": "conjurateur de Qarth aux lèvres bleues"},
-  {"id": "xaro-xhoan-daxos", "name": "Xaro Xhoan Daxos", "present": true, "role": "prince marchand de Qarth, hôte de Daenerys"},
-  {"id": "quaithe", "name": "Quaithe Larve-noue", "present": true, "role": "femme masquée de laque rouge"},
-  {"id": "quhuru-mo", "name": "Quhuru Mo", "present": true, "role": "capitaine de La Brise Cannelle, de Grand-Banian"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "sang-coureur chargé d'explorer la ville"},
-  {"id": "jhogo", "name": "Jhogo", "present": false, "role": "sang-coureur chargé de la sécurité de Daenerys"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante de Daenerys"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante de Daenerys"},
-  {"id": "drogon", "name": "Drogon", "present": true, "role": "dragon noir de Daenerys"},
-  {"id": "viserion", "name": "Viserion", "present": true, "role": "dragon pâle de Daenerys"},
-  {"id": "rhaegal", "name": "Rhaegal", "present": true, "role": "dragon vert de Daenerys"},
-  {"id": "mirri-maz-duur", "name": "Mirri Maz Duur", "present": false, "role": "évoquée, source de méfiance de Daenerys"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": false, "role": "défunt époux de Daenerys"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "frère mort de Daenerys"},
-  {"id": "robert-baratheon", "name": "Robert Baratheon", "present": false, "role": "roi, mort selon le capitaine"},
-  {"id": "eddard-stark", "name": "lord Stark", "present": false, "role": "Main du roi, emprisonné selon le capitaine"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi sur le trône de Fer"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "frère mort de Daenerys"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, Mère des Dragons"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "chevalier, conseiller de Daenerys"
+  },
+  {
+   "id": "pyat-pree",
+   "name": "Pyat Pree",
+   "present": true,
+   "role": "conjurateur de Qarth aux lèvres bleues"
+  },
+  {
+   "id": "xaro-xhoan-daxos",
+   "name": "Xaro Xhoan Daxos",
+   "present": true,
+   "role": "prince marchand de Qarth, hôte de Daenerys"
+  },
+  {
+   "id": "quaithe",
+   "name": "Quaithe Larve-noue",
+   "present": true,
+   "role": "femme masquée de laque rouge"
+  },
+  {
+   "id": "quhuru-mo",
+   "name": "Quhuru Mo",
+   "present": true,
+   "role": "capitaine de La Brise Cannelle, de Grand-Banian"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "sang-coureur chargé d'explorer la ville"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": false,
+   "role": "sang-coureur chargé de la sécurité de Daenerys"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "drogon",
+   "name": "Drogon",
+   "present": true,
+   "role": "dragon noir de Daenerys"
+  },
+  {
+   "id": "viserion",
+   "name": "Viserion",
+   "present": true,
+   "role": "dragon pâle de Daenerys"
+  },
+  {
+   "id": "rhaegal",
+   "name": "Rhaegal",
+   "present": true,
+   "role": "dragon vert de Daenerys"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "name": "Mirri Maz Duur",
+   "present": false,
+   "role": "évoquée, source de méfiance de Daenerys"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": false,
+   "role": "défunt époux de Daenerys"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère mort de Daenerys"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert Baratheon",
+   "present": false,
+   "role": "roi, mort selon le capitaine"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Stark",
+   "present": false,
+   "role": "Main du roi, emprisonné selon le capitaine"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi sur le trône de Fer"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère mort de Daenerys"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Daenerys a quinze ans ; elle a mis au monde un enfant, allumé le bûcher d'un khal et traversé la mer Dothrak et le désert rouge.", "quote": "Je n’ai certes que quinze ans..., mais je suis aussi vieille que les sorcières du dosh khaleen"},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle ne désire que le château rouge de Port-Réal et réclame aux grands de Qarth épées et navires pour reconquérir ce qui lui revient.", "quote": "qu’ils me donnent épées et navires pour reconquérir ce à quoi j’ai droit"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle se défie des mages à cause de Mirri Maz Duur, et ne veut pas réduire Port-Réal en cendres mais en faire un royaume florissant.", "quote": "Mirri Maz Duur l’avait aigrie contre les manieurs de sortilèges."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Accepte l'hospitalité de Xaro, où une aile entière du palais lui est réservée avec jardins, bassin et dragons surveillés par ses sang-coureurs.", "quote": "Daenerys s’en vit abandonner une aile entière."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Envoie Rakharo explorer les autres quartiers et ser Jorah s'informer des navires à quai, en espérant un capitaine de Westeros pour les ramener chez eux.", "quote": "Va visiter les autres quartiers, Rakharo, et rapporte-moi ce que tu auras découvert."},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle estime que ses dragons ne suffiront pas à conquérir seuls les Sept Couronnes et que son khalasar est trop petit.", "quote": "Ses dragons eux-mêmes ne pourraient suffire à la tâche."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Apprend la mort du roi Robert et juge que tout est changé, les Sept Couronnes se disloquant comme le khalasar de Drogo.", "quote": "Tout est changé."},
-  {"subject": "daenerys-targaryen", "type": "rumeur", "text": "Selon Daenerys, Robert lui avait envoyé du vin empoisonné pour la tuer, ainsi que son fils à naître.", "quote": "Il m’avait envoyé du vin empoisonné"},
-  {"subject": "daenerys-targaryen", "type": "rumeur", "text": "Daenerys pense que Jorah voit en elle tantôt une enfant à protéger, tantôt une femme avec qui il aimerait coucher, mais rarement sa reine.", "quote": "Il voit en moi tantôt une enfant qu’il doit protéger, tantôt une femme avec qui il aimerait coucher"},
-  {"subject": "jorah-mormont", "type": "trait", "text": "Ser Jorah a troqué le costume dothrak pour plates et mailles ; son surcot vert sombre arbore l'ours noir des Mormont.", "quote": "Son surcot vert sombre arborait en noir l’ours de la maison Mormont"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Met Daenerys en garde contre Pyat Pree et Xaro, puis contre Quaithe, et lui rappelle qu'il lui faut une flotte, de l'or, des armées et des alliances.", "quote": "Votre Grâce ferait bien d’éviter ces deux individus."},
-  {"subject": "jorah-mormont", "type": "statut", "text": "Il craint que l'Usurpateur ne tue Daenerys si elle retourne à Westeros, et préfère rester auprès d'elle plutôt que de chercher un navire.", "quote": "Ma place est ici même, à vos côtés."},
-  {"subject": "pyat-pree", "type": "trait", "text": "Conjurateur de Qarth aux lèvres bleues d'ombre-du-soir, qui promet à Daenerys une audience chez les Nonmourants et lui donne une fiole d'onguent pour voir les esprits de l'air.", "quote": "se gorger d’ombre-du-soir jusqu’à s’en bleuir la bouche"},
-  {"subject": "pyat-pree", "type": "événement", "text": "Invite Daenerys à la demeure des Nonmourants pour l'abreuver de science et de vérité.", "quote": "Daignez m’accompagner à la demeure des Nonmourants"},
-  {"subject": "xaro-xhoan-daxos", "type": "trait", "text": "Prince marchand de Qarth, languide, chauve et paré d'un nez en métal serti de pierres ; il offre l'hospitalité de son palais à Daenerys.", "quote": "Aussi languide qu’élégant, Xaro portait sous sa calvitie un grand bec de nez serti de rubis"},
-  {"subject": "xaro-xhoan-daxos", "type": "rumeur", "text": "Selon Xaro, les mages de Qarth ont été puissants jadis mais sont aujourd'hui comiques, et leurs dons deviendront poussière ; il affirme que les Treize couronneront Daenerys.", "quote": "Les Treize couronneront son adorable tête de jade noir et d’opales de feu."},
-  {"subject": "quaithe", "type": "événement", "text": "Quaithe, masquée de laque rouge, avertit Daenerys de se méfier de tous, car ses dragons déchaîneront la convoitise.", "quote": "Ils viendront nuit et jour voir les prodiges renés au monde, et cette vue déchaînera leur convoitise."},
-  {"subject": "quhuru-mo", "type": "trait", "text": "Capitaine de La Brise Cannelle, venu de Grand-Banian aux îles d'Été, vêtu d'un manteau de plumes vertes et jaunes ; il parle le valyrien des Cités libres.", "quote": "Quhuru Mo, capitaine de La Brise Cannelle , originaire de Grand-Banian"},
-  {"subject": "quhuru-mo", "type": "événement", "text": "Apporte à Daenerys la nouvelle de la mort de Robert, et dit avoir vu des dragons ; il repart vers l'est, pour la mer de Jade.", "quote": "J’ai vu des dragons."},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon les rumeurs de Villevieille, Robert est mort éventré par un sanglier lors d'une chasse ; d'autres disent qu'il a été trahi par sa reine, son frère ou sa Main.", "quote": "Eventré par un sanglier monstrueux lors d’une chasse dans le Bois-du-Roi"},
-  {"subject": "joffrey", "type": "rumeur", "text": "Selon Quhuru Mo, le roi Joffrey règne mais ce sont les Lannister qui gouvernent ; les frères de Robert auraient fui Port-Réal pour revendiquer la couronne.", "quote": "le roi Joffrey règne, mais les Lannister gouvernent"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Quhuru Mo, lord Stark, Main du roi, croupit en prison sous l'inculpation de félonie ; ser Jorah juge cela invraisemblable.", "quote": "Il croupit en prison sous l’inculpation de félonie."},
-  {"subject": "viserys-targaryen", "type": "statut", "text": "Selon Daenerys, Viserys est mort, couronné d'or en fusion par Khal Drogo.", "quote": "Couronné d’or en fusion par Khal Drogo, mon seigneur et maître."},
-  {"subject": "khal-drogo", "type": "statut", "text": "Khal Drogo n'est plus de ce monde ; son khalasar s'est dispersé à sa mort.", "quote": "S’il avait vécu, le soleil étoilé de ses jours aurait mené le khalasar par-delà les flots vénéneux"},
-  {"subject": "drogon", "type": "trait", "text": "Drogon est noir et se perche sur l'épaule de Daenerys.", "quote": "Drogon le noir sur l’épaule"},
-  {"subject": "viserion", "type": "trait", "text": "Viserion est pâle, aux ailes couleur de crème.", "quote": "Viserion le pâle l’éventait par ses battements d’ailes couleur de crème"},
-  {"subject": "rhaegal", "type": "trait", "text": "Rhaegal est vert, aux yeux d'or liquide et aux dents comme des aiguilles noires.", "quote": "Rhaegal le vert dardait sur l’étranger ses prunelles d’or liquide"}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Daenerys a quinze ans ; elle a mis au monde un enfant, allumé le bûcher d'un khal et traversé la mer Dothrak et le désert rouge.",
+   "quote": "Je n’ai certes que quinze ans..., mais je suis aussi vieille que les sorcières du dosh khaleen"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle ne désire que le château rouge de Port-Réal et réclame aux grands de Qarth épées et navires pour reconquérir ce qui lui revient.",
+   "quote": "qu’ils me donnent épées et navires pour reconquérir ce à quoi j’ai droit"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle se défie des mages à cause de Mirri Maz Duur, et ne veut pas réduire Port-Réal en cendres mais en faire un royaume florissant.",
+   "quote": "Mirri Maz Duur l’avait aigrie contre les manieurs de sortilèges."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Accepte l'hospitalité de Xaro, où une aile entière du palais lui est réservée avec jardins, bassin et dragons surveillés par ses sang-coureurs.",
+   "quote": "Daenerys s’en vit abandonner une aile entière."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Envoie Rakharo explorer les autres quartiers et ser Jorah s'informer des navires à quai, en espérant un capitaine de Westeros pour les ramener chez eux.",
+   "quote": "Va visiter les autres quartiers, Rakharo, et rapporte-moi ce que tu auras découvert."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle estime que ses dragons ne suffiront pas à conquérir seuls les Sept Couronnes et que son khalasar est trop petit.",
+   "quote": "Ses dragons eux-mêmes ne pourraient suffire à la tâche."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Apprend la mort du roi Robert et juge que tout est changé, les Sept Couronnes se disloquant comme le khalasar de Drogo.",
+   "quote": "Tout est changé."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Daenerys, Robert lui avait envoyé du vin empoisonné pour la tuer, ainsi que son fils à naître.",
+   "quote": "Il m’avait envoyé du vin empoisonné"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "rumeur",
+   "text": "Daenerys pense que Jorah voit en elle tantôt une enfant à protéger, tantôt une femme avec qui il aimerait coucher, mais rarement sa reine.",
+   "quote": "Il voit en moi tantôt une enfant qu’il doit protéger, tantôt une femme avec qui il aimerait coucher"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "trait",
+   "text": "Ser Jorah a troqué le costume dothrak pour plates et mailles ; son surcot vert sombre arbore l'ours noir des Mormont.",
+   "quote": "Son surcot vert sombre arborait en noir l’ours de la maison Mormont"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Met Daenerys en garde contre Pyat Pree et Xaro, puis contre Quaithe, et lui rappelle qu'il lui faut une flotte, de l'or, des armées et des alliances.",
+   "quote": "Votre Grâce ferait bien d’éviter ces deux individus."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Il craint que l'Usurpateur ne tue Daenerys si elle retourne à Westeros, et préfère rester auprès d'elle plutôt que de chercher un navire.",
+   "quote": "Ma place est ici même, à vos côtés."
+  },
+  {
+   "subject": "pyat-pree",
+   "type": "trait",
+   "text": "Conjurateur de Qarth aux lèvres bleues d'ombre-du-soir, qui promet à Daenerys une audience chez les Nonmourants et lui donne une fiole d'onguent pour voir les esprits de l'air.",
+   "quote": "se gorger d’ombre-du-soir jusqu’à s’en bleuir la bouche"
+  },
+  {
+   "subject": "pyat-pree",
+   "type": "événement",
+   "text": "Invite Daenerys à la demeure des Nonmourants pour l'abreuver de science et de vérité.",
+   "quote": "Daignez m’accompagner à la demeure des Nonmourants"
+  },
+  {
+   "subject": "xaro-xhoan-daxos",
+   "type": "trait",
+   "text": "Prince marchand de Qarth, languide, chauve et paré d'un nez en métal serti de pierres ; il offre l'hospitalité de son palais à Daenerys.",
+   "quote": "Aussi languide qu’élégant, Xaro portait sous sa calvitie un grand bec de nez serti de rubis"
+  },
+  {
+   "subject": "xaro-xhoan-daxos",
+   "type": "rumeur",
+   "text": "Selon Xaro, les mages de Qarth ont été puissants jadis mais sont aujourd'hui comiques, et leurs dons deviendront poussière ; il affirme que les Treize couronneront Daenerys.",
+   "quote": "Les Treize couronneront son adorable tête de jade noir et d’opales de feu."
+  },
+  {
+   "subject": "quaithe",
+   "type": "événement",
+   "text": "Quaithe, masquée de laque rouge, avertit Daenerys de se méfier de tous, car ses dragons déchaîneront la convoitise.",
+   "quote": "Ils viendront nuit et jour voir les prodiges renés au monde, et cette vue déchaînera leur convoitise."
+  },
+  {
+   "subject": "quhuru-mo",
+   "type": "trait",
+   "text": "Capitaine de La Brise Cannelle, venu de Grand-Banian aux îles d'Été, vêtu d'un manteau de plumes vertes et jaunes ; il parle le valyrien des Cités libres.",
+   "quote": "Quhuru Mo, capitaine de La Brise Cannelle , originaire de Grand-Banian"
+  },
+  {
+   "subject": "quhuru-mo",
+   "type": "événement",
+   "text": "Apporte à Daenerys la nouvelle de la mort de Robert, et dit avoir vu des dragons ; il repart vers l'est, pour la mer de Jade.",
+   "quote": "J’ai vu des dragons."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon les rumeurs de Villevieille, Robert est mort éventré par un sanglier lors d'une chasse ; d'autres disent qu'il a été trahi par sa reine, son frère ou sa Main.",
+   "quote": "Eventré par un sanglier monstrueux lors d’une chasse dans le Bois-du-Roi"
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon Quhuru Mo, le roi Joffrey règne mais ce sont les Lannister qui gouvernent ; les frères de Robert auraient fui Port-Réal pour revendiquer la couronne.",
+   "quote": "le roi Joffrey règne, mais les Lannister gouvernent"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Quhuru Mo, lord Stark, Main du roi, croupit en prison sous l'inculpation de félonie ; ser Jorah juge cela invraisemblable.",
+   "quote": "Il croupit en prison sous l’inculpation de félonie."
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "statut",
+   "text": "Selon Daenerys, Viserys est mort, couronné d'or en fusion par Khal Drogo.",
+   "quote": "Couronné d’or en fusion par Khal Drogo, mon seigneur et maître."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Khal Drogo n'est plus de ce monde ; son khalasar s'est dispersé à sa mort.",
+   "quote": "S’il avait vécu, le soleil étoilé de ses jours aurait mené le khalasar par-delà les flots vénéneux"
+  },
+  {
+   "subject": "drogon",
+   "type": "trait",
+   "text": "Drogon est noir et se perche sur l'épaule de Daenerys.",
+   "quote": "Drogon le noir sur l’épaule"
+  },
+  {
+   "subject": "viserion",
+   "type": "trait",
+   "text": "Viserion est pâle, aux ailes couleur de crème.",
+   "quote": "Viserion le pâle l’éventait par ses battements d’ailes couleur de crème"
+  },
+  {
+   "subject": "rhaegal",
+   "type": "trait",
+   "text": "Rhaegal est vert, aux yeux d'or liquide et aux dents comme des aiguilles noires.",
+   "quote": "Rhaegal le vert dardait sur l’étranger ses prunelles d’or liquide"
+  }
  ],
  "houses": [
-  {"id": "mormont", "fact": "Les armes des Mormont sont un ours noir dressé sur ses pattes arrière.", "quote": "Son surcot vert sombre arborait en noir l’ours de la maison Mormont"},
-  {"id": "targaryen", "fact": "Daenerys se dit du sang du dragon et pense que Viserys, le dernier roi de sa maison, était fou.", "quote": "Bel et bien mien est le sang du dragon."}
+  {
+   "id": "mormont",
+   "fact": "Les armes des Mormont sont un ours noir dressé sur ses pattes arrière.",
+   "quote": "Son surcot vert sombre arborait en noir l’ours de la maison Mormont"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Daenerys se dit du sang du dragon et pense que Viserys, le dernier roi de sa maison, était fou.",
+   "quote": "Bel et bien mien est le sang du dragon."
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Daenerys croit que l'étoile sanglante, la comète, l'a conduite à Qarth pour une raison.", "quote": "Ce n’est pas sans motif que l’étoile sanglante m’a conduite à Qarth."}
+  {
+   "text": "Daenerys croit que l'étoile sanglante, la comète, l'a conduite à Qarth pour une raison.",
+   "quote": "Ce n’est pas sans motif que l’étoile sanglante m’a conduite à Qarth."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "daenerys-targaryen",
+   "rel": "conjoint",
+   "b": "khal-drogo",
+   "note": "veuve",
+   "text": "Khal Drogo est le défunt époux de Daenerys.",
+   "quote": "Je n’ai certes que quinze ans..., mais je suis aussi vieille que les sorcières du dosh khaleen"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère mort de Daenerys.",
+   "quote": "Je n’ai certes que quinze ans..., mais je suis aussi vieille que les sorcières du dosh khaleen"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "rhaegar",
+   "text": "Rhaegar est le frère mort de Daenerys.",
+   "quote": "Je n’ai certes que quinze ans..., mais je suis aussi vieille que les sorcières du dosh khaleen"
+  }
+ ]
 }

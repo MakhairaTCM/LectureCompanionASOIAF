@@ -693,5 +693,71 @@
    "text": "L'écuyer Ned de lord Béric se nomme Edric Dayne, sire des Météores.",
    "quote": "Je suis Edric Dayne"
   }
+ ],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Eddard est le père d'Arya.",
+   "quote": "Mon père avait de l'honneur"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Catelyn est la mère d'Arya.",
+   "quote": "Nous l'emmenons à Vivesaigues, auprès de sa mère."
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Robb est le frère d'Arya.",
+   "quote": "Nous l'emmenons à Vivesaigues, auprès de sa mère."
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Sansa est la sœur d'Arya.",
+   "quote": "Mon père avait de l'honneur"
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Jon est le frère bâtard d'Arya.",
+   "quote": "Il fallait à tout prix qu'elle se rappelle, Wylla"
+  },
+  {
+   "a": "wylla",
+   "rel": "parent",
+   "b": "jon-snow",
+   "rumeur": true,
+   "text": "Selon Ned, Wylla est la mère de Jon Snow.",
+   "quote": "La mère de Jon Snow."
+  },
+  {
+   "a": "ashara-dayne",
+   "rel": "fratrie",
+   "b": "arthur-dayne",
+   "text": "Ashara est la sœur de ser Arthur Dayne.",
+   "quote": "Lady Ashara était ma tante."
+  },
+  {
+   "a": "brandon-stark",
+   "rel": "fratrie",
+   "b": "eddard-stark",
+   "text": "Brandon est le frère aîné d'Eddard.",
+   "quote": "votre père et lady Ashara s'étaient épris l'un de l'autre"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Nous l'emmenons à Vivesaigues, auprès de sa mère."
+  }
  ]
 }

@@ -7,99 +7,647 @@
  "summary_short": "À Vivesaigues, Catelyn assiste aux funérailles fluviales de lord Hoster, puis apprend de Robb le mariage de Sansa avec Tyrion Lannister. Lothar Frey annonce l'incendie de Winterfell et impose à Edmure un mariage immédiat avec Roslin Frey.",
  "summary": "Le corps de lord Hoster Tully est confié à la rivière sur un esquif, et Edmure, devenu seigneur de Vivesaigues, rate à deux reprises la flèche enflammée avant que ser Brynden n'embrase la voile. Catelyn, qui n'a pas osé dire à Edmure que le dernier mot de leur père était « Chanvrine », lui a menti pour le consoler. Lothar Frey, arrivé des Jumeaux avec Walder Rivers, demande une audience à Robb et à sa jeune reine. Robb confie ensuite à sa mère sa détresse après la défaite de Sombreval, puis lui apprend que Sansa a été mariée à Tyrion Lannister. Catelyn lui conseille d'envisager de plier le genou devant les Lannister, mais Robb refuse avec colère. Au souper, Lothar rapporte une lettre de ses neveux : Winterfell a été incendié, ser Rodrik est mort et les survivants ont été menés à Fort-Terreur. Il transmet aussi la réponse de lord Walder : celui-ci acceptera le mariage et renouvellera sa féauté si Robb lui présente ses excuses en personne, et il propose Roslin pour Edmure, aussitôt. Edmure proteste, puis Catelyn le presse d'accepter, et il finit par consentir à épouser Roslin à titre de réparations.",
  "locations": [
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "principal", "precision": "exacte", "quote": "la bannière de Vivesaigues"},
-  {"place_id": "bois-sacre-de-vivesaigues", "name": "le bois sacré", "role": "principal", "precision": "exacte", "quote": "vers le bois sacré"},
-  {"place_id": "culbute", "name": "la Culbute", "role": "mentionné", "precision": "exacte", "quote": "la vive et sauvage Culbute"},
-  {"place_id": "la-ruffurque", "name": "la Ruffurque", "role": "mentionné", "precision": "exacte", "quote": "dans le large flanc de la Ruffurque"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "mentionné", "precision": "exacte", "quote": "venu apporter des Jumeaux la réponse tant attendue"},
-  {"place_id": "sombreval", "name": "Sombreval", "role": "mentionné", "precision": "exacte", "quote": "s'étaient fait battre à Sombreval par lord Randyll Tarly"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Winterfell a été incendié."},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "ils se trouvent actuellement à Fort-Terreur"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "ainsi que Moat Cailin"},
-  {"place_id": "moulin-de-pierre", "name": "le Moulin-de-pierre", "role": "mentionné", "precision": "exacte", "quote": "louer la victoire d'Edmure au Moulin-de-pierre"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Et, de Port-Réal, rien non plus"}
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "la bannière de Vivesaigues"
+  },
+  {
+   "place_id": "bois-sacre-de-vivesaigues",
+   "name": "le bois sacré",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "vers le bois sacré"
+  },
+  {
+   "place_id": "culbute",
+   "name": "la Culbute",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la vive et sauvage Culbute"
+  },
+  {
+   "place_id": "la-ruffurque",
+   "name": "la Ruffurque",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans le large flanc de la Ruffurque"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "venu apporter des Jumeaux la réponse tant attendue"
+  },
+  {
+   "place_id": "sombreval",
+   "name": "Sombreval",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "s'étaient fait battre à Sombreval par lord Randyll Tarly"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Winterfell a été incendié."
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ils se trouvent actuellement à Fort-Terreur"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ainsi que Moat Cailin"
+  },
+  {
+   "place_id": "moulin-de-pierre",
+   "name": "le Moulin-de-pierre",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "louer la victoire d'Edmure au Moulin-de-pierre"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Et, de Port-Réal, rien non plus"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, fille de lord Hoster, mère de Robb"},
-  {"id": "hoster-tully", "name": "lord Hoster", "present": true, "role": "défunt, confié à la rivière"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "roi du Nord, suzerain de Hoster"},
-  {"id": "edmure", "name": "Edmure", "present": true, "role": "nouveau seigneur de Vivesaigues"},
-  {"id": "brynden-tully", "name": "ser Brynden", "present": true, "role": "oncle de Catelyn, le Silure"},
-  {"id": "jeyne-westerling", "name": "Jeyne", "present": true, "role": "jeune reine, épouse de Robb"},
-  {"id": "rollam-westerling", "name": "Rollam", "present": true, "role": "écuyer, beau-frère de Robb"},
-  {"id": "raynald-westerling", "name": "ser Raynald", "present": true, "role": "porte-étendard, beau-frère de Robb"},
-  {"id": "lothar-frey", "name": "Lothar Frey le Boiteux", "present": true, "role": "émissaire de lord Walder Frey"},
-  {"id": "walder-rivers", "name": "Walder Rivers", "present": true, "role": "bâtard de lord Walder, chef de l'escorte"},
-  {"id": "jason-mallister", "name": "Jason Mallister", "present": true, "role": "l'un des sept qui poussent la barque funéraire"},
-  {"id": "lord-nerbosc", "name": "Tytos Nerbosc", "present": true, "role": "l'un des sept qui poussent la barque funéraire"},
-  {"id": "jonos-bracken", "name": "lord Bracken", "present": true, "role": "l'un des sept qui poussent la barque funéraire"},
-  {"id": "marq-piper", "name": "ser Marq Piper", "present": true, "role": "l'un des sept qui poussent la barque funéraire"},
-  {"id": "walder-frey", "name": "lord Walder Frey", "present": false, "role": "sire du Pont, dont émane l'offre de mariage"},
-  {"id": "roslin-frey", "name": "Roslin", "present": false, "role": "fille de lord Walder proposée à Edmure"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "fille de Catelyn, mariée à Tyrion"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": false, "role": "le Lutin, époux de Sansa"},
-  {"id": "jaime-lannister", "name": "le Régicide", "present": false, "role": "libéré par Catelyn"},
-  {"id": "brienne-de-torth", "name": "Brienne", "present": false, "role": "escorte de Jaime vers Port-Réal"},
-  {"id": "cleos-frey", "name": "ser Cleos", "present": false, "role": "chargé de prévenir Catelyn de l'échange"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "sœur de Catelyn, sans réponse"},
-  {"id": "robett-glover", "name": "Robett Glover", "present": false, "role": "défait à Sombreval puis capturé"},
-  {"id": "helman-tallhart", "name": "ser Helman Tallhart", "present": false, "role": "défait à Sombreval"},
-  {"id": "randyll-tarly", "name": "lord Randyll Tarly", "present": false, "role": "vainqueur de Sombreval"},
-  {"id": "martyn-lannister", "name": "Martyn Lannister", "present": false, "role": "prisonnier de Robb"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": false, "role": "accusé d'avoir livré Winterfell aux flammes"},
-  {"id": "ser-rodrik", "name": "ser Rodrik Cassel", "present": false, "role": "gouverneur de Winterfell"},
-  {"id": "ramsay", "name": "Ramsay Snow", "present": false, "role": "bâtard de lord Bolton"},
-  {"id": "petits-fils-walder-frey", "name": "Walder et Walder", "present": false, "role": "pupilles de Catelyn, auteurs d'une lettre"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, fille de lord Hoster, mère de Robb"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": true,
+   "role": "défunt, confié à la rivière"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "roi du Nord, suzerain de Hoster"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": true,
+   "role": "nouveau seigneur de Vivesaigues"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "ser Brynden",
+   "present": true,
+   "role": "oncle de Catelyn, le Silure"
+  },
+  {
+   "id": "jeyne-westerling",
+   "name": "Jeyne",
+   "present": true,
+   "role": "jeune reine, épouse de Robb"
+  },
+  {
+   "id": "rollam-westerling",
+   "name": "Rollam",
+   "present": true,
+   "role": "écuyer, beau-frère de Robb"
+  },
+  {
+   "id": "raynald-westerling",
+   "name": "ser Raynald",
+   "present": true,
+   "role": "porte-étendard, beau-frère de Robb"
+  },
+  {
+   "id": "lothar-frey",
+   "name": "Lothar Frey le Boiteux",
+   "present": true,
+   "role": "émissaire de lord Walder Frey"
+  },
+  {
+   "id": "walder-rivers",
+   "name": "Walder Rivers",
+   "present": true,
+   "role": "bâtard de lord Walder, chef de l'escorte"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "Jason Mallister",
+   "present": true,
+   "role": "l'un des sept qui poussent la barque funéraire"
+  },
+  {
+   "id": "lord-nerbosc",
+   "name": "Tytos Nerbosc",
+   "present": true,
+   "role": "l'un des sept qui poussent la barque funéraire"
+  },
+  {
+   "id": "jonos-bracken",
+   "name": "lord Bracken",
+   "present": true,
+   "role": "l'un des sept qui poussent la barque funéraire"
+  },
+  {
+   "id": "marq-piper",
+   "name": "ser Marq Piper",
+   "present": true,
+   "role": "l'un des sept qui poussent la barque funéraire"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder Frey",
+   "present": false,
+   "role": "sire du Pont, dont émane l'offre de mariage"
+  },
+  {
+   "id": "roslin-frey",
+   "name": "Roslin",
+   "present": false,
+   "role": "fille de lord Walder proposée à Edmure"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "fille de Catelyn, mariée à Tyrion"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": false,
+   "role": "le Lutin, époux de Sansa"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "libéré par Catelyn"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": false,
+   "role": "escorte de Jaime vers Port-Réal"
+  },
+  {
+   "id": "cleos-frey",
+   "name": "ser Cleos",
+   "present": false,
+   "role": "chargé de prévenir Catelyn de l'échange"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn, sans réponse"
+  },
+  {
+   "id": "robett-glover",
+   "name": "Robett Glover",
+   "present": false,
+   "role": "défait à Sombreval puis capturé"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "ser Helman Tallhart",
+   "present": false,
+   "role": "défait à Sombreval"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Randyll Tarly",
+   "present": false,
+   "role": "vainqueur de Sombreval"
+  },
+  {
+   "id": "martyn-lannister",
+   "name": "Martyn Lannister",
+   "present": false,
+   "role": "prisonnier de Robb"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "accusé d'avoir livré Winterfell aux flammes"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik Cassel",
+   "present": false,
+   "role": "gouverneur de Winterfell"
+  },
+  {
+   "id": "ramsay",
+   "name": "Ramsay Snow",
+   "present": false,
+   "role": "bâtard de lord Bolton"
+  },
+  {
+   "id": "petits-fils-walder-frey",
+   "name": "Walder et Walder",
+   "present": false,
+   "role": "pupilles de Catelyn, auteurs d'une lettre"
+  }
  ],
  "facts": [
-  {"subject": "hoster-tully", "type": "événement", "text": "Mort après une longue agonie de consomption, il est déposé en armure sur un esquif, bouclier, cor et épée de bois à ses côtés, et confié à la rivière selon la tradition des Tully ; une flèche enflammée allume la voile.", "quote": "Les Tully tiraient leurs forces de la rivière"},
-  {"subject": "hoster-tully", "type": "événement", "text": "Son dernier mot a été « Chanvrine ».", "quote": "Le dernier mot de lord Hoster avait été « Chanvrine »"},
-  {"subject": "edmure", "type": "statut", "text": "Il est désormais lord Edmure, seigneur de Vivesaigues, entouré de chevaliers qui lui promettent leur féauté.", "quote": "lord Edmure à présent pour de bon"},
-  {"subject": "edmure", "type": "événement", "text": "Il manque deux fois sa cible en tirant la flèche funéraire ; un tir plus long manque la voile de peu, avant que son oncle ne réussisse.", "quote": "Raté de peu, d'un empan tout au plus, mais raté quand même."},
-  {"subject": "edmure", "type": "trait", "text": "Ivre la veille, il pleure de n'avoir pas veillé son père au lieu de partir se battre sur les gués, et demande à Catelyn si lord Hoster a parlé de lui.", "quote": "Jamais il n'aurait dû partir se battre sur les gués"},
-  {"subject": "edmure", "type": "événement", "text": "Furieux de l'envoi d'un estropié et d'un bâtard par lord Walder, il a toutefois reçu les Frey avec courtoisie et a prié ser Desmond Grell de s'effacer pour laisser Lothar partager l'honneur de pousser la barque.", "quote": "Le vieux Walder mériterait d'être écorché et équarri !"},
-  {"subject": "edmure", "type": "événement", "text": "Il refuse d'abord le mariage imposé, puis accepte d'épouser la fille de Walder Frey à titre de réparations de son exploit des gués.", "quote": "Très bien, j'épouserai la fille."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle ment à Edmure en lui disant que lord Hoster a chuchoté son nom, pour ne pas lui révéler le dernier mot de leur père.", "quote": "Il a chuchoté ton nom"},
-  {"subject": "catelyn-stark", "type": "statut", "text": "Lysa n'a pas répondu à sa lettre et Port-Réal reste muet ; elle espère que Brienne a atteint la ville avec ser Cleos et son prisonnier, et que ses filles lui seront rendues.", "quote": "Lysa n'avait même pas daigné répondre à sa lettre."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle dit à Robb avoir relâché Jaime pour sauver Sansa et Arya, et avoir aussi espéré acheter la paix ; elle lui conseille d'envisager de plier le genou, ce qu'il refuse, et leur querelle manque de la conduire à le gifler.", "quote": "J'ai relâché Jaime pour sauver Sansa... et Arya, si elle est toujours en vie."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Au souper, elle presse Edmure d'accepter le mariage avec Roslin, car sans lui la cause de Robb est perdue.", "quote": "Sans ce mariage, la cause de Robb est perdue."},
-  {"subject": "robb-stark", "type": "statut", "text": "Il se dit vainqueur de toutes les batailles mais en train de perdre la guerre ; il dit Winterfell et Moat Cailin aux mains des Fer-nés et pleure Père, Bran, Rickon, peut-être Arya.", "quote": "J'ai remporté chaque bataille, et voilà pourtant que je suis en train de perdre la guerre"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il apprend que Robett Glover et ser Helman Tallhart ont été battus à Sombreval par lord Randyll Tarly, soit un tiers de son infanterie perdu ; il compte échanger Robett, capturé ensuite, contre Martyn Lannister.", "quote": "Un tiers de mon infanterie..., perdu pour Sombreval ?"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il regrette de ne pas avoir échangé le Régicide contre Sansa plus tôt, et apprend par un oiseau que Sansa a été mariée à Tyrion Lannister.", "quote": "J'aurais dû troquer le Régicide contre Sansa dès le jour où vous m'en pressiez si instamment"},
-  {"subject": "robb-stark", "type": "trait", "text": "Il refuse tout hommage aux Lannister, et dit que les Lannister ont tué son père.", "quote": "Les Lannister ont tué mon père."},
-  {"subject": "robb-stark", "type": "événement", "text": "Il accepte de présenter personnellement ses excuses à lord Walder, et dit devoir retourner dans le Nord.", "quote": "Il me faut retourner dans le Nord."},
-  {"subject": "robb-stark", "type": "relation", "text": "Il a pour beaux-frères le petit écuyer Rollam et le porte-étendard ser Raynald, avec lesquels il se détend davantage qu'avec les autres.", "quote": "ses beaux-frères, le petit écuyer Rollam et le porte-étendard ser Raynald"},
-  {"subject": "brynden-tully", "type": "événement", "text": "Il embrase d'un seul tir la voile de la barque de lord Hoster, après avoir proposé de tirer à la place d'Edmure ; il rappelle que Hoster avait aussi manqué sa première flèche.", "quote": "« Vite », dit ser Brynden."},
-  {"subject": "brynden-tully", "type": "statut", "text": "Il note que lord Walder n'a pas oublié que le royaume est en guerre et que les offres successives ne peuvent attendre.", "quote": "Lord Walder aurait-il oublié que nous sommes en guerre ?"},
-  {"subject": "jeyne-westerling", "type": "statut", "text": "Elle est la jeune reine, épouse de Robb, et déplore de n'avoir pu connaître lord Hoster ; elle et ses frères Rollam et Raynald se retirent avant que Lothar n'aborde l'affaire.", "quote": "Lord Hoster avait l'air aussi noble qu'un roi, madame"},
-  {"subject": "lothar-frey", "type": "trait", "text": "Rondouillard, d'une trentaine d'années, aux yeux très rapprochés, à la barbe en pointe et aux cheveux noirs tirebouchonnés ; jambe déjetée de naissance, d'où son surnom, et intendant de son père depuis douze ans.", "quote": "Rondouillard et âgé de quelque trente-cinq ans"},
-  {"subject": "lothar-frey", "type": "événement", "text": "Il apporte des Jumeaux la réponse de lord Walder et demande audience dès le soir ; il se montre courtois, loue la victoire d'Edmure et la justice rendue à Rickard Karstark.", "quote": "nous accorder audience dès ce soir"},
-  {"subject": "lothar-frey", "type": "rumeur", "text": "Selon Lothar, une lettre des petits-fils de lord Walder rapporte que Theon Greyjoy, voyant sa proie lui échapper, a livré Winterfell aux flammes ; ser Rodrik a été tué et de nombreux gens passés au fil de l'épée.", "quote": "Theon Greyjoy l'a livrée aux flammes"},
-  {"subject": "lothar-frey", "type": "rumeur", "text": "Selon Lothar, le fils de lord Bolton a sauvé les femmes et les enfants de Winterfell et les a ramenés en sécurité à Fort-Terreur ; il ignore le sort de Theon.", "quote": "c'est ce bâtard de Bolton qui a sauvé les femmes de Winterfell"},
-  {"subject": "walder-rivers", "type": "trait", "text": "Aîné des bâtards de lord Walder, grave et grisonnant, il commande quarante soldats montés et a une réputation de guerrier redoutable ; il se montre brusque, au museau soupçonneux.", "quote": "Quarante soldats montés l'escortaient, commandés par Walder Rivers"},
-  {"subject": "walder-frey", "type": "statut", "text": "Selon Catelyn, il est sire du Pont, veuf de sept femmes et en possession d'une huitième ; Hoster l'appelait Sire Tardif. Lothar dit qu'il a plus de quatre-vingt-dix ans.", "quote": "Il a plus de quatre-vingt-dix ans"},
-  {"subject": "walder-frey", "type": "rumeur", "text": "Selon Lothar, lord Walder consent à un nouveau mariage scellant l'alliance et renouvellera sa féauté au roi du Nord à condition que Robb lui présente ses excuses en face pour l'outrage fait à la maison Frey.", "quote": "à condition toutefois que Sa Majesté lui présente personnellement, face à face, ses excuses"},
-  {"subject": "roslin-frey", "type": "rumeur", "text": "Selon Lothar, Roslin a seize ans, est la plus jeune fille de la sixième épouse de lord Walder, lady Bethany de la maison Rosby, a un caractère aimable et des dons de musicienne ; elle est proposée à Edmure pour un mariage immédiat.", "quote": "lady Roslin, âgée de seize ans"},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle a été mariée à Tyrion Lannister devant un septon et revêtue d'un manteau écarlate ; Robb la dit héritière de Winterfell depuis la disparition de Bran et Rickon.", "quote": "Ils l'ont mariée à Tyrion Lannister."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Catelyn rappelle qu'il avait juré en présence de la Cour de rendre Sansa et Arya contre Jaime ; il épouse pourtant Sansa.", "quote": "Il avait juré de la rendre contre son frère"},
-  {"subject": "ser-rodrik", "type": "événement", "text": "Il est dit avoir été tué lors de la bataille de Winterfell, selon la lettre des petits-fils Frey.", "quote": "Votre gouverneur a été tué."},
-  {"subject": "ramsay", "type": "rumeur", "text": "Selon Robb, Ramsay Snow, bâtard de Roose Bolton, serait un monstre et un assassin mort en pleutre ; Lothar dit ne pouvoir se prononcer sur ces rapports contradictoires.", "quote": "Ramsay a péri en pleutre. Enfin, c'est ce qu'on m'a dit."},
-  {"subject": "petits-fils-walder-frey", "type": "statut", "text": "Les deux petits Frey, pupilles de Catelyn à Winterfell, ont assisté à la bataille et écrit à leur grand-père ; ils sont à Fort-Terreur.", "quote": "C'est Grand-Walder qui a rédigé la lettre, mais son cousin l'a signée aussi."},
-  {"subject": "jason-mallister", "type": "événement", "text": "Immergé jusqu'à la poitrine, il oriente la proue de la barque funéraire avec lord Nerbosc.", "quote": "Immergés jusqu'à la poitrine, Jason Mallister et Tytos Nerbosc orientaient la proue."},
-  {"subject": "robett-glover", "type": "événement", "text": "Rescapé des combats de Sombreval, il a été capturé peu après près de la grand-route.", "quote": "Rescapé des combats, Robett s'était fait capturer peu après"},
-  {"subject": "martyn-lannister", "type": "relation", "text": "Fils de ser Kevan, jumeau de Willem, tué par lord Karstark ; Robb a triplé sa garde.", "quote": "Fils de ser Kevan, Martyn était le jumeau du Willem massacré par lord Karstark."}
+  {
+   "subject": "hoster-tully",
+   "type": "événement",
+   "text": "Mort après une longue agonie de consomption, il est déposé en armure sur un esquif, bouclier, cor et épée de bois à ses côtés, et confié à la rivière selon la tradition des Tully ; une flèche enflammée allume la voile.",
+   "quote": "Les Tully tiraient leurs forces de la rivière"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "événement",
+   "text": "Son dernier mot a été « Chanvrine ».",
+   "quote": "Le dernier mot de lord Hoster avait été « Chanvrine »"
+  },
+  {
+   "subject": "edmure",
+   "type": "statut",
+   "text": "Il est désormais lord Edmure, seigneur de Vivesaigues, entouré de chevaliers qui lui promettent leur féauté.",
+   "quote": "lord Edmure à présent pour de bon"
+  },
+  {
+   "subject": "edmure",
+   "type": "événement",
+   "text": "Il manque deux fois sa cible en tirant la flèche funéraire ; un tir plus long manque la voile de peu, avant que son oncle ne réussisse.",
+   "quote": "Raté de peu, d'un empan tout au plus, mais raté quand même."
+  },
+  {
+   "subject": "edmure",
+   "type": "trait",
+   "text": "Ivre la veille, il pleure de n'avoir pas veillé son père au lieu de partir se battre sur les gués, et demande à Catelyn si lord Hoster a parlé de lui.",
+   "quote": "Jamais il n'aurait dû partir se battre sur les gués"
+  },
+  {
+   "subject": "edmure",
+   "type": "événement",
+   "text": "Furieux de l'envoi d'un estropié et d'un bâtard par lord Walder, il a toutefois reçu les Frey avec courtoisie et a prié ser Desmond Grell de s'effacer pour laisser Lothar partager l'honneur de pousser la barque.",
+   "quote": "Le vieux Walder mériterait d'être écorché et équarri !"
+  },
+  {
+   "subject": "edmure",
+   "type": "événement",
+   "text": "Il refuse d'abord le mariage imposé, puis accepte d'épouser la fille de Walder Frey à titre de réparations de son exploit des gués.",
+   "quote": "Très bien, j'épouserai la fille."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle ment à Edmure en lui disant que lord Hoster a chuchoté son nom, pour ne pas lui révéler le dernier mot de leur père.",
+   "quote": "Il a chuchoté ton nom"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Lysa n'a pas répondu à sa lettre et Port-Réal reste muet ; elle espère que Brienne a atteint la ville avec ser Cleos et son prisonnier, et que ses filles lui seront rendues.",
+   "quote": "Lysa n'avait même pas daigné répondre à sa lettre."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle dit à Robb avoir relâché Jaime pour sauver Sansa et Arya, et avoir aussi espéré acheter la paix ; elle lui conseille d'envisager de plier le genou, ce qu'il refuse, et leur querelle manque de la conduire à le gifler.",
+   "quote": "J'ai relâché Jaime pour sauver Sansa... et Arya, si elle est toujours en vie."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Au souper, elle presse Edmure d'accepter le mariage avec Roslin, car sans lui la cause de Robb est perdue.",
+   "quote": "Sans ce mariage, la cause de Robb est perdue."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il se dit vainqueur de toutes les batailles mais en train de perdre la guerre ; il dit Winterfell et Moat Cailin aux mains des Fer-nés et pleure Père, Bran, Rickon, peut-être Arya.",
+   "quote": "J'ai remporté chaque bataille, et voilà pourtant que je suis en train de perdre la guerre"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il apprend que Robett Glover et ser Helman Tallhart ont été battus à Sombreval par lord Randyll Tarly, soit un tiers de son infanterie perdu ; il compte échanger Robett, capturé ensuite, contre Martyn Lannister.",
+   "quote": "Un tiers de mon infanterie..., perdu pour Sombreval ?"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il regrette de ne pas avoir échangé le Régicide contre Sansa plus tôt, et apprend par un oiseau que Sansa a été mariée à Tyrion Lannister.",
+   "quote": "J'aurais dû troquer le Régicide contre Sansa dès le jour où vous m'en pressiez si instamment"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Il refuse tout hommage aux Lannister, et dit que les Lannister ont tué son père.",
+   "quote": "Les Lannister ont tué mon père."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il accepte de présenter personnellement ses excuses à lord Walder, et dit devoir retourner dans le Nord.",
+   "quote": "Il me faut retourner dans le Nord."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "relation",
+   "text": "Il a pour beaux-frères le petit écuyer Rollam et le porte-étendard ser Raynald, avec lesquels il se détend davantage qu'avec les autres.",
+   "quote": "ses beaux-frères, le petit écuyer Rollam et le porte-étendard ser Raynald"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "événement",
+   "text": "Il embrase d'un seul tir la voile de la barque de lord Hoster, après avoir proposé de tirer à la place d'Edmure ; il rappelle que Hoster avait aussi manqué sa première flèche.",
+   "quote": "« Vite », dit ser Brynden."
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "statut",
+   "text": "Il note que lord Walder n'a pas oublié que le royaume est en guerre et que les offres successives ne peuvent attendre.",
+   "quote": "Lord Walder aurait-il oublié que nous sommes en guerre ?"
+  },
+  {
+   "subject": "jeyne-westerling",
+   "type": "statut",
+   "text": "Elle est la jeune reine, épouse de Robb, et déplore de n'avoir pu connaître lord Hoster ; elle et ses frères Rollam et Raynald se retirent avant que Lothar n'aborde l'affaire.",
+   "quote": "Lord Hoster avait l'air aussi noble qu'un roi, madame"
+  },
+  {
+   "subject": "lothar-frey",
+   "type": "trait",
+   "text": "Rondouillard, d'une trentaine d'années, aux yeux très rapprochés, à la barbe en pointe et aux cheveux noirs tirebouchonnés ; jambe déjetée de naissance, d'où son surnom, et intendant de son père depuis douze ans.",
+   "quote": "Rondouillard et âgé de quelque trente-cinq ans"
+  },
+  {
+   "subject": "lothar-frey",
+   "type": "événement",
+   "text": "Il apporte des Jumeaux la réponse de lord Walder et demande audience dès le soir ; il se montre courtois, loue la victoire d'Edmure et la justice rendue à Rickard Karstark.",
+   "quote": "nous accorder audience dès ce soir"
+  },
+  {
+   "subject": "lothar-frey",
+   "type": "rumeur",
+   "text": "Selon Lothar, une lettre des petits-fils de lord Walder rapporte que Theon Greyjoy, voyant sa proie lui échapper, a livré Winterfell aux flammes ; ser Rodrik a été tué et de nombreux gens passés au fil de l'épée.",
+   "quote": "Theon Greyjoy l'a livrée aux flammes"
+  },
+  {
+   "subject": "lothar-frey",
+   "type": "rumeur",
+   "text": "Selon Lothar, le fils de lord Bolton a sauvé les femmes et les enfants de Winterfell et les a ramenés en sécurité à Fort-Terreur ; il ignore le sort de Theon.",
+   "quote": "c'est ce bâtard de Bolton qui a sauvé les femmes de Winterfell"
+  },
+  {
+   "subject": "walder-rivers",
+   "type": "trait",
+   "text": "Aîné des bâtards de lord Walder, grave et grisonnant, il commande quarante soldats montés et a une réputation de guerrier redoutable ; il se montre brusque, au museau soupçonneux.",
+   "quote": "Quarante soldats montés l'escortaient, commandés par Walder Rivers"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "statut",
+   "text": "Selon Catelyn, il est sire du Pont, veuf de sept femmes et en possession d'une huitième ; Hoster l'appelait Sire Tardif. Lothar dit qu'il a plus de quatre-vingt-dix ans.",
+   "quote": "Il a plus de quatre-vingt-dix ans"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "rumeur",
+   "text": "Selon Lothar, lord Walder consent à un nouveau mariage scellant l'alliance et renouvellera sa féauté au roi du Nord à condition que Robb lui présente ses excuses en face pour l'outrage fait à la maison Frey.",
+   "quote": "à condition toutefois que Sa Majesté lui présente personnellement, face à face, ses excuses"
+  },
+  {
+   "subject": "roslin-frey",
+   "type": "rumeur",
+   "text": "Selon Lothar, Roslin a seize ans, est la plus jeune fille de la sixième épouse de lord Walder, lady Bethany de la maison Rosby, a un caractère aimable et des dons de musicienne ; elle est proposée à Edmure pour un mariage immédiat.",
+   "quote": "lady Roslin, âgée de seize ans"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle a été mariée à Tyrion Lannister devant un septon et revêtue d'un manteau écarlate ; Robb la dit héritière de Winterfell depuis la disparition de Bran et Rickon.",
+   "quote": "Ils l'ont mariée à Tyrion Lannister."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Catelyn rappelle qu'il avait juré en présence de la Cour de rendre Sansa et Arya contre Jaime ; il épouse pourtant Sansa.",
+   "quote": "Il avait juré de la rendre contre son frère"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "Il est dit avoir été tué lors de la bataille de Winterfell, selon la lettre des petits-fils Frey.",
+   "quote": "Votre gouverneur a été tué."
+  },
+  {
+   "subject": "ramsay",
+   "type": "rumeur",
+   "text": "Selon Robb, Ramsay Snow, bâtard de Roose Bolton, serait un monstre et un assassin mort en pleutre ; Lothar dit ne pouvoir se prononcer sur ces rapports contradictoires.",
+   "quote": "Ramsay a péri en pleutre. Enfin, c'est ce qu'on m'a dit."
+  },
+  {
+   "subject": "petits-fils-walder-frey",
+   "type": "statut",
+   "text": "Les deux petits Frey, pupilles de Catelyn à Winterfell, ont assisté à la bataille et écrit à leur grand-père ; ils sont à Fort-Terreur.",
+   "quote": "C'est Grand-Walder qui a rédigé la lettre, mais son cousin l'a signée aussi."
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "événement",
+   "text": "Immergé jusqu'à la poitrine, il oriente la proue de la barque funéraire avec lord Nerbosc.",
+   "quote": "Immergés jusqu'à la poitrine, Jason Mallister et Tytos Nerbosc orientaient la proue."
+  },
+  {
+   "subject": "robett-glover",
+   "type": "événement",
+   "text": "Rescapé des combats de Sombreval, il a été capturé peu après près de la grand-route.",
+   "quote": "Rescapé des combats, Robett s'était fait capturer peu après"
+  },
+  {
+   "subject": "martyn-lannister",
+   "type": "relation",
+   "text": "Fils de ser Kevan, jumeau de Willem, tué par lord Karstark ; Robb a triplé sa garde.",
+   "quote": "Fils de ser Kevan, Martyn était le jumeau du Willem massacré par lord Karstark."
+  }
  ],
  "houses": [
-  {"id": "tully", "fact": "Les Tully confient leurs morts à la rivière ; leur emblème est une truite bondissante, et leur bannière est rouge et bleue.", "quote": "Une truite aux écailles de bronze et d'argent bondissait en haut du grand heaume"},
-  {"id": "frey", "fact": "Lord Walder, sire du Pont, a le titre de plus puissant vassal de Vivesaigues ; sa maison est jugée teigneuse et rongée d'envie par Catelyn.", "quote": "elle était le plus puissant vassal de Vivesaigues"}
+  {
+   "id": "tully",
+   "fact": "Les Tully confient leurs morts à la rivière ; leur emblème est une truite bondissante, et leur bannière est rouge et bleue.",
+   "quote": "Une truite aux écailles de bronze et d'argent bondissait en haut du grand heaume"
+  },
+  {
+   "id": "frey",
+   "fact": "Lord Walder, sire du Pont, a le titre de plus puissant vassal de Vivesaigues ; sa maison est jugée teigneuse et rongée d'envie par Catelyn.",
+   "quote": "elle était le plus puissant vassal de Vivesaigues"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "En voyant la barque disparaître, Catelyn croit entendre la voix de son père lui dire de guetter son retour.", "quote": "Guette mon retour, chaton"}
+  {
+   "text": "En voyant la barque disparaître, Catelyn croit entendre la voix de son père lui dire de guetter son retour.",
+   "quote": "Guette mon retour, chaton"
+  }
  ],
  "reader_inferences": [
-  {"text": "Le récit des petits-fils Frey transmis par Lothar sur le sort de Winterfell contredit ce que Robb croyait savoir de Ramsay ; l'issue du combat, Theon et la réalité du sauvetage restent incertains.", "subjects": ["ramsay", "theon-greyjoy"], "evidence": ["B3C35"], "note": "Le texte lui-même signale que les rapports sont trompeurs."}
+  {
+   "text": "Le récit des petits-fils Frey transmis par Lothar sur le sort de Winterfell contredit ce que Robb croyait savoir de Ramsay ; l'issue du combat, Theon et la réalité du sauvetage restent incertains.",
+   "subjects": [
+    "ramsay",
+    "theon-greyjoy"
+   ],
+   "evidence": [
+    "B3C35"
+   ],
+   "note": "Le texte lui-même signale que les rapports sont trompeurs."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Catelyn est la fille de lord Hoster.",
+   "quote": "Il a chuchoté ton nom"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "edmure",
+   "text": "Edmure est le fils de lord Hoster.",
+   "quote": "Jamais il n'aurait dû partir se battre sur les gués"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "edmure",
+   "text": "Catelyn et Edmure sont enfants de lord Hoster.",
+   "quote": "Il a chuchoté ton nom"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Lysa n'avait même pas daigné répondre à sa lettre."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "Sans ce mariage, la cause de Robb est perdue."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Sansa est la fille de Catelyn.",
+   "quote": "Lysa n'avait même pas daigné répondre à sa lettre."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb appelle Eddard son père.",
+   "quote": "Les Lannister ont tué mon père."
+  },
+  {
+   "a": "robb-stark",
+   "rel": "conjoint",
+   "b": "jeyne-westerling",
+   "text": "Jeyne est la jeune reine, épouse de Robb.",
+   "quote": "Lord Hoster avait l'air aussi noble qu'un roi, madame"
+  },
+  {
+   "a": "jeyne-westerling",
+   "rel": "fratrie",
+   "b": "rollam-westerling",
+   "text": "Rollam est le frère de Jeyne.",
+   "quote": "Lord Hoster avait l'air aussi noble qu'un roi, madame"
+  },
+  {
+   "a": "jeyne-westerling",
+   "rel": "fratrie",
+   "b": "raynald-westerling",
+   "text": "Ser Raynald est le frère de Jeyne.",
+   "quote": "Lord Hoster avait l'air aussi noble qu'un roi, madame"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "roslin-frey",
+   "text": "Roslin est une fille de lord Walder.",
+   "quote": "Il a plus de quatre-vingt-dix ans"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "walder-rivers",
+   "note": "bâtard",
+   "text": "Walder Rivers est un bâtard de lord Walder.",
+   "quote": "Quarante soldats montés l'escortaient, commandés par Walder Rivers"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "lothar-frey",
+   "text": "Lothar est le fils de lord Walder, dont il est l'intendant.",
+   "quote": "Rondouillard et âgé de quelque trente-cinq ans"
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "conjoint",
+   "b": "tyrion-lannister",
+   "text": "Sansa est mariée à Tyrion.",
+   "quote": "Ils l'ont mariée à Tyrion Lannister."
+  },
+  {
+   "a": "kevan-lannister",
+   "rel": "parent",
+   "b": "martyn-lannister",
+   "text": "Martyn est le fils de ser Kevan.",
+   "quote": "Fils de ser Kevan, Martyn était le jumeau du Willem massacré par lord Karstark."
+  },
+  {
+   "a": "martyn-lannister",
+   "rel": "fratrie",
+   "b": "willem-lannister",
+   "note": "jumeaux",
+   "text": "Martyn est le jumeau de Willem.",
+   "quote": "Fils de ser Kevan, Martyn était le jumeau du Willem massacré par lord Karstark."
+  },
+  {
+   "a": "roose-bolton",
+   "rel": "parent",
+   "b": "ramsay",
+   "note": "bâtard",
+   "text": "Ramsay Snow est le bâtard de Roose Bolton.",
+   "quote": "Ramsay a péri en pleutre. Enfin, c'est ce qu'on m'a dit."
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "fratrie",
+   "b": "jaime-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "Il avait juré de la rendre contre son frère"
+  }
+ ]
 }

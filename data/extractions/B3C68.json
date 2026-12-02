@@ -717,5 +717,80 @@
  "houses": [],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "petyr-baelish",
+   "rel": "conjoint",
+   "b": "lysa",
+   "text": "Petyr et Lysa prononcent leurs vœux de mariage.",
+   "quote": "Ils prononcèrent donc leurs vœux dans l'heure"
+  },
+  {
+   "a": "oswell",
+   "rel": "parent",
+   "b": "osmund-potaunoir",
+   "text": "Osmund est le fils d'Oswell.",
+   "quote": "m'dame, elle a rencontré mes trois fils"
+  },
+  {
+   "a": "oswell",
+   "rel": "parent",
+   "b": "osfryd-potaunoir",
+   "text": "Osfryd est un des trois fils d'Oswell.",
+   "quote": "m'dame, elle a rencontré mes trois fils"
+  },
+  {
+   "a": "oswell",
+   "rel": "parent",
+   "b": "osney-potaunoir",
+   "text": "Osney est un des trois fils d'Oswell.",
+   "quote": "m'dame, elle a rencontré mes trois fils"
+  },
+  {
+   "a": "lysa",
+   "rel": "parent",
+   "b": "robert-arryn",
+   "text": "Robert est le fils de Lysa.",
+   "quote": "Tous mes bébés moururent, excepté Robert"
+  },
+  {
+   "a": "jon-arryn",
+   "rel": "conjoint",
+   "b": "lysa",
+   "note": "veuve",
+   "text": "Jon Arryn est le premier mari de Lysa, mort.",
+   "quote": "et par le faire grand argentier"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "lysa",
+   "text": "Hoster Tully est le père de Lysa.",
+   "quote": "Elle m'a aussi pris notre oncle, en partant."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Lord Eddard est le père de Sansa.",
+   "quote": "Lâchez-moi. Vous vous oubliez."
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "conjoint",
+   "b": "sansa-stark",
+   "text": "Tyrion est le mari de Sansa.",
+   "quote": "Lâchez-moi. Vous vous oubliez."
+  },
+  {
+   "a": "tommen-baratheon",
+   "rel": "fiance",
+   "b": "margaery-tyrell",
+   "rumeur": true,
+   "text": "Selon Petyr, Margaery épousera Tommen.",
+   "quote": "Margaery épousera Tommen."
+  }
+ ],
+ "identity_links": []
 }

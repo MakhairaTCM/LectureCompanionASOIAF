@@ -7,127 +7,739 @@
  "summary_short": "Au procès, Shae témoigne contre Tyrion, qui nie le meurtre de Joffrey et exige un duel judiciaire ; le prince Oberyn se propose comme son champion. Le combat contre Gregor Clegane tourne mal et Tyrion est reconduit aux culs-de-basse-fosse.",
  "summary": "À l'aube, Tyrion n'a pas d'appétit et hésite sur la conduite à tenir au dernier jour de son procès. Il est conduit à la salle du Trône, où Shae vient témoigner contre lui ; son récit déclenche les rires de la salle, que seul lord Tywin ne partage pas. Tyrion la fait écarter en promettant une confession, puis déclare qu'il est innocent de la mort de Joffrey et exige un duel judiciaire. Cersei annonce que ser Gregor Clegane sera le champion du roi défunt, et le prince Oberyn se propose pour défendre Tyrion. Lord Tywin décrète que l'affaire sera réglée le lendemain et quitte la salle, furieux. Le matin du combat, Oberyn s'arme en racontant à Tyrion le voyage de ses jeunes années à Castral Roc et le refus de lord Tywin de fiancer ses enfants, puis il suggère à Tyrion de l'accompagner à Dorne. Dans la cour, devant une foule nombreuse, Oberyn harcèle Gregor de sa pique en lui reprochant la mort d'Elia et de ses enfants. Il blesse gravement Gregor, mais celui-ci l'attrape et le met hors de combat à mains nues en lui arrachant l'aveu qu'il demandait. Tyrion considère que son champion l'a laissé tomber et il est reconduit aux culs-de-basse-fosse.",
  "locations": [
-  {"place_id": "cellule-de-tyrion", "name": "la cellule de tour de Tyrion", "role": "principal", "precision": "exacte", "quote": "Après avoir réintégré sa cellule de tour"},
-  {"place_id": "salle-du-trone", "name": "la salle du Trône", "role": "principal", "precision": "exacte", "quote": "Dans la salle du Trône, chevaliers et menus seigneurs"},
-  {"place_id": "poste-exterieur", "name": "le poste extérieur", "role": "principal", "precision": "exacte", "quote": "Le poste extérieur avait été choisi pour lieu du combat."},
-  {"place_id": "tour-de-la-main", "name": "la tour de la Main", "role": "mentionné", "precision": "exacte", "quote": "Une tribune avait été dressée près de la tour de la Main"},
-  {"place_id": "culs-de-basse-fosse", "name": "les culs-de-basse-fosse", "role": "destination", "precision": "exacte", "quote": "On me relègue aux culs-de-basse-fosse"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Il est rentré à Port-Réal avant-hier soir"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Il fait fichtrement froid, sur le Mur"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "souvenir", "precision": "exacte", "quote": "lors de son séjour à Châteaunoir"},
-  {"place_id": "verfurque", "name": "la Verfurque", "role": "souvenir", "precision": "exacte", "quote": "Mais le Lutin m'a vue à la Verfurque"},
-  {"place_id": "cave-aux-cranes-de-dragons", "name": "là où on garde les crânes de dragons", "role": "souvenir", "precision": "zone", "note": "Lieu évoqué par Shae dans son témoignage.", "quote": "là où c'est qu'on garde les crânes aux dragons"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "souvenir", "precision": "exacte", "quote": "pour finir, à Castral Roc"},
-  {"place_id": "meteores", "name": "les Météores", "role": "souvenir", "precision": "exacte", "quote": "nous conduisit aux Météores"},
-  {"place_id": "la-treille", "name": "La Treille", "role": "souvenir", "precision": "exacte", "quote": "à La Treille, à Villevieille"},
-  {"place_id": "villevieille", "name": "Villevieille", "role": "souvenir", "precision": "exacte", "quote": "C'est à Villevieille que nous apprîmes la mort de votre mère"},
-  {"place_id": "iles-bouclier", "name": "les îles Bouclier", "role": "souvenir", "precision": "zone", "quote": "aux îles Bouclier"},
-  {"place_id": "crakehall", "name": "Crakehall", "role": "souvenir", "precision": "exacte", "quote": "à Crakehall"},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "souvenir", "precision": "exacte", "quote": "Port-Lannis était le terme de notre voyage"},
-  {"place_id": "lancehelion", "name": "Lancehélion", "role": "mentionné", "precision": "exacte", "quote": "Peut-être me raccompagnerez-vous à Lancehélion"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "jeter feu et flamme à Hautjardin"},
-  {"place_id": "norvos", "name": "Norvos", "role": "mentionné", "precision": "exacte", "quote": "lady Mellario de Norvos"},
-  {"place_id": "castamere", "name": "Castamere", "role": "mentionné", "precision": "exacte", "quote": "aux Reyne de Castamere"},
-  {"place_id": "fossedragon", "name": "Fossedragon", "role": "mentionné", "precision": "exacte", "quote": "C'est à Fossedragon que nous aurions dû leur organiser ça"}
+  {
+   "place_id": "cellule-de-tyrion",
+   "name": "la cellule de tour de Tyrion",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Après avoir réintégré sa cellule de tour"
+  },
+  {
+   "place_id": "salle-du-trone",
+   "name": "la salle du Trône",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Dans la salle du Trône, chevaliers et menus seigneurs"
+  },
+  {
+   "place_id": "poste-exterieur",
+   "name": "le poste extérieur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Le poste extérieur avait été choisi pour lieu du combat."
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "la tour de la Main",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Une tribune avait été dressée près de la tour de la Main"
+  },
+  {
+   "place_id": "culs-de-basse-fosse",
+   "name": "les culs-de-basse-fosse",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "On me relègue aux culs-de-basse-fosse"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il est rentré à Port-Réal avant-hier soir"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il fait fichtrement froid, sur le Mur"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "lors de son séjour à Châteaunoir"
+  },
+  {
+   "place_id": "verfurque",
+   "name": "la Verfurque",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Mais le Lutin m'a vue à la Verfurque"
+  },
+  {
+   "place_id": "cave-aux-cranes-de-dragons",
+   "name": "là où on garde les crânes de dragons",
+   "role": "souvenir",
+   "precision": "zone",
+   "note": "Lieu évoqué par Shae dans son témoignage.",
+   "quote": "là où c'est qu'on garde les crânes aux dragons"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "pour finir, à Castral Roc"
+  },
+  {
+   "place_id": "meteores",
+   "name": "les Météores",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "nous conduisit aux Météores"
+  },
+  {
+   "place_id": "la-treille",
+   "name": "La Treille",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "à La Treille, à Villevieille"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "C'est à Villevieille que nous apprîmes la mort de votre mère"
+  },
+  {
+   "place_id": "iles-bouclier",
+   "name": "les îles Bouclier",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "aux îles Bouclier"
+  },
+  {
+   "place_id": "crakehall",
+   "name": "Crakehall",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "à Crakehall"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Port-Lannis était le terme de notre voyage"
+  },
+  {
+   "place_id": "lancehelion",
+   "name": "Lancehélion",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Peut-être me raccompagnerez-vous à Lancehélion"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jeter feu et flamme à Hautjardin"
+  },
+  {
+   "place_id": "norvos",
+   "name": "Norvos",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lady Mellario de Norvos"
+  },
+  {
+   "place_id": "castamere",
+   "name": "Castamere",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "aux Reyne de Castamere"
+  },
+  {
+   "place_id": "fossedragon",
+   "name": "Fossedragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "C'est à Fossedragon que nous aurions dû leur organiser ça"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "cellule-de-tyrion", "to": "culs-de-basse-fosse", "note": "Tyrion va à la salle du Trône, revient dans sa cellule, assiste Oberyn avant le duel dans la cour, puis est conduit aux culs-de-basse-fosse."},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "cellule-de-tyrion",
+  "to": "culs-de-basse-fosse",
+  "note": "Tyrion va à la salle du Trône, revient dans sa cellule, assiste Oberyn avant le duel dans la cour, puis est conduit aux culs-de-basse-fosse."
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, accusé du meurtre de Joffrey"},
-  {"id": "podrick-payne", "name": "Podrick Payne", "present": true, "role": "écuyer de Tyrion"},
-  {"id": "ser-addam", "name": "ser Addam", "present": true, "role": "escorte l'accusé avec les manteaux d'or"},
-  {"id": "shae", "name": "Shae", "present": true, "role": "témoin à charge"},
-  {"id": "oberyn-martell", "name": "le prince Oberyn", "present": true, "role": "juge puis champion de Tyrion"},
-  {"id": "gregor-clegane", "name": "ser Gregor Clegane", "present": true, "role": "champion du roi défunt Joffrey"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "accusatrice de Tyrion"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "juge, père de Tyrion"},
-  {"id": "kevan-lannister", "name": "ser Kevan", "present": true, "role": "oncle de Tyrion, aux côtés de lord Tywin"},
-  {"id": "mace-tyrell", "name": "Mace Tyrell", "present": true, "role": "juge"},
-  {"id": "osmund-potaunoir", "name": "ser Osmund Potaunoir", "present": true, "role": "chevalier de la Garde royale"},
-  {"id": "ellaria-sand", "name": "Ellaria Sand", "present": true, "role": "maîtresse d'Oberyn"},
-  {"id": "daemon", "name": "ser Daemon", "present": true, "role": "membre de la suite d'Oberyn"},
-  {"id": "aron-qorgyle", "name": "ser Aron Qorgyle", "present": true, "role": "membre de la suite d'Oberyn"},
-  {"id": "dagos-forrest", "name": "lord Dagos Forrest", "present": true, "role": "membre de la suite d'Oberyn"},
-  {"id": "batard-de-la-gracedieux", "name": "le Bâtard de La Grâcedieux", "present": true, "role": "membre de la suite d'Oberyn"},
-  {"id": "grand-septon", "name": "le Grand Septon", "present": true, "role": "invoque les dieux avant le duel"},
-  {"id": "garcon-d-ecurie", "name": "un garçon d'écurie", "present": true, "role": "spectateur du duel"},
-  {"id": "elia-de-dorne", "name": "la princesse Elia", "present": false, "role": "sœur d'Oberyn, évoquée"},
-  {"id": "doran-martell", "name": "Doran", "present": false, "role": "frère d'Oberyn, évoqué"},
-  {"id": "baelor-hightower", "name": "Baelor Hightower", "present": false, "role": "ancien prétendant d'Elia, évoqué"},
-  {"id": "myrcella", "name": "Myrcella", "present": false, "role": "évoquée comme reine possible"},
-  {"id": "tommen-baratheon", "name": "le roi Tommen", "present": false, "role": "absent du duel"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi mort dont Tyrion est accusé du meurtre"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "évoquée dans le témoignage de Shae"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, accusé du meurtre de Joffrey"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Podrick Payne",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "ser-addam",
+   "name": "ser Addam",
+   "present": true,
+   "role": "escorte l'accusé avec les manteaux d'or"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": true,
+   "role": "témoin à charge"
+  },
+  {
+   "id": "oberyn-martell",
+   "name": "le prince Oberyn",
+   "present": true,
+   "role": "juge puis champion de Tyrion"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor Clegane",
+   "present": true,
+   "role": "champion du roi défunt Joffrey"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "accusatrice de Tyrion"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "juge, père de Tyrion"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": true,
+   "role": "oncle de Tyrion, aux côtés de lord Tywin"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "Mace Tyrell",
+   "present": true,
+   "role": "juge"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund Potaunoir",
+   "present": true,
+   "role": "chevalier de la Garde royale"
+  },
+  {
+   "id": "ellaria-sand",
+   "name": "Ellaria Sand",
+   "present": true,
+   "role": "maîtresse d'Oberyn"
+  },
+  {
+   "id": "daemon",
+   "name": "ser Daemon",
+   "present": true,
+   "role": "membre de la suite d'Oberyn"
+  },
+  {
+   "id": "aron-qorgyle",
+   "name": "ser Aron Qorgyle",
+   "present": true,
+   "role": "membre de la suite d'Oberyn"
+  },
+  {
+   "id": "dagos-forrest",
+   "name": "lord Dagos Forrest",
+   "present": true,
+   "role": "membre de la suite d'Oberyn"
+  },
+  {
+   "id": "batard-de-la-gracedieux",
+   "name": "le Bâtard de La Grâcedieux",
+   "present": true,
+   "role": "membre de la suite d'Oberyn"
+  },
+  {
+   "id": "grand-septon",
+   "name": "le Grand Septon",
+   "present": true,
+   "role": "invoque les dieux avant le duel"
+  },
+  {
+   "id": "garcon-d-ecurie",
+   "name": "un garçon d'écurie",
+   "present": true,
+   "role": "spectateur du duel"
+  },
+  {
+   "id": "elia-de-dorne",
+   "name": "la princesse Elia",
+   "present": false,
+   "role": "sœur d'Oberyn, évoquée"
+  },
+  {
+   "id": "doran-martell",
+   "name": "Doran",
+   "present": false,
+   "role": "frère d'Oberyn, évoqué"
+  },
+  {
+   "id": "baelor-hightower",
+   "name": "Baelor Hightower",
+   "present": false,
+   "role": "ancien prétendant d'Elia, évoqué"
+  },
+  {
+   "id": "myrcella",
+   "name": "Myrcella",
+   "present": false,
+   "role": "évoquée comme reine possible"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "le roi Tommen",
+   "present": false,
+   "role": "absent du duel"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi mort dont Tyrion est accusé du meurtre"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "évoquée dans le témoignage de Shae"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Avant l'audience, Tyrion envisage de tout nier, d'accuser Sansa et ser Dontos, d'avouer pour finir à la Garde de Nuit, ou de s'en remettre au duel.", "quote": "Tout nier en bloc"},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Le lord Commandant Mormont lui a dit à Châteaunoir que la Garde de Nuit avait besoin d'esprits déliés autant que de gros biceps.", "quote": "la Garde de Nuit avait autant besoin d'esprits déliés que de gros biceps"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il lui suffirait de se fier à son père et d'avouer pour avoir la vie sauve, ce qui lui noue les tripes.", "quote": "se fier en son père et de dire"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il a pour cicatrice lisse un nez mutilé qu'il frotte lorsqu'il réfléchit.", "quote": "la cicatrice lisse qui lui tenait lieu de nez"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il nie le meurtre de Joffrey, se déclare coupable d'être nain, dit qu'il ne peut attendre justice ici et exige un duel judiciaire.", "quote": "Vous ne me laissez d'autre recours que d'en appeler aux dieux"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Une fois le duel obtenu, il se sent paisible : il estime avoir retiré à son père le pouvoir de vie et de mort sur lui et démoli ses plans.", "quote": "il avait démoli les plans de lord Tywin"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il a fait tuer Symon Langue-d'argent.", "quote": "qu'il eût fait tuer Symon Langue-d'argent"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Tyrion, Oberyn se figure à tort qu'il cache Sansa quelque part ; Tyrion ne le détrompe pas.", "quote": "Se figure-t-il que j'ai planqué Sansa quelque part"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Tyrion, si le duel tourne bien ou mal, Mace Tyrell comme Doran Martell auront des raisons de s'indigner, et Dorne pourrait couronner Myrcella.", "quote": "que Dorne en vienne à couronner Myrcella"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il est reconduit aux culs-de-basse-fosse par les manteaux d'or après la défaite de son champion.", "quote": "On me relègue aux culs-de-basse-fosse"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il n'entend pas son père prononcer de verdict, mais il en tire la conclusion que son champion l'a laissé tomber.", "quote": "Jamais au grand jamais il n'entendit son père prononcer les mots qui le condamnaient."},
-  {"subject": "podrick-payne", "type": "relation", "text": "Interrogé par Tyrion sur sa culpabilité, Podrick hésite et ne sait que bredouiller ; Tyrion le remercie de ses loyaux services.", "quote": "Tu m'as été un bon écuyer."},
-  {"subject": "ser-addam", "type": "événement", "text": "Il conduit Tyrion à la salle du Trône avec six manteaux d'or, puis lui permet d'aller assister son champion.", "quote": "Ser Addam la lui consentit."},
-  {"subject": "shae", "type": "rumeur", "text": "Selon Shae, Tyrion et Sansa ont comploté après la mort du Jeune Loup pour tuer Cersei puis lord Tywin, faire de Tyrion la Main de Tommen, puis le tuer et prendre la couronne.", "quote": "Le Lutin et lady Sansa l'ont comploté après la mort du Jeune Loup."},
-  {"subject": "shae", "type": "rumeur", "text": "Shae prétend avoir été la putain de Tyrion à Port-Réal en plus d'être la camériste de Sansa, et affirme tenir ses informations de Tyrion lui-même.", "quote": "J'étais pas rien que la camériste de lady Sansa."},
-  {"subject": "shae", "type": "rumeur", "text": "Selon Shae, Tyrion l'a remarquée à la Verfurque, a fait envoyer au premier rang un écuyer qui devait l'épouser, puis a fait amener Shae à sa tente par Shagga et Timett.", "quote": "Mais le Lutin m'a vue à la Verfurque"},
-  {"subject": "shae", "type": "événement", "text": "Elle est escortée par les manteaux d'or et quitte la salle, l'air presque affolé, quand Tyrion obtient qu'on l'emmène.", "quote": "Shae parut presque affolée quand les manteaux d'or se reployèrent autour d'elle."},
-  {"subject": "shae", "type": "rumeur", "text": "Tyrion croit que Cersei a fait à Shae des promesses en échange de son témoignage, et que Shae ne sait rien qui puisse le compromettre.", "quote": "de quelles promesses avait bien pu la bercer Cersei"},
-  {"subject": "oberyn-martell", "type": "événement", "text": "Oberyn se lève dans la salle et se propose comme champion de Tyrion, disant que le nain l'a pleinement convaincu.", "quote": "Le nain m'a pleinement convaincu."},
-  {"subject": "oberyn-martell", "type": "trait", "text": "Il boit toujours avant la bataille, s'arme d'une pique de huit pieds à hampe de frêne et fer lancéolé, et compte faire perdre l'équilibre à un adversaire corpulent.", "quote": "La pique avait huit pieds de long"},
-  {"subject": "oberyn-martell", "type": "trait", "text": "Au combat, il est armé à la légère : cuirs, soieries, cataphracte de cuivre, heaume doré sans visière orné du soleil de Dorne et bouclier rond poli aux armes pique-et-soleil.", "quote": "Un grand heaume doré dont le front s'ornait d'un disque de cuivre rouge"},
-  {"subject": "oberyn-martell", "type": "relation", "text": "Elia Martell, princesse de Dorne, était sa sœur.", "quote": "La princesse Elia était ma sœur."},
-  {"subject": "oberyn-martell", "type": "événement", "text": "Il propose à Tyrion de l'accompagner à Lancehélion auprès de son frère Doran avec son épouse la dame de Winterfell, et suggère que les conseils d'un oncle seraient utiles à la reine Myrcella.", "quote": "Sans doute les conseils d'un oncle seraient-ils profitables à la reine Myrcella"},
-  {"subject": "oberyn-martell", "type": "événement", "text": "Il raconte qu'il a voyagé avec Elia, jeune, de Dorne à Castral Roc dans le but de se marier, en passant par les Météores, La Treille, Villevieille, les îles Bouclier et Crakehall.", "quote": "notre véritable destination était le mariage"},
-  {"subject": "oberyn-martell", "type": "rumeur", "text": "Selon Oberyn, leur mère comptait fiancer Jaime à Elia ou Cersei à Oberyn, et leur mère lui a appris sur son lit de mort que lord Tywin l'avait rebutée en destinant Cersei à Rhaegar et en proposant Tyrion comme époux d'Elia.", "quote": "c'est vous qu'il proposa de lui substituer comme époux d'Elia"},
-  {"subject": "oberyn-martell", "type": "rumeur", "text": "Selon Oberyn, lord Tywin n'oublie pas les affronts : il se serait fait fort de l'apprendre aux Tarbeck, aux Reyne de Castamere et à Elia à Port-Réal.", "quote": "votre père n'est pas homme à oublier de pareils affronts"},
-  {"subject": "oberyn-martell", "type": "statut", "text": "Selon Oberyn, Elia et ses enfants attendent justice depuis longtemps ; il vient la leur rendre.", "quote": "Cela fait un bon bout de temps qu'Elia et ses enfants attendent vainement justice."},
-  {"subject": "oberyn-martell", "type": "rumeur", "text": "Pendant le duel, Oberyn accuse Gregor d'avoir violé et assassiné Elia et tué ses enfants, et lui réclame sa confession.", "quote": "Que tu as violée. Que tu as assassinée."},
-  {"subject": "oberyn-martell", "type": "événement", "text": "Oberyn blesse gravement Gregor à l'aisselle puis au genou, le fait tomber et le cloue au sol avec sa pique brisée dans le ventre.", "quote": "Quatre pieds de pique brisée jaillissaient du ventre de Clegane"},
-  {"subject": "oberyn-martell", "type": "événement", "text": "Gregor l'attrape par le genou et l'attire contre lui ; Oberyn est frappé à mains nues au visage et mis hors de combat, après avoir obtenu le nom qu'il réclamait.", "quote": "Il jeta sa main libre au visage découvert du prince Oberyn"},
-  {"subject": "gregor-clegane", "type": "trait", "text": "Il mesure près de huit pieds, pèse près de quatre cents livres et manie d'une seule main une épée habituellement à deux mains.", "quote": "Il a près de huit pieds de haut"},
-  {"subject": "gregor-clegane", "type": "statut", "text": "Cersei dit qu'il représentera Joffrey ; il est rentré à Port-Réal l'avant-veille pour mettre son épée à son service.", "quote": "Ser Gregor Clegane représentera Joffrey."},
-  {"subject": "gregor-clegane", "type": "trait", "text": "Il porte une armure grise cabossée sous un surcot jaune aux trois chiens noirs Clegane, et un bouclier repeint de l'étoile à sept branches.", "quote": "Sous un long surcot jaune frappé des trois chiens noirs Clegane"},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Pendant le combat, il tue un garçon d'écurie qui se trouvait sur son chemin.", "quote": "Ferme-LA ! » lui beugla Gregor irrité par ses cris"},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Cloué au sol, il avoue publiquement avoir tué Elia de Dorne et ses enfants et l'avoir violée, puis frappe Oberyn.", "quote": "Je l'ai tuée piaulant pour sa portée."},
-  {"subject": "garcon-d-ecurie", "type": "événement", "text": "Poussé contre Oberyn par la foule, il est tué par Gregor d'un coup d'épée devant les spectateurs.", "quote": "l'estramaçon le lui trancha à mi-chemin du coude et de l'épaule"},
-  {"subject": "tywin-lannister", "type": "trait", "text": "Il reste impassible, comme de pierre, quand toute la salle rit du témoignage de Shae.", "quote": "paraissait de pierre"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Furieux de la demande de duel, il décrète que l'affaire sera réglée le lendemain et se lave les mains du sort de Tyrion.", "quote": "Que l'affaire soit réglée demain, décréta-t-il d'une voix de fer."},
-  {"subject": "tywin-lannister", "type": "relation", "text": "Il assiste au duel depuis une tribune près de la tour de la Main avec ser Kevan.", "quote": "Lord Tywin y était assis, en compagnie de ser Kevan"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Cersei rappelle aux juges que Tyrion a droit au duel judiciaire.", "quote": "Il en a le droit, messires, rappela-t-elle aux juges."},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Elle paraît soudain alarmée quand Oberyn se propose comme champion.", "quote": "une brusque alarme"},
-  {"subject": "kevan-lannister", "type": "rumeur", "text": "Tyrion suppose que ser Kevan est auprès de lord Tywin pour apaiser les Tyrell.", "quote": "Il devait être avec lord Tywin, à tâcher d'apaiser les Tyrell."},
-  {"subject": "mace-tyrell", "type": "événement", "text": "Mace Tyrell demande à Tyrion s'il a un champion pour défendre son innocence.", "quote": "Avez-vous un champion pour défendre votre innocence ?"},
-  {"subject": "osmund-potaunoir", "type": "événement", "text": "Il remet son bouclier à Gregor avant le duel.", "quote": "Ser Osmund Potaunoir remit à Clegane son bouclier"},
-  {"subject": "ellaria-sand", "type": "relation", "text": "Elle est la maîtresse d'Oberyn et assiste au duel auprès de Tyrion.", "quote": "Sa vue fit pâlir jusqu'à la maîtresse du prince Oberyn."},
-  {"subject": "daemon", "type": "relation", "text": "Ser Daemon fait partie de la suite d'Oberyn et lui lance sa pique.", "quote": "Ser Daemon la lui lança, et il l'attrapa au vol."},
-  {"subject": "aron-qorgyle", "type": "relation", "text": "Ser Aron Qorgyle aide Oberyn à s'armer.", "quote": "ser Aron Qorgyle lui présentait une tunique de cuir matelassé"},
-  {"subject": "dagos-forrest", "type": "relation", "text": "Lord Dagos Forrest aide Oberyn à s'armer.", "quote": "lord Dagos Forrest et au Bâtard de La Grâcedieux"},
-  {"subject": "batard-de-la-gracedieux", "type": "relation", "text": "Le Bâtard de La Grâcedieux fait partie de la suite d'Oberyn et lui attache ses jambières.", "quote": "le Bâtard de La Grâcedieux s'agenouillait à ses pieds pour lui attacher ses jambières"},
-  {"subject": "grand-septon", "type": "événement", "text": "Le Grand Septon prie le Père et le Guerrier avant le combat.", "quote": "Le Grand Septon s'avança d'un pas traînant"},
-  {"subject": "elia-de-dorne", "type": "relation", "text": "Rhaegar a épousé Elia de Dorne plutôt que Cersei Lannister.", "quote": "le prince Rhaegar épousa non pas Cersei Lannister, de Castral Roc, mais Elia de Dorne"},
-  {"subject": "doran-martell", "type": "relation", "text": "Doran était déjà fiancé à lady Mellario de Norvos et est resté à Lancehélion comme gouverneur.", "quote": "Doran étant déjà fiancé à lady Mellario de Norvos, il était resté à Lancehélion comme gouverneur."},
-  {"subject": "baelor-hightower", "type": "relation", "text": "Baelor Hightower, ancien prétendant d'Elia, est resté l'héritier de lord Leyton, beau, riche et chevalier réputé.", "quote": "il demeurait l'héritier de lord Leyton"},
-  {"subject": "myrcella", "type": "rumeur", "text": "Oberyn appelle Myrcella « la reine » et laisse entendre que Dorne pourrait la soutenir.", "quote": "la reine Myrcella"},
-  {"subject": "tommen-baratheon", "type": "statut", "text": "Tommen est désigné comme le roi ; il n'assiste pas au duel.", "quote": "Nulle part ne se voyait trace du roi Tommen"},
-  {"subject": "joffrey", "type": "relation", "text": "Tyrion dit être innocent de la mort de Joffrey et Gregor combat pour le roi défunt.", "quote": "La mort de Joffrey, j'en suis innocent."},
-  {"subject": "sansa-stark", "type": "relation", "text": "Oberyn la désigne comme épouse de Tyrion et dame de Winterfell.", "quote": "son adorable épouse, la dame de Winterfell"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Avant l'audience, Tyrion envisage de tout nier, d'accuser Sansa et ser Dontos, d'avouer pour finir à la Garde de Nuit, ou de s'en remettre au duel.",
+   "quote": "Tout nier en bloc"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Le lord Commandant Mormont lui a dit à Châteaunoir que la Garde de Nuit avait besoin d'esprits déliés autant que de gros biceps.",
+   "quote": "la Garde de Nuit avait autant besoin d'esprits déliés que de gros biceps"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il lui suffirait de se fier à son père et d'avouer pour avoir la vie sauve, ce qui lui noue les tripes.",
+   "quote": "se fier en son père et de dire"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il a pour cicatrice lisse un nez mutilé qu'il frotte lorsqu'il réfléchit.",
+   "quote": "la cicatrice lisse qui lui tenait lieu de nez"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il nie le meurtre de Joffrey, se déclare coupable d'être nain, dit qu'il ne peut attendre justice ici et exige un duel judiciaire.",
+   "quote": "Vous ne me laissez d'autre recours que d'en appeler aux dieux"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Une fois le duel obtenu, il se sent paisible : il estime avoir retiré à son père le pouvoir de vie et de mort sur lui et démoli ses plans.",
+   "quote": "il avait démoli les plans de lord Tywin"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il a fait tuer Symon Langue-d'argent.",
+   "quote": "qu'il eût fait tuer Symon Langue-d'argent"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, Oberyn se figure à tort qu'il cache Sansa quelque part ; Tyrion ne le détrompe pas.",
+   "quote": "Se figure-t-il que j'ai planqué Sansa quelque part"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, si le duel tourne bien ou mal, Mace Tyrell comme Doran Martell auront des raisons de s'indigner, et Dorne pourrait couronner Myrcella.",
+   "quote": "que Dorne en vienne à couronner Myrcella"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il est reconduit aux culs-de-basse-fosse par les manteaux d'or après la défaite de son champion.",
+   "quote": "On me relègue aux culs-de-basse-fosse"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il n'entend pas son père prononcer de verdict, mais il en tire la conclusion que son champion l'a laissé tomber.",
+   "quote": "Jamais au grand jamais il n'entendit son père prononcer les mots qui le condamnaient."
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "relation",
+   "text": "Interrogé par Tyrion sur sa culpabilité, Podrick hésite et ne sait que bredouiller ; Tyrion le remercie de ses loyaux services.",
+   "quote": "Tu m'as été un bon écuyer."
+  },
+  {
+   "subject": "ser-addam",
+   "type": "événement",
+   "text": "Il conduit Tyrion à la salle du Trône avec six manteaux d'or, puis lui permet d'aller assister son champion.",
+   "quote": "Ser Addam la lui consentit."
+  },
+  {
+   "subject": "shae",
+   "type": "rumeur",
+   "text": "Selon Shae, Tyrion et Sansa ont comploté après la mort du Jeune Loup pour tuer Cersei puis lord Tywin, faire de Tyrion la Main de Tommen, puis le tuer et prendre la couronne.",
+   "quote": "Le Lutin et lady Sansa l'ont comploté après la mort du Jeune Loup."
+  },
+  {
+   "subject": "shae",
+   "type": "rumeur",
+   "text": "Shae prétend avoir été la putain de Tyrion à Port-Réal en plus d'être la camériste de Sansa, et affirme tenir ses informations de Tyrion lui-même.",
+   "quote": "J'étais pas rien que la camériste de lady Sansa."
+  },
+  {
+   "subject": "shae",
+   "type": "rumeur",
+   "text": "Selon Shae, Tyrion l'a remarquée à la Verfurque, a fait envoyer au premier rang un écuyer qui devait l'épouser, puis a fait amener Shae à sa tente par Shagga et Timett.",
+   "quote": "Mais le Lutin m'a vue à la Verfurque"
+  },
+  {
+   "subject": "shae",
+   "type": "événement",
+   "text": "Elle est escortée par les manteaux d'or et quitte la salle, l'air presque affolé, quand Tyrion obtient qu'on l'emmène.",
+   "quote": "Shae parut presque affolée quand les manteaux d'or se reployèrent autour d'elle."
+  },
+  {
+   "subject": "shae",
+   "type": "rumeur",
+   "text": "Tyrion croit que Cersei a fait à Shae des promesses en échange de son témoignage, et que Shae ne sait rien qui puisse le compromettre.",
+   "quote": "de quelles promesses avait bien pu la bercer Cersei"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "événement",
+   "text": "Oberyn se lève dans la salle et se propose comme champion de Tyrion, disant que le nain l'a pleinement convaincu.",
+   "quote": "Le nain m'a pleinement convaincu."
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "trait",
+   "text": "Il boit toujours avant la bataille, s'arme d'une pique de huit pieds à hampe de frêne et fer lancéolé, et compte faire perdre l'équilibre à un adversaire corpulent.",
+   "quote": "La pique avait huit pieds de long"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "trait",
+   "text": "Au combat, il est armé à la légère : cuirs, soieries, cataphracte de cuivre, heaume doré sans visière orné du soleil de Dorne et bouclier rond poli aux armes pique-et-soleil.",
+   "quote": "Un grand heaume doré dont le front s'ornait d'un disque de cuivre rouge"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "relation",
+   "text": "Elia Martell, princesse de Dorne, était sa sœur.",
+   "quote": "La princesse Elia était ma sœur."
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "événement",
+   "text": "Il propose à Tyrion de l'accompagner à Lancehélion auprès de son frère Doran avec son épouse la dame de Winterfell, et suggère que les conseils d'un oncle seraient utiles à la reine Myrcella.",
+   "quote": "Sans doute les conseils d'un oncle seraient-ils profitables à la reine Myrcella"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "événement",
+   "text": "Il raconte qu'il a voyagé avec Elia, jeune, de Dorne à Castral Roc dans le but de se marier, en passant par les Météores, La Treille, Villevieille, les îles Bouclier et Crakehall.",
+   "quote": "notre véritable destination était le mariage"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "rumeur",
+   "text": "Selon Oberyn, leur mère comptait fiancer Jaime à Elia ou Cersei à Oberyn, et leur mère lui a appris sur son lit de mort que lord Tywin l'avait rebutée en destinant Cersei à Rhaegar et en proposant Tyrion comme époux d'Elia.",
+   "quote": "c'est vous qu'il proposa de lui substituer comme époux d'Elia"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "rumeur",
+   "text": "Selon Oberyn, lord Tywin n'oublie pas les affronts : il se serait fait fort de l'apprendre aux Tarbeck, aux Reyne de Castamere et à Elia à Port-Réal.",
+   "quote": "votre père n'est pas homme à oublier de pareils affronts"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "statut",
+   "text": "Selon Oberyn, Elia et ses enfants attendent justice depuis longtemps ; il vient la leur rendre.",
+   "quote": "Cela fait un bon bout de temps qu'Elia et ses enfants attendent vainement justice."
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "rumeur",
+   "text": "Pendant le duel, Oberyn accuse Gregor d'avoir violé et assassiné Elia et tué ses enfants, et lui réclame sa confession.",
+   "quote": "Que tu as violée. Que tu as assassinée."
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "événement",
+   "text": "Oberyn blesse gravement Gregor à l'aisselle puis au genou, le fait tomber et le cloue au sol avec sa pique brisée dans le ventre.",
+   "quote": "Quatre pieds de pique brisée jaillissaient du ventre de Clegane"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "événement",
+   "text": "Gregor l'attrape par le genou et l'attire contre lui ; Oberyn est frappé à mains nues au visage et mis hors de combat, après avoir obtenu le nom qu'il réclamait.",
+   "quote": "Il jeta sa main libre au visage découvert du prince Oberyn"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "trait",
+   "text": "Il mesure près de huit pieds, pèse près de quatre cents livres et manie d'une seule main une épée habituellement à deux mains.",
+   "quote": "Il a près de huit pieds de haut"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "statut",
+   "text": "Cersei dit qu'il représentera Joffrey ; il est rentré à Port-Réal l'avant-veille pour mettre son épée à son service.",
+   "quote": "Ser Gregor Clegane représentera Joffrey."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "trait",
+   "text": "Il porte une armure grise cabossée sous un surcot jaune aux trois chiens noirs Clegane, et un bouclier repeint de l'étoile à sept branches.",
+   "quote": "Sous un long surcot jaune frappé des trois chiens noirs Clegane"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Pendant le combat, il tue un garçon d'écurie qui se trouvait sur son chemin.",
+   "quote": "Ferme-LA ! » lui beugla Gregor irrité par ses cris"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Cloué au sol, il avoue publiquement avoir tué Elia de Dorne et ses enfants et l'avoir violée, puis frappe Oberyn.",
+   "quote": "Je l'ai tuée piaulant pour sa portée."
+  },
+  {
+   "subject": "garcon-d-ecurie",
+   "type": "événement",
+   "text": "Poussé contre Oberyn par la foule, il est tué par Gregor d'un coup d'épée devant les spectateurs.",
+   "quote": "l'estramaçon le lui trancha à mi-chemin du coude et de l'épaule"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Il reste impassible, comme de pierre, quand toute la salle rit du témoignage de Shae.",
+   "quote": "paraissait de pierre"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Furieux de la demande de duel, il décrète que l'affaire sera réglée le lendemain et se lave les mains du sort de Tyrion.",
+   "quote": "Que l'affaire soit réglée demain, décréta-t-il d'une voix de fer."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Il assiste au duel depuis une tribune près de la tour de la Main avec ser Kevan.",
+   "quote": "Lord Tywin y était assis, en compagnie de ser Kevan"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Cersei rappelle aux juges que Tyrion a droit au duel judiciaire.",
+   "quote": "Il en a le droit, messires, rappela-t-elle aux juges."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Elle paraît soudain alarmée quand Oberyn se propose comme champion.",
+   "quote": "une brusque alarme"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "rumeur",
+   "text": "Tyrion suppose que ser Kevan est auprès de lord Tywin pour apaiser les Tyrell.",
+   "quote": "Il devait être avec lord Tywin, à tâcher d'apaiser les Tyrell."
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "événement",
+   "text": "Mace Tyrell demande à Tyrion s'il a un champion pour défendre son innocence.",
+   "quote": "Avez-vous un champion pour défendre votre innocence ?"
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "événement",
+   "text": "Il remet son bouclier à Gregor avant le duel.",
+   "quote": "Ser Osmund Potaunoir remit à Clegane son bouclier"
+  },
+  {
+   "subject": "ellaria-sand",
+   "type": "relation",
+   "text": "Elle est la maîtresse d'Oberyn et assiste au duel auprès de Tyrion.",
+   "quote": "Sa vue fit pâlir jusqu'à la maîtresse du prince Oberyn."
+  },
+  {
+   "subject": "daemon",
+   "type": "relation",
+   "text": "Ser Daemon fait partie de la suite d'Oberyn et lui lance sa pique.",
+   "quote": "Ser Daemon la lui lança, et il l'attrapa au vol."
+  },
+  {
+   "subject": "aron-qorgyle",
+   "type": "relation",
+   "text": "Ser Aron Qorgyle aide Oberyn à s'armer.",
+   "quote": "ser Aron Qorgyle lui présentait une tunique de cuir matelassé"
+  },
+  {
+   "subject": "dagos-forrest",
+   "type": "relation",
+   "text": "Lord Dagos Forrest aide Oberyn à s'armer.",
+   "quote": "lord Dagos Forrest et au Bâtard de La Grâcedieux"
+  },
+  {
+   "subject": "batard-de-la-gracedieux",
+   "type": "relation",
+   "text": "Le Bâtard de La Grâcedieux fait partie de la suite d'Oberyn et lui attache ses jambières.",
+   "quote": "le Bâtard de La Grâcedieux s'agenouillait à ses pieds pour lui attacher ses jambières"
+  },
+  {
+   "subject": "grand-septon",
+   "type": "événement",
+   "text": "Le Grand Septon prie le Père et le Guerrier avant le combat.",
+   "quote": "Le Grand Septon s'avança d'un pas traînant"
+  },
+  {
+   "subject": "elia-de-dorne",
+   "type": "relation",
+   "text": "Rhaegar a épousé Elia de Dorne plutôt que Cersei Lannister.",
+   "quote": "le prince Rhaegar épousa non pas Cersei Lannister, de Castral Roc, mais Elia de Dorne"
+  },
+  {
+   "subject": "doran-martell",
+   "type": "relation",
+   "text": "Doran était déjà fiancé à lady Mellario de Norvos et est resté à Lancehélion comme gouverneur.",
+   "quote": "Doran étant déjà fiancé à lady Mellario de Norvos, il était resté à Lancehélion comme gouverneur."
+  },
+  {
+   "subject": "baelor-hightower",
+   "type": "relation",
+   "text": "Baelor Hightower, ancien prétendant d'Elia, est resté l'héritier de lord Leyton, beau, riche et chevalier réputé.",
+   "quote": "il demeurait l'héritier de lord Leyton"
+  },
+  {
+   "subject": "myrcella",
+   "type": "rumeur",
+   "text": "Oberyn appelle Myrcella « la reine » et laisse entendre que Dorne pourrait la soutenir.",
+   "quote": "la reine Myrcella"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "statut",
+   "text": "Tommen est désigné comme le roi ; il n'assiste pas au duel.",
+   "quote": "Nulle part ne se voyait trace du roi Tommen"
+  },
+  {
+   "subject": "joffrey",
+   "type": "relation",
+   "text": "Tyrion dit être innocent de la mort de Joffrey et Gregor combat pour le roi défunt.",
+   "quote": "La mort de Joffrey, j'en suis innocent."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Oberyn la désigne comme épouse de Tyrion et dame de Winterfell.",
+   "quote": "son adorable épouse, la dame de Winterfell"
+  }
  ],
  "houses": [
-  {"id": "martell", "fact": "Armes de Dorne : un soleil de cuivre rouge sur le heaume et l'emblème pique-et-soleil sur le bouclier.", "quote": "l'emblème pique-et-soleil"},
-  {"id": "clegane", "fact": "Trois chiens noirs sur fond jaune, repeints en étoile à sept branches pour le duel.", "quote": "Sous un long surcot jaune frappé des trois chiens noirs Clegane"},
-  {"id": "hightower", "fact": "Baelor est l'héritier de lord Leyton.", "quote": "il demeurait l'héritier de lord Leyton"}
+  {
+   "id": "martell",
+   "fact": "Armes de Dorne : un soleil de cuivre rouge sur le heaume et l'emblème pique-et-soleil sur le bouclier.",
+   "quote": "l'emblème pique-et-soleil"
+  },
+  {
+   "id": "clegane",
+   "fact": "Trois chiens noirs sur fond jaune, repeints en étoile à sept branches pour le duel.",
+   "quote": "Sous un long surcot jaune frappé des trois chiens noirs Clegane"
+  },
+  {
+   "id": "hightower",
+   "fact": "Baelor est l'héritier de lord Leyton.",
+   "quote": "il demeurait l'héritier de lord Leyton"
+  }
  ],
  "control": [
-  {"region": "royaume", "house": "baratheon", "holder": "tommen-baratheon", "text": "Le texte désigne Tommen comme le roi.", "quote": "Nulle part ne se voyait trace du roi Tommen"}
+  {
+   "region": "royaume",
+   "house": "baratheon",
+   "holder": "tommen-baratheon",
+   "text": "Le texte désigne Tommen comme le roi.",
+   "quote": "Nulle part ne se voyait trace du roi Tommen"
+  }
  ],
  "omens": [],
  "reader_inferences": [
-  {"text": "Les paumes noires et luisantes d'Oberyn et sa pique pourraient être enduites de poison ; Tyrion se le demande sans trancher.", "subjects": ["oberyn-martell"], "evidence": ["B3C70"], "note": "Le texte n'établit rien."}
+  {
+   "text": "Les paumes noires et luisantes d'Oberyn et sa pique pourraient être enduites de poison ; Tyrion se le demande sans trancher.",
+   "subjects": [
+    "oberyn-martell"
+   ],
+   "evidence": [
+    "B3C70"
+   ],
+   "note": "Le texte n'établit rien."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Tywin est le père de Tyrion.",
+   "quote": "se fier en son père et de dire"
+  },
+  {
+   "a": "oberyn-martell",
+   "rel": "fratrie",
+   "b": "elia-de-dorne",
+   "text": "Elia était la sœur d'Oberyn.",
+   "quote": "La princesse Elia était ma sœur."
+  },
+  {
+   "a": "oberyn-martell",
+   "rel": "fratrie",
+   "b": "doran-martell",
+   "text": "Doran est le frère d'Oberyn.",
+   "quote": "Sans doute les conseils d'un oncle seraient-ils profitables à la reine Myrcella"
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "conjoint",
+   "b": "sansa-stark",
+   "text": "Sansa est l'épouse de Tyrion.",
+   "quote": "son adorable épouse, la dame de Winterfell"
+  },
+  {
+   "a": "rhaegar",
+   "rel": "conjoint",
+   "b": "elia-de-dorne",
+   "text": "Rhaegar a épousé Elia de Dorne.",
+   "quote": "le prince Rhaegar épousa non pas Cersei Lannister, de Castral Roc, mais Elia de Dorne"
+  }
+ ]
 }

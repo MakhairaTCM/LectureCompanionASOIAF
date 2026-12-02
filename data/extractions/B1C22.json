@@ -7,64 +7,325 @@
  "summary_short": "À Port-Réal, Arya, rongée par la mort de Mycah, s'enferme avec Aiguille ; son père la découvre, la console et lui laisse l'épée. Il lui trouve ensuite un maître d'armes braavien, Syrio Forel.",
  "summary": "Au dîner de la maisonnée Stark, Ned, qui sort d'une nouvelle dispute au Conseil, annonce à contrecœur que ses filles assisteront au tournoi donné en son honneur. Arya, qui reproche aux hommes de son père de n'avoir rien fait pour Lady et Mycah, quitte la table et s'enferme dans sa chambre avec Aiguille. Ned vient la voir, découvre l'épée et devine qu'elle vient de Mikken. Il lui dit qu'elle a le « sang du loup » comme Lyanna et Brandon, et qu'elle ressemble à Lyanna. Arya avoue s'en vouloir de la mort de Mycah ; Ned lui répond que le coupable est le Limier. Elle reconnaît aussi avoir chassé Nymeria à coups de pierres pour la sauver. Ned lui explique que la famille doit rester unie face aux dangers de Port-Réal et lui rend Aiguille. Quelques jours plus tard, Arya rencontre son nouveau « maître à danser », Syrio Forel, ancienne première épée de Braavos, qui commence à lui enseigner l'escrime.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "note": "la Petite Galerie et la chambre d'Arya, dans la tour de la Main", "quote": "De tout Port-Réal, elle n’aimait qu’un seul lieu, sa chambre à coucher"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "Quelle différence avec Winterfell... !"},
-  {"place_id": "gue-du-trident", "name": "les bois du Trident", "role": "mentionné", "precision": "zone", "note": "où Arya a chassé Nymeria", "quote": "Retrouverait Nymeria dans les bois du Trident"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "à moins de courir rejoindre Jon au Mur"},
-  {"place_id": "braavos", "name": "Braavos", "role": "mentionné", "precision": "exacte", "quote": "Syrio Forel a été première épée du Grand Amiral de Braavos pendant neuf ans"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "la Petite Galerie et la chambre d'Arya, dans la tour de la Main",
+   "quote": "De tout Port-Réal, elle n’aimait qu’un seul lieu, sa chambre à coucher"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Quelle différence avec Winterfell... !"
+  },
+  {
+   "place_id": "gue-du-trident",
+   "name": "les bois du Trident",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "où Arya a chassé Nymeria",
+   "quote": "Retrouverait Nymeria dans les bois du Trident"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "à moins de courir rejoindre Jon au Mur"
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Syrio Forel a été première épée du Grand Amiral de Braavos pendant neuf ans"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV"},
-  {"id": "eddard-stark", "name": "Père", "present": true, "role": "rend Aiguille à Arya"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "brouillée avec Arya"},
-  {"id": "septa-mordane", "name": "septa Mordane", "present": true, "role": "préceptrice"},
-  {"id": "jeyne-poole", "name": "Jeyne Poole", "present": true, "role": "amie de Sansa"},
-  {"id": "jory-cassel", "name": "Jory", "present": true, "role": "capitaine de la garde"},
-  {"id": "hullen", "name": "Hullen", "present": true, "role": "garde"},
-  {"id": "desmond", "name": "Desmond", "present": true, "role": "garde"},
-  {"id": "jacks", "name": "Jacks", "present": true, "role": "garde"},
-  {"id": "harwin", "name": "Harwin", "present": true, "role": "garde"},
-  {"id": "porther", "name": "Porther", "present": true, "role": "garde"},
-  {"id": "gros-tom", "name": "Gros Tom", "present": true, "role": "garde"},
-  {"id": "alyn", "name": "Alyn", "present": true, "role": "garde"},
-  {"id": "poole", "name": "Vayon Poole", "present": true, "role": "intendant"},
-  {"id": "syrio-forel", "name": "Syrio Forel", "present": true, "role": "maître d'armes d'Arya"},
-  {"id": "nymeria", "name": "Nymeria", "present": false, "role": "chassée par Arya"},
-  {"id": "mycah", "name": "Mycah", "present": false, "role": "ami mort d'Arya"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "a tué Mycah"},
-  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "tante d'Arya, morte"},
-  {"id": "brandon-stark", "name": "Brandon", "present": false, "role": "oncle d'Arya, mort"},
-  {"id": "jon-snow", "name": "Jon", "present": false, "role": "a offert Aiguille, secret gardé par Arya"},
-  {"id": "mikken", "name": "Mikken", "present": false, "role": "a forgé Aiguille"},
-  {"id": "joffrey", "name": "le prince Joffrey", "present": false, "role": "détesté par Arya"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": true,
+   "role": "rend Aiguille à Arya"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "brouillée avec Arya"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": true,
+   "role": "préceptrice"
+  },
+  {
+   "id": "jeyne-poole",
+   "name": "Jeyne Poole",
+   "present": true,
+   "role": "amie de Sansa"
+  },
+  {
+   "id": "jory-cassel",
+   "name": "Jory",
+   "present": true,
+   "role": "capitaine de la garde"
+  },
+  {
+   "id": "hullen",
+   "name": "Hullen",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "desmond",
+   "name": "Desmond",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "jacks",
+   "name": "Jacks",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "porther",
+   "name": "Porther",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "gros-tom",
+   "name": "Gros Tom",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "alyn",
+   "name": "Alyn",
+   "present": true,
+   "role": "garde"
+  },
+  {
+   "id": "poole",
+   "name": "Vayon Poole",
+   "present": true,
+   "role": "intendant"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio Forel",
+   "present": true,
+   "role": "maître d'armes d'Arya"
+  },
+  {
+   "id": "nymeria",
+   "name": "Nymeria",
+   "present": false,
+   "role": "chassée par Arya"
+  },
+  {
+   "id": "mycah",
+   "name": "Mycah",
+   "present": false,
+   "role": "ami mort d'Arya"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "a tué Mycah"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "tante d'Arya, morte"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon",
+   "present": false,
+   "role": "oncle d'Arya, mort"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "a offert Aiguille, secret gardé par Arya"
+  },
+  {
+   "id": "mikken",
+   "name": "Mikken",
+   "present": false,
+   "role": "a forgé Aiguille"
+  },
+  {
+   "id": "joffrey",
+   "name": "le prince Joffrey",
+   "present": false,
+   "role": "détesté par Arya"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "trait", "text": "Se sent seule à Port-Réal, s'en veut de la mort de Mycah et en veut aux hommes de son père de n'avoir rien fait.", "quote": "Et personne n’avait protesté, personne tiré l’épée ni rien !"},
-  {"subject": "arya-stark", "type": "événement", "text": "Quitte la table, s'enferme dans sa chambre et menace septa Mordane avec Aiguille ; elle refuse de dire à son père d'où vient l'épée pour protéger Jon.", "quote": "Elle ne trahirait pas Jon. Même avec Père."},
-  {"subject": "arya-stark", "type": "événement", "text": "Avoue avoir chassé Nymeria à coups de pierres pour que la reine ne la tue pas.", "quote": "Il a fallu lui lancer des pierres, avoua-t-elle d’un ton navré."},
-  {"subject": "arya-stark", "type": "trait", "text": "Selon Ned, elle a « le sang du loup » et ressemble à Lyanna.", "quote": "Tu me la rappelles, parfois. Tu lui ressembles même."},
-  {"subject": "arya-stark", "type": "événement", "text": "Ned lui laisse Aiguille ; elle commence l'escrime avec Syrio Forel, qui lui fait tenir l'épée de la main gauche.", "quote": "Prends, elle t’appartient"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Doit organiser le tournoi exigé par Robert contre son gré ; il accepte que ses filles y assistent.", "quote": "Je suis, semble-t-il, tenu d’organiser les menus plaisirs de Robert"},
-  {"subject": "eddard-stark", "type": "statut", "text": "Sa garde compte cinquante hommes, aux nouveaux manteaux gris agrafés d'une main d'argent.", "quote": "Cinquante hommes en tout, de sorte que la moitié des bancs demeuraient vacants."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Savait qu'Arya avait menti au sujet de Nymeria ; il l'exhorte à faire bloc avec sa famille face aux ennemis de Port-Réal et lui donne un maître d'armes.", "quote": "le loup solitaire meurt, mais la meute survit"},
-  {"subject": "sandor-clegane", "type": "rumeur", "text": "Selon Ned, la mort de Mycah n'est imputable qu'au Limier et à la femme qu'il sert.", "quote": "Ce meurtre n’est imputable qu’au Limier, à lui seul et à l’horrible femme qu’il sert."},
-  {"subject": "sansa-stark", "type": "rumeur", "text": "Selon Arya, Sansa se souvenait de tout et a menti pour plaire à Joffrey.", "quote": "Elle n’a menti que pour plaire à Joffrey."},
-  {"subject": "jeyne-poole", "type": "rumeur", "text": "Selon Jeyne Poole, le Limier avait tant mutilé Mycah que son père, boucher, a d'abord cru à un cochon.", "quote": "Jeyne Poole racontait qu’il avait tellement charcuté Mycah"},
-  {"subject": "jory-cassel", "type": "relation", "text": "A aidé Arya à chasser Nymeria et a gardé le secret.", "quote": "Jory avait promis de se taire."},
-  {"subject": "nymeria", "type": "événement", "text": "Chassée à coups de pierres par Arya près du Trident pour échapper à la reine.", "quote": "Je lui ai ordonné de fuir, de reprendre sa liberté"},
-  {"subject": "lyanna-stark", "type": "trait", "text": "Belle et opiniâtre, elle aurait porté l'épée si son père l'avait permis ; morte jeune.", "quote": "Oui, belle. Belle et opiniâtre et morte dans la fleur de l’âge."},
-  {"subject": "brandon-stark", "type": "trait", "text": "Avait plus encore que Lyanna « le sang du loup », qui leur valut une fin prématurée selon Ned.", "quote": "Lyanna en avait un brin, et Brandon plus qu’un brin."},
-  {"subject": "syrio-forel", "type": "trait", "text": "Petit homme chauve au grand nez, à l'accent des cités libres ; il a été neuf ans première épée du Grand Amiral de Braavos.", "quote": "Syrio Forel a été première épée du Grand Amiral de Braavos pendant neuf ans"},
-  {"subject": "syrio-forel", "type": "trait", "text": "Enseigne la « danse de l'eau », escrime rapide de spadassin, et appelle Arya « mon garçon ».", "quote": "Voici la danse du spadassin, la danse de l’eau, vive et subite."},
-  {"subject": "gros-tom", "type": "trait", "text": "Garde de la maisonnée ; il surnommait Arya « Arya Sous-mes-pieds » à Winterfell.", "quote": "En faction devant la porte de la tour, Gros Tom"},
-  {"subject": "alyn", "type": "statut", "text": "Doit être armé chevalier.", "quote": "pas même Alyn qu’on allait armer chevalier"},
-  {"subject": "septa-mordane", "type": "statut", "text": "Chargée par Ned et Catelyn de donner des manières de dame à Arya.", "quote": "Ta mère et moi lui avons confié la gageure de te donner des manières de dame."}
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Se sent seule à Port-Réal, s'en veut de la mort de Mycah et en veut aux hommes de son père de n'avoir rien fait.",
+   "quote": "Et personne n’avait protesté, personne tiré l’épée ni rien !"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Quitte la table, s'enferme dans sa chambre et menace septa Mordane avec Aiguille ; elle refuse de dire à son père d'où vient l'épée pour protéger Jon.",
+   "quote": "Elle ne trahirait pas Jon. Même avec Père."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Avoue avoir chassé Nymeria à coups de pierres pour que la reine ne la tue pas.",
+   "quote": "Il a fallu lui lancer des pierres, avoua-t-elle d’un ton navré."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Selon Ned, elle a « le sang du loup » et ressemble à Lyanna.",
+   "quote": "Tu me la rappelles, parfois. Tu lui ressembles même."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Ned lui laisse Aiguille ; elle commence l'escrime avec Syrio Forel, qui lui fait tenir l'épée de la main gauche.",
+   "quote": "Prends, elle t’appartient"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Doit organiser le tournoi exigé par Robert contre son gré ; il accepte que ses filles y assistent.",
+   "quote": "Je suis, semble-t-il, tenu d’organiser les menus plaisirs de Robert"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Sa garde compte cinquante hommes, aux nouveaux manteaux gris agrafés d'une main d'argent.",
+   "quote": "Cinquante hommes en tout, de sorte que la moitié des bancs demeuraient vacants."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Savait qu'Arya avait menti au sujet de Nymeria ; il l'exhorte à faire bloc avec sa famille face aux ennemis de Port-Réal et lui donne un maître d'armes.",
+   "quote": "le loup solitaire meurt, mais la meute survit"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "rumeur",
+   "text": "Selon Ned, la mort de Mycah n'est imputable qu'au Limier et à la femme qu'il sert.",
+   "quote": "Ce meurtre n’est imputable qu’au Limier, à lui seul et à l’horrible femme qu’il sert."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Selon Arya, Sansa se souvenait de tout et a menti pour plaire à Joffrey.",
+   "quote": "Elle n’a menti que pour plaire à Joffrey."
+  },
+  {
+   "subject": "jeyne-poole",
+   "type": "rumeur",
+   "text": "Selon Jeyne Poole, le Limier avait tant mutilé Mycah que son père, boucher, a d'abord cru à un cochon.",
+   "quote": "Jeyne Poole racontait qu’il avait tellement charcuté Mycah"
+  },
+  {
+   "subject": "jory-cassel",
+   "type": "relation",
+   "text": "A aidé Arya à chasser Nymeria et a gardé le secret.",
+   "quote": "Jory avait promis de se taire."
+  },
+  {
+   "subject": "nymeria",
+   "type": "événement",
+   "text": "Chassée à coups de pierres par Arya près du Trident pour échapper à la reine.",
+   "quote": "Je lui ai ordonné de fuir, de reprendre sa liberté"
+  },
+  {
+   "subject": "lyanna-stark",
+   "type": "trait",
+   "text": "Belle et opiniâtre, elle aurait porté l'épée si son père l'avait permis ; morte jeune.",
+   "quote": "Oui, belle. Belle et opiniâtre et morte dans la fleur de l’âge."
+  },
+  {
+   "subject": "brandon-stark",
+   "type": "trait",
+   "text": "Avait plus encore que Lyanna « le sang du loup », qui leur valut une fin prématurée selon Ned.",
+   "quote": "Lyanna en avait un brin, et Brandon plus qu’un brin."
+  },
+  {
+   "subject": "syrio-forel",
+   "type": "trait",
+   "text": "Petit homme chauve au grand nez, à l'accent des cités libres ; il a été neuf ans première épée du Grand Amiral de Braavos.",
+   "quote": "Syrio Forel a été première épée du Grand Amiral de Braavos pendant neuf ans"
+  },
+  {
+   "subject": "syrio-forel",
+   "type": "trait",
+   "text": "Enseigne la « danse de l'eau », escrime rapide de spadassin, et appelle Arya « mon garçon ».",
+   "quote": "Voici la danse du spadassin, la danse de l’eau, vive et subite."
+  },
+  {
+   "subject": "gros-tom",
+   "type": "trait",
+   "text": "Garde de la maisonnée ; il surnommait Arya « Arya Sous-mes-pieds » à Winterfell.",
+   "quote": "En faction devant la porte de la tour, Gros Tom"
+  },
+  {
+   "subject": "alyn",
+   "type": "statut",
+   "text": "Doit être armé chevalier.",
+   "quote": "pas même Alyn qu’on allait armer chevalier"
+  },
+  {
+   "subject": "septa-mordane",
+   "type": "statut",
+   "text": "Chargée par Ned et Catelyn de donner des manières de dame à Arya.",
+   "quote": "Ta mère et moi lui avons confié la gageure de te donner des manières de dame."
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Selon Ned, en hiver le loup solitaire meurt mais la meute survit : la famille doit rester unie.", "quote": "Lorsque la neige se met à tomber et la bise blanche à souffler, le loup solitaire meurt, mais la meute survit."}
+  {
+   "id": "stark",
+   "fact": "Selon Ned, en hiver le loup solitaire meurt mais la meute survit : la famille doit rester unie.",
+   "quote": "Lorsque la neige se met à tomber et la bise blanche à souffler, le loup solitaire meurt, mais la meute survit."
+  }
  ],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Arya n'ose pas trahir Jon, même devant son père.",
+   "quote": "Elle ne trahirait pas Jon. Même avec Père."
+  }
+ ],
+ "identity_links": []
 }

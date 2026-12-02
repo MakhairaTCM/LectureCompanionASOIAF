@@ -7,96 +7,533 @@
  "summary_short": "La colonne de Mormont s'arrête sous la pluie chez Craster, qui accepte de les héberger une nuit. Jon apprend de l'une des femmes de Craster ce que celui-ci fait de ses fils, puis Mormont expose ses craintes sur Mance Rayder.",
  "summary": "Sous un déluge, la colonne de la Garde de Nuit atteint le fortin de Craster, au-delà du Mur, après sept villages déserts. Mormont, Thoren Petibois et Jarman Buckwell s'entretiennent avec Craster, qui se dit libre, parle avec mépris de Mance Rayder et promet peut-être de dire où le trouver, contre vin et hache. Craster accorde une seule nuit d'hospitalité et interdit qu'on touche à ses femmes. Jon, envoyé transmettre des ordres, se heurte à Chett et Fauvette des Sœurs, qui se moquent de lui et de son loup. Au matin, une jeune femme de Craster, Vère, enceinte, supplie Jon de l'emmener, et lui dit que Craster donne ses fils aux dieux froids, les ombres blanches aux yeux bleus. Jon refuse, tout en étant troublé, et Sam lui avoue avoir promis de l'aider au retour. Sur la route, Jon interroge Mormont, qui reconnaît connaître depuis longtemps les pratiques de Craster mais refuse d'imposer le droit au monde. Mormont confie que, selon Craster, Mance Rayder regroupe son peuple aux Crocgivre, et il compte le trouver, l'affronter et l'arrêter.",
  "locations": [
-  {"place_id": "au-dela-du-mur", "name": "la forêt hantée", "role": "principal", "precision": "zone", "quote": "La forêt hantée, se désola Jon."},
-  {"place_id": "fortin-de-craster", "name": "le fortin de Craster", "role": "principal", "precision": "exacte", "quote": "Craster et son fortin"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Le Mur devait être en train de dégouliner vers le sud"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "mentionné", "precision": "exacte", "quote": "même à Châteaunoir"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "A Winterfell, l’une de nos servantes nous contait des histoires"},
-  {"place_id": "crocgivre", "name": "les Crocgivre", "role": "mentionné", "precision": "zone", "quote": "Mance Rayder est en train de regrouper son monde aux Crocgivre."}
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "la forêt hantée",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "La forêt hantée, se désola Jon."
+  },
+  {
+   "place_id": "fortin-de-craster",
+   "name": "le fortin de Craster",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Craster et son fortin"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le Mur devait être en train de dégouliner vers le sud"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "même à Châteaunoir"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "A Winterfell, l’une de nos servantes nous contait des histoires"
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Mance Rayder est en train de regrouper son monde aux Crocgivre."
+  }
  ],
- "movement": {"character": "jon-snow", "from": "au-dela-du-mur", "to": "fortin-de-craster", "note": "Arrive au fortin de Craster avec la colonne, y passe la nuit puis repart vers le nord."},
+ "movement": {
+  "character": "jon-snow",
+  "from": "au-dela-du-mur",
+  "to": "fortin-de-craster",
+  "note": "Arrive au fortin de Craster avec la colonne, y passe la nuit puis repart vers le nord."
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, écuyer de Mormont"},
-  {"id": "mormont", "name": "lord Mormont", "present": true, "role": "lord Commandant, chef de l'expédition"},
-  {"id": "corbeau-de-mormont", "name": "le corbeau de Mormont", "present": true, "role": "répète des mots"},
-  {"id": "craster", "name": "Craster", "present": true, "role": "sauvageon qui héberge la colonne"},
-  {"id": "femmes-de-craster", "name": "les femmes de Craster", "present": true, "role": "servent à la table", "kind": "groupe"},
-  {"id": "vere", "name": "Vère", "present": true, "role": "jeune femme enceinte de Craster"},
-  {"id": "nella", "name": "Nella", "present": false, "role": "femme de Craster, évoquée par Vère"},
-  {"id": "thoren-petibois", "name": "Thoren Petibois", "present": true, "role": "commande l'avant-garde"},
-  {"id": "jarman-buckwell", "name": "Jarman Buckwell", "present": true, "role": "chef des éclaireurs"},
-  {"id": "samwell-tarly", "name": "Sam", "present": true, "role": "s'occupe des corbeaux, dessine la carte"},
-  {"id": "dywen", "name": "Dywen", "present": true, "role": "forestier"},
-  {"id": "grenn", "name": "Grenn", "present": true, "role": "patrouilleur"},
-  {"id": "eddison-tallett", "name": "Edd-la-Douleur", "present": true, "role": "écuyer de Mormont"},
-  {"id": "ottyn-wythers", "name": "ser Ottyn Wythers", "present": true, "role": "commande l'arrière-garde"},
-  {"id": "chett", "name": "Chett", "present": true, "role": "dresse les chiens"},
-  {"id": "fauvette-des-soeurs", "name": "Fauvette des Sœurs", "present": true, "role": "patrouilleur"},
-  {"id": "geant", "name": "Géant", "present": true, "role": "patrouilleur"},
-  {"id": "hake", "name": "Hake", "present": true, "role": "patrouilleur qui distribue la nourriture"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "roi d'Outre-Mur"},
-  {"id": "benjen-stark", "name": "Benjen Stark", "present": false, "role": "oncle de Jon, patrouilleur disparu"},
-  {"id": "waymar-royce", "name": "ser Waymar Royce", "present": false, "role": "patrouilleur disparu"},
-  {"id": "gared", "name": "Gared", "present": false, "role": "patrouilleur, mort"},
-  {"id": "les-autres", "name": "les ombres blanches", "present": false, "role": "dieux froids selon Vère", "kind": "groupe"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, écuyer de Mormont"
+  },
+  {
+   "id": "mormont",
+   "name": "lord Mormont",
+   "present": true,
+   "role": "lord Commandant, chef de l'expédition"
+  },
+  {
+   "id": "corbeau-de-mormont",
+   "name": "le corbeau de Mormont",
+   "present": true,
+   "role": "répète des mots"
+  },
+  {
+   "id": "craster",
+   "name": "Craster",
+   "present": true,
+   "role": "sauvageon qui héberge la colonne"
+  },
+  {
+   "id": "femmes-de-craster",
+   "name": "les femmes de Craster",
+   "present": true,
+   "role": "servent à la table",
+   "kind": "groupe"
+  },
+  {
+   "id": "vere",
+   "name": "Vère",
+   "present": true,
+   "role": "jeune femme enceinte de Craster"
+  },
+  {
+   "id": "nella",
+   "name": "Nella",
+   "present": false,
+   "role": "femme de Craster, évoquée par Vère"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "Thoren Petibois",
+   "present": true,
+   "role": "commande l'avant-garde"
+  },
+  {
+   "id": "jarman-buckwell",
+   "name": "Jarman Buckwell",
+   "present": true,
+   "role": "chef des éclaireurs"
+  },
+  {
+   "id": "samwell-tarly",
+   "name": "Sam",
+   "present": true,
+   "role": "s'occupe des corbeaux, dessine la carte"
+  },
+  {
+   "id": "dywen",
+   "name": "Dywen",
+   "present": true,
+   "role": "forestier"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "patrouilleur"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Edd-la-Douleur",
+   "present": true,
+   "role": "écuyer de Mormont"
+  },
+  {
+   "id": "ottyn-wythers",
+   "name": "ser Ottyn Wythers",
+   "present": true,
+   "role": "commande l'arrière-garde"
+  },
+  {
+   "id": "chett",
+   "name": "Chett",
+   "present": true,
+   "role": "dresse les chiens"
+  },
+  {
+   "id": "fauvette-des-soeurs",
+   "name": "Fauvette des Sœurs",
+   "present": true,
+   "role": "patrouilleur"
+  },
+  {
+   "id": "bedwyck-geant",
+   "name": "Géant",
+   "present": true,
+   "role": "patrouilleur"
+  },
+  {
+   "id": "hake",
+   "name": "Hake",
+   "present": true,
+   "role": "patrouilleur qui distribue la nourriture"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "roi d'Outre-Mur"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen Stark",
+   "present": false,
+   "role": "oncle de Jon, patrouilleur disparu"
+  },
+  {
+   "id": "waymar-royce",
+   "name": "ser Waymar Royce",
+   "present": false,
+   "role": "patrouilleur disparu"
+  },
+  {
+   "id": "gared",
+   "name": "Gared",
+   "present": false,
+   "role": "patrouilleur, mort"
+  },
+  {
+   "id": "les-autres",
+   "name": "les ombres blanches",
+   "present": false,
+   "role": "dieux froids selon Vère",
+   "kind": "groupe"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "statut", "text": "Jon est l'ordonnance-écuyer de lord Mormont.", "quote": "Mon ordonnance-écuyer, Jon Snow."},
-  {"subject": "jon-snow", "type": "relation", "text": "Jon se dit le bâtard de Ned Stark et frère de Robb, roi du Nord ; Craster lui trouve l'air d'un Stark.", "quote": "Je suis le bâtard de Ned Stark. Mon frère, Robb, est le roi du Nord."},
-  {"subject": "jon-snow", "type": "trait", "text": "Il porte l'épée Grand-Griffe à l'épaule et refuse tout combat contre un frère tant que la colonne est au-delà du Mur.", "quote": "je refuserai toute empoignade avec un frère"},
-  {"subject": "jon-snow", "type": "événement", "text": "Apprend de Vère ce que fait Craster de ses fils, repousse sa demande de l'emmener, puis interroge Mormont sur le sujet.", "quote": "Craster n’a pas de moutons, messire"},
-  {"subject": "mormont", "type": "événement", "text": "Ordonne aux hommes de ne pas importuner les femmes de Craster.", "quote": "je ne veux pas d’ennuis avec les femmes de Craster. Bas les pattes et bouche cousue."},
-  {"subject": "mormont", "type": "événement", "text": "Raconte à Craster que deux patrouilleurs morts, rapportés à Châteaunoir, se sont relevés pour tuer, dont ser Jaremy Rykker.", "quote": "ils se levèrent durant la nuit pour tuer"},
-  {"subject": "mormont", "type": "statut", "text": "Donne à Craster une hache comme présent et partage le vin de la colonne avec lui.", "quote": "Un présent pour notre hôte."},
-  {"subject": "mormont", "type": "relation", "text": "Mormont connaît Mance Rayder personnellement et le tient pour un parjure sans peur.", "quote": "J’ai connu Mance Rayder, Jon."},
-  {"subject": "mormont", "type": "trait", "text": "Il savait depuis longtemps ce que Craster fait de ses fils, comme tous les patrouilleurs, mais refuse d'imposer le droit au monde.", "quote": "Le droit, nous ne saurions l’imposer au monde."},
-  {"subject": "mormont", "type": "rumeur", "text": "Selon Mormont, Mance Rayder regroupe son peuple aux Crocgivre, ce qui explique les villages désertés, et projette une descente vers le sud.", "quote": "Mance Rayder projette une descente en masse vers le sud, à l’intérieur des Sept Couronnes."},
-  {"subject": "mormont", "type": "statut", "text": "Mormont veut retrouver Mance Rayder, l'affronter et l'arrêter.", "quote": "Le trouver. L’affronter. L’arrêter."},
-  {"subject": "corbeau-de-mormont", "type": "trait", "text": "Le corbeau répète des mots, comme « Grain », « Mur », « Roi », « Serf » ou « Oui ».", "quote": "Roi ! piailla le corbeau de Mormont, Roi ! roi ! roi !"},
-  {"subject": "craster", "type": "trait", "text": "Craster, d'âge avancé, a la crinière grise, le nez camus, la bouche affaissée et une oreille en moins ; il porte un lourd bracelet qui paraît d'or.", "quote": "Nez camus et bouche affaissée lui conféraient un air cruel, et il lui manquait une oreille."},
-  {"subject": "craster", "type": "statut", "text": "Craster se dit libre et n'être le serviteur de personne ; il n'a pas juré foi à la Garde.", "quote": "Nous sommes un peuple libre, par ici."},
-  {"subject": "craster", "type": "événement", "text": "Il accorde une seule nuit d'hospitalité à la colonne et menace de trancher la main de quiconque touche à ses femmes.", "quote": "le premier qui touche à mes femmes, j’y tranche la main."},
-  {"subject": "craster", "type": "relation", "text": "Craster dit ne pas avoir vu Benjen Stark depuis trois ans et se souvient de ser Waymar, Gared et Will.", "quote": "Ça fait trois ans que je n’ai pas vu Benjen Stark"},
-  {"subject": "craster", "type": "rumeur", "text": "Selon Craster, il a renvoyé un messager de Mance Rayder qui lui demandait de se soumettre, et il pourrait dire où trouver Mance s'il le voulait.", "quote": "J’ai gardé que sa langue."},
-  {"subject": "craster", "type": "rumeur", "text": "Craster affirme n'avoir eu aucun ennui avec les morts, et prétend que les dieux veillent sur lui.", "quote": "Nous n’avons pas eu d’ennuis de ce genre ici"},
-  {"subject": "craster", "type": "trait", "text": "Il méprise Mance Rayder, qu'il traite de pitre, et trouve ridicule l'idée d'un roi pour des gens libres.", "quote": "Ce pitre de Mance Rayder ?"},
-  {"subject": "craster", "type": "rumeur", "text": "Selon Vère, Craster a dix-neuf femmes et épouse ses filles quelques années après leur naissance.", "quote": "Mon père, il en a déjà dix-neuf"},
-  {"subject": "craster", "type": "rumeur", "text": "Selon Sam, d'après Edd-la-Douleur, Craster serait un cannibale qui épouse ses propres filles et, d'après Grenn qui le tient de Dywen, il aurait du sang noir dans les veines.", "quote": "Grenn tient de Dywen qu’il a du sang noir dans les veines."},
-  {"subject": "craster", "type": "rumeur", "text": "Selon Dywen, Craster serait en rapport avec des marchands d'esclaves et des démons.", "quote": "Dywen le suspectait de traficoter avec marchands d’esclaves et démons"},
-  {"subject": "craster", "type": "rumeur", "text": "Selon Thoren Petibois, Craster est un ami de la Garde malgré sa réputation, et n'aime pas Mance Rayder.", "quote": "A en croire Thoren Petibois, sa détestable réputation n’empêchait pas Craster d’être un ami de la Garde."},
-  {"subject": "craster", "type": "rumeur", "text": "Selon Vère, Craster donne les garçons aux dieux, notamment quand le froid blanc vient, et ses moutons aussi ; Jon ne voit en effet aucun mâle chez lui.", "quote": "Il donne les garçons aux dieux."},
-  {"subject": "vere", "type": "trait", "text": "Vère a quinze ou seize ans, est enceinte et porte le nom que Craster lui a donné à cause de la verveine.", "quote": "Vère, il m’a nommée. A cause de la verveine."},
-  {"subject": "vere", "type": "événement", "text": "Supplie Jon de l'emmener quand ils partiront, pour protéger son enfant ; Jon refuse.", "quote": "Emmenez-moi juste, quand vous partirez, voilà tout ce que je demande."},
-  {"subject": "vere", "type": "rumeur", "text": "Selon Vère, Nella lui assure que l'enfant sera un garçon.", "quote": "Nella m’assure que ce sera un garçon"},
-  {"subject": "vere", "type": "rumeur", "text": "Selon Vère, les dieux froids ont les yeux bleus, brillants comme des étoiles bleues et glacés.", "quote": "Bleus. Aussi brillants que les étoiles bleues, et aussi glacés."},
-  {"subject": "nella", "type": "trait", "text": "Selon Vère, Nella a eu six enfants et s'y connaît donc en grossesses.", "quote": "comme elle en a eu six, elle en sait un bout"},
-  {"subject": "les-autres", "type": "rumeur", "text": "Selon Vère, Craster offre ses fils aux dieux froids, les ombres blanches qui rôdent dans la nuit.", "quote": "Les dieux froids. Ceux qui rôdent dans la nuit. Les ombres blanches."},
-  {"subject": "thoren-petibois", "type": "trait", "text": "Thoren Petibois porte les dépouilles de ser Jaremy Rykker, corselet de plates et manteau bordé de martre.", "quote": "paré des dépouilles du regretté Rykker"},
-  {"subject": "jarman-buckwell", "type": "événement", "text": "Buckwell trouve le fortin de Craster, puis rejoint les éclaireurs et avertit Jon qu'il aura bientôt besoin de son épée.", "quote": "Buckwell a trouvé Craster, leur annonça Jon."},
-  {"subject": "samwell-tarly", "type": "trait", "text": "Sam monte mal à cheval ; il aime dessiner des cartes et doit en faire une pour Mormont.", "quote": "Sam Tarly, suggéra Jon. Il adore ça."},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Prête son manteau à Vère et lui promet de l'emmener au retour, ce que Jon désapprouve.", "quote": "Il m’a donné son manteau"},
-  {"subject": "dywen", "type": "rumeur", "text": "Dywen, au râtelier branlant en bois, se vante d'avoir passé la nuit avec trois femmes de Craster, ce que Grenn conteste.", "quote": "Dywen se vanta de s’être tapé trois femmes de Craster durant la nuit."},
-  {"subject": "eddison-tallett", "type": "trait", "text": "Pessimiste, Edd se méfie de Craster : pour lui, les amis de la Garde creusent des tombes secrètes.", "quote": "Nos amis nous creusent des tombes secrètes."},
-  {"subject": "ottyn-wythers", "type": "trait", "text": "Ser Ottyn est un petit homme au teint de pruneau, de l'âge de Mormont et toujours fatigué ; il commande l'arrière-garde.", "quote": "ce petit homme au teint de pruneau semblait toujours fatigué"},
-  {"subject": "chett", "type": "relation", "text": "Chett garde rancune à Jon d'avoir pris le parti de Sam et lui reproche de se croire protégé par Mormont et son loup.", "quote": "Chett lui gardait rancune de son intervention en faveur de Sam"},
-  {"subject": "fauvette-des-soeurs", "type": "trait", "text": "Patrouilleur venu des Sœurs, moqueur envers Jon et acolyte de Chett.", "quote": "le patrouilleur Fauvette des Sœurs, en vil roquet qu’il était"},
-  {"subject": "geant", "type": "trait", "text": "Géant s'est installé pour la nuit dans le tronc d'un chêne mort.", "quote": "Géant, lui, s’était simplement coulé dans le tronc d’un chêne mort."},
-  {"subject": "fantome", "type": "événement", "text": "Fantôme tue des lapins que Vère élevait dans une cage, qu'il a brisée.", "quote": "Une cage de bois renversée dans l’herbe, barreaux en miettes, lui révéla ce qui s’était passé."},
-  {"subject": "benjen-stark", "type": "statut", "text": "Selon Mormont, Benjen était parti à la recherche de ser Waymar Royce et aurait dû passer chez Craster l'année précédente.", "quote": "Il était parti à la recherche de ser Waymar Royce"},
-  {"subject": "waymar-royce", "type": "rumeur", "text": "Selon Craster, ser Waymar était très jeune et plein de morgue, et refusa de dormir sous son toit.", "quote": "Pas plus vieux que ces chiots, le damoiseau"},
-  {"subject": "gared", "type": "rumeur", "text": "Selon Craster, Gared disait que la patrouille poursuivait des pillards.", "quote": "D’après Gared, ils poursuivaient des pillards."},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon Mormont, Mance Rayder regroupe son monde aux Crocgivre.", "quote": "Mance Rayder est en train de regrouper son monde aux Crocgivre."}
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Jon est l'ordonnance-écuyer de lord Mormont.",
+   "quote": "Mon ordonnance-écuyer, Jon Snow."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Jon se dit le bâtard de Ned Stark et frère de Robb, roi du Nord ; Craster lui trouve l'air d'un Stark.",
+   "quote": "Je suis le bâtard de Ned Stark. Mon frère, Robb, est le roi du Nord."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il porte l'épée Grand-Griffe à l'épaule et refuse tout combat contre un frère tant que la colonne est au-delà du Mur.",
+   "quote": "je refuserai toute empoignade avec un frère"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Apprend de Vère ce que fait Craster de ses fils, repousse sa demande de l'emmener, puis interroge Mormont sur le sujet.",
+   "quote": "Craster n’a pas de moutons, messire"
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Ordonne aux hommes de ne pas importuner les femmes de Craster.",
+   "quote": "je ne veux pas d’ennuis avec les femmes de Craster. Bas les pattes et bouche cousue."
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Raconte à Craster que deux patrouilleurs morts, rapportés à Châteaunoir, se sont relevés pour tuer, dont ser Jaremy Rykker.",
+   "quote": "ils se levèrent durant la nuit pour tuer"
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Donne à Craster une hache comme présent et partage le vin de la colonne avec lui.",
+   "quote": "Un présent pour notre hôte."
+  },
+  {
+   "subject": "mormont",
+   "type": "relation",
+   "text": "Mormont connaît Mance Rayder personnellement et le tient pour un parjure sans peur.",
+   "quote": "J’ai connu Mance Rayder, Jon."
+  },
+  {
+   "subject": "mormont",
+   "type": "trait",
+   "text": "Il savait depuis longtemps ce que Craster fait de ses fils, comme tous les patrouilleurs, mais refuse d'imposer le droit au monde.",
+   "quote": "Le droit, nous ne saurions l’imposer au monde."
+  },
+  {
+   "subject": "mormont",
+   "type": "rumeur",
+   "text": "Selon Mormont, Mance Rayder regroupe son peuple aux Crocgivre, ce qui explique les villages désertés, et projette une descente vers le sud.",
+   "quote": "Mance Rayder projette une descente en masse vers le sud, à l’intérieur des Sept Couronnes."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Mormont veut retrouver Mance Rayder, l'affronter et l'arrêter.",
+   "quote": "Le trouver. L’affronter. L’arrêter."
+  },
+  {
+   "subject": "corbeau-de-mormont",
+   "type": "trait",
+   "text": "Le corbeau répète des mots, comme « Grain », « Mur », « Roi », « Serf » ou « Oui ».",
+   "quote": "Roi ! piailla le corbeau de Mormont, Roi ! roi ! roi !"
+  },
+  {
+   "subject": "craster",
+   "type": "trait",
+   "text": "Craster, d'âge avancé, a la crinière grise, le nez camus, la bouche affaissée et une oreille en moins ; il porte un lourd bracelet qui paraît d'or.",
+   "quote": "Nez camus et bouche affaissée lui conféraient un air cruel, et il lui manquait une oreille."
+  },
+  {
+   "subject": "craster",
+   "type": "statut",
+   "text": "Craster se dit libre et n'être le serviteur de personne ; il n'a pas juré foi à la Garde.",
+   "quote": "Nous sommes un peuple libre, par ici."
+  },
+  {
+   "subject": "craster",
+   "type": "événement",
+   "text": "Il accorde une seule nuit d'hospitalité à la colonne et menace de trancher la main de quiconque touche à ses femmes.",
+   "quote": "le premier qui touche à mes femmes, j’y tranche la main."
+  },
+  {
+   "subject": "craster",
+   "type": "relation",
+   "text": "Craster dit ne pas avoir vu Benjen Stark depuis trois ans et se souvient de ser Waymar, Gared et Will.",
+   "quote": "Ça fait trois ans que je n’ai pas vu Benjen Stark"
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Craster, il a renvoyé un messager de Mance Rayder qui lui demandait de se soumettre, et il pourrait dire où trouver Mance s'il le voulait.",
+   "quote": "J’ai gardé que sa langue."
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Craster affirme n'avoir eu aucun ennui avec les morts, et prétend que les dieux veillent sur lui.",
+   "quote": "Nous n’avons pas eu d’ennuis de ce genre ici"
+  },
+  {
+   "subject": "craster",
+   "type": "trait",
+   "text": "Il méprise Mance Rayder, qu'il traite de pitre, et trouve ridicule l'idée d'un roi pour des gens libres.",
+   "quote": "Ce pitre de Mance Rayder ?"
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Vère, Craster a dix-neuf femmes et épouse ses filles quelques années après leur naissance.",
+   "quote": "Mon père, il en a déjà dix-neuf"
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Sam, d'après Edd-la-Douleur, Craster serait un cannibale qui épouse ses propres filles et, d'après Grenn qui le tient de Dywen, il aurait du sang noir dans les veines.",
+   "quote": "Grenn tient de Dywen qu’il a du sang noir dans les veines."
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Dywen, Craster serait en rapport avec des marchands d'esclaves et des démons.",
+   "quote": "Dywen le suspectait de traficoter avec marchands d’esclaves et démons"
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Thoren Petibois, Craster est un ami de la Garde malgré sa réputation, et n'aime pas Mance Rayder.",
+   "quote": "A en croire Thoren Petibois, sa détestable réputation n’empêchait pas Craster d’être un ami de la Garde."
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Vère, Craster donne les garçons aux dieux, notamment quand le froid blanc vient, et ses moutons aussi ; Jon ne voit en effet aucun mâle chez lui.",
+   "quote": "Il donne les garçons aux dieux."
+  },
+  {
+   "subject": "vere",
+   "type": "trait",
+   "text": "Vère a quinze ou seize ans, est enceinte et porte le nom que Craster lui a donné à cause de la verveine.",
+   "quote": "Vère, il m’a nommée. A cause de la verveine."
+  },
+  {
+   "subject": "vere",
+   "type": "événement",
+   "text": "Supplie Jon de l'emmener quand ils partiront, pour protéger son enfant ; Jon refuse.",
+   "quote": "Emmenez-moi juste, quand vous partirez, voilà tout ce que je demande."
+  },
+  {
+   "subject": "vere",
+   "type": "rumeur",
+   "text": "Selon Vère, Nella lui assure que l'enfant sera un garçon.",
+   "quote": "Nella m’assure que ce sera un garçon"
+  },
+  {
+   "subject": "vere",
+   "type": "rumeur",
+   "text": "Selon Vère, les dieux froids ont les yeux bleus, brillants comme des étoiles bleues et glacés.",
+   "quote": "Bleus. Aussi brillants que les étoiles bleues, et aussi glacés."
+  },
+  {
+   "subject": "nella",
+   "type": "trait",
+   "text": "Selon Vère, Nella a eu six enfants et s'y connaît donc en grossesses.",
+   "quote": "comme elle en a eu six, elle en sait un bout"
+  },
+  {
+   "subject": "les-autres",
+   "type": "rumeur",
+   "text": "Selon Vère, Craster offre ses fils aux dieux froids, les ombres blanches qui rôdent dans la nuit.",
+   "quote": "Les dieux froids. Ceux qui rôdent dans la nuit. Les ombres blanches."
+  },
+  {
+   "subject": "thoren-petibois",
+   "type": "trait",
+   "text": "Thoren Petibois porte les dépouilles de ser Jaremy Rykker, corselet de plates et manteau bordé de martre.",
+   "quote": "paré des dépouilles du regretté Rykker"
+  },
+  {
+   "subject": "jarman-buckwell",
+   "type": "événement",
+   "text": "Buckwell trouve le fortin de Craster, puis rejoint les éclaireurs et avertit Jon qu'il aura bientôt besoin de son épée.",
+   "quote": "Buckwell a trouvé Craster, leur annonça Jon."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "Sam monte mal à cheval ; il aime dessiner des cartes et doit en faire une pour Mormont.",
+   "quote": "Sam Tarly, suggéra Jon. Il adore ça."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Prête son manteau à Vère et lui promet de l'emmener au retour, ce que Jon désapprouve.",
+   "quote": "Il m’a donné son manteau"
+  },
+  {
+   "subject": "dywen",
+   "type": "rumeur",
+   "text": "Dywen, au râtelier branlant en bois, se vante d'avoir passé la nuit avec trois femmes de Craster, ce que Grenn conteste.",
+   "quote": "Dywen se vanta de s’être tapé trois femmes de Craster durant la nuit."
+  },
+  {
+   "subject": "eddison-tallett",
+   "type": "trait",
+   "text": "Pessimiste, Edd se méfie de Craster : pour lui, les amis de la Garde creusent des tombes secrètes.",
+   "quote": "Nos amis nous creusent des tombes secrètes."
+  },
+  {
+   "subject": "ottyn-wythers",
+   "type": "trait",
+   "text": "Ser Ottyn est un petit homme au teint de pruneau, de l'âge de Mormont et toujours fatigué ; il commande l'arrière-garde.",
+   "quote": "ce petit homme au teint de pruneau semblait toujours fatigué"
+  },
+  {
+   "subject": "chett",
+   "type": "relation",
+   "text": "Chett garde rancune à Jon d'avoir pris le parti de Sam et lui reproche de se croire protégé par Mormont et son loup.",
+   "quote": "Chett lui gardait rancune de son intervention en faveur de Sam"
+  },
+  {
+   "subject": "fauvette-des-soeurs",
+   "type": "trait",
+   "text": "Patrouilleur venu des Sœurs, moqueur envers Jon et acolyte de Chett.",
+   "quote": "le patrouilleur Fauvette des Sœurs, en vil roquet qu’il était"
+  },
+  {
+   "subject": "bedwyck-geant",
+   "type": "trait",
+   "text": "Géant s'est installé pour la nuit dans le tronc d'un chêne mort.",
+   "quote": "Géant, lui, s’était simplement coulé dans le tronc d’un chêne mort."
+  },
+  {
+   "subject": "fantome",
+   "type": "événement",
+   "text": "Fantôme tue des lapins que Vère élevait dans une cage, qu'il a brisée.",
+   "quote": "Une cage de bois renversée dans l’herbe, barreaux en miettes, lui révéla ce qui s’était passé."
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "statut",
+   "text": "Selon Mormont, Benjen était parti à la recherche de ser Waymar Royce et aurait dû passer chez Craster l'année précédente.",
+   "quote": "Il était parti à la recherche de ser Waymar Royce"
+  },
+  {
+   "subject": "waymar-royce",
+   "type": "rumeur",
+   "text": "Selon Craster, ser Waymar était très jeune et plein de morgue, et refusa de dormir sous son toit.",
+   "quote": "Pas plus vieux que ces chiots, le damoiseau"
+  },
+  {
+   "subject": "gared",
+   "type": "rumeur",
+   "text": "Selon Craster, Gared disait que la patrouille poursuivait des pillards.",
+   "quote": "D’après Gared, ils poursuivaient des pillards."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Mormont, Mance Rayder regroupe son monde aux Crocgivre.",
+   "quote": "Mance Rayder est en train de regrouper son monde aux Crocgivre."
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Craster trouve que Jon a l'air d'un Stark.", "quote": "M’a tout l’air d’un Stark..."}
+  {
+   "id": "stark",
+   "fact": "Craster trouve que Jon a l'air d'un Stark.",
+   "quote": "M’a tout l’air d’un Stark..."
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Jon a rêvé de ses sœurs pendant la nuit.", "quote": "peut-être en raison du rêve qu’il avait fait d’elles au cours de la nuit"}
+  {
+   "text": "Jon a rêvé de ses sœurs pendant la nuit.",
+   "quote": "peut-être en raison du rêve qu’il avait fait d’elles au cours de la nuit"
+  }
  ],
  "reader_inferences": [
-  {"text": "Vère décrit les dieux froids aux yeux bleus, ce qui suggère que Craster a menti en disant n'avoir eu aucun ennui avec les morts et les créatures de la nuit.", "subjects": ["craster", "vere", "les-autres"], "evidence": ["B2C23"], "note": "Jon le pense lui-même, sans que le texte le confirme."}
+  {
+   "text": "Vère décrit les dieux froids aux yeux bleus, ce qui suggère que Craster a menti en disant n'avoir eu aucun ennui avec les morts et les créatures de la nuit.",
+   "subjects": [
+    "craster",
+    "les-autres",
+    "vere"
+   ],
+   "evidence": [
+    "B2C23"
+   ],
+   "note": "Jon le pense lui-même, sans que le texte le confirme."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Jon se dit le bâtard de Ned Stark.",
+   "quote": "Je suis le bâtard de Ned Stark. Mon frère, Robb, est le roi du Nord."
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Jon dit que Robb est son frère.",
+   "quote": "Je suis le bâtard de Ned Stark. Mon frère, Robb, est le roi du Nord."
+  },
+  {
+   "a": "craster",
+   "rel": "parent",
+   "b": "vere",
+   "text": "Vère appelle Craster son père.",
+   "quote": "Mon père, il en a déjà dix-neuf"
+  },
+  {
+   "a": "craster",
+   "rel": "conjoint",
+   "b": "nella",
+   "text": "Nella est une femme de Craster.",
+   "quote": "comme elle en a eu six, elle en sait un bout"
+  }
+ ]
 }

@@ -7,85 +7,460 @@
  "summary_short": "Amené par les sauvageons au camp de la Laiteuse, Jon est reçu par Mance Rayder, ancien frère noir qui l'a déjà vu deux fois à Winterfell. Il joue son rôle de transfuge sous la menace constante de Clinquefrac.",
  "summary": "Jon, toujours en noir et escorté par Ygrid, Echalas Ryk et Clinquefrac, descend vers le camp sauvageon sur la Laiteuse avec Fantôme. Ygrid lui assure que Mance le prendra. En chemin, ils croisent le Chassieux et ses éclaireurs, à qui Clinquefrac et ses gens racontent la mort de Qhorin. Jon constate l'ampleur du camp, qui est surtout un ensemble de campements épars et vulnérables. Dans la tente du roi, il reconnaît parmi les occupants Styr, magnar de Thenn, Tormund, Della, Val et Jarl, puis Mance Rayder, qui chante. Mance sait déjà qui est Jon et lui explique l'avoir vu deux fois, enfant, à Winterfell, d'abord comme frère de la Garde puis déguisé en chanteur lors de la visite du roi Robert. Il raconte aussi pourquoi il a déserté : un manteau noir rapiécé de soie rouge qu'on lui a ordonné de brûler. Jon lui offre une version où sa condition de bâtard à Winterfell explique sa défection, et Mance lui propose un nouveau manteau.",
  "locations": [
-  {"place_id": "vallee-de-la-laiteuse", "name": "La vallée de la Laiteuse", "role": "principal", "precision": "zone", "quote": "Une bise humide et violente balayait la vallée de la Laiteuse quand ils s'y aventurèrent"},
-  {"place_id": "crocgivre", "name": "Les Crocgivre", "role": "mentionné", "precision": "zone", "quote": "le désert lugubre et glacé des Crocgivre"},
-  {"place_id": "col-museux", "name": "Le col Museux", "role": "souvenir", "precision": "zone", "quote": "Qu'est-ce qui poussait les corbeaux à explorer le col Museux ?"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "mentionné", "precision": "exacte", "quote": "De Winterfell, via Châteaunoir."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "De Winterfell, via Châteaunoir."},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "Plus jamais Tour Ombreuse ne semblera si redoutable"},
-  {"place_id": "longtertre", "name": "Longtertre", "role": "souvenir", "precision": "zone", "quote": "j'escaladai la glace près de Longtertre"},
-  {"place_id": "le-mur", "name": "Le Mur", "role": "mentionné", "precision": "zone", "quote": "Le Mur peut arrêter une armée, pas un homme seul."}
+  {
+   "place_id": "vallee-de-la-laiteuse",
+   "name": "La vallée de la Laiteuse",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Une bise humide et violente balayait la vallée de la Laiteuse quand ils s'y aventurèrent"
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "Les Crocgivre",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "le désert lugubre et glacé des Crocgivre"
+  },
+  {
+   "place_id": "col-museux",
+   "name": "Le col Museux",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Qu'est-ce qui poussait les corbeaux à explorer le col Museux ?"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "De Winterfell, via Châteaunoir."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "De Winterfell, via Châteaunoir."
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Plus jamais Tour Ombreuse ne semblera si redoutable"
+  },
+  {
+   "place_id": "longtertre",
+   "name": "Longtertre",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "j'escaladai la glace près de Longtertre"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Le Mur peut arrêter une armée, pas un homme seul."
+  }
  ],
- "movement": {"character": "jon-snow", "from": "crocgivre", "to": "vallee-de-la-laiteuse", "note": "Escorté par les sauvageons, Jon descend des montagnes jusqu'au camp de Mance Rayder sur la Laiteuse."},
+ "movement": {
+  "character": "jon-snow",
+  "from": "crocgivre",
+  "to": "vallee-de-la-laiteuse",
+  "note": "Escorté par les sauvageons, Jon descend des montagnes jusqu'au camp de Mance Rayder sur la Laiteuse."
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon Snow", "present": true, "role": "POV, prisonnier se faisant passer pour transfuge"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": true, "role": "roi d'au-delà du Mur, ancien frère de la Garde"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon"},
-  {"id": "clinquefrac", "name": "Clinquefrac", "present": true, "role": "seigneur des Os, chef de la bande qui a pris Jon"},
-  {"id": "ygrid", "name": "Ygrid", "present": true, "role": "archère qui plaide pour Jon"},
-  {"id": "echalas-ryk", "name": "Echalas Ryk", "present": true, "role": "garde de Jon"},
-  {"id": "lenyl", "name": "Lenyl", "present": true, "role": "sauvageon de la bande de Clinquefrac"},
-  {"id": "ragwyle", "name": "Ragwyle", "present": true, "role": "piqueuse"},
-  {"id": "le-chassieux", "name": "le Chassieux", "present": true, "role": "chef d'éclaireurs de Mance"},
-  {"id": "styr-le-magnar", "name": "Styr", "present": true, "role": "magnar de Thenn"},
-  {"id": "tormund", "name": "Tormund", "present": true, "role": "lieutenant de Mance, grand buveur"},
-  {"id": "della", "name": "Della", "present": true, "role": "compagne enceinte de Mance"},
-  {"id": "val", "name": "Val", "present": true, "role": "sœur de Della"},
-  {"id": "jarl", "name": "Jarl", "present": true, "role": "jeune compagnon de Val"},
-  {"id": "aigle", "name": "l'aigle", "present": true, "role": "aigle qui plane au-dessus de la colonne"},
-  {"id": "quorin-halfhand", "name": "Qhorin Mimain", "present": false, "role": "ancien frère de Mance, tué par Jon"},
-  {"id": "orell", "name": "Orell", "present": false, "role": "homme tué par Jon et son loup"},
-  {"id": "ebben", "name": "Ebben", "present": false, "role": "éclaireur dont la tête est dans le sac de Clinquefrac"},
-  {"id": "craster", "name": "Craster", "present": false, "role": "a révélé la présence du peuple libre"},
-  {"id": "benjen-stark", "name": "Benjen", "present": false, "role": "oncle de Jon, chef de patrouille"},
-  {"id": "robert-baratheon", "name": "le roi Robert", "present": false, "role": "venu à Winterfell nommer Main Eddard"},
-  {"id": "eddard-stark", "name": "Ned Stark", "present": false, "role": "père de Jon"},
-  {"id": "qorgyle", "name": "le lord Commandant Qorgyle", "present": false, "role": "ancien lord Commandant, visite Winterfell"},
-  {"id": "denys-mallister", "name": "ser Denys Mallister", "present": false, "role": "officier de Tour Ombreuse qui a fait brûler le manteau rouge"},
-  {"id": "gros-tom", "name": "Gros Tom", "present": false, "role": "garde de Winterfell pris pour cible par Jon et Robb"},
-  {"id": "bael-le-barde", "name": "Baël le Barde", "present": false, "role": "barde légendaire évoqué"},
-  {"id": "mormont", "name": "le lord Commandant", "present": false, "role": "dit avoir envoyé Jon auprès de Mimain"}
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": true,
+   "role": "POV, prisonnier se faisant passer pour transfuge"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": true,
+   "role": "roi d'au-delà du Mur, ancien frère de la Garde"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon"
+  },
+  {
+   "id": "clinquefrac",
+   "name": "Clinquefrac",
+   "present": true,
+   "role": "seigneur des Os, chef de la bande qui a pris Jon"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": true,
+   "role": "archère qui plaide pour Jon"
+  },
+  {
+   "id": "echalas-ryk",
+   "name": "Echalas Ryk",
+   "present": true,
+   "role": "garde de Jon"
+  },
+  {
+   "id": "lenyl",
+   "name": "Lenyl",
+   "present": true,
+   "role": "sauvageon de la bande de Clinquefrac"
+  },
+  {
+   "id": "ragwyle",
+   "name": "Ragwyle",
+   "present": true,
+   "role": "piqueuse"
+  },
+  {
+   "id": "le-chassieux",
+   "name": "le Chassieux",
+   "present": true,
+   "role": "chef d'éclaireurs de Mance"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "Styr",
+   "present": true,
+   "role": "magnar de Thenn"
+  },
+  {
+   "id": "tormund",
+   "name": "Tormund",
+   "present": true,
+   "role": "lieutenant de Mance, grand buveur"
+  },
+  {
+   "id": "della",
+   "name": "Della",
+   "present": true,
+   "role": "compagne enceinte de Mance"
+  },
+  {
+   "id": "val",
+   "name": "Val",
+   "present": true,
+   "role": "sœur de Della"
+  },
+  {
+   "id": "jarl",
+   "name": "Jarl",
+   "present": true,
+   "role": "jeune compagnon de Val"
+  },
+  {
+   "id": "aigle",
+   "name": "l'aigle",
+   "present": true,
+   "role": "aigle qui plane au-dessus de la colonne"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "ancien frère de Mance, tué par Jon"
+  },
+  {
+   "id": "orell",
+   "name": "Orell",
+   "present": false,
+   "role": "homme tué par Jon et son loup"
+  },
+  {
+   "id": "ebben",
+   "name": "Ebben",
+   "present": false,
+   "role": "éclaireur dont la tête est dans le sac de Clinquefrac"
+  },
+  {
+   "id": "craster",
+   "name": "Craster",
+   "present": false,
+   "role": "a révélé la présence du peuple libre"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen",
+   "present": false,
+   "role": "oncle de Jon, chef de patrouille"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "le roi Robert",
+   "present": false,
+   "role": "venu à Winterfell nommer Main Eddard"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned Stark",
+   "present": false,
+   "role": "père de Jon"
+  },
+  {
+   "id": "qorgyle",
+   "name": "le lord Commandant Qorgyle",
+   "present": false,
+   "role": "ancien lord Commandant, visite Winterfell"
+  },
+  {
+   "id": "denys-mallister",
+   "name": "ser Denys Mallister",
+   "present": false,
+   "role": "officier de Tour Ombreuse qui a fait brûler le manteau rouge"
+  },
+  {
+   "id": "gros-tom",
+   "name": "Gros Tom",
+   "present": false,
+   "role": "garde de Winterfell pris pour cible par Jon et Robb"
+  },
+  {
+   "id": "bael-le-barde",
+   "name": "Baël le Barde",
+   "present": false,
+   "role": "barde légendaire évoqué"
+  },
+  {
+   "id": "mormont",
+   "name": "le lord Commandant",
+   "present": false,
+   "role": "dit avoir envoyé Jon auprès de Mimain"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "statut", "text": "Les sauvageons le tiennent pour un parjure, mais il reste fidèle à la Garde de Nuit et à la mission de Qhorin : apprendre ce qui les amène dans les Crocgivre.", "quote": "il demeurait, lui, dans son for, fidèle à la Garde de Nuit"},
-  {"subject": "jon-snow", "type": "événement", "text": "Il explique à Mance que le lord Commandant l'avait envoyé se former auprès de Mimain, ce qui est un mensonge.", "quote": "Le lord Commandant m'avait envoyé me parfaire auprès de Mimain."},
-  {"subject": "jon-snow", "type": "statut", "text": "Mance sait d'emblée qu'il est le bâtard de Ned Stark, de Winterfell.", "quote": "Et toi, tu es le bâtard de Ned Stark, le Snow de Winterfell."},
-  {"subject": "jon-snow", "type": "événement", "text": "Pour expliquer sa défection, il évoque la place de bâtard qu'on lui avait assignée au festin de Winterfell.", "quote": "Vous avez vu où l'on reléguait le bâtard ?"},
-  {"subject": "mance-rayder", "type": "trait", "text": "Mince, de taille moyenne, aux yeux bruns et aux longs cheveux bruns grisonnants, sans couronne ni bijou, il porte un manteau noir de la Garde rapiécé de soie rouge.", "quote": "Le roi d'au-delà du Mur avait l'air de tout sauf d'un roi"},
-  {"subject": "mance-rayder", "type": "événement", "text": "Il a quitté la Garde le matin suivant l'ordre de brûler son manteau noir rapiécé de soie rouge d'Asshaï, offert par une guérisseuse sauvageonne.", "quote": "Je partis le matin suivant... pour des contrées où le baiser n'était pas un crime"},
-  {"subject": "mance-rayder", "type": "événement", "text": "Il a franchi le Mur seul avec un luth pour rejoindre le cortège du roi Robert à Winterfell, déguisé en chanteur, afin de voir le roi et Benjen.", "quote": "Le Mur peut arrêter une armée, pas un homme seul."},
-  {"subject": "mance-rayder", "type": "relation", "text": "Il avait escorté, avec une douzaine de cavaliers, le vieux lord Commandant Qorgyle à Winterfell, où il a surpris Jon et Robb enfants.", "quote": "j'escortais, avec une douzaine de cavaliers, le vieux lord Commandant Qorgyle lorsqu'il vint voir ton père à Winterfell"},
-  {"subject": "mance-rayder", "type": "relation", "text": "Il dit que Qhorin Mimain était son ennemi mais aussi son frère d'autrefois.", "quote": "Le Mimain était mon ennemi. Mais aussi mon frère d'autrefois."},
-  {"subject": "mance-rayder", "type": "trait", "text": "Il n'aime pas qu'on l'appelle Sire : pour la plupart, il n'est que Mance, ou le Mance.", "quote": "Pour la plupart, je ne suis que Mance, et, pour d'aucuns, le Mance."},
-  {"subject": "mance-rayder", "type": "statut", "text": "Selon Mance, Jon est son hôte, protégé par les lois de l'hospitalité, mais seulement cette nuit.", "quote": "Ici, tu es l'hôte, et tu n'as rien à redouter de moi..., cette nuit du moins."},
-  {"subject": "clinquefrac", "type": "trait", "text": "Petit sous son armure d'os, aux traits banals, un seul sourcil et une moustache maigre ; il tient dans son sac les os de Qhorin et la tête d'Ebben.", "quote": "son sac contenait les ossements de Qhorin, plus la tête ensanglantée d'Ebben"},
-  {"subject": "clinquefrac", "type": "relation", "text": "Il menace Jon de le tuer et de se faire un manteau de son loup si Mance découvre qu'il est un faux-cul.", "quote": "T'as pu couillonner ceux-là, corbac, mais t'imagine pas que tu vas couillonner Mance."},
-  {"subject": "ygrid", "type": "relation", "text": "Elle assure à Jon que Mance aura vite fait de le prendre pour un homme à eux ; elle porte le manteau de Qhorin.", "quote": "En apprenant comment tu t'en es tiré, pour Mimain, Mance aura vite fait de te prendre."},
-  {"subject": "echalas-ryk", "type": "statut", "text": "Garde de Jon avec Ygrid, par ordre de Clinquefrac.", "quote": "Le seigneur des Os les lui avait affectés pour gardes."},
-  {"subject": "lenyl", "type": "trait", "text": "Il a pris le haubert de Qhorin.", "quote": "Lenyl avait le haubert"},
-  {"subject": "ragwyle", "type": "trait", "text": "Grande piqueuse qui a pris les gants de Qhorin.", "quote": "la grande piqueuse Ragwyle les gants"},
-  {"subject": "le-chassieux", "type": "trait", "text": "Chef d'éclaireurs blond et rebondi à l'œil aqueux, armé d'une grande faux d'acier, pillard célèbre chez les frères noirs.", "quote": "seul leur chef, un blond rebondi, l'œil aqueux, portait une grande faux recourbée d'acier acéré"},
-  {"subject": "styr-le-magnar", "type": "trait", "text": "Magnar de Thenn, chauve et sans oreilles, dont le titre signifie « seigneur » en langue ancienne ; guerrier dangereux.", "quote": "Celui que tu as pris pour moi est Styr, magnar de Thenn."},
-  {"subject": "tormund", "type": "trait", "text": "Barbu blanc corpulent aux bras cerclés d'or et à la cotte noire de patrouilleur, il collectionne les surnoms et se dit très attaché aux zomans.", "quote": "Tormund Fléau-d'Ogres Haut-Disert, Cor-Souffleur et Brise-Glace."},
-  {"subject": "della", "type": "statut", "text": "Elle est enceinte de Mance, qui demande qu'on la traite en reine.", "quote": "Traite-la en reine, elle porte mon enfant."},
-  {"subject": "val", "type": "relation", "text": "Sœur de Della, belle, accompagnée du jeune Jarl.", "quote": "Cette belle est sa sœur, Val."},
-  {"subject": "jarl", "type": "trait", "text": "Jeune compagnon de Val, il se rebiffe quand Mance le traite de toutou.", "quote": "Je ne suis le toutou d'aucun homme !"},
-  {"subject": "orell", "type": "statut", "text": "Selon Clinquefrac, Jon et son loup ont aussi tué Orell.", "quote": "Plus Orell, aussi, précisa Clinquefrac."},
-  {"subject": "fantome", "type": "trait", "text": "Loup-garou blanc, il a mis en fuite le plus gros des limiers sauvageons qui l'attaquait par-derrière.", "quote": "Six jours plus tôt, le plus gros des limiers l'avait attaqué par-derrière"},
-  {"subject": "craster", "type": "événement", "text": "Selon Mance, c'est Craster qui a indiqué aux frères noirs où se trouvait le peuple libre.", "quote": "Je sais pertinemment que c'était Craster."},
-  {"subject": "quorin-halfhand", "type": "rumeur", "text": "Qhorin avait qualifié devant le Vieil Ours ce que cherchaient les sauvageons d'une espèce de pouvoir.", "quote": "Une espèce de pouvoir"},
-  {"subject": "benjen-stark", "type": "trait", "text": "En tant que chef de patrouille, il incarnait la peste aux yeux des sauvageons.", "quote": "En sa qualité de chef de patrouille, il incarnait la peste, aux yeux de tous les miens."},
-  {"subject": "gros-tom", "type": "événement", "text": "Garde de Winterfell, il a reçu sur la tête l'avalanche de neige préparée par Jon et Robb.", "quote": "Et c'est le plus poussif des gardes de Père, Gros Tom, qui écopa de notre avalanche."},
-  {"subject": "denys-mallister", "type": "événement", "text": "Il a rappelé à Mance que les hommes de la Garde s'habillent en noir et ordonné de brûler son vieux manteau.", "quote": "Les hommes de la Garde de Nuit s'habillaient en noir"},
-  {"subject": "bael-le-barde", "type": "trait", "text": "Selon Mance, Baël composait lui-même ses chansons et les vivait.", "quote": "Ses chansons, Baël les composa lui-même – et les vécut."}
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Les sauvageons le tiennent pour un parjure, mais il reste fidèle à la Garde de Nuit et à la mission de Qhorin : apprendre ce qui les amène dans les Crocgivre.",
+   "quote": "il demeurait, lui, dans son for, fidèle à la Garde de Nuit"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il explique à Mance que le lord Commandant l'avait envoyé se former auprès de Mimain, ce qui est un mensonge.",
+   "quote": "Le lord Commandant m'avait envoyé me parfaire auprès de Mimain."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Mance sait d'emblée qu'il est le bâtard de Ned Stark, de Winterfell.",
+   "quote": "Et toi, tu es le bâtard de Ned Stark, le Snow de Winterfell."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Pour expliquer sa défection, il évoque la place de bâtard qu'on lui avait assignée au festin de Winterfell.",
+   "quote": "Vous avez vu où l'on reléguait le bâtard ?"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "trait",
+   "text": "Mince, de taille moyenne, aux yeux bruns et aux longs cheveux bruns grisonnants, sans couronne ni bijou, il porte un manteau noir de la Garde rapiécé de soie rouge.",
+   "quote": "Le roi d'au-delà du Mur avait l'air de tout sauf d'un roi"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Il a quitté la Garde le matin suivant l'ordre de brûler son manteau noir rapiécé de soie rouge d'Asshaï, offert par une guérisseuse sauvageonne.",
+   "quote": "Je partis le matin suivant... pour des contrées où le baiser n'était pas un crime"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Il a franchi le Mur seul avec un luth pour rejoindre le cortège du roi Robert à Winterfell, déguisé en chanteur, afin de voir le roi et Benjen.",
+   "quote": "Le Mur peut arrêter une armée, pas un homme seul."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "relation",
+   "text": "Il avait escorté, avec une douzaine de cavaliers, le vieux lord Commandant Qorgyle à Winterfell, où il a surpris Jon et Robb enfants.",
+   "quote": "j'escortais, avec une douzaine de cavaliers, le vieux lord Commandant Qorgyle lorsqu'il vint voir ton père à Winterfell"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "relation",
+   "text": "Il dit que Qhorin Mimain était son ennemi mais aussi son frère d'autrefois.",
+   "quote": "Le Mimain était mon ennemi. Mais aussi mon frère d'autrefois."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "trait",
+   "text": "Il n'aime pas qu'on l'appelle Sire : pour la plupart, il n'est que Mance, ou le Mance.",
+   "quote": "Pour la plupart, je ne suis que Mance, et, pour d'aucuns, le Mance."
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "statut",
+   "text": "Selon Mance, Jon est son hôte, protégé par les lois de l'hospitalité, mais seulement cette nuit.",
+   "quote": "Ici, tu es l'hôte, et tu n'as rien à redouter de moi..., cette nuit du moins."
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "trait",
+   "text": "Petit sous son armure d'os, aux traits banals, un seul sourcil et une moustache maigre ; il tient dans son sac les os de Qhorin et la tête d'Ebben.",
+   "quote": "son sac contenait les ossements de Qhorin, plus la tête ensanglantée d'Ebben"
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "relation",
+   "text": "Il menace Jon de le tuer et de se faire un manteau de son loup si Mance découvre qu'il est un faux-cul.",
+   "quote": "T'as pu couillonner ceux-là, corbac, mais t'imagine pas que tu vas couillonner Mance."
+  },
+  {
+   "subject": "ygrid",
+   "type": "relation",
+   "text": "Elle assure à Jon que Mance aura vite fait de le prendre pour un homme à eux ; elle porte le manteau de Qhorin.",
+   "quote": "En apprenant comment tu t'en es tiré, pour Mimain, Mance aura vite fait de te prendre."
+  },
+  {
+   "subject": "echalas-ryk",
+   "type": "statut",
+   "text": "Garde de Jon avec Ygrid, par ordre de Clinquefrac.",
+   "quote": "Le seigneur des Os les lui avait affectés pour gardes."
+  },
+  {
+   "subject": "lenyl",
+   "type": "trait",
+   "text": "Il a pris le haubert de Qhorin.",
+   "quote": "Lenyl avait le haubert"
+  },
+  {
+   "subject": "ragwyle",
+   "type": "trait",
+   "text": "Grande piqueuse qui a pris les gants de Qhorin.",
+   "quote": "la grande piqueuse Ragwyle les gants"
+  },
+  {
+   "subject": "le-chassieux",
+   "type": "trait",
+   "text": "Chef d'éclaireurs blond et rebondi à l'œil aqueux, armé d'une grande faux d'acier, pillard célèbre chez les frères noirs.",
+   "quote": "seul leur chef, un blond rebondi, l'œil aqueux, portait une grande faux recourbée d'acier acéré"
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "trait",
+   "text": "Magnar de Thenn, chauve et sans oreilles, dont le titre signifie « seigneur » en langue ancienne ; guerrier dangereux.",
+   "quote": "Celui que tu as pris pour moi est Styr, magnar de Thenn."
+  },
+  {
+   "subject": "tormund",
+   "type": "trait",
+   "text": "Barbu blanc corpulent aux bras cerclés d'or et à la cotte noire de patrouilleur, il collectionne les surnoms et se dit très attaché aux zomans.",
+   "quote": "Tormund Fléau-d'Ogres Haut-Disert, Cor-Souffleur et Brise-Glace."
+  },
+  {
+   "subject": "della",
+   "type": "statut",
+   "text": "Elle est enceinte de Mance, qui demande qu'on la traite en reine.",
+   "quote": "Traite-la en reine, elle porte mon enfant."
+  },
+  {
+   "subject": "val",
+   "type": "relation",
+   "text": "Sœur de Della, belle, accompagnée du jeune Jarl.",
+   "quote": "Cette belle est sa sœur, Val."
+  },
+  {
+   "subject": "jarl",
+   "type": "trait",
+   "text": "Jeune compagnon de Val, il se rebiffe quand Mance le traite de toutou.",
+   "quote": "Je ne suis le toutou d'aucun homme !"
+  },
+  {
+   "subject": "orell",
+   "type": "statut",
+   "text": "Selon Clinquefrac, Jon et son loup ont aussi tué Orell.",
+   "quote": "Plus Orell, aussi, précisa Clinquefrac."
+  },
+  {
+   "subject": "fantome",
+   "type": "trait",
+   "text": "Loup-garou blanc, il a mis en fuite le plus gros des limiers sauvageons qui l'attaquait par-derrière.",
+   "quote": "Six jours plus tôt, le plus gros des limiers l'avait attaqué par-derrière"
+  },
+  {
+   "subject": "craster",
+   "type": "événement",
+   "text": "Selon Mance, c'est Craster qui a indiqué aux frères noirs où se trouvait le peuple libre.",
+   "quote": "Je sais pertinemment que c'était Craster."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "rumeur",
+   "text": "Qhorin avait qualifié devant le Vieil Ours ce que cherchaient les sauvageons d'une espèce de pouvoir.",
+   "quote": "Une espèce de pouvoir"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "trait",
+   "text": "En tant que chef de patrouille, il incarnait la peste aux yeux des sauvageons.",
+   "quote": "En sa qualité de chef de patrouille, il incarnait la peste, aux yeux de tous les miens."
+  },
+  {
+   "subject": "gros-tom",
+   "type": "événement",
+   "text": "Garde de Winterfell, il a reçu sur la tête l'avalanche de neige préparée par Jon et Robb.",
+   "quote": "Et c'est le plus poussif des gardes de Père, Gros Tom, qui écopa de notre avalanche."
+  },
+  {
+   "subject": "denys-mallister",
+   "type": "événement",
+   "text": "Il a rappelé à Mance que les hommes de la Garde s'habillent en noir et ordonné de brûler son vieux manteau.",
+   "quote": "Les hommes de la Garde de Nuit s'habillaient en noir"
+  },
+  {
+   "subject": "bael-le-barde",
+   "type": "trait",
+   "text": "Selon Mance, Baël composait lui-même ses chansons et les vivait.",
+   "quote": "Ses chansons, Baël les composa lui-même – et les vécut."
+  }
  ],
  "houses": [
-  {"id": "stark", "fact": "Mance dit que le sang sauvageon est celui des Premiers Hommes, comme celui des Stark.", "quote": "Le sang sauvageon est le sang des Premiers Hommes, et le même sang qui coule dans les veines Stark."}
+  {
+   "id": "stark",
+   "fact": "Mance dit que le sang sauvageon est celui des Premiers Hommes, comme celui des Stark.",
+   "quote": "Le sang sauvageon est le sang des Premiers Hommes, et le même sang qui coule dans les veines Stark."
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Orell, que Clinquefrac dit avoir été tué par Jon, est probablement l'homme que l'aigle avait été avant sa mort.", "subjects": ["orell", "aigle"], "evidence": ["B2C68", "B3C07"], "note": "Ygrid disait que l'aigle était un homme avant que Jon ne le tue ; ici Clinquefrac cite Orell parmi les victimes de Jon, sans lier explicitement les deux."}
+  {
+   "text": "Orell, que Clinquefrac dit avoir été tué par Jon, est probablement l'homme que l'aigle avait été avant sa mort.",
+   "subjects": [
+    "aigle",
+    "orell"
+   ],
+   "evidence": [
+    "B2C68",
+    "B3C07"
+   ],
+   "note": "Ygrid disait que l'aigle était un homme avant que Jon ne le tue ; ici Clinquefrac cite Orell parmi les victimes de Jon, sans lier explicitement les deux."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Ned Stark est le père de Jon, son bâtard.",
+   "quote": "Et toi, tu es le bâtard de Ned Stark, le Snow de Winterfell."
+  },
+  {
+   "a": "della",
+   "rel": "fratrie",
+   "b": "val",
+   "text": "Val est la sœur de Della.",
+   "quote": "Cette belle est sa sœur, Val."
+  }
+ ]
 }

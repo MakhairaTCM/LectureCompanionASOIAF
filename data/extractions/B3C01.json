@@ -7,83 +7,475 @@
  "summary_short": "Libéré de son cachot de Vivesaigues par Catelyn Stark, Jaime descend la Ruffurque, enchaîné, avec Brienne et ser Cleos. Rattrapés par une galère de Vivesaigues, ils lui échappent grâce à un rocher tombé d'une falaise.",
  "summary": "Jaime Lannister, aux fers mais libre, descend la Ruffurque en barque avec sa geôlière Brienne et son cousin ser Cleos Frey. Il se souvient du serment que lady Catelyn lui a arraché : ne plus jamais prendre les armes contre les Stark et les Tully et obtenir le retour de ses filles. Il se moque de Brienne, qui sert Catelyn et a juré de le remettre à Port-Réal, et il se fait raser le crâne par Cleos pour ne pas être reconnu. Le long de la rivière, ils croisent des villages vides et un chêne où pendent des servantes d'auberge portant un écriteau les accusant de coucher avec des lions. Cleos évoque des auteurs possibles et la rumeur que Roose Bolton aurait repris Harrenhal. Brienne mentionne qu'elle a été l'une des sept de la Garde Arc-en-Ciel de Renly. Une galère menée par ser Robin Ryger les rattrape et exige leur reddition. Jaime tente de gagner du temps par un défi, pendant que Brienne escalade la falaise et que la chute d'un rocher détruit la galère. Elle saute ensuite dans la barque, et Jaime lui tend une rame pour la hisser à bord.",
  "locations": [
-  {"place_id": "la-ruffurque", "name": "La Ruffurque", "role": "principal", "precision": "zone", "note": "Rivière descendue en barque, avec ses méandres et ses îlots.", "quote": "La Ruffurque était large et désormais lente"},
-  {"place_id": "auberge-incendiee-ruffurque", "name": "L'auberge incendiée de la rive sud", "role": "principal", "precision": "zone", "quote": "Des bâtiments ne subsistait rien d'autre que les fondations en pierre et un fouillis de poutres calcinées."},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "souvenir", "precision": "exacte", "quote": "De leur fuite de Vivesaigues, il ne se rappelait que bribes décousues."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "destination", "precision": "exacte", "quote": "J'ai juré de vous ramener sain et sauf à Port-Réal."},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "Le bruit courait à Vivesaigues qu'il avait repris Harrenhal à ser Amory Lorch."},
-  {"place_id": "la-vespree", "name": "La Vesprée", "role": "mentionné", "precision": "exacte", "quote": "Mon père est Selwyn de Torth, seigneur de La Vesprée par la grâce des dieux."},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "Et La Vesprée, lige d'Accalmie."},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Le pire marché possible pour Castral Roc"},
-  {"place_id": "verfurque", "name": "La Verfurque", "role": "mentionné", "precision": "zone", "quote": "Bolton a été défait par mon père sur la Verfurque."}
+  {
+   "place_id": "la-ruffurque",
+   "name": "La Ruffurque",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Rivière descendue en barque, avec ses méandres et ses îlots.",
+   "quote": "La Ruffurque était large et désormais lente"
+  },
+  {
+   "place_id": "auberge-incendiee-ruffurque",
+   "name": "L'auberge incendiée de la rive sud",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Des bâtiments ne subsistait rien d'autre que les fondations en pierre et un fouillis de poutres calcinées."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "De leur fuite de Vivesaigues, il ne se rappelait que bribes décousues."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "J'ai juré de vous ramener sain et sauf à Port-Réal."
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le bruit courait à Vivesaigues qu'il avait repris Harrenhal à ser Amory Lorch."
+  },
+  {
+   "place_id": "la-vespree",
+   "name": "La Vesprée",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Mon père est Selwyn de Torth, seigneur de La Vesprée par la grâce des dieux."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Et La Vesprée, lige d'Accalmie."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le pire marché possible pour Castral Roc"
+  },
+  {
+   "place_id": "verfurque",
+   "name": "La Verfurque",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Bolton a été défait par mon père sur la Verfurque."
+  }
  ],
- "movement": {"character": "jaime-lannister", "from": "vivesaigues", "to": "la-ruffurque", "note": "Jaime quitte Vivesaigues de nuit par la porte de l'Eau et descend la Ruffurque en barque."},
+ "movement": {
+  "character": "jaime-lannister",
+  "from": "vivesaigues",
+  "to": "la-ruffurque",
+  "note": "Jaime quitte Vivesaigues de nuit par la porte de l'Eau et descend la Ruffurque en barque."
+ },
  "characters": [
-  {"id": "jaime-lannister", "name": "Jaime", "present": true, "role": "POV, captif libéré, aux fers"},
-  {"id": "brienne-de-torth", "name": "Brienne", "present": true, "role": "escorte de Jaime pour Catelyn Stark"},
-  {"id": "cleos-frey", "name": "ser Cleos Frey", "present": true, "role": "cousin de Jaime, envoyé à Port-Réal"},
-  {"id": "ryger", "name": "ser Robin Ryger", "present": true, "role": "capitaine des gardes de Vivesaigues, à la poursuite de Jaime"},
-  {"id": "gardes-de-vivesaigues", "name": "les rameurs et archers de la galère", "present": true, "role": "équipage de la galère de Vivesaigues", "kind": "groupe"},
-  {"id": "servantes-de-l-auberge", "name": "les servantes d'auberge pendues", "present": true, "role": "cadavres accrochés à un chêne", "kind": "groupe"},
-  {"id": "catelyn-stark", "name": "lady Catelyn", "present": false, "role": "a libéré Jaime contre serment"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "sœur de Jaime, évoquée"},
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": false, "role": "frère de Jaime, destinataire du message de Catelyn"},
-  {"id": "bran-stark", "name": "Brandon Stark", "present": false, "role": "enfant poussé dans le vide, évoqué"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "père de Jaime"},
-  {"id": "hoster-tully", "name": "Hoster Tully", "present": false, "role": "seigneur dont Jaime a occupé le cachot"},
-  {"id": "emmon-frey", "name": "ser Emmon Frey", "present": false, "role": "père de ser Cleos"},
-  {"id": "walder-frey", "name": "lord Walder Frey", "present": false, "role": "père de ser Emmon"},
-  {"id": "tante-genna", "name": "Tante Genna", "present": false, "role": "mère de ser Cleos"},
-  {"id": "selwyn-de-torth", "name": "Selwyn de Torth", "present": false, "role": "père de Brienne, seigneur de La Vesprée"},
-  {"id": "renly", "name": "le roi Renly", "present": false, "role": "a formé la Garde Arc-en-Ciel"},
-  {"id": "roose-bolton", "name": "lord Bolton", "present": false, "role": "évoqué comme tenant peut-être Harrenhal"},
-  {"id": "jonos-bracken", "name": "lord Jonos", "present": false, "role": "seigneur du fief où sont pendues les servantes"},
-  {"id": "marq-piper", "name": "Marq Piper", "present": false, "role": "auteur possible évoqué par Cleos"},
-  {"id": "beric", "name": "Béric Dondarrion", "present": false, "role": "auteur possible évoqué par Cleos"},
-  {"id": "amory-lorch", "name": "ser Amory Lorch", "present": false, "role": "tenait Harrenhal"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi évoqué dans les souvenirs de Jaime"}
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "POV, captif libéré, aux fers"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "escorte de Jaime pour Catelyn Stark"
+  },
+  {
+   "id": "cleos-frey",
+   "name": "ser Cleos Frey",
+   "present": true,
+   "role": "cousin de Jaime, envoyé à Port-Réal"
+  },
+  {
+   "id": "ryger",
+   "name": "ser Robin Ryger",
+   "present": true,
+   "role": "capitaine des gardes de Vivesaigues, à la poursuite de Jaime"
+  },
+  {
+   "id": "gardes-de-vivesaigues",
+   "name": "les rameurs et archers de la galère",
+   "present": true,
+   "role": "équipage de la galère de Vivesaigues",
+   "kind": "groupe"
+  },
+  {
+   "id": "servantes-de-l-auberge",
+   "name": "les servantes d'auberge pendues",
+   "present": true,
+   "role": "cadavres accrochés à un chêne",
+   "kind": "groupe"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "a libéré Jaime contre serment"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "sœur de Jaime, évoquée"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": false,
+   "role": "frère de Jaime, destinataire du message de Catelyn"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Brandon Stark",
+   "present": false,
+   "role": "enfant poussé dans le vide, évoqué"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Jaime"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "Hoster Tully",
+   "present": false,
+   "role": "seigneur dont Jaime a occupé le cachot"
+  },
+  {
+   "id": "emmon-frey",
+   "name": "ser Emmon Frey",
+   "present": false,
+   "role": "père de ser Cleos"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder Frey",
+   "present": false,
+   "role": "père de ser Emmon"
+  },
+  {
+   "id": "tante-genna",
+   "name": "Tante Genna",
+   "present": false,
+   "role": "mère de ser Cleos"
+  },
+  {
+   "id": "selwyn-etoile-du-soir",
+   "name": "Selwyn de Torth",
+   "present": false,
+   "role": "père de Brienne, seigneur de La Vesprée"
+  },
+  {
+   "id": "renly",
+   "name": "le roi Renly",
+   "present": false,
+   "role": "a formé la Garde Arc-en-Ciel"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "lord Bolton",
+   "present": false,
+   "role": "évoqué comme tenant peut-être Harrenhal"
+  },
+  {
+   "id": "jonos-bracken",
+   "name": "lord Jonos",
+   "present": false,
+   "role": "seigneur du fief où sont pendues les servantes"
+  },
+  {
+   "id": "marq-piper",
+   "name": "Marq Piper",
+   "present": false,
+   "role": "auteur possible évoqué par Cleos"
+  },
+  {
+   "id": "beric",
+   "name": "Béric Dondarrion",
+   "present": false,
+   "role": "auteur possible évoqué par Cleos"
+  },
+  {
+   "id": "amory-lorch",
+   "name": "ser Amory Lorch",
+   "present": false,
+   "role": "tenait Harrenhal"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi évoqué dans les souvenirs de Jaime"
+  }
  ],
  "facts": [
-  {"subject": "jaime-lannister", "type": "statut", "text": "Enchaîné aux poignets et aux chevilles, il est libéré du cachot de Vivesaigues contre le serment de ne plus prendre les armes contre les Stark et les Tully.", "quote": "Jurez de ne plus jamais prendre les armes contre Stark ni contre Tully."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il se fait raser le crâne par Cleos et laisse pousser la barbe pour ne pas être reconnu.", "quote": "Un chauve à barbe jaune et crasseuse a plus de chances de passer inaperçu."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il a repoussé Brandon Stark dans le vide, l'enfant les ayant surpris, Cersei et lui ; il s'en est vite repenti.", "quote": "Jaime s'était vite repenti d'avoir repoussé Brandon Stark dans le vide."},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Cersei est la seule femme qu'il ait jamais désirée.", "quote": "Cersei était la seule femme qu'il eût jamais désirée, lui."},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Il n'a jamais redouté la mort.", "quote": "Jaime Lannister n'avait jamais redouté la mort."},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il a passé sa captivité dans le cachot de lord Hoster Tully.", "quote": "Je suis foutrement trop resté dans le cachot d'Hoster Tully."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Toujours enchaîné, il défie Ryger en combat singulier pour distraire ses archers, puis tend une rame à Brienne pour la hisser à bord.", "quote": "Au lieu de quoi il se surprit lui tendant la perche au-dessus de l'eau."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Catelyn, rapportée par Jaime, Cersei aurait engagé un homme pour tuer Bran ; Jaime en doute, estimant qu'elle l'en aurait chargé lui.", "quote": "engagé le type dont parlait lady Catelyn"},
-  {"subject": "bran-stark", "type": "trait", "text": "Il n'avait que sept ans lors de sa chute, selon Cersei.", "quote": "Il n'avait que sept ans, Jaime, morigénait-elle."},
-  {"subject": "brienne-de-torth", "type": "trait", "text": "Grande, robuste, au visage ingrat et aux cheveux de filasse, elle exige qu'on l'appelle Brienne.", "quote": "Appelez-moi Brienne."},
-  {"subject": "brienne-de-torth", "type": "trait", "text": "Fille de Selwyn de Torth, seigneur de La Vesprée, elle est originaire de l'île de Torth, qu'elle dit magnifique.", "quote": "Mon père est Selwyn de Torth, seigneur de La Vesprée par la grâce des dieux."},
-  {"subject": "brienne-de-torth", "type": "statut", "text": "Elle sert lady Catelyn et a juré de ramener Jaime sain et sauf à Port-Réal, où elle veut récupérer les filles de Catelyn.", "quote": "J'ai juré de vous ramener sain et sauf à Port-Réal."},
-  {"subject": "brienne-de-torth", "type": "statut", "text": "Elle a été l'une des sept choisies par le roi Renly pour sa Garde Arc-en-Ciel.", "quote": "J'étais l'un des sept choisis par le roi Renly."},
-  {"subject": "brienne-de-torth", "type": "trait", "text": "Elle manie rames et voile depuis l'enfance, avant même de monter à cheval.", "quote": "Je savais déjà manier les rames et la voile que je n'étais pas encore montée à cheval."},
-  {"subject": "brienne-de-torth", "type": "événement", "text": "Elle escalade la falaise pendant la poursuite ; un rocher s'abat alors sur la galère, puis elle saute dans la barque.", "quote": "se détacher du haut de la falaise un rocher gros comme une vache"},
-  {"subject": "renly", "type": "événement", "text": "Il a revêtu lui-même ses sept gardes du manteau de soie de la Garde Arc-en-Ciel.", "quote": "Il m'a revêtue de ses propres mains du manteau de soie de la Garde Arc-en-Ciel."},
-  {"subject": "cleos-frey", "type": "relation", "text": "Fils de Tante Genna et de ser Emmon Frey, il est cousin de Jaime.", "quote": "Cleos était né de Tante Genna par cet empoté d'Emmon Frey"},
-  {"subject": "cleos-frey", "type": "statut", "text": "Catelyn lui a promis la liberté s'il transmettait son message à Tyrion ; il a juré de le faire.", "quote": "Lady Stark lui avait promis de le libérer s'il transmettait son message à Tyrion"},
-  {"subject": "emmon-frey", "type": "événement", "text": "Quand lord Walder Frey a pris le parti de Vivesaigues, il a choisi le camp de sa femme contre son père.", "quote": "ser Emmon avait, lui, choisi le camp de sa femme contre son père."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle a exigé de Jaime qu'il oblige Tyrion à lui rendre ses filles saines et sauves, sous peine de mort.", "quote": "Jurez d'obliger votre frère à tenir sa parole de me restituer mes filles saines et sauves."},
-  {"subject": "ryger", "type": "trait", "text": "Chauve aux sourcils gris, il est capitaine des gardes de Vivesaigues, ancien combattant tenace, à peu près de l'âge de lord Hoster.", "quote": "Le capitaine des gardes de Vivesaigues."},
-  {"subject": "ryger", "type": "rumeur", "text": "Selon ser Robin, Catelyn Stark ne gouverne pas Vivesaigues ; il a l'ordre de ramener Jaime vivant si possible.", "quote": "Catelyn Stark ne gouverne pas Vivesaigues"},
-  {"subject": "servantes-de-l-auberge", "type": "événement", "text": "Servantes d'une auberge incendiée, elles pendent à un chêne avec un écriteau les accusant de coucher avec des lions.", "quote": "Elles couchaient avec des lions"},
-  {"subject": "jonos-bracken", "type": "rumeur", "text": "Selon Jaime, lord Jonos a pu ordonner la mort des servantes, le château des Bracken ayant été brûlé par Tywin.", "quote": "Lord Jonos a pu donner l'ordre de les tuer."},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Selon Jaime, lord Tywin a brûlé le château de lord Jonos Bracken.", "quote": "Mon père a brûlé son château, je crains qu'il ne nous aime pas."},
-  {"subject": "marq-piper", "type": "rumeur", "text": "Selon Cleos, le massacre pourrait être l'œuvre de Marq Piper.", "quote": "Ça pourrait être l'œuvre de Marq Piper, suggéra ser Cleos."},
-  {"subject": "beric", "type": "rumeur", "text": "Selon Cleos, Béric Dondarrion pourrait être l'auteur, bien qu'on dise qu'il ne tue que des soldats.", "quote": "quoiqu'il ne tue que les soldats, j'ai entendu dire"},
-  {"subject": "roose-bolton", "type": "statut", "text": "Selon Jaime, il a été défait par Tywin sur la Verfurque.", "quote": "Bolton a été défait par mon père sur la Verfurque."},
-  {"subject": "roose-bolton", "type": "rumeur", "text": "Selon Cleos, le bruit court à Vivesaigues qu'il a repris Harrenhal à ser Amory Lorch.", "quote": "Le bruit courait à Vivesaigues qu'il avait repris Harrenhal à ser Amory Lorch."}
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Enchaîné aux poignets et aux chevilles, il est libéré du cachot de Vivesaigues contre le serment de ne plus prendre les armes contre les Stark et les Tully.",
+   "quote": "Jurez de ne plus jamais prendre les armes contre Stark ni contre Tully."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il se fait raser le crâne par Cleos et laisse pousser la barbe pour ne pas être reconnu.",
+   "quote": "Un chauve à barbe jaune et crasseuse a plus de chances de passer inaperçu."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il a repoussé Brandon Stark dans le vide, l'enfant les ayant surpris, Cersei et lui ; il s'en est vite repenti.",
+   "quote": "Jaime s'était vite repenti d'avoir repoussé Brandon Stark dans le vide."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Cersei est la seule femme qu'il ait jamais désirée.",
+   "quote": "Cersei était la seule femme qu'il eût jamais désirée, lui."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il n'a jamais redouté la mort.",
+   "quote": "Jaime Lannister n'avait jamais redouté la mort."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il a passé sa captivité dans le cachot de lord Hoster Tully.",
+   "quote": "Je suis foutrement trop resté dans le cachot d'Hoster Tully."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Toujours enchaîné, il défie Ryger en combat singulier pour distraire ses archers, puis tend une rame à Brienne pour la hisser à bord.",
+   "quote": "Au lieu de quoi il se surprit lui tendant la perche au-dessus de l'eau."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Catelyn, rapportée par Jaime, Cersei aurait engagé un homme pour tuer Bran ; Jaime en doute, estimant qu'elle l'en aurait chargé lui.",
+   "quote": "engagé le type dont parlait lady Catelyn"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il n'avait que sept ans lors de sa chute, selon Cersei.",
+   "quote": "Il n'avait que sept ans, Jaime, morigénait-elle."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Grande, robuste, au visage ingrat et aux cheveux de filasse, elle exige qu'on l'appelle Brienne.",
+   "quote": "Appelez-moi Brienne."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Fille de Selwyn de Torth, seigneur de La Vesprée, elle est originaire de l'île de Torth, qu'elle dit magnifique.",
+   "quote": "Mon père est Selwyn de Torth, seigneur de La Vesprée par la grâce des dieux."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle sert lady Catelyn et a juré de ramener Jaime sain et sauf à Port-Réal, où elle veut récupérer les filles de Catelyn.",
+   "quote": "J'ai juré de vous ramener sain et sauf à Port-Réal."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle a été l'une des sept choisies par le roi Renly pour sa Garde Arc-en-Ciel.",
+   "quote": "J'étais l'un des sept choisis par le roi Renly."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Elle manie rames et voile depuis l'enfance, avant même de monter à cheval.",
+   "quote": "Je savais déjà manier les rames et la voile que je n'étais pas encore montée à cheval."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "événement",
+   "text": "Elle escalade la falaise pendant la poursuite ; un rocher s'abat alors sur la galère, puis elle saute dans la barque.",
+   "quote": "se détacher du haut de la falaise un rocher gros comme une vache"
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Il a revêtu lui-même ses sept gardes du manteau de soie de la Garde Arc-en-Ciel.",
+   "quote": "Il m'a revêtue de ses propres mains du manteau de soie de la Garde Arc-en-Ciel."
+  },
+  {
+   "subject": "cleos-frey",
+   "type": "relation",
+   "text": "Fils de Tante Genna et de ser Emmon Frey, il est cousin de Jaime.",
+   "quote": "Cleos était né de Tante Genna par cet empoté d'Emmon Frey"
+  },
+  {
+   "subject": "cleos-frey",
+   "type": "statut",
+   "text": "Catelyn lui a promis la liberté s'il transmettait son message à Tyrion ; il a juré de le faire.",
+   "quote": "Lady Stark lui avait promis de le libérer s'il transmettait son message à Tyrion"
+  },
+  {
+   "subject": "emmon-frey",
+   "type": "événement",
+   "text": "Quand lord Walder Frey a pris le parti de Vivesaigues, il a choisi le camp de sa femme contre son père.",
+   "quote": "ser Emmon avait, lui, choisi le camp de sa femme contre son père."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle a exigé de Jaime qu'il oblige Tyrion à lui rendre ses filles saines et sauves, sous peine de mort.",
+   "quote": "Jurez d'obliger votre frère à tenir sa parole de me restituer mes filles saines et sauves."
+  },
+  {
+   "subject": "ryger",
+   "type": "trait",
+   "text": "Chauve aux sourcils gris, il est capitaine des gardes de Vivesaigues, ancien combattant tenace, à peu près de l'âge de lord Hoster.",
+   "quote": "Le capitaine des gardes de Vivesaigues."
+  },
+  {
+   "subject": "ryger",
+   "type": "rumeur",
+   "text": "Selon ser Robin, Catelyn Stark ne gouverne pas Vivesaigues ; il a l'ordre de ramener Jaime vivant si possible.",
+   "quote": "Catelyn Stark ne gouverne pas Vivesaigues"
+  },
+  {
+   "subject": "servantes-de-l-auberge",
+   "type": "événement",
+   "text": "Servantes d'une auberge incendiée, elles pendent à un chêne avec un écriteau les accusant de coucher avec des lions.",
+   "quote": "Elles couchaient avec des lions"
+  },
+  {
+   "subject": "jonos-bracken",
+   "type": "rumeur",
+   "text": "Selon Jaime, lord Jonos a pu ordonner la mort des servantes, le château des Bracken ayant été brûlé par Tywin.",
+   "quote": "Lord Jonos a pu donner l'ordre de les tuer."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Selon Jaime, lord Tywin a brûlé le château de lord Jonos Bracken.",
+   "quote": "Mon père a brûlé son château, je crains qu'il ne nous aime pas."
+  },
+  {
+   "subject": "marq-piper",
+   "type": "rumeur",
+   "text": "Selon Cleos, le massacre pourrait être l'œuvre de Marq Piper.",
+   "quote": "Ça pourrait être l'œuvre de Marq Piper, suggéra ser Cleos."
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Selon Cleos, Béric Dondarrion pourrait être l'auteur, bien qu'on dise qu'il ne tue que des soldats.",
+   "quote": "quoiqu'il ne tue que les soldats, j'ai entendu dire"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Selon Jaime, il a été défait par Tywin sur la Verfurque.",
+   "quote": "Bolton a été défait par mon père sur la Verfurque."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Selon Cleos, le bruit court à Vivesaigues qu'il a repris Harrenhal à ser Amory Lorch.",
+   "quote": "Le bruit courait à Vivesaigues qu'il avait repris Harrenhal à ser Amory Lorch."
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Le surcot de ser Cleos porte le lion d'or Lannister écartelé avec les tours jumelles Frey.", "quote": "où s'écartelaient le lion d'or Lannister et les tours jumelles de la maison Frey"},
-  {"id": "frey", "fact": "Les armes de la maison Frey sont des tours jumelles.", "quote": "où s'écartelaient le lion d'or Lannister et les tours jumelles de la maison Frey"},
-  {"id": "tully", "fact": "La voile de la barque est aux couleurs Tully, et la truite d'argent agrafe le manteau de ser Robin.", "quote": "Aux couleurs Tully, parfaites pour s'attirer malheur"},
-  {"id": "bracken", "fact": "Les berges de la Ruffurque où sont pendues les servantes sont en fief Bracken.", "quote": "Nous sommes en fief Bracken."}
+  {
+   "id": "lannister",
+   "fact": "Le surcot de ser Cleos porte le lion d'or Lannister écartelé avec les tours jumelles Frey.",
+   "quote": "où s'écartelaient le lion d'or Lannister et les tours jumelles de la maison Frey"
+  },
+  {
+   "id": "frey",
+   "fact": "Les armes de la maison Frey sont des tours jumelles.",
+   "quote": "où s'écartelaient le lion d'or Lannister et les tours jumelles de la maison Frey"
+  },
+  {
+   "id": "tully",
+   "fact": "La voile de la barque est aux couleurs Tully, et la truite d'argent agrafe le manteau de ser Robin.",
+   "quote": "Aux couleurs Tully, parfaites pour s'attirer malheur"
+  },
+  {
+   "id": "bracken",
+   "fact": "Les berges de la Ruffurque où sont pendues les servantes sont en fief Bracken.",
+   "quote": "Nous sommes en fief Bracken."
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Jaime voit passer une truite d'argent dans l'eau et y devine un mauvais présage pour les Tully.", "quote": "Truite Tully, mauvais présage"}
+  {
+   "text": "Jaime voit passer une truite d'argent dans l'eau et y devine un mauvais présage pour les Tully.",
+   "quote": "Truite Tully, mauvais présage"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Lord Tywin est le père de Jaime.",
+   "quote": "Cersei était la seule femme qu'il eût jamais désirée, lui."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Jaime.",
+   "quote": "Cersei était la seule femme qu'il eût jamais désirée, lui."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Tyrion est le frère de Jaime.",
+   "quote": "Jurez d'obliger votre frère à tenir sa parole de me restituer mes filles saines et sauves."
+  },
+  {
+   "a": "selwyn-etoile-du-soir",
+   "rel": "parent",
+   "b": "brienne-de-torth",
+   "text": "Brienne est la fille de Selwyn de Torth.",
+   "quote": "Mon père est Selwyn de Torth, seigneur de La Vesprée par la grâce des dieux."
+  },
+  {
+   "a": "emmon-frey",
+   "rel": "parent",
+   "b": "cleos-frey",
+   "text": "Ser Emmon Frey est le père de ser Cleos.",
+   "quote": "Cleos était né de Tante Genna par cet empoté d'Emmon Frey"
+  },
+  {
+   "a": "tante-genna",
+   "rel": "parent",
+   "b": "cleos-frey",
+   "text": "Tante Genna est la mère de ser Cleos.",
+   "quote": "Cleos était né de Tante Genna par cet empoté d'Emmon Frey"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "emmon-frey",
+   "text": "Lord Walder Frey est le père de ser Emmon.",
+   "quote": "ser Emmon avait, lui, choisi le camp de sa femme contre son père."
+  }
+ ]
 }

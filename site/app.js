@@ -39,16 +39,25 @@ const BATTLE_EXCL_RE = /\b(tournoi|joute|m[êe]l[ée]e du tournoi|exercice|entra
 const PROPER_START_RE = /^[A-ZÀ-ÖØ-Þ]/;
 const ARTICLE_PREFIX_RE = /^(Le |La |Les |L'|L’|Un |Une |Des |Son |Sa |Ses )/;
 const isProperName = s => PROPER_START_RE.test(s || '') && !ARTICLE_PREFIX_RE.test(s || '');
+// Nom affiché : on préfère un vrai nom (« lord Eddard Stark ») à un titre seul (« Lady Stark ») ou à un mot de parenté (« Père »)
+const TITLE_RE = /^(lord|lady|ser|sire|dame|mestre|septon|septa|le roi|la reine|le prince|la princesse|prince|princesse|roi|reine|khal|maître|mère|frère|sœur)\s+/i;
+const GENERIC_NAME_RE = /^(p[èe]re|m[èe]re|fr[èe]re|s(œ|oe)ur|oncle|tante|grand-p[èe]re|grand-m[èe]re|m'dame|messire|monseigneur|(lord|lady|ser) [A-ZÀ-Ö][\wà-ÿ'-]+)$/i;
+function nameScore(n) {
+  if (!n) return -9;
+  if (GENERIC_NAME_RE.test(n.trim())) return 0;
+  const core = n.replace(TITLE_RE, '');
+  let sc = isProperName(core) ? 2 : 0;
+  if ((core.match(/\b[A-ZÀ-Ö][\wà-ÿ'’-]+/g) || []).length >= 2) sc += 1;
+  return sc;
+}
 function betterName(cur, cand) {
   if (!cur) return cand;
-  const cp = isProperName(cur), np = isProperName(cand);
-  if (np && !cp) return cand;
-  if (cp && !np) return cur;
+  const a = nameScore(cur), b = nameScore(cand);
+  if (b !== a) return b > a ? cand : cur;
   if (cand.length <= 28 && cand.length > cur.length) return cand;
   if (cur.length > 28 && cand.length <= 28) return cand;
   return cur;
 }
-
 const MAJOR_HOUSES_SET = new Set(['stark', 'tully', 'arryn', 'lannister', 'baratheon', 'targaryen', 'greyjoy', 'martell', 'tyrell']);
 const MAJOR_CITIES_SET = new Set(['braavos', 'pentos', 'volantis', 'qarth', 'vaes-dothrak', 'meereen', 'meeren', 'astapor', 'yunkai', 'yukai', 'villevieille', 'blancport', 'port-lannis', 'goeville', 'asshai', 'myr', 'lys', 'tyrosh', 'norvos', 'qohor', 'valyria']);
 const MAJOR_CASTLES_SET = new Set(['winterfell', 'vivesaigues', 'castral-roc', 'hautjardin', 'accalmie', 'les-eyrie', 'lancehelion', 'pyk', 'peyredragon', 'chateaunoir', 'harrenhal', 'les-jumeaux', 'moat-cailin']);
@@ -211,6 +220,7 @@ function know(idx) {
     battles: [],
     battlesByPlace: new Map(),
     trailsRaw: new Map(),
+    kin: [],
     last: null,
     currentPovId: null,
     currentPovPlace: null
@@ -370,6 +380,9 @@ function know(idx) {
       if (!list) { list = []; R.battlesByPlace.set(b.placeId, list); }
       list.push(b);
     }
+
+    const kins = e.kinship || [];
+    for (let j = 0; j < kins.length; j++) R.kin.push({ ...kins[j], ch });
 
     const infs = e.reader_inferences || [];
     for (let j = 0; j < infs.length; j++) {
@@ -1936,7 +1949,9 @@ function renderHouseBody(k, ch) {
     ? `<p class="aka">Siège : <button class="ch-link" data-inspect-place="${esc(k.seat)}">${esc(C.places[k.seat].name)}</button></p>` : '';
   const regs = k.regions.length
     ? `<p class="aka">Tient : ${k.regions.map(r => `<button class="ch-link" data-inspect-region="${esc(r)}">${esc(regName(r))}</button>`).join(' ')}</p>` : '';
-  return `${seatBtn}${regs}
+  const fam = computeFamilies().find(f => f.house === k.id);
+  const treeBtn = fam ? `<p><button class="btn small" data-tree="${esc(fam.key)}">Voir l'arbre généalogique (${fam.core.size})</button></p>` : '';
+  return `${seatBtn}${regs}${treeBtn}
     <ul>${k.facts.map(f => `<li title="${esc('« ' + f.quote + ' »')}">${esc(f.fact)} ${f.ch.id !== ch.id ? chBtn(f.ch) : ''}</li>`).join('')}</ul>`;
 }
 
@@ -1944,6 +1959,7 @@ function renderMais() {
   const king = K.control.get('royaume');
   let h = `<h3>Le Trône de Fer</h3>`
     + (king ? `<p>${houseShieldHtml(king.house)} ${esc(king.text)} ${chBtn(king.ch)}</p>` : '<p class="empty">Rien encore établi.</p>');
+  h += renderTreesSection();
   h += `<h3>Maisons connues <small>${K.houses.size}</small></h3>`;
   h += [...K.houses.values()].map(k => {
     const cfg = houseCfg(k.id);
@@ -1994,6 +2010,272 @@ function renderEvt(ch) {
   const extra = total - limit;
   return h + `<ul class="tl">${items.join('')}</ul>`
     + (extra > 0 ? `<button class="btn small load-more-btn" data-more-evts="1">Afficher les ${extra} événements plus anciens</button>` : '');
+}
+
+/* ---------- Arbres généalogiques (uniquement les liens établis jusqu'au chapitre choisi) ---------- */
+const KIN_W = 156, KIN_H = 44, KIN_GAP = 22, KIN_COUPLE = 14, KIN_ROW = 104;
+
+function houseOfId(id) {
+  const parts = id.split('-');
+  for (let n = 1; n <= 2 && n < parts.length; n++) {
+    const h = parts.slice(-n).join('-');
+    if (C.houses[h] || K.houses.has(h)) return h;
+  }
+  return null;
+}
+
+function kinGraph() {
+  if (K._kin) return K._kin;
+  const links = [], seen = new Set();
+  for (const l of K.kin) {
+    const a = canon(l.a), b = canon(l.b);
+    if (a === b) continue;
+    const key = l.rel === 'parent' ? `parent|${a}|${b}` : [l.rel, ...[a, b].sort()].join('|');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    links.push({ ...l, a, b });
+  }
+  const parents = new Map(), spouses = new Map(), sibs = new Map();
+  const push = (m, k, v) => { if (!m.has(k)) m.set(k, new Set()); m.get(k).add(v); };
+  for (const l of links) {
+    if (l.rel === 'parent') push(parents, l.b, l.a);
+    else if (l.rel === 'fratrie') { push(sibs, l.a, l.b); push(sibs, l.b, l.a); }
+    else { push(spouses, l.a, l.b); push(spouses, l.b, l.a); }
+  }
+  // maison de chacun : nom, sinon parent, sinon frère ou sœur, sinon conjoint
+  const people = new Set(links.flatMap(l => [l.a, l.b]));
+  const house = new Map();
+  for (const p of people) { const h = houseOfId(p); if (h) house.set(p, h); }
+  for (const src of [parents, sibs, spouses]) {
+    for (let it = 0; it < 4; it++) for (const p of people) {
+      if (house.has(p)) continue;
+      const h = [...(src.get(p) || [])].map(q => house.get(q)).find(Boolean);
+      if (h) house.set(p, h);
+    }
+  }
+  K._kin = { links, parents, spouses, sibs, people, house };
+  return K._kin;
+}
+
+function computeFamilies() {
+  if (K._families) return K._families;
+  const G = kinGraph();
+  const byHouse = new Map();
+  for (const p of G.people) {
+    const h = G.house.get(p) || `~${p}`;
+    if (!byHouse.has(h)) byHouse.set(h, new Set());
+    byHouse.get(h).add(p);
+  }
+  // personnes sans maison : regroupées par composante connexe
+  const loose = [...byHouse.keys()].filter(k => k.startsWith('~'));
+  const up = new Map(loose.map(k => [k, k]));
+  const find = x => { while (up.get(x) !== x) x = up.get(x); return x; };
+  for (const l of G.links) {
+    const ha = G.house.get(l.a) ? null : `~${l.a}`, hb = G.house.get(l.b) ? null : `~${l.b}`;
+    if (ha && hb) up.set(find(ha), find(hb));
+  }
+  for (const k of loose) {
+    const r = find(k);
+    if (r !== k) { for (const p of byHouse.get(k)) byHouse.get(r).add(p); byHouse.delete(k); }
+  }
+  const fams = [];
+  for (const [h, core] of byHouse) {
+    const members = new Set(core);
+    for (const p of core) for (const s of G.spouses.get(p) || []) members.add(s);
+    const links = G.links.filter(l => members.has(l.a) && members.has(l.b)
+      && (core.has(l.a) || core.has(l.b)) && !(l.rel === 'parent' && !core.has(l.b) && !core.has(l.a)));
+    if (members.size < 2 || !links.length) continue;
+    const isHouse = !h.startsWith('~');
+    const hub = [...core].sort((a, b) => nameScore(K.chars.get(b)?.name) - nameScore(K.chars.get(a)?.name))[0];
+    fams.push({
+      key: isHouse ? h : hub, house: isHouse ? h : null,
+      label: isHouse ? 'Famille ' + (C.houses[h]?.name ? C.houses[h].name.replace(/^Maison /, '') : h.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join('-')) : `Famille de ${chName(hub)}`,
+      core, members, links, newHere: links.filter(l => l.ch.i === state.i).length
+    });
+  }
+  fams.sort((a, b) => b.core.size - a.core.size);
+  K._families = fams;
+  return fams;
+}
+
+function layoutFamily(fam) {
+  const parents = new Map(), meta = new Map(), spouse = [], sib = [];
+  const P = id => { if (!parents.has(id)) parents.set(id, new Set()); return parents.get(id); };
+  for (const l of fam.links) {
+    if (l.rel === 'parent') { P(l.b).add(l.a); meta.set(`${l.a}>${l.b}`, l); }
+    else if (l.rel === 'fratrie') sib.push(l);
+    else spouse.push(l);
+  }
+  // une fratrie partage ses parents connus (sauf demi) ; sans parent connu, un parent invisible la regroupe
+  const su = new Map(), sf = x => { while (su.get(x) !== x) x = su.get(x); return x; };
+  for (const l of sib) { for (const x of [l.a, l.b]) if (!su.has(x)) su.set(x, x); if (l.note !== 'demi') su.set(sf(l.a), sf(l.b)); }
+  const groups = new Map();
+  for (const x of su.keys()) { const r = sf(x); if (!groups.has(r)) groups.set(r, []); groups.get(r).push(x); }
+  const phantoms = new Set();
+  for (const [r, grp] of groups) {
+    if (grp.length < 2) continue;
+    const shared = new Set(); grp.forEach(x => (parents.get(x) || []).forEach(p => shared.add(p)));
+    if (!shared.size) { const ph = `∅${r}`; phantoms.add(ph); shared.add(ph); }
+    grp.forEach(x => shared.forEach(p => P(x).add(p)));
+  }
+  // demi-frère ou demi-sœur sans parent connu : on le rattache au seul parent connu de l'autre
+  for (const l of sib) {
+    if (l.note !== 'demi') continue;
+    const pa = parents.get(l.a), pb = parents.get(l.b);
+    if (!(pa?.size) && pb?.size === 1) P(l.a).add([...pb][0]);
+    else if (!(pb?.size) && pa?.size === 1) P(l.b).add([...pa][0]);
+  }
+  const people = new Set([...fam.members, ...phantoms]);
+  // unités : un couple (ou plus) ou une personne seule
+  const uu = new Map([...people].map(p => [p, p])), uf = x => { while (uu.get(x) !== x) x = uu.get(x); return x; };
+  for (const s of spouse) uu.set(uf(s.a), uf(s.b));
+  const units = new Map();
+  for (const p of people) { const r = uf(p); if (!units.has(r)) units.set(r, { id: r, members: [], kids: [], parentUnit: null }); units.get(r).members.push(p); }
+  const unitOf = p => units.get(uf(p));
+  // rattachement d'une unité à celle des parents de son membre « de sang »
+  for (const u of units.values()) {
+    const blood = u.members.filter(m => parents.get(m)?.size).sort((a, b) => (fam.core.has(b) ? 1 : 0) - (fam.core.has(a) ? 1 : 0))[0];
+    if (!blood) continue;
+    const pu = unitOf([...parents.get(blood)][0]);
+    if (pu && pu !== u) { u.parentUnit = pu; u.blood = blood; pu.kids.push(u); }
+  }
+  // casse les cycles éventuels
+  for (const u of units.values()) { let p = u.parentUnit, g = 0; while (p && g++ < 50) { if (p === u) { u.parentUnit.kids = u.parentUnit.kids.filter(k => k !== u); u.parentUnit = null; break; } p = p.parentUnit; } }
+  const W = p => (phantoms.has(p) ? 0 : KIN_W);
+  const ownW = u => u.members.reduce((s, m) => s + W(m), 0) + Math.max(0, u.members.filter(m => !phantoms.has(m)).length - 1) * KIN_COUPLE;
+  const first = u => Math.min(...u.members.map(m => K.chars.get(m)?.first?.i ?? 1e9));
+  const width = u => (u._w ??= Math.max(ownW(u), u.kids.sort((a, b) => first(a) - first(b)).reduce((s, k) => s + width(k), 0) + Math.max(0, u.kids.length - 1) * KIN_GAP));
+  const X = new Map(), D = new Map();
+  let maxDepth = 0;
+  const place = (u, left, depth) => {
+    maxDepth = Math.max(maxDepth, depth);
+    const w = width(u);
+    let cx = left;
+    for (const k of u.kids) { place(k, cx, depth + 1); cx += width(k) + KIN_GAP; }
+    // le membre de sang à gauche, les conjoints à droite
+    const ms = [...u.members].sort((a, b) => (a === u.blood ? -1 : b === u.blood ? 1 : (fam.core.has(b) ? 1 : 0) - (fam.core.has(a) ? 1 : 0)));
+    let x = left + (w - ownW(u)) / 2;
+    for (const m of ms) { X.set(m, x + W(m) / 2); D.set(m, depth); x += W(m) + (phantoms.has(m) ? 0 : KIN_COUPLE); }
+  };
+  const roots = [...units.values()].filter(u => !u.parentUnit).sort((a, b) => width(b) - width(a));
+  let left = 30;
+  for (const r of roots) { place(r, left, 0); left += width(r) + KIN_GAP * 2; }
+  return { units, parents, meta, spouse, phantoms, X, D, unitOf, width: left, height: 60 + (maxDepth + 1) * KIN_ROW };
+}
+
+function renderTreeSvg(fam) {
+  const L = layoutFamily(fam), now = state.i;
+  const Y = p => 30 + L.D.get(p) * KIN_ROW;
+  let edges = '', nodes = '';
+  for (const s of L.spouse) {
+    const [a, b] = L.X.get(s.a) < L.X.get(s.b) ? [s.a, s.b] : [s.b, s.a];
+    const cls = `kin-couple${s.rel === 'fiance' ? ' fiance' : ''}${s.rumeur ? ' rumeur' : ''}${s.ch.i === now ? ' fresh' : ''}`;
+    edges += `<path class="${cls}" d="M${L.X.get(a) + KIN_W / 2},${Y(a) + KIN_H / 2}H${L.X.get(b) - KIN_W / 2}"><title>${esc(s.text || '')} (${esc(s.ch.label)})${s.rumeur ? ' · rumeur' : ''}</title></path>`;
+  }
+  for (const u of L.units.values()) {
+    if (!u.kids.length) continue;
+    const vis = u.members.filter(m => !L.phantoms.has(m));
+    const top = Y(u.members[0]);
+    const kidsBlood = u.kids.map(k => k.blood);
+    const midY = Y(kidsBlood[0]) - 26;
+    let sx, sy;
+    if (!vis.length) { sx = null; }
+    else {
+      // départ : milieu du couple si l'enfant est rattaché à deux parents du couple, sinon sous le parent
+      const xs = vis.map(m => L.X.get(m));
+      sx = xs.reduce((a, b) => a + b, 0) / xs.length;
+      sy = top + (vis.length > 1 ? KIN_H / 2 : KIN_H);
+      edges += `<path class="kin-stem" d="M${sx},${sy}V${midY}"/>`;
+    }
+    const kx = kidsBlood.map(k => L.X.get(k));
+    const lo = Math.min(...kx, sx ?? Infinity), hi = Math.max(...kx, sx ?? -Infinity);
+    edges += `<path class="kin-stem" d="M${lo},${midY}H${hi}"/>`;
+    for (const k of kidsBlood) {
+      const ms = [...(L.parents.get(k) || [])].map(p => L.meta.get(`${p}>${k}`)).filter(Boolean);
+      const dashed = ms.some(m => m.rumeur || /b[âa]tard/i.test(m.note || ''));
+      const fresh = ms.some(m => m.ch.i === now);
+      const tip = ms.map(m => `${m.text || ''} (${m.ch.label})${m.rumeur ? ' · rumeur' : ''}`).join('\n') || 'Frères et sœurs';
+      edges += `<path class="kin-child${dashed ? ' rumeur' : ''}${fresh ? ' fresh' : ''}" d="M${L.X.get(k)},${midY}V${Y(k)}"><title>${esc(tip)}</title></path>`;
+    }
+  }
+  for (const id of fam.members) {
+    if (!L.X.has(id)) continue;
+    const c = K.chars.get(id);
+    const h = kinGraph().house.get(id);
+    const col = h ? houseCfg(h).color : '#8b7355';
+    const name = c?.name || id;
+    const short = name.length > 22 ? name.slice(0, 21) + '…' : name;
+    const fresh = fam.links.some(l => (l.a === id || l.b === id) && l.ch.i === now);
+    const guest = !fam.core.has(id);
+    nodes += `<g class="kin-node${fresh ? ' fresh' : ''}${c?.isPov ? ' pov' : ''}${guest ? ' guest' : ''}" data-kin-char="${esc(id)}" transform="translate(${L.X.get(id) - KIN_W / 2},${Y(id)})">
+      <title>${esc(name)}${c ? ` · depuis ${esc(c.first.label)}` : ''}${guest && h ? ` · ${esc(houseCfg(h).name)}` : ''}</title>
+      <rect width="${KIN_W}" height="${KIN_H}" rx="7"/>
+      <rect class="kin-band" width="6" height="${KIN_H}" rx="3" fill="${esc(col)}"/>
+      <text x="14" y="19" class="kin-name">${esc(short)}</text>
+      <text x="14" y="34" class="kin-sub">${guest && h ? esc(houseCfg(h).name) : c ? 'depuis ' + esc(c.first.label) : ''}</text>
+    </g>`;
+  }
+  return `<svg class="kin-svg"><g class="kin-zoom">${edges}${nodes}</g></svg>`;
+}
+
+function openTree(key) {
+  const fam = computeFamilies().find(f => f.key === key);
+  if (!fam) return;
+  state.treeKey = key;
+  let ov = $('#treeOverlay');
+  if (!ov) {
+    ov = document.createElement('div');
+    ov.id = 'treeOverlay';
+    ov.className = 'kin-overlay';
+    ov.setAttribute('role', 'dialog');
+    ov.setAttribute('aria-modal', 'true');
+    $('.mapwrap').appendChild(ov);
+    document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && state.treeKey) closeTree(); });
+    ov.addEventListener('click', ev => {
+      if (ev.target.closest('[data-kin-close]')) { closeTree(); return; }
+      const fam2 = ev.target.closest('[data-tree]');
+      if (fam2) { openTree(fam2.dataset.tree); return; }
+      const n = ev.target.closest('[data-kin-char]');
+      if (n) { state.focusChar = n.dataset.kinChar; state.tab = 'pers'; renderPane(); }
+    });
+  }
+  const fams = computeFamilies();
+  const ch = C.chapters[state.i];
+  ov.innerHTML = `<div class="kin-head">
+      <div><h2>${houseShieldHtml(fam.house || '_default')} ${esc(fam.label)}</h2>
+      <p>${fam.core.size} membres${fam.members.size > fam.core.size ? ` et ${fam.members.size - fam.core.size} conjoint(s)` : ''} · ce qu'on sait à ${esc(ch.label)} (livre ${ch.book})${fam.newHere ? ` · <b>${fam.newHere} lien(s) appris dans ce chapitre</b>` : ''}</p></div>
+      <select class="kin-pick" aria-label="Choisir une famille">${fams.slice(0, 80).map(f => `<option value="${esc(f.key)}" ${f.key === key ? 'selected' : ''}>${esc(f.label)} (${f.core.size})</option>`).join('')}</select>
+      <button class="btn" data-kin-close aria-label="Fermer l'arbre">Fermer</button>
+    </div>
+    <div class="kin-legend"><span><i class="lg-parent"></i>parent</span><span><i class="lg-couple"></i>marié</span><span><i class="lg-fiance"></i>promis</span><span><i class="lg-rumeur"></i>bâtard ou rumeur</span><span><i class="lg-fresh"></i>appris dans ce chapitre</span></div>
+    <div class="kin-stage">${renderTreeSvg(fam)}</div>`;
+  ov.querySelector('.kin-pick').onchange = ev => openTree(ev.target.value);
+  ov.hidden = false;
+  const svg = d3.select(ov.querySelector('.kin-svg'));
+  const stage = ov.querySelector('.kin-stage');
+  svg.attr('width', stage.clientWidth).attr('height', stage.clientHeight).attr('viewBox', null);
+  const g = svg.select('.kin-zoom');
+  const zb = d3.zoom().scaleExtent([0.2, 2.5]).on('zoom', ev => g.attr('transform', ev.transform));
+  svg.call(zb);
+  const bb = g.node().getBBox();
+  const k = Math.min(1.1, (stage.clientWidth - 40) / bb.width, (stage.clientHeight - 40) / bb.height);
+  svg.call(zb.transform, d3.zoomIdentity.translate((stage.clientWidth - bb.width * k) / 2 - bb.x * k, 20 - bb.y * k).scale(k));
+}
+
+function closeTree() {
+  state.treeKey = null;
+  const ov = $('#treeOverlay');
+  if (ov) ov.hidden = true;
+}
+
+function renderTreesSection() {
+  const fams = computeFamilies();
+  if (!fams.length) return `<h3>Arbres généalogiques</h3><p class="empty">Aucun lien de parenté établi jusqu'ici.</p>`;
+  const top = fams.filter(f => f.house || f.core.size >= 3).slice(0, 30);
+  const rest = fams.length - top.length;
+  return `<h3>Arbres généalogiques <small>${fams.length}</small></h3>
+    <div class="chips">${top.map(f => `<button class="chip${f.newHere ? ' kin-new' : ''}" data-tree="${esc(f.key)}">${houseShieldHtml(f.house || '_default')} ${esc(f.label)} <small>${f.core.size}</small></button>`).join('')}</div>
+    ${rest > 0 ? `<p class="aka">${rest} autres petites familles accessibles depuis l'arbre.</p>` : ''}`;
 }
 
 let searchDebounce = 0;
@@ -2084,6 +2366,9 @@ function go(i, fly = true) {
   fillSelectors();
   paintMap();
   renderPane();
+  if (state.treeKey) {
+    if (computeFamilies().some(f => f.key === state.treeKey)) openTree(state.treeKey); else closeTree();
+  }
   if (fly) focusChapter();
 }
 
@@ -2204,6 +2489,9 @@ function init() {
     }
     const insReg = ev.target.closest('[data-inspect-region]');
     if (insReg) { openRegionInspector(insReg.dataset.inspectRegion); return; }
+
+    const treeEl = ev.target.closest('[data-tree]');
+    if (treeEl) { openTree(treeEl.dataset.tree); return; }
 
     const gotoEl = ev.target.closest('[data-goto]');
     if (gotoEl) { go(+gotoEl.dataset.goto, true); return; }

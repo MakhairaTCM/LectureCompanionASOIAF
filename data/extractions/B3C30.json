@@ -7,65 +7,336 @@
  "summary_short": "Les sauvageons escaladent le Mur à l'ouest de Châteaunoir. Une chute de glace emporte Jarl et son équipe, mais le reste de la troupe poursuit l'ascension à l'aide d'échelles de corde.",
  "summary": "À l'aube, les sauvageons quittent la grotte, et Jon espère que Fantôme a gagné Châteaunoir. Le Magnar envoie des éclaireurs vers l'est et l'ouest, et Jarl choisit un tronçon du Mur le long d'une crête pour l'escalader. Jon s'interroge sur le côté du Mur où il se trouve et sur ce qu'il adviendra d'Ygrid s'il retourne à ses devoirs. Trois équipes de grimpeurs, menées par Jarl, Grigg la Bique et Errok, partent à l'assaut de la glace avec crampons, haches et piquets. Jon espère qu'une patrouille de la Garde surgira, mais personne ne se montre. Vers midi, un pan de glace se détache et emporte Jarl et son équipe. Le Magnar fait brûler les morts, et les autres grimpeurs hissent cinq échelles de chanvre jusqu'au sommet. Les Thenns, puis le reste de la troupe, montent à leur tour, et deux Thenns trouvent la mort. Jon atteint le sommet vers minuit, et Ygrid, en larmes, lui explique qu'elle pleure parce que le Cor de l'Hiver reste introuvable.",
  "locations": [
-  {"place_id": "mur-a-l-ouest-de-chateaunoir", "name": "le Mur, à l'ouest de Châteaunoir", "role": "principal", "precision": "zone", "quote": "le Mur, à l'ouest, était un serpent"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "destination", "precision": "zone", "quote": "par-dessus les vigiers et les frênes et les chênes et les pins plantons se dressait le Mur"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "mentionné", "precision": "exacte", "quote": "A-t-il compris, pour Châteaunoir ?"},
-  {"place_id": "caverne-du-peuple-libre", "name": "la grotte", "role": "souvenir", "precision": "zone", "quote": "lorsque les sauvageons quittèrent la grotte avec leurs chevaux"},
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing des Premiers Hommes", "role": "mentionné", "precision": "exacte", "quote": "les faces à pic du Poing des Premiers Hommes"},
-  {"place_id": "col-museux", "name": "le col Museux", "role": "souvenir", "precision": "exacte", "quote": "le col Museux et l'escalade qu'il en avait faite au clair de lune"},
-  {"place_id": "baie-des-phoques", "name": "la baie des Phoques", "role": "mentionné", "precision": "exacte", "quote": "par la baie des Phoques"},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "pour contourner Tour Ombreuse"},
-  {"place_id": "gorges-pres-de-tour-ombreuse", "name": "les Gorges", "role": "mentionné", "precision": "zone", "quote": "les profondeurs noires des Gorges"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "arpentaient ensemble les murailles de Winterfell"}
+  {
+   "place_id": "mur-a-l-ouest-de-chateaunoir",
+   "name": "le Mur, à l'ouest de Châteaunoir",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "le Mur, à l'ouest, était un serpent"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "par-dessus les vigiers et les frênes et les chênes et les pins plantons se dressait le Mur"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A-t-il compris, pour Châteaunoir ?"
+  },
+  {
+   "place_id": "caverne-du-peuple-libre",
+   "name": "la grotte",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "lorsque les sauvageons quittèrent la grotte avec leurs chevaux"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les faces à pic du Poing des Premiers Hommes"
+  },
+  {
+   "place_id": "col-museux",
+   "name": "le col Museux",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "le col Museux et l'escalade qu'il en avait faite au clair de lune"
+  },
+  {
+   "place_id": "baie-des-phoques",
+   "name": "la baie des Phoques",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "par la baie des Phoques"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pour contourner Tour Ombreuse"
+  },
+  {
+   "place_id": "gorges-pres-de-tour-ombreuse",
+   "name": "les Gorges",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les profondeurs noires des Gorges"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "arpentaient ensemble les murailles de Winterfell"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, frère de la Garde infiltré"},
-  {"id": "ygrid", "name": "Ygrid", "present": true, "role": "sauvageonne qui monte avec Jon"},
-  {"id": "styr-le-magnar", "name": "le Magnar", "present": true, "role": "chef des Thenns"},
-  {"id": "jarl", "name": "Jarl", "present": true, "role": "chef sauvageon qui mène l'escalade"},
-  {"id": "grigg-la-bique", "name": "Grigg la Bique", "present": true, "role": "chef d'une équipe de grimpeurs"},
-  {"id": "errok", "name": "Errok", "present": true, "role": "chef d'une équipe de grimpeurs"},
-  {"id": "thenns", "name": "les Thenns", "present": true, "role": "guerriers de Styr", "kind": "groupe"},
-  {"id": "grimpeurs-de-jarl", "name": "les onze grimpeurs", "present": true, "role": "jeunes pillards formés en trois équipes", "kind": "groupe"},
-  {"id": "fantome", "name": "Fantôme", "present": false, "role": "loup de Jon, absent"},
-  {"id": "mance-rayder", "name": "Mance", "present": false, "role": "promet des épées aux premiers au sommet"},
-  {"id": "benjen-stark", "name": "oncle Benjen", "present": false, "role": "évoqué par Jon"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "évoqué par Jon"},
-  {"id": "brandon-le-batisseur", "name": "Brandon le Bâtisseur", "present": false, "role": "a posé les fondations du Mur"},
-  {"id": "vipre", "name": "Vipre", "present": false, "role": "évoqué au col Museux"},
-  {"id": "quorin-halfhand", "name": "Qhorin Mimain", "present": false, "role": "évoqué par Jon"},
-  {"id": "clinquefrac", "name": "Clinquefrac", "present": false, "role": "évoqué par Jon"},
-  {"id": "gendel", "name": "Gendel", "present": false, "role": "évoqué par Jon"},
-  {"id": "joramun", "name": "Joramun", "present": false, "role": "dont le cor est évoqué par Ygrid"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, frère de la Garde infiltré"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": true,
+   "role": "sauvageonne qui monte avec Jon"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "le Magnar",
+   "present": true,
+   "role": "chef des Thenns"
+  },
+  {
+   "id": "jarl",
+   "name": "Jarl",
+   "present": true,
+   "role": "chef sauvageon qui mène l'escalade"
+  },
+  {
+   "id": "grigg-la-bique",
+   "name": "Grigg la Bique",
+   "present": true,
+   "role": "chef d'une équipe de grimpeurs"
+  },
+  {
+   "id": "errok",
+   "name": "Errok",
+   "present": true,
+   "role": "chef d'une équipe de grimpeurs"
+  },
+  {
+   "id": "thenns",
+   "name": "les Thenns",
+   "present": true,
+   "role": "guerriers de Styr",
+   "kind": "groupe"
+  },
+  {
+   "id": "grimpeurs-de-jarl",
+   "name": "les onze grimpeurs",
+   "present": true,
+   "role": "jeunes pillards formés en trois équipes",
+   "kind": "groupe"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": false,
+   "role": "loup de Jon, absent"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance",
+   "present": false,
+   "role": "promet des épées aux premiers au sommet"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "oncle Benjen",
+   "present": false,
+   "role": "évoqué par Jon"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "évoqué par Jon"
+  },
+  {
+   "id": "brandon-le-batisseur",
+   "name": "Brandon le Bâtisseur",
+   "present": false,
+   "role": "a posé les fondations du Mur"
+  },
+  {
+   "id": "vipre",
+   "name": "Vipre",
+   "present": false,
+   "role": "évoqué au col Museux"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "évoqué par Jon"
+  },
+  {
+   "id": "clinquefrac",
+   "name": "Clinquefrac",
+   "present": false,
+   "role": "évoqué par Jon"
+  },
+  {
+   "id": "gendel",
+   "name": "Gendel",
+   "present": false,
+   "role": "évoqué par Jon"
+  },
+  {
+   "id": "joramun",
+   "name": "Joramun",
+   "present": false,
+   "role": "dont le cor est évoqué par Ygrid"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "statut", "text": "Il ignore de quel côté du Mur il se trouve et ne voit pas comment concilier Ygrid, ses devoirs et la Garde.", "quote": "Et je me trouve de quel côté, moi ?"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il espère qu'une patrouille de la Garde de Nuit mettra fin à l'expédition.", "quote": "une ronde passant d'aventure par là mettra le point final à cette expédition"},
-  {"subject": "jon-snow", "type": "événement", "text": "Il plaque Ygrid au sol pour la protéger pendant la chute de glace.", "quote": "Jon empoigna Ygrid et la plaqua au sol pour la protéger de son corps"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il atteint le sommet du Mur vers minuit.", "quote": "Il était près de minuit quand Jon atteignit le sommet."},
-  {"subject": "jon-snow", "type": "relation", "text": "Il se rappelle que son père lui avait dit qu'un rempart ne tire sa force que de ses défenseurs.", "quote": "Un rempart ne tire sa force que de la force de ses défenseurs."},
-  {"subject": "ygrid", "type": "événement", "text": "Elle pleure après l'ascension, repousse Jon avec violence et dit que ce n'est pas par peur mais parce que le Cor de l'Hiver est introuvable.", "quote": "on a pas été foutus de trouver le Cor de l'Hiver, jamais"},
-  {"subject": "ygrid", "type": "rumeur", "text": "Elle affirme que les sauvageons ont ouvert bien cinquante tombes et libéré des ombres sans trouver le cor de Joramun.", "quote": "on a ouvert bien cinquante tombes"},
-  {"subject": "ygrid", "type": "trait", "text": "Elle dit détester le Mur et affirme qu'il est fait de sang.", "quote": "Ce Mur est fait de sang."},
-  {"subject": "styr-le-magnar", "type": "événement", "text": "Il envoie des éclaireurs vers l'ouest et l'est, équipés de cors de guerre pour donner l'alarme.", "quote": "Le Magnar expédia une douzaine de cavaliers vers l'ouest et une douzaine d'autres vers l'est"},
-  {"subject": "styr-le-magnar", "type": "statut", "text": "Il n'avait jamais vu le Mur, comme ses Thenns.", "quote": "Ils n'avaient jamais vu le Mur encore, même le Magnar"},
-  {"subject": "styr-le-magnar", "type": "événement", "text": "Il fait brûler les morts de l'équipe de Jarl et ordonne l'ascension des Thenns avec les échelles.", "quote": "Sur ordre du Magnar, ses gens se mirent à ramasser du bois pour dresser le bûcher."},
-  {"subject": "jarl", "type": "statut", "text": "Il choisit le tronçon du Mur à escalader et emmène onze jeunes grimpeurs répartis en trois équipes.", "quote": "Jarl avait choisi le tronçon qui suivait la crête."},
-  {"subject": "jarl", "type": "événement", "text": "Il meurt dans la chute d'un pan de glace avec ses trois cordées ; on le retrouve empalé sur une branche.", "quote": "On retrouva Jarl dans un arbre, empalé sur une branche déchiquetée."},
-  {"subject": "jarl", "type": "relation", "text": "Il rapporte que Mance promet une épée en acier château à chaque membre de l'équipe qui atteindra la première le sommet, et une place dans une chanson.", "quote": "Mance promet une épée pour chacun des membres de l'équipe qui parviendra la première en haut"},
-  {"subject": "grigg-la-bique", "type": "événement", "text": "Il atteint le premier le sommet du Mur à la tête de son équipe.", "quote": "Grigg la Bique atteignit le sommet du Mur."},
-  {"subject": "grigg-la-bique", "type": "trait", "text": "Il porte une longue tresse blonde.", "quote": "sa longue tresse blonde permettait d'identifier d'emblée"},
-  {"subject": "errok", "type": "trait", "text": "C'est un véritable sac d'os qui mène l'équipe de gauche.", "quote": "Un véritable sac d'os nommé Errok"},
-  {"subject": "errok", "type": "événement", "text": "Son équipe longe la paroi quand la glace cède ; il atteint tout de même le sommet.", "quote": "Et quand Errok l'eut à son tour rejoint"},
-  {"subject": "thenns", "type": "événement", "text": "Deux Thenns tombent mortellement pendant l'ascension.", "quote": "deux des Thenns avaient déjà fait une chute mortelle"},
-  {"subject": "mance-rayder", "type": "statut", "text": "Il a prévu des échelles de chanvre pour faire passer le Mur à l'expédition.", "quote": "Mance avait prévu mieux."},
-  {"subject": "benjen-stark", "type": "relation", "text": "Selon lui, rapporté par Jon, le Mur est une épée à l'est de Châteaunoir et un serpent à l'ouest.", "quote": "le Mur, à l'ouest, était un serpent"},
-  {"subject": "brandon-le-batisseur", "type": "événement", "text": "Il avait implanté partout où c'était faisable les fondations du Mur le long des crêtes.", "quote": "Brandon le Bâtisseur avait implanté partout où c'était faisable ses colossales fondations le long des crêtes"}
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il ignore de quel côté du Mur il se trouve et ne voit pas comment concilier Ygrid, ses devoirs et la Garde.",
+   "quote": "Et je me trouve de quel côté, moi ?"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il espère qu'une patrouille de la Garde de Nuit mettra fin à l'expédition.",
+   "quote": "une ronde passant d'aventure par là mettra le point final à cette expédition"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il plaque Ygrid au sol pour la protéger pendant la chute de glace.",
+   "quote": "Jon empoigna Ygrid et la plaqua au sol pour la protéger de son corps"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il atteint le sommet du Mur vers minuit.",
+   "quote": "Il était près de minuit quand Jon atteignit le sommet."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Il se rappelle que son père lui avait dit qu'un rempart ne tire sa force que de ses défenseurs.",
+   "quote": "Un rempart ne tire sa force que de la force de ses défenseurs."
+  },
+  {
+   "subject": "ygrid",
+   "type": "événement",
+   "text": "Elle pleure après l'ascension, repousse Jon avec violence et dit que ce n'est pas par peur mais parce que le Cor de l'Hiver est introuvable.",
+   "quote": "on a pas été foutus de trouver le Cor de l'Hiver, jamais"
+  },
+  {
+   "subject": "ygrid",
+   "type": "rumeur",
+   "text": "Elle affirme que les sauvageons ont ouvert bien cinquante tombes et libéré des ombres sans trouver le cor de Joramun.",
+   "quote": "on a ouvert bien cinquante tombes"
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Elle dit détester le Mur et affirme qu'il est fait de sang.",
+   "quote": "Ce Mur est fait de sang."
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "événement",
+   "text": "Il envoie des éclaireurs vers l'ouest et l'est, équipés de cors de guerre pour donner l'alarme.",
+   "quote": "Le Magnar expédia une douzaine de cavaliers vers l'ouest et une douzaine d'autres vers l'est"
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "statut",
+   "text": "Il n'avait jamais vu le Mur, comme ses Thenns.",
+   "quote": "Ils n'avaient jamais vu le Mur encore, même le Magnar"
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "événement",
+   "text": "Il fait brûler les morts de l'équipe de Jarl et ordonne l'ascension des Thenns avec les échelles.",
+   "quote": "Sur ordre du Magnar, ses gens se mirent à ramasser du bois pour dresser le bûcher."
+  },
+  {
+   "subject": "jarl",
+   "type": "statut",
+   "text": "Il choisit le tronçon du Mur à escalader et emmène onze jeunes grimpeurs répartis en trois équipes.",
+   "quote": "Jarl avait choisi le tronçon qui suivait la crête."
+  },
+  {
+   "subject": "jarl",
+   "type": "événement",
+   "text": "Il meurt dans la chute d'un pan de glace avec ses trois cordées ; on le retrouve empalé sur une branche.",
+   "quote": "On retrouva Jarl dans un arbre, empalé sur une branche déchiquetée."
+  },
+  {
+   "subject": "jarl",
+   "type": "relation",
+   "text": "Il rapporte que Mance promet une épée en acier château à chaque membre de l'équipe qui atteindra la première le sommet, et une place dans une chanson.",
+   "quote": "Mance promet une épée pour chacun des membres de l'équipe qui parviendra la première en haut"
+  },
+  {
+   "subject": "grigg-la-bique",
+   "type": "événement",
+   "text": "Il atteint le premier le sommet du Mur à la tête de son équipe.",
+   "quote": "Grigg la Bique atteignit le sommet du Mur."
+  },
+  {
+   "subject": "grigg-la-bique",
+   "type": "trait",
+   "text": "Il porte une longue tresse blonde.",
+   "quote": "sa longue tresse blonde permettait d'identifier d'emblée"
+  },
+  {
+   "subject": "errok",
+   "type": "trait",
+   "text": "C'est un véritable sac d'os qui mène l'équipe de gauche.",
+   "quote": "Un véritable sac d'os nommé Errok"
+  },
+  {
+   "subject": "errok",
+   "type": "événement",
+   "text": "Son équipe longe la paroi quand la glace cède ; il atteint tout de même le sommet.",
+   "quote": "Et quand Errok l'eut à son tour rejoint"
+  },
+  {
+   "subject": "thenns",
+   "type": "événement",
+   "text": "Deux Thenns tombent mortellement pendant l'ascension.",
+   "quote": "deux des Thenns avaient déjà fait une chute mortelle"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "statut",
+   "text": "Il a prévu des échelles de chanvre pour faire passer le Mur à l'expédition.",
+   "quote": "Mance avait prévu mieux."
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "relation",
+   "text": "Selon lui, rapporté par Jon, le Mur est une épée à l'est de Châteaunoir et un serpent à l'ouest.",
+   "quote": "le Mur, à l'ouest, était un serpent"
+  },
+  {
+   "subject": "brandon-le-batisseur",
+   "type": "événement",
+   "text": "Il avait implanté partout où c'était faisable les fondations du Mur le long des crêtes.",
+   "quote": "Brandon le Bâtisseur avait implanté partout où c'était faisable ses colossales fondations le long des crêtes"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "text": "Eddard est le père de Jon.",
+   "quote": "Un rempart ne tire sa force que de la force de ses défenseurs."
+  }
+ ]
 }

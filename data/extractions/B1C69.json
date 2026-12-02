@@ -538,5 +538,56 @@
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Tywin est le père de Tyrion.",
+   "quote": "Je t’avais cru tout juste bon pour une livrée de bouffon, Tyrion"
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Jaime est le fils de Tywin.",
+   "quote": "Ils tiennent mon fils..."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "Quand il le levait, son coude ne manquait pas de lui rappeler l’arrière-goût de sa brève bataille personnelle."
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "fratrie",
+   "b": "kevan-lannister",
+   "text": "Kevan est le frère de Tywin.",
+   "quote": "J’aurais agi de même, répondit l’oncle"
+  },
+  {
+   "a": "lord-brax",
+   "rel": "parent",
+   "b": "flement-brax",
+   "text": "Flement est le fils de lord Brax.",
+   "quote": "Le seigneur mon père..."
+  },
+  {
+   "a": "renly",
+   "rel": "conjoint",
+   "b": "margaery-tyrell",
+   "text": "Margaery est l'épouse de Renly.",
+   "quote": "il revendique la couronne, maintenant."
+  },
+  {
+   "a": "stannis",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le cadet de Stannis.",
+   "quote": "il revendique la couronne, maintenant."
+  }
+ ]
 }

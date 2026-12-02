@@ -646,8 +646,8 @@
   {
    "text": "Bolton dit à Jaime qu'il souhaite l'envoyer à Port-Réal et lui demande de le disculper : il semble ménager son avenir si les Lannister l'emportent, tout en disant servir Robb.",
    "subjects": [
-    "roose-bolton",
-    "jaime-lannister"
+    "jaime-lannister",
+    "roose-bolton"
    ],
    "evidence": [
     "B3C37"
@@ -655,5 +655,78 @@
    "note": "Le texte lui fait dire qu'une victoire Stark est de moins en moins probable."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Lord Tywin est le père de Jaime.",
+   "quote": "Renvoyez-moi à Cersei, messire, et je chanterai des chansons suaves"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Jaime.",
+   "quote": "Renvoyez-moi à Cersei, messire, et je chanterai des chansons suaves"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Tyrion est le frère de Jaime.",
+   "quote": "Sansa Stark, voilà qui devrait amener Tyrion à sourire."
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "conjoint",
+   "b": "tyrion-lannister",
+   "text": "Sansa a épousé Tyrion Lannister.",
+   "quote": "Épousé ? fit-elle, suffoquée."
+  },
+  {
+   "a": "roose-bolton",
+   "rel": "conjoint",
+   "b": "lady-walda",
+   "text": "Bolton a épousé lady Walda Frey.",
+   "quote": "J'ai épousé lady Walda Frey lors de mon séjour aux Jumeaux."
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "lady-walda",
+   "text": "Walda Frey est la fille de lord Walder.",
+   "quote": "J'ai épousé lady Walda Frey lors de mon séjour aux Jumeaux."
+  },
+  {
+   "a": "elmar-frey",
+   "rel": "fiance",
+   "b": "arya-stark",
+   "text": "Elmar devait épouser Arya ; les fiançailles ont été rompues.",
+   "quote": "Il devait épouser Arya Stark"
+  },
+  {
+   "a": "robb-stark",
+   "rel": "conjoint",
+   "b": "jeyne-westerling",
+   "rumeur": true,
+   "text": "Selon Bolton, Robb est marié à Jeyne Ouestrelin.",
+   "quote": "Sa Majesté le roi Robb est déjà marié."
+  },
+  {
+   "a": "rickard-karstark",
+   "rel": "parent",
+   "b": "alys-karstark",
+   "text": "Alys est la fille de lord Rickard.",
+   "quote": "ne subsisterait plus de la progéniture de lord Rickard que la chère Alys"
+  },
+  {
+   "a": "edmure",
+   "rel": "fiance",
+   "b": "roslin-frey",
+   "text": "Edmure s'est engagé à épouser Roslin Frey.",
+   "quote": "Edmure Tully s'est engagé à épouser lady Roslin Frey"
+  }
+ ]
 }

@@ -7,125 +7,749 @@
  "summary_short": "Catelyn rejoint Robb à Moat Cailin, où campe l'armée du Nord, et apprend les revers du Conflans. Elle le conseille sur son plan de bataille, puis annonce qu'elle se rend à Vivesaigues.",
  "summary": "Escortée par ser Brynden et par les fils de lord Manderly, Catelyn arrive en vue de Moat Cailin, où campe l'armée de Robb. Elle décrit à son oncle la force défensive de ces ruines, puis retrouve son fils, entouré de ses bannerets, dans la tour du Concierge. Elle explique à Roose Bolton que Tyrion Lannister lui a échappé, puis fait sortir les seigneurs pour parler seule à Robb. Elle lui reproche de s'être mis à la tête de l'armée mais refuse de le renvoyer, pour ne pas le ridiculiser devant ses vassaux. Robb lui montre une lettre de Sansa, que Catelyn lit comme une menace de Cersei, puis lui rapporte les récents revers du Conflans. Il lui expose son plan, diviser l'armée au-delà du Neck et franchir la Verfurque aux Jumeaux, et Catelyn lui conseille de ne pas confier le poste dangereux à un homme téméraire. Elle l'exhorte à commander avec assurance, et il propose de lui composer une escorte pour Winterfell. Catelyn répond qu'elle ne retourne pas à Winterfell et qu'elle va rejoindre son père et son frère à Vivesaigues.",
  "locations": [
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "principal", "precision": "exacte", "note": "Ruines d'une forteresse des Premiers Hommes ; trois tours subsistent (Concierge, Pochard, Enfants). La légende y fait rôder des esprits vengeurs la nuit.", "quote": "les échappées de brouillard trahissaient par instants les murs et les tours de Moat Cailin"},
-  {"place_id": "blancport", "name": "Blancport", "role": "mentionné", "precision": "exacte", "note": "Catelyn y a débarqué et y a appris la convocation du ban.", "quote": "lord Wyman était demeuré en arrière pour assurer la défense de Blancport"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "chargé de tenir Winterfell jusqu’à notre retour"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Si tu te rends à Port-Réal pour faire allégeance"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "destination", "precision": "exacte", "quote": "derrière les remparts de Vivesaigues"},
-  {"place_id": "les-eyrie", "name": "les Eyrié", "role": "souvenir", "precision": "exacte", "quote": "la rancœur du départ des Eyrié la taraudait trop"},
-  {"place_id": "porte-sanglante", "name": "la Porte Sanglante", "role": "mentionné", "precision": "exacte", "quote": "au-delà de sa Porte Sanglante"},
-  {"place_id": "dent-d-or", "name": "la Dent d’Or", "role": "mentionné", "precision": "exacte", "quote": "dans les collines au pied de la Dent d’Or"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "marche à présent plein nord sur Harrenhal"},
-  {"place_id": "gue-cabot", "name": "le Gué-Cabot", "role": "mentionné", "precision": "exacte", "quote": "par le Gué-Cabot"},
-  {"place_id": "nera", "name": "la Néra", "role": "mentionné", "precision": "zone", "quote": "A peine lord Erik eut-il traversé la Néra"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "Si les Lannister s’aventurent dans le Neck"},
-  {"place_id": "griseaux", "name": "Griseaux", "role": "mentionné", "precision": "exacte", "quote": "Howland Reed, à Griseaux"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "mentionné", "precision": "exacte", "quote": "franchirait la Verfurque aux Jumeaux"},
-  {"place_id": "verfurque", "name": "la Verfurque", "role": "mentionné", "precision": "zone", "quote": "la Verfurque est infranchissable tout du long vers l’amont"},
-  {"place_id": "gue-des-rubis", "name": "le gué des Rubis", "role": "mentionné", "precision": "zone", "quote": "Après le gué des Rubis"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Rien que de la pierre au cœur de Castral Roc."}
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "Ruines d'une forteresse des Premiers Hommes ; trois tours subsistent (Concierge, Pochard, Enfants). La légende y fait rôder des esprits vengeurs la nuit.",
+   "quote": "les échappées de brouillard trahissaient par instants les murs et les tours de Moat Cailin"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "Catelyn y a débarqué et y a appris la convocation du ban.",
+   "quote": "lord Wyman était demeuré en arrière pour assurer la défense de Blancport"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "chargé de tenir Winterfell jusqu’à notre retour"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Si tu te rends à Port-Réal pour faire allégeance"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "derrière les remparts de Vivesaigues"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "les Eyrié",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "la rancœur du départ des Eyrié la taraudait trop"
+  },
+  {
+   "place_id": "porte-sanglante",
+   "name": "la Porte Sanglante",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "au-delà de sa Porte Sanglante"
+  },
+  {
+   "place_id": "dent-d-or",
+   "name": "la Dent d’Or",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans les collines au pied de la Dent d’Or"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "marche à présent plein nord sur Harrenhal"
+  },
+  {
+   "place_id": "gue-cabot",
+   "name": "le Gué-Cabot",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "par le Gué-Cabot"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "A peine lord Erik eut-il traversé la Néra"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Si les Lannister s’aventurent dans le Neck"
+  },
+  {
+   "place_id": "griseaux",
+   "name": "Griseaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Howland Reed, à Griseaux"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "franchirait la Verfurque aux Jumeaux"
+  },
+  {
+   "place_id": "verfurque",
+   "name": "la Verfurque",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "la Verfurque est infranchissable tout du long vers l’amont"
+  },
+  {
+   "place_id": "gue-des-rubis",
+   "name": "le gué des Rubis",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Après le gué des Rubis"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Rien que de la pierre au cœur de Castral Roc."
+  }
  ],
- "movement": {"character": "catelyn-stark", "from": "blancport", "to": "moat-cailin", "note": "Catelyn arrive de Blancport avec ser Brynden et la troupe des Manderly."},
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "blancport",
+  "to": "moat-cailin",
+  "note": "Catelyn arrive de Blancport avec ser Brynden et la troupe des Manderly."
+ },
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, mère de Robb"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "fils de Catelyn, commande l'armée du Nord"},
-  {"id": "brynden-tully", "name": "ser Brynden Tully", "present": true, "role": "oncle de Catelyn, rallie l'armée"},
-  {"id": "wylis-manderly", "name": "ser Wylis Manderly", "present": true, "role": "fils aîné de lord Manderly, mène la troupe de Blancport"},
-  {"id": "wendel-manderly", "name": "ser Wendel Manderly", "present": true, "role": "fils cadet de lord Manderly"},
-  {"id": "vent-gris", "name": "Vent Gris", "present": true, "role": "loup-garou de Robb"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": true, "role": "sire de Fort-Terreur, banneret de Robb"},
-  {"id": "lord-omble", "name": "Lard-Jon", "present": true, "role": "seigneur banneret de Robb"},
-  {"id": "helman-tallhart", "name": "ser Helman Tallhart", "present": true, "role": "banneret de Robb"},
-  {"id": "galbart-glover", "name": "Galbart Glover", "present": true, "role": "banneret de Robb"},
-  {"id": "robett-glover", "name": "Robett Glover", "present": true, "role": "banneret de Robb"},
-  {"id": "rickard-karstark", "name": "Rickard Karstark", "present": true, "role": "banneret de Robb"},
-  {"id": "lord-corbois", "name": "lord Corbois", "present": true, "role": "banneret de Robb"},
-  {"id": "theon-greyjoy", "name": "Theon", "present": true, "role": "compagnon de Robb"},
-  {"id": "lord-manderly", "name": "lord Wyman", "present": false, "role": "seigneur de Blancport, resté en arrière", "kind": "personne"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": false, "role": "gouverneur de Winterfell"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": false, "role": "conseiller à Winterfell"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "père de Robb, retenu par les Lannister"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi, mort"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "auteur apparent de la lettre"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Robb, sans nouvelles"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "reine, auteur supposé de la lettre"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": false, "role": "prisonnier de Catelyn, libéré"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "sœur de Catelyn, aux Eyrié"},
-  {"id": "jaime-lannister", "name": "le Régicide", "present": false, "role": "commande une armée Lannister"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "commande une seconde armée Lannister"},
-  {"id": "gregor-clegane", "name": "Gregor Clegane", "present": false, "role": "attaque les hommes de Winterfell"},
-  {"id": "raymun-darry", "name": "ser Raymun", "present": false, "role": "chevalier du Conflans, tué"},
-  {"id": "lord-erik", "name": "lord Erik, Derik ou quelque chose d’approchant", "present": false, "role": "petit seigneur du sud envoyé sous la bannière du roi"},
-  {"id": "lord-vance", "name": "lord Vance", "present": false, "role": "tué au col"},
-  {"id": "lord-piper", "name": "lord Piper", "present": false, "role": "se replie sur Vivesaigues"},
-  {"id": "edmure", "name": "Edmure", "present": false, "role": "frère de Catelyn, défend le Conflans"},
-  {"id": "howland-reed", "name": "Howland Reed", "present": false, "role": "ami de Ned, averti par Robb"},
-  {"id": "hoster-tully", "name": "Père", "present": false, "role": "père de Catelyn, à Vivesaigues"},
-  {"id": "walder-frey", "name": "lord Frey", "present": false, "role": "contrôle le pont des Jumeaux"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, mère de Robb"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "fils de Catelyn, commande l'armée du Nord"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "ser Brynden Tully",
+   "present": true,
+   "role": "oncle de Catelyn, rallie l'armée"
+  },
+  {
+   "id": "wylis-manderly",
+   "name": "ser Wylis Manderly",
+   "present": true,
+   "role": "fils aîné de lord Manderly, mène la troupe de Blancport"
+  },
+  {
+   "id": "wendel-manderly",
+   "name": "ser Wendel Manderly",
+   "present": true,
+   "role": "fils cadet de lord Manderly"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": true,
+   "role": "loup-garou de Robb"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": true,
+   "role": "sire de Fort-Terreur, banneret de Robb"
+  },
+  {
+   "id": "lord-omble",
+   "name": "Lard-Jon",
+   "present": true,
+   "role": "seigneur banneret de Robb"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "ser Helman Tallhart",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "galbart-glover",
+   "name": "Galbart Glover",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "robett-glover",
+   "name": "Robett Glover",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "rickard-karstark",
+   "name": "Rickard Karstark",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "lord-corbois",
+   "name": "lord Corbois",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": true,
+   "role": "compagnon de Robb"
+  },
+  {
+   "id": "lord-manderly",
+   "name": "lord Wyman",
+   "present": false,
+   "role": "seigneur de Blancport, resté en arrière",
+   "kind": "personne"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": false,
+   "role": "gouverneur de Winterfell"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "conseiller à Winterfell"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "père de Robb, retenu par les Lannister"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi, mort"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "auteur apparent de la lettre"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Robb, sans nouvelles"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "reine, auteur supposé de la lettre"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": false,
+   "role": "prisonnier de Catelyn, libéré"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn, aux Eyrié"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "commande une armée Lannister"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "commande une seconde armée Lannister"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "Gregor Clegane",
+   "present": false,
+   "role": "attaque les hommes de Winterfell"
+  },
+  {
+   "id": "raymun-darry",
+   "name": "ser Raymun",
+   "present": false,
+   "role": "chevalier du Conflans, tué"
+  },
+  {
+   "id": "lord-erik",
+   "name": "lord Erik, Derik ou quelque chose d’approchant",
+   "present": false,
+   "role": "petit seigneur du sud envoyé sous la bannière du roi"
+  },
+  {
+   "id": "lord-vance",
+   "name": "lord Vance",
+   "present": false,
+   "role": "tué au col"
+  },
+  {
+   "id": "lord-piper",
+   "name": "lord Piper",
+   "present": false,
+   "role": "se replie sur Vivesaigues"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": false,
+   "role": "frère de Catelyn, défend le Conflans"
+  },
+  {
+   "id": "howland-reed",
+   "name": "Howland Reed",
+   "present": false,
+   "role": "ami de Ned, averti par Robb"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "Père",
+   "present": false,
+   "role": "père de Catelyn, à Vivesaigues"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Frey",
+   "present": false,
+   "role": "contrôle le pont des Jumeaux"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle débarque à Blancport, apprend de lord Manderly que Robb a convoqué le ban, et rejoint l'armée avec ser Brynden et les Manderly.", "quote": "Je n’avais pas envisagé d’y venir avant de débarquer à Blancport"},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle n'ose pas étreindre Robb devant ses bannerets pour ne pas lui retirer son rôle d'homme.", "quote": "mais la présence de tant de témoins la retint, elle n’osa pas"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle avoue avoir détenu Tyrion Lannister, qui lui a échappé avec l'aide de Lysa, et congédie les seigneurs pour parler à Robb en tête à tête.", "quote": "Je détenais effectivement Tyrion Lannister"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle estime que Robb devrait rentrer à Winterfell mais renonce à le renvoyer, de peur que les seigneurs se moquent de lui.", "quote": "Il le faudrait. Tu n’aurais jamais dû partir."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle annonce qu'elle ne retourne pas à Winterfell mais ira auprès de son père et de son frère à Vivesaigues.", "quote": "Je ne vais pas à Winterfell"},
-  {"subject": "robb-stark", "type": "trait", "text": "Il a quinze ans, bientôt seize, et porte une barbe rousse naissante ; Catelyn le trouve grandi.", "quote": "Je vais sur mes seize ans."},
-  {"subject": "robb-stark", "type": "statut", "text": "Il commande une armée de dix-huit mille hommes et a établi ses quartiers dans la tour du Concierge de Moat Cailin.", "quote": "toute cette armée, dix-huit mille hommes"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il avoue craindre que les Lannister, qui détiennent Sansa et son père, ne les tuent, et laisse échapper une larme.", "quote": "les Lannister détiennent Sansa – et Père"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il a écrit à lady Lysa pour réclamer son aide et a averti Howland Reed, à Griseaux.", "quote": "J’ai écrit à tante Lysa pour réclamer son aide."},
-  {"subject": "robb-stark", "type": "événement", "text": "Il propose de laisser à Moat Cailin une petite garnison d'archers, de diviser l'armée au-delà du Neck et de faire franchir la Verfurque aux Jumeaux à la cavalerie, pour rejoindre Vivesaigues sur la rive gauche ; il commanderait la seconde armée.", "quote": "de laisser à Moat Cailin une petite garnison composée pour l’essentiel d’archers"},
-  {"subject": "robb-stark", "type": "trait", "text": "Roose Bolton lui fait froid dans le dos.", "quote": "Ce type me fait froid dans le dos."},
-  {"subject": "robb-stark", "type": "événement", "text": "Il propose de composer une escorte à sa mère pour regagner Winterfell.", "quote": "je vous compose une escorte pour regagner Winterfell"},
-  {"subject": "vent-gris", "type": "trait", "text": "Loup très gros, aux yeux d'or ; il mordille par jeu les doigts de Catelyn.", "quote": "darda ses prunelles d’or dans celles de Catelyn"},
-  {"subject": "brynden-tully", "type": "trait", "text": "Robb l'appelle le Silure ; il a quitté le service de Lysa pour celui de Catelyn et se dit méridional.", "quote": "Le Silure..., dit Robb."},
-  {"subject": "brynden-tully", "type": "événement", "text": "Il est le seul chevalier du Val à rejoindre l'armée, en tant que Tully.", "quote": "Le meilleur, mon oncle..., mais en tant que Tully."},
-  {"subject": "wylis-manderly", "type": "trait", "text": "Très gros, taciturne et gourmé, chauve et moustachu comme un morse ; il commande la troupe de quinze cents hommes envoyée par son père.", "quote": "si Wylis se montrait taciturne et gourmé"},
-  {"subject": "wendel-manderly", "type": "trait", "text": "Cadet, très gros, bruyant et turbulent, chauve et moustachu ; Robb se réjouit de le compter parmi les siens.", "quote": "Wendel gueulard et turbulent"},
-  {"subject": "lord-manderly", "type": "trait", "text": "Lord Wyman a près de soixante ans et est trop corpulent pour monter à cheval ; il est resté défendre Blancport et a envoyé ses fils avec quinze cents hommes.", "quote": "lord Wyman était demeuré en arrière pour assurer la défense de Blancport"},
-  {"subject": "roose-bolton", "type": "trait", "text": "Sire de Fort-Terreur, il parle d'une voix faible mais on l'écoute en silence ; ses yeux sont d'une pâleur bizarre, presque incolores.", "quote": "ses yeux d’une pâleur bizarre, presque incolores"},
-  {"subject": "roose-bolton", "type": "événement", "text": "Il demande si Catelyn amène Tyrion Lannister pour s'en servir comme otage.", "quote": "On prétend que vous détenez le fils de lord Tywin"},
-  {"subject": "lord-omble", "type": "trait", "text": "Dit Lard-Jon, il a une basse tonitruante et un langage rude ; il répète qu'il faut écraser Tywin Lannister.", "quote": "Lard-Jon ne cesse de répéter qu’il faut écrabouiller Tywin."},
-  {"subject": "helman-tallhart", "type": "événement", "text": "Il est le premier à s'agenouiller devant Catelyn et à lui rendre hommage.", "quote": "Ser Helman Tallhart eut le premier la présence d’esprit"},
-  {"subject": "galbart-glover", "type": "rumeur", "text": "Selon Robb, Galbart Glover juge lord Tywin trop rusé pour s'aventurer dans le Neck.", "quote": "Galbart Glover dit lord Tywin trop fin renard pour commettre cette bévue"},
-  {"subject": "robett-glover", "type": "événement", "text": "Il s'agenouille devant Catelyn après Galbart.", "quote": "Les Glover l’imitèrent, Galbart puis Robett"},
-  {"subject": "rickard-karstark", "type": "rumeur", "text": "Selon Robb, les Glover et les Karstark préféreraient contourner Tywin pour renforcer Edmure contre le Régicide.", "quote": "mais les Glover et les Karstark trouveraient plus sage de le tourner"},
-  {"subject": "lord-corbois", "type": "trait", "text": "Il se retire avec civilité à l'ordre de Catelyn ; son pavillon porte un orignac brun sur champ tango.", "quote": "lord Corbois sut s’incliner en parangon de civilité"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Il est le dernier à s'agenouiller devant Catelyn, qui le renvoie ; elle ne le préférerait pas pour commander.", "quote": "encore que ma préférence personnelle n’irait pas à lui"},
-  {"subject": "ser-rodrik", "type": "événement", "text": "Catelyn l'a nommé gouverneur et chargé de tenir Winterfell ; il est en route pour le nord.", "quote": "Je l’ai nommé gouverneur et chargé de tenir Winterfell jusqu’à notre retour."},
-  {"subject": "mestre-luwin", "type": "trait", "text": "Conseiller précieux, mais étranger à l'art de la guerre selon Catelyn.", "quote": "l’art de la guerre lui est étranger"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Robb, Ned est retenu par les Lannister avec Sansa ; Catelyn évoque la chute de Ned avec la mort de Robert.", "quote": "La mort subite de Robert et la chute de Ned"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "D'après la lettre rapportée par Robb, Ned a envoyé contre l'armée de Tywin un petit contingent sous la bannière du roi.", "quote": "il a dépêché contre elle, sous la bannière personnelle du roi, un petit contingent"},
-  {"subject": "eddard-stark", "type": "trait", "text": "Selon Catelyn, Ned assumait toujours la tâche la plus périlleuse.", "quote": "Ned ne manquait jamais d’assumer la tâche la plus périlleuse."},
-  {"subject": "robert-baratheon", "type": "statut", "text": "Robert est mort subitement.", "quote": "La mort subite de Robert et la chute de Ned"},
-  {"subject": "sansa-stark", "type": "rumeur", "text": "Selon Catelyn, les Lannister retiennent Sansa en otage et comptent la garder.", "quote": "Ils la retiennent en otage et entendent bien la garder."},
-  {"subject": "arya-stark", "type": "statut", "text": "La lettre ne dit pas un mot d'Arya, ce qui inquiète Robb et Catelyn.", "quote": "Et pas un mot d’Arya"},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Catelyn, la lettre attribuée à Sansa est en réalité de Cersei et porte une menace sous des propos aimables sur les Lannister.", "quote": "C’est de Cersei, pas de ta sœur"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il n'est plus prisonnier de Catelyn : il a été libéré avec l'aide de Lysa.", "quote": "les dieux ont jugé bon de le libérer"},
-  {"subject": "lysa", "type": "événement", "text": "Elle refuse que Catelyn emmène lord Robert à Winterfell comme fils adoptif et la menace de la porte de la Lune.", "quote": "Essaie seulement de me voler mon bébé"},
-  {"subject": "lysa", "type": "rumeur", "text": "Selon Catelyn, Lysa n'est pas près de s'aventurer au-delà de la Porte Sanglante : elle n'a pas convoqué le ban du Val.", "quote": "Ma sœur n’est pas près de s’aventurer au-delà de sa Porte Sanglante."},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon les nouvelles reçues par Robb, le Régicide a mis en fuite les hommes d'Edmure au col, au pied de la Dent d'Or.", "quote": "le Régicide a fondu sur eux et les a mis en fuite."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Robb, lord Tywin a tourné les défenseurs du col par le sud avec une seconde armée, dite plus importante que celle de Jaime.", "quote": "lord Tywin les tournait par le sud avec une seconde armée"},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Robb, Tywin a bouclé la route royale et marche vers Harrenhal en incendiant tout.", "quote": "marche à présent plein nord sur Harrenhal, incendiant tout sur son passage."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Galbart Glover et Roose Bolton, Tywin suivra le Trident et prendra les châteaux riverains un par un pour isoler Vivesaigues.", "quote": "Il collera au Trident, selon eux"},
-  {"subject": "lord-erik", "type": "rumeur", "text": "Selon la lettre rapportée par Robb, ce petit seigneur du sud, envoyé sous la bannière du roi avec ser Raymun Darry, a été pris dans un traquenard dès la Néra.", "quote": "A peine lord Erik eut-il traversé la Néra que les Lannister lui tombaient dessus"},
-  {"subject": "raymun-darry", "type": "rumeur", "text": "Selon Robb, ser Raymun est mort dans ce combat avec la plupart des hommes de Winterfell.", "quote": "mais ser Raymun y a péri"},
-  {"subject": "gregor-clegane", "type": "rumeur", "text": "Selon Robb, Gregor Clegane a pris à revers la troupe qui battait en retraite par le Gué-Cabot.", "quote": "Gregor Clegane le prit à revers lorsqu’il voulut battre en retraite par le Gué-Cabot"},
-  {"subject": "lord-vance", "type": "rumeur", "text": "Selon Robb, lord Vance a été tué au col.", "quote": "Lord Vance a été tué."},
-  {"subject": "lord-piper", "type": "rumeur", "text": "Selon Robb, lord Piper se replie sur Vivesaigues, talonné par le Régicide.", "quote": "lord Piper se repliait, talonné par le Régicide, sur Vivesaigues"},
-  {"subject": "edmure", "type": "événement", "text": "Il avait envoyé lord Vance et lord Piper tenir le col ; il est assailli de toutes parts selon Catelyn.", "quote": "Oncle Edmure avait envoyé lord Vance et lord Piper tenir le col"},
-  {"subject": "howland-reed", "type": "relation", "text": "Il est un vieil ami de Ned ; Robb l'a averti à Griseaux.", "quote": "J’ai néanmoins averti le vieil ami de Père, Howland Reed, à Griseaux."},
-  {"subject": "hoster-tully", "type": "rumeur", "text": "Selon Catelyn, son père est peut-être à l'agonie derrière les remparts de Vivesaigues ; il s'est toujours défié de lord Frey.", "quote": "Père est peut-être à l’agonie, derrière les remparts de Vivesaigues."},
-  {"subject": "walder-frey", "type": "trait", "text": "Lord Frey contrôle le pont des Jumeaux et est vassal de lord Hoster, qui s'est toujours défié de lui ; Catelyn pense à lui comme à « lord Frey le Tardif ».", "quote": "mais c’est lord Frey qui le contrôle"}
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle débarque à Blancport, apprend de lord Manderly que Robb a convoqué le ban, et rejoint l'armée avec ser Brynden et les Manderly.",
+   "quote": "Je n’avais pas envisagé d’y venir avant de débarquer à Blancport"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle n'ose pas étreindre Robb devant ses bannerets pour ne pas lui retirer son rôle d'homme.",
+   "quote": "mais la présence de tant de témoins la retint, elle n’osa pas"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle avoue avoir détenu Tyrion Lannister, qui lui a échappé avec l'aide de Lysa, et congédie les seigneurs pour parler à Robb en tête à tête.",
+   "quote": "Je détenais effectivement Tyrion Lannister"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle estime que Robb devrait rentrer à Winterfell mais renonce à le renvoyer, de peur que les seigneurs se moquent de lui.",
+   "quote": "Il le faudrait. Tu n’aurais jamais dû partir."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle annonce qu'elle ne retourne pas à Winterfell mais ira auprès de son père et de son frère à Vivesaigues.",
+   "quote": "Je ne vais pas à Winterfell"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Il a quinze ans, bientôt seize, et porte une barbe rousse naissante ; Catelyn le trouve grandi.",
+   "quote": "Je vais sur mes seize ans."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il commande une armée de dix-huit mille hommes et a établi ses quartiers dans la tour du Concierge de Moat Cailin.",
+   "quote": "toute cette armée, dix-huit mille hommes"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il avoue craindre que les Lannister, qui détiennent Sansa et son père, ne les tuent, et laisse échapper une larme.",
+   "quote": "les Lannister détiennent Sansa – et Père"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il a écrit à lady Lysa pour réclamer son aide et a averti Howland Reed, à Griseaux.",
+   "quote": "J’ai écrit à tante Lysa pour réclamer son aide."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il propose de laisser à Moat Cailin une petite garnison d'archers, de diviser l'armée au-delà du Neck et de faire franchir la Verfurque aux Jumeaux à la cavalerie, pour rejoindre Vivesaigues sur la rive gauche ; il commanderait la seconde armée.",
+   "quote": "de laisser à Moat Cailin une petite garnison composée pour l’essentiel d’archers"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Roose Bolton lui fait froid dans le dos.",
+   "quote": "Ce type me fait froid dans le dos."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il propose de composer une escorte à sa mère pour regagner Winterfell.",
+   "quote": "je vous compose une escorte pour regagner Winterfell"
+  },
+  {
+   "subject": "vent-gris",
+   "type": "trait",
+   "text": "Loup très gros, aux yeux d'or ; il mordille par jeu les doigts de Catelyn.",
+   "quote": "darda ses prunelles d’or dans celles de Catelyn"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "trait",
+   "text": "Robb l'appelle le Silure ; il a quitté le service de Lysa pour celui de Catelyn et se dit méridional.",
+   "quote": "Le Silure..., dit Robb."
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "événement",
+   "text": "Il est le seul chevalier du Val à rejoindre l'armée, en tant que Tully.",
+   "quote": "Le meilleur, mon oncle..., mais en tant que Tully."
+  },
+  {
+   "subject": "wylis-manderly",
+   "type": "trait",
+   "text": "Très gros, taciturne et gourmé, chauve et moustachu comme un morse ; il commande la troupe de quinze cents hommes envoyée par son père.",
+   "quote": "si Wylis se montrait taciturne et gourmé"
+  },
+  {
+   "subject": "wendel-manderly",
+   "type": "trait",
+   "text": "Cadet, très gros, bruyant et turbulent, chauve et moustachu ; Robb se réjouit de le compter parmi les siens.",
+   "quote": "Wendel gueulard et turbulent"
+  },
+  {
+   "subject": "lord-manderly",
+   "type": "trait",
+   "text": "Lord Wyman a près de soixante ans et est trop corpulent pour monter à cheval ; il est resté défendre Blancport et a envoyé ses fils avec quinze cents hommes.",
+   "quote": "lord Wyman était demeuré en arrière pour assurer la défense de Blancport"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "trait",
+   "text": "Sire de Fort-Terreur, il parle d'une voix faible mais on l'écoute en silence ; ses yeux sont d'une pâleur bizarre, presque incolores.",
+   "quote": "ses yeux d’une pâleur bizarre, presque incolores"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Il demande si Catelyn amène Tyrion Lannister pour s'en servir comme otage.",
+   "quote": "On prétend que vous détenez le fils de lord Tywin"
+  },
+  {
+   "subject": "lord-omble",
+   "type": "trait",
+   "text": "Dit Lard-Jon, il a une basse tonitruante et un langage rude ; il répète qu'il faut écraser Tywin Lannister.",
+   "quote": "Lard-Jon ne cesse de répéter qu’il faut écrabouiller Tywin."
+  },
+  {
+   "subject": "helman-tallhart",
+   "type": "événement",
+   "text": "Il est le premier à s'agenouiller devant Catelyn et à lui rendre hommage.",
+   "quote": "Ser Helman Tallhart eut le premier la présence d’esprit"
+  },
+  {
+   "subject": "galbart-glover",
+   "type": "rumeur",
+   "text": "Selon Robb, Galbart Glover juge lord Tywin trop rusé pour s'aventurer dans le Neck.",
+   "quote": "Galbart Glover dit lord Tywin trop fin renard pour commettre cette bévue"
+  },
+  {
+   "subject": "robett-glover",
+   "type": "événement",
+   "text": "Il s'agenouille devant Catelyn après Galbart.",
+   "quote": "Les Glover l’imitèrent, Galbart puis Robett"
+  },
+  {
+   "subject": "rickard-karstark",
+   "type": "rumeur",
+   "text": "Selon Robb, les Glover et les Karstark préféreraient contourner Tywin pour renforcer Edmure contre le Régicide.",
+   "quote": "mais les Glover et les Karstark trouveraient plus sage de le tourner"
+  },
+  {
+   "subject": "lord-corbois",
+   "type": "trait",
+   "text": "Il se retire avec civilité à l'ordre de Catelyn ; son pavillon porte un orignac brun sur champ tango.",
+   "quote": "lord Corbois sut s’incliner en parangon de civilité"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Il est le dernier à s'agenouiller devant Catelyn, qui le renvoie ; elle ne le préférerait pas pour commander.",
+   "quote": "encore que ma préférence personnelle n’irait pas à lui"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "Catelyn l'a nommé gouverneur et chargé de tenir Winterfell ; il est en route pour le nord.",
+   "quote": "Je l’ai nommé gouverneur et chargé de tenir Winterfell jusqu’à notre retour."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "trait",
+   "text": "Conseiller précieux, mais étranger à l'art de la guerre selon Catelyn.",
+   "quote": "l’art de la guerre lui est étranger"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Robb, Ned est retenu par les Lannister avec Sansa ; Catelyn évoque la chute de Ned avec la mort de Robert.",
+   "quote": "La mort subite de Robert et la chute de Ned"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "D'après la lettre rapportée par Robb, Ned a envoyé contre l'armée de Tywin un petit contingent sous la bannière du roi.",
+   "quote": "il a dépêché contre elle, sous la bannière personnelle du roi, un petit contingent"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Selon Catelyn, Ned assumait toujours la tâche la plus périlleuse.",
+   "quote": "Ned ne manquait jamais d’assumer la tâche la plus périlleuse."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Robert est mort subitement.",
+   "quote": "La mort subite de Robert et la chute de Ned"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Selon Catelyn, les Lannister retiennent Sansa en otage et comptent la garder.",
+   "quote": "Ils la retiennent en otage et entendent bien la garder."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "La lettre ne dit pas un mot d'Arya, ce qui inquiète Robb et Catelyn.",
+   "quote": "Et pas un mot d’Arya"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Catelyn, la lettre attribuée à Sansa est en réalité de Cersei et porte une menace sous des propos aimables sur les Lannister.",
+   "quote": "C’est de Cersei, pas de ta sœur"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il n'est plus prisonnier de Catelyn : il a été libéré avec l'aide de Lysa.",
+   "quote": "les dieux ont jugé bon de le libérer"
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Elle refuse que Catelyn emmène lord Robert à Winterfell comme fils adoptif et la menace de la porte de la Lune.",
+   "quote": "Essaie seulement de me voler mon bébé"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Lysa n'est pas près de s'aventurer au-delà de la Porte Sanglante : elle n'a pas convoqué le ban du Val.",
+   "quote": "Ma sœur n’est pas près de s’aventurer au-delà de sa Porte Sanglante."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon les nouvelles reçues par Robb, le Régicide a mis en fuite les hommes d'Edmure au col, au pied de la Dent d'Or.",
+   "quote": "le Régicide a fondu sur eux et les a mis en fuite."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Robb, lord Tywin a tourné les défenseurs du col par le sud avec une seconde armée, dite plus importante que celle de Jaime.",
+   "quote": "lord Tywin les tournait par le sud avec une seconde armée"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Robb, Tywin a bouclé la route royale et marche vers Harrenhal en incendiant tout.",
+   "quote": "marche à présent plein nord sur Harrenhal, incendiant tout sur son passage."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Galbart Glover et Roose Bolton, Tywin suivra le Trident et prendra les châteaux riverains un par un pour isoler Vivesaigues.",
+   "quote": "Il collera au Trident, selon eux"
+  },
+  {
+   "subject": "lord-erik",
+   "type": "rumeur",
+   "text": "Selon la lettre rapportée par Robb, ce petit seigneur du sud, envoyé sous la bannière du roi avec ser Raymun Darry, a été pris dans un traquenard dès la Néra.",
+   "quote": "A peine lord Erik eut-il traversé la Néra que les Lannister lui tombaient dessus"
+  },
+  {
+   "subject": "raymun-darry",
+   "type": "rumeur",
+   "text": "Selon Robb, ser Raymun est mort dans ce combat avec la plupart des hommes de Winterfell.",
+   "quote": "mais ser Raymun y a péri"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "rumeur",
+   "text": "Selon Robb, Gregor Clegane a pris à revers la troupe qui battait en retraite par le Gué-Cabot.",
+   "quote": "Gregor Clegane le prit à revers lorsqu’il voulut battre en retraite par le Gué-Cabot"
+  },
+  {
+   "subject": "lord-vance",
+   "type": "rumeur",
+   "text": "Selon Robb, lord Vance a été tué au col.",
+   "quote": "Lord Vance a été tué."
+  },
+  {
+   "subject": "lord-piper",
+   "type": "rumeur",
+   "text": "Selon Robb, lord Piper se replie sur Vivesaigues, talonné par le Régicide.",
+   "quote": "lord Piper se repliait, talonné par le Régicide, sur Vivesaigues"
+  },
+  {
+   "subject": "edmure",
+   "type": "événement",
+   "text": "Il avait envoyé lord Vance et lord Piper tenir le col ; il est assailli de toutes parts selon Catelyn.",
+   "quote": "Oncle Edmure avait envoyé lord Vance et lord Piper tenir le col"
+  },
+  {
+   "subject": "howland-reed",
+   "type": "relation",
+   "text": "Il est un vieil ami de Ned ; Robb l'a averti à Griseaux.",
+   "quote": "J’ai néanmoins averti le vieil ami de Père, Howland Reed, à Griseaux."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "rumeur",
+   "text": "Selon Catelyn, son père est peut-être à l'agonie derrière les remparts de Vivesaigues ; il s'est toujours défié de lord Frey.",
+   "quote": "Père est peut-être à l’agonie, derrière les remparts de Vivesaigues."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Lord Frey contrôle le pont des Jumeaux et est vassal de lord Hoster, qui s'est toujours défié de lui ; Catelyn pense à lui comme à « lord Frey le Tardif ».",
+   "quote": "mais c’est lord Frey qui le contrôle"
+  }
  ],
  "houses": [
-  {"id": "manderly", "fact": "Armes des Manderly : une sirène blanche émergeant, trident au poing, d'une mer bleu-vert.", "quote": "la sirène blanche émergeant, trident au poing, d’une mer bleu-vert"},
-  {"id": "corbois", "fact": "Armes de lord Corbois : un orignac brun sur champ tango.", "quote": "l’orignac Corbois, brun sur champ tango"},
-  {"id": "bolton", "fact": "Roose Bolton est sire de Fort-Terreur.", "quote": "Roose Bolton, sire de Fort-Terreur", "seat": "fort-terreur"},
-  {"id": "frey", "fact": "Lord Frey contrôle le pont des Jumeaux sur la Verfurque.", "quote": "mais c’est lord Frey qui le contrôle"},
-  {"id": "karstark", "fact": "La bannière Karstark flotte sous le loup-garou à la tour du Pochard.", "quote": "à celle du Pochard l’échappée Karstark"}
+  {
+   "id": "manderly",
+   "fact": "Armes des Manderly : une sirène blanche émergeant, trident au poing, d'une mer bleu-vert.",
+   "quote": "la sirène blanche émergeant, trident au poing, d’une mer bleu-vert"
+  },
+  {
+   "id": "corbois",
+   "fact": "Armes de lord Corbois : un orignac brun sur champ tango.",
+   "quote": "l’orignac Corbois, brun sur champ tango"
+  },
+  {
+   "id": "bolton",
+   "fact": "Roose Bolton est sire de Fort-Terreur.",
+   "quote": "Roose Bolton, sire de Fort-Terreur",
+   "seat": "fort-terreur"
+  },
+  {
+   "id": "frey",
+   "fact": "Lord Frey contrôle le pont des Jumeaux sur la Verfurque.",
+   "quote": "mais c’est lord Frey qui le contrôle"
+  },
+  {
+   "id": "karstark",
+   "fact": "La bannière Karstark flotte sous le loup-garou à la tour du Pochard.",
+   "quote": "à celle du Pochard l’échappée Karstark"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "Je ne vais pas à Winterfell"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb s'inquiète pour son père.",
+   "quote": "les Lannister détiennent Sansa – et Père"
+  },
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Robb.",
+   "quote": "les Lannister détiennent Sansa – et Père"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Catelyn ira auprès de son père à Vivesaigues.",
+   "quote": "Je ne vais pas à Winterfell"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "edmure",
+   "text": "Catelyn ira auprès de son frère à Vivesaigues.",
+   "quote": "Je ne vais pas à Winterfell"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Essaie seulement de me voler mon bébé"
+  },
+  {
+   "a": "lord-manderly",
+   "rel": "parent",
+   "b": "wylis-manderly",
+   "text": "Lord Wyman a envoyé ses fils, dont Wylis, avec quinze cents hommes.",
+   "quote": "lord Wyman était demeuré en arrière pour assurer la défense de Blancport"
+  },
+  {
+   "a": "lord-manderly",
+   "rel": "parent",
+   "b": "wendel-manderly",
+   "text": "Lord Wyman a envoyé ses fils, dont Wendel, avec quinze cents hommes.",
+   "quote": "lord Wyman était demeuré en arrière pour assurer la défense de Blancport"
+  }
+ ]
 }

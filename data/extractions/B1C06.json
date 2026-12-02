@@ -366,5 +366,59 @@
    "quote": "L’idée de la louve morte dans la neige, un andouiller fiché en travers de la gorge, la hantait."
   }
  ],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "conjoint",
+   "b": "catelyn-stark",
+   "text": "Ned a épousé Catelyn à la place de Brandon.",
+   "quote": "Moi, j’avais douze ans quand mon père m’engagea à ton frère."
+  },
+  {
+   "a": "brandon-stark",
+   "rel": "fiance",
+   "b": "catelyn-stark",
+   "text": "Catelyn était fiancée à Brandon.",
+   "quote": "Moi, j’avais douze ans quand mon père m’engagea à ton frère."
+  },
+  {
+   "a": "brandon-stark",
+   "rel": "fratrie",
+   "b": "eddard-stark",
+   "text": "Brandon est le frère de Ned.",
+   "quote": "Moi, j’avais douze ans quand mon père m’engagea à ton frère."
+  },
+  {
+   "a": "richard-stark",
+   "rel": "parent",
+   "b": "eddard-stark",
+   "text": "Le père de Ned l'a envoyé aux Eyrié à huit ans.",
+   "quote": "J’en avais huit lorsque mon père m’expédia aux Eyrié"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Jon est le fils (bâtard) de Ned.",
+   "quote": "Il est ton fils, non le mien. Je ne veux pas de lui."
+  },
+  {
+   "a": "arthur-dayne",
+   "rel": "fratrie",
+   "b": "ashara-dayne",
+   "text": "Ashara est la sœur d'Arthur Dayne.",
+   "quote": "les murs de Winterfell n’ouïrent prononcer le nom d’Ashara Dayne"
+  },
+  {
+   "a": "ashara-dayne",
+   "rel": "parent",
+   "b": "jon-snow",
+   "rumeur": true,
+   "text": "Selon les ragots, Ashara Dayne serait la mère de Jon.",
+   "quote": "les murs de Winterfell n’ouïrent prononcer le nom d’Ashara Dayne"
+  }
+ ],
+ "identity_links": []
 }

@@ -7,82 +7,444 @@
  "summary_short": "Bran revient d'un rêve de loup où il a vu Winterfell en flammes. Il sort des cryptes avec les siens et trouve le château dévasté et mestre Luwin mourant dans le bois sacré.",
  "summary": "Bran, dans la peau d'Eté, assiste de loin à l'incendie d'un château, puis le retour dans son corps l'arrache à trois jours de sommeil dans les cryptes de Winterfell. Il annonce à Osha qu'il a vu brûler Winterfell et qu'il faut aller voir. Le petit groupe, Osha, Meera, Jojen, Rickon, Hodor et Bran, remonte l'escalier des cryptes, dont la porte bloquée n'est dégagée que par la force d'Hodor. En haut, le premier donjon est éventré, la cour jonchée de décombres et de cadavres, et Eté et Broussaille les rejoignent. Les fouilles du château ne révèlent que mort et destruction : Bran reconnaît Tym-la-Grêle, Osha identifie les morts de Lorren et de partisans venus de Fort-Terreur. Dans le bois sacré, ils trouvent mestre Luwin mortellement blessé, qui leur ordonne de séparer les héritiers de Robb et de rester forts. Osha part avec Rickon par la route royale, tandis que Bran, porté par Hodor, s'en va avec Meera et Jojen vers le nord par la porte du Veneur. En lisière du Bois-aux-Loups, Bran se dit que Winterfell n'est pas mort, seulement rompu, comme lui.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "quote": "J’ai vu brûler Winterfell, Osha"},
-  {"place_id": "cryptes-de-winterfell", "name": "Les cryptes", "role": "principal", "precision": "exacte", "quote": "Chacune des galeries de la crypte répercutait tour à tour l’écho des pas."},
-  {"place_id": "bois-sacre-de-winterfell", "name": "Le bois sacré", "role": "principal", "precision": "exacte", "quote": "Le bois sacré."},
-  {"place_id": "porte-du-veneur", "name": "La porte du Veneur", "role": "principal", "precision": "exacte", "quote": "A la porte du Veneur, la fournaise avait tellement déformé la herse de fer"},
-  {"place_id": "bois-aux-loups", "name": "Le Bois-aux-Loups", "role": "destination", "precision": "zone", "quote": "Au moment de pénétrer dans le Bois-aux-Loups"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."},
-  {"place_id": "motte-la-foret", "name": "Motte", "role": "mentionné", "precision": "exacte", "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."},
-  {"place_id": "quart-torrhen", "name": "Quart Torrhen", "role": "mentionné", "precision": "exacte", "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."},
-  {"place_id": "blancport", "name": "Blancport", "role": "mentionné", "precision": "exacte", "quote": "Blancport... les Omble... je ne sais..."},
-  {"place_id": "griseaux", "name": "Griseaux", "role": "mentionné", "precision": "exacte", "quote": "A Griseaux ?"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "L’écorché de Fort-Terreur"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "J’ai vu brûler Winterfell, Osha"
+  },
+  {
+   "place_id": "cryptes-de-winterfell",
+   "name": "Les cryptes",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Chacune des galeries de la crypte répercutait tour à tour l’écho des pas."
+  },
+  {
+   "place_id": "bois-sacre-de-winterfell",
+   "name": "Le bois sacré",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Le bois sacré."
+  },
+  {
+   "place_id": "porte-du-veneur",
+   "name": "La porte du Veneur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "A la porte du Veneur, la fournaise avait tellement déformé la herse de fer"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "Le Bois-aux-Loups",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Au moment de pénétrer dans le Bois-aux-Loups"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."
+  },
+  {
+   "place_id": "quart-torrhen",
+   "name": "Quart Torrhen",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Blancport... les Omble... je ne sais..."
+  },
+  {
+   "place_id": "griseaux",
+   "name": "Griseaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A Griseaux ?"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "L’écorché de Fort-Terreur"
+  }
  ],
- "movement": {"character": "bran-stark", "from": "cryptes-de-winterfell", "to": "bois-aux-loups", "note": "Bran, porté par Hodor, remonte des cryptes, traverse le château puis quitte Winterfell par la porte du Veneur."},
+ "movement": {
+  "character": "bran-stark",
+  "from": "cryptes-de-winterfell",
+  "to": "bois-aux-loups",
+  "note": "Bran, porté par Hodor, remonte des cryptes, traverse le château puis quitte Winterfell par la porte du Veneur."
+ },
  "characters": [
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, paralysé, lié à Eté"},
-  {"id": "ete", "name": "Eté", "present": true, "role": "loup-garou de Bran"},
-  {"id": "broussaille", "name": "Broussaille", "present": true, "role": "loup de Rickon"},
-  {"id": "meera-reed", "name": "Meera", "present": true, "role": "compagne de Bran, armée d'un bouclier et d'un trident"},
-  {"id": "jojen-reed", "name": "Jojen", "present": true, "role": "frère de Meera, met Bran en garde"},
-  {"id": "osha", "name": "Osha", "present": true, "role": "sauvageonne, guide du groupe"},
-  {"id": "hodor", "name": "Hodor", "present": true, "role": "porte Bran, force la porte des cryptes"},
-  {"id": "rickon-stark", "name": "Rickon", "present": true, "role": "jeune frère de Bran"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "mestre mortellement blessé dans le bois sacré"},
-  {"id": "eddard-stark", "name": "lord Eddard", "present": false, "role": "père de Bran, effigie dans les cryptes"},
-  {"id": "rois-stark-des-cryptes", "name": "les rois et seigneurs Stark des cryptes", "present": false, "role": "statues des cryptes", "kind": "groupe"},
-  {"id": "theon-greyjoy", "name": "Theon", "present": false, "role": "évoqué devant un cadavre carbonisé"},
-  {"id": "mikken", "name": "Mikken", "present": false, "role": "forgeron mort"},
-  {"id": "lorren-le-noir", "name": "Lorren le Noir", "present": false, "role": "mort dans la cour"},
-  {"id": "tym-la-grele", "name": "Tym-la-Grêle", "present": false, "role": "mort dans la cour"},
-  {"id": "hommes-de-fort-terreur", "name": "les hommes à l'écusson de Fort-Terreur", "present": false, "role": "morts parmi les cadavres", "kind": "groupe"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": false, "role": "cité parmi les morts par Luwin"},
-  {"id": "leobald-tallhart", "name": "Leobald Tallhart", "present": false, "role": "cité parmi les morts par Luwin"},
-  {"id": "lady-corbois", "name": "lady Corbois", "present": false, "role": "citée parmi les morts par Luwin"},
-  {"id": "cley-cerwyn", "name": "le petit Cerwyn", "present": false, "role": "cité parmi les morts par Luwin"},
-  {"id": "batard-de-bolton", "name": "le bâtard Bolton", "present": false, "role": "évoqué à l'est par Luwin"},
-  {"id": "jon-snow", "name": "Jon", "present": false, "role": "évoqué par Bran"},
-  {"id": "fantome", "name": "Fantôme", "present": false, "role": "loup de Jon, évoqué"}
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, paralysé, lié à Eté"
+  },
+  {
+   "id": "ete",
+   "name": "Eté",
+   "present": true,
+   "role": "loup-garou de Bran"
+  },
+  {
+   "id": "broussaille",
+   "name": "Broussaille",
+   "present": true,
+   "role": "loup de Rickon"
+  },
+  {
+   "id": "meera-reed",
+   "name": "Meera",
+   "present": true,
+   "role": "compagne de Bran, armée d'un bouclier et d'un trident"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen",
+   "present": true,
+   "role": "frère de Meera, met Bran en garde"
+  },
+  {
+   "id": "osha",
+   "name": "Osha",
+   "present": true,
+   "role": "sauvageonne, guide du groupe"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": true,
+   "role": "porte Bran, force la porte des cryptes"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": true,
+   "role": "jeune frère de Bran"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "mestre mortellement blessé dans le bois sacré"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "père de Bran, effigie dans les cryptes"
+  },
+  {
+   "id": "rois-stark-des-cryptes",
+   "name": "les rois et seigneurs Stark des cryptes",
+   "present": false,
+   "role": "statues des cryptes",
+   "kind": "groupe"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": false,
+   "role": "évoqué devant un cadavre carbonisé"
+  },
+  {
+   "id": "mikken",
+   "name": "Mikken",
+   "present": false,
+   "role": "forgeron mort"
+  },
+  {
+   "id": "lorren-le-noir",
+   "name": "Lorren le Noir",
+   "present": false,
+   "role": "mort dans la cour"
+  },
+  {
+   "id": "tym-la-grele",
+   "name": "Tym-la-Grêle",
+   "present": false,
+   "role": "mort dans la cour"
+  },
+  {
+   "id": "hommes-de-fort-terreur",
+   "name": "les hommes à l'écusson de Fort-Terreur",
+   "present": false,
+   "role": "morts parmi les cadavres",
+   "kind": "groupe"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": false,
+   "role": "cité parmi les morts par Luwin"
+  },
+  {
+   "id": "leobald-tallhart",
+   "name": "Leobald Tallhart",
+   "present": false,
+   "role": "cité parmi les morts par Luwin"
+  },
+  {
+   "id": "donella-corbois",
+   "name": "lady Corbois",
+   "present": false,
+   "role": "citée parmi les morts par Luwin"
+  },
+  {
+   "id": "cley-cerwyn",
+   "name": "le petit Cerwyn",
+   "present": false,
+   "role": "cité parmi les morts par Luwin"
+  },
+  {
+   "id": "batard-de-bolton",
+   "name": "le bâtard Bolton",
+   "present": false,
+   "role": "évoqué à l'est par Luwin"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "évoqué par Bran"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": false,
+   "role": "loup de Jon, évoqué"
+  }
  ],
  "facts": [
-  {"subject": "bran-stark", "type": "événement", "text": "Après trois jours passés dans la peau d'Eté, il revient à lui, faible et assoiffé, et dit avoir vu Winterfell en flammes et ses habitants tués.", "quote": "Trois jours"},
-  {"subject": "bran-stark", "type": "trait", "text": "Son troisième œil s'est ouvert dans les cryptes, et il peut désormais communier avec Eté quand il le veut.", "quote": "s’était finalement ouvert son troisième œil"},
-  {"subject": "bran-stark", "type": "rumeur", "text": "Selon Bran, il a une fois réussi à parler à Jon par l'intermédiaire de Fantôme, à moins qu'il ne l'ait rêvé.", "quote": "par l’intermédiaire de Fantôme, à s’entretenir avec Jon"},
-  {"subject": "bran-stark", "type": "trait", "text": "Dans les cryptes, il perçoit tout, même sans voir, grâce à son don de double vue.", "quote": "son don de double vue lui révéla tout en un éclair"},
-  {"subject": "bran-stark", "type": "statut", "text": "Estropié, il est porté dans une hotte sur le dos d'Hodor et se sent partagé entre sa vie d'infirme et ses rêves de loup.", "quote": "Bran le gamin, Bran le rompu."},
-  {"subject": "bran-stark", "type": "trait", "text": "Il porte l'épée forgée pour la tombe de l'oncle Brandon dont il tient le nom, bien qu'il sache ne pas pouvoir s'en servir.", "quote": "Bran celle faite pour son éponyme"},
-  {"subject": "bran-stark", "type": "événement", "text": "Après la mort annoncée de Luwin, il promet d'être fort ; il quitte ensuite Winterfell avec les Reed et Hodor.", "quote": "Je le serai"},
-  {"subject": "ete", "type": "événement", "text": "Pendant que Bran est en lui, Eté abat un orignac, défend sa proie contre un chat sauvage et impose sa suprématie à son frère au pelage noir.", "quote": "son frère eût signifié sa soumission"},
-  {"subject": "jojen-reed", "type": "trait", "text": "Il met Bran en garde : le loup a mangé, pas lui, et il faut se souvenir de qui l'on est.", "quote": "Le loup a mangé, rectifia Jojen, vous non."},
-  {"subject": "jojen-reed", "type": "statut", "text": "Il annonce que lui et sa sœur vont vers le nord et accompagnent Bran.", "quote": "Notre chemin va vers le nord"},
-  {"subject": "meera-reed", "type": "trait", "text": "Elle porte un bouclier et un trident, ainsi que l'épée de lord Rickard prise dans les cryptes, trop lourde pour elle.", "quote": "Meera s’était adjugé celle de lord Rickard"},
-  {"subject": "osha", "type": "trait", "text": "Elle redoute d'être reprise par « leur prince calmar », qui la ferait fouetter.", "quote": "Qu’y m’attrape, leur prince calmar, et c’est à coups de fouet qu’on me l’enlèvera du dos."},
-  {"subject": "osha", "type": "événement", "text": "Elle sort la première des cryptes, explore le château avec les autres, puis part avec Rickon par la porte de l'Est et la route royale.", "quote": "Moi, j’emmène Rickon."},
-  {"subject": "hodor", "type": "événement", "text": "Il force la lourde porte des cryptes, bloquée par des éboulis, en la soulevant de ses épaules.", "quote": "D’un coup d’épaule, Hodor acheva d’écarter la porte"},
-  {"subject": "rickon-stark", "type": "événement", "text": "Il réclame de rentrer à la maison, retrouve Broussaille puis part avec Osha, séparé de Bran.", "quote": "Je veux retrouver la maison !"},
-  {"subject": "mestre-luwin", "type": "statut", "text": "Mortellement blessé et couvert de sang, il refuse un brancard et dit qu'il va mourir.", "quote": "Je vais mourir, femme."},
-  {"subject": "mestre-luwin", "type": "événement", "text": "Il ordonne à Osha de séparer les princes, héritiers de Robb, et suggère Blancport et les Omble sans certitude.", "quote": "Les princes..., héritiers de Robb. Pas... pas ensemble..., tu entends ?"},
-  {"subject": "mestre-luwin", "type": "événement", "text": "Il dit avoir su, d'après les jambes, bien que les vêtements correspondissent.", "quote": "Les vêtements correspondaient bien, mais les muscles des jambes..."},
-  {"subject": "mestre-luwin", "type": "rumeur", "text": "Selon Luwin, Motte et Moat Cailin sont tombés, Quart Torrhen le sera sous peu, des Fer-nés tiennent le côté des Roches et le bâtard Bolton est à l'est.", "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."},
-  {"subject": "cley-cerwyn", "type": "rumeur", "text": "Selon Luwin, le petit Cerwyn est mort, de même que ser Rodrik, Leobald Tallhart et lady Corbois.", "quote": "Mort, le petit Cerwyn."},
-  {"subject": "ser-rodrik", "type": "rumeur", "text": "Selon Luwin, ser Rodrik est mort.", "quote": "Et ser Rodrik, Leobald Tallhart, lady Corbois..., morts, tous."},
-  {"subject": "eddard-stark", "type": "trait", "text": "Sa tombe, dans les cryptes, est surmontée d'une austère effigie de granit.", "quote": "son austère effigie de granit attendait lord Eddard"},
-  {"subject": "mikken", "type": "statut", "text": "Mort, il n'a plus forgé d'épées ; les Fer-nés tiennent l'armurerie du château.", "quote": "une fois Mikken mort et les Fer-nés maîtres de l’armurerie"},
-  {"subject": "tym-la-grele", "type": "statut", "text": "Mort dans la cour, défiguré d'un coup de hache.", "quote": "En dépit du coup de hache qui l’avait défiguré, Bran reconnut quelque part Tym-la-Grêle."},
-  {"subject": "lorren-le-noir", "type": "statut", "text": "Mort dans la cour, taillé en pièces, après avoir selon Osha pris plusieurs ennemis avec lui.", "quote": "En a pris plus d’un dans la mort, lui."},
-  {"subject": "hommes-de-fort-terreur", "type": "événement", "text": "Parmi les cadavres de la cour, Bran identifie un écusson rouge à l'écorché de Fort-Terreur.", "quote": "L’écorché de Fort-Terreur"},
-  {"subject": "theon-greyjoy", "type": "rumeur", "text": "Bran croit reconnaître Theon dans une figure carbonisée ; Osha le conteste, voyant des Fer-nés morts et un destrier noir criblé de flèches.", "quote": "C’est Theon, dit Bran sombrement."}
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Après trois jours passés dans la peau d'Eté, il revient à lui, faible et assoiffé, et dit avoir vu Winterfell en flammes et ses habitants tués.",
+   "quote": "Trois jours"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Son troisième œil s'est ouvert dans les cryptes, et il peut désormais communier avec Eté quand il le veut.",
+   "quote": "s’était finalement ouvert son troisième œil"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "rumeur",
+   "text": "Selon Bran, il a une fois réussi à parler à Jon par l'intermédiaire de Fantôme, à moins qu'il ne l'ait rêvé.",
+   "quote": "par l’intermédiaire de Fantôme, à s’entretenir avec Jon"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Dans les cryptes, il perçoit tout, même sans voir, grâce à son don de double vue.",
+   "quote": "son don de double vue lui révéla tout en un éclair"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Estropié, il est porté dans une hotte sur le dos d'Hodor et se sent partagé entre sa vie d'infirme et ses rêves de loup.",
+   "quote": "Bran le gamin, Bran le rompu."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il porte l'épée forgée pour la tombe de l'oncle Brandon dont il tient le nom, bien qu'il sache ne pas pouvoir s'en servir.",
+   "quote": "Bran celle faite pour son éponyme"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Après la mort annoncée de Luwin, il promet d'être fort ; il quitte ensuite Winterfell avec les Reed et Hodor.",
+   "quote": "Je le serai"
+  },
+  {
+   "subject": "ete",
+   "type": "événement",
+   "text": "Pendant que Bran est en lui, Eté abat un orignac, défend sa proie contre un chat sauvage et impose sa suprématie à son frère au pelage noir.",
+   "quote": "son frère eût signifié sa soumission"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "trait",
+   "text": "Il met Bran en garde : le loup a mangé, pas lui, et il faut se souvenir de qui l'on est.",
+   "quote": "Le loup a mangé, rectifia Jojen, vous non."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "statut",
+   "text": "Il annonce que lui et sa sœur vont vers le nord et accompagnent Bran.",
+   "quote": "Notre chemin va vers le nord"
+  },
+  {
+   "subject": "meera-reed",
+   "type": "trait",
+   "text": "Elle porte un bouclier et un trident, ainsi que l'épée de lord Rickard prise dans les cryptes, trop lourde pour elle.",
+   "quote": "Meera s’était adjugé celle de lord Rickard"
+  },
+  {
+   "subject": "osha",
+   "type": "trait",
+   "text": "Elle redoute d'être reprise par « leur prince calmar », qui la ferait fouetter.",
+   "quote": "Qu’y m’attrape, leur prince calmar, et c’est à coups de fouet qu’on me l’enlèvera du dos."
+  },
+  {
+   "subject": "osha",
+   "type": "événement",
+   "text": "Elle sort la première des cryptes, explore le château avec les autres, puis part avec Rickon par la porte de l'Est et la route royale.",
+   "quote": "Moi, j’emmène Rickon."
+  },
+  {
+   "subject": "hodor",
+   "type": "événement",
+   "text": "Il force la lourde porte des cryptes, bloquée par des éboulis, en la soulevant de ses épaules.",
+   "quote": "D’un coup d’épaule, Hodor acheva d’écarter la porte"
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "événement",
+   "text": "Il réclame de rentrer à la maison, retrouve Broussaille puis part avec Osha, séparé de Bran.",
+   "quote": "Je veux retrouver la maison !"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "statut",
+   "text": "Mortellement blessé et couvert de sang, il refuse un brancard et dit qu'il va mourir.",
+   "quote": "Je vais mourir, femme."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Il ordonne à Osha de séparer les princes, héritiers de Robb, et suggère Blancport et les Omble sans certitude.",
+   "quote": "Les princes..., héritiers de Robb. Pas... pas ensemble..., tu entends ?"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Il dit avoir su, d'après les jambes, bien que les vêtements correspondissent.",
+   "quote": "Les vêtements correspondaient bien, mais les muscles des jambes..."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "rumeur",
+   "text": "Selon Luwin, Motte et Moat Cailin sont tombés, Quart Torrhen le sera sous peu, des Fer-nés tiennent le côté des Roches et le bâtard Bolton est à l'est.",
+   "quote": "Tombés, Motte et Moat Cailin, Quart Torrhen sous peu."
+  },
+  {
+   "subject": "cley-cerwyn",
+   "type": "rumeur",
+   "text": "Selon Luwin, le petit Cerwyn est mort, de même que ser Rodrik, Leobald Tallhart et lady Corbois.",
+   "quote": "Mort, le petit Cerwyn."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "rumeur",
+   "text": "Selon Luwin, ser Rodrik est mort.",
+   "quote": "Et ser Rodrik, Leobald Tallhart, lady Corbois..., morts, tous."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Sa tombe, dans les cryptes, est surmontée d'une austère effigie de granit.",
+   "quote": "son austère effigie de granit attendait lord Eddard"
+  },
+  {
+   "subject": "mikken",
+   "type": "statut",
+   "text": "Mort, il n'a plus forgé d'épées ; les Fer-nés tiennent l'armurerie du château.",
+   "quote": "une fois Mikken mort et les Fer-nés maîtres de l’armurerie"
+  },
+  {
+   "subject": "tym-la-grele",
+   "type": "statut",
+   "text": "Mort dans la cour, défiguré d'un coup de hache.",
+   "quote": "En dépit du coup de hache qui l’avait défiguré, Bran reconnut quelque part Tym-la-Grêle."
+  },
+  {
+   "subject": "lorren-le-noir",
+   "type": "statut",
+   "text": "Mort dans la cour, taillé en pièces, après avoir selon Osha pris plusieurs ennemis avec lui.",
+   "quote": "En a pris plus d’un dans la mort, lui."
+  },
+  {
+   "subject": "hommes-de-fort-terreur",
+   "type": "événement",
+   "text": "Parmi les cadavres de la cour, Bran identifie un écusson rouge à l'écorché de Fort-Terreur.",
+   "quote": "L’écorché de Fort-Terreur"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "rumeur",
+   "text": "Bran croit reconnaître Theon dans une figure carbonisée ; Osha le conteste, voyant des Fer-nés morts et un destrier noir criblé de flèches.",
+   "quote": "C’est Theon, dit Bran sombrement."
+  }
  ],
  "houses": [
-  {"id": "bolton", "fact": "Parmi les morts de Winterfell figure un homme portant l'écusson de l'écorché, que Bran associe à Fort-Terreur.", "quote": "L’écorché de Fort-Terreur", "seat": "fort-terreur"},
-  {"id": "stark", "fact": "Les cryptes de Winterfell abritent les statues des seigneurs et des anciens rois du Nord de la maison Stark.", "quote": "tous étaient des Stark, et Bran connaissait par cœur l’histoire de chacun"},
-  {"id": "greyjoy", "fact": "Les Fer-nés sont devenus maîtres de l'armurerie de Winterfell.", "quote": "une fois Mikken mort et les Fer-nés maîtres de l’armurerie"}
+  {
+   "id": "bolton",
+   "fact": "Parmi les morts de Winterfell figure un homme portant l'écusson de l'écorché, que Bran associe à Fort-Terreur.",
+   "quote": "L’écorché de Fort-Terreur",
+   "seat": "fort-terreur"
+  },
+  {
+   "id": "stark",
+   "fact": "Les cryptes de Winterfell abritent les statues des seigneurs et des anciens rois du Nord de la maison Stark.",
+   "quote": "tous étaient des Stark, et Bran connaissait par cœur l’histoire de chacun"
+  },
+  {
+   "id": "greyjoy",
+   "fact": "Les Fer-nés sont devenus maîtres de l'armurerie de Winterfell.",
+   "quote": "une fois Mikken mort et les Fer-nés maîtres de l’armurerie"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Dans la fumée de la nuit, Bran, dans la peau du loup, voit une hydre ailée crachant des flammes qui disparaît aussitôt.", "quote": "une hydre aux ailes gigantesques et qui rugissait un torrent de flammes"}
+  {
+   "text": "Dans la fumée de la nuit, Bran, dans la peau du loup, voit une hydre ailée crachant des flammes qui disparaît aussitôt.",
+   "quote": "une hydre aux ailes gigantesques et qui rugissait un torrent de flammes"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Lord Eddard est le père de Bran.",
+   "quote": "s’était finalement ouvert son troisième œil"
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est le jeune frère de Bran.",
+   "quote": "s’était finalement ouvert son troisième œil"
+  },
+  {
+   "a": "jojen-reed",
+   "rel": "fratrie",
+   "b": "meera-reed",
+   "text": "Jojen est le frère de Meera.",
+   "quote": "Notre chemin va vers le nord"
+  }
+ ]
 }

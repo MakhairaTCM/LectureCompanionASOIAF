@@ -7,46 +7,220 @@
  "summary_short": "À l'entrée des Jumeaux, Arya et Clegane voient les cavaliers Frey et le château attaquer le camp de Robb. Clegane affirme que Robb et sa mère sont perdus ; Arya s'élance vers la porte et est frappée à la tête.",
  "summary": "Arya et Clegane atteignent les abords des Jumeaux quand la carriole s'enlise. Des cavaliers Frey en armure, armés de haches et portant des torches, sortent du château et se jettent sur le camp. Les tentes à festin prennent feu sous des flèches enflammées, et un loup hurle au loin. Les deux châteaux jouent la même chanson, que les brigands avaient chantée dans une brasserie. Trois cavaliers Frey les attaquent ; Clegane récupère son cheval et son heaume, et abat les trois assaillants. Il dit à Arya que son frère est mort et qu'elle ne sortira pas vivante du château si elle y entre. Arya refuse de fuir et court vers la porte pour retrouver sa mère, alors qu'on relève le pont-levis. Elle est frappée à l'arrière de la tête par une hache, et le chapitre s'achève là.",
  "locations": [
-  {"place_id": "camp-de-robb-aux-jumeaux", "name": "le camp devant les Jumeaux", "role": "principal", "precision": "zone", "quote": "Le camp était devenu un champ de bataille."},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "destination", "precision": "exacte", "quote": "Les tentes à festin se trouvaient derrière eux, désormais."}
+  {
+   "place_id": "camp-de-robb-aux-jumeaux",
+   "name": "le camp devant les Jumeaux",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Le camp était devenu un champ de bataille."
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Les tentes à festin se trouvaient derrière eux, désormais."
+  }
  ],
- "movement": {"character": "arya-stark", "from": "camp-de-robb-aux-jumeaux", "to": "les-jumeaux", "note": "Elle s'élance vers la porte des Jumeaux pour retrouver sa mère, pendant qu'on relève le pont-levis."},
+ "movement": {
+  "character": "arya-stark",
+  "from": "camp-de-robb-aux-jumeaux",
+  "to": "les-jumeaux",
+  "note": "Elle s'élance vers la porte des Jumeaux pour retrouver sa mère, pendant qu'on relève le pont-levis."
+ },
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, captive de Clegane, déguisée en fils de fermier"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane", "present": true, "role": "le Limier, combat les cavaliers Frey"},
-  {"id": "etranger-cheval", "name": "Étranger", "present": true, "role": "étalon de Clegane"},
-  {"id": "cavalier-frey-a-la-hache", "name": "le troisième cavalier", "present": true, "role": "Frey en surcot à deux tours, attaque Arya, tué par Clegane"},
-  {"id": "deux-autres-cavaliers-frey", "name": "deux autres cavaliers Frey", "present": true, "role": "attaquants tués par Clegane", "kind": "groupe"},
-  {"id": "cavaliers-frey-du-chateau", "name": "les cavaliers sortis du château", "present": true, "role": "colonne en armure avec torches et haches", "kind": "groupe"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère d'Arya, dans le château selon elle"},
-  {"id": "catelyn-stark", "name": "ma mère", "present": false, "role": "mère d'Arya, dans le château selon elle"},
-  {"id": "edmure", "name": "son oncle Edmure", "present": false, "role": "venu épouser une fille de lord Frey"},
-  {"id": "tom-sept-cordes", "name": "Tom des Sept", "present": false, "role": "chanteur de la bande de brigands"},
-  {"id": "mycah", "name": "Mycah", "present": false, "role": "garçon tué, évoqué par Arya"},
-  {"id": "syrio-forel", "name": "Syrio Forel", "present": false, "role": "ancien maître d'Arya, évoqué"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, captive de Clegane, déguisée en fils de fermier"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane",
+   "present": true,
+   "role": "le Limier, combat les cavaliers Frey"
+  },
+  {
+   "id": "etranger-cheval",
+   "name": "Étranger",
+   "present": true,
+   "role": "étalon de Clegane"
+  },
+  {
+   "id": "cavalier-frey-a-la-hache",
+   "name": "le troisième cavalier",
+   "present": true,
+   "role": "Frey en surcot à deux tours, attaque Arya, tué par Clegane"
+  },
+  {
+   "id": "deux-autres-cavaliers-frey",
+   "name": "deux autres cavaliers Frey",
+   "present": true,
+   "role": "attaquants tués par Clegane",
+   "kind": "groupe"
+  },
+  {
+   "id": "cavaliers-frey-du-chateau",
+   "name": "les cavaliers sortis du château",
+   "present": true,
+   "role": "colonne en armure avec torches et haches",
+   "kind": "groupe"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère d'Arya, dans le château selon elle"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "ma mère",
+   "present": false,
+   "role": "mère d'Arya, dans le château selon elle"
+  },
+  {
+   "id": "edmure",
+   "name": "son oncle Edmure",
+   "present": false,
+   "role": "venu épouser une fille de lord Frey"
+  },
+  {
+   "id": "tom-sept-cordes",
+   "name": "Tom des Sept",
+   "present": false,
+   "role": "chanteur de la bande de brigands"
+  },
+  {
+   "id": "mycah",
+   "name": "Mycah",
+   "present": false,
+   "role": "garçon tué, évoqué par Arya"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio Forel",
+   "present": false,
+   "role": "ancien maître d'Arya, évoqué"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "événement", "text": "Arya voit le château de Frey déverser des cavaliers armés de haches et le camp prendre feu ; elle ne comprend pas pourquoi les Frey attaquent, car ils étaient censés être des amis de Robb.", "quote": "Les Frey n'étaient-ils pas des amis de son frère ?"},
-  {"subject": "arya-stark", "type": "événement", "text": "Arya lance une pierre sur le troisième cavalier, qui ricoche sur son heaume, puis se protège derrière la carriole.", "quote": "lui décocha la pierre comme elle avait naguère décoché la pomme sauvage à Gendry"},
-  {"subject": "arya-stark", "type": "statut", "text": "Arya refuse de partir avec Clegane et court vers la porte des Jumeaux pour retrouver sa mère, puis ne court plus que pour sa propre survie.", "quote": "Pas pour son frère, désormais, ni même pour sa mère, mais pour elle-même."},
-  {"subject": "arya-stark", "type": "événement", "text": "Arya est frappée à l'arrière de la tête par une hache pendant sa course.", "quote": "C'est à l'arrière de la tête que l'atteignit la hache."},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Clegane coupe la longe d'Étranger, saute en selle et tue les trois cavaliers Frey qui les attaquaient, dont l'un avec une hache prise à un adversaire ; une maille apparaît sous sa blouse de paysan déchirée.", "quote": "D'un seul revers, Clegane trancha la longe d'Étranger et sauta sur son dos."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Clegane remet son heaume en forme de mufle de chien, qui lui donne l'allure d'un chien d'acier.", "quote": "il n'y eut plus, à la place de l'homme qui se trouvait jusqu'alors là, qu'un chien d'acier"},
-  {"subject": "sandor-clegane", "type": "statut", "text": "Clegane refuse de suivre Arya vers le château et veut fuir ; il lui dit qu'elle n'en sortira pas si elle y entre.", "quote": "Moi, je n'ai pas encore fini de vivre."},
-  {"subject": "robb-stark", "type": "rumeur", "text": "Selon Clegane, Robb est mort, puisque ses hommes sont massacrés.", "quote": "Tu te figures qu'ils massacreraient ses hommes et le laisseraient en vie ?"},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Clegane, la mère d'Arya est condamnée et seul son cadavre pourrait peut-être être embrassé.", "quote": "Ta mère, peut-être que Frey te permettra d'en embrasser le cadavre."},
-  {"subject": "cavaliers-frey-du-chateau", "type": "événement", "text": "Les cavaliers Frey sortent en colonne, en plates, un sur dix avec une torche, les autres avec des haches à long manche ; les tentes à festin et de nombreuses autres tentes brûlent, et des gens sont abattus pendant qu'ils courent.", "quote": "Hommes et bêtes étaient revêtus de plates, et un cavalier sur dix portait une torche."},
-  {"subject": "cavaliers-frey-du-chateau", "type": "événement", "text": "Le château lance aussi des barils de poix ou d'huile enflammés sur le camp avec une catapulte.", "quote": "Le château larguait sur le camp de la poix, de l'huile ou des trucs pareils."},
-  {"subject": "tom-sept-cordes", "type": "trait", "text": "Tom avait chanté aux brigands une chanson qu'Arya reconnaît maintenant : les deux châteaux jouent la même mélodie.", "quote": "Tom des Sept la leur avait chantée"},
-  {"subject": "cavalier-frey-a-la-hache", "type": "trait", "text": "Ce cavalier porte un surcot frappé de deux tours, ce qui indique qu'il est un Frey.", "quote": "un surcot frappé de deux tours indiquait à l'évidence qu'il était un Frey"}
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Arya voit le château de Frey déverser des cavaliers armés de haches et le camp prendre feu ; elle ne comprend pas pourquoi les Frey attaquent, car ils étaient censés être des amis de Robb.",
+   "quote": "Les Frey n'étaient-ils pas des amis de son frère ?"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Arya lance une pierre sur le troisième cavalier, qui ricoche sur son heaume, puis se protège derrière la carriole.",
+   "quote": "lui décocha la pierre comme elle avait naguère décoché la pomme sauvage à Gendry"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Arya refuse de partir avec Clegane et court vers la porte des Jumeaux pour retrouver sa mère, puis ne court plus que pour sa propre survie.",
+   "quote": "Pas pour son frère, désormais, ni même pour sa mère, mais pour elle-même."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Arya est frappée à l'arrière de la tête par une hache pendant sa course.",
+   "quote": "C'est à l'arrière de la tête que l'atteignit la hache."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Clegane coupe la longe d'Étranger, saute en selle et tue les trois cavaliers Frey qui les attaquaient, dont l'un avec une hache prise à un adversaire ; une maille apparaît sous sa blouse de paysan déchirée.",
+   "quote": "D'un seul revers, Clegane trancha la longe d'Étranger et sauta sur son dos."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Clegane remet son heaume en forme de mufle de chien, qui lui donne l'allure d'un chien d'acier.",
+   "quote": "il n'y eut plus, à la place de l'homme qui se trouvait jusqu'alors là, qu'un chien d'acier"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "Clegane refuse de suivre Arya vers le château et veut fuir ; il lui dit qu'elle n'en sortira pas si elle y entre.",
+   "quote": "Moi, je n'ai pas encore fini de vivre."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon Clegane, Robb est mort, puisque ses hommes sont massacrés.",
+   "quote": "Tu te figures qu'ils massacreraient ses hommes et le laisseraient en vie ?"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Clegane, la mère d'Arya est condamnée et seul son cadavre pourrait peut-être être embrassé.",
+   "quote": "Ta mère, peut-être que Frey te permettra d'en embrasser le cadavre."
+  },
+  {
+   "subject": "cavaliers-frey-du-chateau",
+   "type": "événement",
+   "text": "Les cavaliers Frey sortent en colonne, en plates, un sur dix avec une torche, les autres avec des haches à long manche ; les tentes à festin et de nombreuses autres tentes brûlent, et des gens sont abattus pendant qu'ils courent.",
+   "quote": "Hommes et bêtes étaient revêtus de plates, et un cavalier sur dix portait une torche."
+  },
+  {
+   "subject": "cavaliers-frey-du-chateau",
+   "type": "événement",
+   "text": "Le château lance aussi des barils de poix ou d'huile enflammés sur le camp avec une catapulte.",
+   "quote": "Le château larguait sur le camp de la poix, de l'huile ou des trucs pareils."
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "trait",
+   "text": "Tom avait chanté aux brigands une chanson qu'Arya reconnaît maintenant : les deux châteaux jouent la même mélodie.",
+   "quote": "Tom des Sept la leur avait chantée"
+  },
+  {
+   "subject": "cavalier-frey-a-la-hache",
+   "type": "trait",
+   "text": "Ce cavalier porte un surcot frappé de deux tours, ce qui indique qu'il est un Frey.",
+   "quote": "un surcot frappé de deux tours indiquait à l'évidence qu'il était un Frey"
+  }
  ],
  "houses": [
-  {"id": "frey", "fact": "Les Frey portent comme emblème deux tours sur leur surcot.", "quote": "un surcot frappé de deux tours indiquait à l'évidence qu'il était un Frey"}
+  {
+   "id": "frey",
+   "fact": "Les Frey portent comme emblème deux tours sur leur surcot.",
+   "quote": "un surcot frappé de deux tours indiquait à l'évidence qu'il était un Frey"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "La hache qui frappe Arya semble être celle que Clegane a prise à ses adversaires, encore visqueuse de cervelle.", "subjects": ["sandor-clegane", "arya-stark"], "evidence": ["B3C52"], "note": "Le texte ne nomme pas celui qui frappe."}
+  {
+   "text": "La hache qui frappe Arya semble être celle que Clegane a prise à ses adversaires, encore visqueuse de cervelle.",
+   "subjects": [
+    "arya-stark",
+    "sandor-clegane"
+   ],
+   "evidence": [
+    "B3C52"
+   ],
+   "note": "Le texte ne nomme pas celui qui frappe."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Robb est le frère d'Arya.",
+   "quote": "Pas pour son frère, désormais, ni même pour sa mère, mais pour elle-même."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Catelyn est la mère d'Arya.",
+   "quote": "Pas pour son frère, désormais, ni même pour sa mère, mais pour elle-même."
+  }
+ ]
 }

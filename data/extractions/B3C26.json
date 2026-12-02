@@ -7,110 +7,622 @@
  "summary_short": "La veille du franchissement du Mur, Jon renvoie Fantôme vers Châteaunoir, puis est interrogé par Styr le Magnar sur les patrouilles de la Garde de Nuit. Dans une grotte, Ygrid lui conte la légende du passage de Gorne sous le Mur.",
  "summary": "Dans la dernière nuit avant le franchissement du Mur, Jon monte sur une colline pour dire adieu à Fantôme, qu'il envoie vers Châteaunoir. Il songe à son rôle d'infiltré imposé par Qhorin Mimain, qui l'a conduit à partager la couche d'Ygrid, et à ses vœux qu'il peine à tenir. Appelé par Styr le Magnar, il est interrogé en présence de Jarl sur les patrouilles de la Garde, leurs mules, leurs horaires et leurs effectifs ; il donne des chiffres gonflés d'un tiers, et Jarl soupçonne un mensonge. Styr le menace de lui prendre la langue s'il lui ment. Jon rejoint ensuite Ygrid au fond de la caverne, où elle lui conte la légende de Gorne et de Gendel et d'un passage sous le Mur. Leurs ébats se poursuivent dans la grotte, et Ygrid lui explique les coutumes du peuple libre sur l'enlèvement des femmes. Elle dit enfin qu'elle voudrait ne jamais quitter cette grotte.",
  "locations": [
-  {"place_id": "caverne-du-peuple-libre", "name": "la caverne", "role": "principal", "precision": "zone", "note": "Faille rocheuse orientée au nord, donnant sur une vaste salle et des grottes plus profondes, entre Tour Ombreuse et Châteaunoir, au nord du Mur.", "quote": "L’entrée de la caverne n’était qu’une faille rocheuse tout juste assez large pour le passage d’un cheval"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "destination", "precision": "zone", "quote": "Au sud se distinguait, gigantesque et sombre, occultant les astres, la silhouette infinie du Mur."},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "quelque part entre Tour Ombreuse et Châteaunoir"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "destination", "precision": "exacte", "quote": "Il faut te rendre à Châteaunoir."},
-  {"place_id": "fort-levant", "name": "Fort Levant", "role": "mentionné", "precision": "exacte", "quote": "C’est à Fort Levant qu’on élève les mules"},
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing", "role": "souvenir", "precision": "exacte", "quote": "J’aurais dû essayer de tuer Mance Rayder sur le Poing"},
-  {"place_id": "vallee-de-la-laiteuse", "name": "la vallée de la Laiteuse", "role": "souvenir", "precision": "zone", "quote": "la vallée de la Laiteuse où Mance Rayder avait concentré son peuple"},
-  {"place_id": "crocgivre", "name": "les Crocgivre", "role": "mentionné", "precision": "zone", "quote": "pics les plus septentrionaux des Crocgivre"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "Mestre Luwin lui avait enseigné, tout gosse, à Winterfell, ses constellations"},
-  {"place_id": "l-arbre-blanc", "name": "l'Arbre blanc", "role": "mentionné", "precision": "exacte", "quote": "une femme de l’Arbre blanc"},
-  {"place_id": "passage-a-gorne", "name": "le Passage à Gorne", "role": "mentionné", "precision": "zone", "note": "Passage légendaire sous le Mur, selon Ygrid.", "quote": "Le Passage à Gorne."}
+  {
+   "place_id": "caverne-du-peuple-libre",
+   "name": "la caverne",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Faille rocheuse orientée au nord, donnant sur une vaste salle et des grottes plus profondes, entre Tour Ombreuse et Châteaunoir, au nord du Mur.",
+   "quote": "L’entrée de la caverne n’était qu’une faille rocheuse tout juste assez large pour le passage d’un cheval"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Au sud se distinguait, gigantesque et sombre, occultant les astres, la silhouette infinie du Mur."
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "quelque part entre Tour Ombreuse et Châteaunoir"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Il faut te rendre à Châteaunoir."
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort Levant",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "C’est à Fort Levant qu’on élève les mules"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "J’aurais dû essayer de tuer Mance Rayder sur le Poing"
+  },
+  {
+   "place_id": "vallee-de-la-laiteuse",
+   "name": "la vallée de la Laiteuse",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "la vallée de la Laiteuse où Mance Rayder avait concentré son peuple"
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "pics les plus septentrionaux des Crocgivre"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Mestre Luwin lui avait enseigné, tout gosse, à Winterfell, ses constellations"
+  },
+  {
+   "place_id": "l-arbre-blanc",
+   "name": "l'Arbre blanc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "une femme de l’Arbre blanc"
+  },
+  {
+   "place_id": "passage-a-gorne",
+   "name": "le Passage à Gorne",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "Passage légendaire sous le Mur, selon Ygrid.",
+   "quote": "Le Passage à Gorne."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, frère de la Garde infiltré chez les sauvageons"},
-  {"id": "ygrid", "name": "Ygrid", "present": true, "role": "sauvageonne qui s'est attachée à Jon"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon, renvoyé vers Châteaunoir"},
-  {"id": "styr-le-magnar", "name": "Styr, le Magnar", "present": true, "role": "chef des Thenns, codirige l'expédition"},
-  {"id": "jarl", "name": "Jarl", "present": true, "role": "chef sauvageon chargé de faire passer le Mur à l'expédition"},
-  {"id": "thenns", "name": "les Thenns", "present": true, "role": "guerriers d'élite sous Styr", "kind": "groupe"},
-  {"id": "thenn-messager", "name": "un malabar à heaume de bronze", "present": true, "role": "Thenn qui appelle Jon de la part du Magnar"},
-  {"id": "grigg-la-bique", "name": "Grigg la Bique", "present": true, "role": "sauvageon qui indique où est Ygrid"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "chef du peuple libre, évoqué"},
-  {"id": "quorin-halfhand", "name": "Qhorin Mimain", "present": false, "role": "a imposé à Jon son rôle d'infiltré"},
-  {"id": "orell", "name": "Orell", "present": false, "role": "sauvageon mort, tué par Jon"},
-  {"id": "val", "name": "Val", "present": false, "role": "sœur de Della"},
-  {"id": "della", "name": "Della", "present": false, "role": "reine de Mance Rayder"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "père de Jon, évoqué"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": false, "role": "a enseigné les constellations à Jon"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Jon, évoquée"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": false, "role": "comparé à Jon à Winterfell"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "conteuse de Winterfell, évoquée"},
-  {"id": "benjen-stark", "name": "son oncle Ben", "present": false, "role": "oncle de Jon, à l'origine d'une tactique de patrouille"},
-  {"id": "mormont", "name": "le lord commandant Mormont", "present": false, "role": "lord Commandant de la Garde"},
-  {"id": "qorgyle", "name": "le lord commandant Qorgyle", "present": false, "role": "ancien lord Commandant, évoqué"},
-  {"id": "arson-briseglace", "name": "Arson Briseglace", "present": false, "role": "sauvageon dont le tunnel fut muré, selon la légende"},
-  {"id": "eddison-tallett", "name": "Edd la Douleur", "present": false, "role": "frère noir, évoqué"},
-  {"id": "echalas", "name": "Échalas", "present": false, "role": "sauvageon du village d'Ygrid"},
-  {"id": "craster", "name": "Craster", "present": false, "role": "sauvageon dont le père serait un corbeau, selon Ygrid"},
-  {"id": "bael-le-barde", "name": "Baël le Barde", "present": false, "role": "barde légendaire cité par Ygrid"},
-  {"id": "gorne", "name": "Gorne", "present": false, "role": "roi d'au-delà-du-Mur il y a trois mille ans, selon Ygrid"},
-  {"id": "gendel", "name": "Gendel", "present": false, "role": "frère de Gorne, selon la légende"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, frère de la Garde infiltré chez les sauvageons"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": true,
+   "role": "sauvageonne qui s'est attachée à Jon"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon, renvoyé vers Châteaunoir"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "Styr, le Magnar",
+   "present": true,
+   "role": "chef des Thenns, codirige l'expédition"
+  },
+  {
+   "id": "jarl",
+   "name": "Jarl",
+   "present": true,
+   "role": "chef sauvageon chargé de faire passer le Mur à l'expédition"
+  },
+  {
+   "id": "thenns",
+   "name": "les Thenns",
+   "present": true,
+   "role": "guerriers d'élite sous Styr",
+   "kind": "groupe"
+  },
+  {
+   "id": "thenn-messager",
+   "name": "un malabar à heaume de bronze",
+   "present": true,
+   "role": "Thenn qui appelle Jon de la part du Magnar"
+  },
+  {
+   "id": "grigg-la-bique",
+   "name": "Grigg la Bique",
+   "present": true,
+   "role": "sauvageon qui indique où est Ygrid"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "chef du peuple libre, évoqué"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "a imposé à Jon son rôle d'infiltré"
+  },
+  {
+   "id": "orell",
+   "name": "Orell",
+   "present": false,
+   "role": "sauvageon mort, tué par Jon"
+  },
+  {
+   "id": "val",
+   "name": "Val",
+   "present": false,
+   "role": "sœur de Della"
+  },
+  {
+   "id": "della",
+   "name": "Della",
+   "present": false,
+   "role": "reine de Mance Rayder"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "père de Jon, évoqué"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "a enseigné les constellations à Jon"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Jon, évoquée"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "comparé à Jon à Winterfell"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse de Winterfell, évoquée"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "son oncle Ben",
+   "present": false,
+   "role": "oncle de Jon, à l'origine d'une tactique de patrouille"
+  },
+  {
+   "id": "mormont",
+   "name": "le lord commandant Mormont",
+   "present": false,
+   "role": "lord Commandant de la Garde"
+  },
+  {
+   "id": "qorgyle",
+   "name": "le lord commandant Qorgyle",
+   "present": false,
+   "role": "ancien lord Commandant, évoqué"
+  },
+  {
+   "id": "arson-briseglace",
+   "name": "Arson Briseglace",
+   "present": false,
+   "role": "sauvageon dont le tunnel fut muré, selon la légende"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Edd la Douleur",
+   "present": false,
+   "role": "frère noir, évoqué"
+  },
+  {
+   "id": "echalas",
+   "name": "Échalas",
+   "present": false,
+   "role": "sauvageon du village d'Ygrid"
+  },
+  {
+   "id": "craster",
+   "name": "Craster",
+   "present": false,
+   "role": "sauvageon dont le père serait un corbeau, selon Ygrid"
+  },
+  {
+   "id": "bael-le-barde",
+   "name": "Baël le Barde",
+   "present": false,
+   "role": "barde légendaire cité par Ygrid"
+  },
+  {
+   "id": "gorne",
+   "name": "Gorne",
+   "present": false,
+   "role": "roi d'au-delà-du-Mur il y a trois mille ans, selon Ygrid"
+  },
+  {
+   "id": "gendel",
+   "name": "Gendel",
+   "present": false,
+   "role": "frère de Gorne, selon la légende"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "statut", "text": "Il est parti du Poing avec Styr, Jarl et une centaine de Thenns ; surveillé en permanence, il ne peut s'échapper vers Châteaunoir.", "quote": "Jarl ne cessait de le tenir à l’œil."},
-  {"subject": "jon-snow", "type": "statut", "text": "Il annonce à Fantôme qu'ils passent le Mur le lendemain.", "quote": "Fantôme, reprit-il tout bas, nous passons demain."},
-  {"subject": "jon-snow", "type": "trait", "text": "Il se juge sans vraie place chez les Stark, simple bâtard sans mère de lord Eddard, et se demande s'il appartient encore à la Garde de Nuit.", "quote": "le bâtard sans mère de lord Eddard"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il regrette de ne pas avoir tenté de tuer Mance Rayder sur le Poing, comme l'aurait fait Qhorin Mimain.", "quote": "J’aurais dû essayer de tuer Mance Rayder sur le Poing"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il se persuade que sa liaison avec Ygrid n'est qu'un rôle nécessaire pour être cru, mais y prend du plaisir malgré ses vœux.", "quote": "Je tiens simplement le rôle que m’a imposé le Mimain."},
-  {"subject": "jon-snow", "type": "trait", "text": "Il était vierge avant Ygrid.", "quote": "taquina-t-elle, tu étais pucelle"},
-  {"subject": "jon-snow", "type": "trait", "text": "Les sauvageons le traitent de zoman, mais il ne sait pas se glisser dans la peau de son loup comme Orell le faisait avec son aigle ; il a une fois rêvé qu'il était Fantôme.", "quote": "Les sauvageons traitaient Snow de zoman."},
-  {"subject": "jon-snow", "type": "trait", "text": "Il porte au visage des cicatrices laissées par les serres de l'aigle, que Fantôme lèche.", "quote": "Sa langue rugueuse achoppait sur les cicatrices laissées par les serres de l’aigle."},
-  {"subject": "jon-snow", "type": "statut", "text": "Il craint d'être aussi pitoyable comme zoman que comme frère juré et comme espion, et se sait peut-être seul frère de la Garde sur quarante milles.", "quote": "Il ne devait pas y avoir d’autre frère sur quelque quarante milles que lui-même."},
-  {"subject": "jon-snow", "type": "statut", "text": "Interrogé par Styr, il décrit les patrouilles du Mur : équipes de quatre hommes avec deux ingénieurs sur des mules.", "quote": "Chaque équipe comprend quatre hommes, deux patrouilleurs et deux ingénieurs"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il dit à Styr qu'il n'y avait de garnison qu'à Fort Levant, Châteaunoir et Tour Ombreuse quand il a quitté le Mur.", "quote": "Il n’y avait de garnison qu’à Fort Levant, Châteaunoir et Tour Ombreuse quand j’ai quitté le Mur."},
-  {"subject": "jon-snow", "type": "événement", "text": "Il gonfle d'un tiers le nombre de corbeaux dans les trois forts, et refuse d'être traité de menteur.", "quote": "C’était grossir les effectifs d’un tiers."},
-  {"subject": "fantome", "type": "trait", "text": "Loup de neige qui ne hurle jamais, il aime se tenir sur les hauteurs et regarde les astres.", "quote": "Le loup de neige avait beau ne jamais hurler"},
-  {"subject": "fantome", "type": "événement", "text": "Jon lui ordonne de rejoindre Châteaunoir en suivant le Mur vers l'est ; il s'enfuit en courant.", "quote": "Le loup-garou se tortilla pour se dégager de l’étreinte, dressa les oreilles et, brusquement, prit sa course."},
-  {"subject": "ygrid", "type": "trait", "text": "Sauvageonne de dix-neuf ans, piqueuse, aux cheveux rouges baisés par le feu, très têtue.", "quote": "J’ai dix-neuf ans, je suis piqueuse et marquée par les baisers du feu."},
-  {"subject": "ygrid", "type": "événement", "text": "Selon elle, Jon l'a ravie en sautant de la montagne, en tuant Orell et en lui posant son couteau sur la gorge.", "quote": "T’as sauté de la montagne et tué Orell"},
-  {"subject": "ygrid", "type": "statut", "text": "Elle ne quitte guère Jon, jour et nuit.", "quote": "Et Ygrid ne le lâchait guère, jour et nuit."},
-  {"subject": "ygrid", "type": "rumeur", "text": "Selon elle, il existe un passage sous le Mur, au bout de centaines de grottes qui se rejoignent au fond des collines.", "quote": "Même qu’y a un passage sous votre Mur."},
-  {"subject": "ygrid", "type": "trait", "text": "Elle dit que chez le peuple libre, un vrai homme ravit une femme loin de chez lui pour renforcer son clan, et que coucher avec ses parents est maudit.", "quote": "Un homme, un vrai, ça ravit loin, pour renforcer son clan."},
-  {"subject": "ygrid", "type": "statut", "text": "Elle dit qu'elle voudrait ne jamais quitter la grotte.", "quote": "Je veux pas qu’on quitte cette grotte, jamais."},
-  {"subject": "styr-le-magnar", "type": "trait", "text": "Magnar de Thenn aux yeux gris glacial, il se targue d'être le dernier des Premiers Hommes et gouverne d'une main de fer.", "quote": "Le Magnar se targuait d’être le dernier des Premiers Hommes, et il gouvernait avec une main de fer."},
-  {"subject": "styr-le-magnar", "type": "statut", "text": "Il mène une centaine de Thenns, cinq fois plus que Jarl, et supporte mal le partage du commandement.", "quote": "Comme il menait une centaine de Thenns, soit cinq fois plus d’hommes que Jarl"},
-  {"subject": "styr-le-magnar", "type": "statut", "text": "Il menace de couper la langue de Jon s'il lui ment sur les corbeaux.", "quote": "Mens-moi, et j’aurai ta langue."},
-  {"subject": "styr-le-magnar", "type": "trait", "text": "Il vient d'une vallée de haute montagne des Crocgivre, cernée de Pieds Cornés, de géants, de troglodytes et de clans cannibales.", "quote": "pics les plus septentrionaux des Crocgivre"},
-  {"subject": "jarl", "type": "trait", "text": "Il a vingt ans au plus, participe aux raids depuis huit ans et a passé le Mur plus de dix fois, d'abord avec Alfyn Freux-buteur et le Chassieux, puis à la tête de sa propre bande.", "quote": "c’en faisait huit qu’il prenait part aux raids"},
-  {"subject": "jarl", "type": "relation", "text": "Mance l'a traité de toutou de Val, sœur de Della, sa reine, l'avouant ainsi comme beau-frère et délégué personnel.", "quote": "Mance Rayder l’avait en quelque sorte avoué pour beau-frère et pour délégué personnel"},
-  {"subject": "jarl", "type": "statut", "text": "Il est chargé de faire franchir le Mur à toute l'expédition.", "quote": "c’était au cadet, Jon le savait, qu’allait incomber la tâche de faire franchir le Mur à toute l’expédition"},
-  {"subject": "jarl", "type": "rumeur", "text": "Il soupçonne Jon de mentir sur le nombre de corbeaux ou d'inclure ceux perdus sur le Poing.", "quote": "Il ment, dit-il à Styr."},
-  {"subject": "thenns", "type": "trait", "text": "Ils s'assoient sur leurs heaumes de bronze arrondis et parlent la langue antique, avec de vagues rudiments de vernaculaire.", "quote": "Accoutumé à s’exprimer dans la langue antique, il ne possédait, comme la plupart des gens de sa tribu, que de vagues rudiments de vernaculaire."},
-  {"subject": "thenns", "type": "rumeur", "text": "Selon Ygrid, ce sont des guerriers féroces qui considèrent leur magnar comme un dieu.", "quote": "considéraient leur magnar comme un dieu"},
-  {"subject": "thenn-messager", "type": "événement", "text": "Il vient chercher Jon sur la colline de la part de Styr.", "quote": "viens. Magnar veut"},
-  {"subject": "grigg-la-bique", "type": "événement", "text": "Il indique à Jon qu'Ygrid a pris une torche et s'est dirigée vers le fond de la grotte.", "quote": "Elle a pris une torche et s’est tirée par là"},
-  {"subject": "mance-rayder", "type": "statut", "text": "Il a concentré son peuple dans la vallée de la Laiteuse et confié à Styr et Jarl la direction conjointe de l'expédition.", "quote": "Que Mance leur eût confié la direction conjointe des opérations"},
-  {"subject": "mance-rayder", "type": "trait", "text": "Il avait lancé à Jon la formule narquoise « Deux cœurs qui battent comme un seul ».", "quote": "Deux cœurs qui battent comme un seul."},
-  {"subject": "quorin-halfhand", "type": "relation", "text": "C'est lui qui a imposé à Jon son rôle d'infiltré.", "quote": "Je tiens simplement le rôle que m’a imposé le Mimain."},
-  {"subject": "orell", "type": "trait", "text": "Avant de mourir, il savait se glisser dans la peau de son aigle.", "quote": "Contrairement à ce qu’avait fait Orell avec l’aigle avant de mourir"},
-  {"subject": "val", "type": "relation", "text": "Elle est la sœur de Della, la reine de Mance.", "quote": "Val, sœur de Della, sa reine"},
-  {"subject": "della", "type": "relation", "text": "Elle est la reine de Mance Rayder et la sœur de Val.", "quote": "Val, sœur de Della, sa reine"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Jon croit que son père a trébuché une fois, oubliant son mariage en engendrant un fils.", "quote": "Père lui-même a trébuché une fois, lorsqu’oubliant son mariage il engendra un fils."},
-  {"subject": "mestre-luwin", "type": "événement", "text": "Il a enseigné à Jon, tout enfant, à Winterfell, les constellations et leurs maisons du ciel.", "quote": "Mestre Luwin lui avait enseigné, tout gosse, à Winterfell, ses constellations"},
-  {"subject": "arya-stark", "type": "relation", "text": "Jon se demande si elle est toujours sa sœur ; il la juge aussi têtue qu'Ygrid.", "quote": "Est-elle toujours ma sœur ?"},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Selon Jon, il n'avait pas plus de place que lui à Winterfell.", "quote": "sans plus de place à Winterfell que Theon Greyjoy"},
-  {"subject": "vieille-nan", "type": "trait", "text": "Jon se souvient d'elle régalant Bran d'histoires de monstres, quand Ygrid conte la sienne.", "quote": "Tu me fais penser à Vieille Nan, lorsqu’elle régalait Bran d’une histoire de monstres."},
-  {"subject": "benjen-stark", "type": "relation", "text": "Selon Jon, c'est son oncle Ben qui a lancé la tactique de patrouilles et d'occupations irrégulières destinée à ébranler l'ennemi.", "quote": "L’initiative de cette tactique revenait de fait à son oncle Ben."},
-  {"subject": "mormont", "type": "statut", "text": "Selon Jon, il préfère des départs de patrouille irréguliers, et envoie parfois de plus gros groupes occuper un château abandonné pendant une quinzaine de jours.", "quote": "Le lord commandant Mormont aime mieux, lui, jouer sur un rythme et des jours de départ irréguliers"},
-  {"subject": "qorgyle", "type": "rumeur", "text": "Jon dit avoir entendu qu'il envoyait des patrouilles de Châteaunoir à Fort Levant tous les trois jours et à Tour Ombreuse tous les deux jours, du temps où la Garde avait plus d'hommes.", "quote": "le lord commandant Qorgyle en dépêchait tous les trois jours de Châteaunoir à Fort Levant"},
-  {"subject": "arson-briseglace", "type": "événement", "text": "Il avait foré la moitié du Mur quand son tunnel fut découvert par des patrouilleurs de Fort-Nox, qui lui bloquèrent la retraite avec un mortier de neige, de glace et de pierre.", "quote": "lui bloquèrent tout bonnement la retraite avec un mortier de neige, de glace et de pierre"},
-  {"subject": "eddison-tallett", "type": "rumeur", "text": "Il répétait qu'en collant l'oreille contre le Mur on entend encore Arson grignoter la glace.", "quote": "on entendait toujours Arson grignoter la glace à la hache"},
-  {"subject": "echalas", "type": "événement", "text": "Il a cassé le bras d'un garçon qui venait ravir Ygrid ; Jon l'aime bien pour sa bonne bouille.", "quote": "Échalas y a cassé un bras et l’a fait déguerpir"},
-  {"subject": "craster", "type": "rumeur", "text": "Selon Ygrid, son père était un corbeau qui a ravi une femme de l'Arbre blanc puis est retourné derrière le Mur ; son sang est noir et porte de lourdes malédictions. Jon rappelle qu'il épouse ses filles.", "quote": "Craster est plus de votre espèce que de la nôtre."},
-  {"subject": "bael-le-barde", "type": "rumeur", "text": "Selon Ygrid, il a cueilli la rose de Winterfell.", "quote": "comment il avait cueilli la rose de Winterfell"},
-  {"subject": "gorne", "type": "rumeur", "text": "Selon Ygrid, il était roi d'au-delà-du-Mur il y a trois mille ans et menait, avec son frère Gendel, une armée du peuple libre par les grottes sous le Mur ; selon Jon, le roi du Nord le tua, avant que son fils ne l'abatte à son tour.", "quote": "son fils releva sa bannière et lui prit sa couronne avant d’abattre Gorne à son tour"},
-  {"subject": "gendel", "type": "rumeur", "text": "Selon Ygrid, il se fraya un passage à travers la Garde et ramena son peuple vers le nord, mais se perdit dans les grottes ; on n'a plus revu son peuple, dont les descendants sangloteraient encore sous les collines.", "quote": "On revit jamais le peuple de Gendel"}
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il est parti du Poing avec Styr, Jarl et une centaine de Thenns ; surveillé en permanence, il ne peut s'échapper vers Châteaunoir.",
+   "quote": "Jarl ne cessait de le tenir à l’œil."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il annonce à Fantôme qu'ils passent le Mur le lendemain.",
+   "quote": "Fantôme, reprit-il tout bas, nous passons demain."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il se juge sans vraie place chez les Stark, simple bâtard sans mère de lord Eddard, et se demande s'il appartient encore à la Garde de Nuit.",
+   "quote": "le bâtard sans mère de lord Eddard"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il regrette de ne pas avoir tenté de tuer Mance Rayder sur le Poing, comme l'aurait fait Qhorin Mimain.",
+   "quote": "J’aurais dû essayer de tuer Mance Rayder sur le Poing"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il se persuade que sa liaison avec Ygrid n'est qu'un rôle nécessaire pour être cru, mais y prend du plaisir malgré ses vœux.",
+   "quote": "Je tiens simplement le rôle que m’a imposé le Mimain."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il était vierge avant Ygrid.",
+   "quote": "taquina-t-elle, tu étais pucelle"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Les sauvageons le traitent de zoman, mais il ne sait pas se glisser dans la peau de son loup comme Orell le faisait avec son aigle ; il a une fois rêvé qu'il était Fantôme.",
+   "quote": "Les sauvageons traitaient Snow de zoman."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il porte au visage des cicatrices laissées par les serres de l'aigle, que Fantôme lèche.",
+   "quote": "Sa langue rugueuse achoppait sur les cicatrices laissées par les serres de l’aigle."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il craint d'être aussi pitoyable comme zoman que comme frère juré et comme espion, et se sait peut-être seul frère de la Garde sur quarante milles.",
+   "quote": "Il ne devait pas y avoir d’autre frère sur quelque quarante milles que lui-même."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Interrogé par Styr, il décrit les patrouilles du Mur : équipes de quatre hommes avec deux ingénieurs sur des mules.",
+   "quote": "Chaque équipe comprend quatre hommes, deux patrouilleurs et deux ingénieurs"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il dit à Styr qu'il n'y avait de garnison qu'à Fort Levant, Châteaunoir et Tour Ombreuse quand il a quitté le Mur.",
+   "quote": "Il n’y avait de garnison qu’à Fort Levant, Châteaunoir et Tour Ombreuse quand j’ai quitté le Mur."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il gonfle d'un tiers le nombre de corbeaux dans les trois forts, et refuse d'être traité de menteur.",
+   "quote": "C’était grossir les effectifs d’un tiers."
+  },
+  {
+   "subject": "fantome",
+   "type": "trait",
+   "text": "Loup de neige qui ne hurle jamais, il aime se tenir sur les hauteurs et regarde les astres.",
+   "quote": "Le loup de neige avait beau ne jamais hurler"
+  },
+  {
+   "subject": "fantome",
+   "type": "événement",
+   "text": "Jon lui ordonne de rejoindre Châteaunoir en suivant le Mur vers l'est ; il s'enfuit en courant.",
+   "quote": "Le loup-garou se tortilla pour se dégager de l’étreinte, dressa les oreilles et, brusquement, prit sa course."
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Sauvageonne de dix-neuf ans, piqueuse, aux cheveux rouges baisés par le feu, très têtue.",
+   "quote": "J’ai dix-neuf ans, je suis piqueuse et marquée par les baisers du feu."
+  },
+  {
+   "subject": "ygrid",
+   "type": "événement",
+   "text": "Selon elle, Jon l'a ravie en sautant de la montagne, en tuant Orell et en lui posant son couteau sur la gorge.",
+   "quote": "T’as sauté de la montagne et tué Orell"
+  },
+  {
+   "subject": "ygrid",
+   "type": "statut",
+   "text": "Elle ne quitte guère Jon, jour et nuit.",
+   "quote": "Et Ygrid ne le lâchait guère, jour et nuit."
+  },
+  {
+   "subject": "ygrid",
+   "type": "rumeur",
+   "text": "Selon elle, il existe un passage sous le Mur, au bout de centaines de grottes qui se rejoignent au fond des collines.",
+   "quote": "Même qu’y a un passage sous votre Mur."
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Elle dit que chez le peuple libre, un vrai homme ravit une femme loin de chez lui pour renforcer son clan, et que coucher avec ses parents est maudit.",
+   "quote": "Un homme, un vrai, ça ravit loin, pour renforcer son clan."
+  },
+  {
+   "subject": "ygrid",
+   "type": "statut",
+   "text": "Elle dit qu'elle voudrait ne jamais quitter la grotte.",
+   "quote": "Je veux pas qu’on quitte cette grotte, jamais."
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "trait",
+   "text": "Magnar de Thenn aux yeux gris glacial, il se targue d'être le dernier des Premiers Hommes et gouverne d'une main de fer.",
+   "quote": "Le Magnar se targuait d’être le dernier des Premiers Hommes, et il gouvernait avec une main de fer."
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "statut",
+   "text": "Il mène une centaine de Thenns, cinq fois plus que Jarl, et supporte mal le partage du commandement.",
+   "quote": "Comme il menait une centaine de Thenns, soit cinq fois plus d’hommes que Jarl"
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "statut",
+   "text": "Il menace de couper la langue de Jon s'il lui ment sur les corbeaux.",
+   "quote": "Mens-moi, et j’aurai ta langue."
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "trait",
+   "text": "Il vient d'une vallée de haute montagne des Crocgivre, cernée de Pieds Cornés, de géants, de troglodytes et de clans cannibales.",
+   "quote": "pics les plus septentrionaux des Crocgivre"
+  },
+  {
+   "subject": "jarl",
+   "type": "trait",
+   "text": "Il a vingt ans au plus, participe aux raids depuis huit ans et a passé le Mur plus de dix fois, d'abord avec Alfyn Freux-buteur et le Chassieux, puis à la tête de sa propre bande.",
+   "quote": "c’en faisait huit qu’il prenait part aux raids"
+  },
+  {
+   "subject": "jarl",
+   "type": "relation",
+   "text": "Mance l'a traité de toutou de Val, sœur de Della, sa reine, l'avouant ainsi comme beau-frère et délégué personnel.",
+   "quote": "Mance Rayder l’avait en quelque sorte avoué pour beau-frère et pour délégué personnel"
+  },
+  {
+   "subject": "jarl",
+   "type": "statut",
+   "text": "Il est chargé de faire franchir le Mur à toute l'expédition.",
+   "quote": "c’était au cadet, Jon le savait, qu’allait incomber la tâche de faire franchir le Mur à toute l’expédition"
+  },
+  {
+   "subject": "jarl",
+   "type": "rumeur",
+   "text": "Il soupçonne Jon de mentir sur le nombre de corbeaux ou d'inclure ceux perdus sur le Poing.",
+   "quote": "Il ment, dit-il à Styr."
+  },
+  {
+   "subject": "thenns",
+   "type": "trait",
+   "text": "Ils s'assoient sur leurs heaumes de bronze arrondis et parlent la langue antique, avec de vagues rudiments de vernaculaire.",
+   "quote": "Accoutumé à s’exprimer dans la langue antique, il ne possédait, comme la plupart des gens de sa tribu, que de vagues rudiments de vernaculaire."
+  },
+  {
+   "subject": "thenns",
+   "type": "rumeur",
+   "text": "Selon Ygrid, ce sont des guerriers féroces qui considèrent leur magnar comme un dieu.",
+   "quote": "considéraient leur magnar comme un dieu"
+  },
+  {
+   "subject": "thenn-messager",
+   "type": "événement",
+   "text": "Il vient chercher Jon sur la colline de la part de Styr.",
+   "quote": "viens. Magnar veut"
+  },
+  {
+   "subject": "grigg-la-bique",
+   "type": "événement",
+   "text": "Il indique à Jon qu'Ygrid a pris une torche et s'est dirigée vers le fond de la grotte.",
+   "quote": "Elle a pris une torche et s’est tirée par là"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "statut",
+   "text": "Il a concentré son peuple dans la vallée de la Laiteuse et confié à Styr et Jarl la direction conjointe de l'expédition.",
+   "quote": "Que Mance leur eût confié la direction conjointe des opérations"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "trait",
+   "text": "Il avait lancé à Jon la formule narquoise « Deux cœurs qui battent comme un seul ».",
+   "quote": "Deux cœurs qui battent comme un seul."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "relation",
+   "text": "C'est lui qui a imposé à Jon son rôle d'infiltré.",
+   "quote": "Je tiens simplement le rôle que m’a imposé le Mimain."
+  },
+  {
+   "subject": "orell",
+   "type": "trait",
+   "text": "Avant de mourir, il savait se glisser dans la peau de son aigle.",
+   "quote": "Contrairement à ce qu’avait fait Orell avec l’aigle avant de mourir"
+  },
+  {
+   "subject": "val",
+   "type": "relation",
+   "text": "Elle est la sœur de Della, la reine de Mance.",
+   "quote": "Val, sœur de Della, sa reine"
+  },
+  {
+   "subject": "della",
+   "type": "relation",
+   "text": "Elle est la reine de Mance Rayder et la sœur de Val.",
+   "quote": "Val, sœur de Della, sa reine"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Jon croit que son père a trébuché une fois, oubliant son mariage en engendrant un fils.",
+   "quote": "Père lui-même a trébuché une fois, lorsqu’oubliant son mariage il engendra un fils."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Il a enseigné à Jon, tout enfant, à Winterfell, les constellations et leurs maisons du ciel.",
+   "quote": "Mestre Luwin lui avait enseigné, tout gosse, à Winterfell, ses constellations"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "relation",
+   "text": "Jon se demande si elle est toujours sa sœur ; il la juge aussi têtue qu'Ygrid.",
+   "quote": "Est-elle toujours ma sœur ?"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Selon Jon, il n'avait pas plus de place que lui à Winterfell.",
+   "quote": "sans plus de place à Winterfell que Theon Greyjoy"
+  },
+  {
+   "subject": "vieille-nan",
+   "type": "trait",
+   "text": "Jon se souvient d'elle régalant Bran d'histoires de monstres, quand Ygrid conte la sienne.",
+   "quote": "Tu me fais penser à Vieille Nan, lorsqu’elle régalait Bran d’une histoire de monstres."
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "relation",
+   "text": "Selon Jon, c'est son oncle Ben qui a lancé la tactique de patrouilles et d'occupations irrégulières destinée à ébranler l'ennemi.",
+   "quote": "L’initiative de cette tactique revenait de fait à son oncle Ben."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Selon Jon, il préfère des départs de patrouille irréguliers, et envoie parfois de plus gros groupes occuper un château abandonné pendant une quinzaine de jours.",
+   "quote": "Le lord commandant Mormont aime mieux, lui, jouer sur un rythme et des jours de départ irréguliers"
+  },
+  {
+   "subject": "qorgyle",
+   "type": "rumeur",
+   "text": "Jon dit avoir entendu qu'il envoyait des patrouilles de Châteaunoir à Fort Levant tous les trois jours et à Tour Ombreuse tous les deux jours, du temps où la Garde avait plus d'hommes.",
+   "quote": "le lord commandant Qorgyle en dépêchait tous les trois jours de Châteaunoir à Fort Levant"
+  },
+  {
+   "subject": "arson-briseglace",
+   "type": "événement",
+   "text": "Il avait foré la moitié du Mur quand son tunnel fut découvert par des patrouilleurs de Fort-Nox, qui lui bloquèrent la retraite avec un mortier de neige, de glace et de pierre.",
+   "quote": "lui bloquèrent tout bonnement la retraite avec un mortier de neige, de glace et de pierre"
+  },
+  {
+   "subject": "eddison-tallett",
+   "type": "rumeur",
+   "text": "Il répétait qu'en collant l'oreille contre le Mur on entend encore Arson grignoter la glace.",
+   "quote": "on entendait toujours Arson grignoter la glace à la hache"
+  },
+  {
+   "subject": "echalas",
+   "type": "événement",
+   "text": "Il a cassé le bras d'un garçon qui venait ravir Ygrid ; Jon l'aime bien pour sa bonne bouille.",
+   "quote": "Échalas y a cassé un bras et l’a fait déguerpir"
+  },
+  {
+   "subject": "craster",
+   "type": "rumeur",
+   "text": "Selon Ygrid, son père était un corbeau qui a ravi une femme de l'Arbre blanc puis est retourné derrière le Mur ; son sang est noir et porte de lourdes malédictions. Jon rappelle qu'il épouse ses filles.",
+   "quote": "Craster est plus de votre espèce que de la nôtre."
+  },
+  {
+   "subject": "bael-le-barde",
+   "type": "rumeur",
+   "text": "Selon Ygrid, il a cueilli la rose de Winterfell.",
+   "quote": "comment il avait cueilli la rose de Winterfell"
+  },
+  {
+   "subject": "gorne",
+   "type": "rumeur",
+   "text": "Selon Ygrid, il était roi d'au-delà-du-Mur il y a trois mille ans et menait, avec son frère Gendel, une armée du peuple libre par les grottes sous le Mur ; selon Jon, le roi du Nord le tua, avant que son fils ne l'abatte à son tour.",
+   "quote": "son fils releva sa bannière et lui prit sa couronne avant d’abattre Gorne à son tour"
+  },
+  {
+   "subject": "gendel",
+   "type": "rumeur",
+   "text": "Selon Ygrid, il se fraya un passage à travers la Garde et ramena son peuple vers le nord, mais se perdit dans les grottes ; on n'a plus revu son peuple, dont les descendants sangloteraient encore sous les collines.",
+   "quote": "On revit jamais le peuple de Gendel"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Jon a rêvé une fois qu'il était Fantôme et voyait la vallée de la Laiteuse où Mance avait concentré son peuple ; ce rêve s'est avéré.", "quote": "que son regard plongeait dans la vallée de la Laiteuse où Mance Rayder avait concentré son peuple"},
-  {"text": "Selon Ygrid, quand le Voleur se trouve dans la Vierge de Lune, l'époque est propice à ravir une femme.", "quote": "l’époque était propice à qui se proposait de ravir une femme"}
+  {
+   "text": "Jon a rêvé une fois qu'il était Fantôme et voyait la vallée de la Laiteuse où Mance avait concentré son peuple ; ce rêve s'est avéré.",
+   "quote": "que son regard plongeait dans la vallée de la Laiteuse où Mance Rayder avait concentré son peuple"
+  },
+  {
+   "text": "Selon Ygrid, quand le Voleur se trouve dans la Vierge de Lune, l'époque est propice à ravir une femme.",
+   "quote": "l’époque était propice à qui se proposait de ravir une femme"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "val",
+   "rel": "fratrie",
+   "b": "della",
+   "text": "Val est la sœur de Della.",
+   "quote": "Val, sœur de Della, sa reine"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Jon est le bâtard de lord Eddard.",
+   "quote": "le bâtard sans mère de lord Eddard"
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Jon.",
+   "quote": "Est-elle toujours ma sœur ?"
+  },
+  {
+   "a": "gorne",
+   "rel": "fratrie",
+   "b": "gendel",
+   "rumeur": true,
+   "text": "Selon la légende, Gendel est le frère de Gorne.",
+   "quote": "On revit jamais le peuple de Gendel"
+  }
+ ]
 }

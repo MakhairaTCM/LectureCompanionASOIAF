@@ -7,88 +7,480 @@
  "summary_short": "Assiégé à Winterfell par ser Rodrik et les seigneurs du Nord, Theon retient une enfant en otage pour tenter de les faire reculer. Des hommes de Fort-Terreur surgissent, massacrent l'armée du Nord, puis se retournent contre la garnison.",
  "summary": "Mestre Luwin presse Theon de se rendre : son père ne lui enverra pas de secours et les hommes du Nord arrivent. Theon rassemble sa garnison, offre à chacun de partir ; seuls dix-sept Fer-nés restent à ses côtés, parmi lesquels Wex et Lorren. Du haut de la tour de guet, il compte un millier ou deux d'assiégeants sous les bannières Cerwyn, Tallhart, Manderly, Flint, Karstark et Corbois. Sorti seul parlementer, il reçoit l'ultimatum de ser Rodrik, puis menace de pendre Beth, la fille de Rodrik, qu'il fait montrer au haut de la porterie. Tourmenté, il tire à l'arc dans la cour ; Luwin lui conseille de prendre le noir, et il y songe. Soudain, des hommes portant l'écorché de Fort-Terreur attaquent l'armée de Rodrik par surprise. Leur chef jette devant les portes les corps de ser Rodrik, de Leobald Tallhart et de Cley Cerwyn, et se fait ouvrir. Il se révèle être Ramsay, le bâtard de Roose Bolton, qui se faisait passer pour Schlingue, et frappe Theon avant de saccager Winterfell avec ses hommes.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "quote": "Il gagna la porte à cheval et couronne en tête."},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "C’est parmi les ruines de Moat Cailin que se livrera la bataille pour le Nord."},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "Il ne s’intéresse qu’au Neck."},
-  {"place_id": "pyk", "name": "Pyk", "role": "mentionné", "precision": "exacte", "quote": "Ni de votre père, à Pyk."},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "entraîner les boutres de Père contre Port-Lannis"},
-  {"place_id": "blancport", "name": "Blancport", "role": "mentionné", "precision": "exacte", "quote": "trop lâche pour quitter Blancport"},
-  {"place_id": "bois-aux-loups", "name": "Bois-aux-Loups", "role": "mentionné", "precision": "zone", "quote": "ce n’était pas le matériau qui manquait dans le Bois-aux-Loups"},
-  {"place_id": "bois-aux-murmures", "name": "Bois-aux-Murmures", "role": "souvenir", "precision": "zone", "quote": "J’ai chevauché aux côtés de Robb Stark dans le Bois-aux-Murmures"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "File à Fort-Terreur"},
-  {"place_id": "motte-la-foret", "name": "Motte-la-Forêt", "role": "mentionné", "precision": "exacte", "quote": "les dix amenés par Asha de Motte-la-Forêt"},
-  {"place_id": "fort-levant", "name": "Fort-Levant", "role": "mentionné", "precision": "exacte", "quote": "Si je servais à Fort-Levant"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il gagna la porte à cheval et couronne en tête."
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "C’est parmi les ruines de Moat Cailin que se livrera la bataille pour le Nord."
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Il ne s’intéresse qu’au Neck."
+  },
+  {
+   "place_id": "pyk",
+   "name": "Pyk",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ni de votre père, à Pyk."
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "entraîner les boutres de Père contre Port-Lannis"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "trop lâche pour quitter Blancport"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "Bois-aux-Loups",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "ce n’était pas le matériau qui manquait dans le Bois-aux-Loups"
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "J’ai chevauché aux côtés de Robb Stark dans le Bois-aux-Murmures"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "File à Fort-Terreur"
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les dix amenés par Asha de Motte-la-Forêt"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort-Levant",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Si je servais à Fort-Levant"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "theon-greyjoy", "name": "Theon", "present": true, "role": "POV, prince de Winterfell"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "conseille à Theon de se rendre ou de prendre le noir"},
-  {"id": "lorren-le-noir", "name": "Lorren le Noir", "present": true, "role": "reste avec Theon"},
-  {"id": "wex", "name": "Wex", "present": true, "role": "premier à rester auprès de Theon"},
-  {"id": "kromm", "name": "Kromm", "present": true, "role": "annonce l'attaque des gens de Fort-Terreur"},
-  {"id": "rolf-le-rouge", "name": "Rolf le Rouge", "present": true, "role": "Fer-né resté, tué"},
-  {"id": "kenned-la-baleine", "name": "Kenned la Baleine", "present": true, "role": "Fer-né resté, tué"},
-  {"id": "ulf-la-teigne", "name": "Ulf la Teigne", "present": true, "role": "Fer-né resté, tué"},
-  {"id": "werlag", "name": "Werlag", "present": true, "role": "Fer-né resté"},
-  {"id": "tymor", "name": "Tymor", "present": true, "role": "Fer-né resté avec ses frères"},
-  {"id": "harrag", "name": "Harrag le Voleur-de-moutons", "present": true, "role": "Fer-né resté"},
-  {"id": "urzen", "name": "Urzen", "present": true, "role": "garde qui refuse de rester"},
-  {"id": "stygg", "name": "Stygg", "present": true, "role": "refuse de rester, honteux"},
-  {"id": "dykk-harloi", "name": "Dykk Harloi", "present": true, "role": "garde présent au rassemblement"},
-  {"id": "endehar", "name": "Endehar", "present": true, "role": "garde blond présent au rassemblement"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "gouverneur de Winterfell, mène l'armée du Nord"},
-  {"id": "cley-cerwyn", "name": "Cley Cerwyn", "present": true, "role": "héraut puis seigneur tué"},
-  {"id": "leobald-tallhart", "name": "Leobald Tallhart", "present": false, "role": "tué devant Winterfell"},
-  {"id": "lord-manderly", "name": "lord Manderly", "present": false, "role": "resté à Blancport"},
-  {"id": "beth-cassel", "name": "Beth Cassel", "present": true, "role": "fille de ser Rodrik, otage"},
-  {"id": "ramsay", "name": "Ramsay", "present": true, "role": "bâtard de Roose Bolton, se faisait passer pour Schlingue"},
-  {"id": "roose-bolton", "name": "lord Bolton", "present": false, "role": "père de Ramsay"},
-  {"id": "palla", "name": "Palla", "present": false, "role": "femme que Ramsay refuse"},
-  {"id": "kyra", "name": "Kyra", "present": false, "role": "dont Ramsay exige la possession"},
-  {"id": "asha", "name": "Asha", "present": false, "role": "sœur de Theon, partie"},
-  {"id": "balon-greyjoy", "name": "Balon Greyjoy", "present": false, "role": "père de Theon, silencieux"},
-  {"id": "gens-de-winterfell", "name": "les gens de Winterfell", "present": true, "role": "serviteurs hostiles à Theon", "kind": "groupe"},
-  {"id": "gage", "name": "Gage", "present": true, "role": "cuisinier hostile"}
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": true,
+   "role": "POV, prince de Winterfell"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "conseille à Theon de se rendre ou de prendre le noir"
+  },
+  {
+   "id": "lorren-le-noir",
+   "name": "Lorren le Noir",
+   "present": true,
+   "role": "reste avec Theon"
+  },
+  {
+   "id": "wex",
+   "name": "Wex",
+   "present": true,
+   "role": "premier à rester auprès de Theon"
+  },
+  {
+   "id": "kromm",
+   "name": "Kromm",
+   "present": true,
+   "role": "annonce l'attaque des gens de Fort-Terreur"
+  },
+  {
+   "id": "rolf-le-rouge",
+   "name": "Rolf le Rouge",
+   "present": true,
+   "role": "Fer-né resté, tué"
+  },
+  {
+   "id": "kenned-la-baleine",
+   "name": "Kenned la Baleine",
+   "present": true,
+   "role": "Fer-né resté, tué"
+  },
+  {
+   "id": "ulf-la-teigne",
+   "name": "Ulf la Teigne",
+   "present": true,
+   "role": "Fer-né resté, tué"
+  },
+  {
+   "id": "werlag",
+   "name": "Werlag",
+   "present": true,
+   "role": "Fer-né resté"
+  },
+  {
+   "id": "tymor",
+   "name": "Tymor",
+   "present": true,
+   "role": "Fer-né resté avec ses frères"
+  },
+  {
+   "id": "harrag",
+   "name": "Harrag le Voleur-de-moutons",
+   "present": true,
+   "role": "Fer-né resté"
+  },
+  {
+   "id": "urzen",
+   "name": "Urzen",
+   "present": true,
+   "role": "garde qui refuse de rester"
+  },
+  {
+   "id": "stygg",
+   "name": "Stygg",
+   "present": true,
+   "role": "refuse de rester, honteux"
+  },
+  {
+   "id": "dykk-harloi",
+   "name": "Dykk Harloi",
+   "present": true,
+   "role": "garde présent au rassemblement"
+  },
+  {
+   "id": "endehar",
+   "name": "Endehar",
+   "present": true,
+   "role": "garde blond présent au rassemblement"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "gouverneur de Winterfell, mène l'armée du Nord"
+  },
+  {
+   "id": "cley-cerwyn",
+   "name": "Cley Cerwyn",
+   "present": true,
+   "role": "héraut puis seigneur tué"
+  },
+  {
+   "id": "leobald-tallhart",
+   "name": "Leobald Tallhart",
+   "present": false,
+   "role": "tué devant Winterfell"
+  },
+  {
+   "id": "lord-manderly",
+   "name": "lord Manderly",
+   "present": false,
+   "role": "resté à Blancport"
+  },
+  {
+   "id": "beth-cassel",
+   "name": "Beth Cassel",
+   "present": true,
+   "role": "fille de ser Rodrik, otage"
+  },
+  {
+   "id": "ramsay",
+   "name": "Ramsay",
+   "present": true,
+   "role": "bâtard de Roose Bolton, se faisait passer pour Schlingue"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "lord Bolton",
+   "present": false,
+   "role": "père de Ramsay"
+  },
+  {
+   "id": "palla",
+   "name": "Palla",
+   "present": false,
+   "role": "femme que Ramsay refuse"
+  },
+  {
+   "id": "kyra",
+   "name": "Kyra",
+   "present": false,
+   "role": "dont Ramsay exige la possession"
+  },
+  {
+   "id": "asha",
+   "name": "Asha",
+   "present": false,
+   "role": "sœur de Theon, partie"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Balon Greyjoy",
+   "present": false,
+   "role": "père de Theon, silencieux"
+  },
+  {
+   "id": "gens-de-winterfell",
+   "name": "les gens de Winterfell",
+   "present": true,
+   "role": "serviteurs hostiles à Theon",
+   "kind": "groupe"
+  },
+  {
+   "id": "gage",
+   "name": "Gage",
+   "present": true,
+   "role": "cuisinier hostile"
+  }
  ],
  "facts": [
-  {"subject": "theon-greyjoy", "type": "statut", "text": "Il ne reçoit aucune réponse de son oncle ni de son père ; assiégé, il refuse la reddition conseillée par Luwin.", "quote": "Pas de réponse de mon oncle ?"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Il offre à ses hommes de partir avant l'arrivée des gens du Nord ; seuls dix-sept, avec Wex et Lorren, restent, tandis que les dix hommes d'Asha, Urzen et Stygg s'en vont.", "quote": "Dix-sept en tout et pour tout."},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Il parlemente seul avec ser Rodrik, refuse de rendre Winterfell et propose le serment à Balon Greyjoy comme roi ; il se déclare Greyjoy de Pyk.", "quote": "La casaque où m’emmaillota mon père était frappée d’une seiche, pas d’un loup-garou."},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Il menace de pendre Beth Cassel si l'armée n'a pas levé le siège au coucher du soleil, puis un nouvel otage chaque jour.", "quote": "Si votre armée assiège encore ma porte au coucher du soleil, je fais pendre Beth"},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Tourmenté, il rumine l'injustice de sa situation et s'épuise à tirer à l'arc dans l'ancienne cour ; il évoque le temps où il chevauchait avec Robb.", "quote": "J’ai chevauché aux côtés de Robb Stark dans le Bois-aux-Murmures"},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Il rêve un instant de prendre le noir, sur le conseil de Luwin, avant d'être interrompu par l'annonce du combat.", "quote": "Frère de la Garde de Nuit. Cela signifiait ni couronne ni fils ni femme"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Frappé au visage par Ramsay, la pommette brisée, il perd connaissance pendant que les hommes de Fort-Terreur investissent Winterfell.", "quote": "il entendit sa pommette se pulvériser"},
-  {"subject": "mestre-luwin", "type": "relation", "text": "Il rappelle à Theon qu'il lui a enseigné et lui conseille de se rendre, car son ordre sert le royaume et Winterfell ; il lui propose de prendre le noir.", "quote": "Mon ordre sert."},
-  {"subject": "mestre-luwin", "type": "événement", "text": "Il est tué par un chevalier monté pendant le sac de Winterfell, alors qu'il tentait de rejoindre Theon.", "quote": "un chevalier monté lui planter une pique entre les épaules"},
-  {"subject": "lorren-le-noir", "type": "trait", "text": "Il conseille de chasser les gens de Winterfell, propose de mourir hache en main sur le pont-levis et juge la hart nécessaire malgré son mépris.", "quote": "Seul le sang peut laver le sang"},
-  {"subject": "wex", "type": "statut", "text": "Il est le premier à passer la ligne tracée par Theon et reste à ses côtés.", "quote": "Wex fut le premier à franchir la ligne."},
-  {"subject": "ser-rodrik", "type": "statut", "text": "Il amène près de deux mille hommes contre Winterfell, exige que Theon rende le château et se livre à la justice du roi, et cède à regret devant la menace contre sa fille.", "quote": "Deux choses. Winterfell et ta peau."},
-  {"subject": "ser-rodrik", "type": "événement", "text": "Il est tué par les hommes de Fort-Terreur après avoir pris leur chef pour un allié ; son corps est jeté devant les portes avec ceux de Leobald Tallhart et de Cley Cerwyn.", "quote": "Le vieux gouverneur, dit Lorren le Noir."},
-  {"subject": "ser-rodrik", "type": "relation", "text": "Beth, sa fille, est le dernier de son sang ; il offre de prendre sa place comme otage, ce que Theon refuse.", "quote": "Laissez-moi prendre la place de ma fille."},
-  {"subject": "cley-cerwyn", "type": "événement", "text": "Héraut sous une bannière blanche, il se joint à ser Rodrik pour parlementer, puis est tué, l'œil crevé d'une flèche.", "quote": "Une flèche avait crevé l’œil du jeune lord"},
-  {"subject": "leobald-tallhart", "type": "événement", "text": "Il est tué, son corps jeté devant les portes de Winterfell par les hommes de Fort-Terreur.", "quote": "Ainsi que Leobald Tallhart et Cley Cerwyn."},
-  {"subject": "beth-cassel", "type": "événement", "text": "Fillette de ser Rodrik, elle est exposée au haut de la porterie, la hart au cou, entre les deux têtes d'enfants empalées.", "quote": "entre eux se tenait, hart au col, Beth Cassel, en larmes"},
-  {"subject": "ramsay", "type": "statut", "text": "Chef des hommes de Fort-Terreur, en heaume et armure écorchés et manteau rose pâle, il est le fils de lord Bolton et affirme avoir ramené trois fois plus d'hommes que promis, de la garnison de son père.", "quote": "la garnison de mon propre père"},
-  {"subject": "ramsay", "type": "trait", "text": "Il avoue avoir trompé ser Rodrik en lui serrant la main, tué sans émoi un serviteur, et s'être fait passer pour Schlingue pour éviter la corde ; il dit que sa femme l'appelait Snow et qu'il se dit Bolton.", "quote": "Snow, m’appelait ma femme avant de se ronger les doigts, mais je dis Bolton."},
-  {"subject": "ramsay", "type": "événement", "text": "Il refuse Palla, réclame Kyra à la place, frappe Theon qui proteste, puis ordonne de sauver les Frey et de tout brûler.", "quote": "Sauvez-moi les Frey ! brailla le Bâtard"},
-  {"subject": "ramsay", "type": "statut", "text": "Il a perdu vingt ou trente hommes dans l'assaut contre l'armée du Nord.", "quote": "Vingt ou trente."},
-  {"subject": "lord-manderly", "type": "statut", "text": "Il n'a pas osé quitter Blancport, selon Ramsay.", "quote": "Si ce gros porc de lord Manderly n’avait été trop lâche pour quitter Blancport"},
-  {"subject": "gens-de-winterfell", "type": "trait", "text": "Les serviteurs du château haïssent Theon sous leurs airs maussades, et Lorren craint qu'ils ne se retournent contre sa garnison au début des combats.", "quote": "Les gens du château se retourneront contre nous dès le début des combats."}
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "Il ne reçoit aucune réponse de son oncle ni de son père ; assiégé, il refuse la reddition conseillée par Luwin.",
+   "quote": "Pas de réponse de mon oncle ?"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Il offre à ses hommes de partir avant l'arrivée des gens du Nord ; seuls dix-sept, avec Wex et Lorren, restent, tandis que les dix hommes d'Asha, Urzen et Stygg s'en vont.",
+   "quote": "Dix-sept en tout et pour tout."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Il parlemente seul avec ser Rodrik, refuse de rendre Winterfell et propose le serment à Balon Greyjoy comme roi ; il se déclare Greyjoy de Pyk.",
+   "quote": "La casaque où m’emmaillota mon père était frappée d’une seiche, pas d’un loup-garou."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Il menace de pendre Beth Cassel si l'armée n'a pas levé le siège au coucher du soleil, puis un nouvel otage chaque jour.",
+   "quote": "Si votre armée assiège encore ma porte au coucher du soleil, je fais pendre Beth"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Tourmenté, il rumine l'injustice de sa situation et s'épuise à tirer à l'arc dans l'ancienne cour ; il évoque le temps où il chevauchait avec Robb.",
+   "quote": "J’ai chevauché aux côtés de Robb Stark dans le Bois-aux-Murmures"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Il rêve un instant de prendre le noir, sur le conseil de Luwin, avant d'être interrompu par l'annonce du combat.",
+   "quote": "Frère de la Garde de Nuit. Cela signifiait ni couronne ni fils ni femme"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Frappé au visage par Ramsay, la pommette brisée, il perd connaissance pendant que les hommes de Fort-Terreur investissent Winterfell.",
+   "quote": "il entendit sa pommette se pulvériser"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "relation",
+   "text": "Il rappelle à Theon qu'il lui a enseigné et lui conseille de se rendre, car son ordre sert le royaume et Winterfell ; il lui propose de prendre le noir.",
+   "quote": "Mon ordre sert."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Il est tué par un chevalier monté pendant le sac de Winterfell, alors qu'il tentait de rejoindre Theon.",
+   "quote": "un chevalier monté lui planter une pique entre les épaules"
+  },
+  {
+   "subject": "lorren-le-noir",
+   "type": "trait",
+   "text": "Il conseille de chasser les gens de Winterfell, propose de mourir hache en main sur le pont-levis et juge la hart nécessaire malgré son mépris.",
+   "quote": "Seul le sang peut laver le sang"
+  },
+  {
+   "subject": "wex",
+   "type": "statut",
+   "text": "Il est le premier à passer la ligne tracée par Theon et reste à ses côtés.",
+   "quote": "Wex fut le premier à franchir la ligne."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "statut",
+   "text": "Il amène près de deux mille hommes contre Winterfell, exige que Theon rende le château et se livre à la justice du roi, et cède à regret devant la menace contre sa fille.",
+   "quote": "Deux choses. Winterfell et ta peau."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "Il est tué par les hommes de Fort-Terreur après avoir pris leur chef pour un allié ; son corps est jeté devant les portes avec ceux de Leobald Tallhart et de Cley Cerwyn.",
+   "quote": "Le vieux gouverneur, dit Lorren le Noir."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "relation",
+   "text": "Beth, sa fille, est le dernier de son sang ; il offre de prendre sa place comme otage, ce que Theon refuse.",
+   "quote": "Laissez-moi prendre la place de ma fille."
+  },
+  {
+   "subject": "cley-cerwyn",
+   "type": "événement",
+   "text": "Héraut sous une bannière blanche, il se joint à ser Rodrik pour parlementer, puis est tué, l'œil crevé d'une flèche.",
+   "quote": "Une flèche avait crevé l’œil du jeune lord"
+  },
+  {
+   "subject": "leobald-tallhart",
+   "type": "événement",
+   "text": "Il est tué, son corps jeté devant les portes de Winterfell par les hommes de Fort-Terreur.",
+   "quote": "Ainsi que Leobald Tallhart et Cley Cerwyn."
+  },
+  {
+   "subject": "beth-cassel",
+   "type": "événement",
+   "text": "Fillette de ser Rodrik, elle est exposée au haut de la porterie, la hart au cou, entre les deux têtes d'enfants empalées.",
+   "quote": "entre eux se tenait, hart au col, Beth Cassel, en larmes"
+  },
+  {
+   "subject": "ramsay",
+   "type": "statut",
+   "text": "Chef des hommes de Fort-Terreur, en heaume et armure écorchés et manteau rose pâle, il est le fils de lord Bolton et affirme avoir ramené trois fois plus d'hommes que promis, de la garnison de son père.",
+   "quote": "la garnison de mon propre père"
+  },
+  {
+   "subject": "ramsay",
+   "type": "trait",
+   "text": "Il avoue avoir trompé ser Rodrik en lui serrant la main, tué sans émoi un serviteur, et s'être fait passer pour Schlingue pour éviter la corde ; il dit que sa femme l'appelait Snow et qu'il se dit Bolton.",
+   "quote": "Snow, m’appelait ma femme avant de se ronger les doigts, mais je dis Bolton."
+  },
+  {
+   "subject": "ramsay",
+   "type": "événement",
+   "text": "Il refuse Palla, réclame Kyra à la place, frappe Theon qui proteste, puis ordonne de sauver les Frey et de tout brûler.",
+   "quote": "Sauvez-moi les Frey ! brailla le Bâtard"
+  },
+  {
+   "subject": "ramsay",
+   "type": "statut",
+   "text": "Il a perdu vingt ou trente hommes dans l'assaut contre l'armée du Nord.",
+   "quote": "Vingt ou trente."
+  },
+  {
+   "subject": "lord-manderly",
+   "type": "statut",
+   "text": "Il n'a pas osé quitter Blancport, selon Ramsay.",
+   "quote": "Si ce gros porc de lord Manderly n’avait été trop lâche pour quitter Blancport"
+  },
+  {
+   "subject": "gens-de-winterfell",
+   "type": "trait",
+   "text": "Les serviteurs du château haïssent Theon sous leurs airs maussades, et Lorren craint qu'ils ne se retournent contre sa garnison au début des combats.",
+   "quote": "Les gens du château se retourneront contre nous dès le début des combats."
+  }
  ],
  "houses": [
-  {"id": "bolton", "fact": "Les hommes de Fort-Terreur portent l'écorché sur leur bannière et sur le heaume de leur chef.", "quote": "L’écorché de Fort-Terreur.", "seat": "fort-terreur"},
-  {"id": "cerwyn", "fact": "La hache de guerre Cerwyn flotte parmi les bannières des assiégeants.", "quote": "De tous côtés flottait gaillardement la hache de guerre Cerwyn"},
-  {"id": "tallhart", "fact": "L'arbre Tallhart flotte parmi les bannières du Nord.", "quote": "ainsi que l’arbre Tallhart"},
-  {"id": "manderly", "fact": "Le triton de Blancport est l'emblème des chevaliers Manderly.", "quote": "la bannière au triton Manderly"},
-  {"id": "greyjoy", "fact": "Un Greyjoy de Pyk porte une seiche sur sa casaque.", "quote": "La casaque où m’emmaillota mon père était frappée d’une seiche"},
-  {"id": "stark", "fact": "La bannière au loup-garou Stark est brandie par Cley Cerwyn aux côtés de ser Rodrik.", "quote": "la bannière au loup-garou Stark"},
-  {"id": "corbois", "fact": "L'orignac Corbois figure parmi les emblèmes du Nord.", "quote": "l’orignac Corbois"}
+  {
+   "id": "bolton",
+   "fact": "Les hommes de Fort-Terreur portent l'écorché sur leur bannière et sur le heaume de leur chef.",
+   "quote": "L’écorché de Fort-Terreur.",
+   "seat": "fort-terreur"
+  },
+  {
+   "id": "cerwyn",
+   "fact": "La hache de guerre Cerwyn flotte parmi les bannières des assiégeants.",
+   "quote": "De tous côtés flottait gaillardement la hache de guerre Cerwyn"
+  },
+  {
+   "id": "tallhart",
+   "fact": "L'arbre Tallhart flotte parmi les bannières du Nord.",
+   "quote": "ainsi que l’arbre Tallhart"
+  },
+  {
+   "id": "manderly",
+   "fact": "Le triton de Blancport est l'emblème des chevaliers Manderly.",
+   "quote": "la bannière au triton Manderly"
+  },
+  {
+   "id": "greyjoy",
+   "fact": "Un Greyjoy de Pyk porte une seiche sur sa casaque.",
+   "quote": "La casaque où m’emmaillota mon père était frappée d’une seiche"
+  },
+  {
+   "id": "stark",
+   "fact": "La bannière au loup-garou Stark est brandie par Cley Cerwyn aux côtés de ser Rodrik.",
+   "quote": "la bannière au loup-garou Stark"
+  },
+  {
+   "id": "corbois",
+   "fact": "L'orignac Corbois figure parmi les emblèmes du Nord.",
+   "quote": "l’orignac Corbois"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
  "identity_links": [
-  {"from": "schlingue", "to": "ramsay", "text": "L'homme que Theon connaissait sous le nom de Schlingue se révèle être Ramsay, le bâtard de Roose Bolton, qui avait endossé les vêtements d'un serviteur ; le véritable Schlingue est mort.", "quote": "Snow, m’appelait ma femme avant de se ronger les doigts, mais je dis Bolton."},
-  {"from": "batard-de-bolton", "to": "ramsay", "text": "Le Bâtard de Fort-Terreur qui frappe Theon se nomme Ramsay, dit Snow, qui se dit Bolton.", "quote": "Snow, m’appelait ma femme avant de se ronger les doigts, mais je dis Bolton."}
+  {
+   "from": "schlingue",
+   "to": "ramsay",
+   "text": "L'homme que Theon connaissait sous le nom de Schlingue se révèle être Ramsay, le bâtard de Roose Bolton, qui avait endossé les vêtements d'un serviteur ; le véritable Schlingue est mort.",
+   "quote": "Snow, m’appelait ma femme avant de se ronger les doigts, mais je dis Bolton."
+  },
+  {
+   "from": "batard-de-bolton",
+   "to": "ramsay",
+   "text": "Le Bâtard de Fort-Terreur qui frappe Theon se nomme Ramsay, dit Snow, qui se dit Bolton.",
+   "quote": "Snow, m’appelait ma femme avant de se ronger les doigts, mais je dis Bolton."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "roose-bolton",
+   "rel": "parent",
+   "b": "ramsay",
+   "note": "bâtard",
+   "text": "Ramsay est le fils de lord Bolton.",
+   "quote": "la garnison de mon propre père"
+  },
+  {
+   "a": "theon-greyjoy",
+   "rel": "fratrie",
+   "b": "asha",
+   "text": "Asha est la sœur de Theon.",
+   "quote": "Pas de réponse de mon oncle ?"
+  },
+  {
+   "a": "balon-greyjoy",
+   "rel": "parent",
+   "b": "theon-greyjoy",
+   "text": "Balon Greyjoy est le père de Theon.",
+   "quote": "Pas de réponse de mon oncle ?"
+  },
+  {
+   "a": "ser-rodrik",
+   "rel": "parent",
+   "b": "beth-cassel",
+   "text": "Beth est la fille de ser Rodrik.",
+   "quote": "Laissez-moi prendre la place de ma fille."
+  }
  ]
 }

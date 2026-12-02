@@ -7,53 +7,272 @@
  "summary_short": "À Pentos, Viserys prépare sa sœur Daenerys, treize ans, à être présentée à Khal Drogo : il veut l'échanger contre une armée pour reprendre le trône de leur famille.",
  "summary": "Daenerys et son frère Viserys, derniers Targaryens en exil, vivent depuis six mois chez maître Illyrio, riche marchand de Pentos. Viserys lui offre une robe et la menace de « réveiller le dragon » si elle lui fait défaut. Elle se souvient de leur fuite : née à Peyredragon après la chute de sa famille, elle a grandi à Braavos auprès de ser Willem Darry, puis a erré de cité libre en cité libre. Viserys compte la marier à Khal Drogo, chef dothraki, en échange d'une armée pour reconquérir les Sept Couronnes. Illyrio les conduit à la fête du khal, où Daenerys aperçoit ser Jorah Mormont, chevalier exilé. Viserys lui montre la longue tresse de Drogo, jamais vaincu. Terrifiée, elle supplie son frère de rentrer ; il la brutalise et exige qu'elle sourie. Elle obéit.",
  "locations": [
-  {"place_id": "pentos", "name": "Pentos", "role": "principal", "precision": "exacte", "quote": "les prodigalités désintéressées n’avaient guère cours, en la cité libre de Pentos"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "souvenir", "precision": "exacte", "quote": "Neuf lunes après ces drames, elle voyait le jour à Peyredragon."},
-  {"place_id": "braavos", "name": "Braavos", "role": "souvenir", "precision": "exacte", "quote": "A Braavos, ils habitaient une grosse maison dont la porte était rouge."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "souvenir", "precision": "exacte", "quote": "ils avaient dû quitter Port-Réal"},
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "mentionné", "precision": "exacte", "quote": "son palais de Vaes Dothrak comporte deux cents pièces"}
+  {
+   "place_id": "pentos",
+   "name": "Pentos",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "les prodigalités désintéressées n’avaient guère cours, en la cité libre de Pentos"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Neuf lunes après ces drames, elle voyait le jour à Peyredragon."
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "A Braavos, ils habitaient une grosse maison dont la porte était rouge."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "ils avaient dû quitter Port-Réal"
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "son palais de Vaes Dothrak comporte deux cents pièces"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, promise à Khal Drogo"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": true, "role": "frère de Daenerys, prétendant au trône"},
-  {"id": "illyrio-mopatis", "name": "maître Illyrio", "present": true, "role": "hôte des exilés à Pentos"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "chef dothraki, futur mari de Daenerys"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "chevalier exilé présent à la fête"},
-  {"id": "willem-darry", "name": "ser Willem Darry", "present": false, "role": "a protégé les enfants dans leur fuite, mort à Braavos"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "frère aîné mort de Daenerys et Viserys"},
-  {"id": "l-usurpateur", "name": "l'Usurpateur", "present": false, "role": "ennemi des Targaryens, sur le Trône de Fer"},
-  {"id": "le-regicide", "name": "le Régicide", "present": false, "role": "Lannister qui a tué le père de Daenerys"},
-  {"id": "elia-de-dorne", "name": "la princesse Elia de Dorne", "present": false, "role": "épouse de Rhaegar, selon les récits de Viserys"},
-  {"id": "aegon-le-conquerant", "name": "Aegon le Conquérant", "present": false, "role": "ancêtre des Targaryens"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, promise à Khal Drogo"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": true,
+   "role": "frère de Daenerys, prétendant au trône"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "maître Illyrio",
+   "present": true,
+   "role": "hôte des exilés à Pentos"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": true,
+   "role": "chef dothraki, futur mari de Daenerys"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "chevalier exilé présent à la fête"
+  },
+  {
+   "id": "willem-darry",
+   "name": "ser Willem Darry",
+   "present": false,
+   "role": "a protégé les enfants dans leur fuite, mort à Braavos"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère aîné mort de Daenerys et Viserys"
+  },
+  {
+   "id": "l-usurpateur",
+   "name": "l'Usurpateur",
+   "present": false,
+   "role": "ennemi des Targaryens, sur le Trône de Fer"
+  },
+  {
+   "id": "le-regicide",
+   "name": "le Régicide",
+   "present": false,
+   "role": "Lannister qui a tué le père de Daenerys"
+  },
+  {
+   "id": "elia-de-dorne",
+   "name": "la princesse Elia de Dorne",
+   "present": false,
+   "role": "épouse de Rhaegar, selon les récits de Viserys"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon le Conquérant",
+   "present": false,
+   "role": "ancêtre des Targaryens"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Treize ans, cheveux argentés, yeux violets ; vit depuis près de six mois chez Illyrio à Pentos.", "quote": "Pour n’avoir que treize ans, elle ne s’y trompait pas"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Née à Peyredragon pendant un typhon, neuf lunes après la chute de sa famille ; sa mère est morte en la mettant au monde. On l'annonce comme « Daenerys du Typhon, princesse de Peyredragon ».", "quote": "Sa sœur, Daenerys du Typhon, princesse de Peyredragon"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "A grandi à Braavos dans une maison à la porte rouge, puis a erré entre les cités libres ; elle rêve d'y retourner.", "quote": "De Braavos à Myr, de Myr à Tyrosh puis à Qohor, à Volantys, à Lys"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Présentée à Khal Drogo, qu'elle doit épouser pour que Viserys obtienne une armée. Elle supplie son frère de renoncer, puis obéit.", "quote": "Je ne veux pas être sa reine, s’entendit-elle répliquer d’une voix ténue"},
-  {"subject": "viserys-targaryen", "type": "trait", "text": "Se dit Viserys Targaryen, troisième du nom, roi légitime des Sept Couronnes ; avait huit ans lors de la fuite de Port-Réal. À Pentos on le surnomme « le roi gueux ».", "quote": "on affublait Viserys du sobriquet de « roi gueux »"},
-  {"subject": "viserys-targaryen", "type": "trait", "text": "Colérique et violent envers sa sœur ; il appelle ses colères « réveiller le dragon ».", "quote": "Tu ne souhaites pas réveiller le dragon, je pense ?"},
-  {"subject": "viserys-targaryen", "type": "statut", "text": "Veut une armée de Khal Drogo pour reconquérir le royaume et tuer l'Usurpateur et le Régicide.", "quote": "Nous rentrerons à la maison, sœurette, avec une armée."},
-  {"subject": "viserys-targaryen", "type": "rumeur", "text": "Selon Viserys, les grandes maisons et le petit peuple de Westeros n'attendent que son retour ; Illyrio dit que ses agents le confirment.", "quote": "Tyrell, Redwyne, Darry, Greyjoy, tous."},
-  {"subject": "illyrio-mopatis", "type": "trait", "text": "Illyrio Mopatis, patrice de Pentos, marchand très riche et obèse, à la barbe teinte en or. On dit qu'il a des amis partout et les trahit volontiers.", "quote": "L’honorable Illyrio Mopatis, patrice de la cité libre de Pentos"},
-  {"subject": "khal-drogo", "type": "trait", "text": "Chef dothraki d'une trentaine d'années, très grand ; sa longue tresse montre qu'il n'a jamais été vaincu.", "quote": "Personne n’a jamais vaincu Khal Drogo."},
-  {"subject": "jorah-mormont", "type": "trait", "text": "Chevalier de plus de quarante ans, exilé : l'Usurpateur voulait sa tête pour avoir vendu des braconniers à un esclavagiste. Il porte un ours noir sur sa tunique.", "quote": "L’Usurpateur voulait sa tête."},
-  {"subject": "willem-darry", "type": "événement", "text": "A enlevé Viserys et Daenerys à Peyredragon et les a menés à Braavos ; à sa mort, leurs biens ont été volés.", "quote": "les mena sains et saufs jusqu’à la côte de Braavos"},
-  {"subject": "rhaegar", "type": "rumeur", "text": "D'après les récits de Viserys, Rhaegar est mort en affrontant l'Usurpateur au Trident.", "quote": "l’affrontement de leur frère Rhaegar avec l’Usurpateur dans les eaux sanglantes du Trident"},
-  {"subject": "le-regicide", "type": "rumeur", "text": "D'après les récits de Viserys, le Régicide, un Lannister, a égorgé le roi leur père.", "quote": "Et Lannister, le Régicide, pour lui faire expier le meurtre de mon père."},
-  {"subject": "elia-de-dorne", "type": "rumeur", "text": "D'après les récits de Viserys, son enfant, fils de Rhaegar, a été massacré lors du sac de Port-Réal par les hommes de lord Lannister et lord Stark.", "quote": "les supplications de la princesse Elia de Dorne"}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Treize ans, cheveux argentés, yeux violets ; vit depuis près de six mois chez Illyrio à Pentos.",
+   "quote": "Pour n’avoir que treize ans, elle ne s’y trompait pas"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Née à Peyredragon pendant un typhon, neuf lunes après la chute de sa famille ; sa mère est morte en la mettant au monde. On l'annonce comme « Daenerys du Typhon, princesse de Peyredragon ».",
+   "quote": "Sa sœur, Daenerys du Typhon, princesse de Peyredragon"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "A grandi à Braavos dans une maison à la porte rouge, puis a erré entre les cités libres ; elle rêve d'y retourner.",
+   "quote": "De Braavos à Myr, de Myr à Tyrosh puis à Qohor, à Volantys, à Lys"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Présentée à Khal Drogo, qu'elle doit épouser pour que Viserys obtienne une armée. Elle supplie son frère de renoncer, puis obéit.",
+   "quote": "Je ne veux pas être sa reine, s’entendit-elle répliquer d’une voix ténue"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "trait",
+   "text": "Se dit Viserys Targaryen, troisième du nom, roi légitime des Sept Couronnes ; avait huit ans lors de la fuite de Port-Réal. À Pentos on le surnomme « le roi gueux ».",
+   "quote": "on affublait Viserys du sobriquet de « roi gueux »"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "trait",
+   "text": "Colérique et violent envers sa sœur ; il appelle ses colères « réveiller le dragon ».",
+   "quote": "Tu ne souhaites pas réveiller le dragon, je pense ?"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "statut",
+   "text": "Veut une armée de Khal Drogo pour reconquérir le royaume et tuer l'Usurpateur et le Régicide.",
+   "quote": "Nous rentrerons à la maison, sœurette, avec une armée."
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Viserys, les grandes maisons et le petit peuple de Westeros n'attendent que son retour ; Illyrio dit que ses agents le confirment.",
+   "quote": "Tyrell, Redwyne, Darry, Greyjoy, tous."
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "trait",
+   "text": "Illyrio Mopatis, patrice de Pentos, marchand très riche et obèse, à la barbe teinte en or. On dit qu'il a des amis partout et les trahit volontiers.",
+   "quote": "L’honorable Illyrio Mopatis, patrice de la cité libre de Pentos"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "trait",
+   "text": "Chef dothraki d'une trentaine d'années, très grand ; sa longue tresse montre qu'il n'a jamais été vaincu.",
+   "quote": "Personne n’a jamais vaincu Khal Drogo."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "trait",
+   "text": "Chevalier de plus de quarante ans, exilé : l'Usurpateur voulait sa tête pour avoir vendu des braconniers à un esclavagiste. Il porte un ours noir sur sa tunique.",
+   "quote": "L’Usurpateur voulait sa tête."
+  },
+  {
+   "subject": "willem-darry",
+   "type": "événement",
+   "text": "A enlevé Viserys et Daenerys à Peyredragon et les a menés à Braavos ; à sa mort, leurs biens ont été volés.",
+   "quote": "les mena sains et saufs jusqu’à la côte de Braavos"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "rumeur",
+   "text": "D'après les récits de Viserys, Rhaegar est mort en affrontant l'Usurpateur au Trident.",
+   "quote": "l’affrontement de leur frère Rhaegar avec l’Usurpateur dans les eaux sanglantes du Trident"
+  },
+  {
+   "subject": "le-regicide",
+   "type": "rumeur",
+   "text": "D'après les récits de Viserys, le Régicide, un Lannister, a égorgé le roi leur père.",
+   "quote": "Et Lannister, le Régicide, pour lui faire expier le meurtre de mon père."
+  },
+  {
+   "subject": "elia-de-dorne",
+   "type": "rumeur",
+   "text": "D'après les récits de Viserys, son enfant, fils de Rhaegar, a été massacré lors du sac de Port-Réal par les hommes de lord Lannister et lord Stark.",
+   "quote": "les supplications de la princesse Elia de Dorne"
+  }
  ],
  "houses": [
-  {"id": "targaryen", "fact": "Ancienne maison royale exilée ; elle se marie entre frères et sœurs depuis Aegon le Conquérant pour garder le sang de Valyria.", "quote": "depuis qu’Aegon le Conquérant s’était donné pour femmes ses propres sœurs"},
-  {"id": "targaryen", "fact": "Peyredragon était le berceau de la maison et son dernier bastion.", "quote": "Ancien berceau de leur maison, l’île était alors le dernier vestige de sa souveraineté", "seat": "peyredragon"},
-  {"id": "mormont", "fact": "Ser Jorah porte un ours noir dressé.", "quote": "l’effigie d’un ours noir dressé sur ses postérieurs"}
+  {
+   "id": "targaryen",
+   "fact": "Ancienne maison royale exilée ; elle se marie entre frères et sœurs depuis Aegon le Conquérant pour garder le sang de Valyria.",
+   "quote": "depuis qu’Aegon le Conquérant s’était donné pour femmes ses propres sœurs"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Peyredragon était le berceau de la maison et son dernier bastion.",
+   "quote": "Ancien berceau de leur maison, l’île était alors le dernier vestige de sa souveraineté",
+   "seat": "peyredragon"
+  },
+  {
+   "id": "mormont",
+   "fact": "Ser Jorah porte un ours noir dressé.",
+   "quote": "l’effigie d’un ours noir dressé sur ses postérieurs"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Viserys proclame qu'on datera de ce soir le début de son règne.", "quote": "lorsqu’on écrira l’histoire de mon règne, on datera de ce soir mon avènement"}
+  {
+   "text": "Viserys proclame qu'on datera de ce soir le début de son règne.",
+   "quote": "lorsqu’on écrira l’histoire de mon règne, on datera de ce soir mon avènement"
+  }
  ],
  "reader_inferences": [
-  {"text": "L'« Usurpateur » dont parle Viserys semble être le roi Robert Baratheon, monté sur le trône à la place des rois targaryens.", "subjects": ["l-usurpateur", "robert-baratheon"], "evidence": ["B1C01", "B1C03"], "note": "Le chapitre ne le nomme pas."}
- ]
+  {
+   "text": "L'« Usurpateur » dont parle Viserys semble être le roi Robert Baratheon, monté sur le trône à la place des rois targaryens.",
+   "subjects": [
+    "l-usurpateur",
+    "robert-baratheon"
+   ],
+   "evidence": [
+    "B1C01",
+    "B1C03"
+   ],
+   "note": "Le chapitre ne le nomme pas."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "viserys-targaryen",
+   "rel": "fratrie",
+   "b": "daenerys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "Sa sœur, Daenerys du Typhon, princesse de Peyredragon"
+  },
+  {
+   "a": "rhaegar",
+   "rel": "fratrie",
+   "b": "daenerys-targaryen",
+   "text": "Rhaegar est le frère aîné de Daenerys.",
+   "quote": "Sa sœur, Daenerys du Typhon, princesse de Peyredragon"
+  },
+  {
+   "a": "rhaegar",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Rhaegar est le frère aîné de Viserys.",
+   "quote": "Tu ne souhaites pas réveiller le dragon, je pense ?"
+  },
+  {
+   "a": "rhaegar",
+   "rel": "conjoint",
+   "b": "elia-de-dorne",
+   "rumeur": true,
+   "text": "Selon les récits de Viserys, Elia est l'épouse de Rhaegar.",
+   "quote": "les supplications de la princesse Elia de Dorne"
+  }
+ ],
+ "identity_links": []
 }

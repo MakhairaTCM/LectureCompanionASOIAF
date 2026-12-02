@@ -7,78 +7,410 @@
  "summary_short": "Daenerys conclut avec les négriers d'Astapor l'achat de tous les Immaculés en échange d'un dragon, affranchit son interprète Missandei, puis retourne sur la plaza du Châtiment prendre possession de l'armée.",
  "summary": "Daenerys annonce aux négriers d'Astapor qu'elle veut acheter tous les Immaculés et les novices. Après un marchandage, elle obtient les huit mille six cents eunuques contre ses biens, ses trois navires et un dragon, Drogon. Arstan s'oppose à ce marché, et elle lui demande de ne plus la contredire devant des étrangers. Elle affranchit l'interprète Missandei, qui accepte de la servir, et l'interroge sur l'obéissance des Immaculés. La nuit suivante, elle s'ouvre à ser Jorah sur son passé, puis rêve d'une victoire au Trident, et une voix de femme lui dit une formule énigmatique dans sa cabine. Le lendemain, elle traverse la ville avec son escorte, ses dragons enchaînés et ses Dothrakis, et passe devant des esclaves suppliciés. Sur la plaza du Châtiment, elle remet les marchandises, puis utilise un fouet reçu de Kraznys et Drogon contre lui. Elle ordonne ensuite aux Immaculés de tuer leurs anciens maîtres et les soldats, d'épargner les enfants et de libérer les esclaves, et le massacre commence.",
  "locations": [
-  {"place_id": "astapor", "name": "Astapor", "role": "principal", "precision": "exacte", "quote": "en franchissant, le lendemain matin, la porte de Mer pour rentrer à Astapor"},
-  {"place_id": "plaza-du-chatiment", "name": "la plaza du Châtiment", "role": "principal", "precision": "exacte", "quote": "On les avait en conséquence attroupés sur la plaza du Châtiment"},
-  {"place_id": "plaza-d-orgueil", "name": "la plaza d'Orgueil", "role": "mentionné", "precision": "exacte", "quote": "sur la plaza d'Orgueil, elle s'immobilisa néanmoins"},
-  {"place_id": "fleuve-ver", "name": "le Ver", "role": "mentionné", "precision": "zone", "quote": "le Ver, ainsi que l'appelaient les Astaporis"},
-  {"place_id": "trident", "name": "le Trident", "role": "souvenir", "precision": "zone", "quote": "elle rêva qu'elle était Rhaegar, en route vers le Trident"},
-  {"place_id": "champ-de-feu", "name": "le Champ de Feu", "role": "souvenir", "precision": "zone", "quote": "Aegon l'a prouvé, voilà trois siècles, au Champ de Feu."},
-  {"place_id": "palais-des-poussieres", "name": "le palais des Poussières", "role": "souvenir", "precision": "exacte", "quote": "réduits en cendres avec leur palais des Poussières"},
-  {"place_id": "vieille-ghis", "name": "l'ancienne Ghis", "role": "souvenir", "precision": "zone", "quote": "fondateur de l'ancienne Ghis à l'aube des temps"}
+  {
+   "place_id": "astapor",
+   "name": "Astapor",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "en franchissant, le lendemain matin, la porte de Mer pour rentrer à Astapor"
+  },
+  {
+   "place_id": "plaza-du-chatiment",
+   "name": "la plaza du Châtiment",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "On les avait en conséquence attroupés sur la plaza du Châtiment"
+  },
+  {
+   "place_id": "plaza-d-orgueil",
+   "name": "la plaza d'Orgueil",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "sur la plaza d'Orgueil, elle s'immobilisa néanmoins"
+  },
+  {
+   "place_id": "fleuve-ver",
+   "name": "le Ver",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "le Ver, ainsi que l'appelaient les Astaporis"
+  },
+  {
+   "place_id": "trident",
+   "name": "le Trident",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "elle rêva qu'elle était Rhaegar, en route vers le Trident"
+  },
+  {
+   "place_id": "champ-de-feu",
+   "name": "le Champ de Feu",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Aegon l'a prouvé, voilà trois siècles, au Champ de Feu."
+  },
+  {
+   "place_id": "palais-des-poussieres",
+   "name": "le palais des Poussières",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "réduits en cendres avec leur palais des Poussières"
+  },
+  {
+   "place_id": "vieille-ghis",
+   "name": "l'ancienne Ghis",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "fondateur de l'ancienne Ghis à l'aube des temps"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, reine en exil, achète l'armée des Immaculés"},
-  {"id": "missandei", "name": "Missandei", "present": true, "role": "petite esclave interprète, affranchie par Daenerys"},
-  {"id": "kraznys-mo-nakloz", "name": "Kraznys mo Nakloz", "present": true, "role": "négrier d'Astapor, vendeur des Immaculés"},
-  {"id": "grazdan-le-vieux", "name": "le vieux Grazdan aux perles", "present": true, "role": "doyen des négriers, tokar frangé de perles"},
-  {"id": "grazdan-barbe-en-pointe", "name": "le grand Grazdan à barbe en pointe", "present": true, "role": "négrier qui parle un peu l'ouestrien"},
-  {"id": "negriers-d-astapor", "name": "Leurs Bontés d'Astapor", "present": true, "role": "huit principaux négriers d'Astapor", "kind": "groupe"},
-  {"id": "immacules", "name": "les Immaculés", "present": true, "role": "huit mille six cents eunuques soldats vendus", "kind": "groupe"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "chevalier de l'escorte de Daenerys"},
-  {"id": "arstan-barbe-blanche", "name": "Arstan Barbe-Blanche", "present": true, "role": "vieil écuyer opposé à l'achat"},
-  {"id": "belwas-le-fort", "name": "Belwas le Fort", "present": true, "role": "garde de Daenerys"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "chambrière de Daenerys"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "chambrière de Daenerys"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "jhogo", "name": "Jhogo", "present": true, "role": "sang-coureur de Daenerys"},
-  {"id": "groleo", "name": "Groleo", "present": true, "role": "capitaine de navire de Daenerys"},
-  {"id": "drogon", "name": "Drogon", "present": true, "role": "dragon noir, cédé aux négriers puis utilisé contre eux"},
-  {"id": "rhaegal", "name": "Rhaegal", "present": true, "role": "dragon de Daenerys"},
-  {"id": "viserion", "name": "Viserion", "present": true, "role": "dragon de Daenerys"},
-  {"id": "quaithe", "name": "Quaithe", "present": false, "role": "femme au masque de laque rouge, nommée par Daenerys"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "frère défunt de Daenerys, évoqué"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "frère de Daenerys, vu en rêve"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "évoqué par Jorah"},
-  {"id": "eroeh", "name": "Eroeh", "present": false, "role": "Lhazaréenne que Daenerys avait protégée"},
-  {"id": "mago", "name": "Mago", "present": false, "role": "a repris Eroeh et l'a tuée"},
-  {"id": "illyrio-mopatis", "name": "maître Illyrio", "present": false, "role": "évoqué"},
-  {"id": "aegon-le-conquerant", "name": "Aegon", "present": false, "role": "évoqué au Champ de Feu"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, reine en exil, achète l'armée des Immaculés"
+  },
+  {
+   "id": "missandei",
+   "name": "Missandei",
+   "present": true,
+   "role": "petite esclave interprète, affranchie par Daenerys"
+  },
+  {
+   "id": "kraznys-mo-nakloz",
+   "name": "Kraznys mo Nakloz",
+   "present": true,
+   "role": "négrier d'Astapor, vendeur des Immaculés"
+  },
+  {
+   "id": "grazdan-le-vieux",
+   "name": "le vieux Grazdan aux perles",
+   "present": true,
+   "role": "doyen des négriers, tokar frangé de perles"
+  },
+  {
+   "id": "grazdan-barbe-en-pointe",
+   "name": "le grand Grazdan à barbe en pointe",
+   "present": true,
+   "role": "négrier qui parle un peu l'ouestrien"
+  },
+  {
+   "id": "negriers-d-astapor",
+   "name": "Leurs Bontés d'Astapor",
+   "present": true,
+   "role": "huit principaux négriers d'Astapor",
+   "kind": "groupe"
+  },
+  {
+   "id": "immacules",
+   "name": "les Immaculés",
+   "present": true,
+   "role": "huit mille six cents eunuques soldats vendus",
+   "kind": "groupe"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "chevalier de l'escorte de Daenerys"
+  },
+  {
+   "id": "arstan-barbe-blanche",
+   "name": "Arstan Barbe-Blanche",
+   "present": true,
+   "role": "vieil écuyer opposé à l'achat"
+  },
+  {
+   "id": "belwas-le-fort",
+   "name": "Belwas le Fort",
+   "present": true,
+   "role": "garde de Daenerys"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "chambrière de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "chambrière de Daenerys"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": true,
+   "role": "sang-coureur de Daenerys"
+  },
+  {
+   "id": "groleo",
+   "name": "Groleo",
+   "present": true,
+   "role": "capitaine de navire de Daenerys"
+  },
+  {
+   "id": "drogon",
+   "name": "Drogon",
+   "present": true,
+   "role": "dragon noir, cédé aux négriers puis utilisé contre eux"
+  },
+  {
+   "id": "rhaegal",
+   "name": "Rhaegal",
+   "present": true,
+   "role": "dragon de Daenerys"
+  },
+  {
+   "id": "viserion",
+   "name": "Viserion",
+   "present": true,
+   "role": "dragon de Daenerys"
+  },
+  {
+   "id": "quaithe",
+   "name": "Quaithe",
+   "present": false,
+   "role": "femme au masque de laque rouge, nommée par Daenerys"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère défunt de Daenerys, évoqué"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère de Daenerys, vu en rêve"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "évoqué par Jorah"
+  },
+  {
+   "id": "eroeh",
+   "name": "Eroeh",
+   "present": false,
+   "role": "Lhazaréenne que Daenerys avait protégée"
+  },
+  {
+   "id": "mago",
+   "name": "Mago",
+   "present": false,
+   "role": "a repris Eroeh et l'a tuée"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "maître Illyrio",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon",
+   "present": false,
+   "role": "évoqué au Champ de Feu"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle achète huit mille six cents Immaculés et les novices en échange de tous ses avoirs hors sa couronne, de ses trois navires et d'un dragon.", "quote": "Accordez-moi le tout, dit-elle, et je vous concède un dragon."},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle refuse de vendre sa couronne et de réduire son peuple en esclavage.", "quote": "Ma couronne n'est pas à vendre."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle est capable de parler le haut valyrien sans que les Astaporis le sachent.", "quote": "Hé oui, je parle valyrien !"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle frappe Kraznys au visage avec le fouet, puis ordonne à Drogon de l'attaquer.", "quote": "Drogon, psalmodia-t-elle d'une voix forte et veloutée, peur évaporée, dracarys , Drogon !"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle ordonne aux Immaculés de tuer leurs anciens maîtres et les soldats, d'épargner les enfants de moins de douze ans et de briser les chaînes des esclaves.", "quote": "épargnez les enfants de moins de douze ans, et brisez les chaînes de chaque esclave que vous croiserez."},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle ne compte que quatre-vingt-trois Dothrakis, derniers vestiges du khalasar de Drogo.", "quote": "les quatre-vingt-trois Dothrakis, uniques vestiges du khalasar"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle estime que Viserys aurait dû la protéger, et que Robert n'était pas un roi authentique parce qu'il ignorait la justice.", "quote": "Il n'était pas un roi authentique"},
-  {"subject": "missandei", "type": "statut", "text": "Elle était l'esclave interprète de Kraznys, donnée en gage à Daenerys, qui l'affranchit aussitôt.", "quote": "Missandei n'est plus une esclave."},
-  {"subject": "missandei", "type": "relation", "text": "Trois des Immaculés étaient ses frères.", "quote": "Trois d'entre eux étaient mes frères, Votre Grâce."},
-  {"subject": "missandei", "type": "statut", "text": "Elle choisit de rester au service de Daenerys, n'ayant nulle part où aller.", "quote": "il n'y a nulle part où aller pour elle."},
-  {"subject": "kraznys-mo-nakloz", "type": "événement", "text": "Il reçoit le fouet en main, tire sur la chaîne de Drogon, puis est frappé par Daenerys et brûlé par le dragon.", "quote": "Un jet tourbillonnant de flammes sombres atteignit de plein fouet la face de Kraznys."},
-  {"subject": "kraznys-mo-nakloz", "type": "relation", "text": "Il conseille à Daenerys de soumettre dès que possible les Immaculés à l'épreuve du sang dans les villes entre Astapor et Westeros.", "quote": "elle ferait bien de les soumettre dare-dare à l'épreuve du sang"},
-  {"subject": "grazdan-le-vieux", "type": "événement", "text": "Il appelle les Immaculés à défendre leurs maîtres, mais ils ne bougent pas ; il est abattu d'une flèche et meurt en rampant.", "quote": "Les Immaculés ne daignèrent pas même baisser les yeux pour le regarder crever."},
-  {"subject": "grazdan-barbe-en-pointe", "type": "trait", "text": "Il parle mal l'ouestrien et rappelle que Daenerys n'est pas reine pour le moment.", "quote": "vous pas reine maintenant"},
-  {"subject": "negriers-d-astapor", "type": "statut", "text": "Les huit plus gros négriers s'associent pour fabriquer et vendre des Immaculés.", "quote": "la brique et le sang sa population"},
-  {"subject": "immacules", "type": "trait", "text": "D'après Missandei, ils boivent du vin de bravoure, ne ressentent pas la douleur et obéissent à tout ordre.", "quote": "L'obéissance est tout ce qu'ils connaissent."},
-  {"subject": "immacules", "type": "événement", "text": "Ils obéissent à Daenerys et crient dracarys.", "quote": "Dracarys ! s'écrièrent-ils en retour"},
-  {"subject": "arstan-barbe-blanche", "type": "événement", "text": "Il s'oppose au marché et est écarté ; Daenerys lui interdit ensuite de la discuter devant des étrangers.", "quote": "ne me discutez jamais en présence d'étrangers."},
-  {"subject": "jorah-mormont", "type": "statut", "text": "Il reste près de Daenerys et lui effleure les cheveux.", "quote": "lui effleurer, d'une main légère, à peine effleurer, les cheveux."},
-  {"subject": "groleo", "type": "statut", "text": "Il proteste contre la vente des bateaux.", "quote": "malgré leurs protestations furibondes qu'ils n'en voyaient pas la nécessité"},
-  {"subject": "drogon", "type": "trait", "text": "C'est le plus gros dragon, noir.", "quote": "Le noir est le plus gros et le plus prospère."},
-  {"subject": "drogon", "type": "événement", "text": "Il crache du feu sur Kraznys sur ordre de Daenerys.", "quote": "Le dragon noir déploya ses ailes et rugit."},
-  {"subject": "eroeh", "type": "événement", "text": "Daenerys l'avait protégée d'un viol, mais Mago l'a ensuite reprise et tuée.", "quote": "cela n'empêcha pas Mago de la reprendre"},
-  {"subject": "viserys-targaryen", "type": "événement", "text": "Il avait vendu la couronne de leur mère.", "quote": "Après avoir vendu celle de leur mère"},
-  {"subject": "quaithe", "type": "rumeur", "text": "Daenerys croit qu'elle lui a parlé dans sa cabine, mais elle n'est pas retrouvée et Daenerys parle de rêve.", "quote": "Quaithe ?"}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle achète huit mille six cents Immaculés et les novices en échange de tous ses avoirs hors sa couronne, de ses trois navires et d'un dragon.",
+   "quote": "Accordez-moi le tout, dit-elle, et je vous concède un dragon."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle refuse de vendre sa couronne et de réduire son peuple en esclavage.",
+   "quote": "Ma couronne n'est pas à vendre."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle est capable de parler le haut valyrien sans que les Astaporis le sachent.",
+   "quote": "Hé oui, je parle valyrien !"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle frappe Kraznys au visage avec le fouet, puis ordonne à Drogon de l'attaquer.",
+   "quote": "Drogon, psalmodia-t-elle d'une voix forte et veloutée, peur évaporée, dracarys , Drogon !"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle ordonne aux Immaculés de tuer leurs anciens maîtres et les soldats, d'épargner les enfants de moins de douze ans et de briser les chaînes des esclaves.",
+   "quote": "épargnez les enfants de moins de douze ans, et brisez les chaînes de chaque esclave que vous croiserez."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle ne compte que quatre-vingt-trois Dothrakis, derniers vestiges du khalasar de Drogo.",
+   "quote": "les quatre-vingt-trois Dothrakis, uniques vestiges du khalasar"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle estime que Viserys aurait dû la protéger, et que Robert n'était pas un roi authentique parce qu'il ignorait la justice.",
+   "quote": "Il n'était pas un roi authentique"
+  },
+  {
+   "subject": "missandei",
+   "type": "statut",
+   "text": "Elle était l'esclave interprète de Kraznys, donnée en gage à Daenerys, qui l'affranchit aussitôt.",
+   "quote": "Missandei n'est plus une esclave."
+  },
+  {
+   "subject": "missandei",
+   "type": "relation",
+   "text": "Trois des Immaculés étaient ses frères.",
+   "quote": "Trois d'entre eux étaient mes frères, Votre Grâce."
+  },
+  {
+   "subject": "missandei",
+   "type": "statut",
+   "text": "Elle choisit de rester au service de Daenerys, n'ayant nulle part où aller.",
+   "quote": "il n'y a nulle part où aller pour elle."
+  },
+  {
+   "subject": "kraznys-mo-nakloz",
+   "type": "événement",
+   "text": "Il reçoit le fouet en main, tire sur la chaîne de Drogon, puis est frappé par Daenerys et brûlé par le dragon.",
+   "quote": "Un jet tourbillonnant de flammes sombres atteignit de plein fouet la face de Kraznys."
+  },
+  {
+   "subject": "kraznys-mo-nakloz",
+   "type": "relation",
+   "text": "Il conseille à Daenerys de soumettre dès que possible les Immaculés à l'épreuve du sang dans les villes entre Astapor et Westeros.",
+   "quote": "elle ferait bien de les soumettre dare-dare à l'épreuve du sang"
+  },
+  {
+   "subject": "grazdan-le-vieux",
+   "type": "événement",
+   "text": "Il appelle les Immaculés à défendre leurs maîtres, mais ils ne bougent pas ; il est abattu d'une flèche et meurt en rampant.",
+   "quote": "Les Immaculés ne daignèrent pas même baisser les yeux pour le regarder crever."
+  },
+  {
+   "subject": "grazdan-barbe-en-pointe",
+   "type": "trait",
+   "text": "Il parle mal l'ouestrien et rappelle que Daenerys n'est pas reine pour le moment.",
+   "quote": "vous pas reine maintenant"
+  },
+  {
+   "subject": "negriers-d-astapor",
+   "type": "statut",
+   "text": "Les huit plus gros négriers s'associent pour fabriquer et vendre des Immaculés.",
+   "quote": "la brique et le sang sa population"
+  },
+  {
+   "subject": "immacules",
+   "type": "trait",
+   "text": "D'après Missandei, ils boivent du vin de bravoure, ne ressentent pas la douleur et obéissent à tout ordre.",
+   "quote": "L'obéissance est tout ce qu'ils connaissent."
+  },
+  {
+   "subject": "immacules",
+   "type": "événement",
+   "text": "Ils obéissent à Daenerys et crient dracarys.",
+   "quote": "Dracarys ! s'écrièrent-ils en retour"
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "événement",
+   "text": "Il s'oppose au marché et est écarté ; Daenerys lui interdit ensuite de la discuter devant des étrangers.",
+   "quote": "ne me discutez jamais en présence d'étrangers."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Il reste près de Daenerys et lui effleure les cheveux.",
+   "quote": "lui effleurer, d'une main légère, à peine effleurer, les cheveux."
+  },
+  {
+   "subject": "groleo",
+   "type": "statut",
+   "text": "Il proteste contre la vente des bateaux.",
+   "quote": "malgré leurs protestations furibondes qu'ils n'en voyaient pas la nécessité"
+  },
+  {
+   "subject": "drogon",
+   "type": "trait",
+   "text": "C'est le plus gros dragon, noir.",
+   "quote": "Le noir est le plus gros et le plus prospère."
+  },
+  {
+   "subject": "drogon",
+   "type": "événement",
+   "text": "Il crache du feu sur Kraznys sur ordre de Daenerys.",
+   "quote": "Le dragon noir déploya ses ailes et rugit."
+  },
+  {
+   "subject": "eroeh",
+   "type": "événement",
+   "text": "Daenerys l'avait protégée d'un viol, mais Mago l'a ensuite reprise et tuée.",
+   "quote": "cela n'empêcha pas Mago de la reprendre"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "événement",
+   "text": "Il avait vendu la couronne de leur mère.",
+   "quote": "Après avoir vendu celle de leur mère"
+  },
+  {
+   "subject": "quaithe",
+   "type": "rumeur",
+   "text": "Daenerys croit qu'elle lui a parlé dans sa cabine, mais elle n'est pas retrouvée et Daenerys parle de rêve.",
+   "quote": "Quaithe ?"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Une voix de femme dit à Daenerys : pour se rendre au nord, partir vers le sud ; pour gagner l'ouest, cheminer à l'est ; pour aller de l'avant, retourner en arrière.", "quote": "Pour vous rendre au nord, partez vers le sud."},
-  {"text": "Daenerys rêve qu'elle est Rhaegar et détruit avec un dragon une armée en armures de glace.", "quote": "l'ost rebelle de l'Usurpateur était exclusivement revêtu d'armures de glace"}
+  {
+   "text": "Une voix de femme dit à Daenerys : pour se rendre au nord, partir vers le sud ; pour gagner l'ouest, cheminer à l'est ; pour aller de l'avant, retourner en arrière.",
+   "quote": "Pour vous rendre au nord, partez vers le sud."
+  },
+  {
+   "text": "Daenerys rêve qu'elle est Rhaegar et détruit avec un dragon une armée en armures de glace.",
+   "quote": "l'ost rebelle de l'Usurpateur était exclusivement revêtu d'armures de glace"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "Après avoir vendu celle de leur mère"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "rhaegar",
+   "text": "Rhaegar est le frère de Daenerys.",
+   "quote": "épargnez les enfants de moins de douze ans, et brisez les chaînes de chaque esclave que vous croiserez."
+  }
+ ]
 }

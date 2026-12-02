@@ -7,119 +7,700 @@
  "summary_short": "Jaime arrive à Port-Réal avec Brienne et l'escorte de Bolton, apprend la mort de Joffrey et retrouve Cersei puis lord Tywin. Il refuse les projets de son père et celui-ci le renie comme fils.",
  "summary": "En route pour Port-Réal, Jaime entend des rumeurs contradictoires sur la mort de Joffrey et s'étonne de son propre calme. Il se rappelle que Brienne a juré à Catelyn de lui ramener ses filles et qu'elle s'est effondrée en apprenant la mort de Robb Stark. Il l'informe que leur voyage est terminé et lui propose en vain une place à la cour. Aux portes du château, ser Loras reconnaît Brienne et l'accuse du meurtre de Renly ; Jaime s'interpose en tant que lord Commandant et la fait enfermer dans une tour. Il retrouve Cersei au septuaire, devant la bière de Joffrey. Elle accuse Tyrion et lui demande de le tuer ; il refuse, lui propose de l'épouser, et elle le repousse. Lord Tywin lui apprend que Joffrey a été empoisonné, que Tyrion est arrêté et que Varshé Hèvre est capturé à Harrenhal. Il veut lui faire quitter la Garde, le marier et l'emmener au Roc. Jaime refuse tout, et son père déclare qu'il n'est plus son fils.",
  "locations": [
-  {"place_id": "auberge-de-bord-de-route-avant-port-real", "name": "l'auberge du bord de route", "role": "principal", "precision": "zone", "quote": "dans l'auberge du bord de route où l'on passait la nuit"},
-  {"place_id": "porte-des-dieux", "name": "la porte des Dieux", "role": "principal", "precision": "exacte", "quote": "La porte des Dieux était ouverte lorsqu'ils l'atteignirent"},
-  {"place_id": "rue-des-grains", "name": "la rue aux Grains", "role": "principal", "precision": "exacte", "quote": "Il y avait bien, dans la rue aux Grains, ce frère mendiant loqueteux qui piaillait des prières en faveur de l'âme de Joffrey"},
-  {"place_id": "place-crepin", "name": "la place Crépin", "role": "principal", "precision": "exacte", "quote": "comme on traversait la place Crépin"},
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "principal", "precision": "exacte", "quote": "Les portes du Donjon Rouge étaient ouvertes"},
-  {"place_id": "septuaire-du-donjon-rouge", "name": "le septuaire royal", "role": "principal", "precision": "exacte", "quote": "Un autre chevalier en armure blanche gardait les portes du septuaire royal"},
-  {"place_id": "tour-de-la-main", "name": "la tour de la Main", "role": "principal", "precision": "exacte", "quote": "La tour de la Main était gardée par des hommes de la maisonnée Lannister."},
-  {"place_id": "loggia-de-la-tour-de-la-main", "name": "la loggia", "role": "destination", "precision": "exacte", "quote": "Il gravit l'escalier et s'introduisit dans la loggia sans se faire annoncer."},
-  {"place_id": "blancport", "name": "Blancport", "role": "mentionné", "precision": "exacte", "quote": "Blancport. Mais jamais Blancport n'a pué de cette façon."},
-  {"place_id": "bois-mouchy", "name": "Bois-Mouchy", "role": "souvenir", "precision": "zone", "quote": "Ils se trouvaient à Bois-Mouchy"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "souvenir", "precision": "exacte", "quote": "À peine tirée d'Harrenhal"},
-  {"place_id": "salle-aux-cent-cheminees", "name": "la salle aux Cent Cheminées", "role": "mentionné", "precision": "exacte", "quote": "Clegane a trouvé Hèvre installé dans la salle aux Cent Cheminées"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Tu es l'héritier de Castral Roc."},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "Tu as laissé ta cervelle à Vivesaigues, ou quoi ?"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "des types de Fort-Terreur les imitèrent instantanément"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "mentionné", "precision": "exacte", "quote": "Il a son fils prisonnier aux Jumeaux."},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "ce mariage ne menace en rien Hautjardin"}
+  {
+   "place_id": "auberge-de-bord-de-route-avant-port-real",
+   "name": "l'auberge du bord de route",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "dans l'auberge du bord de route où l'on passait la nuit"
+  },
+  {
+   "place_id": "porte-des-dieux",
+   "name": "la porte des Dieux",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "La porte des Dieux était ouverte lorsqu'ils l'atteignirent"
+  },
+  {
+   "place_id": "rue-des-grains",
+   "name": "la rue aux Grains",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il y avait bien, dans la rue aux Grains, ce frère mendiant loqueteux qui piaillait des prières en faveur de l'âme de Joffrey"
+  },
+  {
+   "place_id": "place-crepin",
+   "name": "la place Crépin",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "comme on traversait la place Crépin"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Les portes du Donjon Rouge étaient ouvertes"
+  },
+  {
+   "place_id": "septuaire-du-donjon-rouge",
+   "name": "le septuaire royal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Un autre chevalier en armure blanche gardait les portes du septuaire royal"
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "la tour de la Main",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "La tour de la Main était gardée par des hommes de la maisonnée Lannister."
+  },
+  {
+   "place_id": "loggia-de-la-tour-de-la-main",
+   "name": "la loggia",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Il gravit l'escalier et s'introduisit dans la loggia sans se faire annoncer."
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Blancport. Mais jamais Blancport n'a pué de cette façon."
+  },
+  {
+   "place_id": "bois-mouchy",
+   "name": "Bois-Mouchy",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Ils se trouvaient à Bois-Mouchy"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "À peine tirée d'Harrenhal"
+  },
+  {
+   "place_id": "salle-aux-cent-cheminees",
+   "name": "la salle aux Cent Cheminées",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Clegane a trouvé Hèvre installé dans la salle aux Cent Cheminées"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tu es l'héritier de Castral Roc."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tu as laissé ta cervelle à Vivesaigues, ou quoi ?"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "des types de Fort-Terreur les imitèrent instantanément"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il a son fils prisonnier aux Jumeaux."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ce mariage ne menace en rien Hautjardin"
+  }
  ],
- "movement": {"character": "jaime-lannister", "from": "auberge-de-bord-de-route-avant-port-real", "to": "loggia-de-la-tour-de-la-main", "note": "Il passe la porte des Dieux, traverse la ville, puis le Donjon Rouge et le septuaire avant de rejoindre son père."},
+ "movement": {
+  "character": "jaime-lannister",
+  "from": "auberge-de-bord-de-route-avant-port-real",
+  "to": "loggia-de-la-tour-de-la-main",
+  "note": "Il passe la porte des Dieux, traverse la ville, puis le Donjon Rouge et le septuaire avant de rejoindre son père."
+ },
  "characters": [
-  {"id": "jaime-lannister", "name": "Jaime", "present": true, "role": "POV, lord Commandant de la Garde Royale"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine mère, sœur de Jaime"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "père de Jaime"},
-  {"id": "brienne-de-torth", "name": "Brienne", "present": true, "role": "escortait Jaime, emprisonnée"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": true, "role": "Garde royale, accuse Brienne"},
-  {"id": "balon-swann", "name": "ser Balon", "present": true, "role": "Garde royale"},
-  {"id": "meryn", "name": "ser Meryn Trant", "present": true, "role": "Garde royale, commande les manteaux d'or"},
-  {"id": "osmund-potaunoir", "name": "ser Osmund Potaunoir", "present": true, "role": "Garde royale, garde le septuaire"},
-  {"id": "walton-pelote-d-acier", "name": "Walton Jarret-d'acier", "present": true, "role": "capitaine de l'escorte de Bolton"},
-  {"id": "nage", "name": "Nage", "present": true, "role": "porte-bannière de l'escorte"},
-  {"id": "qyburn", "name": "Qyburn", "present": true, "role": "mestre sans chaîne de l'escorte"},
-  {"id": "bertram-des-essaims", "name": "ser Bertram des Essaims", "present": false, "role": "chevalier de Bois-Mouchy, a appris les noces pourpres à Brienne"},
-  {"id": "lord-piper", "name": "lord Piper", "present": false, "role": "seigneur dont le fils est prisonnier aux Jumeaux"},
-  {"id": "emmon-cuy", "name": "Emmon Cuy", "present": false, "role": "a accusé Brienne en mourant"},
-  {"id": "varshe-hevre", "name": "Varshé Hèvre", "present": false, "role": "ancien sire d'Harrenhal, capturé"},
-  {"id": "braves-compaings", "name": "les Braves Compaings", "present": false, "role": "mercenaires dispersés", "kind": "groupe"},
-  {"id": "lady-whent", "name": "lady Whent", "present": false, "role": "ancienne maîtresse d'Harrenhal, évoquée"},
-  {"id": "gregor-clegane", "name": "ser Gregor Clegane", "present": false, "role": "a repris Harrenhal"},
-  {"id": "tommen-baratheon", "name": "Tommen", "present": false, "role": "frère de Joffrey, évoqué"},
-  {"id": "barristan-selmy", "name": "ser Barristan Selmy", "present": false, "role": "ancien lord Commandant, évoqué"},
-  {"id": "renly", "name": "lord Renly", "present": false, "role": "assassiné, évoqué"},
-  {"id": "catelyn-stark", "name": "lady Catelyn", "present": false, "role": "a fait jurer Jaime, évoquée"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi mort, évoqué"},
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": false, "role": "frère de Jaime, arrêté"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "évoquée, recherchée"},
-  {"id": "mace-tyrell", "name": "lord Tyrell", "present": false, "role": "évoqué"},
-  {"id": "oberyn-martell", "name": "le prince Oberyn", "present": false, "role": "évoqué"},
-  {"id": "margaery-tyrell", "name": "Margaery", "present": false, "role": "veuve de Joffrey, évoquée"},
-  {"id": "varys", "name": "Varys", "present": false, "role": "évoqué"}
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "POV, lord Commandant de la Garde Royale"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine mère, sœur de Jaime"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "père de Jaime"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "escortait Jaime, emprisonnée"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": true,
+   "role": "Garde royale, accuse Brienne"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon",
+   "present": true,
+   "role": "Garde royale"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn Trant",
+   "present": true,
+   "role": "Garde royale, commande les manteaux d'or"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund Potaunoir",
+   "present": true,
+   "role": "Garde royale, garde le septuaire"
+  },
+  {
+   "id": "walton-pelote-d-acier",
+   "name": "Walton Jarret-d'acier",
+   "present": true,
+   "role": "capitaine de l'escorte de Bolton"
+  },
+  {
+   "id": "nage",
+   "name": "Nage",
+   "present": true,
+   "role": "porte-bannière de l'escorte"
+  },
+  {
+   "id": "qyburn",
+   "name": "Qyburn",
+   "present": true,
+   "role": "mestre sans chaîne de l'escorte"
+  },
+  {
+   "id": "bertram-des-essaims",
+   "name": "ser Bertram des Essaims",
+   "present": false,
+   "role": "chevalier de Bois-Mouchy, a appris les noces pourpres à Brienne"
+  },
+  {
+   "id": "lord-piper",
+   "name": "lord Piper",
+   "present": false,
+   "role": "seigneur dont le fils est prisonnier aux Jumeaux"
+  },
+  {
+   "id": "emmon-cuy",
+   "name": "Emmon Cuy",
+   "present": false,
+   "role": "a accusé Brienne en mourant"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "Varshé Hèvre",
+   "present": false,
+   "role": "ancien sire d'Harrenhal, capturé"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": false,
+   "role": "mercenaires dispersés",
+   "kind": "groupe"
+  },
+  {
+   "id": "lady-whent",
+   "name": "lady Whent",
+   "present": false,
+   "role": "ancienne maîtresse d'Harrenhal, évoquée"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor Clegane",
+   "present": false,
+   "role": "a repris Harrenhal"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": false,
+   "role": "frère de Joffrey, évoqué"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan Selmy",
+   "present": false,
+   "role": "ancien lord Commandant, évoqué"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": false,
+   "role": "assassiné, évoqué"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "a fait jurer Jaime, évoquée"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi mort, évoqué"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": false,
+   "role": "frère de Jaime, arrêté"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "évoquée, recherchée"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "lord Tyrell",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "oberyn-martell",
+   "name": "le prince Oberyn",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery",
+   "present": false,
+   "role": "veuve de Joffrey, évoquée"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "évoqué"
+  }
  ],
  "facts": [
-  {"subject": "jaime-lannister", "type": "trait", "text": "Nul ne reconnaît ce chevalier barbu et manchot au bouclier orné d'une chauve-souris.", "quote": "ni lui ni personne dans l'assistance n'avait identifié ce manchot de chevalier barbu dont le bouclier portait une grosse chauve-souris"},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il fait presser la marche pour rejoindre Cersei.", "quote": "À sa requête expresse, on brûla les étapes, le lendemain."},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Il reste étonnamment calme à l'annonce de la mort de Joffrey.", "quote": "Il était étonnamment calme."},
-  {"subject": "jaime-lannister", "type": "relation", "text": "Il n'a jamais tenu Joffrey dans ses bras.", "quote": "Et il ne l'avait jamais tenu dans ses bras."},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il se bat désormais de la main gauche.", "quote": "À présent, c'est avec la gauche que je me bats."},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il est lord Commandant de la Garde Royale et le revendique face à Loras.", "quote": "Je suis le lord Commandant de la Garde Royale"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il découvre que Cersei a choisi ses nouveaux frères de la Garde sans le consulter.", "quote": "Bien de Cersei, ça, me nommer lord Commandant puis choisir mes collègues sans seulement me consulter."},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Il explique que tout grand seigneur a des bannerets rétifs.", "quote": "Tout grand seigneur a des bannerets rétifs qui lui envient sa prépondérance"},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il fait mener Brienne dans une cellule de tour sous bonne garde, pour apaiser Loras.", "quote": "Ser Balon, veuillez mener lady Brienne dans une cellule de tour où elle se trouvera sous bonne garde."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il refuse de tuer Tyrion pour Cersei.", "quote": "Il demeure néanmoins mon frère."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il demande à Cersei de l'épouser.", "quote": "Épouse-moi, Cersei."},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Il affirme qu'il restera chevalier de la Garde et refuse d'épouser Margaery ou de partir pour le Roc.", "quote": "Je suis chevalier de la Garde. Le lord Commandant de la Garde !"},
-  {"subject": "jaime-lannister", "type": "relation", "text": "Il impute à Varshé Hèvre la perte de sa main.", "quote": "L'ouvrage de Varshé Hèvre."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Il dit devoir son retour à Catelyn Stark et au sire de Fort-Terreur.", "quote": "C'est à Catelyn Stark que je dois mon retour."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Son père le renie comme fils après son refus et ne lui reconnaît que sa charge de lord Commandant.", "quote": "Vous n'êtes pas mon fils"},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Tyrion avait promis de tuer Joffrey un jour où elle se croirait heureuse.", "quote": "Il m'avait dit qu'il le ferait."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Tyrion a agi à cause d'une prostituée, et Joffrey l'a désigné en mourant.", "quote": "Même qu'au cours de son agonie il a pointé l'index sur son meurtrier."},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle demande à Jaime de tuer Tyrion dans son cachot.", "quote": "Tu vas le tuer pour moi, n'est-ce pas ?"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle a fait enfermer les caméristes de Sansa dans une tour pour les interroger.", "quote": "J'ai fait enfermer les caméristes de Sansa Stark dans une tour"},
-  {"subject": "cersei-lannister", "type": "statut", "text": "Elle repousse la demande en mariage de Jaime et rappelle que le trône échoit à Tommen par Robert.", "quote": "Tu sais bien quand même que c'est par Robert que le trône échoit à Tommen."},
-  {"subject": "cersei-lannister", "type": "relation", "text": "Elle trouve Jaime changé et le renvoie.", "quote": "il y a plus, tu es changé"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il a envoyé des hommes chercher Jaime dans le Conflans, dont Gregor Clegane.", "quote": "J'ai expédié des hommes à ta recherche dans le Conflans."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Tywin, l'autopsie des mestres prouve que Joffrey est mort empoisonné.", "quote": "l'autopsie que j'ai fait pratiquer par les mestres a démenti formellement"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il a fait arrêter l'écuyer de Tyrion et les camérières de Sansa.", "quote": "J'ai fait arrêter l'écuyer de Tyrion."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Il veut libérer Jaime de ses vœux par un présent à la Foi.", "quote": "Un présent bien choisi pour la Foi suffira à persuader le Grand Septon de te relever de tes vœux."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Il veut envoyer Jaime et Tommen au Roc et trouver un nouvel époux à Cersei.", "quote": "J'entends trouver un nouvel époux pour Cersei."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Il propose à Jaime d'épouser Margaery à la place de Tommen.", "quote": "si c'était toi que je proposais plutôt…"},
-  {"subject": "brienne-de-torth", "type": "statut", "text": "Elle estime n'avoir accompli que la moitié de sa mission : elle avait juré à Catelyn de lui ramener ses filles.", "quote": "J'avais juré à lady Catelyn de lui ramener ses filles."},
-  {"subject": "brienne-de-torth", "type": "trait", "text": "Elle est accablée depuis qu'elle a appris les noces pourpres.", "quote": "Depuis ce jour, en tout cas, Brienne s'était comportée comme un mort-vivant."},
-  {"subject": "brienne-de-torth", "type": "statut", "text": "Elle refuse tout poste à la cour, ne voulant pas servir parmi des parjures et des assassins.", "quote": "On ne me verra de ma vie servir parmi des parjures et des assassins."},
-  {"subject": "brienne-de-torth", "type": "rumeur", "text": "Selon Brienne, lady Catelyn a désigné l'ombre de Stannis comme meurtrier de Renly.", "quote": "C'était Stannis, a dit lady Catelyn. Son… son ombre."},
-  {"subject": "loras-tyrell", "type": "événement", "text": "Il accuse Brienne du meurtre de Renly et tire l'épée.", "quote": "Lady Brienne, je vous accuse du meurtre de lord Renly Baratheon."},
-  {"subject": "balon-swann", "type": "événement", "text": "Il appuie l'ordre du lord Commandant et conduit Brienne en cellule.", "quote": "Faites-en comme vous l'ordonne le lord Commandant, Loras."},
-  {"subject": "meryn", "type": "statut", "text": "Il commande les manteaux d'or qui gardent la porte du Donjon Rouge.", "quote": "Les yeux flasques de ser Meryn Trant s'arrondirent."},
-  {"subject": "osmund-potaunoir", "type": "trait", "text": "Chevalier blanc à barbe noire, larges épaules et nez crochu, il garde le septuaire.", "quote": "un grand pendard à barbe noire, larges épaules et nez crochu"},
-  {"subject": "osmund-potaunoir", "type": "événement", "text": "Il barre d'abord la route à Jaime puis se met à ses ordres une fois reconnu.", "quote": "J'ai l'honneur d'être ser Osmund Potaunoir."},
-  {"subject": "walton-pelote-d-acier", "type": "statut", "text": "Il se présente à la porte comme homme de lord Bolton venu voir la Main du roi.", "quote": "Des hommes à lord Bolton. On vient voir la Main du roi."},
-  {"subject": "qyburn", "type": "trait", "text": "Ses manœuvres obséquieuses agacent Jaime.", "quote": "les manœuvres obséquieuses dont le saoulait Qyburn"},
-  {"subject": "bertram-des-essaims", "type": "événement", "text": "Il a appris les noces pourpres à Jaime et Brienne à Bois-Mouchy.", "quote": "c'est sur ses instances à lui que des Essaims leur avait déballé l'histoire des noces pourpres"},
-  {"subject": "lord-piper", "type": "rumeur", "text": "Selon ser Bertram, Piper n'a plus de raison de lutter depuis la mort du Jeune Loup et a son fils prisonnier aux Jumeaux.", "quote": "Depuis la mort du Jeune Loup, Piper ne voit plus de raison de poursuivre la lutte."},
-  {"subject": "emmon-cuy", "type": "rumeur", "text": "Selon Loras, Emmon Cuy a juré en mourant que Brienne avait tué Renly.", "quote": "Emmon Cuy a juré que si, dans son dernier souffle."},
-  {"subject": "renly", "type": "rumeur", "text": "Selon Tywin, Renly a été tué par un de ses gardes, une femme de Torth.", "quote": "Lord Renly a été assassiné par l'un de ses propres gardes, une bonne femme de Torth."},
-  {"subject": "varshe-hevre", "type": "événement", "text": "Capturé à Harrenhal à demi fou de fièvre, il a eu les pieds et les mains tranchés et se meurt.", "quote": "On lui a tranché les pieds et les mains"},
-  {"subject": "braves-compaings", "type": "événement", "text": "Les Braves Compaings restés à Harrenhal sont morts ; les autres se sont dispersés.", "quote": "Les autres se sont dispersés."},
-  {"subject": "lady-whent", "type": "événement", "text": "D'anciens serviteurs de lady Whent ont ouvert une poterne aux hommes de Clegane.", "quote": "d'anciens serviteurs de lady Whent ouvrirent une poterne dérobée"},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Il a repris Harrenhal.", "quote": "Ser Gregor a repris le château."},
-  {"subject": "tommen-baratheon", "type": "statut", "text": "Les Tyrell réclament Tommen pour Margaery.", "quote": "Les Tyrell réclament à cor et à cri maintenant Tommen pour leur Margaery"},
-  {"subject": "barristan-selmy", "type": "événement", "text": "Cersei l'a congédié en invoquant la limite d'âge.", "quote": "Ta sœur a commis une fameuse bourde, force est d'en convenir, en congédiant Selmy"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Selon Jaime, elle lui a fait jurer, l'épée sous la gorge, de lui renvoyer ses filles.", "quote": "Lady Catelyn m'a seulement fait jurer, l'épée sous la gorge, de lui renvoyer ses filles."},
-  {"subject": "joffrey", "type": "relation", "text": "Il est mort persuadé que Robert Baratheon était son père.", "quote": "persuadé d'avoir Robert Baratheon pour père"},
-  {"subject": "joffrey", "type": "rumeur", "text": "Selon un aubergiste, il serait mort empoisonné et noirci comme un pruneau.", "quote": "Même qu'il a viré noir comme un pruneau, le môme."},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon un marchand, Tyrion a ouvert la gorge de Joffrey avec un couteau et bu son sang.", "quote": "C'est le Lutin qui y a ouvert la gorge avec un couteau"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il n'est plus Grand Argentier depuis son arrestation.", "quote": "Enfin, c'était, jusqu'à temps qu'on l'arrête pour avoir assassiné le roi."},
-  {"subject": "sansa-stark", "type": "rumeur", "text": "Selon un archer de lord Rowan, elle aurait aidé à tuer Joffrey, disparu dans un nuage de soufre, et un loup-garou fantôme aurait rôdé.", "quote": "la femme au nain s'y est mise aussi pour l'assassiner"},
-  {"subject": "mace-tyrell", "type": "rumeur", "text": "Selon Tywin, Mace Tyrell jure que sa fille est encore vierge.", "quote": "Lord Tyrell jure ses grands dieux que sa fille est encore vierge."},
-  {"subject": "oberyn-martell", "type": "rumeur", "text": "Selon Jaime, Oberyn a semé plus de bâtards que Robert et couche aussi avec des garçons.", "quote": "Il a semé plus de bâtards que Robert, et il baise en plus avec des garçons."},
-  {"subject": "varys", "type": "événement", "text": "Il a mis à prix la tête de Sansa.", "quote": "Varys a mis sa tête à prix."}
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Nul ne reconnaît ce chevalier barbu et manchot au bouclier orné d'une chauve-souris.",
+   "quote": "ni lui ni personne dans l'assistance n'avait identifié ce manchot de chevalier barbu dont le bouclier portait une grosse chauve-souris"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il fait presser la marche pour rejoindre Cersei.",
+   "quote": "À sa requête expresse, on brûla les étapes, le lendemain."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il reste étonnamment calme à l'annonce de la mort de Joffrey.",
+   "quote": "Il était étonnamment calme."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Il n'a jamais tenu Joffrey dans ses bras.",
+   "quote": "Et il ne l'avait jamais tenu dans ses bras."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il se bat désormais de la main gauche.",
+   "quote": "À présent, c'est avec la gauche que je me bats."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il est lord Commandant de la Garde Royale et le revendique face à Loras.",
+   "quote": "Je suis le lord Commandant de la Garde Royale"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il découvre que Cersei a choisi ses nouveaux frères de la Garde sans le consulter.",
+   "quote": "Bien de Cersei, ça, me nommer lord Commandant puis choisir mes collègues sans seulement me consulter."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il explique que tout grand seigneur a des bannerets rétifs.",
+   "quote": "Tout grand seigneur a des bannerets rétifs qui lui envient sa prépondérance"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il fait mener Brienne dans une cellule de tour sous bonne garde, pour apaiser Loras.",
+   "quote": "Ser Balon, veuillez mener lady Brienne dans une cellule de tour où elle se trouvera sous bonne garde."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il refuse de tuer Tyrion pour Cersei.",
+   "quote": "Il demeure néanmoins mon frère."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il demande à Cersei de l'épouser.",
+   "quote": "Épouse-moi, Cersei."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il affirme qu'il restera chevalier de la Garde et refuse d'épouser Margaery ou de partir pour le Roc.",
+   "quote": "Je suis chevalier de la Garde. Le lord Commandant de la Garde !"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Il impute à Varshé Hèvre la perte de sa main.",
+   "quote": "L'ouvrage de Varshé Hèvre."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il dit devoir son retour à Catelyn Stark et au sire de Fort-Terreur.",
+   "quote": "C'est à Catelyn Stark que je dois mon retour."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Son père le renie comme fils après son refus et ne lui reconnaît que sa charge de lord Commandant.",
+   "quote": "Vous n'êtes pas mon fils"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Tyrion avait promis de tuer Joffrey un jour où elle se croirait heureuse.",
+   "quote": "Il m'avait dit qu'il le ferait."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Tyrion a agi à cause d'une prostituée, et Joffrey l'a désigné en mourant.",
+   "quote": "Même qu'au cours de son agonie il a pointé l'index sur son meurtrier."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle demande à Jaime de tuer Tyrion dans son cachot.",
+   "quote": "Tu vas le tuer pour moi, n'est-ce pas ?"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle a fait enfermer les caméristes de Sansa dans une tour pour les interroger.",
+   "quote": "J'ai fait enfermer les caméristes de Sansa Stark dans une tour"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Elle repousse la demande en mariage de Jaime et rappelle que le trône échoit à Tommen par Robert.",
+   "quote": "Tu sais bien quand même que c'est par Robert que le trône échoit à Tommen."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "relation",
+   "text": "Elle trouve Jaime changé et le renvoie.",
+   "quote": "il y a plus, tu es changé"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il a envoyé des hommes chercher Jaime dans le Conflans, dont Gregor Clegane.",
+   "quote": "J'ai expédié des hommes à ta recherche dans le Conflans."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tywin, l'autopsie des mestres prouve que Joffrey est mort empoisonné.",
+   "quote": "l'autopsie que j'ai fait pratiquer par les mestres a démenti formellement"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il a fait arrêter l'écuyer de Tyrion et les camérières de Sansa.",
+   "quote": "J'ai fait arrêter l'écuyer de Tyrion."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il veut libérer Jaime de ses vœux par un présent à la Foi.",
+   "quote": "Un présent bien choisi pour la Foi suffira à persuader le Grand Septon de te relever de tes vœux."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il veut envoyer Jaime et Tommen au Roc et trouver un nouvel époux à Cersei.",
+   "quote": "J'entends trouver un nouvel époux pour Cersei."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il propose à Jaime d'épouser Margaery à la place de Tommen.",
+   "quote": "si c'était toi que je proposais plutôt…"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle estime n'avoir accompli que la moitié de sa mission : elle avait juré à Catelyn de lui ramener ses filles.",
+   "quote": "J'avais juré à lady Catelyn de lui ramener ses filles."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Elle est accablée depuis qu'elle a appris les noces pourpres.",
+   "quote": "Depuis ce jour, en tout cas, Brienne s'était comportée comme un mort-vivant."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle refuse tout poste à la cour, ne voulant pas servir parmi des parjures et des assassins.",
+   "quote": "On ne me verra de ma vie servir parmi des parjures et des assassins."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "rumeur",
+   "text": "Selon Brienne, lady Catelyn a désigné l'ombre de Stannis comme meurtrier de Renly.",
+   "quote": "C'était Stannis, a dit lady Catelyn. Son… son ombre."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Il accuse Brienne du meurtre de Renly et tire l'épée.",
+   "quote": "Lady Brienne, je vous accuse du meurtre de lord Renly Baratheon."
+  },
+  {
+   "subject": "balon-swann",
+   "type": "événement",
+   "text": "Il appuie l'ordre du lord Commandant et conduit Brienne en cellule.",
+   "quote": "Faites-en comme vous l'ordonne le lord Commandant, Loras."
+  },
+  {
+   "subject": "meryn",
+   "type": "statut",
+   "text": "Il commande les manteaux d'or qui gardent la porte du Donjon Rouge.",
+   "quote": "Les yeux flasques de ser Meryn Trant s'arrondirent."
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "trait",
+   "text": "Chevalier blanc à barbe noire, larges épaules et nez crochu, il garde le septuaire.",
+   "quote": "un grand pendard à barbe noire, larges épaules et nez crochu"
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "événement",
+   "text": "Il barre d'abord la route à Jaime puis se met à ses ordres une fois reconnu.",
+   "quote": "J'ai l'honneur d'être ser Osmund Potaunoir."
+  },
+  {
+   "subject": "walton-pelote-d-acier",
+   "type": "statut",
+   "text": "Il se présente à la porte comme homme de lord Bolton venu voir la Main du roi.",
+   "quote": "Des hommes à lord Bolton. On vient voir la Main du roi."
+  },
+  {
+   "subject": "qyburn",
+   "type": "trait",
+   "text": "Ses manœuvres obséquieuses agacent Jaime.",
+   "quote": "les manœuvres obséquieuses dont le saoulait Qyburn"
+  },
+  {
+   "subject": "bertram-des-essaims",
+   "type": "événement",
+   "text": "Il a appris les noces pourpres à Jaime et Brienne à Bois-Mouchy.",
+   "quote": "c'est sur ses instances à lui que des Essaims leur avait déballé l'histoire des noces pourpres"
+  },
+  {
+   "subject": "lord-piper",
+   "type": "rumeur",
+   "text": "Selon ser Bertram, Piper n'a plus de raison de lutter depuis la mort du Jeune Loup et a son fils prisonnier aux Jumeaux.",
+   "quote": "Depuis la mort du Jeune Loup, Piper ne voit plus de raison de poursuivre la lutte."
+  },
+  {
+   "subject": "emmon-cuy",
+   "type": "rumeur",
+   "text": "Selon Loras, Emmon Cuy a juré en mourant que Brienne avait tué Renly.",
+   "quote": "Emmon Cuy a juré que si, dans son dernier souffle."
+  },
+  {
+   "subject": "renly",
+   "type": "rumeur",
+   "text": "Selon Tywin, Renly a été tué par un de ses gardes, une femme de Torth.",
+   "quote": "Lord Renly a été assassiné par l'un de ses propres gardes, une bonne femme de Torth."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "événement",
+   "text": "Capturé à Harrenhal à demi fou de fièvre, il a eu les pieds et les mains tranchés et se meurt.",
+   "quote": "On lui a tranché les pieds et les mains"
+  },
+  {
+   "subject": "braves-compaings",
+   "type": "événement",
+   "text": "Les Braves Compaings restés à Harrenhal sont morts ; les autres se sont dispersés.",
+   "quote": "Les autres se sont dispersés."
+  },
+  {
+   "subject": "lady-whent",
+   "type": "événement",
+   "text": "D'anciens serviteurs de lady Whent ont ouvert une poterne aux hommes de Clegane.",
+   "quote": "d'anciens serviteurs de lady Whent ouvrirent une poterne dérobée"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Il a repris Harrenhal.",
+   "quote": "Ser Gregor a repris le château."
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "statut",
+   "text": "Les Tyrell réclament Tommen pour Margaery.",
+   "quote": "Les Tyrell réclament à cor et à cri maintenant Tommen pour leur Margaery"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Cersei l'a congédié en invoquant la limite d'âge.",
+   "quote": "Ta sœur a commis une fameuse bourde, force est d'en convenir, en congédiant Selmy"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Selon Jaime, elle lui a fait jurer, l'épée sous la gorge, de lui renvoyer ses filles.",
+   "quote": "Lady Catelyn m'a seulement fait jurer, l'épée sous la gorge, de lui renvoyer ses filles."
+  },
+  {
+   "subject": "joffrey",
+   "type": "relation",
+   "text": "Il est mort persuadé que Robert Baratheon était son père.",
+   "quote": "persuadé d'avoir Robert Baratheon pour père"
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon un aubergiste, il serait mort empoisonné et noirci comme un pruneau.",
+   "quote": "Même qu'il a viré noir comme un pruneau, le môme."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon un marchand, Tyrion a ouvert la gorge de Joffrey avec un couteau et bu son sang.",
+   "quote": "C'est le Lutin qui y a ouvert la gorge avec un couteau"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il n'est plus Grand Argentier depuis son arrestation.",
+   "quote": "Enfin, c'était, jusqu'à temps qu'on l'arrête pour avoir assassiné le roi."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Selon un archer de lord Rowan, elle aurait aidé à tuer Joffrey, disparu dans un nuage de soufre, et un loup-garou fantôme aurait rôdé.",
+   "quote": "la femme au nain s'y est mise aussi pour l'assassiner"
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "rumeur",
+   "text": "Selon Tywin, Mace Tyrell jure que sa fille est encore vierge.",
+   "quote": "Lord Tyrell jure ses grands dieux que sa fille est encore vierge."
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "rumeur",
+   "text": "Selon Jaime, Oberyn a semé plus de bâtards que Robert et couche aussi avec des garçons.",
+   "quote": "Il a semé plus de bâtards que Robert, et il baise en plus avec des garçons."
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Il a mis à prix la tête de Sansa.",
+   "quote": "Varys a mis sa tête à prix."
+  }
  ],
  "houses": [
-  {"id": "des-essaims", "fact": "Ser Bertram des Essaims porte trois ruches sur champ rayé noir et jaune.", "quote": "trois ruches sur champ rayé noir et jaune"}
+  {
+   "id": "des-essaims",
+   "fact": "Ser Bertram des Essaims porte trois ruches sur champ rayé noir et jaune.",
+   "quote": "trois ruches sur champ rayé noir et jaune"
+  }
  ],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "cersei-lannister",
+   "rel": "fratrie",
+   "b": "jaime-lannister",
+   "text": "Cersei est la sœur de Jaime.",
+   "quote": "Bien de Cersei, ça, me nommer lord Commandant puis choisir mes collègues sans seulement me consulter."
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Tywin est le père de Jaime.",
+   "quote": "Vous n'êtes pas mon fils"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Tyrion est le frère de Jaime.",
+   "quote": "Et il ne l'avait jamais tenu dans ses bras."
+  },
+  {
+   "a": "joffrey",
+   "rel": "fratrie",
+   "b": "tommen-baratheon",
+   "text": "Tommen est le frère de Joffrey.",
+   "quote": "persuadé d'avoir Robert Baratheon pour père"
+  },
+  {
+   "a": "joffrey",
+   "rel": "conjoint",
+   "b": "margaery-tyrell",
+   "note": "veuve",
+   "text": "Margaery est la veuve de Joffrey.",
+   "quote": "persuadé d'avoir Robert Baratheon pour père"
+  }
+ ],
+ "identity_links": []
 }

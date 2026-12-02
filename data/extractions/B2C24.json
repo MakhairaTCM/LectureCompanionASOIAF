@@ -7,84 +7,465 @@
  "summary_short": "Theon revient de Lordsport à Pyk avec une jeune femme qui se fait appeler Esgred et qui se révèle être sa sœur Asha. Au conseil de guerre de lord Balon, il apprend qu'il commandera seulement huit bateaux contre le Nord.",
  "summary": "Theon inspecte à Lordsport la frégate neuve que lord Balon lui destine, et il y rencontre une jeune femme qui se présente comme Esgred, épouse du caréneur Sigrinn. Il lui fait des avances, la prend sur son cheval Blagueur et rentre avec elle à Pyk, en lui racontant la guerre et Winterfell. Il l'interroge aussi sur ses oncles, dont il se juge à l'abri, et sur sa mère partie à Harloi. À Pyk, un palefrenier l'appelle lady Asha : c'est sa sœur, qu'il n'a pas reconnue, et qui s'amuse de lui. Au banquet donné aux capitaines, Asha le ridiculise devant toute la salle et lui reproche de ne rien connaître des îles. Lord Balon réunit ensuite ses frères et ses enfants et expose son plan : Theon attaquera la côte nord avec huit bateaux, Asha prendra Motte-la-Forêt avec trente, et Victarion remontera vers Moat Cailin pour fermer le Neck. Theon, humilié par la modestie de sa part, prie en rendant la réplique rituelle. Asha l'aide à traverser la passerelle sous la pluie.",
  "locations": [
-  {"place_id": "lordsport", "name": "Lordsport", "role": "principal", "precision": "exacte", "quote": "Jamais il n’avait vu Lordsport si populeux."},
-  {"place_id": "pyk", "name": "Pyk", "role": "destination", "precision": "exacte", "quote": "Le temps avait quasiment suspendu son vol quand ils aperçurent les sinistres murailles de Pyk."},
-  {"place_id": "tour-de-mer", "name": "la tour de Mer", "role": "principal", "precision": "exacte", "quote": "La passerelle de la tour de Mer ondoyait sous une forte averse"},
-  {"place_id": "grand-wyk", "name": "Grand Wyk", "role": "mentionné", "precision": "exacte", "quote": "Lord Bonfrère était arrivé la nuit précédente de Grand Wyk"},
-  {"place_id": "vieux-wyk", "name": "Vieux-Wyk", "role": "mentionné", "precision": "exacte", "quote": "Un oiseau nous est arrivé de Vieux-Wyk."},
-  {"place_id": "harloi", "name": "Harloi", "role": "mentionné", "precision": "exacte", "quote": "Elle est partie pour Harloi."},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "Lord Botley l’avait acheté à Port-Lannis l’an dernier."},
-  {"place_id": "motte-la-foret", "name": "Motte-la-Forêt", "role": "mentionné", "precision": "exacte", "quote": "La forteresse de Motte-la-Forêt appartenait aux Glover."},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "Moins de vingt milles séparent le cours supérieur de la rivière et Moat Cailin."},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "Ta place est à Winterfell."},
-  {"place_id": "bois-aux-murmures", "name": "le Bois-aux-Murmures", "role": "souvenir", "precision": "zone", "quote": "conta par le menu ses sanglants exploits du Bois-aux-Murmures"}
+  {
+   "place_id": "lordsport",
+   "name": "Lordsport",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Jamais il n’avait vu Lordsport si populeux."
+  },
+  {
+   "place_id": "pyk",
+   "name": "Pyk",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Le temps avait quasiment suspendu son vol quand ils aperçurent les sinistres murailles de Pyk."
+  },
+  {
+   "place_id": "tour-de-mer",
+   "name": "la tour de Mer",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "La passerelle de la tour de Mer ondoyait sous une forte averse"
+  },
+  {
+   "place_id": "grand-wyk",
+   "name": "Grand Wyk",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lord Bonfrère était arrivé la nuit précédente de Grand Wyk"
+  },
+  {
+   "place_id": "vieux-wyk",
+   "name": "Vieux-Wyk",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Un oiseau nous est arrivé de Vieux-Wyk."
+  },
+  {
+   "place_id": "harloi",
+   "name": "Harloi",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Elle est partie pour Harloi."
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lord Botley l’avait acheté à Port-Lannis l’an dernier."
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "La forteresse de Motte-la-Forêt appartenait aux Glover."
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Moins de vingt milles séparent le cours supérieur de la rivière et Moat Cailin."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Ta place est à Winterfell."
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "le Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "conta par le menu ses sanglants exploits du Bois-aux-Murmures"
+  }
  ],
- "movement": {"character": "theon-greyjoy", "from": "lordsport", "to": "pyk", "note": "Rentre à cheval de Lordsport à Pyk avec Esgred sur sa monture."},
+ "movement": {
+  "character": "theon-greyjoy",
+  "from": "lordsport",
+  "to": "pyk",
+  "note": "Rentre à cheval de Lordsport à Pyk avec Esgred sur sa monture."
+ },
  "characters": [
-  {"id": "theon-greyjoy", "name": "Theon", "present": true, "role": "POV, héritier de lord Balon"},
-  {"id": "esgred", "name": "Esgred", "present": true, "role": "se présente comme fille d'Ambrod et femme de Sigrinn"},
-  {"id": "asha", "name": "Asha", "present": true, "role": "sœur de Theon, capitaine du Vent noir"},
-  {"id": "wex", "name": "Wex", "present": true, "role": "écuyer muet de Theon"},
-  {"id": "sigrinn", "name": "Sigrinn", "present": false, "role": "caréneur de lord Balon"},
-  {"id": "balon-greyjoy", "name": "lord Balon", "present": true, "role": "seigneur de Pyk, père de Theon"},
-  {"id": "aeron-greyjoy", "name": "Oncle Aeron", "present": true, "role": "prêtre du dieu Noyé"},
-  {"id": "victarion-greyjoy", "name": "Oncle Victarion", "present": true, "role": "capitaine de la flotte de Fer"},
-  {"id": "euron-greyjoy", "name": "Oncle Euron", "present": false, "role": "frère aîné de lord Balon, absent des îles"},
-  {"id": "dagmer-gueule-en-deux", "name": "Dagmer Gueule-en-deux", "present": false, "role": "doit amener les Maisonpierre et les Timbal"},
-  {"id": "lord-botley", "name": "lord Botley", "present": false, "role": "a vendu son cheval à Theon"},
-  {"id": "lord-bonfrere", "name": "lord Bonfrère", "present": false, "role": "arrivé de Grand Wyk avec ses forces"},
-  {"id": "helya", "name": "Helya", "present": false, "role": "tient le château de Pyk"},
-  {"id": "mere-de-theon", "name": "dame ma mère", "present": false, "role": "mère de Theon, partie pour Harloi"},
-  {"id": "fille-du-capitaine-myraham", "name": "la fille du capitaine", "present": true, "role": "passagère consignée à bord du Myraham"},
-  {"id": "capitaine-du-myraham", "name": "le capitaine du Myraham", "present": false, "role": "retenu à Lordsport par lord Balon"},
-  {"id": "robb-stark", "name": "le roi-loup", "present": false, "role": "ennemi visé par le plan de lord Balon"}
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": true,
+   "role": "POV, héritier de lord Balon"
+  },
+  {
+   "id": "esgred",
+   "name": "Esgred",
+   "present": true,
+   "role": "se présente comme fille d'Ambrod et femme de Sigrinn"
+  },
+  {
+   "id": "asha",
+   "name": "Asha",
+   "present": true,
+   "role": "sœur de Theon, capitaine du Vent noir"
+  },
+  {
+   "id": "wex",
+   "name": "Wex",
+   "present": true,
+   "role": "écuyer muet de Theon"
+  },
+  {
+   "id": "sigrinn",
+   "name": "Sigrinn",
+   "present": false,
+   "role": "caréneur de lord Balon"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "lord Balon",
+   "present": true,
+   "role": "seigneur de Pyk, père de Theon"
+  },
+  {
+   "id": "aeron-greyjoy",
+   "name": "Oncle Aeron",
+   "present": true,
+   "role": "prêtre du dieu Noyé"
+  },
+  {
+   "id": "victarion-greyjoy",
+   "name": "Oncle Victarion",
+   "present": true,
+   "role": "capitaine de la flotte de Fer"
+  },
+  {
+   "id": "euron-greyjoy",
+   "name": "Oncle Euron",
+   "present": false,
+   "role": "frère aîné de lord Balon, absent des îles"
+  },
+  {
+   "id": "dagmer-gueule-en-deux",
+   "name": "Dagmer Gueule-en-deux",
+   "present": false,
+   "role": "doit amener les Maisonpierre et les Timbal"
+  },
+  {
+   "id": "lord-botley",
+   "name": "lord Botley",
+   "present": false,
+   "role": "a vendu son cheval à Theon"
+  },
+  {
+   "id": "lord-bonfrere",
+   "name": "lord Bonfrère",
+   "present": false,
+   "role": "arrivé de Grand Wyk avec ses forces"
+  },
+  {
+   "id": "helya",
+   "name": "Helya",
+   "present": false,
+   "role": "tient le château de Pyk"
+  },
+  {
+   "id": "mere-de-theon",
+   "name": "dame ma mère",
+   "present": false,
+   "role": "mère de Theon, partie pour Harloi"
+  },
+  {
+   "id": "fille-du-capitaine-myraham",
+   "name": "la fille du capitaine",
+   "present": true,
+   "role": "passagère consignée à bord du Myraham"
+  },
+  {
+   "id": "capitaine-du-myraham",
+   "name": "le capitaine du Myraham",
+   "present": false,
+   "role": "retenu à Lordsport par lord Balon"
+  },
+  {
+   "id": "robb-stark",
+   "name": "le roi-loup",
+   "present": false,
+   "role": "ennemi visé par le plan de lord Balon"
+  }
  ],
  "facts": [
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Theon a passé dix ans à Winterfell ; il n'a pas navigué depuis des années et n'a jamais commandé à bord, mais se dit Fer-né.", "quote": "Voilà quelques années que je n’ai navigué."},
-  {"subject": "theon-greyjoy", "type": "statut", "text": "Theon se dit l'héritier de Pyk et des îles de Fer, mais son père l'a à peine accueilli.", "quote": "C’est à peine s’il m’a accueilli, moi, son propre sang, l’héritier de Pyk et des îles de Fer."},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Reçoit de lord Balon une frégate neuve construite par Sigrinn, qu'il baptise Chienne de mer ; Oncle Aeron doit la bénir le lendemain et l'appareillage est prévu dans quinze jours.", "quote": "Eh bien, voilà, tu l’as nommée. Chienne de mer."},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Il cherche des combattants à sa dévotion personnelle, pas à celle de son père ou de ses oncles, et joue en attendant au fils obéissant.", "quote": "des combattants qui fussent à son entière dévotion, pas à celle de ses père ou oncles"},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Il monte un étalon noir nommé Blagueur, acheté à lord Botley, et son écuyer est Wex.", "quote": "Lord Botley l’avait acheté à Port-Lannis l’an dernier."},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Theon dit avoir tué un sauvageon pour sauver Bran et se vante auprès d'Esgred de ses exploits du Bois-aux-Murmures.", "quote": "le sauvageon que j’ai tué pour sauver Bran"},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Sa mère est partie à Harloi, sans espoir de retour ; Theon dit ne pas avoir le temps de lui rendre visite.", "quote": "Elle est partie pour Harloi. Sans espoir de retour."},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Lord Balon lui confie huit bateaux pour harceler la côte nord, avec Aeron et Dagmer Gueule-en-deux ; Theon juge ce commandement purement nominal.", "quote": "Tu lanceras la première attaque en menant au nord huit bateaux"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Asha l'humilie devant la salle en lui lançant une hache et en le trompant sur son identité ; Theon s'empourpre et se sent ridiculisé.", "quote": "Voilà messire mon époux."},
-  {"subject": "theon-greyjoy", "type": "rumeur", "text": "Selon Theon, ses oncles ne le menacent pas : Aeron est ivre de sainteté et Victarion fidèle ; il ignore ce que fait Euron.", "quote": "Aeron est saoul d’eau de mer et de sainteté."},
-  {"subject": "esgred", "type": "rumeur", "text": "La jeune femme se présente comme Esgred, fille d'Ambrod et épouse du caréneur Sigrinn, et se dit mariée et enceinte ; elle présentera plus tard une hache comme son époux et un poignard comme son nourrisson.", "quote": "Je suis Esgred. Fille d’Ambrod et femme de Sigrinn."},
-  {"subject": "esgred", "type": "trait", "text": "Femme fer-née mince aux longues jambes et aux cheveux noirs courts, un poignard à la ceinture, d'environ vingt-cinq ans selon Theon.", "quote": "mince, avec de longues jambes et des cheveux noirs coupés court"},
-  {"subject": "asha", "type": "relation", "text": "Asha est la sœur de Theon, qui ne la reconnaît pas ; elle est revenue de Grand Wyk avec lord Bonfrère la veille et s'est fait passer pour Esgred pour le tester.", "quote": "Je voulais d’abord voir qui tu étais. C’est fait."},
-  {"subject": "asha", "type": "trait", "text": "Elle porte d'habitude un haubert de mailles sur des caleçons de cuir bouilli, a un nez en bec de vautour et commande le Vent noir.", "quote": "ta Chienne de mer est capable de tenir tête à mon Vent noir"},
-  {"subject": "asha", "type": "statut", "text": "Elle siège à la droite de lord Balon au banquet, place que Theon croit sienne.", "quote": "A droite, Asha, fièrement campée pour ce suprême honneur."},
-  {"subject": "asha", "type": "trait", "text": "Elle estime que les îles de Fer font leurs propres lois et que Theon, après dix ans loin de chez lui, ne connaît personne.", "quote": "nos lois, nous les faisons nous-mêmes"},
-  {"subject": "asha", "type": "événement", "text": "Lord Balon lui confie trente bateaux de troupes d'élite pour prendre Motte-la-Forêt par un débarquement au nord.", "quote": "tu emmèneras trente bateaux de troupes d’élite au-delà de la presqu’île de Merdragon"},
-  {"subject": "wex", "type": "trait", "text": "Écuyer de Theon, muet de naissance, malin, âgé de vingt ans, rejeton d'un demi-frère de lord Botley ; il gagne aux dés à l'auberge.", "quote": "cet obscur rejeton d’un demi-frère de lord Botley"},
-  {"subject": "sigrinn", "type": "trait", "text": "Sigrinn est le caréneur de lord Balon et a construit la frégate de Theon ; Theon se rappelle un homme épais au front boutonneux.", "quote": "C’est Sigrinn, le caréneur du seigneur mon père, qui l’a construite."},
-  {"subject": "balon-greyjoy", "type": "trait", "text": "Lord Balon siège sur le trône de Grès en forme de seiche géante ; il ne tient plus la boisson et, selon Theon, se retire tôt du banquet.", "quote": "Il ne tient plus la boisson."},
-  {"subject": "balon-greyjoy", "type": "statut", "text": "Il interdit tout départ de marchands de Lordsport depuis deux semaines, pour que le continent ignore ses concentrations de troupes avant l'attaque.", "quote": "Lord Balon interdisait au capitaine d’appareiller depuis deux semaines."},
-  {"subject": "balon-greyjoy", "type": "événement", "text": "Expose son plan de guerre : prendre Moat Cailin pour couper le retour du jeune loup, avec Victarion remontant la rivière vers le Neck.", "quote": "Aussitôt que nous tiendrons Moat Cailin, le louveteau ne pourra plus regagner son fief"},
-  {"subject": "balon-greyjoy", "type": "rumeur", "text": "Selon lord Balon, seuls des pleutres, des vieillards et des bleus sont restés derrière les armées du Nord.", "quote": "Il n’est demeuré à l’arrière que des pleutres, des vieillards, des bleus."},
-  {"subject": "balon-greyjoy", "type": "trait", "text": "Il rabroue Theon, qui veut donner un avis.", "quote": "Si j’ai besoin de tes conseils, je songerai à t’en aviser"},
-  {"subject": "aeron-greyjoy", "type": "trait", "text": "Prêtre du dieu Noyé, surnommé Tifs-trempes, il accompagnera Theon et doit bénir sa frégate.", "quote": "Aeron t’accompagnera, ainsi que Dagmer Gueule-en-deux."},
-  {"subject": "victarion-greyjoy", "type": "événement", "text": "Victarion mène l'effort principal : embouquer le fjord de Piquesel, remonter la Fièvre jusqu'à Moat Cailin.", "quote": "C’est à toi, Victarion, reprit lord Balon, qu’incombe l’effort principal."},
-  {"subject": "victarion-greyjoy", "type": "rumeur", "text": "Selon Theon, Victarion a incendié la flotte des Lannister à Port-Lannis durant la rébellion de lord Balon, mais suivant le plan d'Euron.", "quote": "il mena effectivement ses voiles jusque dans Port-Lannis et y incendia la flotte des Lannister"},
-  {"subject": "euron-greyjoy", "type": "statut", "text": "Euron, frère aîné de lord Balon, n'a pas été revu dans les îles depuis près de deux ans ; il n'a jamais renoncé à l'Antique Voie et commande Le Silence.", "quote": "Voilà près de deux ans qu’on ne l’a revu dans les îles."},
-  {"subject": "dagmer-gueule-en-deux", "type": "statut", "text": "Dagmer doit amener de Vieux-Wyk les Maisonpierre et les Timbal.", "quote": "Dagmer nous amène les Maisonpierre et les Timbal."},
-  {"subject": "lord-bonfrere", "type": "statut", "text": "Lord Bonfrère est arrivé de Grand Wyk la veille avec près de quarante bateaux.", "quote": "Lord Bonfrère était arrivé la nuit précédente de Grand Wyk avec le gros de ses forces, près de quarante bateaux."},
-  {"subject": "mere-de-theon", "type": "statut", "text": "La mère de Theon est partie pour Harloi.", "quote": "Elle est partie pour Harloi. Sans espoir de retour."},
-  {"subject": "fille-du-capitaine-myraham", "type": "événement", "text": "Consignée à bord du Myraham, elle essaie d'attirer l'attention de Theon.", "quote": "Elle était sévèrement consignée à bord"}
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Theon a passé dix ans à Winterfell ; il n'a pas navigué depuis des années et n'a jamais commandé à bord, mais se dit Fer-né.",
+   "quote": "Voilà quelques années que je n’ai navigué."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "Theon se dit l'héritier de Pyk et des îles de Fer, mais son père l'a à peine accueilli.",
+   "quote": "C’est à peine s’il m’a accueilli, moi, son propre sang, l’héritier de Pyk et des îles de Fer."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Reçoit de lord Balon une frégate neuve construite par Sigrinn, qu'il baptise Chienne de mer ; Oncle Aeron doit la bénir le lendemain et l'appareillage est prévu dans quinze jours.",
+   "quote": "Eh bien, voilà, tu l’as nommée. Chienne de mer."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Il cherche des combattants à sa dévotion personnelle, pas à celle de son père ou de ses oncles, et joue en attendant au fils obéissant.",
+   "quote": "des combattants qui fussent à son entière dévotion, pas à celle de ses père ou oncles"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Il monte un étalon noir nommé Blagueur, acheté à lord Botley, et son écuyer est Wex.",
+   "quote": "Lord Botley l’avait acheté à Port-Lannis l’an dernier."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Theon dit avoir tué un sauvageon pour sauver Bran et se vante auprès d'Esgred de ses exploits du Bois-aux-Murmures.",
+   "quote": "le sauvageon que j’ai tué pour sauver Bran"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Sa mère est partie à Harloi, sans espoir de retour ; Theon dit ne pas avoir le temps de lui rendre visite.",
+   "quote": "Elle est partie pour Harloi. Sans espoir de retour."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Lord Balon lui confie huit bateaux pour harceler la côte nord, avec Aeron et Dagmer Gueule-en-deux ; Theon juge ce commandement purement nominal.",
+   "quote": "Tu lanceras la première attaque en menant au nord huit bateaux"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Asha l'humilie devant la salle en lui lançant une hache et en le trompant sur son identité ; Theon s'empourpre et se sent ridiculisé.",
+   "quote": "Voilà messire mon époux."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "rumeur",
+   "text": "Selon Theon, ses oncles ne le menacent pas : Aeron est ivre de sainteté et Victarion fidèle ; il ignore ce que fait Euron.",
+   "quote": "Aeron est saoul d’eau de mer et de sainteté."
+  },
+  {
+   "subject": "esgred",
+   "type": "rumeur",
+   "text": "La jeune femme se présente comme Esgred, fille d'Ambrod et épouse du caréneur Sigrinn, et se dit mariée et enceinte ; elle présentera plus tard une hache comme son époux et un poignard comme son nourrisson.",
+   "quote": "Je suis Esgred. Fille d’Ambrod et femme de Sigrinn."
+  },
+  {
+   "subject": "esgred",
+   "type": "trait",
+   "text": "Femme fer-née mince aux longues jambes et aux cheveux noirs courts, un poignard à la ceinture, d'environ vingt-cinq ans selon Theon.",
+   "quote": "mince, avec de longues jambes et des cheveux noirs coupés court"
+  },
+  {
+   "subject": "asha",
+   "type": "relation",
+   "text": "Asha est la sœur de Theon, qui ne la reconnaît pas ; elle est revenue de Grand Wyk avec lord Bonfrère la veille et s'est fait passer pour Esgred pour le tester.",
+   "quote": "Je voulais d’abord voir qui tu étais. C’est fait."
+  },
+  {
+   "subject": "asha",
+   "type": "trait",
+   "text": "Elle porte d'habitude un haubert de mailles sur des caleçons de cuir bouilli, a un nez en bec de vautour et commande le Vent noir.",
+   "quote": "ta Chienne de mer est capable de tenir tête à mon Vent noir"
+  },
+  {
+   "subject": "asha",
+   "type": "statut",
+   "text": "Elle siège à la droite de lord Balon au banquet, place que Theon croit sienne.",
+   "quote": "A droite, Asha, fièrement campée pour ce suprême honneur."
+  },
+  {
+   "subject": "asha",
+   "type": "trait",
+   "text": "Elle estime que les îles de Fer font leurs propres lois et que Theon, après dix ans loin de chez lui, ne connaît personne.",
+   "quote": "nos lois, nous les faisons nous-mêmes"
+  },
+  {
+   "subject": "asha",
+   "type": "événement",
+   "text": "Lord Balon lui confie trente bateaux de troupes d'élite pour prendre Motte-la-Forêt par un débarquement au nord.",
+   "quote": "tu emmèneras trente bateaux de troupes d’élite au-delà de la presqu’île de Merdragon"
+  },
+  {
+   "subject": "wex",
+   "type": "trait",
+   "text": "Écuyer de Theon, muet de naissance, malin, âgé de vingt ans, rejeton d'un demi-frère de lord Botley ; il gagne aux dés à l'auberge.",
+   "quote": "cet obscur rejeton d’un demi-frère de lord Botley"
+  },
+  {
+   "subject": "sigrinn",
+   "type": "trait",
+   "text": "Sigrinn est le caréneur de lord Balon et a construit la frégate de Theon ; Theon se rappelle un homme épais au front boutonneux.",
+   "quote": "C’est Sigrinn, le caréneur du seigneur mon père, qui l’a construite."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "trait",
+   "text": "Lord Balon siège sur le trône de Grès en forme de seiche géante ; il ne tient plus la boisson et, selon Theon, se retire tôt du banquet.",
+   "quote": "Il ne tient plus la boisson."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "statut",
+   "text": "Il interdit tout départ de marchands de Lordsport depuis deux semaines, pour que le continent ignore ses concentrations de troupes avant l'attaque.",
+   "quote": "Lord Balon interdisait au capitaine d’appareiller depuis deux semaines."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "événement",
+   "text": "Expose son plan de guerre : prendre Moat Cailin pour couper le retour du jeune loup, avec Victarion remontant la rivière vers le Neck.",
+   "quote": "Aussitôt que nous tiendrons Moat Cailin, le louveteau ne pourra plus regagner son fief"
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "rumeur",
+   "text": "Selon lord Balon, seuls des pleutres, des vieillards et des bleus sont restés derrière les armées du Nord.",
+   "quote": "Il n’est demeuré à l’arrière que des pleutres, des vieillards, des bleus."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "trait",
+   "text": "Il rabroue Theon, qui veut donner un avis.",
+   "quote": "Si j’ai besoin de tes conseils, je songerai à t’en aviser"
+  },
+  {
+   "subject": "aeron-greyjoy",
+   "type": "trait",
+   "text": "Prêtre du dieu Noyé, surnommé Tifs-trempes, il accompagnera Theon et doit bénir sa frégate.",
+   "quote": "Aeron t’accompagnera, ainsi que Dagmer Gueule-en-deux."
+  },
+  {
+   "subject": "victarion-greyjoy",
+   "type": "événement",
+   "text": "Victarion mène l'effort principal : embouquer le fjord de Piquesel, remonter la Fièvre jusqu'à Moat Cailin.",
+   "quote": "C’est à toi, Victarion, reprit lord Balon, qu’incombe l’effort principal."
+  },
+  {
+   "subject": "victarion-greyjoy",
+   "type": "rumeur",
+   "text": "Selon Theon, Victarion a incendié la flotte des Lannister à Port-Lannis durant la rébellion de lord Balon, mais suivant le plan d'Euron.",
+   "quote": "il mena effectivement ses voiles jusque dans Port-Lannis et y incendia la flotte des Lannister"
+  },
+  {
+   "subject": "euron-greyjoy",
+   "type": "statut",
+   "text": "Euron, frère aîné de lord Balon, n'a pas été revu dans les îles depuis près de deux ans ; il n'a jamais renoncé à l'Antique Voie et commande Le Silence.",
+   "quote": "Voilà près de deux ans qu’on ne l’a revu dans les îles."
+  },
+  {
+   "subject": "dagmer-gueule-en-deux",
+   "type": "statut",
+   "text": "Dagmer doit amener de Vieux-Wyk les Maisonpierre et les Timbal.",
+   "quote": "Dagmer nous amène les Maisonpierre et les Timbal."
+  },
+  {
+   "subject": "lord-bonfrere",
+   "type": "statut",
+   "text": "Lord Bonfrère est arrivé de Grand Wyk la veille avec près de quarante bateaux.",
+   "quote": "Lord Bonfrère était arrivé la nuit précédente de Grand Wyk avec le gros de ses forces, près de quarante bateaux."
+  },
+  {
+   "subject": "mere-de-theon",
+   "type": "statut",
+   "text": "La mère de Theon est partie pour Harloi.",
+   "quote": "Elle est partie pour Harloi. Sans espoir de retour."
+  },
+  {
+   "subject": "fille-du-capitaine-myraham",
+   "type": "événement",
+   "text": "Consignée à bord du Myraham, elle essaie d'attirer l'attention de Theon.",
+   "quote": "Elle était sévèrement consignée à bord"
+  }
  ],
  "houses": [
-  {"id": "greyjoy", "fact": "Theon est l'héritier de Pyk ; le trône de Grès de lord Balon, en forme de seiche géante, passe pour avoir été trouvé par les Premiers Hommes sur le rivage de Vieux-Wyk.", "quote": "l’héritier de Pyk et des îles de Fer", "seat": "pyk"},
-  {"id": "greyjoy", "fact": "Les Fer-nés répondent à la prière au dieu Noyé par « Ce qui est mort ne saurait mourir ».", "quote": "Ce qui est mort ne saurait mourir."},
-  {"id": "bonfrere", "fact": "Les hommes de lord Bonfrère se reconnaissent à leur ceinture bicolore en poil de bique.", "quote": "D’emblée reconnaissables à leur ceinture bicolore en poil de bique", "seat": "grand-wyk"},
-  {"id": "glover", "fact": "La forteresse de Motte-la-Forêt appartient aux Glover, dont Galbart et Robett sont partis guerroyer dans le sud.", "quote": "La forteresse de Motte-la-Forêt appartenait aux Glover.", "seat": "motte-la-foret"}
+  {
+   "id": "greyjoy",
+   "fact": "Theon est l'héritier de Pyk ; le trône de Grès de lord Balon, en forme de seiche géante, passe pour avoir été trouvé par les Premiers Hommes sur le rivage de Vieux-Wyk.",
+   "quote": "l’héritier de Pyk et des îles de Fer",
+   "seat": "pyk"
+  },
+  {
+   "id": "greyjoy",
+   "fact": "Les Fer-nés répondent à la prière au dieu Noyé par « Ce qui est mort ne saurait mourir ».",
+   "quote": "Ce qui est mort ne saurait mourir."
+  },
+  {
+   "id": "bonfrere",
+   "fact": "Les hommes de lord Bonfrère se reconnaissent à leur ceinture bicolore en poil de bique.",
+   "quote": "D’emblée reconnaissables à leur ceinture bicolore en poil de bique",
+   "seat": "grand-wyk"
+  },
+  {
+   "id": "glover",
+   "fact": "La forteresse de Motte-la-Forêt appartient aux Glover, dont Galbart et Robett sont partis guerroyer dans le sud.",
+   "quote": "La forteresse de Motte-la-Forêt appartenait aux Glover.",
+   "seat": "motte-la-foret"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Aeron Tifs-trempes proclame que les flots de la fureur vont se gonfler et que le pouvoir du dieu Noyé déferlera sur les terres vertes.", "quote": "Lors se gonfleront les flots de la fureur, et le pouvoir du dieu Noyé déferlera sur les terres vertes !"}
+  {
+   "text": "Aeron Tifs-trempes proclame que les flots de la fureur vont se gonfler et que le pouvoir du dieu Noyé déferlera sur les terres vertes.",
+   "quote": "Lors se gonfleront les flots de la fureur, et le pouvoir du dieu Noyé déferlera sur les terres vertes !"
+  }
  ],
  "reader_inferences": [],
  "identity_links": [
-  {"from": "esgred", "to": "asha", "text": "La jeune femme qui se faisait appeler Esgred est Asha, la sœur de Theon.", "quote": "Lady Asha ! Vous êtes de retour..."}
+  {
+   "from": "esgred",
+   "to": "asha",
+   "text": "La jeune femme qui se faisait appeler Esgred est Asha, la sœur de Theon.",
+   "quote": "Lady Asha ! Vous êtes de retour..."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "balon-greyjoy",
+   "rel": "parent",
+   "b": "theon-greyjoy",
+   "text": "Lord Balon est le père de Theon.",
+   "quote": "C’est à peine s’il m’a accueilli, moi, son propre sang, l’héritier de Pyk et des îles de Fer."
+  },
+  {
+   "a": "theon-greyjoy",
+   "rel": "fratrie",
+   "b": "asha",
+   "text": "Asha est la sœur de Theon.",
+   "quote": "Je voulais d’abord voir qui tu étais. C’est fait."
+  },
+  {
+   "a": "balon-greyjoy",
+   "rel": "fratrie",
+   "b": "euron-greyjoy",
+   "text": "Euron est le frère aîné de lord Balon.",
+   "quote": "Voilà près de deux ans qu’on ne l’a revu dans les îles."
+  },
+  {
+   "a": "mere-de-theon",
+   "rel": "parent",
+   "b": "theon-greyjoy",
+   "text": "La mère de Theon est partie pour Harloi.",
+   "quote": "Elle est partie pour Harloi. Sans espoir de retour."
+  },
+  {
+   "a": "esgred",
+   "rel": "conjoint",
+   "b": "sigrinn",
+   "rumeur": true,
+   "text": "Esgred se présente comme la femme de Sigrinn.",
+   "quote": "Je suis Esgred. Fille d’Ambrod et femme de Sigrinn."
+  }
  ]
 }

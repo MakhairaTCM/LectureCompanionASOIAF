@@ -666,5 +666,85 @@
    "note": "Jorah avance qu'aucun écuyer n'oserait parler ainsi à la reine ; Daenerys répond qu'il parle sur son ordre."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère défunt de Daenerys.",
+   "quote": "il lui arrivait néanmoins par moments de le regretter"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "rhaegar",
+   "text": "Rhaegar est le frère aîné de Daenerys.",
+   "quote": "son plus vieil ami était Arthur Dayne"
+  },
+  {
+   "a": "aerys-targaryen",
+   "rel": "parent",
+   "b": "daenerys-targaryen",
+   "text": "Le roi Aerys est le père de Daenerys.",
+   "quote": "elle était venue hurlante au monde à Peyredragon"
+  },
+  {
+   "a": "reine-rhaella",
+   "rel": "parent",
+   "b": "rhaegar",
+   "text": "La reine Rhaella est la mère de Rhaegar.",
+   "quote": "son plus vieil ami était Arthur Dayne"
+  },
+  {
+   "a": "jorah-mormont",
+   "rel": "conjoint",
+   "b": "lynce",
+   "text": "Lynce Hightower est la seconde épouse de Jorah.",
+   "quote": "mais qui l'avait ruiné puis abandonné"
+  },
+  {
+   "a": "khal-drogo",
+   "rel": "conjoint",
+   "b": "daenerys-targaryen",
+   "note": "veuve",
+   "text": "Khal Drogo est l'époux défunt de Daenerys.",
+   "quote": "les baisers de Khal Drogo étaient les seuls qu'elle eût jamais reçus"
+  },
+  {
+   "a": "aegon-le-conquerant",
+   "rel": "conjoint",
+   "b": "rhaenys",
+   "text": "Rhaenys est la sœur et épouse d'Aegon.",
+   "quote": "Balerion, Meraxès et Vaghar, montés par Aegon, Rhaenys et Visenya."
+  },
+  {
+   "a": "aegon-le-conquerant",
+   "rel": "conjoint",
+   "b": "visenya",
+   "text": "Visenya est la sœur et épouse d'Aegon.",
+   "quote": "Balerion, Meraxès et Vaghar, montés par Aegon, Rhaenys et Visenya."
+  },
+  {
+   "a": "aegon-le-conquerant",
+   "rel": "fratrie",
+   "b": "rhaenys",
+   "text": "Rhaenys est la sœur d'Aegon.",
+   "quote": "Balerion, Meraxès et Vaghar, montés par Aegon, Rhaenys et Visenya."
+  },
+  {
+   "a": "aegon-le-conquerant",
+   "rel": "fratrie",
+   "b": "visenya",
+   "text": "Visenya est la sœur d'Aegon.",
+   "quote": "Balerion, Meraxès et Vaghar, montés par Aegon, Rhaenys et Visenya."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est le fils de l'Usurpateur.",
+   "quote": "Mais son fils lui a succédé."
+  }
+ ]
 }

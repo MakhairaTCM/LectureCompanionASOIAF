@@ -7,72 +7,381 @@
  "summary_short": "À peine arrivé à Port-Réal, Ned découvre au Conseil restreint que la Couronne est lourdement endettée. Littlefinger le conduit en secret auprès de Catelyn, qui lui apprend l'attaque contre Bran ; Ned la renvoie dans le Nord pour préparer les défenses.",
  "summary": "Ned arrive épuisé au Donjon Rouge et doit aussitôt siéger au Conseil restreint avec Varys, Renly, Littlefinger et le Grand Mestre Pycelle. Le roi ordonne un tournoi somptueux en l'honneur de sa nouvelle Main ; Littlefinger révèle que le Trésor est vide et que la Couronne doit plus de six millions de dragons d'or, dont la moitié à lord Tywin. Ned lève la séance, contrarié. Littlefinger le fait sortir du château par un passage secret et le mène dans un bordel qui lui appartient, où l'attend Catelyn. Elle lui raconte l'attaque contre Bran et lui montre le poignard, que Littlefinger attribue à Tyrion. Ned pense avec remords à Lady, se méfie de Littlefinger, mais accepte son aide pour enquêter sur la mort de Jon Arryn. Il renvoie Catelyn à Winterfell avec ser Rodrik, chargée de faire fortifier Moat Cailin et Blancport et de surveiller Theon. Il compte, s'il trouve la preuve d'un crime des Lannister, la porter au roi.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "note": "Donjon Rouge, salle du Conseil, puis un bordel au bord de la Néra", "quote": "En franchissant à cheval les colossales portes de bronze du Donjon Rouge"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "note": "où Ned renvoie Catelyn", "quote": "Vous allez retourner sur-le-champ à Winterfell, je le veux."},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "note": "à fortifier", "quote": "pour qu’ils lèvent chacun cent archers et aillent fortifier Moat Cailin"},
-  {"place_id": "blancport", "name": "Blancport", "role": "mentionné", "precision": "exacte", "note": "défenses à renforcer", "quote": "Avise lord Manderly d’avoir a renforcer et restaurer toutes les défenses de Blancport"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "Deux cents archers déterminés tiendraient le Neck contre une armée."},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "note": "où Stannis est parti", "quote": "Lord Stannis s’est embarqué pour Peyredragon peu après le départ du roi pour le nord"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "Donjon Rouge, salle du Conseil, puis un bordel au bord de la Néra",
+   "quote": "En franchissant à cheval les colossales portes de bronze du Donjon Rouge"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "destination",
+   "precision": "exacte",
+   "note": "où Ned renvoie Catelyn",
+   "quote": "Vous allez retourner sur-le-champ à Winterfell, je le veux."
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "à fortifier",
+   "quote": "pour qu’ils lèvent chacun cent archers et aillent fortifier Moat Cailin"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "défenses à renforcer",
+   "quote": "Avise lord Manderly d’avoir a renforcer et restaurer toutes les défenses de Blancport"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Deux cents archers déterminés tiendraient le Neck contre une armée."
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "où Stannis est parti",
+   "quote": "Lord Stannis s’est embarqué pour Peyredragon peu après le départ du roi pour le nord"
+  }
  ],
- "movement": {"character": "eddard-stark", "from": "darry", "to": "port-real", "note": "arrivée à Port-Réal après deux semaines de route depuis le Trident"},
+ "movement": {
+  "character": "eddard-stark",
+  "from": "darry",
+  "to": "port-real",
+  "note": "arrivée à Port-Réal après deux semaines de route depuis le Trident"
+ },
  "characters": [
-  {"id": "eddard-stark", "name": "Eddard Stark", "present": true, "role": "POV, Main du Roi"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "conseiller"},
-  {"id": "renly", "name": "lord Renly", "present": true, "role": "conseiller, frère du roi"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "Grand Argentier, conduit Ned auprès de Catelyn"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "conseiller"},
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "cachée dans un bordel de Port-Réal"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "garde l'entrée du bordel"},
-  {"id": "poole", "name": "Vayon Poole", "present": true, "role": "intendant de Ned"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "pas encore arrivé, ordonne un tournoi"},
-  {"id": "stannis", "name": "Lord Stannis", "present": false, "role": "parti pour Peyredragon"},
-  {"id": "barristan-selmy", "name": "ser Barristan", "present": false, "role": "aux côtés du roi"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "en deuil de Lady"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "en deuil de Mycah"},
-  {"id": "joffrey", "name": "le prince Joffrey", "present": false, "role": "se rétablit"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "principal créancier de la Couronne"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": false, "role": "propriétaire présumé du poignard"},
-  {"id": "brandon-stark", "name": "Brandon", "present": false, "role": "frère mort de Ned"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "Main précédente"},
-  {"id": "fils-de-rhaegar", "name": "le fils de Rhaegar", "present": false, "role": "souvenir de Ned"},
-  {"id": "helman-tallhart", "name": "Helman Tallhart", "present": false, "role": "vassal de Ned"},
-  {"id": "galbart-glover", "name": "Galbart Glover", "present": false, "role": "vassal de Ned"},
-  {"id": "lord-manderly", "name": "lord Manderly", "present": false, "role": "vassal de Ned, à Blancport"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": false, "role": "à surveiller"}
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": true,
+   "role": "POV, Main du Roi"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "conseiller"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": true,
+   "role": "conseiller, frère du roi"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "Grand Argentier, conduit Ned auprès de Catelyn"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "conseiller"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "cachée dans un bordel de Port-Réal"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "garde l'entrée du bordel"
+  },
+  {
+   "id": "poole",
+   "name": "Vayon Poole",
+   "present": true,
+   "role": "intendant de Ned"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "pas encore arrivé, ordonne un tournoi"
+  },
+  {
+   "id": "stannis",
+   "name": "Lord Stannis",
+   "present": false,
+   "role": "parti pour Peyredragon"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan",
+   "present": false,
+   "role": "aux côtés du roi"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "en deuil de Lady"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "en deuil de Mycah"
+  },
+  {
+   "id": "joffrey",
+   "name": "le prince Joffrey",
+   "present": false,
+   "role": "se rétablit"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "principal créancier de la Couronne"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": false,
+   "role": "propriétaire présumé du poignard"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon",
+   "present": false,
+   "role": "frère mort de Ned"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "Main précédente"
+  },
+  {
+   "id": "fils-de-rhaegar",
+   "name": "le fils de Rhaegar",
+   "present": false,
+   "role": "souvenir de Ned"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "Helman Tallhart",
+   "present": false,
+   "role": "vassal de Ned"
+  },
+  {
+   "id": "galbart-glover",
+   "name": "Galbart Glover",
+   "present": false,
+   "role": "vassal de Ned"
+  },
+  {
+   "id": "lord-manderly",
+   "name": "lord Manderly",
+   "present": false,
+   "role": "vassal de Ned, à Blancport"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "à surveiller"
+  }
  ],
  "facts": [
-  {"subject": "eddard-stark", "type": "statut", "text": "S'installe dans les anciens appartements de Jon Arryn, dans la tour de la Main.", "quote": "Nous vous avons donné les appartements qu’occupait lord Arryn dans la tour de la Main."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Au Conseil restreint, apprend que le roi exige un grand tournoi en son honneur et que le Trésor est vide ; il juge ce tournoi une folie et lève la séance.", "quote": "Ce tournoi est une folie que le royaume ne peut se permettre."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Retrouve Catelyn en secret et apprend l'attaque contre Bran ; il se demande s'il n'a pas commis une folie en tuant la louve de Sansa.", "quote": "Si ces loups étaient un don des dieux, quelle folie n’avait-il pas commise ?"},
-  {"subject": "eddard-stark", "type": "relation", "text": "Méprise et se méfie de Littlefinger, mais accepte son aide.", "quote": "Vous êtes bien le dernier homme à qui je confierais la moindre part à rien, lord Baelish."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Renvoie Catelyn à Winterfell et fait préparer les défenses du Nord, tout en voulant porter au roi toute preuve contre les Lannister.", "quote": "Deux cents archers déterminés tiendraient le Neck contre une armée."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Retrouve Ned dans un bordel de Littlefinger, lui raconte tout et accepte de rentrer à Winterfell avec ser Rodrik sans voir ses filles.", "quote": "Repars avec ser Rodrik. Je veillerai sur nos filles."},
-  {"subject": "petyr-baelish", "type": "rumeur", "text": "Selon Littlefinger, le Trésor est vide et la Couronne doit plus de six millions de dragons d'or, dont trois millions à lord Tywin, le reste à lord Tyrell, à la Banque de Fer de Braavos, à des cartels de Tyrosh et au Grand Septon.", "quote": "De plus de six millions de pièces d’or, lord Stark."},
-  {"subject": "petyr-baelish", "type": "statut", "text": "Possède un bordel en ville ; il fait sortir Ned du château par un passage secret dans la falaise.", "quote": "La chance a voulu que je fusse propriétaire de cet établissement singulier."},
-  {"subject": "petyr-baelish", "type": "relation", "text": "Porte toujours une marque du duel contre Brandon ; il méprise les Stark mais promet d'aider Ned par égard pour Catelyn.", "quote": "Je porte en permanence un gage de son estime."},
-  {"subject": "petyr-baelish", "type": "rumeur", "text": "Selon Littlefinger, Tyrion n'a pas pu agir seul, et le roi n'a probablement rien su ; il affirme aussi tenir Varys.", "quote": "Le Lutin ne saurait avoir agi seul !"},
-  {"subject": "renly", "type": "trait", "text": "Avait huit ans quand Robert est monté sur le trône ; il ressemble désormais trait pour trait au Robert d'autrefois et dépense beaucoup pour sa parure.", "quote": "Agé seulement de huit ans quand son frère avait accédé au trône"},
-  {"subject": "mestre-pycelle", "type": "trait", "text": "Grand Mestre âgé, chauve et ventru ; sa chaîne est faite de vingt-quatre chaînes de métaux différents.", "quote": "son collier se composait de vingt-quatre lourdes chaînes torsadées en une seule"},
-  {"subject": "varys", "type": "relation", "text": "Le conseiller que Ned apprécie le moins.", "quote": "le conseiller qu’il appréciait le moins, Varys"},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Aime les tournois et les fêtes, déteste s'occuper des finances et laisse le Conseil gouverner.", "quote": "Ainsi nous incombe-t-il de gouverner le royaume."},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon la rumeur, il voyage désormais dans le carrosse, le plus souvent ivre.", "quote": "la rumeur voulait qu’il se trouvât désormais à bord de l’inénarrable carrosse, et le plus souvent fin saoul"},
-  {"subject": "stannis", "type": "statut", "text": "Est parti pour Peyredragon peu après le départ du roi pour le nord.", "quote": "Lord Stannis s’est embarqué pour Peyredragon peu après le départ du roi pour le nord"},
-  {"subject": "sansa-stark", "type": "relation", "text": "En deuil, reproche sans cesse à Arya la mort de Lady.", "quote": "Sansa accablait sa sœur de reproches et lui répétait que Lady était morte à la place de Nymeria."},
-  {"subject": "arya-stark", "type": "statut", "text": "Ne se remet pas de la mort de Mycah et rumine en silence.", "quote": "Arya ne se remettait pas davantage de la fin sinistre du garçon boucher."},
-  {"subject": "joffrey", "type": "statut", "text": "Se rétablit de sa blessure.", "quote": "le prince se porte de mieux en mieux"},
-  {"subject": "brandon-stark", "type": "statut", "text": "Mort depuis quatorze ans.", "quote": "votre frère se délite dans sa tombe glacée depuis quatorze ans"},
-  {"subject": "fils-de-rhaegar", "type": "événement", "text": "Ned se souvient de son petit cadavre, la tête écrasée, dont Robert se détournait.", "quote": "Il revit le cadavre minuscule du fils de Rhaegar, sa tête en bouillie"},
-  {"subject": "helman-tallhart", "type": "statut", "text": "Doit lever cent archers pour fortifier Moat Cailin, sur ordre de Ned.", "quote": "envoie un mot scellé de mon sceau à Helman Tallhart et à Galbart Glover"},
-  {"subject": "galbart-glover", "type": "statut", "text": "Doit lever cent archers pour fortifier Moat Cailin, sur ordre de Ned.", "quote": "pour qu’ils lèvent chacun cent archers et aillent fortifier Moat Cailin"},
-  {"subject": "lord-manderly", "type": "statut", "text": "Doit renforcer les défenses de Blancport.", "quote": "Avise lord Manderly d’avoir a renforcer et restaurer toutes les défenses de Blancport"},
-  {"subject": "theon-greyjoy", "type": "statut", "text": "Ned ordonne qu'on le surveille en permanence, la flotte de son père pouvant être décisive en cas de guerre.", "quote": "A compter d’aujourd’hui, je veux qu’on ait l’œil en permanence sur Theon Greyjoy."}
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "S'installe dans les anciens appartements de Jon Arryn, dans la tour de la Main.",
+   "quote": "Nous vous avons donné les appartements qu’occupait lord Arryn dans la tour de la Main."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Au Conseil restreint, apprend que le roi exige un grand tournoi en son honneur et que le Trésor est vide ; il juge ce tournoi une folie et lève la séance.",
+   "quote": "Ce tournoi est une folie que le royaume ne peut se permettre."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Retrouve Catelyn en secret et apprend l'attaque contre Bran ; il se demande s'il n'a pas commis une folie en tuant la louve de Sansa.",
+   "quote": "Si ces loups étaient un don des dieux, quelle folie n’avait-il pas commise ?"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "Méprise et se méfie de Littlefinger, mais accepte son aide.",
+   "quote": "Vous êtes bien le dernier homme à qui je confierais la moindre part à rien, lord Baelish."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Renvoie Catelyn à Winterfell et fait préparer les défenses du Nord, tout en voulant porter au roi toute preuve contre les Lannister.",
+   "quote": "Deux cents archers déterminés tiendraient le Neck contre une armée."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Retrouve Ned dans un bordel de Littlefinger, lui raconte tout et accepte de rentrer à Winterfell avec ser Rodrik sans voir ses filles.",
+   "quote": "Repars avec ser Rodrik. Je veillerai sur nos filles."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, le Trésor est vide et la Couronne doit plus de six millions de dragons d'or, dont trois millions à lord Tywin, le reste à lord Tyrell, à la Banque de Fer de Braavos, à des cartels de Tyrosh et au Grand Septon.",
+   "quote": "De plus de six millions de pièces d’or, lord Stark."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Possède un bordel en ville ; il fait sortir Ned du château par un passage secret dans la falaise.",
+   "quote": "La chance a voulu que je fusse propriétaire de cet établissement singulier."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Porte toujours une marque du duel contre Brandon ; il méprise les Stark mais promet d'aider Ned par égard pour Catelyn.",
+   "quote": "Je porte en permanence un gage de son estime."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, Tyrion n'a pas pu agir seul, et le roi n'a probablement rien su ; il affirme aussi tenir Varys.",
+   "quote": "Le Lutin ne saurait avoir agi seul !"
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Avait huit ans quand Robert est monté sur le trône ; il ressemble désormais trait pour trait au Robert d'autrefois et dépense beaucoup pour sa parure.",
+   "quote": "Agé seulement de huit ans quand son frère avait accédé au trône"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "trait",
+   "text": "Grand Mestre âgé, chauve et ventru ; sa chaîne est faite de vingt-quatre chaînes de métaux différents.",
+   "quote": "son collier se composait de vingt-quatre lourdes chaînes torsadées en une seule"
+  },
+  {
+   "subject": "varys",
+   "type": "relation",
+   "text": "Le conseiller que Ned apprécie le moins.",
+   "quote": "le conseiller qu’il appréciait le moins, Varys"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Aime les tournois et les fêtes, déteste s'occuper des finances et laisse le Conseil gouverner.",
+   "quote": "Ainsi nous incombe-t-il de gouverner le royaume."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon la rumeur, il voyage désormais dans le carrosse, le plus souvent ivre.",
+   "quote": "la rumeur voulait qu’il se trouvât désormais à bord de l’inénarrable carrosse, et le plus souvent fin saoul"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Est parti pour Peyredragon peu après le départ du roi pour le nord.",
+   "quote": "Lord Stannis s’est embarqué pour Peyredragon peu après le départ du roi pour le nord"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "En deuil, reproche sans cesse à Arya la mort de Lady.",
+   "quote": "Sansa accablait sa sœur de reproches et lui répétait que Lady était morte à la place de Nymeria."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Ne se remet pas de la mort de Mycah et rumine en silence.",
+   "quote": "Arya ne se remettait pas davantage de la fin sinistre du garçon boucher."
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Se rétablit de sa blessure.",
+   "quote": "le prince se porte de mieux en mieux"
+  },
+  {
+   "subject": "brandon-stark",
+   "type": "statut",
+   "text": "Mort depuis quatorze ans.",
+   "quote": "votre frère se délite dans sa tombe glacée depuis quatorze ans"
+  },
+  {
+   "subject": "fils-de-rhaegar",
+   "type": "événement",
+   "text": "Ned se souvient de son petit cadavre, la tête écrasée, dont Robert se détournait.",
+   "quote": "Il revit le cadavre minuscule du fils de Rhaegar, sa tête en bouillie"
+  },
+  {
+   "subject": "helman-tallhart",
+   "type": "statut",
+   "text": "Doit lever cent archers pour fortifier Moat Cailin, sur ordre de Ned.",
+   "quote": "envoie un mot scellé de mon sceau à Helman Tallhart et à Galbart Glover"
+  },
+  {
+   "subject": "galbart-glover",
+   "type": "statut",
+   "text": "Doit lever cent archers pour fortifier Moat Cailin, sur ordre de Ned.",
+   "quote": "pour qu’ils lèvent chacun cent archers et aillent fortifier Moat Cailin"
+  },
+  {
+   "subject": "lord-manderly",
+   "type": "statut",
+   "text": "Doit renforcer les défenses de Blancport.",
+   "quote": "Avise lord Manderly d’avoir a renforcer et restaurer toutes les défenses de Blancport"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "Ned ordonne qu'on le surveille en permanence, la flotte de son père pouvant être décisive en cas de guerre.",
+   "quote": "A compter d’aujourd’hui, je veux qu’on ait l’œil en permanence sur Theon Greyjoy."
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Principaux créanciers de la Couronne, selon Littlefinger ; selon Ned, ils sont sans pitié pour la faiblesse.", "quote": "Les Lannister sont sans merci pour la faiblesse"},
-  {"id": "greyjoy", "fact": "Possèdent une flotte qui serait vitale en cas de guerre, selon Ned.", "quote": "En cas de guerre, la flotte de son père serait vitale."},
-  {"id": "manderly", "fact": "Lord Manderly a la charge des défenses de Blancport.", "quote": "Avise lord Manderly d’avoir a renforcer et restaurer toutes les défenses de Blancport", "seat": "blancport"}
+  {
+   "id": "lannister",
+   "fact": "Principaux créanciers de la Couronne, selon Littlefinger ; selon Ned, ils sont sans pitié pour la faiblesse.",
+   "quote": "Les Lannister sont sans merci pour la faiblesse"
+  },
+  {
+   "id": "greyjoy",
+   "fact": "Possèdent une flotte qui serait vitale en cas de guerre, selon Ned.",
+   "quote": "En cas de guerre, la flotte de son père serait vitale."
+  },
+  {
+   "id": "manderly",
+   "fact": "Lord Manderly a la charge des défenses de Blancport.",
+   "quote": "Avise lord Manderly d’avoir a renforcer et restaurer toutes les défenses de Blancport",
+   "seat": "blancport"
+  }
  ],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "arya-stark",
+   "rel": "fratrie",
+   "b": "sansa-stark",
+   "text": "Sansa et Arya sont sœurs.",
+   "quote": "Sansa accablait sa sœur de reproches et lui répétait que Lady était morte à la place de Nymeria."
+  }
+ ],
+ "identity_links": []
 }

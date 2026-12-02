@@ -7,66 +7,361 @@
  "summary_short": "En chassant les chats du Donjon Rouge, Arya s'égare dans les souterrains et surprend deux inconnus qui parlent de guerre imminente et d'éliminer la Main. Ned ne la croit pas ; Yoren arrive avec une nouvelle urgente.",
  "summary": "Pour l'entraînement que lui impose Syrio, Arya traque les chats du Donjon Rouge et finit par attraper un vieux matou borgne. Surprise par la princesse Myrcella, le prince Tommen et leur septa, qui la prennent pour un garçon des rues, elle s'enfuit en renversant Tommen et se perd dans les profondeurs du château. Dans une cave pleine d'énormes crânes, elle domine sa peur, puis surprend près d'un puits deux hommes inconnus : un gros homme à barbe jaune fourchue, à l'accent des cités libres, et un homme armé au visage balafré. Ils évoquent la guerre qui menace entre le loup et le lion, l'enquête de lord Stark et la possibilité de tuer une seconde Main ; l'un veut gagner du temps, l'autre presse d'agir. Arya les suit dans un tunnel jusqu'à un égout qui débouche sur la Néra, puis regagne le château à grand-peine. Ned l'écoute mais croit qu'elle a entendu des baladins. Yoren arrive alors en hâte avec une nouvelle qu'il ne veut révéler qu'au seul Ned, et Arya est renvoyée dans sa chambre.",
  "locations": [
-  {"place_id": "port-real", "name": "le Donjon Rouge", "role": "principal", "precision": "exacte", "note": "souterrains, tunnel et égout jusqu'à la Néra", "quote": "Au débouché d’un égout dans la Néra."},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "Dans les lettres qu’il adresse à Hautjardin"},
-  {"place_id": "castral-roc", "name": "Castra Roc", "role": "mentionné", "precision": "exacte", "quote": "A bride abattue, certains, sur Castra Roc"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "J’ suis v’nu chercher des hommes pour le Mur"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Robb et Bran sont à Winterfell, Jon au Mur"}
+  {
+   "place_id": "port-real",
+   "name": "le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "souterrains, tunnel et égout jusqu'à la Néra",
+   "quote": "Au débouché d’un égout dans la Néra."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Dans les lettres qu’il adresse à Hautjardin"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castra Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A bride abattue, certains, sur Castra Roc"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "J’ suis v’nu chercher des hommes pour le Mur"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Robb et Bran sont à Winterfell, Jon au Mur"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, chasse les chats, surprend un complot"},
-  {"id": "myrcella", "name": "la princesse Myrcella", "present": true, "role": "surprend Arya"},
-  {"id": "tommen-baratheon", "name": "le prince Tommen", "present": true, "role": "renversé par Arya"},
-  {"id": "septa-des-enfants-royaux", "name": "une septa au poitrail de cheval de trait", "present": true, "role": "accompagne Myrcella et Tommen"},
-  {"id": "godwyn", "name": "Godwyn", "present": true, "role": "garde Lannister"},
-  {"id": "homme-barbe-fourchue", "name": "l’homme à la barbe jaune fourchue", "present": true, "role": "inconnu surpris par Arya, non nommé"},
-  {"id": "homme-coiffe-d-acier", "name": "l’homme balafré à la coiffe d’acier", "present": true, "role": "inconnu surpris par Arya, non nommé"},
-  {"id": "gros-tom", "name": "Gros Tom", "present": true, "role": "garde de Ned"},
-  {"id": "harwin", "name": "Harwin", "present": true, "role": "garde de Ned"},
-  {"id": "eddard-stark", "name": "Père", "present": true, "role": "écoute Arya sans la croire"},
-  {"id": "desmond", "name": "Desmond", "present": true, "role": "garde de Ned"},
-  {"id": "yoren", "name": "Yoren", "present": true, "role": "frère noir venu en hâte"},
-  {"id": "syrio-forel", "name": "Syrio", "present": false, "role": "maître d'Arya"},
-  {"id": "stannis", "name": "Stannis Baratheon", "present": false, "role": "hors de portée selon le balafré"},
-  {"id": "lysa", "name": "Lysa Arryn", "present": false, "role": "hors de portée selon le balafré"},
-  {"id": "loras-tyrell", "name": "le chevalier des Fleurs", "present": false, "role": "écrit à Hautjardin"},
-  {"id": "mace-tyrell", "name": "Tyrell", "present": false, "role": "destinataire des lettres de Loras"},
-  {"id": "margaery-tyrell", "name": "sa fille", "present": false, "role": "fille de Tyrell, quatorze ans"},
-  {"id": "renly", "name": "lord Renly", "present": false, "role": "voudrait la marier au roi"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": false, "role": "accusé de manigances"},
-  {"id": "catelyn-stark", "name": "sa femme", "present": false, "role": "a enlevé Tyrion"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": false, "role": "enlevé"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "apprendra la nouvelle"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère de Tyrion"},
-  {"id": "mormont", "name": "l’ vieux Mormont", "present": false, "role": "a envoyé Yoren"},
-  {"id": "benjen-stark", "name": "Benjen Stark", "present": false, "role": "disparu"},
-  {"id": "jon-snow", "name": "Jon Snow", "present": false, "role": "au Mur"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, chasse les chats, surprend un complot"
+  },
+  {
+   "id": "myrcella",
+   "name": "la princesse Myrcella",
+   "present": true,
+   "role": "surprend Arya"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "le prince Tommen",
+   "present": true,
+   "role": "renversé par Arya"
+  },
+  {
+   "id": "septa-des-enfants-royaux",
+   "name": "une septa au poitrail de cheval de trait",
+   "present": true,
+   "role": "accompagne Myrcella et Tommen"
+  },
+  {
+   "id": "godwyn",
+   "name": "Godwyn",
+   "present": true,
+   "role": "garde Lannister"
+  },
+  {
+   "id": "homme-barbe-fourchue",
+   "name": "l’homme à la barbe jaune fourchue",
+   "present": true,
+   "role": "inconnu surpris par Arya, non nommé"
+  },
+  {
+   "id": "homme-coiffe-d-acier",
+   "name": "l’homme balafré à la coiffe d’acier",
+   "present": true,
+   "role": "inconnu surpris par Arya, non nommé"
+  },
+  {
+   "id": "gros-tom",
+   "name": "Gros Tom",
+   "present": true,
+   "role": "garde de Ned"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "garde de Ned"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": true,
+   "role": "écoute Arya sans la croire"
+  },
+  {
+   "id": "desmond",
+   "name": "Desmond",
+   "present": true,
+   "role": "garde de Ned"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": true,
+   "role": "frère noir venu en hâte"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio",
+   "present": false,
+   "role": "maître d'Arya"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis Baratheon",
+   "present": false,
+   "role": "hors de portée selon le balafré"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa Arryn",
+   "present": false,
+   "role": "hors de portée selon le balafré"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "le chevalier des Fleurs",
+   "present": false,
+   "role": "écrit à Hautjardin"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "Tyrell",
+   "present": false,
+   "role": "destinataire des lettres de Loras"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "sa fille",
+   "present": false,
+   "role": "fille de Tyrell, quatorze ans"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": false,
+   "role": "voudrait la marier au roi"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "accusé de manigances"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "sa femme",
+   "present": false,
+   "role": "a enlevé Tyrion"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": false,
+   "role": "enlevé"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "apprendra la nouvelle"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Tyrion"
+  },
+  {
+   "id": "mormont",
+   "name": "l’ vieux Mormont",
+   "present": false,
+   "role": "a envoyé Yoren"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen Stark",
+   "present": false,
+   "role": "disparu"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": false,
+   "role": "au Mur"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "trait", "text": "Pour Syrio, elle chasse tous les chats du Donjon Rouge en se répétant ses préceptes ; elle finit par attraper le vieux matou borgne.", "quote": "Silencieux comme une ombre, se répétait-elle, et léger comme une plume."},
-  {"subject": "arya-stark", "type": "événement", "text": "Prise pour un garçon des rues par Myrcella, Tommen et leur septa, elle s'enfuit en renversant Tommen et se perd dans les souterrains.", "quote": "Ils ne savent même pas que je suis une fille."},
-  {"subject": "arya-stark", "type": "événement", "text": "Dans une cave pleine d'immenses crânes, elle surmonte sa peur, puis surprend deux hommes près d'un puits et les suit jusqu'à un égout débouchant sur la Néra.", "quote": "Les monstres étaient toujours là, mais la peur s’était envolée."},
-  {"subject": "arya-stark", "type": "événement", "text": "Rentre de nuit, se fait reconnaître des gardes et raconte à son père qu'on parlait de le tuer ; il ne la croit pas.", "quote": "Oh, Père, ils parlaient de vous tuer !"},
-  {"subject": "myrcella", "type": "trait", "text": "Petite fille aux boucles d'or, en robe de satin bleu ; elle ne reconnaît pas Arya.", "quote": "une fille toute bouclée d’or et aussi mignonne qu’une poupée"},
-  {"subject": "tommen-baratheon", "type": "événement", "text": "Petit blond grassouillet portant un cerf brodé ; Arya le fait tomber en s'enfuyant.", "quote": "boulait sur le prince Tommen et le sautait pendant qu’il tombait rudement sur les fesses"},
-  {"subject": "godwyn", "type": "statut", "text": "Garde Lannister des enfants royaux, chargé d'attraper Arya.", "quote": "Amenez-le-moi, Godwyn"},
-  {"subject": "homme-barbe-fourchue", "type": "trait", "text": "Homme obèse à barbe jaune fourchue, aux doigts couverts de bagues, à l'accent des cités libres et au pas étonnamment léger.", "quote": "Le second avait l’accent fluide des cités libres."},
-  {"subject": "homme-barbe-fourchue", "type": "événement", "text": "Veut retarder la guerre : selon lui, la princesse est enceinte et le khal ne bougera pas avant la naissance de son fils. Il suggère qu'une seconde Main peut mourir.", "quote": "Une Main est bien morte, pourquoi pas deux ?"},
-  {"subject": "homme-coiffe-d-acier", "type": "trait", "text": "Gros homme armé, au visage rond balafré et hérissé de poil noir, coiffé d'acier, au pas silencieux ; il donne à Arya une impression de déjà-vu. Il réclame de l'or et cinquante « oiseaux » de plus.", "quote": "Il me faut de l’or, et cinquante oiseaux supplémentaires."},
-  {"subject": "homme-coiffe-d-acier", "type": "rumeur", "text": "Selon lui, des « imbéciles » ont tenté de tuer le fils de lord Stark et ont échoué ; le loup et le lion vont bientôt s'affronter.", "quote": "Ces imbéciles ont essayé de liquider son fils et, pour comble, en ont fait une pantalonnade."},
-  {"subject": "homme-coiffe-d-acier", "type": "rumeur", "text": "Selon lui, lord Stark tient le bâtard et le livre et découvrira bientôt la vérité ; la femme de Stark a enlevé Tyrion grâce aux manigances de Littlefinger.", "quote": "Il tient le bâtard, il tient le livre, il tiendra la vérité sous peu."},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon l'homme à la coiffe d'acier, Stannis et Lysa Arryn se sont mis hors de portée et lèveraient des troupes.", "quote": "Stannis Baratheon et Lysa Arryn se sont réfugiés hors de ma portée, et la rumeur court qu’ils massent des épées."},
-  {"subject": "loras-tyrell", "type": "rumeur", "text": "Selon l'homme à la coiffe d'acier, Loras presse son père d'envoyer à la Cour sa sœur de quatorze ans, que Renly et lui voudraient voir épouser le roi.", "quote": "le chevalier des Fleurs presse instamment Tyrell d’envoyer sa fille à la Cour"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Étudie un énorme livre ancien ; il croit qu'Arya a entendu des baladins et veut parler à Syrio.", "quote": "C’étaient des baladins, Arya, coupa-t-il."},
-  {"subject": "yoren", "type": "événement", "text": "Envoyé par Mormont chercher des hommes pour le Mur, il vient aussi pour Benjen ; il arrive en hâte avec une nouvelle que des reîtres ont aussi portée à Castral Roc.", "quote": "Lord Tywin la sait, la nouvelle, main’nant, comptez-y."},
-  {"subject": "desmond", "type": "statut", "text": "Selon lui, Ned dispose de cinquante gardes à Port-Réal.", "quote": "Ici, à Port-Réal ? Cinquante."}
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Pour Syrio, elle chasse tous les chats du Donjon Rouge en se répétant ses préceptes ; elle finit par attraper le vieux matou borgne.",
+   "quote": "Silencieux comme une ombre, se répétait-elle, et léger comme une plume."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Prise pour un garçon des rues par Myrcella, Tommen et leur septa, elle s'enfuit en renversant Tommen et se perd dans les souterrains.",
+   "quote": "Ils ne savent même pas que je suis une fille."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Dans une cave pleine d'immenses crânes, elle surmonte sa peur, puis surprend deux hommes près d'un puits et les suit jusqu'à un égout débouchant sur la Néra.",
+   "quote": "Les monstres étaient toujours là, mais la peur s’était envolée."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Rentre de nuit, se fait reconnaître des gardes et raconte à son père qu'on parlait de le tuer ; il ne la croit pas.",
+   "quote": "Oh, Père, ils parlaient de vous tuer !"
+  },
+  {
+   "subject": "myrcella",
+   "type": "trait",
+   "text": "Petite fille aux boucles d'or, en robe de satin bleu ; elle ne reconnaît pas Arya.",
+   "quote": "une fille toute bouclée d’or et aussi mignonne qu’une poupée"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "événement",
+   "text": "Petit blond grassouillet portant un cerf brodé ; Arya le fait tomber en s'enfuyant.",
+   "quote": "boulait sur le prince Tommen et le sautait pendant qu’il tombait rudement sur les fesses"
+  },
+  {
+   "subject": "godwyn",
+   "type": "statut",
+   "text": "Garde Lannister des enfants royaux, chargé d'attraper Arya.",
+   "quote": "Amenez-le-moi, Godwyn"
+  },
+  {
+   "subject": "homme-barbe-fourchue",
+   "type": "trait",
+   "text": "Homme obèse à barbe jaune fourchue, aux doigts couverts de bagues, à l'accent des cités libres et au pas étonnamment léger.",
+   "quote": "Le second avait l’accent fluide des cités libres."
+  },
+  {
+   "subject": "homme-barbe-fourchue",
+   "type": "événement",
+   "text": "Veut retarder la guerre : selon lui, la princesse est enceinte et le khal ne bougera pas avant la naissance de son fils. Il suggère qu'une seconde Main peut mourir.",
+   "quote": "Une Main est bien morte, pourquoi pas deux ?"
+  },
+  {
+   "subject": "homme-coiffe-d-acier",
+   "type": "trait",
+   "text": "Gros homme armé, au visage rond balafré et hérissé de poil noir, coiffé d'acier, au pas silencieux ; il donne à Arya une impression de déjà-vu. Il réclame de l'or et cinquante « oiseaux » de plus.",
+   "quote": "Il me faut de l’or, et cinquante oiseaux supplémentaires."
+  },
+  {
+   "subject": "homme-coiffe-d-acier",
+   "type": "rumeur",
+   "text": "Selon lui, des « imbéciles » ont tenté de tuer le fils de lord Stark et ont échoué ; le loup et le lion vont bientôt s'affronter.",
+   "quote": "Ces imbéciles ont essayé de liquider son fils et, pour comble, en ont fait une pantalonnade."
+  },
+  {
+   "subject": "homme-coiffe-d-acier",
+   "type": "rumeur",
+   "text": "Selon lui, lord Stark tient le bâtard et le livre et découvrira bientôt la vérité ; la femme de Stark a enlevé Tyrion grâce aux manigances de Littlefinger.",
+   "quote": "Il tient le bâtard, il tient le livre, il tiendra la vérité sous peu."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon l'homme à la coiffe d'acier, Stannis et Lysa Arryn se sont mis hors de portée et lèveraient des troupes.",
+   "quote": "Stannis Baratheon et Lysa Arryn se sont réfugiés hors de ma portée, et la rumeur court qu’ils massent des épées."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "rumeur",
+   "text": "Selon l'homme à la coiffe d'acier, Loras presse son père d'envoyer à la Cour sa sœur de quatorze ans, que Renly et lui voudraient voir épouser le roi.",
+   "quote": "le chevalier des Fleurs presse instamment Tyrell d’envoyer sa fille à la Cour"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Étudie un énorme livre ancien ; il croit qu'Arya a entendu des baladins et veut parler à Syrio.",
+   "quote": "C’étaient des baladins, Arya, coupa-t-il."
+  },
+  {
+   "subject": "yoren",
+   "type": "événement",
+   "text": "Envoyé par Mormont chercher des hommes pour le Mur, il vient aussi pour Benjen ; il arrive en hâte avec une nouvelle que des reîtres ont aussi portée à Castral Roc.",
+   "quote": "Lord Tywin la sait, la nouvelle, main’nant, comptez-y."
+  },
+  {
+   "subject": "desmond",
+   "type": "statut",
+   "text": "Selon lui, Ned dispose de cinquante gardes à Port-Réal.",
+   "quote": "Ici, à Port-Réal ? Cinquante."
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "« Le bâtard » et « le livre » que tiendrait lord Stark correspondent à Gendry et au livre de généalogies emprunté par Jon Arryn : les deux inconnus connaissent l'enquête de Ned.", "subjects": ["homme-coiffe-d-acier", "eddard-stark", "gendry"], "evidence": ["B1C25", "B1C27", "B1C32"], "note": "Le texte ne le précise pas."},
-  {"text": "« La princesse » enceinte et « le khal » semblent désigner Daenerys et Khal Drogo.", "subjects": ["homme-barbe-fourchue", "daenerys-targaryen", "khal-drogo"], "evidence": ["B1C03", "B1C23", "B1C32"], "note": "Le texte ne les nomme pas."}
- ]
+  {
+   "text": "« Le bâtard » et « le livre » que tiendrait lord Stark correspondent à Gendry et au livre de généalogies emprunté par Jon Arryn : les deux inconnus connaissent l'enquête de Ned.",
+   "subjects": [
+    "eddard-stark",
+    "gendry",
+    "homme-coiffe-d-acier"
+   ],
+   "evidence": [
+    "B1C25",
+    "B1C27",
+    "B1C32"
+   ],
+   "note": "Le texte ne le précise pas."
+  },
+  {
+   "text": "« La princesse » enceinte et « le khal » semblent désigner Daenerys et Khal Drogo.",
+   "subjects": [
+    "daenerys-targaryen",
+    "homme-barbe-fourchue",
+    "khal-drogo"
+   ],
+   "evidence": [
+    "B1C03",
+    "B1C23",
+    "B1C32"
+   ],
+   "note": "Le texte ne les nomme pas."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Arya raconte à son père qu'on parlait de le tuer.",
+   "quote": "Oh, Père, ils parlaient de vous tuer !"
+  },
+  {
+   "a": "mace-tyrell",
+   "rel": "parent",
+   "b": "margaery-tyrell",
+   "rumeur": true,
+   "text": "Selon l'homme à la coiffe d'acier, Margaery est la fille de Tyrell.",
+   "quote": "le chevalier des Fleurs presse instamment Tyrell d’envoyer sa fille à la Cour"
+  }
+ ],
+ "identity_links": []
 }

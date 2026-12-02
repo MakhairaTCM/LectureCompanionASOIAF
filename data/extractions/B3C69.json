@@ -329,7 +329,7 @@
    "role": "défenseur mort"
   },
   {
-   "id": "qhorin",
+   "id": "quorin-halfhand",
    "name": "Qhorin Mimain",
    "present": false,
    "role": "tué, évoqué"
@@ -571,7 +571,7 @@
    "quote": "on lui avait fait sauter la plupart des dents de devant"
   },
   {
-   "subject": "qhorin",
+   "subject": "quorin-halfhand",
    "type": "événement",
    "text": "Selon Clinquefrac, le loup de Jon l'a mis en pièces puis Jon a coupé le cou de Qhorin.",
    "quote": "çui-là y a coupé le cou"
@@ -622,5 +622,29 @@
  "houses": [],
  "control": [],
  "omens": [],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "text": "Lord Eddard est le père de Jon.",
+   "quote": "Mon père est mort assassiné."
+  },
+  {
+   "a": "mance-rayder",
+   "rel": "conjoint",
+   "b": "della",
+   "text": "Della est l'épouse de Mance.",
+   "quote": "L'enfant devrait venir incessamment"
+  },
+  {
+   "a": "della",
+   "rel": "fratrie",
+   "b": "val",
+   "text": "Val est la sœur de Della.",
+   "quote": "L'enfant devrait venir incessamment"
+  }
+ ],
+ "identity_links": []
 }

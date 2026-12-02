@@ -7,108 +7,596 @@
  "summary_short": "Jon, blessé et fiévreux, regagne Châteaunoir pour avertir de l'attaque des sauvageons venus du sud. Soigné par mestre Aemon, il apprend la mort de Mormont et des nouvelles graves venues du Nord.",
  "summary": "Jon chevauche vers le Mur, la jambe blessée rouverte, en pensant à Ygrid qu'il a quittée. Il traverse Moleville, ordonne qu'on évacue le village vers Châteaunoir et change de monture. À Châteaunoir, presque désert, il trouve Donal Noye à sa forge. L'armurier lui apprend qu'on le croyait passé aux sauvageons, et Jon répond qu'il agissait sur ordre de Qhorin Mimain. Il prévient que douze dizaines de sauvageons armés arrivent de Reine-Couronne pour ouvrir la porte, alors qu'il ne reste qu'une quarantaine d'hommes au château. Mestre Aemon cautérise sa plaie et lui apprend que Mormont a été assassiné chez Craster par des frères jurés ; Bowen Marsh commande provisoirement en attendant une élection. Jon parle du Magnar et des fouilles de Mance, puis avoue avoir rompu ses vœux avec Ygrid. À son réveil, Pyp et Grenn lui racontent le sort de Sam et le retour d'une douzaine de rescapés. Mestre Aemon lui annonce enfin que Balon Greyjoy s'est recouronné et que Winterfell aurait été prise puis incendiée par Theon, ce que Jon ne peut croire.",
  "locations": [
-  {"place_id": "route-royale-du-nord", "name": "la route Royale", "role": "principal", "precision": "zone", "quote": "la route Royale qui lambinait à travers plaines et collines en direction du nord"},
-  {"place_id": "moleville", "name": "La Mole", "role": "principal", "precision": "exacte", "quote": "Il faillit dépasser La Mole sans même s'en apercevoir"},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "principal", "precision": "exacte", "quote": "les tours de pierre et les baraquements à colombages de Châteaunoir"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "destination", "precision": "exacte", "quote": "quand le Mur parut, droit devant"},
-  {"place_id": "reine-couronne", "name": "Reine-Couronne", "role": "mentionné", "precision": "exacte", "quote": "Ils arrivent de Reine-Couronne pour ouvrir la porte."},
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing", "role": "souvenir", "precision": "exacte", "quote": "le terrible spectacle aperçu sur le Poing"},
-  {"place_id": "fortin-de-craster", "name": "chez Craster", "role": "mentionné", "precision": "exacte", "quote": "est mort assassiné chez Craster"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Winterfell n'est plus"},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "Les commandants de Tour Ombreuse et de Fort Levant étaient gens de mérite"},
-  {"place_id": "fort-levant", "name": "Fort Levant", "role": "mentionné", "precision": "exacte", "quote": "se concentrent contre Fort Levant"},
-  {"place_id": "griposte", "name": "Griposte", "role": "mentionné", "precision": "exacte", "quote": "démolir les portes de Griposte"},
-  {"place_id": "longtertre", "name": "Longtertre", "role": "mentionné", "precision": "zone", "quote": "Clinquefrac à Longtertre"},
-  {"place_id": "vallee-de-la-laiteuse", "name": "la vallée de la Laiteuse", "role": "mentionné", "precision": "zone", "quote": "des tombes de rois et de héros, un peu partout dans la vallée de la Laiteuse"}
+  {
+   "place_id": "route-royale-du-nord",
+   "name": "la route Royale",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "la route Royale qui lambinait à travers plaines et collines en direction du nord"
+  },
+  {
+   "place_id": "moleville",
+   "name": "La Mole",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il faillit dépasser La Mole sans même s'en apercevoir"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "les tours de pierre et les baraquements à colombages de Châteaunoir"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "quand le Mur parut, droit devant"
+  },
+  {
+   "place_id": "reine-couronne",
+   "name": "Reine-Couronne",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ils arrivent de Reine-Couronne pour ouvrir la porte."
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "le terrible spectacle aperçu sur le Poing"
+  },
+  {
+   "place_id": "fortin-de-craster",
+   "name": "chez Craster",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "est mort assassiné chez Craster"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Winterfell n'est plus"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Les commandants de Tour Ombreuse et de Fort Levant étaient gens de mérite"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort Levant",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "se concentrent contre Fort Levant"
+  },
+  {
+   "place_id": "griposte",
+   "name": "Griposte",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "démolir les portes de Griposte"
+  },
+  {
+   "place_id": "longtertre",
+   "name": "Longtertre",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Clinquefrac à Longtertre"
+  },
+  {
+   "place_id": "vallee-de-la-laiteuse",
+   "name": "la vallée de la Laiteuse",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "des tombes de rois et de héros, un peu partout dans la vallée de la Laiteuse"
+  }
  ],
- "movement": {"character": "jon-snow", "from": "route-royale-du-nord", "to": "chateaunoir", "note": "Il suit la route Royale vers le nord, passe par La Mole et atteint Châteaunoir à l'aube."},
+ "movement": {
+  "character": "jon-snow",
+  "from": "route-royale-du-nord",
+  "to": "chateaunoir",
+  "note": "Il suit la route Royale vers le nord, passe par La Mole et atteint Châteaunoir à l'aube."
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon Snow", "present": true, "role": "POV, blessé, de retour à Châteaunoir"},
-  {"id": "donal-noye", "name": "Donal Noye", "present": true, "role": "armurier manchot de Châteaunoir, commandant de fait"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": true, "role": "mestre de Châteaunoir, soigne Jon"},
-  {"id": "clydas", "name": "Clydas", "present": true, "role": "assistant de mestre Aemon"},
-  {"id": "pyp", "name": "Pyp", "present": true, "role": "frère de la Garde resté à Châteaunoir"},
-  {"id": "grenn", "name": "Grenn", "present": true, "role": "frère de la Garde, rescapé de Craster"},
-  {"id": "garcons-d-ecurie-de-moleville", "name": "deux gars", "present": true, "role": "garçons d'écurie de La Mole", "kind": "groupe"},
-  {"id": "mormont", "name": "le Vieil Ours", "present": false, "role": "lord Commandant, annoncé mort"},
-  {"id": "samwell-tarly", "name": "Sam", "present": false, "role": "ami de Jon, laissé chez Craster"},
-  {"id": "ygrid", "name": "Ygrid", "present": false, "role": "femme du peuple libre, aimée de Jon"},
-  {"id": "qhorin", "name": "Qhorin Mimain", "present": false, "role": "a ordonné à Jon de rallier les sauvageons"},
-  {"id": "styr-le-magnar", "name": "Styr", "present": false, "role": "Magnar de Thenn"},
-  {"id": "mance-rayder", "name": "Mance Rayder", "present": false, "role": "roi-d'au-delà-du-Mur"},
-  {"id": "jarman-buckwell", "name": "Jarman Buckwell", "present": false, "role": "éclaireur revenu à Châteaunoir"},
-  {"id": "harma-la-truffe", "name": "Harma-la-Truffe", "present": false, "role": "chef sauvageon repéré près de Sylve-Étang"},
-  {"id": "clinquefrac", "name": "Clinquefrac", "present": false, "role": "chef sauvageon repéré à Longtertre"},
-  {"id": "le-chassieux", "name": "le Chassieux", "present": false, "role": "chef sauvageon repéré près de Glacière"},
-  {"id": "bowen-marsh", "name": "Bowen Marsh", "present": false, "role": "responsable de l'intendance, la Vieille Pomme granate"},
-  {"id": "wynton-stout", "name": "ser Wynton Stout", "present": false, "role": "doyen chevalier de Châteaunoir"},
-  {"id": "jaremy-rykker", "name": "ser Jaremy Rikker", "present": false, "role": "mort selon la pensée de Jon"},
-  {"id": "benjen-stark", "name": "Ben Stark", "present": false, "role": "n'a pas reparu"},
-  {"id": "cotter-pyke", "name": "Cotter Pyke", "present": false, "role": "commandant de Fort Levant"},
-  {"id": "denys-mallister", "name": "ser Denys", "present": false, "role": "commandant de Tour Ombreuse"},
-  {"id": "garth-de-villevieille", "name": "Garth de Villevieille", "present": false, "role": "désigné comme meurtrier de Mormont"},
-  {"id": "ollo-le-manchot", "name": "Ollo le Manchot", "present": false, "role": "désigné comme meurtrier de Mormont"},
-  {"id": "surin", "name": "Surin", "present": false, "role": "désigné comme meurtrier de Mormont"},
-  {"id": "rescapes-de-craster", "name": "une douzaine d'hommes loyaux", "present": false, "role": "frères de la Garde revenus de chez Craster", "kind": "groupe"},
-  {"id": "fantome", "name": "Fantôme", "present": false, "role": "loup de Jon, laissé au-delà du Mur"},
-  {"id": "balon-greyjoy", "name": "Balon Greyjoy", "present": false, "role": "s'est recouronné"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": false, "role": "accusé d'avoir pris puis incendié Winterfell"},
-  {"id": "fils-de-bolton", "name": "le fils de Bolton", "present": false, "role": "aurait tué les Fer-nés de Winterfell"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "frère de Jon, annoncé mort"},
-  {"id": "rickon-stark", "name": "Rickon", "present": false, "role": "frère de Jon, annoncé mort"}
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": true,
+   "role": "POV, blessé, de retour à Châteaunoir"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donal Noye",
+   "present": true,
+   "role": "armurier manchot de Châteaunoir, commandant de fait"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": true,
+   "role": "mestre de Châteaunoir, soigne Jon"
+  },
+  {
+   "id": "clydas",
+   "name": "Clydas",
+   "present": true,
+   "role": "assistant de mestre Aemon"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": true,
+   "role": "frère de la Garde resté à Châteaunoir"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "frère de la Garde, rescapé de Craster"
+  },
+  {
+   "id": "garcons-d-ecurie-de-moleville",
+   "name": "deux gars",
+   "present": true,
+   "role": "garçons d'écurie de La Mole",
+   "kind": "groupe"
+  },
+  {
+   "id": "mormont",
+   "name": "le Vieil Ours",
+   "present": false,
+   "role": "lord Commandant, annoncé mort"
+  },
+  {
+   "id": "samwell-tarly",
+   "name": "Sam",
+   "present": false,
+   "role": "ami de Jon, laissé chez Craster"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": false,
+   "role": "femme du peuple libre, aimée de Jon"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "a ordonné à Jon de rallier les sauvageons"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "Styr",
+   "present": false,
+   "role": "Magnar de Thenn"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "roi-d'au-delà-du-Mur"
+  },
+  {
+   "id": "jarman-buckwell",
+   "name": "Jarman Buckwell",
+   "present": false,
+   "role": "éclaireur revenu à Châteaunoir"
+  },
+  {
+   "id": "harma-la-truffe",
+   "name": "Harma-la-Truffe",
+   "present": false,
+   "role": "chef sauvageon repéré près de Sylve-Étang"
+  },
+  {
+   "id": "clinquefrac",
+   "name": "Clinquefrac",
+   "present": false,
+   "role": "chef sauvageon repéré à Longtertre"
+  },
+  {
+   "id": "le-chassieux",
+   "name": "le Chassieux",
+   "present": false,
+   "role": "chef sauvageon repéré près de Glacière"
+  },
+  {
+   "id": "bowen-marsh",
+   "name": "Bowen Marsh",
+   "present": false,
+   "role": "responsable de l'intendance, la Vieille Pomme granate"
+  },
+  {
+   "id": "wynton-stout",
+   "name": "ser Wynton Stout",
+   "present": false,
+   "role": "doyen chevalier de Châteaunoir"
+  },
+  {
+   "id": "jaremy-rykker",
+   "name": "ser Jaremy Rikker",
+   "present": false,
+   "role": "mort selon la pensée de Jon"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Ben Stark",
+   "present": false,
+   "role": "n'a pas reparu"
+  },
+  {
+   "id": "cotter-pyke",
+   "name": "Cotter Pyke",
+   "present": false,
+   "role": "commandant de Fort Levant"
+  },
+  {
+   "id": "denys-mallister",
+   "name": "ser Denys",
+   "present": false,
+   "role": "commandant de Tour Ombreuse"
+  },
+  {
+   "id": "garth-de-villevieille",
+   "name": "Garth de Villevieille",
+   "present": false,
+   "role": "désigné comme meurtrier de Mormont"
+  },
+  {
+   "id": "ollo-le-manchot",
+   "name": "Ollo le Manchot",
+   "present": false,
+   "role": "désigné comme meurtrier de Mormont"
+  },
+  {
+   "id": "surin",
+   "name": "Surin",
+   "present": false,
+   "role": "désigné comme meurtrier de Mormont"
+  },
+  {
+   "id": "rescapes-de-craster",
+   "name": "une douzaine d'hommes loyaux",
+   "present": false,
+   "role": "frères de la Garde revenus de chez Craster",
+   "kind": "groupe"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": false,
+   "role": "loup de Jon, laissé au-delà du Mur"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Balon Greyjoy",
+   "present": false,
+   "role": "s'est recouronné"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "accusé d'avoir pris puis incendié Winterfell"
+  },
+  {
+   "id": "fils-de-bolton",
+   "name": "le fils de Bolton",
+   "present": false,
+   "role": "aurait tué les Fer-nés de Winterfell"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "frère de Jon, annoncé mort"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "frère de Jon, annoncé mort"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "statut", "text": "Jon est blessé à la jambe, fiévreux et épuisé ; la plaie se rouvre à chaque fois qu'il remonte à cheval.", "quote": "Sa jambe blessée le suppliciait de plus en plus."},
-  {"subject": "jon-snow", "type": "trait", "text": "Une cicatrice défigure son visage : un mutant a tenté de lui arracher l'œil.", "quote": "Un mutant qui a tenté de m'arracher l'œil."},
-  {"subject": "jon-snow", "type": "événement", "text": "À La Mole, il réquisitionne une monture fraîche et ordonne qu'on évacue le village vers Châteaunoir à cause des sauvageons au sud du Mur.", "quote": "Réveillez le village, ordonna-t-il encore, et prévenez tout le monde."},
-  {"subject": "jon-snow", "type": "événement", "text": "Il dit à Noye qu'il avait marché avec les sauvageons sur ordre de Qhorin Mimain.", "quote": "J'agissais sur ordre. Les dernières volontés de Qhorin Mimain."},
-  {"subject": "jon-snow", "type": "événement", "text": "Il avertit que douze dizaines de sauvageons bien armés viennent de Reine-Couronne pour ouvrir la porte du Mur.", "quote": "Douze dizaines. Et bien armés, pour des sauvageons."},
-  {"subject": "jon-snow", "type": "relation", "text": "Jon avoue avoir rompu ses vœux avec Ygrid, qu'il a ensuite quittée ; il se sent coupable de l'avoir aimée comme de l'avoir quittée.", "quote": "J'ai rompu mes vœux avec elle."},
-  {"subject": "jon-snow", "type": "événement", "text": "Il a vu à Reine-Couronne un loup-garou gris qui semblait le connaître.", "quote": "À Reine-Couronne, j'ai vu un loup, un loup-garou"},
-  {"subject": "jon-snow", "type": "événement", "text": "Sa jambe est cautérisée au fer rouge par mestre Aemon, avec le lait de pavot ; il s'évanouit de douleur.", "quote": "Donal Noye le plaqua sur le dos"},
-  {"subject": "fantome", "type": "statut", "text": "Jon a dû se séparer de Fantôme en franchissant le Mur ; il n'a pas reparu à Châteaunoir.", "quote": "Il m'a fallu m'en séparer quand j'ai franchi le Mur."},
-  {"subject": "donal-noye", "type": "trait", "text": "Armurier manchot et corpulent, il dirige la forge de Châteaunoir ; c'est un homme dur à cuire et un vieux de la vieille.", "quote": "ce manchot de Noye activait les soufflets de sa forge"},
-  {"subject": "donal-noye", "type": "statut", "text": "En l'absence de Bowen Marsh, Noye se considère comme le commandant le plus plausible de Châteaunoir.", "quote": "je dois être ici ce qu'y a de plus plausible comme commandant"},
-  {"subject": "donal-noye", "type": "statut", "text": "Il ne reste à Châteaunoir qu'environ quarante hommes, des infirmes, des estropiés et des recrues.", "quote": "Quarante à peu près, répondit l'armurier."},
-  {"subject": "donal-noye", "type": "événement", "text": "Noye a envoyé des hommes surveiller la route Royale sur les hauteurs de Revertemps, selon Pyp.", "quote": "Donal Noye a dépêché une poignée d'hommes sur les hauteurs de Revertemps"},
-  {"subject": "jarman-buckwell", "type": "événement", "text": "Jarman Buckwell est revenu à Châteaunoir il y a une quinzaine ; ses éclaireurs auraient vu Jon courir aux côtés de la colonne sauvageonne.", "quote": "Ses éclaireurs affirment t'avoir vu de leurs propres yeux courir sur les flancs de la colonne sauvageonne"},
-  {"subject": "harma-la-truffe", "type": "événement", "text": "Elle a été repérée près de Sylve-Étang ; les sauvageons attaquent partout le long du Mur et disparaissent à la vue d'un manteau noir.", "quote": "On a repéré Harma-la-Truffe dans les parages de Sylve-Étang"},
-  {"subject": "clinquefrac", "type": "événement", "text": "Clinquefrac a été repéré à Longtertre.", "quote": "Clinquefrac à Longtertre"},
-  {"subject": "le-chassieux", "type": "événement", "text": "Le Chassieux a été repéré tout près de Glacière.", "quote": "le Chassieux tout près de Glacière"},
-  {"subject": "mance-rayder", "type": "rumeur", "text": "Selon Jon, les attaques éparpillées de Mance Rayder sont des feintes destinées à étirer la Garde de Nuit.", "quote": "Ce que veut Mance, c'est nous distendre le plus fin possible"},
-  {"subject": "mance-rayder", "type": "événement", "text": "Mance n'a pas retrouvé le Cor de l'Hiver, objet de ses fouilles sur les rives de la Laiteuse ; selon Ygrid, ses gens ont ouvert une centaine de tombes sans le trouver.", "quote": "Mance n'a pas découvert le cor, en tout cas, c'est toujours ça de gagné."},
-  {"subject": "styr-le-magnar", "type": "trait", "text": "Styr est le Magnar de Thenn, au nord des Crocgivre ; « magnar » signifie seigneur en vieille langue. Il mène une centaine d'hommes et une vingtaine de razzieurs qui connaissent le Don.", "quote": "En plus d'une centaine d'hommes à lui, il mène une vingtaine de razzieurs qui connaissent le Don presque aussi bien que nous."},
-  {"subject": "ygrid", "type": "trait", "text": "Ygrid est une femme du peuple libre, jeune et fruste, avec Styr ; elle a tué un vieil homme coupable d'avoir fait du feu.", "quote": "Elle a tué un vieil homme simplement coupable d'avoir fait du feu."},
-  {"subject": "mormont", "type": "événement", "text": "Mestre Aemon annonce à Jon que Mormont a été assassiné chez Craster par ses propres frères jurés.", "quote": "le lord Commandant Mormont est mort assassiné chez Craster, de la main même de ses frères jurés"},
-  {"subject": "garth-de-villevieille", "type": "événement", "text": "Nommé par Noye parmi les meurtriers de Mormont, avec Ollo le Manchot et Surin.", "quote": "Garth de Villevieille, Ollo le Manchot, Surin…, des voleurs, des lâches et des meurtriers"},
-  {"subject": "ollo-le-manchot", "type": "événement", "text": "Désigné comme l'un des assassins de Mormont ; selon Grenn, il défonçait les murs de chez Craster pour trouver de la nourriture.", "quote": "Surin et Ollo défonçaient les murs pour trouver la bouffe"},
-  {"subject": "surin", "type": "événement", "text": "Désigné comme l'un des assassins de Mormont ; selon Grenn, sa bande voulait liquider les hommes loyaux pour qu'ils ne racontent rien.", "quote": "la bande à Surin allait liquider tous les types loyaux"},
-  {"subject": "rescapes-de-craster", "type": "événement", "text": "Une douzaine d'hommes loyaux sont revenus de chez Craster, dont Dywen, Edd-la-Douleur, Géant, Gentil Mont-Donnel, Ulmer, Gaucher Lou, Garth Plumegrise et Grenn ; ils étaient deux cents au départ.", "quote": "Il nous est revenu une douzaine d'hommes loyaux."},
-  {"subject": "bowen-marsh", "type": "statut", "text": "Bowen Marsh est provisoirement lord Commandant jusqu'à une élection en règle ; Jon le juge très mauvais chef face à une armée sauvageonne.", "quote": "Pour l'instant, précisa mestre Aemon. Jusqu'à ce que nous puissions procéder à une élection en règle."},
-  {"subject": "wynton-stout", "type": "trait", "text": "Ser Wynton Stout est le dernier chevalier du château, mais quatre-vingts ans de patrouilles l'ont usé et il a oublié sa charge.", "quote": "quatre-vingts ans de patrouilles l'avaient lessivé, mentalement et physiquement"},
-  {"subject": "qhorin", "type": "statut", "text": "Qhorin Mimain est mort.", "quote": "Qhorin Mimain et ser Jaremy Rikker étaient morts tous deux"},
-  {"subject": "jaremy-rykker", "type": "statut", "text": "Ser Jaremy Rikker est mort.", "quote": "Qhorin Mimain et ser Jaremy Rikker étaient morts tous deux"},
-  {"subject": "benjen-stark", "type": "statut", "text": "Ben Stark n'a toujours pas reparu.", "quote": "que Ben Stark n'avait toujours pas reparu"},
-  {"subject": "cotter-pyke", "type": "trait", "text": "Cotter Pyke, commandant de Fort Levant, est plus jeune, bâtard, brutal et téméraire.", "quote": "Pyke, plus jeune et bâtard, le verbe brutal, et d'une hardiesse allant jusqu'à la témérité"},
-  {"subject": "denys-mallister", "type": "trait", "text": "Ser Denys Mallister, commandant de Tour Ombreuse, est courtois et pondéré ; lui et Cotter Pyke se détestent, d'où l'éloignement voulu par Mormont.", "quote": "Et ils se portaient mutuellement, pour tout arranger, une antipathie féroce."},
-  {"subject": "mestre-aemon", "type": "trait", "text": "Mestre Aemon a plus de cent ans, il est frêle, chauve et aveugle, mais son esprit reste vif ; il soigne Jon avec Clydas.", "quote": "À cent ans passés, le mestre n'était plus qu'une minuscule chose ratatinée"},
-  {"subject": "mestre-aemon", "type": "événement", "text": "Il a expédié des oiseaux à Tour Ombreuse et à Fort Levant ; il a lancé des appels aux rois, mais pense qu'aucun ne viendra.", "quote": "mestre Aemon a également expédié des oiseaux tant à Tour Ombreuse qu'à Fort Levant"},
-  {"subject": "clydas", "type": "trait", "text": "Clydas est un petit homme en noir, bossu et contrefait, aux yeux roses.", "quote": "le museau méfiant d'un petit homme en noir bossu, contrefait"},
-  {"subject": "pyp", "type": "statut", "text": "Pyp n'a pas suivi Mormont : on le jugeait trop malingre et trop bleu.", "quote": "Il me trouve trop malingre et trop bleu."},
-  {"subject": "grenn", "type": "événement", "text": "Grenn raconte que Sam a tué l'un des Autres avec le poignard de verredragon, d'où son surnom de Sam l'Égorgeur ; ses frères l'ont ensuite laissé chez Craster.", "quote": "On l'a laissé tomber, confessa Grenn"},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Sam a frappé l'un des Autres avec un couteau de verredragon et reçu le surnom de Sam l'Égorgeur, qu'il détestait ; il a été laissé auprès de Mormont chez Craster.", "quote": "Il a zigouillé l'un des Autres, Jon."},
-  {"subject": "balon-greyjoy", "type": "événement", "text": "Selon mestre Aemon, Balon Greyjoy s'est recouronné et a lancé ses boutres à l'assaut du Nord.", "quote": "Balon Greyjoy s'est recouronné, et il a envoyé ses boutres à l'assaut du Nord."},
-  {"subject": "theon-greyjoy", "type": "rumeur", "text": "Selon mestre Aemon, Theon s'est emparé de Winterfell au nom de son père, a fait mettre à mort Bran et Rickon, puis a incendié le château quand les bannerets des Stark ont menacé de le reprendre.", "quote": "Theon Greyjoy a fait mettre à mort tes frères."},
-  {"subject": "fils-de-bolton", "type": "rumeur", "text": "Selon Grenn, le fils de Bolton aurait tué tous les Fer-nés et serait en train d'écorcher Theon Greyjoy à petit feu.", "quote": "Le fils de Bolton a tué tous les Fer-nés"},
-  {"subject": "bran-stark", "type": "rumeur", "text": "Selon Jon, si Bran est mort, une part de lui pourrait survivre dans son loup.", "quote": "Si Bran était mort, se pouvait-il qu'une part de lui survécût en son loup"}
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Jon est blessé à la jambe, fiévreux et épuisé ; la plaie se rouvre à chaque fois qu'il remonte à cheval.",
+   "quote": "Sa jambe blessée le suppliciait de plus en plus."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Une cicatrice défigure son visage : un mutant a tenté de lui arracher l'œil.",
+   "quote": "Un mutant qui a tenté de m'arracher l'œil."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "À La Mole, il réquisitionne une monture fraîche et ordonne qu'on évacue le village vers Châteaunoir à cause des sauvageons au sud du Mur.",
+   "quote": "Réveillez le village, ordonna-t-il encore, et prévenez tout le monde."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il dit à Noye qu'il avait marché avec les sauvageons sur ordre de Qhorin Mimain.",
+   "quote": "J'agissais sur ordre. Les dernières volontés de Qhorin Mimain."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il avertit que douze dizaines de sauvageons bien armés viennent de Reine-Couronne pour ouvrir la porte du Mur.",
+   "quote": "Douze dizaines. Et bien armés, pour des sauvageons."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Jon avoue avoir rompu ses vœux avec Ygrid, qu'il a ensuite quittée ; il se sent coupable de l'avoir aimée comme de l'avoir quittée.",
+   "quote": "J'ai rompu mes vœux avec elle."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il a vu à Reine-Couronne un loup-garou gris qui semblait le connaître.",
+   "quote": "À Reine-Couronne, j'ai vu un loup, un loup-garou"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Sa jambe est cautérisée au fer rouge par mestre Aemon, avec le lait de pavot ; il s'évanouit de douleur.",
+   "quote": "Donal Noye le plaqua sur le dos"
+  },
+  {
+   "subject": "fantome",
+   "type": "statut",
+   "text": "Jon a dû se séparer de Fantôme en franchissant le Mur ; il n'a pas reparu à Châteaunoir.",
+   "quote": "Il m'a fallu m'en séparer quand j'ai franchi le Mur."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "trait",
+   "text": "Armurier manchot et corpulent, il dirige la forge de Châteaunoir ; c'est un homme dur à cuire et un vieux de la vieille.",
+   "quote": "ce manchot de Noye activait les soufflets de sa forge"
+  },
+  {
+   "subject": "donal-noye",
+   "type": "statut",
+   "text": "En l'absence de Bowen Marsh, Noye se considère comme le commandant le plus plausible de Châteaunoir.",
+   "quote": "je dois être ici ce qu'y a de plus plausible comme commandant"
+  },
+  {
+   "subject": "donal-noye",
+   "type": "statut",
+   "text": "Il ne reste à Châteaunoir qu'environ quarante hommes, des infirmes, des estropiés et des recrues.",
+   "quote": "Quarante à peu près, répondit l'armurier."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "événement",
+   "text": "Noye a envoyé des hommes surveiller la route Royale sur les hauteurs de Revertemps, selon Pyp.",
+   "quote": "Donal Noye a dépêché une poignée d'hommes sur les hauteurs de Revertemps"
+  },
+  {
+   "subject": "jarman-buckwell",
+   "type": "événement",
+   "text": "Jarman Buckwell est revenu à Châteaunoir il y a une quinzaine ; ses éclaireurs auraient vu Jon courir aux côtés de la colonne sauvageonne.",
+   "quote": "Ses éclaireurs affirment t'avoir vu de leurs propres yeux courir sur les flancs de la colonne sauvageonne"
+  },
+  {
+   "subject": "harma-la-truffe",
+   "type": "événement",
+   "text": "Elle a été repérée près de Sylve-Étang ; les sauvageons attaquent partout le long du Mur et disparaissent à la vue d'un manteau noir.",
+   "quote": "On a repéré Harma-la-Truffe dans les parages de Sylve-Étang"
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "événement",
+   "text": "Clinquefrac a été repéré à Longtertre.",
+   "quote": "Clinquefrac à Longtertre"
+  },
+  {
+   "subject": "le-chassieux",
+   "type": "événement",
+   "text": "Le Chassieux a été repéré tout près de Glacière.",
+   "quote": "le Chassieux tout près de Glacière"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "rumeur",
+   "text": "Selon Jon, les attaques éparpillées de Mance Rayder sont des feintes destinées à étirer la Garde de Nuit.",
+   "quote": "Ce que veut Mance, c'est nous distendre le plus fin possible"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Mance n'a pas retrouvé le Cor de l'Hiver, objet de ses fouilles sur les rives de la Laiteuse ; selon Ygrid, ses gens ont ouvert une centaine de tombes sans le trouver.",
+   "quote": "Mance n'a pas découvert le cor, en tout cas, c'est toujours ça de gagné."
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "trait",
+   "text": "Styr est le Magnar de Thenn, au nord des Crocgivre ; « magnar » signifie seigneur en vieille langue. Il mène une centaine d'hommes et une vingtaine de razzieurs qui connaissent le Don.",
+   "quote": "En plus d'une centaine d'hommes à lui, il mène une vingtaine de razzieurs qui connaissent le Don presque aussi bien que nous."
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Ygrid est une femme du peuple libre, jeune et fruste, avec Styr ; elle a tué un vieil homme coupable d'avoir fait du feu.",
+   "quote": "Elle a tué un vieil homme simplement coupable d'avoir fait du feu."
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Mestre Aemon annonce à Jon que Mormont a été assassiné chez Craster par ses propres frères jurés.",
+   "quote": "le lord Commandant Mormont est mort assassiné chez Craster, de la main même de ses frères jurés"
+  },
+  {
+   "subject": "garth-de-villevieille",
+   "type": "événement",
+   "text": "Nommé par Noye parmi les meurtriers de Mormont, avec Ollo le Manchot et Surin.",
+   "quote": "Garth de Villevieille, Ollo le Manchot, Surin…, des voleurs, des lâches et des meurtriers"
+  },
+  {
+   "subject": "ollo-le-manchot",
+   "type": "événement",
+   "text": "Désigné comme l'un des assassins de Mormont ; selon Grenn, il défonçait les murs de chez Craster pour trouver de la nourriture.",
+   "quote": "Surin et Ollo défonçaient les murs pour trouver la bouffe"
+  },
+  {
+   "subject": "surin",
+   "type": "événement",
+   "text": "Désigné comme l'un des assassins de Mormont ; selon Grenn, sa bande voulait liquider les hommes loyaux pour qu'ils ne racontent rien.",
+   "quote": "la bande à Surin allait liquider tous les types loyaux"
+  },
+  {
+   "subject": "rescapes-de-craster",
+   "type": "événement",
+   "text": "Une douzaine d'hommes loyaux sont revenus de chez Craster, dont Dywen, Edd-la-Douleur, Géant, Gentil Mont-Donnel, Ulmer, Gaucher Lou, Garth Plumegrise et Grenn ; ils étaient deux cents au départ.",
+   "quote": "Il nous est revenu une douzaine d'hommes loyaux."
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "statut",
+   "text": "Bowen Marsh est provisoirement lord Commandant jusqu'à une élection en règle ; Jon le juge très mauvais chef face à une armée sauvageonne.",
+   "quote": "Pour l'instant, précisa mestre Aemon. Jusqu'à ce que nous puissions procéder à une élection en règle."
+  },
+  {
+   "subject": "wynton-stout",
+   "type": "trait",
+   "text": "Ser Wynton Stout est le dernier chevalier du château, mais quatre-vingts ans de patrouilles l'ont usé et il a oublié sa charge.",
+   "quote": "quatre-vingts ans de patrouilles l'avaient lessivé, mentalement et physiquement"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "statut",
+   "text": "Qhorin Mimain est mort.",
+   "quote": "Qhorin Mimain et ser Jaremy Rikker étaient morts tous deux"
+  },
+  {
+   "subject": "jaremy-rykker",
+   "type": "statut",
+   "text": "Ser Jaremy Rikker est mort.",
+   "quote": "Qhorin Mimain et ser Jaremy Rikker étaient morts tous deux"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "statut",
+   "text": "Ben Stark n'a toujours pas reparu.",
+   "quote": "que Ben Stark n'avait toujours pas reparu"
+  },
+  {
+   "subject": "cotter-pyke",
+   "type": "trait",
+   "text": "Cotter Pyke, commandant de Fort Levant, est plus jeune, bâtard, brutal et téméraire.",
+   "quote": "Pyke, plus jeune et bâtard, le verbe brutal, et d'une hardiesse allant jusqu'à la témérité"
+  },
+  {
+   "subject": "denys-mallister",
+   "type": "trait",
+   "text": "Ser Denys Mallister, commandant de Tour Ombreuse, est courtois et pondéré ; lui et Cotter Pyke se détestent, d'où l'éloignement voulu par Mormont.",
+   "quote": "Et ils se portaient mutuellement, pour tout arranger, une antipathie féroce."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "trait",
+   "text": "Mestre Aemon a plus de cent ans, il est frêle, chauve et aveugle, mais son esprit reste vif ; il soigne Jon avec Clydas.",
+   "quote": "À cent ans passés, le mestre n'était plus qu'une minuscule chose ratatinée"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "événement",
+   "text": "Il a expédié des oiseaux à Tour Ombreuse et à Fort Levant ; il a lancé des appels aux rois, mais pense qu'aucun ne viendra.",
+   "quote": "mestre Aemon a également expédié des oiseaux tant à Tour Ombreuse qu'à Fort Levant"
+  },
+  {
+   "subject": "clydas",
+   "type": "trait",
+   "text": "Clydas est un petit homme en noir, bossu et contrefait, aux yeux roses.",
+   "quote": "le museau méfiant d'un petit homme en noir bossu, contrefait"
+  },
+  {
+   "subject": "pyp",
+   "type": "statut",
+   "text": "Pyp n'a pas suivi Mormont : on le jugeait trop malingre et trop bleu.",
+   "quote": "Il me trouve trop malingre et trop bleu."
+  },
+  {
+   "subject": "grenn",
+   "type": "événement",
+   "text": "Grenn raconte que Sam a tué l'un des Autres avec le poignard de verredragon, d'où son surnom de Sam l'Égorgeur ; ses frères l'ont ensuite laissé chez Craster.",
+   "quote": "On l'a laissé tomber, confessa Grenn"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Sam a frappé l'un des Autres avec un couteau de verredragon et reçu le surnom de Sam l'Égorgeur, qu'il détestait ; il a été laissé auprès de Mormont chez Craster.",
+   "quote": "Il a zigouillé l'un des Autres, Jon."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "événement",
+   "text": "Selon mestre Aemon, Balon Greyjoy s'est recouronné et a lancé ses boutres à l'assaut du Nord.",
+   "quote": "Balon Greyjoy s'est recouronné, et il a envoyé ses boutres à l'assaut du Nord."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "rumeur",
+   "text": "Selon mestre Aemon, Theon s'est emparé de Winterfell au nom de son père, a fait mettre à mort Bran et Rickon, puis a incendié le château quand les bannerets des Stark ont menacé de le reprendre.",
+   "quote": "Theon Greyjoy a fait mettre à mort tes frères."
+  },
+  {
+   "subject": "fils-de-bolton",
+   "type": "rumeur",
+   "text": "Selon Grenn, le fils de Bolton aurait tué tous les Fer-nés et serait en train d'écorcher Theon Greyjoy à petit feu.",
+   "quote": "Le fils de Bolton a tué tous les Fer-nés"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "rumeur",
+   "text": "Selon Jon, si Bran est mort, une part de lui pourrait survivre dans son loup.",
+   "quote": "Si Bran était mort, se pouvait-il qu'une part de lui survécût en son loup"
+  }
  ],
  "houses": [
-  {"id": "mallister", "fact": "Les Mallister se méfient depuis longtemps des Fer-nés, comme la peste.", "quote": "les Mallister se méfiaient des Fer-nés comme de la peste"}
+  {
+   "id": "mallister",
+   "fact": "Les Mallister se méfient depuis longtemps des Fer-nés, comme la peste.",
+   "quote": "les Mallister se méfiaient des Fer-nés comme de la peste"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Dans son rêve, Jon se baigne à Winterfell sous un barral à la face de son père ; Ygrid se dissout en squelette dans l'eau, qui se remplit de bulles rouges.", "quote": "Aussitôt que les songes se furent emparés de lui"}
+  {
+   "text": "Dans son rêve, Jon se baigne à Winterfell sous un barral à la face de son père ; Ygrid se dissout en squelette dans l'eau, qui se remplit de bulles rouges.",
+   "quote": "Aussitôt que les songes se furent emparés de lui"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "bran-stark",
+   "text": "Bran est le frère de Jon.",
+   "quote": "Theon Greyjoy a fait mettre à mort tes frères."
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est le frère de Jon.",
+   "quote": "Theon Greyjoy a fait mettre à mort tes frères."
+  }
+ ]
 }

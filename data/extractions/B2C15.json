@@ -7,117 +7,672 @@
  "summary_short": "Au Conseil, Tyrion déconseille de censurer les lettres de Stannis et accepte la contre-rumeur de Littlefinger. Il ordonne ensuite aux forgerons de fabriquer une immense chaîne, puis rejoint Varys par le tunnel d'un bordel.",
  "summary": "Au Conseil, Cersei, furieuse, exige qu'on brûle les lettres où Stannis l'accuse d'inceste et qualifie Joffrey de prétendu prince. Tyrion s'y oppose : mieux vaut laisser chuchoter, d'autant que Stannis ne fournit aucune preuve. Littlefinger propose de répandre en réplique le bruit que Selyse a un amant et que sa fille n'est pas de Stannis, en s'aidant de ses bordels et de Varys. Tyrion réunit ensuite les forgerons de Port-Réal et leur ordonne de fabriquer mille longues chaînes avant toute arme ; le maître armurier Salloreon refuse ce travail, et Tyrion le menace. Escorté de Bronn et des Oreilles Noires, il gagne la maison de Chataya, où sa fille Alayaya le conduit jusqu'à une armoire qui ouvre sur un tunnel. Varys, déguisé en homme d'armes, l'y attend et lui donne un manteau et un cheval pour sortir discrètement. Tyrion soupçonne Littlefinger d'avoir soufflé l'accusation à Stannis, sans que Varys le confirme. Il part ensuite retrouver Shae.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "à l’extrémité nord-est de Port-Réal"},
-  {"place_id": "tour-de-la-main", "name": "la tour de la Main", "role": "principal", "precision": "exacte", "quote": "raccompagna jusqu’à la tour de la Main"},
-  {"place_id": "rue-de-l-acier", "name": "la rue de l’Acier", "role": "mentionné", "precision": "exacte", "quote": "Rue de l’Acier, je veux entendre battre les marteaux"},
-  {"place_id": "colline-de-rhaenys", "name": "la colline de Rhaenys", "role": "destination", "precision": "exacte", "quote": "L’endroit où il se rendait se trouvait derrière la colline de Rhaenys"},
-  {"place_id": "bordel-de-chataya", "name": "la maison de Chataya", "role": "destination", "precision": "exacte", "quote": "Un bordel, dit Bronn."},
-  {"place_id": "demeure-de-shae", "name": "la demeure de Shae", "role": "destination", "precision": "zone", "quote": "dans la demeure qu’elle occupait à l’extrémité nord-est de Port-Réal"},
-  {"place_id": "bois-du-roi", "name": "le Bois-du-Roi", "role": "mentionné", "precision": "zone", "quote": "ouvrant le Bois-du-Roi à tout chasseur assez hardi"},
-  {"place_id": "nera", "name": "la Néra", "role": "mentionné", "precision": "zone", "quote": "sur l’autre rive de la Néra"},
-  {"place_id": "castelfoyer", "name": "Castelfoyer", "role": "mentionné", "precision": "exacte", "quote": "Mestre Frenken a reçu la première à Castelfoyer"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Stannis n’aura pas manqué d’expédier un oiseau à Castral Roc"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "un autre à Harrenhal"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "n’a cessé de se trouver près d’elle, à Peyredragon"},
-  {"place_id": "iles-d-ete", "name": "îles d’Eté", "role": "mentionné", "precision": "zone", "quote": "les intonations des lointaines îles d’Eté"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "à l’extrémité nord-est de Port-Réal"
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "la tour de la Main",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "raccompagna jusqu’à la tour de la Main"
+  },
+  {
+   "place_id": "rue-de-l-acier",
+   "name": "la rue de l’Acier",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Rue de l’Acier, je veux entendre battre les marteaux"
+  },
+  {
+   "place_id": "colline-de-rhaenys",
+   "name": "la colline de Rhaenys",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "L’endroit où il se rendait se trouvait derrière la colline de Rhaenys"
+  },
+  {
+   "place_id": "bordel-de-chataya",
+   "name": "la maison de Chataya",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Un bordel, dit Bronn."
+  },
+  {
+   "place_id": "demeure-de-shae",
+   "name": "la demeure de Shae",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "dans la demeure qu’elle occupait à l’extrémité nord-est de Port-Réal"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "le Bois-du-Roi",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "ouvrant le Bois-du-Roi à tout chasseur assez hardi"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "sur l’autre rive de la Néra"
+  },
+  {
+   "place_id": "castelfoyer",
+   "name": "Castelfoyer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Mestre Frenken a reçu la première à Castelfoyer"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Stannis n’aura pas manqué d’expédier un oiseau à Castral Roc"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "un autre à Harrenhal"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "n’a cessé de se trouver près d’elle, à Peyredragon"
+  },
+  {
+   "place_id": "iles-d-ete",
+   "name": "îles d’Eté",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les intonations des lointaines îles d’Eté"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "tour-de-la-main", "to": "bordel-de-chataya", "note": "En litière jusqu'au bordel de Chataya, puis par un tunnel secret jusqu'à une écurie, avant de partir chez Shae."},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "tour-de-la-main",
+  "to": "bordel-de-chataya",
+  "note": "En litière jusqu'au bordel de Chataya, puis par un tunnel secret jusqu'à une écurie, avant de partir chez Shae."
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, Main du roi"},
-  {"id": "cersei-lannister", "name": "la reine", "present": true, "role": "sœur de Tyrion, régente"},
-  {"id": "mestre-pycelle", "name": "Grand Mestre Pycelle", "present": true, "role": "membre du Conseil"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "membre du Conseil, maître des monnaies"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "eunuque, maître des murmures, déguisé"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "reître au service de Tyrion"},
-  {"id": "podrick-payne", "name": "Podrick Payne", "present": true, "role": "écuyer de Tyrion"},
-  {"id": "ventre-en-fer", "name": "Ventre-en-fer", "present": true, "role": "forgeron surnommé"},
-  {"id": "salloreon", "name": "Salloreon", "present": true, "role": "maître armurier"},
-  {"id": "forgerons-de-port-real", "name": "les forgerons de Port-Réal", "present": true, "role": "artisans convoqués", "kind": "groupe"},
-  {"id": "chataya", "name": "Chataya", "present": true, "role": "tient le bordel"},
-  {"id": "alayaya", "name": "Alayaya", "present": true, "role": "fille de Chataya"},
-  {"id": "oreilles-noires", "name": "les Oreilles Noires", "present": true, "role": "clan des montagnes, escorte de Tyrion", "kind": "groupe"},
-  {"id": "selenites", "name": "les Sélénites", "present": true, "role": "clan des montagnes, gardes de la tour de la Main", "kind": "groupe"},
-  {"id": "lady-tanda", "name": "lady Tanda", "present": true, "role": "dame qui hèle Tyrion"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "auteur des lettres, prétendant au trône"},
-  {"id": "selyse", "name": "lady Selyse", "present": false, "role": "épouse de Stannis"},
-  {"id": "shoren", "name": "Shôren", "present": false, "role": "fille de Stannis"},
-  {"id": "axell-florent", "name": "ser Axell Florent", "present": false, "role": "gouverneur de Peyredragon, oncle de Selyse"},
-  {"id": "bariol", "name": "Bariol", "present": false, "role": "fou tatoué attaché à Shôren"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "frère de Stannis"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi contesté"},
-  {"id": "tywin-lannister", "name": "Père", "present": false, "role": "à Harrenhal"},
-  {"id": "mestre-frenken", "name": "mestre Frenken", "present": false, "role": "mestre de Castelfoyer"},
-  {"id": "lord-gyles", "name": "lord Gyles", "present": false, "role": "destinataire d'une lettre"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "ancien Main du roi"},
-  {"id": "eddard-stark", "name": "Ned Stark", "present": false, "role": "ancien Main du roi"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "feu roi"},
-  {"id": "shae", "name": "Shae", "present": false, "role": "maîtresse de Tyrion"},
-  {"id": "epouse-de-tyrion", "name": "sa première", "present": false, "role": "première épouse de Tyrion, souvenir"},
-  {"id": "allar-deem", "name": "Allar Deem", "present": false, "role": "dont Chataya a été débarrassée"},
-  {"id": "grand-septon", "name": "le Grand Septon", "present": false, "role": "à presser de dénoncer Stannis"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, Main du roi"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine",
+   "present": true,
+   "role": "sœur de Tyrion, régente"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "Grand Mestre Pycelle",
+   "present": true,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "membre du Conseil, maître des monnaies"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "eunuque, maître des murmures, déguisé"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "reître au service de Tyrion"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Podrick Payne",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "ventre-en-fer",
+   "name": "Ventre-en-fer",
+   "present": true,
+   "role": "forgeron surnommé"
+  },
+  {
+   "id": "salloreon",
+   "name": "Salloreon",
+   "present": true,
+   "role": "maître armurier"
+  },
+  {
+   "id": "forgerons-de-port-real",
+   "name": "les forgerons de Port-Réal",
+   "present": true,
+   "role": "artisans convoqués",
+   "kind": "groupe"
+  },
+  {
+   "id": "chataya",
+   "name": "Chataya",
+   "present": true,
+   "role": "tient le bordel"
+  },
+  {
+   "id": "alayaya",
+   "name": "Alayaya",
+   "present": true,
+   "role": "fille de Chataya"
+  },
+  {
+   "id": "oreilles-noires",
+   "name": "les Oreilles Noires",
+   "present": true,
+   "role": "clan des montagnes, escorte de Tyrion",
+   "kind": "groupe"
+  },
+  {
+   "id": "selenites",
+   "name": "les Sélénites",
+   "present": true,
+   "role": "clan des montagnes, gardes de la tour de la Main",
+   "kind": "groupe"
+  },
+  {
+   "id": "lady-tanda",
+   "name": "lady Tanda",
+   "present": true,
+   "role": "dame qui hèle Tyrion"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "auteur des lettres, prétendant au trône"
+  },
+  {
+   "id": "selyse",
+   "name": "lady Selyse",
+   "present": false,
+   "role": "épouse de Stannis"
+  },
+  {
+   "id": "shoren",
+   "name": "Shôren",
+   "present": false,
+   "role": "fille de Stannis"
+  },
+  {
+   "id": "axell-florent",
+   "name": "ser Axell Florent",
+   "present": false,
+   "role": "gouverneur de Peyredragon, oncle de Selyse"
+  },
+  {
+   "id": "bariol",
+   "name": "Bariol",
+   "present": false,
+   "role": "fou tatoué attaché à Shôren"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "frère de Stannis"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi contesté"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "Père",
+   "present": false,
+   "role": "à Harrenhal"
+  },
+  {
+   "id": "mestre-frenken",
+   "name": "mestre Frenken",
+   "present": false,
+   "role": "mestre de Castelfoyer"
+  },
+  {
+   "id": "lord-gyles",
+   "name": "lord Gyles",
+   "present": false,
+   "role": "destinataire d'une lettre"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "ancien Main du roi"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned Stark",
+   "present": false,
+   "role": "ancien Main du roi"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "feu roi"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": false,
+   "role": "maîtresse de Tyrion"
+  },
+  {
+   "id": "epouse-de-tyrion",
+   "name": "sa première",
+   "present": false,
+   "role": "première épouse de Tyrion, souvenir"
+  },
+  {
+   "id": "allar-deem",
+   "name": "Allar Deem",
+   "present": false,
+   "role": "dont Chataya a été débarrassée"
+  },
+  {
+   "id": "grand-septon",
+   "name": "le Grand Septon",
+   "present": false,
+   "role": "à presser de dénoncer Stannis"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Main du roi, il siège dans sa propre chambre d'audience, où l'huissier le proclame.", "quote": "Tyrion Lannister, Main du roi"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Nain aux yeux vairons, il marche en chaloupant sur ses jambes courtes ; il se sait la cible de regards accusateurs dans la ville affamée.", "quote": "les yeux vairons du nain"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il conseille de laisser chuchoter plutôt que de trancher des langues : étouffer la rumeur lui donnerait du poids.", "quote": "Quand vous arrachez la langue d’un homme, vous ne prouvez pas qu’il est un menteur"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il réunit les forgerons de Port-Réal et leur ordonne de fabriquer mille chaînes de gros anneaux de fer, avant armes et armures.", "quote": "J’en veux mille autres absolument identiques."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il a affecté des centaines de charpentiers à la construction de bateaux de pêche, ouvert le Bois-du-Roi à la chasse et envoyé les manteaux d'or fourrager pour approvisionner la ville.", "quote": "affectant plusieurs centaines de charpentiers requis pour les catapultes à la construction de bateaux de pêche"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il promet que personne n'aura les mains écrasées sur son enclume et que lord Baelish financera la chaîne.", "quote": "On n’écrasera les mains de personne."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il se rend chez Chataya, monte dans une armoire par le conseil d'Alayaya et emprunte un passage secret pour rejoindre Varys.", "quote": "Tyrion lui baisa la main et grimpa dans le meuble vide"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il compte rencontrer Varys déguisé, prendre un vieux hongre pie et un manteau d'enfant, et venir plutôt de nuit.", "quote": "Les gens ne voient que ce qu’ils s’attendent à voir"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Tyrion, la reine n'a pas à s'inquiéter du présent qu'il prépare : une chaîne pour Joffrey, que le roi prisera un jour par-dessus toute autre.", "quote": "Je fais réaliser un présent pour Joffrey. Une petite chaîne."},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Tyrion soupçonne Littlefinger d'avoir soufflé à Stannis l'accusation d'inceste ; Varys ne confirme pas.", "quote": "Littlefinger !"},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Ses yeux sont verts et sa fureur éclate au Conseil ; elle refuse qu'on la traite de putain.", "quote": "la fureur de ses prunelles vertes"},
-  {"subject": "cersei-lannister", "type": "statut", "text": "Elle veut qu'on brûle les lettres de Stannis et qu'un édit fasse trancher la langue à quiconque parle d'inceste ou traite Joffrey de bâtard.", "quote": "On tranchera la langue à tout individu surpris à parler d’inceste"},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Tyrion, Cersei connaît pertinemment le bien-fondé des accusations d'inceste qu'elle rejette.", "quote": "des accusations qu’elle savait pertinemment fondées"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle a ordonné aux forgerons de forger hauberts, armures, épées, poignards et haches pour équiper les nouveaux manteaux d'or, menaçant d'écraser les mains des retardataires sur leur enclume.", "quote": "ceux qu’auraient pas fait leur quot’-part, on y écraserait les mains"},
-  {"subject": "stannis", "type": "statut", "text": "Il a fait diffuser des copies identiques de sa lettre, dont l'une reçue par mestre Frenken à Castelfoyer et l'autre par lord Gyles.", "quote": "Mestre Frenken a reçu la première à Castelfoyer"},
-  {"subject": "stannis", "type": "trait", "text": "Sa lettre se termine par « Fait en la lumière du Maître », formule rappelant les prêtres rouges des cités libres.", "quote": "Fait en la lumière du Maître"},
-  {"subject": "stannis", "type": "statut", "text": "Il qualifie Joffrey de « prétendu prince » dans sa lettre.", "quote": "Le prétendu prince Joffrey"},
-  {"subject": "mestre-pycelle", "type": "statut", "text": "Il approuve l'édit contre les langues, explique la formule des lettres et se défie de Varys, qu'il appelle l'Araignée.", "quote": "Je me défie de cet être-là, messires."},
-  {"subject": "petyr-baelish", "type": "trait", "text": "Il a les yeux gris-vert et possède un ou deux bordels.", "quote": "il se trouve que je possède un bordel ou deux."},
-  {"subject": "petyr-baelish", "type": "statut", "text": "Il conseille de mépriser la rumeur de Stannis tout en la combattant par une contre-rumeur plus crédible : que Stannis est cocu.", "quote": "si nous faisons courir le bruit qu’il est cocu"},
-  {"subject": "petyr-baelish", "type": "relation", "text": "Tyrion le juge infiniment plus dangereux qu'il ne l'avait cru et le tient pour un menteur hors pair.", "quote": "Infiniment plus dangereux que je ne le savais"},
-  {"subject": "varys", "type": "trait", "text": "Déguisé en homme d'armes couturé de cicatrices, en armet et justaucorps de cuir bouilli, avec une odeur d'ail et de vinasse.", "quote": "Un Varys qui avait cessé d’être Varys."},
-  {"subject": "varys", "type": "statut", "text": "Certains des gens payés par Cersei sont aussi, à son insu, à ses gages.", "quote": "certains des gens aux gages de votre sœur sont aussi – à son insu le plus total – aux miens"},
-  {"subject": "varys", "type": "rumeur", "text": "Selon Varys, Stannis a pu tout deviner d'une lecture et de l'examen des cheveux d'un bâtard ; il nie être l'auteur de la fuite.", "quote": "Me suspectez-vous ? Non, pas moi."},
-  {"subject": "varys", "type": "statut", "text": "Il a fait arranger l'écurie, les chevaux et le manteau d'enfant pour que Tyrion circule sans être remarqué.", "quote": "Et le palefrenier ne voit et n’entend que les animaux."},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Varys, Robert avait engendré huit bâtards, tous aux cheveux noirs ; il fréquentait aussi le bordel de Chataya.", "quote": "Pour autant que je sache, il en avait engendré huit"},
-  {"subject": "robert-baratheon", "type": "statut", "text": "Le bordel de Chataya était l'une de ses adresses favorites.", "quote": "Pas Joffrey. Robert. L’une de ses adresses favorites."},
-  {"subject": "jon-arryn", "type": "rumeur", "text": "Selon Varys, Jon Arryn avait déjà fait le même constat sur les cheveux d'un bâtard avant Stannis.", "quote": "Jon Arryn puis Ned Stark avaient procédé de même"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Varys, Ned Stark avait procédé après Jon Arryn à la même observation.", "quote": "Jon Arryn puis Ned Stark avaient procédé de même"},
-  {"subject": "selyse", "type": "rumeur", "text": "Selon Varys, rapporté par Littlefinger, lady Selyse s'était entichée d'un prêtre rouge.", "quote": "lady Selyse s’était entichée de l’un d’eux"},
-  {"subject": "axell-florent", "type": "rumeur", "text": "Selon Littlefinger, ser Axell pourrait passer pour le père de Shôren si l'on lance la contre-rumeur.", "quote": "Ser Axell pourrait effectivement tenir lieu de père à Shôren"},
-  {"subject": "bariol", "type": "rumeur", "text": "Fou grotesque tatoué de Stannis, entièrement attaché au service de Shôren ; Littlefinger propose de le faire passer pour l'amant de Selyse.", "quote": "ce fou est entièrement attaché au service de la fillette et ne la lâche pas d’une semelle"},
-  {"subject": "shoren", "type": "trait", "text": "Tout un côté de son visage est paralysé et marbré ; selon Pycelle, ce sont les séquelles d'une léprose qui a failli la tuer au berceau.", "quote": "ce sont les séquelles de la léprose qui a failli la tuer quand elle était encore au berceau"},
-  {"subject": "shoren", "type": "trait", "text": "Selon ce qu'on a dit à Tyrion, elle a les oreilles des Florent.", "quote": "La petite a les oreilles Florent, m’a-t-on dit."},
-  {"subject": "renly", "type": "relation", "text": "Tyrion juge qu'il n'y a pas de place pour Renly et Stannis sur le Trône de Fer.", "quote": "Il n’y avait pas de place pour tous deux sur le Trône de Fer."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Tyrion, Stannis aura expédié un corbeau à Castral Roc et un autre à Harrenhal.", "quote": "Stannis n’aura pas manqué d’expédier un oiseau à Castral Roc et un autre à Harrenhal."},
-  {"subject": "joffrey", "type": "relation", "text": "Tyrion songe que Joffrey est peut-être assez vieux pour fréquenter les bordels.", "quote": "Au fait, Joffrey doit être assez vieux pour ça."},
-  {"subject": "mestre-frenken", "type": "événement", "text": "Il a reçu à Castelfoyer la première copie de la lettre de Stannis.", "quote": "Mestre Frenken a reçu la première à Castelfoyer"},
-  {"subject": "lord-gyles", "type": "événement", "text": "Il a remis au Conseil la seconde copie de la lettre.", "quote": "Nous devons la seconde à lord Gyles."},
-  {"subject": "grand-septon", "type": "statut", "text": "Tyrion veut le presser de révéler que Stannis s'attaque aux dieux autant qu'au roi légitime.", "quote": "Pressez le Grand Septon de révéler"},
-  {"subject": "bronn", "type": "trait", "text": "Reître familier avec Tyrion, il l'escorte avec les Oreilles Noires et l'attend à l'extérieur du bordel.", "quote": "attendant votre bon plaisir"},
-  {"subject": "podrick-payne", "type": "trait", "text": "Écuyer de douze ans de Tyrion, timoré, il n'ose pas le regarder en face.", "quote": "Le gamin de douze ans qui lui tenait lieu d’écuyer"},
-  {"subject": "ventre-en-fer", "type": "trait", "text": "Forgeron large et trapu aux bras épais, surnommé Ventre-en-fer ; Tyrion lui propose de diriger la fabrication des chaînes.", "quote": "On me surnomme Ventre-en-fer, messire."},
-  {"subject": "salloreon", "type": "événement", "text": "Maître armurier richement vêtu, il refuse de forger des chaînes et propose une armure d'écailles dorées et plate émaillée de rouge Lannister, avec heaume à tête de démon ; Tyrion lui ordonne de faire des chaînes ou d'en porter.", "quote": "Vous ferez des chaînes, ou bien vous en porterez."},
-  {"subject": "forgerons-de-port-real", "type": "statut", "text": "Ils ont reçu de la reine l'ordre de forger armes et armures pour les nouveaux manteaux d'or et craignent d'avoir les mains écrasées.", "quote": "Pour équiper ses nouveaux manteaux d’or, m’seigneur."},
-  {"subject": "chataya", "type": "trait", "text": "Grande femme à la peau d'ébène et aux yeux de santal, avec l'accent des îles d'Eté, elle tient un bordel à Port-Réal.", "quote": "peau d’ébène et prunelles de santal"},
-  {"subject": "chataya", "type": "statut", "text": "Elle sait l'existence d'un passage secret dans sa maison sans l'avoir jamais trahie, et doit une dette à Tyrion.", "quote": "Chataya n’en a jamais trahi l’existence."},
-  {"subject": "chataya", "type": "relation", "text": "Selon elle, aux îles d'Eté, la prostitution n'a rien d'infamant et sert les dieux ; Varys précise que Tyrion l'a débarrassée d'Allar Deem.", "quote": "L’appartenance à une maison de plaisir n’a rien d’infamant, pour mon peuple."},
-  {"subject": "allar-deem", "type": "événement", "text": "Chataya a été débarrassée de lui grâce à Tyrion.", "quote": "pour l’avoir débarrassée d’Allar Deem"},
-  {"subject": "alayaya", "type": "trait", "text": "Fille de Chataya, seize ans, peau noire, née à Port-Réal, elle conduit Tyrion à l'armoire du passage secret.", "quote": "Elle a seize ans, monseigneur."},
-  {"subject": "epouse-de-tyrion", "type": "trait", "text": "Plus jeune encore qu'Alayaya, aux longs cheveux noirs et aux yeux bleus ; Tyrion se la rappelle.", "quote": "De longs cheveux noirs, des yeux d’un bleu à s’y noyer"},
-  {"subject": "shae", "type": "statut", "text": "Elle occupe une demeure à l'extrémité nord-est de Port-Réal, près de la mer, que Tyrion n'a pas osé visiter de peur d'être suivi.", "quote": "dans la demeure qu’elle occupait à l’extrémité nord-est de Port-Réal"},
-  {"subject": "oreilles-noires", "type": "trait", "text": "Ils escortent la litière de Tyrion, le col paré de hideux trophées.", "quote": "Les Oreilles Noires flanquaient la litière, le col paré de leurs hideux trophées."},
-  {"subject": "selenites", "type": "statut", "text": "Deux Sélénites gardent le seuil de la tour de la Main.", "quote": "Deux des Sélénites gardaient le seuil de la tour."},
-  {"subject": "lady-tanda", "type": "trait", "text": "Elle hèle gaiement Tyrion du haut de l'escalier ; il fait semblant de ne pas l'entendre.", "quote": "héler gaiement du haut de l’escalier serpentin par lady Tanda"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Main du roi, il siège dans sa propre chambre d'audience, où l'huissier le proclame.",
+   "quote": "Tyrion Lannister, Main du roi"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Nain aux yeux vairons, il marche en chaloupant sur ses jambes courtes ; il se sait la cible de regards accusateurs dans la ville affamée.",
+   "quote": "les yeux vairons du nain"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il conseille de laisser chuchoter plutôt que de trancher des langues : étouffer la rumeur lui donnerait du poids.",
+   "quote": "Quand vous arrachez la langue d’un homme, vous ne prouvez pas qu’il est un menteur"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il réunit les forgerons de Port-Réal et leur ordonne de fabriquer mille chaînes de gros anneaux de fer, avant armes et armures.",
+   "quote": "J’en veux mille autres absolument identiques."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il a affecté des centaines de charpentiers à la construction de bateaux de pêche, ouvert le Bois-du-Roi à la chasse et envoyé les manteaux d'or fourrager pour approvisionner la ville.",
+   "quote": "affectant plusieurs centaines de charpentiers requis pour les catapultes à la construction de bateaux de pêche"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il promet que personne n'aura les mains écrasées sur son enclume et que lord Baelish financera la chaîne.",
+   "quote": "On n’écrasera les mains de personne."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il se rend chez Chataya, monte dans une armoire par le conseil d'Alayaya et emprunte un passage secret pour rejoindre Varys.",
+   "quote": "Tyrion lui baisa la main et grimpa dans le meuble vide"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il compte rencontrer Varys déguisé, prendre un vieux hongre pie et un manteau d'enfant, et venir plutôt de nuit.",
+   "quote": "Les gens ne voient que ce qu’ils s’attendent à voir"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, la reine n'a pas à s'inquiéter du présent qu'il prépare : une chaîne pour Joffrey, que le roi prisera un jour par-dessus toute autre.",
+   "quote": "Je fais réaliser un présent pour Joffrey. Une petite chaîne."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Tyrion soupçonne Littlefinger d'avoir soufflé à Stannis l'accusation d'inceste ; Varys ne confirme pas.",
+   "quote": "Littlefinger !"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Ses yeux sont verts et sa fureur éclate au Conseil ; elle refuse qu'on la traite de putain.",
+   "quote": "la fureur de ses prunelles vertes"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Elle veut qu'on brûle les lettres de Stannis et qu'un édit fasse trancher la langue à quiconque parle d'inceste ou traite Joffrey de bâtard.",
+   "quote": "On tranchera la langue à tout individu surpris à parler d’inceste"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, Cersei connaît pertinemment le bien-fondé des accusations d'inceste qu'elle rejette.",
+   "quote": "des accusations qu’elle savait pertinemment fondées"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle a ordonné aux forgerons de forger hauberts, armures, épées, poignards et haches pour équiper les nouveaux manteaux d'or, menaçant d'écraser les mains des retardataires sur leur enclume.",
+   "quote": "ceux qu’auraient pas fait leur quot’-part, on y écraserait les mains"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il a fait diffuser des copies identiques de sa lettre, dont l'une reçue par mestre Frenken à Castelfoyer et l'autre par lord Gyles.",
+   "quote": "Mestre Frenken a reçu la première à Castelfoyer"
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Sa lettre se termine par « Fait en la lumière du Maître », formule rappelant les prêtres rouges des cités libres.",
+   "quote": "Fait en la lumière du Maître"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il qualifie Joffrey de « prétendu prince » dans sa lettre.",
+   "quote": "Le prétendu prince Joffrey"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "statut",
+   "text": "Il approuve l'édit contre les langues, explique la formule des lettres et se défie de Varys, qu'il appelle l'Araignée.",
+   "quote": "Je me défie de cet être-là, messires."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Il a les yeux gris-vert et possède un ou deux bordels.",
+   "quote": "il se trouve que je possède un bordel ou deux."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Il conseille de mépriser la rumeur de Stannis tout en la combattant par une contre-rumeur plus crédible : que Stannis est cocu.",
+   "quote": "si nous faisons courir le bruit qu’il est cocu"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Tyrion le juge infiniment plus dangereux qu'il ne l'avait cru et le tient pour un menteur hors pair.",
+   "quote": "Infiniment plus dangereux que je ne le savais"
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Déguisé en homme d'armes couturé de cicatrices, en armet et justaucorps de cuir bouilli, avec une odeur d'ail et de vinasse.",
+   "quote": "Un Varys qui avait cessé d’être Varys."
+  },
+  {
+   "subject": "varys",
+   "type": "statut",
+   "text": "Certains des gens payés par Cersei sont aussi, à son insu, à ses gages.",
+   "quote": "certains des gens aux gages de votre sœur sont aussi – à son insu le plus total – aux miens"
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Varys, Stannis a pu tout deviner d'une lecture et de l'examen des cheveux d'un bâtard ; il nie être l'auteur de la fuite.",
+   "quote": "Me suspectez-vous ? Non, pas moi."
+  },
+  {
+   "subject": "varys",
+   "type": "statut",
+   "text": "Il a fait arranger l'écurie, les chevaux et le manteau d'enfant pour que Tyrion circule sans être remarqué.",
+   "quote": "Et le palefrenier ne voit et n’entend que les animaux."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Varys, Robert avait engendré huit bâtards, tous aux cheveux noirs ; il fréquentait aussi le bordel de Chataya.",
+   "quote": "Pour autant que je sache, il en avait engendré huit"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Le bordel de Chataya était l'une de ses adresses favorites.",
+   "quote": "Pas Joffrey. Robert. L’une de ses adresses favorites."
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "rumeur",
+   "text": "Selon Varys, Jon Arryn avait déjà fait le même constat sur les cheveux d'un bâtard avant Stannis.",
+   "quote": "Jon Arryn puis Ned Stark avaient procédé de même"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Varys, Ned Stark avait procédé après Jon Arryn à la même observation.",
+   "quote": "Jon Arryn puis Ned Stark avaient procédé de même"
+  },
+  {
+   "subject": "selyse",
+   "type": "rumeur",
+   "text": "Selon Varys, rapporté par Littlefinger, lady Selyse s'était entichée d'un prêtre rouge.",
+   "quote": "lady Selyse s’était entichée de l’un d’eux"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, ser Axell pourrait passer pour le père de Shôren si l'on lance la contre-rumeur.",
+   "quote": "Ser Axell pourrait effectivement tenir lieu de père à Shôren"
+  },
+  {
+   "subject": "bariol",
+   "type": "rumeur",
+   "text": "Fou grotesque tatoué de Stannis, entièrement attaché au service de Shôren ; Littlefinger propose de le faire passer pour l'amant de Selyse.",
+   "quote": "ce fou est entièrement attaché au service de la fillette et ne la lâche pas d’une semelle"
+  },
+  {
+   "subject": "shoren",
+   "type": "trait",
+   "text": "Tout un côté de son visage est paralysé et marbré ; selon Pycelle, ce sont les séquelles d'une léprose qui a failli la tuer au berceau.",
+   "quote": "ce sont les séquelles de la léprose qui a failli la tuer quand elle était encore au berceau"
+  },
+  {
+   "subject": "shoren",
+   "type": "trait",
+   "text": "Selon ce qu'on a dit à Tyrion, elle a les oreilles des Florent.",
+   "quote": "La petite a les oreilles Florent, m’a-t-on dit."
+  },
+  {
+   "subject": "renly",
+   "type": "relation",
+   "text": "Tyrion juge qu'il n'y a pas de place pour Renly et Stannis sur le Trône de Fer.",
+   "quote": "Il n’y avait pas de place pour tous deux sur le Trône de Fer."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tyrion, Stannis aura expédié un corbeau à Castral Roc et un autre à Harrenhal.",
+   "quote": "Stannis n’aura pas manqué d’expédier un oiseau à Castral Roc et un autre à Harrenhal."
+  },
+  {
+   "subject": "joffrey",
+   "type": "relation",
+   "text": "Tyrion songe que Joffrey est peut-être assez vieux pour fréquenter les bordels.",
+   "quote": "Au fait, Joffrey doit être assez vieux pour ça."
+  },
+  {
+   "subject": "mestre-frenken",
+   "type": "événement",
+   "text": "Il a reçu à Castelfoyer la première copie de la lettre de Stannis.",
+   "quote": "Mestre Frenken a reçu la première à Castelfoyer"
+  },
+  {
+   "subject": "lord-gyles",
+   "type": "événement",
+   "text": "Il a remis au Conseil la seconde copie de la lettre.",
+   "quote": "Nous devons la seconde à lord Gyles."
+  },
+  {
+   "subject": "grand-septon",
+   "type": "statut",
+   "text": "Tyrion veut le presser de révéler que Stannis s'attaque aux dieux autant qu'au roi légitime.",
+   "quote": "Pressez le Grand Septon de révéler"
+  },
+  {
+   "subject": "bronn",
+   "type": "trait",
+   "text": "Reître familier avec Tyrion, il l'escorte avec les Oreilles Noires et l'attend à l'extérieur du bordel.",
+   "quote": "attendant votre bon plaisir"
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "trait",
+   "text": "Écuyer de douze ans de Tyrion, timoré, il n'ose pas le regarder en face.",
+   "quote": "Le gamin de douze ans qui lui tenait lieu d’écuyer"
+  },
+  {
+   "subject": "ventre-en-fer",
+   "type": "trait",
+   "text": "Forgeron large et trapu aux bras épais, surnommé Ventre-en-fer ; Tyrion lui propose de diriger la fabrication des chaînes.",
+   "quote": "On me surnomme Ventre-en-fer, messire."
+  },
+  {
+   "subject": "salloreon",
+   "type": "événement",
+   "text": "Maître armurier richement vêtu, il refuse de forger des chaînes et propose une armure d'écailles dorées et plate émaillée de rouge Lannister, avec heaume à tête de démon ; Tyrion lui ordonne de faire des chaînes ou d'en porter.",
+   "quote": "Vous ferez des chaînes, ou bien vous en porterez."
+  },
+  {
+   "subject": "forgerons-de-port-real",
+   "type": "statut",
+   "text": "Ils ont reçu de la reine l'ordre de forger armes et armures pour les nouveaux manteaux d'or et craignent d'avoir les mains écrasées.",
+   "quote": "Pour équiper ses nouveaux manteaux d’or, m’seigneur."
+  },
+  {
+   "subject": "chataya",
+   "type": "trait",
+   "text": "Grande femme à la peau d'ébène et aux yeux de santal, avec l'accent des îles d'Eté, elle tient un bordel à Port-Réal.",
+   "quote": "peau d’ébène et prunelles de santal"
+  },
+  {
+   "subject": "chataya",
+   "type": "statut",
+   "text": "Elle sait l'existence d'un passage secret dans sa maison sans l'avoir jamais trahie, et doit une dette à Tyrion.",
+   "quote": "Chataya n’en a jamais trahi l’existence."
+  },
+  {
+   "subject": "chataya",
+   "type": "relation",
+   "text": "Selon elle, aux îles d'Eté, la prostitution n'a rien d'infamant et sert les dieux ; Varys précise que Tyrion l'a débarrassée d'Allar Deem.",
+   "quote": "L’appartenance à une maison de plaisir n’a rien d’infamant, pour mon peuple."
+  },
+  {
+   "subject": "allar-deem",
+   "type": "événement",
+   "text": "Chataya a été débarrassée de lui grâce à Tyrion.",
+   "quote": "pour l’avoir débarrassée d’Allar Deem"
+  },
+  {
+   "subject": "alayaya",
+   "type": "trait",
+   "text": "Fille de Chataya, seize ans, peau noire, née à Port-Réal, elle conduit Tyrion à l'armoire du passage secret.",
+   "quote": "Elle a seize ans, monseigneur."
+  },
+  {
+   "subject": "epouse-de-tyrion",
+   "type": "trait",
+   "text": "Plus jeune encore qu'Alayaya, aux longs cheveux noirs et aux yeux bleus ; Tyrion se la rappelle.",
+   "quote": "De longs cheveux noirs, des yeux d’un bleu à s’y noyer"
+  },
+  {
+   "subject": "shae",
+   "type": "statut",
+   "text": "Elle occupe une demeure à l'extrémité nord-est de Port-Réal, près de la mer, que Tyrion n'a pas osé visiter de peur d'être suivi.",
+   "quote": "dans la demeure qu’elle occupait à l’extrémité nord-est de Port-Réal"
+  },
+  {
+   "subject": "oreilles-noires",
+   "type": "trait",
+   "text": "Ils escortent la litière de Tyrion, le col paré de hideux trophées.",
+   "quote": "Les Oreilles Noires flanquaient la litière, le col paré de leurs hideux trophées."
+  },
+  {
+   "subject": "selenites",
+   "type": "statut",
+   "text": "Deux Sélénites gardent le seuil de la tour de la Main.",
+   "quote": "Deux des Sélénites gardaient le seuil de la tour."
+  },
+  {
+   "subject": "lady-tanda",
+   "type": "trait",
+   "text": "Elle hèle gaiement Tyrion du haut de l'escalier ; il fait semblant de ne pas l'entendre.",
+   "quote": "héler gaiement du haut de l’escalier serpentin par lady Tanda"
+  }
  ],
  "houses": [
-  {"id": "florent", "fact": "Les Florent ont de grandes oreilles, que Shôren aurait héritées selon un on-dit.", "quote": "La petite a les oreilles Florent, m’a-t-on dit."}
+  {
+   "id": "florent",
+   "fact": "Les Florent ont de grandes oreilles, que Shôren aurait héritées selon un on-dit.",
+   "quote": "La petite a les oreilles Florent, m’a-t-on dit."
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tyrion-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Tyrion.",
+   "quote": "Les gens ne voient que ce qu’ils s’attendent à voir"
+  },
+  {
+   "a": "renly",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Renly est le frère de Stannis.",
+   "quote": "Il n’y avait pas de place pour tous deux sur le Trône de Fer."
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "conjoint",
+   "b": "epouse-de-tyrion",
+   "text": "Tyrion a eu une première épouse.",
+   "quote": "Les gens ne voient que ce qu’ils s’attendent à voir"
+  },
+  {
+   "a": "chataya",
+   "rel": "parent",
+   "b": "alayaya",
+   "text": "Alayaya est la fille de Chataya.",
+   "quote": "Elle a seize ans, monseigneur."
+  }
+ ]
 }

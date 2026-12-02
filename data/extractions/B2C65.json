@@ -431,5 +431,50 @@
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "garlan-tyrell",
+   "rel": "fratrie",
+   "b": "loras-tyrell",
+   "text": "Garlan est le frère aîné de Loras.",
+   "quote": "elle a conservé son innocence"
+  },
+  {
+   "a": "garlan-tyrell",
+   "rel": "fratrie",
+   "b": "margaery-tyrell",
+   "text": "Margaery est la sœur de Garlan.",
+   "quote": "elle a conservé son innocence"
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Robb est le frère de Sansa.",
+   "quote": "la fille d’un homme exécuté pour forfaiture mais la sœur d’un homme toujours en rébellion ouverte"
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "sansa-stark",
+   "text": "Joffrey était fiancé à Sansa, rupture prononcée.",
+   "quote": "le contrat de mariage entre votre auguste personne et Sansa Stark est d’évidence nul et non avenu"
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "margaery-tyrell",
+   "text": "Margaery est promise à Joffrey.",
+   "quote": "J’épouserai votre chère sœur, et de grand gré, ser."
+  },
+  {
+   "a": "renly",
+   "rel": "conjoint",
+   "b": "margaery-tyrell",
+   "note": "veuve",
+   "text": "Margaery est l'ancienne épouse de Renly.",
+   "quote": "Margaery Tyrell se trouve encore à Hautjardin"
+  }
+ ]
 }

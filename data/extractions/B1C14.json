@@ -7,66 +7,352 @@
  "summary_short": "À Winterfell, un inconnu met le feu à la bibliothèque pour atteindre Bran et tenter de le tuer ; Catelyn se défend et le loup de Bran tue l'agresseur. Convaincue que Bran a été poussé, Catelyn part en secret pour Port-Réal avec ser Rodrik.",
  "summary": "Huit jours après le départ de Ned et des filles, Catelyn ne quitte plus le chevet de Bran, toujours inconscient, et délaisse la maison. Robb, quatorze ans, lui reproche d'oublier Rickon et lui-même. Un incendie éclate dans la tour de la bibliothèque ; Robb court l'éteindre avec les gardes. Un inconnu armé d'un poignard surgit alors dans la chambre pour tuer Bran ; Catelyn lutte et se blesse gravement aux mains, avant que le loup de Bran ne tue l'agresseur. Après quatre jours de sommeil, elle reprend les choses en main. On apprend que l'homme se cachait dans les écuries avec une bourse d'or et que son poignard, de grand prix, a dû lui être fourni. Devant Robb, ser Rodrik, Theon et mestre Luwin, tenus au secret, Catelyn affirme que Bran a été poussé et soupçonne Jaime Lannister. Pour chercher des preuves, elle décide de se rendre elle-même à Port-Réal, discrètement, avec ser Rodrik, en descendant la Blanchedague jusqu'à Blancport puis par la mer.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "note": "chambre de Bran ; incendie de la tour de la bibliothèque", "quote": "Winterfell ne saurait se passer d’un Stark."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "destination", "precision": "exacte", "quote": "Il faut que quelqu’un se rende à Port-Réal."},
-  {"place_id": "blanchedague", "name": "la Blanchedague", "role": "destination", "precision": "zone", "note": "rivière que Catelyn compte descendre jusqu'à la mer", "quote": "Nous descendrons la Blanchedague jusqu’à la mer"},
-  {"place_id": "blancport", "name": "Blancport", "role": "destination", "precision": "exacte", "note": "port où affréter un bateau", "quote": "affréterons un bateau à Blancport"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "de quoi était capable une Tully de Vivesaigues"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "chambre de Bran ; incendie de la tour de la bibliothèque",
+   "quote": "Winterfell ne saurait se passer d’un Stark."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Il faut que quelqu’un se rende à Port-Réal."
+  },
+  {
+   "place_id": "blanchedague",
+   "name": "la Blanchedague",
+   "role": "destination",
+   "precision": "zone",
+   "note": "rivière que Catelyn compte descendre jusqu'à la mer",
+   "quote": "Nous descendrons la Blanchedague jusqu’à la mer"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "destination",
+   "precision": "exacte",
+   "note": "port où affréter un bateau",
+   "quote": "affréterons un bateau à Blancport"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "de quoi était capable une Tully de Vivesaigues"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, au chevet de Bran puis décide de partir pour Port-Réal"},
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "inconscient, visé par un tueur"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "commande à Winterfell en l'absence de son père"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "soigne Bran et Catelyn"},
-  {"id": "loup-de-bran", "name": "le loup de Bran", "present": true, "role": "tue l'agresseur"},
-  {"id": "assassin-b1c14", "name": "l'assassin", "present": true, "role": "inconnu venu tuer Bran, non nommé"},
-  {"id": "hallis-mollen", "name": "Hallis Mollen", "present": true, "role": "nouveau capitaine des gardes"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "maître d'armes, accompagnera Catelyn"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": true, "role": "jure le secret"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": true, "role": "soigne Catelyn"},
-  {"id": "vent-gris", "name": "Vent Gris", "present": false, "role": "loup de Robb, hurle"},
-  {"id": "broussaille", "name": "Broussaille", "present": false, "role": "loup de Rickon, hurle"},
-  {"id": "rickon-stark", "name": "Rickon", "present": false, "role": "se sent abandonné"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "parti pour le sud"},
-  {"id": "poole", "name": "Poole", "present": false, "role": "intendant parti pour Port-Réal"},
-  {"id": "hodor", "name": "Hodor", "present": false, "role": "a peut-être vu l'agresseur"},
-  {"id": "lysa", "name": "Ma sœur Lysa", "present": false, "role": "soupçonne les Lannister"},
-  {"id": "jaime-lannister", "name": "Jaime Lannister", "present": false, "role": "soupçonné par Catelyn"},
-  {"id": "cersei-lannister", "name": "la reine", "present": false, "role": "sœur de Jaime"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, au chevet de Bran puis décide de partir pour Port-Réal"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "inconscient, visé par un tueur"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "commande à Winterfell en l'absence de son père"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "soigne Bran et Catelyn"
+  },
+  {
+   "id": "loup-de-bran",
+   "name": "le loup de Bran",
+   "present": true,
+   "role": "tue l'agresseur"
+  },
+  {
+   "id": "assassin-b1c14",
+   "name": "l'assassin",
+   "present": true,
+   "role": "inconnu venu tuer Bran, non nommé"
+  },
+  {
+   "id": "hallis-mollen",
+   "name": "Hallis Mollen",
+   "present": true,
+   "role": "nouveau capitaine des gardes"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "maître d'armes, accompagnera Catelyn"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": true,
+   "role": "jure le secret"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": true,
+   "role": "soigne Catelyn"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": false,
+   "role": "loup de Robb, hurle"
+  },
+  {
+   "id": "broussaille",
+   "name": "Broussaille",
+   "present": false,
+   "role": "loup de Rickon, hurle"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "se sent abandonné"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "parti pour le sud"
+  },
+  {
+   "id": "poole",
+   "name": "Poole",
+   "present": false,
+   "role": "intendant parti pour Port-Réal"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": false,
+   "role": "a peut-être vu l'agresseur"
+  },
+  {
+   "id": "lysa",
+   "name": "Ma sœur Lysa",
+   "present": false,
+   "role": "soupçonne les Lannister"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime Lannister",
+   "present": false,
+   "role": "soupçonné par Catelyn"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine",
+   "present": false,
+   "role": "sœur de Jaime"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "statut", "text": "Ne quitte plus la chambre de Bran depuis sa chute et n'est pas descendue saluer le départ de Ned et des filles ; épuisée, elle délaisse la maison.", "quote": "Vous n’avez pas quitté cette pièce depuis l’accident de Bran."},
-  {"subject": "catelyn-stark", "type": "relation", "text": "Avait supplié Ned de ne pas partir après l'accident ; il disait ne pas avoir le choix.", "quote": "Il n’avait pas le choix, disait-il. Comme si partir n’était pas choisir..."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Se défend à mains nues contre l'homme venu tuer Bran et le mord ; elle a les doigts entaillés jusqu'à l'os et le cuir chevelu blessé.", "quote": "Elle avait les doigts tailladés presque jusqu’à l’os, le cuir chevelu entamé."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Dort quatre jours sous lait de pavot, puis se réveille résolue à reprendre en main sa maison.", "quote": "En rouvrant les yeux, elle apprit qu’elle avait dormi quatre jours d’affilée."},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Catelyn, Bran n'est pas tombé mais a été poussé ; elle soupçonne Jaime Lannister, resté au château le jour de la chute.", "quote": "A mon avis, Bran n’est pas tombé de la tour. Quelqu’un l’a poussé."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Décide d'aller elle-même à Port-Réal en secret, sans escorte, avec ser Rodrik, par la Blanchedague puis la mer, pour devancer Ned et les Lannister.", "quote": "Je dois y aller moi-même."},
-  {"subject": "robb-stark", "type": "trait", "text": "Quatorze ans ; Catelyn lui trouve pour la première fois quelque chose de Ned. Il porte désormais une vraie épée, sur décision de ser Rodrik.", "quote": "Catelyn se souvint qu’il avait seulement quatorze ans."},
-  {"subject": "robb-stark", "type": "statut", "text": "Commande à Winterfell en l'absence de son père ; il se charge des nominations et fait garder Bran jour et nuit.", "quote": "Aussi longtemps que se prolongera l’absence de lord Eddard, mon fils commande, à Winterfell."},
-  {"subject": "robb-stark", "type": "trait", "text": "Fougueux : il dégaine et jure de tuer lui-même le coupable avant d'être rabroué par ser Rodrik.", "quote": "S’il a fait cela, il me le paiera."},
-  {"subject": "rickon-stark", "type": "trait", "text": "Trois ans ; se croit abandonné et s'accroche à Robb.", "quote": "Il n’a que trois ans, il ne comprend pas ce qui lui arrive."},
-  {"subject": "bran-stark", "type": "statut", "text": "Toujours inconscient, dans un état stationnaire ; un homme a tenté de le tuer dans son lit.", "quote": "Etat stationnaire, madame"},
-  {"subject": "loup-de-bran", "type": "événement", "text": "Surgit dans la chambre et égorge l'agresseur, puis lèche les plaies de Catelyn et se couche près de Bran ; Robb ordonne qu'il reste auprès de lui.", "quote": "le loup lui bondit à la gorge"},
-  {"subject": "assassin-b1c14", "type": "événement", "text": "Petit homme sale à l'odeur de cheval, inconnu à Winterfell ; il met le feu à la tour de la bibliothèque pour éloigner les gardes et tente de tuer Bran.", "quote": "En mettant le feu à la bibliothèque, il comptait que je me précipiterais pour l’éteindre en emmenant les gardes."},
-  {"subject": "assassin-b1c14", "type": "statut", "text": "Se cachait dans les écuries depuis des semaines avec une bourse de quatre-vingt-dix cerfs d'or ; personne ne connaît son nom ni qui le payait.", "quote": "Il avait enfoui sous la paille une bourse de cuir qui contenait quatre-vingt-dix cerfs d’or."},
-  {"subject": "assassin-b1c14", "type": "statut", "text": "Son poignard, lame d'acier valyrien et poignée d'os de dragon, est trop précieux pour lui : selon ser Rodrik, quelqu'un a dû le lui donner.", "quote": "Sa lame est d’acier valyrien, sa poignée d’os de dragon."},
-  {"subject": "hallis-mollen", "type": "statut", "text": "Homme musclé à la barbe brune, nommé capitaine des gardes à la place de Jory ; chargé de faire garder Bran.", "quote": "Hallis Mollen, qu’il lui présenta comme le nouveau capitaine des gardes."},
-  {"subject": "ser-rodrik", "type": "événement", "text": "A jugé le moment venu de donner une épée d'acier à Robb ; il accompagnera Catelyn à Port-Réal.", "quote": "J’accepte de grand cœur votre offre, ser Rodrik."},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Dit qu'Eddard est pour lui un second père et promet la gratitude de sa maison si l'on en vient aux armes.", "quote": "Lord Eddard m’est un second père, dit Theon Greyjoy."},
-  {"subject": "mestre-luwin", "type": "trait", "text": "Prudent : il rappelle qu'il ne s'agit que de conjectures et qu'il faut des preuves avant d'accuser le frère de la reine.", "quote": "Il nous faut soit acquérir des preuves, soit observer un silence éternel."},
-  {"subject": "poole", "type": "statut", "text": "Intendant de Winterfell, parti pour Port-Réal organiser la maisonnée d'Eddard.", "quote": "Poole est parti pour le sud organiser la maisonnée de lord Eddard à Port-Réal."},
-  {"subject": "hodor", "type": "rumeur", "text": "Selon Hallis Mollen, Hodor a peut-être vu l'agresseur caché dans les écuries.", "quote": "Hodor l’a peut-être vu, certains ont trouvé son comportement bizarre"},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon Catelyn, Jaime n'a pas suivi la chasse et est resté au château le jour de la chute de Bran.", "quote": "Jaime Lannister ne suivit pas la chasse et resta au château, le jour de la chute de Bran."}
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Ne quitte plus la chambre de Bran depuis sa chute et n'est pas descendue saluer le départ de Ned et des filles ; épuisée, elle délaisse la maison.",
+   "quote": "Vous n’avez pas quitté cette pièce depuis l’accident de Bran."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Avait supplié Ned de ne pas partir après l'accident ; il disait ne pas avoir le choix.",
+   "quote": "Il n’avait pas le choix, disait-il. Comme si partir n’était pas choisir..."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Se défend à mains nues contre l'homme venu tuer Bran et le mord ; elle a les doigts entaillés jusqu'à l'os et le cuir chevelu blessé.",
+   "quote": "Elle avait les doigts tailladés presque jusqu’à l’os, le cuir chevelu entamé."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Dort quatre jours sous lait de pavot, puis se réveille résolue à reprendre en main sa maison.",
+   "quote": "En rouvrant les yeux, elle apprit qu’elle avait dormi quatre jours d’affilée."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Bran n'est pas tombé mais a été poussé ; elle soupçonne Jaime Lannister, resté au château le jour de la chute.",
+   "quote": "A mon avis, Bran n’est pas tombé de la tour. Quelqu’un l’a poussé."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Décide d'aller elle-même à Port-Réal en secret, sans escorte, avec ser Rodrik, par la Blanchedague puis la mer, pour devancer Ned et les Lannister.",
+   "quote": "Je dois y aller moi-même."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Quatorze ans ; Catelyn lui trouve pour la première fois quelque chose de Ned. Il porte désormais une vraie épée, sur décision de ser Rodrik.",
+   "quote": "Catelyn se souvint qu’il avait seulement quatorze ans."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Commande à Winterfell en l'absence de son père ; il se charge des nominations et fait garder Bran jour et nuit.",
+   "quote": "Aussi longtemps que se prolongera l’absence de lord Eddard, mon fils commande, à Winterfell."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Fougueux : il dégaine et jure de tuer lui-même le coupable avant d'être rabroué par ser Rodrik.",
+   "quote": "S’il a fait cela, il me le paiera."
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "trait",
+   "text": "Trois ans ; se croit abandonné et s'accroche à Robb.",
+   "quote": "Il n’a que trois ans, il ne comprend pas ce qui lui arrive."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Toujours inconscient, dans un état stationnaire ; un homme a tenté de le tuer dans son lit.",
+   "quote": "Etat stationnaire, madame"
+  },
+  {
+   "subject": "loup-de-bran",
+   "type": "événement",
+   "text": "Surgit dans la chambre et égorge l'agresseur, puis lèche les plaies de Catelyn et se couche près de Bran ; Robb ordonne qu'il reste auprès de lui.",
+   "quote": "le loup lui bondit à la gorge"
+  },
+  {
+   "subject": "assassin-b1c14",
+   "type": "événement",
+   "text": "Petit homme sale à l'odeur de cheval, inconnu à Winterfell ; il met le feu à la tour de la bibliothèque pour éloigner les gardes et tente de tuer Bran.",
+   "quote": "En mettant le feu à la bibliothèque, il comptait que je me précipiterais pour l’éteindre en emmenant les gardes."
+  },
+  {
+   "subject": "assassin-b1c14",
+   "type": "statut",
+   "text": "Se cachait dans les écuries depuis des semaines avec une bourse de quatre-vingt-dix cerfs d'or ; personne ne connaît son nom ni qui le payait.",
+   "quote": "Il avait enfoui sous la paille une bourse de cuir qui contenait quatre-vingt-dix cerfs d’or."
+  },
+  {
+   "subject": "assassin-b1c14",
+   "type": "statut",
+   "text": "Son poignard, lame d'acier valyrien et poignée d'os de dragon, est trop précieux pour lui : selon ser Rodrik, quelqu'un a dû le lui donner.",
+   "quote": "Sa lame est d’acier valyrien, sa poignée d’os de dragon."
+  },
+  {
+   "subject": "hallis-mollen",
+   "type": "statut",
+   "text": "Homme musclé à la barbe brune, nommé capitaine des gardes à la place de Jory ; chargé de faire garder Bran.",
+   "quote": "Hallis Mollen, qu’il lui présenta comme le nouveau capitaine des gardes."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "A jugé le moment venu de donner une épée d'acier à Robb ; il accompagnera Catelyn à Port-Réal.",
+   "quote": "J’accepte de grand cœur votre offre, ser Rodrik."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Dit qu'Eddard est pour lui un second père et promet la gratitude de sa maison si l'on en vient aux armes.",
+   "quote": "Lord Eddard m’est un second père, dit Theon Greyjoy."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "trait",
+   "text": "Prudent : il rappelle qu'il ne s'agit que de conjectures et qu'il faut des preuves avant d'accuser le frère de la reine.",
+   "quote": "Il nous faut soit acquérir des preuves, soit observer un silence éternel."
+  },
+  {
+   "subject": "poole",
+   "type": "statut",
+   "text": "Intendant de Winterfell, parti pour Port-Réal organiser la maisonnée d'Eddard.",
+   "quote": "Poole est parti pour le sud organiser la maisonnée de lord Eddard à Port-Réal."
+  },
+  {
+   "subject": "hodor",
+   "type": "rumeur",
+   "text": "Selon Hallis Mollen, Hodor a peut-être vu l'agresseur caché dans les écuries.",
+   "quote": "Hodor l’a peut-être vu, certains ont trouvé son comportement bizarre"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon Catelyn, Jaime n'a pas suivi la chasse et est resté au château le jour de la chute de Bran.",
+   "quote": "Jaime Lannister ne suivit pas la chasse et resta au château, le jour de la chute de Bran."
+  }
  ],
  "houses": [
-  {"id": "tully", "fact": "Bran, Rickon, Sansa et Robb ont le teint, les cheveux auburn et les yeux bleus des Tully.", "quote": "le teint des Tully, leurs cheveux auburn, leurs yeux bleus"},
-  {"id": "stark", "fact": "La tour de la bibliothèque de Winterfell abrite des livres accumulés par les Stark depuis des siècles.", "quote": "la pensée des livres accumulés là siècle après siècle par les Stark lui serra le cœur"},
-  {"id": "lannister", "fact": "Selon Catelyn, leur orgueil et leur ambition sont sans limite.", "quote": "L’orgueil des Lannister est comme leur ambition : sans limite"}
+  {
+   "id": "tully",
+   "fact": "Bran, Rickon, Sansa et Robb ont le teint, les cheveux auburn et les yeux bleus des Tully.",
+   "quote": "le teint des Tully, leurs cheveux auburn, leurs yeux bleus"
+  },
+  {
+   "id": "stark",
+   "fact": "La tour de la bibliothèque de Winterfell abrite des livres accumulés par les Stark depuis des siècles.",
+   "quote": "la pensée des livres accumulés là siècle après siècle par les Stark lui serra le cœur"
+  },
+  {
+   "id": "lannister",
+   "fact": "Selon Catelyn, leur orgueil et leur ambition sont sans limite.",
+   "quote": "L’orgueil des Lannister est comme leur ambition : sans limite"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Le soupçon de Catelyn rejoint ce que le lecteur a vu : Bran a bien été poussé de la tour par l'homme surpris avec la reine. Le tueur pourrait viser à l'empêcher de parler.", "subjects": ["bran-stark", "homme-de-la-tour", "assassin-b1c14"], "evidence": ["B1C08", "B1C14"], "note": "Catelyn n'a pas assisté à la scène ; le chapitre ne dit pas qui a payé l'assassin."}
- ]
+  {
+   "text": "Le soupçon de Catelyn rejoint ce que le lecteur a vu : Bran a bien été poussé de la tour par l'homme surpris avec la reine. Le tueur pourrait viser à l'empêcher de parler.",
+   "subjects": [
+    "assassin-b1c14",
+    "bran-stark",
+    "homme-de-la-tour"
+   ],
+   "evidence": [
+    "B1C08",
+    "B1C14"
+   ],
+   "note": "Catelyn n'a pas assisté à la scène ; le chapitre ne dit pas qui a payé l'assassin."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb est le fils de Catelyn.",
+   "quote": "Aussi longtemps que se prolongera l’absence de lord Eddard, mon fils commande, à Winterfell."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "robb-stark",
+   "text": "Robb commande en l'absence de son père.",
+   "quote": "Aussi longtemps que se prolongera l’absence de lord Eddard, mon fils commande, à Winterfell."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Vous n’avez pas quitté cette pièce depuis l’accident de Bran."
+  }
+ ],
+ "identity_links": []
 }

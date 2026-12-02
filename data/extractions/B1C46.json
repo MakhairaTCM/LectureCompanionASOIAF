@@ -7,66 +7,348 @@
  "summary_short": "À Vaes Dothrak, Daenerys mange le cœur d'un étalon sauvage et reçoit la prophétie des douairières sur son enfant. Viserys, ivre et armé, fait irruption au festin et subit le châtiment de Drogo.",
  "summary": "Dans la cité sacrée de Vaes Dothrak, Daenerys, enceinte, mange le cœur cru d'un étalon sauvage sous le regard des douairières du dosh khaleen. Elle annonce qu'un prince chevauche en elle, et la doyenne proclame qu'il sera l'étalon qui montera le monde. Daenerys donne à l'enfant le nom de Rhaego, en souvenir de son frère Rhaegar. Après un bain rituel dans le lac, elle rejoint le festin de Khal Drogo. Ser Jorah lui apprend que Viserys boit dans les bazars, cherche à recruter des mercenaires et a voulu lui prendre ses œufs de dragon. Viserys arrive ivre, l'épée au côté, et réclame sa couronne. Drogo le fait traiter en va-nu-pieds, puis Viserys dégaine et menace Daenerys. Les sang-coureurs le maîtrisent, et Drogo lui verse sur la tête de l'or en fusion. Daenerys le regarde sans détourner les yeux et pense que le feu ne tue pas un dragon.",
  "locations": [
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "principal", "precision": "exacte", "quote": "dans le périmètre sacré de Vaes Dothrak"},
-  {"place_id": "mere-des-montagnes", "name": "Mère des Montagnes", "role": "mentionné", "precision": "zone", "quote": "l’ombre de la Mère des Montagnes"},
-  {"place_id": "nombril-du-monde", "name": "Nombril du Monde", "role": "principal", "precision": "zone", "quote": "que les Dothrakis nommaient le Nombril du Monde"},
-  {"place_id": "pentos", "name": "Pentos", "role": "souvenir", "precision": "exacte", "quote": "censée devoir à Pentos, naguère"}
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "dans le périmètre sacré de Vaes Dothrak"
+  },
+  {
+   "place_id": "mere-des-montagnes",
+   "name": "Mère des Montagnes",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "l’ombre de la Mère des Montagnes"
+  },
+  {
+   "place_id": "nombril-du-monde",
+   "name": "Nombril du Monde",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "que les Dothrakis nommaient le Nombril du Monde"
+  },
+  {
+   "place_id": "pentos",
+   "name": "Pentos",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "censée devoir à Pentos, naguère"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, khaleesi enceinte"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "époux de Daenerys, khal"},
-  {"id": "jorah-mormont", "name": "ser Jorah", "present": true, "role": "conseiller et traducteur de Daenerys"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": true, "role": "frère de Daenerys, ivre"},
-  {"id": "dosh-khaleen", "name": "dosh khaleen", "present": true, "role": "douairières devineresses de Vaes Dothrak", "kind": "groupe"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante et traductrice de Daenerys"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante de Daenerys"},
-  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante de Daenerys"},
-  {"id": "cohollo", "name": "Cohollo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "haggo", "name": "Haggo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "qotho", "name": "Qotho", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "khal-ogo", "name": "Khal Ogo", "present": true, "role": "khal assis à la gauche de Drogo"},
-  {"id": "fogo", "name": "Fogo", "present": true, "role": "fils de Khal Ogo, khalakka"},
-  {"id": "khal-jommo", "name": "Khal Jommo", "present": true, "role": "khal assis à la droite de Drogo"},
-  {"id": "rhaego", "name": "Rhaego", "present": false, "role": "enfant à naître de Daenerys"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "frère mort de Daenerys"},
-  {"id": "illyrio-mopatis", "name": "maître Illyrio", "present": false, "role": "a offert les œufs de dragon"},
-  {"id": "jhogo", "name": "Jhogo", "present": false, "role": "cité par Daenerys"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, khaleesi enceinte"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": true,
+   "role": "époux de Daenerys, khal"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah",
+   "present": true,
+   "role": "conseiller et traducteur de Daenerys"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": true,
+   "role": "frère de Daenerys, ivre"
+  },
+  {
+   "id": "dosh-khaleen",
+   "name": "dosh khaleen",
+   "present": true,
+   "role": "douairières devineresses de Vaes Dothrak",
+   "kind": "groupe"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante et traductrice de Daenerys"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "doreah",
+   "name": "Doreah",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "cohollo",
+   "name": "Cohollo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "haggo",
+   "name": "Haggo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "qotho",
+   "name": "Qotho",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "khal-ogo",
+   "name": "Khal Ogo",
+   "present": true,
+   "role": "khal assis à la gauche de Drogo"
+  },
+  {
+   "id": "fogo",
+   "name": "Fogo",
+   "present": true,
+   "role": "fils de Khal Ogo, khalakka"
+  },
+  {
+   "id": "khal-jommo",
+   "name": "Khal Jommo",
+   "present": true,
+   "role": "khal assis à la droite de Drogo"
+  },
+  {
+   "id": "rhaego",
+   "name": "Rhaego",
+   "present": false,
+   "role": "enfant à naître de Daenerys"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère mort de Daenerys"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "maître Illyrio",
+   "present": false,
+   "role": "a offert les œufs de dragon"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": false,
+   "role": "cité par Daenerys"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle mange le cœur cru de l'étalon sauvage devant les douairières, après des semaines de préparation.", "quote": "sur les conseils d’Irri, préparée de son mieux pour la cérémonie"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle a appris à prononcer la formule dothrak sous la direction de Jhiqui.", "quote": "Jour après jour, elle avait répété la formule sous la direction de Jhiqui."},
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Elle est enceinte ; elle nomme son fils Rhaego et la foule reprend le nom.", "quote": "On l’appellera Rhaego"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "L'idée de devenir un jour douairière du dosh khaleen lui donne la chair de poule.", "quote": "n’en donnait pas moins la chair de poule à Daenerys"},
-  {"subject": "daenerys-targaryen", "type": "relation", "text": "Elle dit que sa mère est morte en lui donnant le jour, que son père et Rhaegar l'avaient précédée dans la tombe, et que Viserys était sa seule famille.", "quote": "Ma mère est morte en me donnant le jour"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle a reçu de maître Illyrio, comme présent de noces, des œufs de dragon qu'elle prenait pour de simples pierres.", "quote": "maître Illyrio me les a offerts..., en présent de noces"},
-  {"subject": "daenerys-targaryen", "type": "relation", "text": "Face à la violence de Viserys, elle cesse de le tenir pour son frère.", "quote": "cet étranger qu’elle avait du moins si longtemps tenu pour son frère"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle refuse de se détourner pendant le châtiment de son frère.", "quote": "Non. » Elle reploya seulement ses bras autour de son ventre"},
-  {"subject": "khal-drogo", "type": "trait", "text": "Il parle peu la langue commune, avec une prononciation que Jorah et Viserys ne comprennent pas.", "quote": "sa prononciation demeurait si confuse et barbare"},
-  {"subject": "khal-drogo", "type": "événement", "text": "Il fait relever Viserys de l'estrade, l'appelle roi-carriole et le coiffe d'une couronne d'or fondu fabriquée avec sa ceinture.", "quote": "Couronne voici ! Couronne pour roi-carriole !"},
-  {"subject": "khal-drogo", "type": "relation", "text": "Il approuve le nom Rhaego quand Daenerys lui en explique le sens.", "quote": "Nom bon"},
-  {"subject": "dosh-khaleen", "type": "trait", "text": "Les douairières, anciennes khaleesi, règnent collectivement sur la nation dothrak et même les khals s'inclinent devant elles.", "quote": "venue là régner collectivement sur la vaste nation dothrak"},
-  {"subject": "viserys-targaryen", "type": "événement", "text": "Il arrive ivre, armé d'une rapière qu'il n'a pas le droit de porter dans la cité, exige la couronne promise et menace Daenerys de la pointe.", "quote": "De la pointe de sa rapière, il piqua la gorge de Daenerys"},
-  {"subject": "viserys-targaryen", "type": "rumeur", "text": "Selon Jorah, Viserys fréquente les caravaniers, veut recruter des spadassins pour sa future armée et voulait voler les œufs de dragon.", "quote": "il mijote de recruter pour sa future armée parmi les spadassins qui escortent les caravanes"},
-  {"subject": "viserys-targaryen", "type": "événement", "text": "Il reçoit un coup de poing de Jorah, a le poignet brisé par Haggo, puis la couronne d'or fondu ; il cesse de bouger. Daenerys conclut qu'il n'était pas le dragon.", "quote": "Il n’était pas le dragon, songea Daenerys"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Il prévient Viserys qu'il lui trancherait la main s'il touchait aux œufs, puis le frappe quand celui-ci s'en prend à Drogo.", "quote": "je lui trancherais la main s’il osait seulement les toucher"},
-  {"subject": "jorah-mormont", "type": "statut", "text": "Les Dothrakis le respectent pour sa prouesse à l'épée ; Daenerys le présente comme l'épée lige de Viserys.", "quote": "traduisait le respect qu’inspirait aux Dothrakis la prouesse de son épée"},
-  {"subject": "rhaegar", "type": "rumeur", "text": "Selon Jorah, Rhaegar fut le dernier dragon ; Daenerys donne son nom à l'enfant en souvenir de lui.", "quote": "ser Jorah dit qu’il fut le dernier dragon"},
-  {"subject": "jhiqui", "type": "trait", "text": "Elle traduit pour Daenerys et lui raconte que le premier homme est sorti du lac sur le premier cheval.", "quote": "De ses profondeurs avait émergé, contait Jhiqui, le premier homme, montant le premier cheval."},
-  {"subject": "haggo", "type": "événement", "text": "Il brise le poignet de Viserys.", "quote": "Haggo lui brisa le poignet d’une simple torsion de ses mains énormes"},
-  {"subject": "cohollo", "type": "événement", "text": "Il aide la khaleesi à monter à cheval, puis prend l'épée de Viserys.", "quote": "A Cohollo revint l’honneur d’aider la khaleesi à enfourcher l’argenté."},
-  {"subject": "qotho", "type": "événement", "text": "Il saisit les bras de Viserys.", "quote": "Qotho saisit les bras de l’étranger"},
-  {"subject": "khal-ogo", "type": "statut", "text": "Il est arrivé avant Drogo à Vaes Dothrak avec son khalasar et siège à la gauche de Drogo ; son fils est le khalakka Fogo.", "quote": "Khal Ogo et son fils, le khalakka Fogo"},
-  {"subject": "khal-jommo", "type": "statut", "text": "Il est arrivé avant Drogo à Vaes Dothrak avec son khalasar, siège à la droite de Drogo et a quatre épouses.", "quote": "les quatre épouses de Jommo"}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle mange le cœur cru de l'étalon sauvage devant les douairières, après des semaines de préparation.",
+   "quote": "sur les conseils d’Irri, préparée de son mieux pour la cérémonie"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle a appris à prononcer la formule dothrak sous la direction de Jhiqui.",
+   "quote": "Jour après jour, elle avait répété la formule sous la direction de Jhiqui."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Elle est enceinte ; elle nomme son fils Rhaego et la foule reprend le nom.",
+   "quote": "On l’appellera Rhaego"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "L'idée de devenir un jour douairière du dosh khaleen lui donne la chair de poule.",
+   "quote": "n’en donnait pas moins la chair de poule à Daenerys"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Elle dit que sa mère est morte en lui donnant le jour, que son père et Rhaegar l'avaient précédée dans la tombe, et que Viserys était sa seule famille.",
+   "quote": "Ma mère est morte en me donnant le jour"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle a reçu de maître Illyrio, comme présent de noces, des œufs de dragon qu'elle prenait pour de simples pierres.",
+   "quote": "maître Illyrio me les a offerts..., en présent de noces"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Face à la violence de Viserys, elle cesse de le tenir pour son frère.",
+   "quote": "cet étranger qu’elle avait du moins si longtemps tenu pour son frère"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle refuse de se détourner pendant le châtiment de son frère.",
+   "quote": "Non. » Elle reploya seulement ses bras autour de son ventre"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "trait",
+   "text": "Il parle peu la langue commune, avec une prononciation que Jorah et Viserys ne comprennent pas.",
+   "quote": "sa prononciation demeurait si confuse et barbare"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Il fait relever Viserys de l'estrade, l'appelle roi-carriole et le coiffe d'une couronne d'or fondu fabriquée avec sa ceinture.",
+   "quote": "Couronne voici ! Couronne pour roi-carriole !"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "relation",
+   "text": "Il approuve le nom Rhaego quand Daenerys lui en explique le sens.",
+   "quote": "Nom bon"
+  },
+  {
+   "subject": "dosh-khaleen",
+   "type": "trait",
+   "text": "Les douairières, anciennes khaleesi, règnent collectivement sur la nation dothrak et même les khals s'inclinent devant elles.",
+   "quote": "venue là régner collectivement sur la vaste nation dothrak"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "événement",
+   "text": "Il arrive ivre, armé d'une rapière qu'il n'a pas le droit de porter dans la cité, exige la couronne promise et menace Daenerys de la pointe.",
+   "quote": "De la pointe de sa rapière, il piqua la gorge de Daenerys"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Jorah, Viserys fréquente les caravaniers, veut recruter des spadassins pour sa future armée et voulait voler les œufs de dragon.",
+   "quote": "il mijote de recruter pour sa future armée parmi les spadassins qui escortent les caravanes"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "événement",
+   "text": "Il reçoit un coup de poing de Jorah, a le poignet brisé par Haggo, puis la couronne d'or fondu ; il cesse de bouger. Daenerys conclut qu'il n'était pas le dragon.",
+   "quote": "Il n’était pas le dragon, songea Daenerys"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il prévient Viserys qu'il lui trancherait la main s'il touchait aux œufs, puis le frappe quand celui-ci s'en prend à Drogo.",
+   "quote": "je lui trancherais la main s’il osait seulement les toucher"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Les Dothrakis le respectent pour sa prouesse à l'épée ; Daenerys le présente comme l'épée lige de Viserys.",
+   "quote": "traduisait le respect qu’inspirait aux Dothrakis la prouesse de son épée"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "rumeur",
+   "text": "Selon Jorah, Rhaegar fut le dernier dragon ; Daenerys donne son nom à l'enfant en souvenir de lui.",
+   "quote": "ser Jorah dit qu’il fut le dernier dragon"
+  },
+  {
+   "subject": "jhiqui",
+   "type": "trait",
+   "text": "Elle traduit pour Daenerys et lui raconte que le premier homme est sorti du lac sur le premier cheval.",
+   "quote": "De ses profondeurs avait émergé, contait Jhiqui, le premier homme, montant le premier cheval."
+  },
+  {
+   "subject": "haggo",
+   "type": "événement",
+   "text": "Il brise le poignet de Viserys.",
+   "quote": "Haggo lui brisa le poignet d’une simple torsion de ses mains énormes"
+  },
+  {
+   "subject": "cohollo",
+   "type": "événement",
+   "text": "Il aide la khaleesi à monter à cheval, puis prend l'épée de Viserys.",
+   "quote": "A Cohollo revint l’honneur d’aider la khaleesi à enfourcher l’argenté."
+  },
+  {
+   "subject": "qotho",
+   "type": "événement",
+   "text": "Il saisit les bras de Viserys.",
+   "quote": "Qotho saisit les bras de l’étranger"
+  },
+  {
+   "subject": "khal-ogo",
+   "type": "statut",
+   "text": "Il est arrivé avant Drogo à Vaes Dothrak avec son khalasar et siège à la gauche de Drogo ; son fils est le khalakka Fogo.",
+   "quote": "Khal Ogo et son fils, le khalakka Fogo"
+  },
+  {
+   "subject": "khal-jommo",
+   "type": "statut",
+   "text": "Il est arrivé avant Drogo à Vaes Dothrak avec son khalasar, siège à la droite de Drogo et a quatre épouses.",
+   "quote": "les quatre épouses de Jommo"
+  }
  ],
  "houses": [
-  {"id": "targaryen", "fact": "Daenerys se réclame du sang du dragon pour tenir pendant la cérémonie.", "quote": "Je suis le sang du dragon"}
+  {
+   "id": "targaryen",
+   "fact": "Daenerys se réclame du sang du dragon pour tenir pendant la cérémonie.",
+   "quote": "Je suis le sang du dragon"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "La doyenne des douairières voit dans la fumée un prince qui chevauche avec un immense khalasar, dont les ennemis trembleront ; elle le nomme l'étalon qui montera le monde.", "quote": "l’étalon qui montera le monde"},
-  {"text": "Selon Jorah, les prophéties annoncent un khal des khals qui réunira les Dothrakis en un seul khalasar et dont tous les peuples seront le troupeau.", "quote": "Réunis sous son sceptre en un seul khalasar"}
+  {
+   "text": "La doyenne des douairières voit dans la fumée un prince qui chevauche avec un immense khalasar, dont les ennemis trembleront ; elle le nomme l'étalon qui montera le monde.",
+   "quote": "l’étalon qui montera le monde"
+  },
+  {
+   "text": "Selon Jorah, les prophéties annoncent un khal des khals qui réunira les Dothrakis en un seul khalasar et dont tous les peuples seront le troupeau.",
+   "quote": "Réunis sous son sceptre en un seul khalasar"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "khal-drogo",
+   "rel": "conjoint",
+   "b": "daenerys-targaryen",
+   "text": "Khal Drogo est l'époux de Daenerys.",
+   "quote": "On l’appellera Rhaego"
+  },
+  {
+   "a": "viserys-targaryen",
+   "rel": "fratrie",
+   "b": "daenerys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "cet étranger qu’elle avait du moins si longtemps tenu pour son frère"
+  },
+  {
+   "a": "rhaegar",
+   "rel": "fratrie",
+   "b": "daenerys-targaryen",
+   "text": "Rhaegar est le frère mort de Daenerys.",
+   "quote": "Ma mère est morte en me donnant le jour"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "parent",
+   "b": "rhaego",
+   "text": "Daenerys, enceinte, nomme son fils Rhaego.",
+   "quote": "On l’appellera Rhaego"
+  },
+  {
+   "a": "khal-ogo",
+   "rel": "parent",
+   "b": "fogo",
+   "text": "Fogo est le fils de Khal Ogo.",
+   "quote": "Khal Ogo et son fils, le khalakka Fogo"
+  }
+ ]
 }

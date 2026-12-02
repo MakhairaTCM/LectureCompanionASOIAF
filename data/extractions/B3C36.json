@@ -7,92 +7,519 @@
  "summary_short": "Tiré de son cachot par ser Axell Florent, Davos plaide devant Stannis contre un raid sur Pince-Isle. Stannis le fait lord et Main du Roi, puis refuse de livrer à Mélisandre le fils bâtard de Robert, avant de brûler trois sangsues en nommant trois usurpateurs.",
  "summary": "Davos, détenu avec lord Alester Florent, est emmené de sa cellule par le frère d'Alester, ser Axell, et quatre gardes. Sur un pont de pierre, ser Axell lui demande de soutenir sa propre nomination comme Main du Roi et le menace de la chute. À la tour Tambour, Stannis, amaigri et vieilli, l'interroge sur la peine de la trahison, se plaint de ses vassaux disparus et de la trahison d'Alester. Ser Axell propose de piller et d'incendier Pince-Isle, domaine de lord Celtigar qui a rallié Joffrey, et Davos s'y oppose en lui reprochant sa lâcheté. Stannis renvoie ser Axell, interroge Davos sur son projet d'assassiner Mélisandre, puis lui parle de son frère Robert, de la justice qu'il veut rendre et de la Table peinte. Il adoube Davos, le nomme lord du Bois-la-Pluie, amiral du Détroit et Main du Roi. Mélisandre arrive et parle d'une bataille suprême contre une menace venue du froid, et réclame à nouveau le garçon, Edric Storm, pour éveiller un dragon de pierre, ce que Stannis refuse. Elle lui présente un plat de sangsues gorgées du sang du garçon, et Stannis les jette dans le brasero en nommant Joffrey, Balon Greyjoy et Robb Stark comme usurpateurs.",
  "locations": [
-  {"place_id": "tour-tambour", "name": "la tour Tambour", "role": "principal", "precision": "exacte", "quote": "du donjon central qu'on appelait la tour Tambour"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "principal", "precision": "exacte", "quote": "j'ai été pas mal de temps gouverneur de Peyredragon"},
-  {"place_id": "pince-isle", "name": "Pince-Isle", "role": "mentionné", "precision": "exacte", "note": "ancien siège des Celtigar, à quelques heures de voile de Peyredragon", "quote": "À quelques heures de voile de Peyredragon se trouvait Pince-Isle"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "tient encore Accalmie pour moi"},
-  {"place_id": "nera", "name": "la Néra", "role": "souvenir", "precision": "exacte", "quote": "Quatre de mes fils ont brûlé sur la Néra."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Actuellement, il séjournait encore à Port-Réal."},
-  {"place_id": "la-treille", "name": "La Treille", "role": "mentionné", "precision": "exacte", "quote": "lorsque lord Redwyne appareillera de La Treille"},
-  {"place_id": "lestival", "name": "Lestival", "role": "souvenir", "precision": "exacte", "quote": "À Lestival, il remporta trois batailles en un seul jour"}
+  {
+   "place_id": "tour-tambour",
+   "name": "la tour Tambour",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "du donjon central qu'on appelait la tour Tambour"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "j'ai été pas mal de temps gouverneur de Peyredragon"
+  },
+  {
+   "place_id": "pince-isle",
+   "name": "Pince-Isle",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "ancien siège des Celtigar, à quelques heures de voile de Peyredragon",
+   "quote": "À quelques heures de voile de Peyredragon se trouvait Pince-Isle"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "tient encore Accalmie pour moi"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Quatre de mes fils ont brûlé sur la Néra."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Actuellement, il séjournait encore à Port-Réal."
+  },
+  {
+   "place_id": "la-treille",
+   "name": "La Treille",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lorsque lord Redwyne appareillera de La Treille"
+  },
+  {
+   "place_id": "lestival",
+   "name": "Lestival",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "À Lestival, il remporta trois batailles en un seul jour"
+  }
  ],
- "movement": {"character": "davos-mervault", "from": "peyredragon", "to": "tour-tambour", "note": "Davos est mené de sa cellule en haut de la tour Tambour par un escalier en colimaçon et un pont de pierre."},
+ "movement": {
+  "character": "davos-mervault",
+  "from": "peyredragon",
+  "to": "tour-tambour",
+  "note": "Davos est mené de sa cellule en haut de la tour Tambour par un escalier en colimaçon et un pont de pierre."
+ },
  "characters": [
-  {"id": "davos-mervault", "name": "Davos", "present": true, "role": "POV, ex-prisonnier, chevalier oignon"},
-  {"id": "stannis", "name": "Stannis", "present": true, "role": "roi, juge Davos"},
-  {"id": "melisandre", "name": "Mélisandre", "present": true, "role": "prêtresse rouge de R'hllor"},
-  {"id": "axell-florent", "name": "ser Axell Florent", "present": true, "role": "oncle de la reine, aspirant Main"},
-  {"id": "alester-florent", "name": "lord Alester", "present": true, "role": "ancienne Main, prisonnier de la cellule"},
-  {"id": "lamproie", "name": "Lamproie", "present": true, "role": "geôlier"},
-  {"id": "selyse", "name": "Selyse", "present": false, "role": "reine, épouse de Stannis"},
-  {"id": "shoren", "name": "Shôren", "present": false, "role": "fille de Stannis"},
-  {"id": "edric-storm", "name": "Edric Storm", "present": false, "role": "fils bâtard de Robert, souffrant"},
-  {"id": "devan", "name": "Devan", "present": false, "role": "fils de Davos, écuyer du roi"},
-  {"id": "pylos", "name": "mestre Pylos", "present": false, "role": "mestre qui soigne le garçon"},
-  {"id": "sladhor-saan", "name": "Sladhor Saan", "present": false, "role": "pirate lysien, allié de ser Axell"},
-  {"id": "lord-celtigar", "name": "lord Ardrian Celtigar", "present": false, "role": "seigneur de Pince-Isle, rallié à Joffrey"},
-  {"id": "lord-estremont", "name": "lord Estremont", "present": false, "role": "grand-père de Stannis, soumis à Joffrey"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "frère défunt de Stannis"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "frère de Stannis, mort"},
-  {"id": "aerys-targaryen", "name": "Aerys", "present": false, "role": "ancien roi, évoqué"},
-  {"id": "aegon-le-conquerant", "name": "Aegon", "present": false, "role": "a fait réaliser la Table peinte"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "reine régente, accusée par Stannis"},
-  {"id": "joffrey", "name": "Joffrey Baratheon", "present": false, "role": "désigné usurpateur par Stannis"},
-  {"id": "balon-greyjoy", "name": "Balon Greyjoy", "present": false, "role": "désigné usurpateur par Stannis"},
-  {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "désigné usurpateur par Stannis"}
+  {
+   "id": "davos-mervault",
+   "name": "Davos",
+   "present": true,
+   "role": "POV, ex-prisonnier, chevalier oignon"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": true,
+   "role": "roi, juge Davos"
+  },
+  {
+   "id": "melisandre",
+   "name": "Mélisandre",
+   "present": true,
+   "role": "prêtresse rouge de R'hllor"
+  },
+  {
+   "id": "axell-florent",
+   "name": "ser Axell Florent",
+   "present": true,
+   "role": "oncle de la reine, aspirant Main"
+  },
+  {
+   "id": "alester-florent",
+   "name": "lord Alester",
+   "present": true,
+   "role": "ancienne Main, prisonnier de la cellule"
+  },
+  {
+   "id": "lamproie",
+   "name": "Lamproie",
+   "present": true,
+   "role": "geôlier"
+  },
+  {
+   "id": "selyse",
+   "name": "Selyse",
+   "present": false,
+   "role": "reine, épouse de Stannis"
+  },
+  {
+   "id": "shoren",
+   "name": "Shôren",
+   "present": false,
+   "role": "fille de Stannis"
+  },
+  {
+   "id": "edric-storm",
+   "name": "Edric Storm",
+   "present": false,
+   "role": "fils bâtard de Robert, souffrant"
+  },
+  {
+   "id": "devan",
+   "name": "Devan",
+   "present": false,
+   "role": "fils de Davos, écuyer du roi"
+  },
+  {
+   "id": "pylos",
+   "name": "mestre Pylos",
+   "present": false,
+   "role": "mestre qui soigne le garçon"
+  },
+  {
+   "id": "sladhor-saan",
+   "name": "Sladhor Saan",
+   "present": false,
+   "role": "pirate lysien, allié de ser Axell"
+  },
+  {
+   "id": "lord-celtigar",
+   "name": "lord Ardrian Celtigar",
+   "present": false,
+   "role": "seigneur de Pince-Isle, rallié à Joffrey"
+  },
+  {
+   "id": "lord-estremont",
+   "name": "lord Estremont",
+   "present": false,
+   "role": "grand-père de Stannis, soumis à Joffrey"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "frère défunt de Stannis"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "frère de Stannis, mort"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "ancien roi, évoqué"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon",
+   "present": false,
+   "role": "a fait réaliser la Table peinte"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "reine régente, accusée par Stannis"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey Baratheon",
+   "present": false,
+   "role": "désigné usurpateur par Stannis"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Balon Greyjoy",
+   "present": false,
+   "role": "désigné usurpateur par Stannis"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "désigné usurpateur par Stannis"
+  }
  ],
  "facts": [
-  {"subject": "davos-mervault", "type": "événement", "text": "Sur le pont, ser Axell le menace de le précipiter dans le vide s'il refuse de plaider pour sa nomination comme Main, et lui promet en échange un nouveau bateau.", "quote": "Vous pourriez toujours faire une chute malencontreuse."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Il se prononce contre le raid sur Pince-Isle, qu'il juge sottise et lâcheté, puis rappelle à Stannis que la maison Celtigar a combattu pour lui et perdu ses hommes à la Néra.", "quote": "je la tiens pour une sottise... et, mouais..., une lâcheté"},
-  {"subject": "davos-mervault", "type": "événement", "text": "Stannis l'adoube lord du Bois-la-Pluie, amiral du Détroit et Main du Roi ; Davos objecte qu'il est de basse extraction et ne sait ni lire ni écrire.", "quote": "relevez-vous lord du Bois-la-Pluie, amiral du Détroit, Main du Roi"},
-  {"subject": "davos-mervault", "type": "trait", "text": "Il a perdu quatre bouts de doigts et ne sait ni lire ni écrire.", "quote": "je ne sais pas lire... ni écrire..."},
-  {"subject": "davos-mervault", "type": "relation", "text": "Quatre de ses fils ont brûlé sur la Néra ; il en rend Mélisandre responsable et avoue à Stannis avoir voulu la tuer.", "quote": "Quatre de mes fils ont brûlé sur la Néra."},
-  {"subject": "stannis", "type": "trait", "text": "Il a vieilli de dix ans depuis la bataille de la Néra, a maigri d'une vingtaine de livres et porte une couronne d'or rouge à fleurons en forme de flammes ; ses yeux sont bleus, creusés de cernes.", "quote": "Il avait vieilli de dix ans depuis le jour où Davos avait appareillé d'Accalmie"},
-  {"subject": "stannis", "type": "statut", "text": "Il se dit abandonné par la plupart de ses vassaux, dont lord Estremont, et dispose à Peyredragon d'environ quinze cents hommes, plus de la moitié étant des Florent ; il juge que les Lannister le croient écrasé.", "quote": "mes vassaux jurés m'ont abandonné, tous ou peu s'en faut"},
-  {"subject": "stannis", "type": "statut", "text": "Il affirme que le trône lui revient en tant qu'héritier de Robert, puis à sa fille, à moins que Selyse ne lui donne un fils ; il veut rendre justice et nettoyer la Cour.", "quote": "En tant qu'héritier de Robert, le trône me revient."},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon Stannis, Cersei a mis des cornes à Robert, l'a revêtu d'une livrée de fol et l'a peut-être assassiné, tout comme Jon Arryn et Ned Stark.", "quote": "Il se peut qu'elle l'ait également assassiné, tout comme elle a assassiné Jon Arryn et Ned Stark."},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon Stannis, Mélisandre n'a pas pris part à la mort de Renly, ni aux feux de la Néra ; elle ne l'a pas quitté un instant.", "quote": "Elle ne m'a pas quitté un instant."},
-  {"subject": "stannis", "type": "événement", "text": "Il accueille l'argument de Davos et renonce à Pince-Isle, jugeant mal de frapper ceux de la maison Celtigar.", "quote": "Pince-Isle ne me rapporterait strictement rien"},
-  {"subject": "stannis", "type": "événement", "text": "Il refuse à nouveau de livrer le garçon à Mélisandre, puis jette dans le brasero trois sangsues en nommant Joffrey, Balon Greyjoy et Robb Stark comme usurpateurs.", "quote": "L'usurpateur, dit-il. Joffrey Baratheon."},
-  {"subject": "stannis", "type": "trait", "text": "Son épée Illumination brille elle-même d'orange, de jaune et de rouge, mais pèse comme n'importe quelle épée.", "quote": "L'acier luisait par lui-même"},
-  {"subject": "melisandre", "type": "trait", "text": "Elle porte des soies et satins chatoyants et un gros rubis à la gorge ; elle parle avec des accents capiteux de l'Est.", "quote": "Le gros rubis qu'elle portait à la gorge"},
-  {"subject": "melisandre", "type": "événement", "text": "Elle réclame à Stannis le garçon, dont le sang de roi éveillerait selon elle le dragon de pierre ; Stannis refuse.", "quote": "Donnez-moi le garçon, Sire."},
-  {"subject": "melisandre", "type": "statut", "text": "Elle dit à Stannis que la voie des sangsues n'est pas la meilleure et que la réussite sera à la fois oui et non ; elle lui présente un plat avec trois sangsues gorgées de sang.", "quote": "ceci n'est pas la voie"},
-  {"subject": "axell-florent", "type": "trait", "text": "Il a les grandes oreilles Florent, hérissées de poils gris, un double menton, un nez large, des sourcils épais et des yeux rapprochés.", "quote": "ser Axell avait les grandes oreilles Florent"},
-  {"subject": "axell-florent", "type": "statut", "text": "Il a longtemps été gouverneur de Peyredragon et dit que la garnison lui appartient ; il croit R'hllor seul dieu avec l'Autre.", "quote": "j'ai été pas mal de temps gouverneur de Peyredragon"},
-  {"subject": "axell-florent", "type": "rumeur", "text": "Selon ser Axell, la reine et Sladhor Saan appuient sa nomination comme Main à la place de son frère.", "quote": "La reine a réclamé ma nomination"},
-  {"subject": "axell-florent", "type": "événement", "text": "Il propose de piller et de brûler Pince-Isle, château de lord Celtigar, pour montrer le sort réservé aux traîtres, puis tire son poignard en criant à la trahison quand Davos lui répond sèchement.", "quote": "Passez son château à la torche et ses gens au fil de l'épée"},
-  {"subject": "alester-florent", "type": "statut", "text": "Ancienne Main du roi, il est en cellule et proteste de son innocence, appelle la reine son propre sang et supplie qu'on ne lui retire pas la torche.", "quote": "jamais je n'ai commis aucune espèce de trahison"},
-  {"subject": "alester-florent", "type": "rumeur", "text": "Selon Stannis, lord Alester était prêt à vendre ses droits et à marier Shôren à un bâtard issu d'inceste.", "quote": "il était prêt à vendre mes droits contre une bolée de purée de pois"},
-  {"subject": "lamproie", "type": "trait", "text": "Geôlier qui nourrit les prisonniers d'une tourte et de bière et ouvre la cellule de Davos.", "quote": "Lamproie leur avait apporté, la veille, une demi-tourte au bœuf et au lard"},
-  {"subject": "selyse", "type": "relation", "text": "Reine, épouse de Stannis, sans fils vivant ; elle est de sang Florent comme lord Alester.", "quote": "à moins que Selyse ne finisse par me donner un fils"},
-  {"subject": "shoren", "type": "relation", "text": "Fille unique de Stannis, attachée à Edric Storm.", "quote": "Ma fille s'est prise d'affection pour lui."},
-  {"subject": "edric-storm", "type": "statut", "text": "Il est souffrant : toux, grelottements, fièvre ; mestre Pylos lui a posé des sangsues.", "quote": "Le petit est souffrant."},
-  {"subject": "edric-storm", "type": "trait", "text": "Fils bâtard de Robert, il idolâtre son père et sait qu'il est fils de roi ; Stannis évite de prononcer son nom et refuse de le livrer.", "quote": "il idolâtre Robert"},
-  {"subject": "edric-storm", "type": "événement", "text": "Les trois sangsues que Mélisandre présente à Stannis sont gorgées de son sang, un sang de roi.", "quote": "Le sang du gosse. Un sang de roi."},
-  {"subject": "devan", "type": "relation", "text": "Fils de Davos et écuyer du roi, que Stannis dit brave garçon, tenant beaucoup de son père.", "quote": "l'écuyer du roi"},
-  {"subject": "pylos", "type": "événement", "text": "Il a posé des sangsues à Edric Storm.", "quote": "Mestre Pylos a dû lui poser des sangsues."},
-  {"subject": "sladhor-saan", "type": "rumeur", "text": "Selon ser Axell, le pirate lysien appuie sa nomination comme Main et a combiné avec lui un plan de raid.", "quote": "Il n'est jusqu'à votre vieil ami de Lys, le pirate Saan, qui n'abonde dans le même sens."},
-  {"subject": "lord-celtigar", "type": "statut", "text": "Fait prisonnier à la Néra, il a rallié Joffrey et séjourne à Port-Réal ; son château passe pour regorger de richesses.", "quote": "n'avait rien eu de plus pressé que de rallier Joffrey"},
-  {"subject": "lord-estremont", "type": "statut", "text": "Père de la mère de Stannis, il a fait sa soumission à Joffrey.", "quote": "Même lord Estremont, le père de ma propre mère, a fait sa soumission à Joffrey."},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Il savait se faire aimer de ses ennemis vaincus, qu'il traitait en amis ; Stannis dit qu'il le hante dans ses rêves, riant, buvant, fanfaronnant.", "quote": "Mon frère avait le don d'inspirer la loyauté."},
-  {"subject": "aegon-le-conquerant", "type": "événement", "text": "Il fit réaliser la Table peinte, carte de Westeros sans frontières, à Peyredragon.", "quote": "C'est sur son ordre que cette table avait été réalisée."},
-  {"subject": "aerys-targaryen", "type": "trait", "text": "Il s'écorchait si souvent sur le trône de Fer qu'on le surnommait le roi Croûte.", "quote": "Aerys s'y écorchait si constamment qu'on avait fini par le surnommer le roi Croûte."}
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Sur le pont, ser Axell le menace de le précipiter dans le vide s'il refuse de plaider pour sa nomination comme Main, et lui promet en échange un nouveau bateau.",
+   "quote": "Vous pourriez toujours faire une chute malencontreuse."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Il se prononce contre le raid sur Pince-Isle, qu'il juge sottise et lâcheté, puis rappelle à Stannis que la maison Celtigar a combattu pour lui et perdu ses hommes à la Néra.",
+   "quote": "je la tiens pour une sottise... et, mouais..., une lâcheté"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Stannis l'adoube lord du Bois-la-Pluie, amiral du Détroit et Main du Roi ; Davos objecte qu'il est de basse extraction et ne sait ni lire ni écrire.",
+   "quote": "relevez-vous lord du Bois-la-Pluie, amiral du Détroit, Main du Roi"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il a perdu quatre bouts de doigts et ne sait ni lire ni écrire.",
+   "quote": "je ne sais pas lire... ni écrire..."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "relation",
+   "text": "Quatre de ses fils ont brûlé sur la Néra ; il en rend Mélisandre responsable et avoue à Stannis avoir voulu la tuer.",
+   "quote": "Quatre de mes fils ont brûlé sur la Néra."
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Il a vieilli de dix ans depuis la bataille de la Néra, a maigri d'une vingtaine de livres et porte une couronne d'or rouge à fleurons en forme de flammes ; ses yeux sont bleus, creusés de cernes.",
+   "quote": "Il avait vieilli de dix ans depuis le jour où Davos avait appareillé d'Accalmie"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il se dit abandonné par la plupart de ses vassaux, dont lord Estremont, et dispose à Peyredragon d'environ quinze cents hommes, plus de la moitié étant des Florent ; il juge que les Lannister le croient écrasé.",
+   "quote": "mes vassaux jurés m'ont abandonné, tous ou peu s'en faut"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il affirme que le trône lui revient en tant qu'héritier de Robert, puis à sa fille, à moins que Selyse ne lui donne un fils ; il veut rendre justice et nettoyer la Cour.",
+   "quote": "En tant qu'héritier de Robert, le trône me revient."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Stannis, Cersei a mis des cornes à Robert, l'a revêtu d'une livrée de fol et l'a peut-être assassiné, tout comme Jon Arryn et Ned Stark.",
+   "quote": "Il se peut qu'elle l'ait également assassiné, tout comme elle a assassiné Jon Arryn et Ned Stark."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Stannis, Mélisandre n'a pas pris part à la mort de Renly, ni aux feux de la Néra ; elle ne l'a pas quitté un instant.",
+   "quote": "Elle ne m'a pas quitté un instant."
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Il accueille l'argument de Davos et renonce à Pince-Isle, jugeant mal de frapper ceux de la maison Celtigar.",
+   "quote": "Pince-Isle ne me rapporterait strictement rien"
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Il refuse à nouveau de livrer le garçon à Mélisandre, puis jette dans le brasero trois sangsues en nommant Joffrey, Balon Greyjoy et Robb Stark comme usurpateurs.",
+   "quote": "L'usurpateur, dit-il. Joffrey Baratheon."
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Son épée Illumination brille elle-même d'orange, de jaune et de rouge, mais pèse comme n'importe quelle épée.",
+   "quote": "L'acier luisait par lui-même"
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Elle porte des soies et satins chatoyants et un gros rubis à la gorge ; elle parle avec des accents capiteux de l'Est.",
+   "quote": "Le gros rubis qu'elle portait à la gorge"
+  },
+  {
+   "subject": "melisandre",
+   "type": "événement",
+   "text": "Elle réclame à Stannis le garçon, dont le sang de roi éveillerait selon elle le dragon de pierre ; Stannis refuse.",
+   "quote": "Donnez-moi le garçon, Sire."
+  },
+  {
+   "subject": "melisandre",
+   "type": "statut",
+   "text": "Elle dit à Stannis que la voie des sangsues n'est pas la meilleure et que la réussite sera à la fois oui et non ; elle lui présente un plat avec trois sangsues gorgées de sang.",
+   "quote": "ceci n'est pas la voie"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "trait",
+   "text": "Il a les grandes oreilles Florent, hérissées de poils gris, un double menton, un nez large, des sourcils épais et des yeux rapprochés.",
+   "quote": "ser Axell avait les grandes oreilles Florent"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "statut",
+   "text": "Il a longtemps été gouverneur de Peyredragon et dit que la garnison lui appartient ; il croit R'hllor seul dieu avec l'Autre.",
+   "quote": "j'ai été pas mal de temps gouverneur de Peyredragon"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "rumeur",
+   "text": "Selon ser Axell, la reine et Sladhor Saan appuient sa nomination comme Main à la place de son frère.",
+   "quote": "La reine a réclamé ma nomination"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "événement",
+   "text": "Il propose de piller et de brûler Pince-Isle, château de lord Celtigar, pour montrer le sort réservé aux traîtres, puis tire son poignard en criant à la trahison quand Davos lui répond sèchement.",
+   "quote": "Passez son château à la torche et ses gens au fil de l'épée"
+  },
+  {
+   "subject": "alester-florent",
+   "type": "statut",
+   "text": "Ancienne Main du roi, il est en cellule et proteste de son innocence, appelle la reine son propre sang et supplie qu'on ne lui retire pas la torche.",
+   "quote": "jamais je n'ai commis aucune espèce de trahison"
+  },
+  {
+   "subject": "alester-florent",
+   "type": "rumeur",
+   "text": "Selon Stannis, lord Alester était prêt à vendre ses droits et à marier Shôren à un bâtard issu d'inceste.",
+   "quote": "il était prêt à vendre mes droits contre une bolée de purée de pois"
+  },
+  {
+   "subject": "lamproie",
+   "type": "trait",
+   "text": "Geôlier qui nourrit les prisonniers d'une tourte et de bière et ouvre la cellule de Davos.",
+   "quote": "Lamproie leur avait apporté, la veille, une demi-tourte au bœuf et au lard"
+  },
+  {
+   "subject": "selyse",
+   "type": "relation",
+   "text": "Reine, épouse de Stannis, sans fils vivant ; elle est de sang Florent comme lord Alester.",
+   "quote": "à moins que Selyse ne finisse par me donner un fils"
+  },
+  {
+   "subject": "shoren",
+   "type": "relation",
+   "text": "Fille unique de Stannis, attachée à Edric Storm.",
+   "quote": "Ma fille s'est prise d'affection pour lui."
+  },
+  {
+   "subject": "edric-storm",
+   "type": "statut",
+   "text": "Il est souffrant : toux, grelottements, fièvre ; mestre Pylos lui a posé des sangsues.",
+   "quote": "Le petit est souffrant."
+  },
+  {
+   "subject": "edric-storm",
+   "type": "trait",
+   "text": "Fils bâtard de Robert, il idolâtre son père et sait qu'il est fils de roi ; Stannis évite de prononcer son nom et refuse de le livrer.",
+   "quote": "il idolâtre Robert"
+  },
+  {
+   "subject": "edric-storm",
+   "type": "événement",
+   "text": "Les trois sangsues que Mélisandre présente à Stannis sont gorgées de son sang, un sang de roi.",
+   "quote": "Le sang du gosse. Un sang de roi."
+  },
+  {
+   "subject": "devan",
+   "type": "relation",
+   "text": "Fils de Davos et écuyer du roi, que Stannis dit brave garçon, tenant beaucoup de son père.",
+   "quote": "l'écuyer du roi"
+  },
+  {
+   "subject": "pylos",
+   "type": "événement",
+   "text": "Il a posé des sangsues à Edric Storm.",
+   "quote": "Mestre Pylos a dû lui poser des sangsues."
+  },
+  {
+   "subject": "sladhor-saan",
+   "type": "rumeur",
+   "text": "Selon ser Axell, le pirate lysien appuie sa nomination comme Main et a combiné avec lui un plan de raid.",
+   "quote": "Il n'est jusqu'à votre vieil ami de Lys, le pirate Saan, qui n'abonde dans le même sens."
+  },
+  {
+   "subject": "lord-celtigar",
+   "type": "statut",
+   "text": "Fait prisonnier à la Néra, il a rallié Joffrey et séjourne à Port-Réal ; son château passe pour regorger de richesses.",
+   "quote": "n'avait rien eu de plus pressé que de rallier Joffrey"
+  },
+  {
+   "subject": "lord-estremont",
+   "type": "statut",
+   "text": "Père de la mère de Stannis, il a fait sa soumission à Joffrey.",
+   "quote": "Même lord Estremont, le père de ma propre mère, a fait sa soumission à Joffrey."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Il savait se faire aimer de ses ennemis vaincus, qu'il traitait en amis ; Stannis dit qu'il le hante dans ses rêves, riant, buvant, fanfaronnant.",
+   "quote": "Mon frère avait le don d'inspirer la loyauté."
+  },
+  {
+   "subject": "aegon-le-conquerant",
+   "type": "événement",
+   "text": "Il fit réaliser la Table peinte, carte de Westeros sans frontières, à Peyredragon.",
+   "quote": "C'est sur son ordre que cette table avait été réalisée."
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "trait",
+   "text": "Il s'écorchait si souvent sur le trône de Fer qu'on le surnommait le roi Croûte.",
+   "quote": "Aerys s'y écorchait si constamment qu'on avait fini par le surnommer le roi Croûte."
+  }
  ],
  "houses": [
-  {"id": "florent", "fact": "Les Florent ont de grandes oreilles ; ser Axell et lord Alester sont frères et oncles de la reine.", "quote": "ser Axell avait les grandes oreilles Florent"},
-  {"id": "celtigar", "fact": "Pince-Isle est l'antique siège des possessions maritimes de la maison Celtigar.", "quote": "Pince-Isle, antique siège des possessions maritimes de la maison Celtigar", "seat": "pince-isle"},
-  {"id": "mervault", "fact": "Davos est ser Davos de la maison Mervault.", "quote": "Ser Davos de la maison Mervault"}
+  {
+   "id": "florent",
+   "fact": "Les Florent ont de grandes oreilles ; ser Axell et lord Alester sont frères et oncles de la reine.",
+   "quote": "ser Axell avait les grandes oreilles Florent"
+  },
+  {
+   "id": "celtigar",
+   "fact": "Pince-Isle est l'antique siège des possessions maritimes de la maison Celtigar.",
+   "quote": "Pince-Isle, antique siège des possessions maritimes de la maison Celtigar",
+   "seat": "pince-isle"
+  },
+  {
+   "id": "mervault",
+   "fact": "Davos est ser Davos de la maison Mervault.",
+   "quote": "Ser Davos de la maison Mervault"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Ser Axell affirme avoir vu dans les flammes que Stannis montera sur le trône de Fer.", "quote": "Stannis Baratheon va monter sur le trône de Fer. Je l'ai vu."},
-  {"text": "Stannis raconte avoir vu dans le feu une colline abrupte dans une forêt, des hommes en noir derrière des torches et des formes mouvantes parmi la neige, avec un froid terrible.", "quote": "je me trouvai surplombant au travers du feu une espèce de colline abrupte dans la forêt"},
-  {"text": "Mélisandre annonce que le froid et la nuit éternelle approchent et qu'une bataille suprême a débuté.", "quote": "Bientôt va venir le froid, bientôt va tomber la nuit éternelle."},
-  {"text": "Mélisandre désigne Stannis comme le prince promis et l'élu de R'hllor.", "quote": "le prince qui fut promis"},
-  {"text": "Mélisandre affirme que seul un sang de roi peut éveiller le dragon de pierre.", "quote": "Seul un sang de roi peut éveiller le dragon de pierre."},
-  {"text": "Stannis rêve de Renly, du jus d'une pêche et du sang de sa gorge.", "quote": "Dans mes rêves, je vois le jus ruisseler de sa bouche, le sang de sa gorge."}
+  {
+   "text": "Ser Axell affirme avoir vu dans les flammes que Stannis montera sur le trône de Fer.",
+   "quote": "Stannis Baratheon va monter sur le trône de Fer. Je l'ai vu."
+  },
+  {
+   "text": "Stannis raconte avoir vu dans le feu une colline abrupte dans une forêt, des hommes en noir derrière des torches et des formes mouvantes parmi la neige, avec un froid terrible.",
+   "quote": "je me trouvai surplombant au travers du feu une espèce de colline abrupte dans la forêt"
+  },
+  {
+   "text": "Mélisandre annonce que le froid et la nuit éternelle approchent et qu'une bataille suprême a débuté.",
+   "quote": "Bientôt va venir le froid, bientôt va tomber la nuit éternelle."
+  },
+  {
+   "text": "Mélisandre désigne Stannis comme le prince promis et l'élu de R'hllor.",
+   "quote": "le prince qui fut promis"
+  },
+  {
+   "text": "Mélisandre affirme que seul un sang de roi peut éveiller le dragon de pierre.",
+   "quote": "Seul un sang de roi peut éveiller le dragon de pierre."
+  },
+  {
+   "text": "Stannis rêve de Renly, du jus d'une pêche et du sang de sa gorge.",
+   "quote": "Dans mes rêves, je vois le jus ruisseler de sa bouche, le sang de sa gorge."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "devan",
+   "text": "Devan est le fils de Davos.",
+   "quote": "l'écuyer du roi"
+  },
+  {
+   "a": "stannis",
+   "rel": "fratrie",
+   "b": "robert-baratheon",
+   "text": "Robert est le frère défunt de Stannis.",
+   "quote": "En tant qu'héritier de Robert, le trône me revient."
+  },
+  {
+   "a": "stannis",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le frère de Stannis.",
+   "quote": "En tant qu'héritier de Robert, le trône me revient."
+  },
+  {
+   "a": "stannis",
+   "rel": "conjoint",
+   "b": "selyse",
+   "text": "Selyse est l'épouse de Stannis.",
+   "quote": "à moins que Selyse ne finisse par me donner un fils"
+  },
+  {
+   "a": "stannis",
+   "rel": "parent",
+   "b": "shoren",
+   "text": "Shôren est la fille de Stannis.",
+   "quote": "Ma fille s'est prise d'affection pour lui."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "edric-storm",
+   "note": "bâtard",
+   "text": "Edric Storm est un fils bâtard de Robert.",
+   "quote": "il idolâtre Robert"
+  },
+  {
+   "a": "axell-florent",
+   "rel": "fratrie",
+   "b": "alester-florent",
+   "text": "Selon ser Axell, il remplacerait son frère Alester comme Main.",
+   "quote": "jamais je n'ai commis aucune espèce de trahison"
+  }
+ ]
 }

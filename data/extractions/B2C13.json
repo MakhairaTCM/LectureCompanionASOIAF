@@ -7,88 +7,470 @@
  "summary_short": "Au village désert de L'Arbre blanc, quatrième hameau trouvé vide, Mormont et Jon fouillent en vain les masures et les cendres. La colonne repart vers le nord, de plus en plus inquiète.",
  "summary": "Jon accompagne Mormont et une colonne de deux cents hommes de la Garde de Nuit jusqu'à L'Arbre blanc, un hameau de quatre masures dominé par un énorme barral à la face sculptée. Dans la gueule de l'arbre, des crânes brûlés intriguent Mormont, qui regrette que les os ne parlent pas. Chaque maison est fouillée par deux hommes, sans résultat : c'est le quatrième village vide rencontré sur la route, sans trace de bataille. Edd-la-Douleur, qui fouille avec Jon, imagine le pire, tandis que les hommes deviennent silencieux et nerveux. Mormont fait écrire un compte rendu à mestre Aemon, confié à Sam qui s'occupe des corbeaux et leur apprend à parler. Dywen note que même le gibier a déserté les bois. Jon pense à sa sœur Arya et à son oncle Benjen, dont Mormont dit qu'il aurait voulu comprendre. Mormont décide de marcher vers un lac au nord et attend le renfort de Qhorin, qui portera la troupe à trois cents hommes. Il promet de découvrir ce qui menace ces parages.",
  "locations": [
-  {"place_id": "l-arbre-blanc", "name": "L’Arbre blanc", "role": "principal", "precision": "exacte", "quote": "L’Arbre blanc, tel était le nom du village"},
-  {"place_id": "au-dela-du-mur", "name": "au-delà du Mur", "role": "principal", "precision": "zone", "quote": "L’épée n’était un luxe pour personne, au-delà du Mur."},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "souvenir", "precision": "exacte", "quote": "avaient quitté Châteaunoir dans la bonne humeur"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Des deux cents hommes partis du Mur"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Je donnerais tout l’or de Castral Roc pour dormir à nouveau dans un lit."}
+  {
+   "place_id": "l-arbre-blanc",
+   "name": "L’Arbre blanc",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "L’Arbre blanc, tel était le nom du village"
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "au-delà du Mur",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "L’épée n’était un luxe pour personne, au-delà du Mur."
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "avaient quitté Châteaunoir dans la bonne humeur"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Des deux cents hommes partis du Mur"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Je donnerais tout l’or de Castral Roc pour dormir à nouveau dans un lit."
+  }
  ],
- "movement": {"character": "jon-snow", "from": "l-arbre-blanc", "to": "au-dela-du-mur", "note": "La colonne repart vers le nord, vers un lac supposé, sans l'avoir encore atteint."},
+ "movement": {
+  "character": "jon-snow",
+  "from": "l-arbre-blanc",
+  "to": "au-dela-du-mur",
+  "note": "La colonne repart vers le nord, vers un lac supposé, sans l'avoir encore atteint."
+ },
  "characters": [
-  {"id": "jon-snow", "name": "Jon Snow", "present": true, "role": "POV, serviteur de Mormont"},
-  {"id": "mormont", "name": "Mormont", "present": true, "role": "lord Commandant, chef de l'expédition"},
-  {"id": "thoren-petibois", "name": "Thoren Petibois", "present": true, "role": "commande l'avant-garde"},
-  {"id": "eddison-tallett", "name": "Eddison Tallett", "present": true, "role": "écuyer surnommé Edd-la-Douleur"},
-  {"id": "chett", "name": "Chett", "present": true, "role": "dresse les chiens"},
-  {"id": "jarman-buckwell", "name": "Jarman Buckwell", "present": true, "role": "chef des éclaireurs"},
-  {"id": "mallador-locke", "name": "ser Mallador Locke", "present": true, "role": "mène le train de la colonne"},
-  {"id": "ottyn-wythers", "name": "ser Ottyn Wythers", "present": true, "role": "commande l'arrière-garde"},
-  {"id": "bedwyck-geant", "name": "Bedwyck", "present": true, "role": "éclaireur surnommé Géant"},
-  {"id": "dywen", "name": "Dywen", "present": true, "role": "forestier"},
-  {"id": "samwell-tarly", "name": "Samwell Tarly", "present": true, "role": "s'occupe des corbeaux"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon"},
-  {"id": "corbeau-de-mormont", "name": "le corbeau de Mormont", "present": true, "role": "répète les mots du lord Commandant"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": false, "role": "destinataire du compte rendu"},
-  {"id": "benjen-stark", "name": "mon oncle", "present": false, "role": "oncle de Jon, évoqué"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "sœur de Jon, évoquée"},
-  {"id": "eddard-stark", "name": "le seigneur mon père", "present": false, "role": "père supposé de Jon, cité pour une croyance"},
-  {"id": "qhorin", "name": "Qhorin", "present": false, "role": "doit rejoindre la colonne"},
-  {"id": "grenn", "name": "Grenn", "present": false, "role": "éclaireur"},
-  {"id": "jaremy-rykker", "name": "ser Jaremy Rykker", "present": false, "role": "chevalier tombé contre le mort-vivant"},
-  {"id": "othor", "name": "le mort-vivant", "present": false, "role": "créature qui avait agressé Mormont"},
-  {"id": "enfants-de-la-foret", "name": "les enfants de la forêt", "present": false, "role": "peuple ancien évoqué", "kind": "groupe"},
-  {"id": "sauvageons", "name": "les sauvageons", "present": false, "role": "habitants disparus des villages", "kind": "groupe"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi un an plus tôt"}
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": true,
+   "role": "POV, serviteur de Mormont"
+  },
+  {
+   "id": "mormont",
+   "name": "Mormont",
+   "present": true,
+   "role": "lord Commandant, chef de l'expédition"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "Thoren Petibois",
+   "present": true,
+   "role": "commande l'avant-garde"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Eddison Tallett",
+   "present": true,
+   "role": "écuyer surnommé Edd-la-Douleur"
+  },
+  {
+   "id": "chett",
+   "name": "Chett",
+   "present": true,
+   "role": "dresse les chiens"
+  },
+  {
+   "id": "jarman-buckwell",
+   "name": "Jarman Buckwell",
+   "present": true,
+   "role": "chef des éclaireurs"
+  },
+  {
+   "id": "mallador-locke",
+   "name": "ser Mallador Locke",
+   "present": true,
+   "role": "mène le train de la colonne"
+  },
+  {
+   "id": "ottyn-wythers",
+   "name": "ser Ottyn Wythers",
+   "present": true,
+   "role": "commande l'arrière-garde"
+  },
+  {
+   "id": "bedwyck-geant",
+   "name": "Bedwyck",
+   "present": true,
+   "role": "éclaireur surnommé Géant"
+  },
+  {
+   "id": "dywen",
+   "name": "Dywen",
+   "present": true,
+   "role": "forestier"
+  },
+  {
+   "id": "samwell-tarly",
+   "name": "Samwell Tarly",
+   "present": true,
+   "role": "s'occupe des corbeaux"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon"
+  },
+  {
+   "id": "corbeau-de-mormont",
+   "name": "le corbeau de Mormont",
+   "present": true,
+   "role": "répète les mots du lord Commandant"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "destinataire du compte rendu"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "mon oncle",
+   "present": false,
+   "role": "oncle de Jon, évoqué"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Jon, évoquée"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "le seigneur mon père",
+   "present": false,
+   "role": "père supposé de Jon, cité pour une croyance"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Qhorin",
+   "present": false,
+   "role": "doit rejoindre la colonne"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": false,
+   "role": "éclaireur"
+  },
+  {
+   "id": "jaremy-rykker",
+   "name": "ser Jaremy Rykker",
+   "present": false,
+   "role": "chevalier tombé contre le mort-vivant"
+  },
+  {
+   "id": "othor",
+   "name": "le mort-vivant",
+   "present": false,
+   "role": "créature qui avait agressé Mormont"
+  },
+  {
+   "id": "enfants-de-la-foret",
+   "name": "les enfants de la forêt",
+   "present": false,
+   "role": "peuple ancien évoqué",
+   "kind": "groupe"
+  },
+  {
+   "id": "sauvageons",
+   "name": "les sauvageons",
+   "present": false,
+   "role": "habitants disparus des villages",
+   "kind": "groupe"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi un an plus tôt"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "statut", "text": "Il porte Grand-Griffe, l'épée bâtarde que Mormont lui a offerte en gage de gratitude après l'agression du mort-vivant ; les hommes plaisantent qu'elle est idéale pour un bâtard.", "quote": "Grand-Griffe, l’épée bâtarde offerte par Mormont en gage de gratitude"},
-  {"subject": "jon-snow", "type": "trait", "text": "Il a les doigts brûlés à la main de l'épée et les assouplit pour qu'ils ne s'ankylosent pas.", "quote": "retira son gant pour aérer ses doigts brûlés"},
-  {"subject": "jon-snow", "type": "relation", "text": "Chett et Jon se détestent mutuellement.", "quote": "l’aversion était réciproque"},
-  {"subject": "jon-snow", "type": "relation", "text": "Jon craint de ne plus jamais revoir sa sœur Arya, qu'il ébouriffait autrefois.", "quote": "L’idée que peut-être il n’aurait plus jamais l’occasion de l’ébouriffer lui pinça le cœur."},
-  {"subject": "jon-snow", "type": "statut", "text": "Il sert de secrétaire à Mormont : il va chercher le papier et reçoit le message à confier à Sam.", "quote": "Du papier, Jon, il n’est que temps d’écrire à mestre Aemon."},
-  {"subject": "mormont", "type": "statut", "text": "Il mène une colonne de deux cents hommes et de trois cents chevaux au nord, répartie en éclaireurs, avant-garde, colonne principale et arrière-garde.", "quote": "En tout, deux cents hommes et moitié plus de chevaux."},
-  {"subject": "mormont", "type": "statut", "text": "Il attend le renfort de Qhorin, qui doit porter la troupe à trois cents hommes.", "quote": "nous serons trois cents lorsque Qhorin nous aura rejoints"},
-  {"subject": "mormont", "type": "rumeur", "text": "Selon Mormont, les sauvageons brûlent leurs morts, et les enfants de la forêt savaient, dit-on, parler aux morts ; il regrette de ne pas le savoir.", "quote": "Paraît que les enfants de la forêt savaient parler aux morts."},
-  {"subject": "mormont", "type": "rumeur", "text": "Selon Mormont, quelqu'un ou quelque chose pourrait ne pas vouloir que le mystère des villages vides soit éclairci.", "quote": "quelque chose ne tienne pas à voir le mystère éclairci"},
-  {"subject": "mormont", "type": "statut", "text": "Son père croyait lui aussi que personne ne pouvait mentir devant un arbre-cœur.", "quote": "Mon père le croyait aussi"},
-  {"subject": "mormont", "type": "statut", "text": "Il choisit de marcher vers un lac au nord pour y camper et promet de découvrir ce qui menace les parages.", "quote": "Nous le découvrirons, Jon, je te le promets."},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Jon, lord Eddard croyait que nul ne pouvait mentir en présence d'un arbre-cœur, car les anciens dieux n'étaient pas dupes des mensonges.", "quote": "croyait que personne ne pouvait mentir en présence d’un arbre-cœur"},
-  {"subject": "thoren-petibois", "type": "trait", "text": "Il porte la maille noire et le pectoral ciselé de ser Jaremy Rykker, avec sa broche d'argent, et fait plus lord que Mormont.", "quote": "Paré de la reluisante maille noire et du pectoral de plates ciselé de Ser Jaremy Rykker"},
-  {"subject": "thoren-petibois", "type": "statut", "text": "Il commande l'avant-garde de la colonne.", "quote": "l’avant-garde qui, commandée par Thoren Petibois"},
-  {"subject": "jaremy-rykker", "type": "événement", "text": "Chevalier tombé contre le mort-vivant, il a vu ses armes et armure reprises par la Garde.", "quote": "Les dépouilles du chevalier tombé contre le mort-vivant"},
-  {"subject": "eddison-tallett", "type": "trait", "text": "Écuyer gris de poil et mince comme une pique, surnommé Edd-la-Douleur pour sa mine austère et ses prédictions funestes.", "quote": "écuyer gris de poil et aussi mince qu’une pique"},
-  {"subject": "eddison-tallett", "type": "rumeur", "text": "Selon Edd, ce qui est arrivé aux sauvageons est pire que tout ce qu'on peut imaginer, mais il préfère ne pas y penser.", "quote": "Quelque chose de pire que tout ce que nous pouvons imaginer"},
-  {"subject": "eddison-tallett", "type": "trait", "text": "Il dit être né dans une maison pas si différente d'une masure, et rêve de dormir dans un vrai lit.", "quote": "Pas si différente de celle où je suis né"},
-  {"subject": "chett", "type": "trait", "text": "Il dresse les chiens, a la trogne couverte de pustules et semble incapable de se départir de son ton colère.", "quote": "violemment agonis par Chett du ton colère dont il semblait incapable de se départir"},
-  {"subject": "jarman-buckwell", "type": "trait", "text": "Chef carré et flegmatique des éclaireurs, il rappelle qu'un an plus tôt Robert était roi et le royaume en paix.", "quote": "chef aussi carré que flegmatique des éclaireurs"},
-  {"subject": "mallador-locke", "type": "trait", "text": "Il juge que moins il y a de sauvageons, mieux la Garde se porte, et les tient pour des pillards et des meurtriers.", "quote": "Moins il y a de sauvageons, mieux nous nous portons."},
-  {"subject": "ottyn-wythers", "type": "statut", "text": "Il commande l'arrière-garde de la colonne.", "quote": "l’arrière-garde, conduite par ser Ottyn Wythers"},
-  {"subject": "bedwyck-geant", "type": "trait", "text": "Petit homme de cinq pieds aux cheveux filetés d'argent, il grimpe aux arbres comme un écureuil ; il annonce de l'eau au nord et des collines de silex à l'ouest.", "quote": "n’avait guère que cinq pieds de haut"},
-  {"subject": "dywen", "type": "rumeur", "text": "Selon Dywen, les bois sont aussi déserts que les villages et le gibier a fui, effrayé par quelque chose.", "quote": "Les bois n’étaient pas moins déserts que les villages"},
-  {"subject": "samwell-tarly", "type": "statut", "text": "Il s'occupe de trois chevaux dont deux portent des cages à corbeaux, et expédie les messages de Mormont à mestre Aemon.", "quote": "Rentre à la maison, mon brave."},
-  {"subject": "samwell-tarly", "type": "trait", "text": "Il apprend à parler aux corbeaux : trois savent dire snow.", "quote": "Trois d’entre eux savent dire snow."},
-  {"subject": "samwell-tarly", "type": "trait", "text": "Il se dit moins froussard qu'avant et est le seul des deux cents hommes dont la peur ne se soit pas aggravée ; il a travaillé à ses cartes.", "quote": "Je suis moins froussard qu’avant, vraiment."},
-  {"subject": "fantome", "type": "trait", "text": "Il chasse loin devant la colonne sans plus de chance que les fourrageurs.", "quote": "Il avait beau chasser fort en avant de la colonne"},
-  {"subject": "corbeau-de-mormont", "type": "trait", "text": "Il répète les mots de la conversation (« vieux », « partis ») et réclame du grain.", "quote": "Vieux, approuva le corbeau perché sur son épaule"},
-  {"subject": "benjen-stark", "type": "rumeur", "text": "Selon Mormont, Benjen, trouvant vides ces villages, se serait proposé de savoir pourquoi.", "quote": "il se serait proposé de savoir pourquoi"},
-  {"subject": "arya-stark", "type": "relation", "text": "Jon se rappelle l'avoir ébouriffée et se demande comment elle se porte.", "quote": "Il se rappela soudain la manière qu’il avait d’ébouriffer Arya."},
-  {"subject": "qhorin", "type": "statut", "text": "Il doit rejoindre la colonne de Mormont avec des hommes.", "quote": "nous serons trois cents lorsque Qhorin nous aura rejoints"},
-  {"subject": "grenn", "type": "statut", "text": "Il est devenu éclaireur.", "quote": "tu voudras être éclaireur comme Grenn"},
-  {"subject": "othor", "type": "trait", "text": "Jon se souvient de sa face blême de mort aux yeux d'un bleu glacé, et de la façon dont la créature se relevait toujours.", "quote": "avec sa face blême de mort où étincelait le bleu glacé des yeux"},
-  {"subject": "enfants-de-la-foret", "type": "rumeur", "text": "Selon ce qu'on dit, ils savaient parler aux morts.", "quote": "Paraît que les enfants de la forêt savaient parler aux morts."},
-  {"subject": "sauvageons", "type": "statut", "text": "Les quatre masures de L'Arbre blanc sont vides, comme les villages précédents : les habitants sont partis avec leurs biens et leurs bêtes, sans signe de bataille.", "quote": "quatrième village à se trouver sur leur route"},
-  {"subject": "sauvageons", "type": "rumeur", "text": "Selon Petibois, des sauvageons habitaient encore L'Arbre blanc un an plus tôt.", "quote": "Des sauvageons habitaient encore L’Arbre blanc voilà seulement un an."},
-  {"subject": "mestre-aemon", "type": "statut", "text": "Il reçoit par corbeau les rapports de l'expédition.", "quote": "il n’est que temps d’écrire à mestre Aemon"}
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il porte Grand-Griffe, l'épée bâtarde que Mormont lui a offerte en gage de gratitude après l'agression du mort-vivant ; les hommes plaisantent qu'elle est idéale pour un bâtard.",
+   "quote": "Grand-Griffe, l’épée bâtarde offerte par Mormont en gage de gratitude"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il a les doigts brûlés à la main de l'épée et les assouplit pour qu'ils ne s'ankylosent pas.",
+   "quote": "retira son gant pour aérer ses doigts brûlés"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Chett et Jon se détestent mutuellement.",
+   "quote": "l’aversion était réciproque"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Jon craint de ne plus jamais revoir sa sœur Arya, qu'il ébouriffait autrefois.",
+   "quote": "L’idée que peut-être il n’aurait plus jamais l’occasion de l’ébouriffer lui pinça le cœur."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il sert de secrétaire à Mormont : il va chercher le papier et reçoit le message à confier à Sam.",
+   "quote": "Du papier, Jon, il n’est que temps d’écrire à mestre Aemon."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il mène une colonne de deux cents hommes et de trois cents chevaux au nord, répartie en éclaireurs, avant-garde, colonne principale et arrière-garde.",
+   "quote": "En tout, deux cents hommes et moitié plus de chevaux."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il attend le renfort de Qhorin, qui doit porter la troupe à trois cents hommes.",
+   "quote": "nous serons trois cents lorsque Qhorin nous aura rejoints"
+  },
+  {
+   "subject": "mormont",
+   "type": "rumeur",
+   "text": "Selon Mormont, les sauvageons brûlent leurs morts, et les enfants de la forêt savaient, dit-on, parler aux morts ; il regrette de ne pas le savoir.",
+   "quote": "Paraît que les enfants de la forêt savaient parler aux morts."
+  },
+  {
+   "subject": "mormont",
+   "type": "rumeur",
+   "text": "Selon Mormont, quelqu'un ou quelque chose pourrait ne pas vouloir que le mystère des villages vides soit éclairci.",
+   "quote": "quelque chose ne tienne pas à voir le mystère éclairci"
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Son père croyait lui aussi que personne ne pouvait mentir devant un arbre-cœur.",
+   "quote": "Mon père le croyait aussi"
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il choisit de marcher vers un lac au nord pour y camper et promet de découvrir ce qui menace les parages.",
+   "quote": "Nous le découvrirons, Jon, je te le promets."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Jon, lord Eddard croyait que nul ne pouvait mentir en présence d'un arbre-cœur, car les anciens dieux n'étaient pas dupes des mensonges.",
+   "quote": "croyait que personne ne pouvait mentir en présence d’un arbre-cœur"
+  },
+  {
+   "subject": "thoren-petibois",
+   "type": "trait",
+   "text": "Il porte la maille noire et le pectoral ciselé de ser Jaremy Rykker, avec sa broche d'argent, et fait plus lord que Mormont.",
+   "quote": "Paré de la reluisante maille noire et du pectoral de plates ciselé de Ser Jaremy Rykker"
+  },
+  {
+   "subject": "thoren-petibois",
+   "type": "statut",
+   "text": "Il commande l'avant-garde de la colonne.",
+   "quote": "l’avant-garde qui, commandée par Thoren Petibois"
+  },
+  {
+   "subject": "jaremy-rykker",
+   "type": "événement",
+   "text": "Chevalier tombé contre le mort-vivant, il a vu ses armes et armure reprises par la Garde.",
+   "quote": "Les dépouilles du chevalier tombé contre le mort-vivant"
+  },
+  {
+   "subject": "eddison-tallett",
+   "type": "trait",
+   "text": "Écuyer gris de poil et mince comme une pique, surnommé Edd-la-Douleur pour sa mine austère et ses prédictions funestes.",
+   "quote": "écuyer gris de poil et aussi mince qu’une pique"
+  },
+  {
+   "subject": "eddison-tallett",
+   "type": "rumeur",
+   "text": "Selon Edd, ce qui est arrivé aux sauvageons est pire que tout ce qu'on peut imaginer, mais il préfère ne pas y penser.",
+   "quote": "Quelque chose de pire que tout ce que nous pouvons imaginer"
+  },
+  {
+   "subject": "eddison-tallett",
+   "type": "trait",
+   "text": "Il dit être né dans une maison pas si différente d'une masure, et rêve de dormir dans un vrai lit.",
+   "quote": "Pas si différente de celle où je suis né"
+  },
+  {
+   "subject": "chett",
+   "type": "trait",
+   "text": "Il dresse les chiens, a la trogne couverte de pustules et semble incapable de se départir de son ton colère.",
+   "quote": "violemment agonis par Chett du ton colère dont il semblait incapable de se départir"
+  },
+  {
+   "subject": "jarman-buckwell",
+   "type": "trait",
+   "text": "Chef carré et flegmatique des éclaireurs, il rappelle qu'un an plus tôt Robert était roi et le royaume en paix.",
+   "quote": "chef aussi carré que flegmatique des éclaireurs"
+  },
+  {
+   "subject": "mallador-locke",
+   "type": "trait",
+   "text": "Il juge que moins il y a de sauvageons, mieux la Garde se porte, et les tient pour des pillards et des meurtriers.",
+   "quote": "Moins il y a de sauvageons, mieux nous nous portons."
+  },
+  {
+   "subject": "ottyn-wythers",
+   "type": "statut",
+   "text": "Il commande l'arrière-garde de la colonne.",
+   "quote": "l’arrière-garde, conduite par ser Ottyn Wythers"
+  },
+  {
+   "subject": "bedwyck-geant",
+   "type": "trait",
+   "text": "Petit homme de cinq pieds aux cheveux filetés d'argent, il grimpe aux arbres comme un écureuil ; il annonce de l'eau au nord et des collines de silex à l'ouest.",
+   "quote": "n’avait guère que cinq pieds de haut"
+  },
+  {
+   "subject": "dywen",
+   "type": "rumeur",
+   "text": "Selon Dywen, les bois sont aussi déserts que les villages et le gibier a fui, effrayé par quelque chose.",
+   "quote": "Les bois n’étaient pas moins déserts que les villages"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Il s'occupe de trois chevaux dont deux portent des cages à corbeaux, et expédie les messages de Mormont à mestre Aemon.",
+   "quote": "Rentre à la maison, mon brave."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "Il apprend à parler aux corbeaux : trois savent dire snow.",
+   "quote": "Trois d’entre eux savent dire snow."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "Il se dit moins froussard qu'avant et est le seul des deux cents hommes dont la peur ne se soit pas aggravée ; il a travaillé à ses cartes.",
+   "quote": "Je suis moins froussard qu’avant, vraiment."
+  },
+  {
+   "subject": "fantome",
+   "type": "trait",
+   "text": "Il chasse loin devant la colonne sans plus de chance que les fourrageurs.",
+   "quote": "Il avait beau chasser fort en avant de la colonne"
+  },
+  {
+   "subject": "corbeau-de-mormont",
+   "type": "trait",
+   "text": "Il répète les mots de la conversation (« vieux », « partis ») et réclame du grain.",
+   "quote": "Vieux, approuva le corbeau perché sur son épaule"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "rumeur",
+   "text": "Selon Mormont, Benjen, trouvant vides ces villages, se serait proposé de savoir pourquoi.",
+   "quote": "il se serait proposé de savoir pourquoi"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "relation",
+   "text": "Jon se rappelle l'avoir ébouriffée et se demande comment elle se porte.",
+   "quote": "Il se rappela soudain la manière qu’il avait d’ébouriffer Arya."
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "statut",
+   "text": "Il doit rejoindre la colonne de Mormont avec des hommes.",
+   "quote": "nous serons trois cents lorsque Qhorin nous aura rejoints"
+  },
+  {
+   "subject": "grenn",
+   "type": "statut",
+   "text": "Il est devenu éclaireur.",
+   "quote": "tu voudras être éclaireur comme Grenn"
+  },
+  {
+   "subject": "othor",
+   "type": "trait",
+   "text": "Jon se souvient de sa face blême de mort aux yeux d'un bleu glacé, et de la façon dont la créature se relevait toujours.",
+   "quote": "avec sa face blême de mort où étincelait le bleu glacé des yeux"
+  },
+  {
+   "subject": "enfants-de-la-foret",
+   "type": "rumeur",
+   "text": "Selon ce qu'on dit, ils savaient parler aux morts.",
+   "quote": "Paraît que les enfants de la forêt savaient parler aux morts."
+  },
+  {
+   "subject": "sauvageons",
+   "type": "statut",
+   "text": "Les quatre masures de L'Arbre blanc sont vides, comme les villages précédents : les habitants sont partis avec leurs biens et leurs bêtes, sans signe de bataille.",
+   "quote": "quatrième village à se trouver sur leur route"
+  },
+  {
+   "subject": "sauvageons",
+   "type": "rumeur",
+   "text": "Selon Petibois, des sauvageons habitaient encore L'Arbre blanc un an plus tôt.",
+   "quote": "Des sauvageons habitaient encore L’Arbre blanc voilà seulement un an."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "statut",
+   "text": "Il reçoit par corbeau les rapports de l'expédition.",
+   "quote": "il n’est que temps d’écrire à mestre Aemon"
+  }
  ],
  "houses": [
-  {"id": "rykker", "fact": "Armes : des marteaux croisés ; la broche d'argent a été reprise à ser Jaremy Rykker.", "quote": "aux armes des Rykker – les marteaux croisés"}
+  {
+   "id": "rykker",
+   "fact": "Armes : des marteaux croisés ; la broche d'argent a été reprise à ser Jaremy Rykker.",
+   "quote": "aux armes des Rykker – les marteaux croisés"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Les frères noirs campent la nuit fascinés par la comète.", "quote": "fascinés par la comète"}
+  {
+   "text": "Les frères noirs campent la nuit fascinés par la comète.",
+   "quote": "fascinés par la comète"
+  }
  ],
  "reader_inferences": [
-  {"text": "Qhorin, qui doit rejoindre la colonne, est sans doute le patrouilleur appelé Quorin Mimain, dont le nom s'écrit ici autrement.", "subjects": ["qhorin", "quorin-halfhand"], "evidence": ["B1C26", "B2C13"], "note": "Le chapitre ne donne que le prénom, avec une graphie différente."}
+  {
+   "text": "Qhorin, qui doit rejoindre la colonne, est sans doute le patrouilleur appelé Quorin Mimain, dont le nom s'écrit ici autrement.",
+   "subjects": [
+    "quorin-halfhand"
+   ],
+   "evidence": [
+    "B1C26",
+    "B2C13"
+   ],
+   "note": "Le chapitre ne donne que le prénom, avec une graphie différente."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Jon.",
+   "quote": "L’idée que peut-être il n’aurait plus jamais l’occasion de l’ébouriffer lui pinça le cœur."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "rumeur": true,
+   "text": "Eddard Stark est le père supposé de Jon.",
+   "quote": "Grand-Griffe, l’épée bâtarde offerte par Mormont en gage de gratitude"
+  }
+ ]
 }

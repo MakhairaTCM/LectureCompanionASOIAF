@@ -7,90 +7,538 @@
  "summary_short": "Robert, mortellement blessé par un sanglier, dicte son testament et fait d'Eddard le Protecteur du royaume. Eddard refuse l'offre de coup de force de Renly, dépêche une lettre à Stannis et obtient l'aide intéressée de Littlefinger.",
  "summary": "Réveillé en pleine nuit, Eddard est mandé dans les appartements du roi, qu'il trouve mourant d'une blessure de sanglier, entouré de Cersei, de Renly et de Pycelle. Robert, qui reconnaît avoir trop bu et avoir eu tort pour Daenerys, dicte un testament qui nomme Eddard régent et Protecteur du royaume jusqu'à la majorité de son héritier. Eddard écrit « mon héritier » au lieu de « mon fils Joffrey », puis promet de veiller sur les enfants du roi. Robert signe, demande qu'on serve le sanglier à son banquet funèbre et s'endort sous le lait de pavot. Varys fait remarquer que l'écuyer de Robert lui servait du vin sans relâche, et Eddard exige que soit annulé l'ordre visant Daenerys. Renly propose à Eddard de s'emparer de Joffrey avec cent épées, et Eddard refuse. Il envoie sa lettre à Stannis par Tomard, qui doit escorter ses filles sur la Charmeuse du Vent. Il révèle ensuite à Littlefinger la bâtardise des enfants de Cersei, et Littlefinger lui conseille d'appuyer Joffrey. Eddard refuse mais accepte son aide pour acheter le guet de la ville.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "tous les bordels de Port-Réal"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "dans les cryptes de Winterfell"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "destination", "precision": "exacte", "quote": "vous passerez non loin de Peyredragon"},
-  {"place_id": "bois-du-roi", "name": "Bois-du-Roi", "role": "mentionné", "precision": "zone", "quote": "Il chassait dans le Bois-du-Roi"},
-  {"place_id": "val-d-arryn", "name": "le Val", "role": "mentionné", "precision": "zone", "quote": "et Mya, dans le Val"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Castral Roc se soulèvera, et pas seul."},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "le siège d’Accalmie"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "tous les bordels de Port-Réal"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans les cryptes de Winterfell"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "vous passerez non loin de Peyredragon"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "Bois-du-Roi",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Il chassait dans le Bois-du-Roi"
+  },
+  {
+   "place_id": "val-d-arryn",
+   "name": "le Val",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "et Mya, dans le Val"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Castral Roc se soulèvera, et pas seul."
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le siège d’Accalmie"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "eddard-stark", "name": "Eddard", "present": true, "role": "POV, Main du Roi, nommé Protecteur du royaume"},
-  {"id": "robert-baratheon", "name": "Robert", "present": true, "role": "roi, mortellement blessé"},
-  {"id": "renly", "name": "lord Renly", "present": true, "role": "frère du roi, présent à la chasse"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine, renvoyée de la chambre"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "soigne le roi"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "interroge ser Barristan sur le vin"},
-  {"id": "barristan-selmy", "name": "ser Barristan", "present": true, "role": "garde le roi, accablé"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "conseiller du roi, propose son aide"},
-  {"id": "tomard", "name": "Tomard", "present": true, "role": "chef de la garde d'Eddard"},
-  {"id": "cayn", "name": "Cayn", "present": true, "role": "homme d'Eddard"},
-  {"id": "intendant-du-roi", "name": "l’intendant personnel du roi", "present": true, "role": "vient chercher Eddard"},
-  {"id": "boros", "name": "ser Boros Blount", "present": true, "role": "garde la citadelle de Maegor"},
-  {"id": "preston-greenfield", "name": "ser Preston Greenfield", "present": true, "role": "chevalier de la Garde"},
-  {"id": "desmond", "name": "Desmond", "present": true, "role": "homme d'Eddard"},
-  {"id": "lancel", "name": "Lancel", "present": false, "role": "écuyer du roi"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "prince héritier désigné"},
-  {"id": "tommen-baratheon", "name": "Tommen", "present": false, "role": "fils de Cersei"},
-  {"id": "myrcella", "name": "Myrcella", "present": false, "role": "fille de Cersei"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "frère aîné du roi, destinataire de la lettre"},
-  {"id": "jaime-lannister", "name": "ser Jaime", "present": false, "role": "frère de Cersei"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "père de Cersei"},
-  {"id": "janos-slynt", "name": "Janos Slynt", "present": false, "role": "commandant du guet"},
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": false, "role": "évoquée par Robert et Eddard"},
-  {"id": "lyanna-stark", "name": "Lyanna", "present": false, "role": "sœur d'Eddard, voix dans le rêve"},
-  {"id": "porther", "name": "Porther", "present": false, "role": "avait été choisi pour l'escorte"},
-  {"id": "capitaine-qos", "name": "capitaine Qos", "present": false, "role": "doit hisser les couleurs d'Eddard"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "prisonnier évoqué par Littlefinger"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "assassiné selon Eddard"},
-  {"id": "barra", "name": "Barra", "present": false, "role": "bâtarde de Robert"},
-  {"id": "mya-stone", "name": "Mya", "present": false, "role": "bâtarde de Robert"},
-  {"id": "gendry", "name": "Gendry", "present": false, "role": "bâtard de Robert"}
+  {
+   "id": "eddard-stark",
+   "name": "Eddard",
+   "present": true,
+   "role": "POV, Main du Roi, nommé Protecteur du royaume"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": true,
+   "role": "roi, mortellement blessé"
+  },
+  {
+   "id": "renly",
+   "name": "lord Renly",
+   "present": true,
+   "role": "frère du roi, présent à la chasse"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine, renvoyée de la chambre"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "soigne le roi"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "interroge ser Barristan sur le vin"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan",
+   "present": true,
+   "role": "garde le roi, accablé"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "conseiller du roi, propose son aide"
+  },
+  {
+   "id": "tomard",
+   "name": "Tomard",
+   "present": true,
+   "role": "chef de la garde d'Eddard"
+  },
+  {
+   "id": "cayn",
+   "name": "Cayn",
+   "present": true,
+   "role": "homme d'Eddard"
+  },
+  {
+   "id": "intendant-du-roi",
+   "name": "l’intendant personnel du roi",
+   "present": true,
+   "role": "vient chercher Eddard"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": true,
+   "role": "garde la citadelle de Maegor"
+  },
+  {
+   "id": "preston-greenfield",
+   "name": "ser Preston Greenfield",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "desmond",
+   "name": "Desmond",
+   "present": true,
+   "role": "homme d'Eddard"
+  },
+  {
+   "id": "lancel",
+   "name": "Lancel",
+   "present": false,
+   "role": "écuyer du roi"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "prince héritier désigné"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": false,
+   "role": "fils de Cersei"
+  },
+  {
+   "id": "myrcella",
+   "name": "Myrcella",
+   "present": false,
+   "role": "fille de Cersei"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "frère aîné du roi, destinataire de la lettre"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime",
+   "present": false,
+   "role": "frère de Cersei"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Cersei"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "Janos Slynt",
+   "present": false,
+   "role": "commandant du guet"
+  },
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": false,
+   "role": "évoquée par Robert et Eddard"
+  },
+  {
+   "id": "lyanna-stark",
+   "name": "Lyanna",
+   "present": false,
+   "role": "sœur d'Eddard, voix dans le rêve"
+  },
+  {
+   "id": "porther",
+   "name": "Porther",
+   "present": false,
+   "role": "avait été choisi pour l'escorte"
+  },
+  {
+   "id": "capitaine-qos",
+   "name": "capitaine Qos",
+   "present": false,
+   "role": "doit hisser les couleurs d'Eddard"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "prisonnier évoqué par Littlefinger"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "assassiné selon Eddard"
+  },
+  {
+   "id": "barra",
+   "name": "Barra",
+   "present": false,
+   "role": "bâtarde de Robert"
+  },
+  {
+   "id": "mya-stone",
+   "name": "Mya",
+   "present": false,
+   "role": "bâtarde de Robert"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": false,
+   "role": "bâtard de Robert"
+  }
  ],
  "facts": [
-  {"subject": "robert-baratheon", "type": "statut", "text": "Il est mortellement blessé par un sanglier, le ventre ouvert ; la plaie est infectée.", "quote": "On avait fait l’impossible pour brider la plaie, mais elle persistait à béer de toutes parts."},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Il avait ordonné à sa suite de rester à l'écart pour affronter le sanglier seul ; il l'a tué en lui plantant son coutelas dans l'œil.", "quote": "Mon frère nous avait commandé de rester à l’écart et de le laisser forcer la bête seul."},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Robert, c'est le trop-plein de vin qui lui a fait manquer son coup.", "quote": "Trop de vin. Raté mon coup."},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Il avoue à Eddard avoir eu tort au sujet de Daenerys et lui demande de la laisser vivre.", "quote": "La petite..., Daenerys. Qu’elle vive."},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Il dicte un testament qui nomme Eddard régent et Protecteur du royaume jusqu'à la majorité de son héritier, puis le signe et le scelle devant des témoins.", "quote": "les fonctions de régent et de Protecteur du royaume"},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Il regrette que seul Eddard lui ait dit non et juge ses conseillers inutiles.", "quote": "personne pour me dire non, que toi, Ned"},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Robert lui-même, il fut un roi aussi détestable qu'Aerys ; Eddard le conteste.", "quote": "Aussi détestable qu’Aerys."},
-  {"subject": "robert-baratheon", "type": "relation", "text": "Eddard se souvient qu'il a des bâtards, dont Barra, Mya et Gendry, et promet de veiller sur ses enfants.", "quote": "la petite Barra, tétant à en perdre le souffle, et Mya, dans le Val, et Gendry, à sa forge"},
-  {"subject": "robert-baratheon", "type": "événement", "text": "Il demande qu'on serve le sanglier à son banquet funèbre, puis s'endort sous le lait de pavot en disant qu'il embrassera Lyanna.", "quote": "J’embrasserai Lyanna de ta part, Ned."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il écrit « mon héritier » à la place de « mon fils Joffrey » dans le testament et en éprouve de la honte.", "quote": "falsification qui lui fit aussitôt l’effet d’une souillure indélébile"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il annonce à Littlefinger qu'il a percé le secret de la mort de Jon Arryn : les enfants de la reine sont de Jaime, donc des bâtards, et le trône revient à Stannis.", "quote": "Joffrey, Tommen sont des bâtards."},
-  {"subject": "eddard-stark", "type": "relation", "text": "Il se méfie de Varys, sur la foi de Catelyn qui y voyait de la magie noire.", "quote": "Catelyn voyait juste, il pratique la magie noire."},
-  {"subject": "eddard-stark", "type": "statut", "text": "Il porte le poignard valyrien à sa ceinture.", "quote": "il glissa le poignard valyrien"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il refuse de verser le sang et d'enlever des enfants dans les appartements du roi mourant, malgré l'offre de Renly.", "quote": "Mais je ne déshonorerai pas les dernières heures de votre frère en versant le sang"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il écrit à Stannis que Robert sera mort quand la lettre arrivera et qu'il doit revenir à Port-Réal d'urgence avec toutes ses forces.", "quote": "lord Stannis devait absolument regagner Port-Réal, et d’urgence, avec toutes ses forces"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Il réclame l'annulation immédiate de toute mesure prise contre Daenerys ; Varys répond que les oiseaux sont peut-être déjà en l'air.", "quote": "Je crains que les oiseaux ne soient déjà en l’air."},
-  {"subject": "eddard-stark", "type": "statut", "text": "Il craint de manquer de troupes : le guet compte deux mille hommes qui ont juré de défendre la paix du roi, et il lui faut les manteaux d'or.", "quote": "Le guet comporte deux mille hommes"},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Eddard, un sbire a été envoyé pour égorger son fils ; il ne nomme pas les commanditaires.", "quote": "Ils ont envoyé un sbire égorger mon fils, lord Baelish."},
-  {"subject": "renly", "type": "trait", "text": "Il est jeune, beau, brun, et ressemble au roi ; il admire la force de son frère.", "quote": "si beau, si brun, si jeune, on l’aurait pris pour le fantôme de Robert"},
-  {"subject": "renly", "type": "événement", "text": "Il propose à Eddard de réunir cent épées pour s'emparer de Joffrey, Tommen et Myrcella ; il dispose de trente hommes de garde personnelle.", "quote": "Il faut séparer Joffrey de sa mère, il faut s’emparer de lui."},
-  {"subject": "mestre-pycelle", "type": "événement", "text": "Il explique que la gangrène s'est installée parce qu'il a fallu deux jours pour ramener le roi ; il ne peut qu'atténuer la douleur.", "quote": "Il leur a fallu deux jours pour le ramener."},
-  {"subject": "barristan-selmy", "type": "statut", "text": "Il se sent coupable de n'avoir pas protégé le roi ; Eddard le console. Il dit que le roi buvait à sa propre gourde, que son écuyer remplissait.", "quote": "J’ai manqué à la foi jurée..."},
-  {"subject": "lancel", "type": "relation", "text": "Écuyer aîné du roi, il renouvelait les gourdes de vin ; selon Varys, il est fils de ser Kevan, neveu de lord Tywin et cousin de la reine.", "quote": "Fils de ser Kevan Lannister, neveu de lord Tywin et cousin de la reine."},
-  {"subject": "varys", "type": "rumeur", "text": "Varys laisse entendre que le zèle de l'écuyer à servir le vin du roi n'était pas innocent.", "quote": "Tant de zèle à s’assurer, reprit Varys, que Sa Majesté soit toujours en mesure de se rafraîchir"},
-  {"subject": "petyr-baelish", "type": "événement", "text": "Il conseille à Eddard de s'allier aux Lannister, de libérer le Lutin et de marier Joffrey à Sansa plutôt que de soutenir Stannis, puis évoque de porter Renly au trône.", "quote": "Faites la paix avec les Lannister. Relâchez le Lutin."},
-  {"subject": "petyr-baelish", "type": "rumeur", "text": "Selon Littlefinger, Stannis est dur et inflexible, ne se fera pas aimer, et son avènement signifierait la guerre.", "quote": "Il est en fer, dur, inflexible."},
-  {"subject": "petyr-baelish", "type": "événement", "text": "Il propose d'acheter Janos Slynt et le guet pour six mille pièces d'or, au nom de l'amour qu'il porte à Catelyn.", "quote": "j’irai de ce pas trouver Janos Slynt et vous ourdir la possession du guet"},
-  {"subject": "petyr-baelish", "type": "trait", "text": "Il soutient que les hommes du guet suivent ceux qui les paient.", "quote": "Ils suivent qui les paie."},
-  {"subject": "stannis", "type": "statut", "text": "Selon Eddard, en tant que frère aîné du roi, Stannis est l'héritier du trône ; la lettre doit lui être remise en mains propres.", "quote": "Le trône échoit de droit à l’aîné des frères de Robert, Stannis."},
-  {"subject": "tomard", "type": "événement", "text": "Il doit escorter Sansa et Arya sur la Charmeuse du Vent avec vingt hommes, et remettre la lettre à Stannis en passant près de Peyredragon.", "quote": "Vingt, et sous ton commandement."},
-  {"subject": "capitaine-qos", "type": "événement", "text": "Eddard demande de lui faire hisser ses couleurs à l'approche de Peyredragon.", "quote": "Dis au capitaine Qos de hisser mes couleurs dès qu’il sera en vue de l’île."}
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Il est mortellement blessé par un sanglier, le ventre ouvert ; la plaie est infectée.",
+   "quote": "On avait fait l’impossible pour brider la plaie, mais elle persistait à béer de toutes parts."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Il avait ordonné à sa suite de rester à l'écart pour affronter le sanglier seul ; il l'a tué en lui plantant son coutelas dans l'œil.",
+   "quote": "Mon frère nous avait commandé de rester à l’écart et de le laisser forcer la bête seul."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Robert, c'est le trop-plein de vin qui lui a fait manquer son coup.",
+   "quote": "Trop de vin. Raté mon coup."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Il avoue à Eddard avoir eu tort au sujet de Daenerys et lui demande de la laisser vivre.",
+   "quote": "La petite..., Daenerys. Qu’elle vive."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Il dicte un testament qui nomme Eddard régent et Protecteur du royaume jusqu'à la majorité de son héritier, puis le signe et le scelle devant des témoins.",
+   "quote": "les fonctions de régent et de Protecteur du royaume"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Il regrette que seul Eddard lui ait dit non et juge ses conseillers inutiles.",
+   "quote": "personne pour me dire non, que toi, Ned"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Robert lui-même, il fut un roi aussi détestable qu'Aerys ; Eddard le conteste.",
+   "quote": "Aussi détestable qu’Aerys."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "relation",
+   "text": "Eddard se souvient qu'il a des bâtards, dont Barra, Mya et Gendry, et promet de veiller sur ses enfants.",
+   "quote": "la petite Barra, tétant à en perdre le souffle, et Mya, dans le Val, et Gendry, à sa forge"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "événement",
+   "text": "Il demande qu'on serve le sanglier à son banquet funèbre, puis s'endort sous le lait de pavot en disant qu'il embrassera Lyanna.",
+   "quote": "J’embrasserai Lyanna de ta part, Ned."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il écrit « mon héritier » à la place de « mon fils Joffrey » dans le testament et en éprouve de la honte.",
+   "quote": "falsification qui lui fit aussitôt l’effet d’une souillure indélébile"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il annonce à Littlefinger qu'il a percé le secret de la mort de Jon Arryn : les enfants de la reine sont de Jaime, donc des bâtards, et le trône revient à Stannis.",
+   "quote": "Joffrey, Tommen sont des bâtards."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "relation",
+   "text": "Il se méfie de Varys, sur la foi de Catelyn qui y voyait de la magie noire.",
+   "quote": "Catelyn voyait juste, il pratique la magie noire."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Il porte le poignard valyrien à sa ceinture.",
+   "quote": "il glissa le poignard valyrien"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il refuse de verser le sang et d'enlever des enfants dans les appartements du roi mourant, malgré l'offre de Renly.",
+   "quote": "Mais je ne déshonorerai pas les dernières heures de votre frère en versant le sang"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il écrit à Stannis que Robert sera mort quand la lettre arrivera et qu'il doit revenir à Port-Réal d'urgence avec toutes ses forces.",
+   "quote": "lord Stannis devait absolument regagner Port-Réal, et d’urgence, avec toutes ses forces"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Il réclame l'annulation immédiate de toute mesure prise contre Daenerys ; Varys répond que les oiseaux sont peut-être déjà en l'air.",
+   "quote": "Je crains que les oiseaux ne soient déjà en l’air."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Il craint de manquer de troupes : le guet compte deux mille hommes qui ont juré de défendre la paix du roi, et il lui faut les manteaux d'or.",
+   "quote": "Le guet comporte deux mille hommes"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Eddard, un sbire a été envoyé pour égorger son fils ; il ne nomme pas les commanditaires.",
+   "quote": "Ils ont envoyé un sbire égorger mon fils, lord Baelish."
+  },
+  {
+   "subject": "renly",
+   "type": "trait",
+   "text": "Il est jeune, beau, brun, et ressemble au roi ; il admire la force de son frère.",
+   "quote": "si beau, si brun, si jeune, on l’aurait pris pour le fantôme de Robert"
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Il propose à Eddard de réunir cent épées pour s'emparer de Joffrey, Tommen et Myrcella ; il dispose de trente hommes de garde personnelle.",
+   "quote": "Il faut séparer Joffrey de sa mère, il faut s’emparer de lui."
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "événement",
+   "text": "Il explique que la gangrène s'est installée parce qu'il a fallu deux jours pour ramener le roi ; il ne peut qu'atténuer la douleur.",
+   "quote": "Il leur a fallu deux jours pour le ramener."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Il se sent coupable de n'avoir pas protégé le roi ; Eddard le console. Il dit que le roi buvait à sa propre gourde, que son écuyer remplissait.",
+   "quote": "J’ai manqué à la foi jurée..."
+  },
+  {
+   "subject": "lancel",
+   "type": "relation",
+   "text": "Écuyer aîné du roi, il renouvelait les gourdes de vin ; selon Varys, il est fils de ser Kevan, neveu de lord Tywin et cousin de la reine.",
+   "quote": "Fils de ser Kevan Lannister, neveu de lord Tywin et cousin de la reine."
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Varys laisse entendre que le zèle de l'écuyer à servir le vin du roi n'était pas innocent.",
+   "quote": "Tant de zèle à s’assurer, reprit Varys, que Sa Majesté soit toujours en mesure de se rafraîchir"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il conseille à Eddard de s'allier aux Lannister, de libérer le Lutin et de marier Joffrey à Sansa plutôt que de soutenir Stannis, puis évoque de porter Renly au trône.",
+   "quote": "Faites la paix avec les Lannister. Relâchez le Lutin."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, Stannis est dur et inflexible, ne se fera pas aimer, et son avènement signifierait la guerre.",
+   "quote": "Il est en fer, dur, inflexible."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il propose d'acheter Janos Slynt et le guet pour six mille pièces d'or, au nom de l'amour qu'il porte à Catelyn.",
+   "quote": "j’irai de ce pas trouver Janos Slynt et vous ourdir la possession du guet"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Il soutient que les hommes du guet suivent ceux qui les paient.",
+   "quote": "Ils suivent qui les paie."
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Selon Eddard, en tant que frère aîné du roi, Stannis est l'héritier du trône ; la lettre doit lui être remise en mains propres.",
+   "quote": "Le trône échoit de droit à l’aîné des frères de Robert, Stannis."
+  },
+  {
+   "subject": "tomard",
+   "type": "événement",
+   "text": "Il doit escorter Sansa et Arya sur la Charmeuse du Vent avec vingt hommes, et remettre la lettre à Stannis en passant près de Peyredragon.",
+   "quote": "Vingt, et sous ton commandement."
+  },
+  {
+   "subject": "capitaine-qos",
+   "type": "événement",
+   "text": "Eddard demande de lui faire hisser ses couleurs à l'approche de Peyredragon.",
+   "quote": "Dis au capitaine Qos de hisser mes couleurs dès qu’il sera en vue de l’île."
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Robert signe son testament comme Robert, de la maison Baratheon, premier du nom, roi des Andals.", "quote": "moi, Robert, de la maison Baratheon, premier du nom"}
+  {
+   "id": "baratheon",
+   "fact": "Robert signe son testament comme Robert, de la maison Baratheon, premier du nom, roi des Andals.",
+   "quote": "moi, Robert, de la maison Baratheon, premier du nom"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Dans un rêve, Eddard se trouve dans les cryptes de Winterfell et l'effigie de sa sœur lui murmure de promettre, en pleurant des larmes de sang.", "quote": "Promets-moi, Ned"}
+  {
+   "text": "Dans un rêve, Eddard se trouve dans les cryptes de Winterfell et l'effigie de sa sœur lui murmure de promettre, en pleurant des larmes de sang.",
+   "quote": "Promets-moi, Ned"
+  }
  ],
  "reader_inferences": [
-  {"text": "Le vin servi à Robert pendant la chasse par son écuyer Lancel, que Varys insinue peu innocent, a pu contribuer à l'ivresse qui a perdu le roi, ce qui ferait de l'accident un coup monté.", "subjects": ["lancel", "robert-baratheon", "varys"], "evidence": ["B1C30", "B1C47"], "note": "Le texte ne dit pas que le vin a été trafiqué ; Varys ne fait que le suggérer."}
+  {
+   "text": "Le vin servi à Robert pendant la chasse par son écuyer Lancel, que Varys insinue peu innocent, a pu contribuer à l'ivresse qui a perdu le roi, ce qui ferait de l'accident un coup monté.",
+   "subjects": [
+    "lancel",
+    "robert-baratheon",
+    "varys"
+   ],
+   "evidence": [
+    "B1C30",
+    "B1C47"
+   ],
+   "note": "Le texte ne dit pas que le vin a été trafiqué ; Varys ne fait que le suggérer."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le frère du roi.",
+   "quote": "Mon frère nous avait commandé de rester à l’écart et de le laisser forcer la bête seul."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Stannis est le frère aîné de Robert.",
+   "quote": "Le trône échoit de droit à l’aîné des frères de Robert, Stannis."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "barra",
+   "note": "bâtard",
+   "text": "Barra est une bâtarde de Robert.",
+   "quote": "la petite Barra, tétant à en perdre le souffle, et Mya, dans le Val, et Gendry, à sa forge"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "mya-stone",
+   "note": "bâtard",
+   "text": "Mya est une bâtarde de Robert.",
+   "quote": "la petite Barra, tétant à en perdre le souffle, et Mya, dans le Val, et Gendry, à sa forge"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "gendry",
+   "note": "bâtard",
+   "text": "Gendry est un bâtard de Robert.",
+   "quote": "la petite Barra, tétant à en perdre le souffle, et Mya, dans le Val, et Gendry, à sa forge"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "lyanna-stark",
+   "text": "Lyanna est la sœur d'Eddard.",
+   "quote": "falsification qui lui fit aussitôt l’effet d’une souillure indélébile"
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est un enfant de la reine.",
+   "quote": "Joffrey, Tommen sont des bâtards."
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "tommen-baratheon",
+   "text": "Tommen est un enfant de la reine.",
+   "quote": "Joffrey, Tommen sont des bâtards."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "rumeur": true,
+   "text": "Selon Eddard, les enfants de la reine sont de Jaime.",
+   "quote": "Joffrey, Tommen sont des bâtards."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "parent",
+   "b": "tommen-baratheon",
+   "rumeur": true,
+   "text": "Selon Eddard, les enfants de la reine sont de Jaime.",
+   "quote": "Joffrey, Tommen sont des bâtards."
+  }
+ ]
 }

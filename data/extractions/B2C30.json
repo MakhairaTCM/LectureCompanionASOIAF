@@ -425,5 +425,14 @@
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "arya-stark",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Robb est le frère d'Arya.",
+   "quote": "comment le retrouverait-elle pour le tuer ?"
+  }
+ ]
 }

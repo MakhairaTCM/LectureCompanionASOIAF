@@ -7,118 +7,650 @@
  "summary_short": "Tywin place Tyrion et ses clans à l'avant-garde sous ser Gregor, puis la bataille éclate contre l'armée du Nord. Tyrion est blessé et fait un prisonnier ; la victoire lannister laisse échapper Robb.",
  "summary": "Tyrion arrive tard au dîner de son père, qui le raille et lui annonce qu'il servira à l'avant-garde sous ser Gregor. De retour à sa tente, il reçoit de Bronn une prostituée, Shae, qui accepte de partager sa couche, et se voit imposer un écuyer, Podrick Payne. Les trompes du camp les réveillent avant l'aube : l'armée de Robb a marché de nuit et se range à moins d'un mille. Tyrion prend son armure dépareillée et mène ses clans sur l'aile gauche, avec ordre de tenir la rivière. Au choc, la charge de Gregor ouvre une brèche, mais Tyrion est submergé, perd son bouclier et sa hache, puis est jeté à terre par un chevalier, qui finit par se rendre à lui. Ser Kevan et la réserve de Tywin repoussent les gens du nord, et Tyrion retrouve ses hommes, dont la moitié a survécu ; Conn est mort. Tywin avoue avoir placé à gauche les moins disciplinés pour attirer Robb dans un piège. Ser Addam annonce plusieurs chefs du Nord prisonniers, la mort de lord Corbois, et que Robb a traversé aux Jumeaux vers Vivesaigues.",
  "locations": [
-  {"place_id": "camp-lannister-route-royale", "name": "le camp lannister sur la route royale", "role": "principal", "precision": "zone", "note": "Camp et champ de bataille entre la route royale et la rivière, à une journée de marche des Jumeaux.", "quote": "Le camp Lannister s’étendait sur des lieues entre la route et la rivière."},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "mentionné", "precision": "exacte", "quote": "il a traversé aux Jumeaux avec la plus grande partie de sa cavalerie"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "destination", "precision": "exacte", "quote": "il fonce à toute allure sur Vivesaigues"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "assis dans la cathèdre de son père, à Winterfell"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "bien peinarde, elle, à Castral Roc"},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "semi-bleus racolés dans les bouges de Port-Lannis"}
+  {
+   "place_id": "camp-lannister-route-royale",
+   "name": "le camp lannister sur la route royale",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Camp et champ de bataille entre la route royale et la rivière, à une journée de marche des Jumeaux.",
+   "quote": "Le camp Lannister s’étendait sur des lieues entre la route et la rivière."
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "il a traversé aux Jumeaux avec la plus grande partie de sa cavalerie"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "il fonce à toute allure sur Vivesaigues"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "assis dans la cathèdre de son père, à Winterfell"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "bien peinarde, elle, à Castral Roc"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "semi-bleus racolés dans les bouges de Port-Lannis"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, commande les clans à l'avant-garde"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "père de Tyrion, commande l'armée lannister"},
-  {"id": "kevan-lannister", "name": "ser Kevan", "present": true, "role": "oncle de Tyrion, commande le centre"},
-  {"id": "ser-addam", "name": "ser Addam Marpheux", "present": true, "role": "commande l'aile droite de cavalerie"},
-  {"id": "gregor-clegane", "name": "ser Gregor", "present": true, "role": "commande l'avant-garde"},
-  {"id": "lord-lefford", "name": "lord Lefford", "present": true, "role": "intendant des fournitures et munitions"},
-  {"id": "lord-lydden", "name": "lord Lydden", "present": true, "role": "banneret lannister"},
-  {"id": "lord-serrett", "name": "lord Serrett", "present": true, "role": "banneret lannister"},
-  {"id": "flement-brax", "name": "ser Flement", "present": true, "role": "chevalier de l'aile droite"},
-  {"id": "bronn", "name": "Bronn", "present": true, "role": "reître au service de Tyrion"},
-  {"id": "shagga", "name": "Shagga", "present": true, "role": "chef freux"},
-  {"id": "conn", "name": "Conn, fils de Coratt", "present": true, "role": "chef freux, tué"},
-  {"id": "chella", "name": "Chella", "present": true, "role": "guerrière des Oreilles Noires"},
-  {"id": "ulf", "name": "Ulf, fils d’Umar", "present": true, "role": "chef des Sélénites"},
-  {"id": "timett", "name": "Timett, fils de Timett", "present": true, "role": "chef des Faces Brûlées"},
-  {"id": "selenites", "name": "les Sélénites", "present": true, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "freux", "name": "les Freux", "present": true, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "faces-brulees", "name": "les Faces Brûlées", "present": true, "role": "clan des montagnes", "kind": "groupe"},
-  {"id": "shae", "name": "Shae", "present": true, "role": "prostituée prise par Tyrion"},
-  {"id": "podrick-payne", "name": "Podrick Payne", "present": true, "role": "écuyer de Tyrion"},
-  {"id": "palefrenier-de-tyrion", "name": "le palefrenier", "present": true, "role": "serviteur de Tyrion"},
-  {"id": "chevalier-a-la-plommee", "name": "un chevalier à la plommée", "present": true, "role": "chevalier du Nord qui se rend à Tyrion"},
-  {"id": "spadassin-du-nord", "name": "un spadassin du nord", "present": true, "role": "adversaire tué par Tyrion"},
-  {"id": "ilyn-payne", "name": "ser Ilyn", "present": false, "role": "bourreau royal, cousin de Podrick"},
-  {"id": "jyck", "name": "Jyck", "present": false, "role": "ancien homme de Tyrion, mort"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère de Tyrion"},
-  {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "commande l'armée du Nord"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": false, "role": "chef du Nord, échappé"},
-  {"id": "lord-corbois", "name": "lord Corbois", "present": false, "role": "tué"},
-  {"id": "lord-cerwyn", "name": "lord Cerwyn", "present": false, "role": "fait prisonnier"},
-  {"id": "wylis-manderly", "name": "ser Wylis Manderly", "present": false, "role": "fait prisonnier"},
-  {"id": "harrion-karstark", "name": "Harrion Karstark", "present": false, "role": "fait prisonnier"},
-  {"id": "quatre-fils-frey", "name": "quatre des Frey", "present": false, "role": "faits prisonniers", "kind": "groupe"},
-  {"id": "walder-frey", "name": "lord Walder", "present": false, "role": "seigneur des Jumeaux"},
-  {"id": "eddard-stark", "name": "Eddard", "present": false, "role": "invoqué par un cri de guerre"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, commande les clans à l'avant-garde"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "père de Tyrion, commande l'armée lannister"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": true,
+   "role": "oncle de Tyrion, commande le centre"
+  },
+  {
+   "id": "ser-addam",
+   "name": "ser Addam Marpheux",
+   "present": true,
+   "role": "commande l'aile droite de cavalerie"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor",
+   "present": true,
+   "role": "commande l'avant-garde"
+  },
+  {
+   "id": "lord-lefford",
+   "name": "lord Lefford",
+   "present": true,
+   "role": "intendant des fournitures et munitions"
+  },
+  {
+   "id": "lord-lydden",
+   "name": "lord Lydden",
+   "present": true,
+   "role": "banneret lannister"
+  },
+  {
+   "id": "lord-serrett",
+   "name": "lord Serrett",
+   "present": true,
+   "role": "banneret lannister"
+  },
+  {
+   "id": "flement-brax",
+   "name": "ser Flement",
+   "present": true,
+   "role": "chevalier de l'aile droite"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": true,
+   "role": "reître au service de Tyrion"
+  },
+  {
+   "id": "shagga",
+   "name": "Shagga",
+   "present": true,
+   "role": "chef freux"
+  },
+  {
+   "id": "conn",
+   "name": "Conn, fils de Coratt",
+   "present": true,
+   "role": "chef freux, tué"
+  },
+  {
+   "id": "chella",
+   "name": "Chella",
+   "present": true,
+   "role": "guerrière des Oreilles Noires"
+  },
+  {
+   "id": "ulf",
+   "name": "Ulf, fils d’Umar",
+   "present": true,
+   "role": "chef des Sélénites"
+  },
+  {
+   "id": "timett",
+   "name": "Timett, fils de Timett",
+   "present": true,
+   "role": "chef des Faces Brûlées"
+  },
+  {
+   "id": "selenites",
+   "name": "les Sélénites",
+   "present": true,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "freux",
+   "name": "les Freux",
+   "present": true,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "faces-brulees",
+   "name": "les Faces Brûlées",
+   "present": true,
+   "role": "clan des montagnes",
+   "kind": "groupe"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": true,
+   "role": "prostituée prise par Tyrion"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Podrick Payne",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "palefrenier-de-tyrion",
+   "name": "le palefrenier",
+   "present": true,
+   "role": "serviteur de Tyrion"
+  },
+  {
+   "id": "chevalier-a-la-plommee",
+   "name": "un chevalier à la plommée",
+   "present": true,
+   "role": "chevalier du Nord qui se rend à Tyrion"
+  },
+  {
+   "id": "spadassin-du-nord",
+   "name": "un spadassin du nord",
+   "present": true,
+   "role": "adversaire tué par Tyrion"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn",
+   "present": false,
+   "role": "bourreau royal, cousin de Podrick"
+  },
+  {
+   "id": "jyck",
+   "name": "Jyck",
+   "present": false,
+   "role": "ancien homme de Tyrion, mort"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Tyrion"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "commande l'armée du Nord"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "chef du Nord, échappé"
+  },
+  {
+   "id": "lord-corbois",
+   "name": "lord Corbois",
+   "present": false,
+   "role": "tué"
+  },
+  {
+   "id": "lord-cerwyn",
+   "name": "lord Cerwyn",
+   "present": false,
+   "role": "fait prisonnier"
+  },
+  {
+   "id": "wylis-manderly",
+   "name": "ser Wylis Manderly",
+   "present": false,
+   "role": "fait prisonnier"
+  },
+  {
+   "id": "harrion-karstark",
+   "name": "Harrion Karstark",
+   "present": false,
+   "role": "fait prisonnier"
+  },
+  {
+   "id": "quatre-fils-frey",
+   "name": "quatre des Frey",
+   "present": false,
+   "role": "faits prisonniers",
+   "kind": "groupe"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": false,
+   "role": "seigneur des Jumeaux"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard",
+   "present": false,
+   "role": "invoqué par un cri de guerre"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il sait ne pas posséder le don de commander : il achète les loyautés à prix d'or et invoque le nom de son père.", "quote": "Non, ce don-là, lui-même ne le possédait pas."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il accepte de conduire l'avant-garde lorsque son père refuse de lui laisser le commandement.", "quote": "Si vous n’avez pas d’autre commandement à m’offrir, je conduirai votre avant-garde."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il prend Shae dans sa tente ; il n'avait pas couché avec une femme depuis près d'un an.", "quote": "Cela faisait en somme près d’un an qu’il n’avait pas couché avec une femme."},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Son armure fine est restée à Castral Roc ; il combat dans une quincaille hétéroclite et un heaume en forme de cuvier.", "quote": "la quincaille hétéroclite dénichée dans les réserves de lord Lefford"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il tient la gauche de l'avant-garde avec ordre de coller à la rivière, mais se laisse tourner ; il tue un spadassin à la hache, est blessé au coude et jeté à terre par un chevalier à la plommée.", "quote": "les pointes pulvérisaient son coude gauche"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il fait tomber le cheval du chevalier, qui se rend à lui avec sa jambe prisonnière de sa monture.", "quote": "Je me rends, messire."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Les clans l'acclament « Bout-d'Homme » avant la charge ; la moitié de ses trois cents hommes survit.", "quote": "la moitié tout au plus avaient survécu"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il comprend que son père comptait sur la déroute de la gauche et le sacrifice de ses clans pour piéger Robb.", "quote": "Car nous étions bien censés nous laisser massacrer, n’est-ce pas ?"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il raille la ponctualité de Tyrion, puis l'affecte à l'avant-garde, sous les ordres de ser Gregor.", "quote": "Je n’ai pas parlé de commandement. Tu serviras sous ser Gregor."},
-  {"subject": "tywin-lannister", "type": "trait", "text": "Son armure de bataille est ornée de lions d'or aux yeux de rubis, d'un manteau de brocart d'or et d'acier rouge poli.", "quote": "L’armure de bataille de Tywin Lannister enfonçait, et comme ! les dorures de son fils Jaime."},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il se place avec la réserve de cinq mille hommes sur la colline, d'où il engage ses troupes à son gré ; sa charge disperse les lignes Stark.", "quote": "prendre place sur la colline de la veille avec la réserve"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Il avoue avoir placé à gauche les hommes les moins disciplinés pour attirer Robb dans une faille puis le prendre de flanc avec ser Kevan.", "quote": "J’avais disposé les hommes les moins disciplinés sur la gauche, en effet."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Selon Tywin, Robb s'est montré d'une prudence supérieure à son âge et à son attente, mais une victoire est une victoire.", "quote": "mais une victoire est une victoire"},
-  {"subject": "kevan-lannister", "type": "événement", "text": "Il commande le centre, sur la route royale, et le déporte au secours de l'avant-garde, rejetant les gens du nord contre les collines.", "quote": "Chargé du centre, ser Kevan avait brandi ses étendards à même la route royale."},
-  {"subject": "ser-addam", "type": "statut", "text": "Ser Addam Marpheux commande l'aile droite de cavalerie, environ quatre mille hommes, et annonce les prisonniers faits et la mort de lord Corbois.", "quote": "Ser Addam Marpheux en avait le commandement."},
-  {"subject": "ser-addam", "type": "événement", "text": "Il rapporte que plusieurs chefs ennemis sont prisonniers, que Roose Bolton a échappé et que Robb aurait traversé aux Jumeaux.", "quote": "Nous avons fait prisonniers un certain nombre de leurs chefs, messire."},
-  {"subject": "gregor-clegane", "type": "trait", "text": "Colossal, il porte une armure d'acier brut gris suie sans blason, brandit un estramaçon d'une main et menace d'abattre lui-même le premier qui détalera.", "quote": "Le premier qui détale, je l'abats moi-même !"},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Il ouvre la charge de l'avant-garde, perd son cheval colossal puis bondit intact, estramaçon en main.", "quote": "Gregor bondit, intact, brandissant son irrésistible estramaçon."},
-  {"subject": "lord-lefford", "type": "trait", "text": "Intendant des fournitures et munitions, il rechigne à armer les sauvages de Tyrion.", "quote": "sous le nom de lord Lefford, assurait l’intendance des fournitures et munitions"},
-  {"subject": "lord-lydden", "type": "statut", "text": "Banneret lannister, il se range avec le centre de ser Kevan.", "quote": "les lords bannerets Lefford, Lydden, Serrett et tous leurs vassaux"},
-  {"subject": "lord-serrett", "type": "statut", "text": "Banneret lannister, il se range avec le centre de ser Kevan.", "quote": "Lefford, Lydden, Serrett"},
-  {"subject": "flement-brax", "type": "statut", "text": "Ser Flement, à l'unicorne violet, se range avec la cavalerie de l'aile droite.", "quote": "l’unicorne violet de ser Flement"},
-  {"subject": "bronn", "type": "trait", "text": "Il a volé Shae à un chevalier en s'appuyant sur le nom de Tyrion, pêche des truites, et promet de rester voisin de Tyrion au combat.", "quote": "Durant la bataille, c’est moi que tu auras pour voisin, nabot."},
-  {"subject": "bronn", "type": "événement", "text": "Il empêche Shagga de châtrer un Freux mort et décapite un adversaire pendant la bataille.", "quote": "Bronn est parvenu à empêcher Shagga de châtrer le mort"},
-  {"subject": "shagga", "type": "trait", "text": "Il aime tuer des deux mains et a exigé deux haches de guerre, en plus de sa hache à bois.", "quote": "Shagga a un faible, il aime tuer des deux mains"},
-  {"subject": "shagga", "type": "événement", "text": "Il entre le premier dans la brèche, tue avec deux haches, puis s'effondre criblé de flèches mais survit.", "quote": "Shagga s’était effondré sous un arbre, criblé de flèches"},
-  {"subject": "conn", "type": "événement", "text": "Conn, fils de Coratt, est tué d'un coup à la poitrine.", "quote": "Ils ont tué Conn, fils de Coratt."},
-  {"subject": "chella", "type": "événement", "text": "Elle charge en poussant des cris et revient avec quatre oreilles de trophée.", "quote": "leur exhiba son trophée personnel : quatre oreilles"},
-  {"subject": "ulf", "type": "événement", "text": "Ulf, qui réclamait la rançon du sang pour un Sélénite tué, perd un bras et gît dans son sang parmi ses hommes.", "quote": "Amputé d’un bras, Ulf, fils d’Umar, baignait dans une mare de sang"},
-  {"subject": "timett", "type": "événement", "text": "Il survit avec ses Faces Brûlées, qui dépouillent les cadavres.", "quote": "Timett et ses Faces Brûlées affairés à dépouiller des cadavres"},
-  {"subject": "selenites", "type": "événement", "text": "Un Sélénite a poignardé un Freux pour une saucisse et a été tué en retour.", "quote": "un Sélénite a poignardé un Freux pour une saucisse"},
-  {"subject": "freux", "type": "événement", "text": "Trois Freux ont ouvert la gorge du Sélénite meurtrier, et ils refusent de payer la rançon du sang à Ulf.", "quote": "ouvert proprement la gorge"},
-  {"subject": "faces-brulees", "type": "trait", "text": "Les clans mangent séparément ; personne ne mange avec les Faces Brûlées.", "quote": "personne ne mangeait avec les Faces Brûlées"},
-  {"subject": "shae", "type": "trait", "text": "Mince, brune, d'environ dix-huit ans, elle se présente comme Shae et accepte de rester fidèle à Tyrion tant qu'ils seront ensemble.", "quote": "Ma mère m’a nommée Shae."},
-  {"subject": "podrick-payne", "type": "trait", "text": "Écuyer imposé à Tyrion, il est taciturne et ronfle en travers du seuil de la tente.", "quote": "Son écuyer, un garçon qui, pour son malheur, portait le nom de Podrick Payne"},
-  {"subject": "podrick-payne", "type": "relation", "text": "Il est un lointain cousin de ser Ilyn, le bourreau royal.", "quote": "Lointain cousin de ser Ilyn, le bourreau royal"},
-  {"subject": "ilyn-payne", "type": "relation", "text": "Il est le bourreau royal et le cousin lointain de Podrick Payne.", "quote": "le bourreau royal"},
-  {"subject": "palefrenier-de-tyrion", "type": "événement", "text": "Il a été attribué à Tyrion par lord Tywin, avec un valet de chambre et un écuyer.", "quote": "Des truites, m’sire, dit le palefrenier."},
-  {"subject": "jyck", "type": "trait", "text": "Feu Jyck omettait souvent de prévenir les filles de l'aspect de Tyrion.", "quote": "Feu Jyck négligeait souvent ce dernier détail"},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Selon Tyrion, Jaime est un meneur-né que les hommes suivent jusqu'à la mort.", "quote": "Oui, Jaime était un meneur-né, les hommes le suivaient d’enthousiasme"},
-  {"subject": "robb-stark", "type": "rumeur", "text": "Selon Bronn, Robb a marché de nuit par la grand-route et range son armée en bataille à moins d'un mille.", "quote": "Le petit Stark nous a filoutés d’une marche."},
-  {"subject": "robb-stark", "type": "rumeur", "text": "Selon ser Addam, Robb n'était pas avec les chefs capturés : il aurait traversé aux Jumeaux avec la plus grande partie de sa cavalerie et foncerait sur Vivesaigues.", "quote": "On dit qu’il a traversé aux Jumeaux avec la plus grande partie de sa cavalerie"},
-  {"subject": "roose-bolton", "type": "rumeur", "text": "Ser Addam craint que Roose Bolton n'ait échappé aux Lannister.", "quote": "je crains que Roose Bolton ne nous ait échappé"},
-  {"subject": "lord-corbois", "type": "statut", "text": "Lord Corbois est mort.", "quote": "Lord Corbois est mort"},
-  {"subject": "lord-cerwyn", "type": "statut", "text": "Lord Cerwyn est fait prisonnier.", "quote": "Lord Cerwyn, ser Wylis Manderly, Harrion Karstark, quatre des Frey."},
-  {"subject": "wylis-manderly", "type": "statut", "text": "Ser Wylis Manderly est fait prisonnier.", "quote": "ser Wylis Manderly"},
-  {"subject": "harrion-karstark", "type": "statut", "text": "Harrion Karstark est fait prisonnier.", "quote": "Harrion Karstark"},
-  {"subject": "quatre-fils-frey", "type": "statut", "text": "Quatre des Frey sont faits prisonniers.", "quote": "quatre des Frey"},
-  {"subject": "walder-frey", "type": "rumeur", "text": "Tywin pensait que lord Walder ne bougerait pas ; les bannières Frey figurent pourtant dans l'armée du Nord.", "quote": "si péremptoire à vous assener que lord Walder ne bougerait mie"},
-  {"subject": "eddard-stark", "type": "statut", "text": "Un chevalier du Nord se bat en criant son nom et celui de Winterfell.", "quote": "Pour Eddard et pour Winterfell !"},
-  {"subject": "chevalier-a-la-plommee", "type": "événement", "text": "Il terrasse Tyrion à la plommée et lui demande de se rendre, puis, pris sous son cheval, se rend lui-même.", "quote": "Te rends-tu, Lannister ?"},
-  {"subject": "spadassin-du-nord", "type": "événement", "text": "Grand et sec, il défie Tyrion, brise son bouclier, puis est tué d'un coup de hache.", "quote": "et l’autre obtempéra"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il sait ne pas posséder le don de commander : il achète les loyautés à prix d'or et invoque le nom de son père.",
+   "quote": "Non, ce don-là, lui-même ne le possédait pas."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il accepte de conduire l'avant-garde lorsque son père refuse de lui laisser le commandement.",
+   "quote": "Si vous n’avez pas d’autre commandement à m’offrir, je conduirai votre avant-garde."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il prend Shae dans sa tente ; il n'avait pas couché avec une femme depuis près d'un an.",
+   "quote": "Cela faisait en somme près d’un an qu’il n’avait pas couché avec une femme."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Son armure fine est restée à Castral Roc ; il combat dans une quincaille hétéroclite et un heaume en forme de cuvier.",
+   "quote": "la quincaille hétéroclite dénichée dans les réserves de lord Lefford"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il tient la gauche de l'avant-garde avec ordre de coller à la rivière, mais se laisse tourner ; il tue un spadassin à la hache, est blessé au coude et jeté à terre par un chevalier à la plommée.",
+   "quote": "les pointes pulvérisaient son coude gauche"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il fait tomber le cheval du chevalier, qui se rend à lui avec sa jambe prisonnière de sa monture.",
+   "quote": "Je me rends, messire."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Les clans l'acclament « Bout-d'Homme » avant la charge ; la moitié de ses trois cents hommes survit.",
+   "quote": "la moitié tout au plus avaient survécu"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il comprend que son père comptait sur la déroute de la gauche et le sacrifice de ses clans pour piéger Robb.",
+   "quote": "Car nous étions bien censés nous laisser massacrer, n’est-ce pas ?"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il raille la ponctualité de Tyrion, puis l'affecte à l'avant-garde, sous les ordres de ser Gregor.",
+   "quote": "Je n’ai pas parlé de commandement. Tu serviras sous ser Gregor."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Son armure de bataille est ornée de lions d'or aux yeux de rubis, d'un manteau de brocart d'or et d'acier rouge poli.",
+   "quote": "L’armure de bataille de Tywin Lannister enfonçait, et comme ! les dorures de son fils Jaime."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il se place avec la réserve de cinq mille hommes sur la colline, d'où il engage ses troupes à son gré ; sa charge disperse les lignes Stark.",
+   "quote": "prendre place sur la colline de la veille avec la réserve"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Il avoue avoir placé à gauche les hommes les moins disciplinés pour attirer Robb dans une faille puis le prendre de flanc avec ser Kevan.",
+   "quote": "J’avais disposé les hommes les moins disciplinés sur la gauche, en effet."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Selon Tywin, Robb s'est montré d'une prudence supérieure à son âge et à son attente, mais une victoire est une victoire.",
+   "quote": "mais une victoire est une victoire"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "événement",
+   "text": "Il commande le centre, sur la route royale, et le déporte au secours de l'avant-garde, rejetant les gens du nord contre les collines.",
+   "quote": "Chargé du centre, ser Kevan avait brandi ses étendards à même la route royale."
+  },
+  {
+   "subject": "ser-addam",
+   "type": "statut",
+   "text": "Ser Addam Marpheux commande l'aile droite de cavalerie, environ quatre mille hommes, et annonce les prisonniers faits et la mort de lord Corbois.",
+   "quote": "Ser Addam Marpheux en avait le commandement."
+  },
+  {
+   "subject": "ser-addam",
+   "type": "événement",
+   "text": "Il rapporte que plusieurs chefs ennemis sont prisonniers, que Roose Bolton a échappé et que Robb aurait traversé aux Jumeaux.",
+   "quote": "Nous avons fait prisonniers un certain nombre de leurs chefs, messire."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "trait",
+   "text": "Colossal, il porte une armure d'acier brut gris suie sans blason, brandit un estramaçon d'une main et menace d'abattre lui-même le premier qui détalera.",
+   "quote": "Le premier qui détale, je l'abats moi-même !"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Il ouvre la charge de l'avant-garde, perd son cheval colossal puis bondit intact, estramaçon en main.",
+   "quote": "Gregor bondit, intact, brandissant son irrésistible estramaçon."
+  },
+  {
+   "subject": "lord-lefford",
+   "type": "trait",
+   "text": "Intendant des fournitures et munitions, il rechigne à armer les sauvages de Tyrion.",
+   "quote": "sous le nom de lord Lefford, assurait l’intendance des fournitures et munitions"
+  },
+  {
+   "subject": "lord-lydden",
+   "type": "statut",
+   "text": "Banneret lannister, il se range avec le centre de ser Kevan.",
+   "quote": "les lords bannerets Lefford, Lydden, Serrett et tous leurs vassaux"
+  },
+  {
+   "subject": "lord-serrett",
+   "type": "statut",
+   "text": "Banneret lannister, il se range avec le centre de ser Kevan.",
+   "quote": "Lefford, Lydden, Serrett"
+  },
+  {
+   "subject": "flement-brax",
+   "type": "statut",
+   "text": "Ser Flement, à l'unicorne violet, se range avec la cavalerie de l'aile droite.",
+   "quote": "l’unicorne violet de ser Flement"
+  },
+  {
+   "subject": "bronn",
+   "type": "trait",
+   "text": "Il a volé Shae à un chevalier en s'appuyant sur le nom de Tyrion, pêche des truites, et promet de rester voisin de Tyrion au combat.",
+   "quote": "Durant la bataille, c’est moi que tu auras pour voisin, nabot."
+  },
+  {
+   "subject": "bronn",
+   "type": "événement",
+   "text": "Il empêche Shagga de châtrer un Freux mort et décapite un adversaire pendant la bataille.",
+   "quote": "Bronn est parvenu à empêcher Shagga de châtrer le mort"
+  },
+  {
+   "subject": "shagga",
+   "type": "trait",
+   "text": "Il aime tuer des deux mains et a exigé deux haches de guerre, en plus de sa hache à bois.",
+   "quote": "Shagga a un faible, il aime tuer des deux mains"
+  },
+  {
+   "subject": "shagga",
+   "type": "événement",
+   "text": "Il entre le premier dans la brèche, tue avec deux haches, puis s'effondre criblé de flèches mais survit.",
+   "quote": "Shagga s’était effondré sous un arbre, criblé de flèches"
+  },
+  {
+   "subject": "conn",
+   "type": "événement",
+   "text": "Conn, fils de Coratt, est tué d'un coup à la poitrine.",
+   "quote": "Ils ont tué Conn, fils de Coratt."
+  },
+  {
+   "subject": "chella",
+   "type": "événement",
+   "text": "Elle charge en poussant des cris et revient avec quatre oreilles de trophée.",
+   "quote": "leur exhiba son trophée personnel : quatre oreilles"
+  },
+  {
+   "subject": "ulf",
+   "type": "événement",
+   "text": "Ulf, qui réclamait la rançon du sang pour un Sélénite tué, perd un bras et gît dans son sang parmi ses hommes.",
+   "quote": "Amputé d’un bras, Ulf, fils d’Umar, baignait dans une mare de sang"
+  },
+  {
+   "subject": "timett",
+   "type": "événement",
+   "text": "Il survit avec ses Faces Brûlées, qui dépouillent les cadavres.",
+   "quote": "Timett et ses Faces Brûlées affairés à dépouiller des cadavres"
+  },
+  {
+   "subject": "selenites",
+   "type": "événement",
+   "text": "Un Sélénite a poignardé un Freux pour une saucisse et a été tué en retour.",
+   "quote": "un Sélénite a poignardé un Freux pour une saucisse"
+  },
+  {
+   "subject": "freux",
+   "type": "événement",
+   "text": "Trois Freux ont ouvert la gorge du Sélénite meurtrier, et ils refusent de payer la rançon du sang à Ulf.",
+   "quote": "ouvert proprement la gorge"
+  },
+  {
+   "subject": "faces-brulees",
+   "type": "trait",
+   "text": "Les clans mangent séparément ; personne ne mange avec les Faces Brûlées.",
+   "quote": "personne ne mangeait avec les Faces Brûlées"
+  },
+  {
+   "subject": "shae",
+   "type": "trait",
+   "text": "Mince, brune, d'environ dix-huit ans, elle se présente comme Shae et accepte de rester fidèle à Tyrion tant qu'ils seront ensemble.",
+   "quote": "Ma mère m’a nommée Shae."
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "trait",
+   "text": "Écuyer imposé à Tyrion, il est taciturne et ronfle en travers du seuil de la tente.",
+   "quote": "Son écuyer, un garçon qui, pour son malheur, portait le nom de Podrick Payne"
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "relation",
+   "text": "Il est un lointain cousin de ser Ilyn, le bourreau royal.",
+   "quote": "Lointain cousin de ser Ilyn, le bourreau royal"
+  },
+  {
+   "subject": "ilyn-payne",
+   "type": "relation",
+   "text": "Il est le bourreau royal et le cousin lointain de Podrick Payne.",
+   "quote": "le bourreau royal"
+  },
+  {
+   "subject": "palefrenier-de-tyrion",
+   "type": "événement",
+   "text": "Il a été attribué à Tyrion par lord Tywin, avec un valet de chambre et un écuyer.",
+   "quote": "Des truites, m’sire, dit le palefrenier."
+  },
+  {
+   "subject": "jyck",
+   "type": "trait",
+   "text": "Feu Jyck omettait souvent de prévenir les filles de l'aspect de Tyrion.",
+   "quote": "Feu Jyck négligeait souvent ce dernier détail"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Selon Tyrion, Jaime est un meneur-né que les hommes suivent jusqu'à la mort.",
+   "quote": "Oui, Jaime était un meneur-né, les hommes le suivaient d’enthousiasme"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon Bronn, Robb a marché de nuit par la grand-route et range son armée en bataille à moins d'un mille.",
+   "quote": "Le petit Stark nous a filoutés d’une marche."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon ser Addam, Robb n'était pas avec les chefs capturés : il aurait traversé aux Jumeaux avec la plus grande partie de sa cavalerie et foncerait sur Vivesaigues.",
+   "quote": "On dit qu’il a traversé aux Jumeaux avec la plus grande partie de sa cavalerie"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Ser Addam craint que Roose Bolton n'ait échappé aux Lannister.",
+   "quote": "je crains que Roose Bolton ne nous ait échappé"
+  },
+  {
+   "subject": "lord-corbois",
+   "type": "statut",
+   "text": "Lord Corbois est mort.",
+   "quote": "Lord Corbois est mort"
+  },
+  {
+   "subject": "lord-cerwyn",
+   "type": "statut",
+   "text": "Lord Cerwyn est fait prisonnier.",
+   "quote": "Lord Cerwyn, ser Wylis Manderly, Harrion Karstark, quatre des Frey."
+  },
+  {
+   "subject": "wylis-manderly",
+   "type": "statut",
+   "text": "Ser Wylis Manderly est fait prisonnier.",
+   "quote": "ser Wylis Manderly"
+  },
+  {
+   "subject": "harrion-karstark",
+   "type": "statut",
+   "text": "Harrion Karstark est fait prisonnier.",
+   "quote": "Harrion Karstark"
+  },
+  {
+   "subject": "quatre-fils-frey",
+   "type": "statut",
+   "text": "Quatre des Frey sont faits prisonniers.",
+   "quote": "quatre des Frey"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "rumeur",
+   "text": "Tywin pensait que lord Walder ne bougerait pas ; les bannières Frey figurent pourtant dans l'armée du Nord.",
+   "quote": "si péremptoire à vous assener que lord Walder ne bougerait mie"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Un chevalier du Nord se bat en criant son nom et celui de Winterfell.",
+   "quote": "Pour Eddard et pour Winterfell !"
+  },
+  {
+   "subject": "chevalier-a-la-plommee",
+   "type": "événement",
+   "text": "Il terrasse Tyrion à la plommée et lui demande de se rendre, puis, pris sous son cheval, se rend lui-même.",
+   "quote": "Te rends-tu, Lannister ?"
+  },
+  {
+   "subject": "spadassin-du-nord",
+   "type": "événement",
+   "text": "Grand et sec, il défie Tyrion, brise son bouclier, puis est tué d'un coup de hache.",
+   "quote": "et l’autre obtempéra"
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "L'armée de Tywin marche sous un grand étendard écarlate et or.", "quote": "le grand étendard écarlate et or"},
-  {"id": "marpheux", "fact": "Ser Addam Marpheux porte un arbre embrasé, orange et fumée.", "quote": "un arbre embrasé, couleur d’orange et de fumée"},
-  {"id": "brax", "fact": "Ser Flement porte un unicorne violet.", "quote": "l’unicorne violet de ser Flement"},
-  {"id": "swyft", "fact": "Sa bannière est un coq de combat.", "quote": "le coq de combat Swyft"},
-  {"id": "clegane", "fact": "Ser Gregor porte trois chiens noirs sur champ jonquille.", "quote": "trois chiens, noirs sur champ jonquille"},
-  {"id": "cerwyn", "fact": "Sa bannière montre une hache.", "quote": "la hache Cerwyn"},
-  {"id": "stark", "fact": "L'armée du Nord marche sous le blanc des Stark, avec des loups-garous gris.", "quote": "De toutes parts flottait le blanc de la maison Stark"}
+  {
+   "id": "lannister",
+   "fact": "L'armée de Tywin marche sous un grand étendard écarlate et or.",
+   "quote": "le grand étendard écarlate et or"
+  },
+  {
+   "id": "marpheux",
+   "fact": "Ser Addam Marpheux porte un arbre embrasé, orange et fumée.",
+   "quote": "un arbre embrasé, couleur d’orange et de fumée"
+  },
+  {
+   "id": "brax",
+   "fact": "Ser Flement porte un unicorne violet.",
+   "quote": "l’unicorne violet de ser Flement"
+  },
+  {
+   "id": "swyft",
+   "fact": "Sa bannière est un coq de combat.",
+   "quote": "le coq de combat Swyft"
+  },
+  {
+   "id": "clegane",
+   "fact": "Ser Gregor porte trois chiens noirs sur champ jonquille.",
+   "quote": "trois chiens, noirs sur champ jonquille"
+  },
+  {
+   "id": "cerwyn",
+   "fact": "Sa bannière montre une hache.",
+   "quote": "la hache Cerwyn"
+  },
+  {
+   "id": "stark",
+   "fact": "L'armée du Nord marche sous le blanc des Stark, avec des loups-garous gris.",
+   "quote": "De toutes parts flottait le blanc de la maison Stark"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "La force engagée contre Tywin, sous Roose Bolton, servait probablement de leurre tandis que Robb passait aux Jumeaux avec sa cavalerie, selon le plan exposé à sa mère.", "subjects": ["robb-stark", "roose-bolton"], "evidence": ["B1C55", "B1C59", "B1C62"], "note": "Le texte ne dit pas que la bataille était une feinte, seulement que Robb est ailleurs."}
+  {
+   "text": "La force engagée contre Tywin, sous Roose Bolton, servait probablement de leurre tandis que Robb passait aux Jumeaux avec sa cavalerie, selon le plan exposé à sa mère.",
+   "subjects": [
+    "robb-stark",
+    "roose-bolton"
+   ],
+   "evidence": [
+    "B1C55",
+    "B1C59",
+    "B1C62"
+   ],
+   "note": "Le texte ne dit pas que la bataille était une feinte, seulement que Robb est ailleurs."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Tywin est le père de Tyrion.",
+   "quote": "Non, ce don-là, lui-même ne le possédait pas."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "Oui, Jaime était un meneur-né, les hommes le suivaient d’enthousiasme"
+  }
+ ]
 }

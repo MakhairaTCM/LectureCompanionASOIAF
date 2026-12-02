@@ -7,110 +7,621 @@
  "summary_short": "À la veille du départ de l'expédition de Mormont au-delà du Mur, Jon va chercher Sam dans la bibliothèque de Châteaunoir. Mormont lui rappelle le serment de mestre Aemon, qui a refusé un trône, et lui parle de Robb, désormais roi.",
  "summary": "À Châteaunoir, Jon retrouve Sam, qui a passé la nuit dans une resserre d'archives à chercher des cartes pour le lord Commandant. Il tente de rassurer son ami, que l'expédition au-delà du Mur effraie : Sam doit s'occuper des corbeaux. Ils croisent de nouvelles recrues et l'armurier Donal Noye, qui parle de Robb, désormais roi du Nord, et des frères Baratheon. Dans la tour du Roi, Mormont reçoit les cartes et repousse la demande de Thoren Petibois, qui voudrait le remplacer à Châteaunoir. Il évoque Renly et Alliser Thorne, envoyés chercher des alliés. Il interroge Jon sur sa main brûlée, qui guérit. Il lui raconte alors comment mestre Aemon, fils de prince, a refusé la couronne qu'on lui offrait pour servir à la Garde. Il rapproche ce serment de la situation de Jon, dont le frère est roi, et dresse le contraste entre leurs deux destins. Jon, piqué, répond qu'il respectera ses vœux.",
  "locations": [
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "principal", "precision": "exacte", "quote": "relier les différents bâtiments, tours et fortins de Châteaunoir"},
-  {"place_id": "le-mur", "name": "Le Mur", "role": "principal", "precision": "exacte", "quote": "Sam loucha vers le sommet du Mur"},
-  {"place_id": "au-dela-du-mur", "name": "La Forêt hantée", "role": "destination", "precision": "zone", "quote": "qui affronterait la Forêt hantée"},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "Qhorin Mimain va nous amener de Tour Ombreuse"},
-  {"place_id": "corcolline", "name": "Corcolline", "role": "mentionné", "precision": "exacte", "quote": "au château de ton père à Corcolline"},
-  {"place_id": "moleville", "name": "La Mole", "role": "mentionné", "precision": "exacte", "quote": "esbignés au bordel de La Mole"},
-  {"place_id": "goeville", "name": "Goëville", "role": "mentionné", "precision": "exacte", "quote": "Dans le cachot d’un lord des environs de Goëville."},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "ser Alliser devrait atteindre Port-Réal au changement de lune"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "rejeton d’une maison vassale de Hautjardin"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "souvenir", "precision": "exacte", "quote": "le forgeron et l’armurier d’Accalmie jusqu’à la perte de mon bras"},
-  {"place_id": "villevieille", "name": "La Citadelle", "role": "mentionné", "precision": "exacte", "quote": "émissaire expédié par la Citadelle"}
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "relier les différents bâtiments, tours et fortins de Châteaunoir"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Sam loucha vers le sommet du Mur"
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "La Forêt hantée",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "qui affronterait la Forêt hantée"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Qhorin Mimain va nous amener de Tour Ombreuse"
+  },
+  {
+   "place_id": "corcolline",
+   "name": "Corcolline",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "au château de ton père à Corcolline"
+  },
+  {
+   "place_id": "moleville",
+   "name": "La Mole",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "esbignés au bordel de La Mole"
+  },
+  {
+   "place_id": "goeville",
+   "name": "Goëville",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Dans le cachot d’un lord des environs de Goëville."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ser Alliser devrait atteindre Port-Réal au changement de lune"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "rejeton d’une maison vassale de Hautjardin"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "le forgeron et l’armurier d’Accalmie jusqu’à la perte de mon bras"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "La Citadelle",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "émissaire expédié par la Citadelle"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, homme à tout faire de Mormont"},
-  {"id": "samwell-tarly", "name": "Sam", "present": true, "role": "frère de la Garde, assistant de mestre Aemon"},
-  {"id": "mormont", "name": "le Vieil Ours", "present": true, "role": "lord Commandant, prépare l'expédition"},
-  {"id": "thoren-petibois", "name": "Thoren Petibois", "present": true, "role": "patrouilleur ambitieux"},
-  {"id": "donal-noye", "name": "Donal Noye", "present": true, "role": "armurier de Châteaunoir"},
-  {"id": "ser-endrew-torth", "name": "ser Endrew Torth", "present": true, "role": "maître d'armes des recrues"},
-  {"id": "corbeau-de-mormont", "name": "le corbeau de Mormont", "present": true, "role": "répète les mots du lord Commandant"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon"},
-  {"id": "recrues-de-conwy", "name": "les nouvelles recrues", "present": true, "role": "hommes amenés la veille par Conwy", "kind": "groupe"},
-  {"id": "conwy", "name": "Conwy", "present": false, "role": "corbeau itinérant qui recrute pour le Mur"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": false, "role": "mestre aveugle, descendant des rois"},
-  {"id": "grenn", "name": "Grenn", "present": false, "role": "fête sa première patrouille"},
-  {"id": "pyp", "name": "Pyp", "present": false, "role": "ami de Jon, reste à Châteaunoir"},
-  {"id": "todder", "name": "Crapaud", "present": false, "role": "ami de Jon, reste à Châteaunoir"},
-  {"id": "halder", "name": "Halder", "present": false, "role": "ami de Jon"},
-  {"id": "rast", "name": "Rast", "present": false, "role": "avait envisagé la désertion de Sam"},
-  {"id": "alliser-thorne", "name": "ser Alliser", "present": false, "role": "envoyé à Port-Réal"},
-  {"id": "benjen-stark", "name": "Ben Stark", "present": false, "role": "Premier patrouilleur disparu"},
-  {"id": "jaremy-rykker", "name": "ser Jaremy", "present": false, "role": "patrouilleur mort"},
-  {"id": "othor", "name": "Othor", "present": false, "role": "cadavre qui hante les nuits de Jon"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère de Jon, couronné roi du Nord"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "ancien roi, évoqué par Noye"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "frère de Robert"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "frère de Robert, se dit roi"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi à Port-Réal"},
-  {"id": "maege-mormont", "name": "ma sœur", "present": false, "role": "sœur de Mormont"},
-  {"id": "diwen", "name": "Diwen", "present": false, "role": "patrouilleur rapportant un ours géant"},
-  {"id": "randyll-tarly", "name": "le seigneur son père", "present": false, "role": "père de Sam, conseiller de Renly"},
-  {"id": "roi-maekar", "name": "le roi Maekar", "present": false, "role": "père d'Aemon, roi"},
-  {"id": "aerion", "name": "Aerion", "present": false, "role": "prince mort après avoir bu du feu grégeois"},
-  {"id": "aegon-frere-d-aemon", "name": "Aegon, cinquième du nom", "present": false, "role": "frère cadet d'Aemon, couronné roi"},
-  {"id": "daeron-ii", "name": "Daeron II Targaryen", "present": false, "role": "grand-père d'Aemon, roi"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, homme à tout faire de Mormont"
+  },
+  {
+   "id": "samwell-tarly",
+   "name": "Sam",
+   "present": true,
+   "role": "frère de la Garde, assistant de mestre Aemon"
+  },
+  {
+   "id": "mormont",
+   "name": "le Vieil Ours",
+   "present": true,
+   "role": "lord Commandant, prépare l'expédition"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "Thoren Petibois",
+   "present": true,
+   "role": "patrouilleur ambitieux"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donal Noye",
+   "present": true,
+   "role": "armurier de Châteaunoir"
+  },
+  {
+   "id": "ser-endrew-torth",
+   "name": "ser Endrew Torth",
+   "present": true,
+   "role": "maître d'armes des recrues"
+  },
+  {
+   "id": "corbeau-de-mormont",
+   "name": "le corbeau de Mormont",
+   "present": true,
+   "role": "répète les mots du lord Commandant"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon"
+  },
+  {
+   "id": "recrues-de-conwy",
+   "name": "les nouvelles recrues",
+   "present": true,
+   "role": "hommes amenés la veille par Conwy",
+   "kind": "groupe"
+  },
+  {
+   "id": "conwy",
+   "name": "Conwy",
+   "present": false,
+   "role": "corbeau itinérant qui recrute pour le Mur"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "mestre aveugle, descendant des rois"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": false,
+   "role": "fête sa première patrouille"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": false,
+   "role": "ami de Jon, reste à Châteaunoir"
+  },
+  {
+   "id": "todder",
+   "name": "Crapaud",
+   "present": false,
+   "role": "ami de Jon, reste à Châteaunoir"
+  },
+  {
+   "id": "halder",
+   "name": "Halder",
+   "present": false,
+   "role": "ami de Jon"
+  },
+  {
+   "id": "rast",
+   "name": "Rast",
+   "present": false,
+   "role": "avait envisagé la désertion de Sam"
+  },
+  {
+   "id": "alliser-thorne",
+   "name": "ser Alliser",
+   "present": false,
+   "role": "envoyé à Port-Réal"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Ben Stark",
+   "present": false,
+   "role": "Premier patrouilleur disparu"
+  },
+  {
+   "id": "jaremy-rykker",
+   "name": "ser Jaremy",
+   "present": false,
+   "role": "patrouilleur mort"
+  },
+  {
+   "id": "othor",
+   "name": "Othor",
+   "present": false,
+   "role": "cadavre qui hante les nuits de Jon"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère de Jon, couronné roi du Nord"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "ancien roi, évoqué par Noye"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "frère de Robert"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "frère de Robert, se dit roi"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi à Port-Réal"
+  },
+  {
+   "id": "maege-mormont",
+   "name": "ma sœur",
+   "present": false,
+   "role": "sœur de Mormont"
+  },
+  {
+   "id": "diwen",
+   "name": "Diwen",
+   "present": false,
+   "role": "patrouilleur rapportant un ours géant"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "le seigneur son père",
+   "present": false,
+   "role": "père de Sam, conseiller de Renly"
+  },
+  {
+   "id": "roi-maekar",
+   "name": "le roi Maekar",
+   "present": false,
+   "role": "père d'Aemon, roi"
+  },
+  {
+   "id": "aerion",
+   "name": "Aerion",
+   "present": false,
+   "role": "prince mort après avoir bu du feu grégeois"
+  },
+  {
+   "id": "aegon-frere-d-aemon",
+   "name": "Aegon, cinquième du nom",
+   "present": false,
+   "role": "frère cadet d'Aemon, couronné roi"
+  },
+  {
+   "id": "daeron-ii",
+   "name": "Daeron II Targaryen",
+   "present": false,
+   "role": "grand-père d'Aemon, roi"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "trait", "text": "Il porte des gants noirs ; sa main droite a été brûlée et cicatrise encore.", "quote": "la droite en raison de ses brûlures"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il est l'homme à tout faire de Mormont et sera son écuyer pendant l'expédition.", "quote": "Je suis l’homme à tout faire du Vieil Ours."},
-  {"subject": "jon-snow", "type": "statut", "text": "Il refuse d'aller au bordel avec ses amis, par fidélité à ses vœux.", "quote": "Libre à vous, mais je tiens mes vœux."},
-  {"subject": "jon-snow", "type": "relation", "text": "Il vient d'apprendre que Robb est roi et le tient pour un bon roi, malgré un pincement de cœur.", "quote": "Robb fera un bon roi, dit-il loyalement."},
-  {"subject": "jon-snow", "type": "trait", "text": "Les yeux bleus et les doigts noirs d'Othor hantent ses nuits.", "quote": "Et les yeux bleus d’Othor, ses doigts noirs et glacés persistaient à hanter ses nuits"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il promet à Noye de ramener Benjen.", "quote": "Vous nous ramènerez ton oncle, hein ?"},
-  {"subject": "jon-snow", "type": "statut", "text": "Il affirme qu'il respectera ses vœux malgré son trouble.", "quote": "A être troublé, riposta-t-il, et à respecter mes vœux."},
-  {"subject": "samwell-tarly", "type": "statut", "text": "Assistant de mestre Aemon, il est chargé des corbeaux de l'expédition, mais redoute la Forêt hantée.", "quote": "Nous avons besoin de toi pour les oiseaux, Sam."},
-  {"subject": "samwell-tarly", "type": "trait", "text": "Il a passé la nuit dans la resserre aux archives, passionné par les livres anciens, dont un récit du pionnier Redwyn antérieur à la Conquête.", "quote": "Cette resserre est un trésor, Jon."},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Il a découvert des dessins des arbres-cœur, un livre sur la langue des enfants de la forêt et des rouleaux de Valyria.", "quote": "J’ai découvert des dessins représentant les faces des arbres-cœur et un bouquin consacré à la langue des enfants de la forêt"},
-  {"subject": "samwell-tarly", "type": "relation", "text": "Il est issu d'une maison vassale de Hautjardin, donc de lord Tyrell, qui soutient le roi Renly.", "quote": "rejeton d’une maison vassale de Hautjardin"},
-  {"subject": "mormont", "type": "événement", "text": "Il part au point du jour avec deux cents hommes, dont les trois quarts sont des patrouilleurs, et emmène deux cages de corbeaux.", "quote": "Le Vieil Ours emmène deux cents hommes chevronnés dont les trois quarts sont des patrouilleurs."},
-  {"subject": "mormont", "type": "statut", "text": "Il refuse de céder le commandement à Thoren Petibois : tant que sa mort n'est pas prouvée, Benjen reste Premier patrouilleur.", "quote": "Stark demeure Premier patrouilleur tant que nous n’avons pas la certitude de sa mort."},
-  {"subject": "mormont", "type": "statut", "text": "Il compte envoyer ser Arnell au roi Renly réclamer des vivres et des armes, et ser Alliser à Port-Réal.", "quote": "J’enverrai ser Arnell."},
-  {"subject": "mormont", "type": "trait", "text": "Il a vu les morts marcher, mais pas d'ours géants.", "quote": "J’ai vu les morts marcher, je n’ai pas vu d’ours géants."},
-  {"subject": "mormont", "type": "statut", "text": "Il juge qu'il y a deux rois de trop dans le royaume.", "quote": "Le royaume a déjà trois rois, ce qui fait deux de trop pour mon goût."},
-  {"subject": "thoren-petibois", "type": "trait", "text": "Patrouilleur tendineux, ancien de la clique d'Alliser Thorne, il estime que le lord Commandant devrait rester à Châteaunoir.", "quote": "Ayant fait partie de la clique d’Alliser Thorne"},
-  {"subject": "benjen-stark", "type": "statut", "text": "Il reste Premier patrouilleur tant que sa mort n'est pas acquise.", "quote": "Stark demeure Premier patrouilleur tant que nous n’avons pas la certitude de sa mort."},
-  {"subject": "jaremy-rykker", "type": "événement", "text": "Ser Jaremy est mort.", "quote": "la mort de ser Jaremy"},
-  {"subject": "donal-noye", "type": "statut", "text": "Armurier de Châteaunoir, il fut forgeron des Baratheon à Accalmie jusqu'à la perte de son bras.", "quote": "le forgeron et l’armurier d’Accalmie jusqu’à la perte de mon bras"},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Noye, la couronne avait définitivement altéré Robert.", "quote": "la couronne avait définitivement altéré Robert"},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon Noye, Stannis est de fer : dur et solide, mais cassant.", "quote": "Stannis est de fer, noir et dur et solide, oui, mais cassant, tout comme le fer."},
-  {"subject": "renly", "type": "rumeur", "text": "Selon Noye, Renly est de cuivre : il brille mais ne vaut pas grand-chose.", "quote": "Quant à Renly, lui, c’est du cuivre, il brille, il luit"},
-  {"subject": "ser-endrew-torth", "type": "trait", "text": "Maître d'armes plus aimable que ser Alliser, mais dont les leçons laissent des ecchymoses.", "quote": "ser Endrew se montrait un maître d’armes autrement plus aimable que ser Alliser"},
-  {"subject": "conwy", "type": "statut", "text": "Corbeau itinérant qui recrute pour le Mur ; il a ramené un lot d'hommes tirés d'un cachot près de Goëville.", "quote": "Conwy, l’un des corbeaux itinérants qui écumaient les Sept Couronnes en quête d’hommes pour le Mur"},
-  {"subject": "grenn", "type": "événement", "text": "Ses amis fêtent sa première patrouille à La Mole.", "quote": "Crapaud, Pyp et Halder fêtaient sa première patrouille"},
-  {"subject": "pyp", "type": "statut", "text": "Pyp et Crapaud, impatients de partir, restent à Châteaunoir.", "quote": "Pyp et Crapaud resteraient à Châteaunoir"},
-  {"subject": "mestre-aemon", "type": "statut", "text": "Sa cécité et sa santé précaire l'empêchent de suivre l'expédition ; Sam doit le remplacer pour les corbeaux.", "quote": "sa cécité, sa santé pis que précaire empêchaient mestre Aemon de les accompagner"},
-  {"subject": "mestre-aemon", "type": "relation", "text": "Mestre Aemon est petit-fils du roi Daeron II Targaryen et troisième fils du roi Maekar.", "quote": "Du dernier de ceux-ci, Maekar, Aemon n’est lui-même que le troisième fils."},
-  {"subject": "mestre-aemon", "type": "événement", "text": "Envoyé à la Citadelle enfant, il a servi puis refusé la couronne lors du Grand Conseil, qui échut à son cadet Aegon, avant de rejoindre le Mur.", "quote": "Les dieux, leur dit-il, l’avaient voué à servir, pas à gouverner."},
-  {"subject": "aegon-frere-d-aemon", "type": "événement", "text": "Il est devenu roi, cinquième du nom, surnommé l'Invraisemblable parce qu'il était le quatrième fils d'un quatrième fils.", "quote": "Aegon, cinquième du nom, Aegon l’Invraisemblable"},
-  {"subject": "roi-maekar", "type": "événement", "text": "Il est tombé au combat contre un seigneur rebelle.", "quote": "le roi Maekar tombait au cours d’une bataille contre un seigneur en rupture de ban"},
-  {"subject": "aerion", "type": "événement", "text": "Prince qui se prenait pour un dragon, il est mort après avoir bu du feu grégeois.", "quote": "il descendit toute une bouteille de feu grégeois"},
-  {"subject": "daeron-ii", "type": "événement", "text": "Il a intégré Dorne au royaume, épousant une princesse dornienne.", "quote": "Daeron II Targaryen qui intégra Dorne au royaume"},
-  {"subject": "alliser-thorne", "type": "statut", "text": "Il doit atteindre Port-Réal au changement de lune pour solliciter le roi, avec un argument de choc.", "quote": "Thorne dispose d’un argument de choc."},
-  {"subject": "diwen", "type": "rumeur", "text": "Selon Diwen, il a vu pendant sa dernière patrouille un ours de quinze pieds.", "quote": "Qui prétend avoir vu, lors de sa dernière patrouille, un ours haut de quinze pieds."},
-  {"subject": "maege-mormont", "type": "rumeur", "text": "On prétend que la sœur de Mormont a pris un ours pour amant.", "quote": "On prétend que ma sœur a pris un ours pour amant."},
-  {"subject": "randyll-tarly", "type": "statut", "text": "Le père de Sam occupe une place importante dans les conseils du roi Renly.", "quote": "occupe une place importante dans les conseils du roi Renly"},
-  {"subject": "robb-stark", "type": "statut", "text": "Il a été couronné roi du Nord.", "quote": "On a couronné roi du Nord ton frère Robb."},
-  {"subject": "fantome", "type": "trait", "text": "Loup-garou blanc de Jon, il dort près de la grange et revient vite à l'appel de son maître.", "quote": "la queue dressée comme un panache blanc, il trottina vers lui"},
-  {"subject": "corbeau-de-mormont", "type": "trait", "text": "Il répète les mots du lord Commandant et aime le mot « Roi ».", "quote": "Il aime ce mot, sourit Jon."}
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il porte des gants noirs ; sa main droite a été brûlée et cicatrise encore.",
+   "quote": "la droite en raison de ses brûlures"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il est l'homme à tout faire de Mormont et sera son écuyer pendant l'expédition.",
+   "quote": "Je suis l’homme à tout faire du Vieil Ours."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il refuse d'aller au bordel avec ses amis, par fidélité à ses vœux.",
+   "quote": "Libre à vous, mais je tiens mes vœux."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Il vient d'apprendre que Robb est roi et le tient pour un bon roi, malgré un pincement de cœur.",
+   "quote": "Robb fera un bon roi, dit-il loyalement."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Les yeux bleus et les doigts noirs d'Othor hantent ses nuits.",
+   "quote": "Et les yeux bleus d’Othor, ses doigts noirs et glacés persistaient à hanter ses nuits"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il promet à Noye de ramener Benjen.",
+   "quote": "Vous nous ramènerez ton oncle, hein ?"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il affirme qu'il respectera ses vœux malgré son trouble.",
+   "quote": "A être troublé, riposta-t-il, et à respecter mes vœux."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Assistant de mestre Aemon, il est chargé des corbeaux de l'expédition, mais redoute la Forêt hantée.",
+   "quote": "Nous avons besoin de toi pour les oiseaux, Sam."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "Il a passé la nuit dans la resserre aux archives, passionné par les livres anciens, dont un récit du pionnier Redwyn antérieur à la Conquête.",
+   "quote": "Cette resserre est un trésor, Jon."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Il a découvert des dessins des arbres-cœur, un livre sur la langue des enfants de la forêt et des rouleaux de Valyria.",
+   "quote": "J’ai découvert des dessins représentant les faces des arbres-cœur et un bouquin consacré à la langue des enfants de la forêt"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "relation",
+   "text": "Il est issu d'une maison vassale de Hautjardin, donc de lord Tyrell, qui soutient le roi Renly.",
+   "quote": "rejeton d’une maison vassale de Hautjardin"
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Il part au point du jour avec deux cents hommes, dont les trois quarts sont des patrouilleurs, et emmène deux cages de corbeaux.",
+   "quote": "Le Vieil Ours emmène deux cents hommes chevronnés dont les trois quarts sont des patrouilleurs."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il refuse de céder le commandement à Thoren Petibois : tant que sa mort n'est pas prouvée, Benjen reste Premier patrouilleur.",
+   "quote": "Stark demeure Premier patrouilleur tant que nous n’avons pas la certitude de sa mort."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il compte envoyer ser Arnell au roi Renly réclamer des vivres et des armes, et ser Alliser à Port-Réal.",
+   "quote": "J’enverrai ser Arnell."
+  },
+  {
+   "subject": "mormont",
+   "type": "trait",
+   "text": "Il a vu les morts marcher, mais pas d'ours géants.",
+   "quote": "J’ai vu les morts marcher, je n’ai pas vu d’ours géants."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il juge qu'il y a deux rois de trop dans le royaume.",
+   "quote": "Le royaume a déjà trois rois, ce qui fait deux de trop pour mon goût."
+  },
+  {
+   "subject": "thoren-petibois",
+   "type": "trait",
+   "text": "Patrouilleur tendineux, ancien de la clique d'Alliser Thorne, il estime que le lord Commandant devrait rester à Châteaunoir.",
+   "quote": "Ayant fait partie de la clique d’Alliser Thorne"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "statut",
+   "text": "Il reste Premier patrouilleur tant que sa mort n'est pas acquise.",
+   "quote": "Stark demeure Premier patrouilleur tant que nous n’avons pas la certitude de sa mort."
+  },
+  {
+   "subject": "jaremy-rykker",
+   "type": "événement",
+   "text": "Ser Jaremy est mort.",
+   "quote": "la mort de ser Jaremy"
+  },
+  {
+   "subject": "donal-noye",
+   "type": "statut",
+   "text": "Armurier de Châteaunoir, il fut forgeron des Baratheon à Accalmie jusqu'à la perte de son bras.",
+   "quote": "le forgeron et l’armurier d’Accalmie jusqu’à la perte de mon bras"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Noye, la couronne avait définitivement altéré Robert.",
+   "quote": "la couronne avait définitivement altéré Robert"
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Noye, Stannis est de fer : dur et solide, mais cassant.",
+   "quote": "Stannis est de fer, noir et dur et solide, oui, mais cassant, tout comme le fer."
+  },
+  {
+   "subject": "renly",
+   "type": "rumeur",
+   "text": "Selon Noye, Renly est de cuivre : il brille mais ne vaut pas grand-chose.",
+   "quote": "Quant à Renly, lui, c’est du cuivre, il brille, il luit"
+  },
+  {
+   "subject": "ser-endrew-torth",
+   "type": "trait",
+   "text": "Maître d'armes plus aimable que ser Alliser, mais dont les leçons laissent des ecchymoses.",
+   "quote": "ser Endrew se montrait un maître d’armes autrement plus aimable que ser Alliser"
+  },
+  {
+   "subject": "conwy",
+   "type": "statut",
+   "text": "Corbeau itinérant qui recrute pour le Mur ; il a ramené un lot d'hommes tirés d'un cachot près de Goëville.",
+   "quote": "Conwy, l’un des corbeaux itinérants qui écumaient les Sept Couronnes en quête d’hommes pour le Mur"
+  },
+  {
+   "subject": "grenn",
+   "type": "événement",
+   "text": "Ses amis fêtent sa première patrouille à La Mole.",
+   "quote": "Crapaud, Pyp et Halder fêtaient sa première patrouille"
+  },
+  {
+   "subject": "pyp",
+   "type": "statut",
+   "text": "Pyp et Crapaud, impatients de partir, restent à Châteaunoir.",
+   "quote": "Pyp et Crapaud resteraient à Châteaunoir"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "statut",
+   "text": "Sa cécité et sa santé précaire l'empêchent de suivre l'expédition ; Sam doit le remplacer pour les corbeaux.",
+   "quote": "sa cécité, sa santé pis que précaire empêchaient mestre Aemon de les accompagner"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "relation",
+   "text": "Mestre Aemon est petit-fils du roi Daeron II Targaryen et troisième fils du roi Maekar.",
+   "quote": "Du dernier de ceux-ci, Maekar, Aemon n’est lui-même que le troisième fils."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "événement",
+   "text": "Envoyé à la Citadelle enfant, il a servi puis refusé la couronne lors du Grand Conseil, qui échut à son cadet Aegon, avant de rejoindre le Mur.",
+   "quote": "Les dieux, leur dit-il, l’avaient voué à servir, pas à gouverner."
+  },
+  {
+   "subject": "aegon-frere-d-aemon",
+   "type": "événement",
+   "text": "Il est devenu roi, cinquième du nom, surnommé l'Invraisemblable parce qu'il était le quatrième fils d'un quatrième fils.",
+   "quote": "Aegon, cinquième du nom, Aegon l’Invraisemblable"
+  },
+  {
+   "subject": "roi-maekar",
+   "type": "événement",
+   "text": "Il est tombé au combat contre un seigneur rebelle.",
+   "quote": "le roi Maekar tombait au cours d’une bataille contre un seigneur en rupture de ban"
+  },
+  {
+   "subject": "aerion",
+   "type": "événement",
+   "text": "Prince qui se prenait pour un dragon, il est mort après avoir bu du feu grégeois.",
+   "quote": "il descendit toute une bouteille de feu grégeois"
+  },
+  {
+   "subject": "daeron-ii",
+   "type": "événement",
+   "text": "Il a intégré Dorne au royaume, épousant une princesse dornienne.",
+   "quote": "Daeron II Targaryen qui intégra Dorne au royaume"
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "statut",
+   "text": "Il doit atteindre Port-Réal au changement de lune pour solliciter le roi, avec un argument de choc.",
+   "quote": "Thorne dispose d’un argument de choc."
+  },
+  {
+   "subject": "diwen",
+   "type": "rumeur",
+   "text": "Selon Diwen, il a vu pendant sa dernière patrouille un ours de quinze pieds.",
+   "quote": "Qui prétend avoir vu, lors de sa dernière patrouille, un ours haut de quinze pieds."
+  },
+  {
+   "subject": "maege-mormont",
+   "type": "rumeur",
+   "text": "On prétend que la sœur de Mormont a pris un ours pour amant.",
+   "quote": "On prétend que ma sœur a pris un ours pour amant."
+  },
+  {
+   "subject": "randyll-tarly",
+   "type": "statut",
+   "text": "Le père de Sam occupe une place importante dans les conseils du roi Renly.",
+   "quote": "occupe une place importante dans les conseils du roi Renly"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il a été couronné roi du Nord.",
+   "quote": "On a couronné roi du Nord ton frère Robb."
+  },
+  {
+   "subject": "fantome",
+   "type": "trait",
+   "text": "Loup-garou blanc de Jon, il dort près de la grange et revient vite à l'appel de son maître.",
+   "quote": "la queue dressée comme un panache blanc, il trottina vers lui"
+  },
+  {
+   "subject": "corbeau-de-mormont",
+   "type": "trait",
+   "text": "Il répète les mots du lord Commandant et aime le mot « Roi ».",
+   "quote": "Il aime ce mot, sourit Jon."
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Noye fut homme des Baratheon, forgeron d'Accalmie.", "quote": "le forgeron et l’armurier d’Accalmie jusqu’à la perte de mon bras", "seat": "accalmie"},
-  {"id": "targaryen", "fact": "Aemon est le fils d'un roi Targaryen ; son grand-père Daeron II avait fait entrer Dorne dans le royaume.", "quote": "Daeron II Targaryen qui intégra Dorne au royaume"},
-  {"id": "tarly", "fact": "La maison de Sam est vassale de Hautjardin.", "quote": "rejeton d’une maison vassale de Hautjardin"}
+  {
+   "id": "baratheon",
+   "fact": "Noye fut homme des Baratheon, forgeron d'Accalmie.",
+   "quote": "le forgeron et l’armurier d’Accalmie jusqu’à la perte de mon bras",
+   "seat": "accalmie"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Aemon est le fils d'un roi Targaryen ; son grand-père Daeron II avait fait entrer Dorne dans le royaume.",
+   "quote": "Daeron II Targaryen qui intégra Dorne au royaume"
+  },
+  {
+   "id": "tarly",
+   "fact": "La maison de Sam est vassale de Hautjardin.",
+   "quote": "rejeton d’une maison vassale de Hautjardin"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Les frères noirs ont surnommé la comète la Torche de Mormont, car elle éclairerait la marche dans la Forêt hantée.", "quote": "les frères noirs avaient surnommé la vagabonde"},
-  {"text": "Un corbeau blanc de la Citadelle présage la fin de l'été ; Jon sent que l'hiver qui vient sera tout autre que celui de son enfance.", "quote": "présager la fin de l’été"}
+  {
+   "text": "Les frères noirs ont surnommé la comète la Torche de Mormont, car elle éclairerait la marche dans la Forêt hantée.",
+   "quote": "les frères noirs avaient surnommé la vagabonde"
+  },
+  {
+   "text": "Un corbeau blanc de la Citadelle présage la fin de l'été ; Jon sent que l'hiver qui vient sera tout autre que celui de son enfance.",
+   "quote": "présager la fin de l’été"
+  }
  ],
  "reader_inferences": [
-  {"text": "En rapprochant le sort de Jon de celui de mestre Aemon, Mormont semble sonder la fidélité de Jon à son serment, alors que son frère est devenu roi.", "subjects": ["mormont", "jon-snow", "mestre-aemon"], "evidence": ["B2C06"], "note": "Mormont lui dit qu'il a en commun avec Aemon un frère roi, et Jon répond : un serment."}
+  {
+   "text": "En rapprochant le sort de Jon de celui de mestre Aemon, Mormont semble sonder la fidélité de Jon à son serment, alors que son frère est devenu roi.",
+   "subjects": [
+    "jon-snow",
+    "mestre-aemon",
+    "mormont"
+   ],
+   "evidence": [
+    "B2C06"
+   ],
+   "note": "Mormont lui dit qu'il a en commun avec Aemon un frère roi, et Jon répond : un serment."
+  }
  ],
  "identity_links": [
-  {"from": "aegon-frere-d-aemon", "to": "aegon-le-fortune", "text": "Le frère d'Aemon est Aegon, cinquième du nom.", "quote": "Aegon, cinquième du nom, Aegon l’Invraisemblable"}
+  {
+   "from": "aegon-frere-d-aemon",
+   "to": "aegon-le-fortune",
+   "text": "Le frère d'Aemon est Aegon, cinquième du nom.",
+   "quote": "Aegon, cinquième du nom, Aegon l’Invraisemblable"
+  }
+ ],
+ "kinship": [
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "jon-snow",
+   "text": "Robb est le frère de Jon.",
+   "quote": "Robb fera un bon roi, dit-il loyalement."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le frère de Robert.",
+   "quote": "Quant à Renly, lui, c’est du cuivre, il brille, il luit"
+  },
+  {
+   "a": "mormont",
+   "rel": "fratrie",
+   "b": "maege-mormont",
+   "text": "Maege est la sœur de Mormont.",
+   "quote": "On prétend que ma sœur a pris un ours pour amant."
+  },
+  {
+   "a": "randyll-tarly",
+   "rel": "parent",
+   "b": "samwell-tarly",
+   "text": "Randyll est le père de Sam.",
+   "quote": "occupe une place importante dans les conseils du roi Renly"
+  },
+  {
+   "a": "roi-maekar",
+   "rel": "parent",
+   "b": "mestre-aemon",
+   "text": "Aemon est le troisième fils du roi Maekar.",
+   "quote": "Du dernier de ceux-ci, Maekar, Aemon n’est lui-même que le troisième fils."
+  },
+  {
+   "a": "aegon-frere-d-aemon",
+   "rel": "fratrie",
+   "b": "mestre-aemon",
+   "text": "Aegon est le frère cadet d'Aemon.",
+   "quote": "Aegon, cinquième du nom, Aegon l’Invraisemblable"
+  }
  ]
 }

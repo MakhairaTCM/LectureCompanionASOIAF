@@ -7,112 +7,606 @@
  "summary_short": "Arya et la troupe de Yoren trouvent déserte une ville au bord de l'Œildieu et s'abritent dans son fort. Attaqués de nuit par des cavaliers de ser Amory Lorch, ils sont massacrés ; Arya s'enfuit par un tunnel après avoir libéré les prisonniers enchaînés.",
  "summary": "Arya, déguisée en garçon, voyage avec la troupe de Yoren, qui trouve un cadavre de soldat dans une rivière avant de la longer vers l'amont. Yoren projette de traverser l'Œildieu en bateau jusqu'à Ville-Harren, puis de demander asile à Harrenhal, chez lady Whent. La troupe atteint une ville déserte au bord du lac, sans bateau, et s'enferme pour la nuit dans son fort de pierre. Arya croit entendre un loup hurler, puis le cor de Kurz donne l'alerte : des cavaliers incendient la ville. Ser Amory Lorch, qui se dit banneret de lord Tywin Lannister, exige au nom du roi Joffrey qu'on lui ouvre les portes. Yoren refuse en invoquant la neutralité de la Garde de Nuit, et Lorch ordonne de tuer tout le monde. Les garçons défendent les murs ; Arya coupe les doigts d'un assaillant en criant « Winterfell » et tue avec Tourte et Gendry. Yoren ordonne aux enfants de fuir par un tunnel sous la grange. Arya traîne la fillette recueillie, libère les prisonniers enchaînés en leur jetant une hache, puis se jette dans le tunnel tandis que la grange brûle.",
  "locations": [
-  {"place_id": "ville-fortifiee-oeildieu", "name": "la ville au fort de pierre", "role": "principal", "precision": "exacte", "quote": "Enfin se discerna la ville, avec son amas de maisons blanches blotties sur tout le pourtour du fort"},
-  {"place_id": "oeildieu", "name": "l’Œildieu", "role": "principal", "precision": "zone", "quote": "L’Œildieu, ’vec la rivière qui coule au sud."},
-  {"place_id": "ville-harren", "name": "Ville-Harren", "role": "destination", "precision": "zone", "quote": "’vec l’aide des dieux, l’ vent nous port’ra jusqu’à Ville-Harren."},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "destination", "precision": "exacte", "quote": "d’mander asile à Harrenhal. C’ la résidenc’ d’lady Whent"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "destination", "precision": "exacte", "quote": "Peut-être en aurait-elle l’occasion, d’ici à Winterfell ?"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "banneret de lord Tywin Lannister de Castral Roc"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "C’t au nord, l’ Mur..., pas la porte à côté !"},
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "mentionné", "precision": "exacte", "quote": "Si le fort n’était pas le Donjon Rouge"}
+  {
+   "place_id": "ville-fortifiee-oeildieu",
+   "name": "la ville au fort de pierre",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Enfin se discerna la ville, avec son amas de maisons blanches blotties sur tout le pourtour du fort"
+  },
+  {
+   "place_id": "oeildieu",
+   "name": "l’Œildieu",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "L’Œildieu, ’vec la rivière qui coule au sud."
+  },
+  {
+   "place_id": "ville-harren",
+   "name": "Ville-Harren",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "’vec l’aide des dieux, l’ vent nous port’ra jusqu’à Ville-Harren."
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "d’mander asile à Harrenhal. C’ la résidenc’ d’lady Whent"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Peut-être en aurait-elle l’occasion, d’ici à Winterfell ?"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "banneret de lord Tywin Lannister de Castral Roc"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "C’t au nord, l’ Mur..., pas la porte à côté !"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Si le fort n’était pas le Donjon Rouge"
+  }
  ],
- "movement": {"character": "arya-stark", "from": "oeildieu", "to": "ville-fortifiee-oeildieu", "note": "La troupe longe la rivière vers le nord jusqu'à la ville au bord du lac, où elle passe la nuit dans le fort."},
+ "movement": {
+  "character": "arya-stark",
+  "from": "oeildieu",
+  "to": "ville-fortifiee-oeildieu",
+  "note": "La troupe longe la rivière vers le nord jusqu'à la ville au bord du lac, où elle passe la nuit dans le fort."
+ },
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, déguisée en garçon sous le nom d'Arry"},
-  {"id": "yoren", "name": "Yoren", "present": true, "role": "frère noir qui conduit le convoi"},
-  {"id": "gendry", "name": "Gendry", "present": true, "role": "garçon du convoi"},
-  {"id": "tourte-chaude", "name": "Tourte", "present": true, "role": "garçon du convoi"},
-  {"id": "lommy-mains-vertes", "name": "Lommy", "present": true, "role": "garçon du convoi"},
-  {"id": "koss", "name": "Koss", "present": true, "role": "braconnier du convoi, archer"},
-  {"id": "kurz", "name": "Kurz", "present": true, "role": "braconnier du convoi, sonne l'alerte"},
-  {"id": "woth", "name": "Woth", "present": true, "role": "ancien rameur, tué"},
-  {"id": "gerren", "name": "Gerren", "present": true, "role": "homme du convoi, blessé"},
-  {"id": "dobber", "name": "Dobber", "present": true, "role": "homme du convoi, tué"},
-  {"id": "reysen", "name": "Reysen", "present": true, "role": "vieil homme du convoi"},
-  {"id": "tarber", "name": "Tarber", "present": true, "role": "garçon du convoi"},
-  {"id": "cutjack", "name": "Cutjack", "present": true, "role": "tailleur de pierre du convoi"},
-  {"id": "urreg", "name": "Urreg", "present": true, "role": "homme du convoi"},
-  {"id": "qyle", "name": "Qyle", "present": true, "role": "homme du convoi, tué"},
-  {"id": "jaqen-h-ghar", "name": "Jaqen H’ghar", "present": true, "role": "prisonnier enchaîné"},
-  {"id": "rorge", "name": "Rorge", "present": true, "role": "prisonnier enchaîné"},
-  {"id": "mordeur", "name": "Mordeur", "present": true, "role": "prisonnier enchaîné"},
-  {"id": "fillette-du-village", "name": "la chialeuse", "present": true, "role": "fillette trouvée dans le fortin"},
-  {"id": "amory-lorch", "name": "ser Amory Lorch", "present": true, "role": "chef des assaillants"},
-  {"id": "hommes-d-amory-lorch", "name": "les cavaliers de ser Amory", "present": true, "role": "assaillants", "kind": "groupe"},
-  {"id": "chevalier-heaume-a-pointe", "name": "le chevalier au heaume à pointe", "present": true, "role": "assaillant, tué par Yoren"},
-  {"id": "chevalier-a-la-guepe", "name": "le chevalier à la guêpe", "present": true, "role": "assaillant, tue Qyle"},
-  {"id": "lady-whent", "name": "lady Whent", "present": false, "role": "dame de Harrenhal, évoquée"},
-  {"id": "tywin-lannister", "name": "lord Tywin Lannister", "present": false, "role": "Main du roi, seigneur de Lorch"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi au nom de qui parle Lorch"},
-  {"id": "beric", "name": "lord Béric", "present": false, "role": "seigneur dont Lorch croit la troupe cachée"},
-  {"id": "thoros-de-myr", "name": "Thoros", "present": false, "role": "pitre évoqué par Lorch"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "souvenir d'Arya"},
-  {"id": "jeyne-poole", "name": "Jeyne", "present": false, "role": "amie de Sansa, souvenir d'Arya"},
-  {"id": "sansa-stark", "name": "Sansa", "present": false, "role": "sœur d'Arya, souvenir"},
-  {"id": "syrio-forel", "name": "Syrio Forel", "present": false, "role": "maître d'armes d'Arya, souvenir"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "conteuse de Winterfell, souvenir"},
-  {"id": "aegon-le-conquerant", "name": "Aegon", "present": false, "role": "conquérant évoqué dans les contes"},
-  {"id": "femme-manchote", "name": "la femme manchote", "present": false, "role": "survivante du fortin, souvenir"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, déguisée en garçon sous le nom d'Arry"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": true,
+   "role": "frère noir qui conduit le convoi"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "garçon du convoi"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte",
+   "present": true,
+   "role": "garçon du convoi"
+  },
+  {
+   "id": "lommy-mains-vertes",
+   "name": "Lommy",
+   "present": true,
+   "role": "garçon du convoi"
+  },
+  {
+   "id": "koss",
+   "name": "Koss",
+   "present": true,
+   "role": "braconnier du convoi, archer"
+  },
+  {
+   "id": "kurz",
+   "name": "Kurz",
+   "present": true,
+   "role": "braconnier du convoi, sonne l'alerte"
+  },
+  {
+   "id": "woth",
+   "name": "Woth",
+   "present": true,
+   "role": "ancien rameur, tué"
+  },
+  {
+   "id": "gerren",
+   "name": "Gerren",
+   "present": true,
+   "role": "homme du convoi, blessé"
+  },
+  {
+   "id": "dobber",
+   "name": "Dobber",
+   "present": true,
+   "role": "homme du convoi, tué"
+  },
+  {
+   "id": "reysen",
+   "name": "Reysen",
+   "present": true,
+   "role": "vieil homme du convoi"
+  },
+  {
+   "id": "tarber",
+   "name": "Tarber",
+   "present": true,
+   "role": "garçon du convoi"
+  },
+  {
+   "id": "cutjack",
+   "name": "Cutjack",
+   "present": true,
+   "role": "tailleur de pierre du convoi"
+  },
+  {
+   "id": "urreg",
+   "name": "Urreg",
+   "present": true,
+   "role": "homme du convoi"
+  },
+  {
+   "id": "qyle",
+   "name": "Qyle",
+   "present": true,
+   "role": "homme du convoi, tué"
+  },
+  {
+   "id": "jaqen-h-ghar",
+   "name": "Jaqen H’ghar",
+   "present": true,
+   "role": "prisonnier enchaîné"
+  },
+  {
+   "id": "rorge",
+   "name": "Rorge",
+   "present": true,
+   "role": "prisonnier enchaîné"
+  },
+  {
+   "id": "mordeur",
+   "name": "Mordeur",
+   "present": true,
+   "role": "prisonnier enchaîné"
+  },
+  {
+   "id": "fillette-du-village",
+   "name": "la chialeuse",
+   "present": true,
+   "role": "fillette trouvée dans le fortin"
+  },
+  {
+   "id": "amory-lorch",
+   "name": "ser Amory Lorch",
+   "present": true,
+   "role": "chef des assaillants"
+  },
+  {
+   "id": "hommes-d-amory-lorch",
+   "name": "les cavaliers de ser Amory",
+   "present": true,
+   "role": "assaillants",
+   "kind": "groupe"
+  },
+  {
+   "id": "chevalier-heaume-a-pointe",
+   "name": "le chevalier au heaume à pointe",
+   "present": true,
+   "role": "assaillant, tué par Yoren"
+  },
+  {
+   "id": "chevalier-a-la-guepe",
+   "name": "le chevalier à la guêpe",
+   "present": true,
+   "role": "assaillant, tue Qyle"
+  },
+  {
+   "id": "lady-whent",
+   "name": "lady Whent",
+   "present": false,
+   "role": "dame de Harrenhal, évoquée"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin Lannister",
+   "present": false,
+   "role": "Main du roi, seigneur de Lorch"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi au nom de qui parle Lorch"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric",
+   "present": false,
+   "role": "seigneur dont Lorch croit la troupe cachée"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros",
+   "present": false,
+   "role": "pitre évoqué par Lorch"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "souvenir d'Arya"
+  },
+  {
+   "id": "jeyne-poole",
+   "name": "Jeyne",
+   "present": false,
+   "role": "amie de Sansa, souvenir d'Arya"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "sœur d'Arya, souvenir"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio Forel",
+   "present": false,
+   "role": "maître d'armes d'Arya, souvenir"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse de Winterfell, souvenir"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon",
+   "present": false,
+   "role": "conquérant évoqué dans les contes"
+  },
+  {
+   "id": "femme-manchote",
+   "name": "la femme manchote",
+   "present": false,
+   "role": "survivante du fortin, souvenir"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "statut", "text": "Elle se fait passer pour le garçon Arry, orphelin, sur le conseil de Yoren qui lui a dit de se taire.", "quote": "Yoren m’a conseillé de la boucler."},
-  {"subject": "arya-stark", "type": "statut", "text": "Elle compte révéler son identité à lady Whent, à Harrenhal, pour obtenir une escorte de chevaliers qui la ramène chez elle.", "quote": "révéler son identité à lady Whent"},
-  {"subject": "arya-stark", "type": "trait", "text": "Elle porte Aiguille, qu'elle dit tenir de son frère, et la fourbit comme Syrio le lui a enseigné.", "quote": "C’est mon frère qui me l’a donnée"},
-  {"subject": "arya-stark", "type": "trait", "text": "Elle ressent sa vie de fille de la Main du roi comme celle de quelqu'un d'autre, désormais l'orphelin Arry.", "quote": "à une certaine Arya Stark, fille de la Main du roi, pas à l’orphelin Arry"},
-  {"subject": "arya-stark", "type": "événement", "text": "Lors de l'attaque, elle tranche les doigts d'un assaillant en criant « Winterfell », puis tue avec Tourte et Gendry un autre adversaire.", "quote": "« Winterfell ! » cria-t-elle."},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle refuse d'abandonner la fillette et la traîne vers la grange ; elle jette une hache aux prisonniers enchaînés pour qu'ils brisent le fourgon, puis se jette dans le tunnel.", "quote": "Elle jeta la hache dans le véhicule"},
-  {"subject": "yoren", "type": "statut", "text": "Il projette de longer l'Œildieu, de vendre de quoi louer un bateau pour gagner Ville-Harren, puis d'acheter des montures ou de demander asile à Harrenhal.", "quote": "’vec l’aide des dieux, l’ vent nous port’ra jusqu’à Ville-Harren."},
-  {"subject": "yoren", "type": "statut", "text": "Il juge que la Garde de Nuit, ne prenant pas parti, n'a pas d'ennemis ; il choisit de dormir dans le fort de pierre.", "quote": "Pisque la Garde d’ Nuit prend pas parti, personne est not’ enn’mi."},
-  {"subject": "yoren", "type": "événement", "text": "Il refuse d'ouvrir les portes à ser Amory, brandit son manteau noir pour prouver qu'il est de la Garde de Nuit et poignarde plus tard le chevalier au heaume à pointe ; il ordonne ensuite aux enfants de fuir par la trappe de la grange.", "quote": "C’te trappe ! hurla-t-il."},
-  {"subject": "lady-whent", "type": "rumeur", "text": "Selon Yoren, lady Whent réside à Harrenhal et a toujours protégé la Garde de Nuit.", "quote": "qu’a t’jours protégé la Garde"},
-  {"subject": "amory-lorch", "type": "trait", "text": "Cavalier massif, il porte une manticore sur son écu et un pectoral niellé ; sa voix est perchée et ténue.", "quote": "arborait une manticore sur son écu"},
-  {"subject": "amory-lorch", "type": "statut", "text": "Il se présente comme banneret de lord Tywin Lannister, Main du roi, et réclame l'ouverture des portes au nom du roi Joffrey.", "quote": "Ser Amory Lorch, banneret de lord Tywin Lannister de Castral Roc"},
-  {"subject": "amory-lorch", "type": "événement", "text": "Devant le refus de Yoren, il traite les gens du fort de rebelles, ordonne de tuer tous les occupants, enfants et vieillards compris, et fait lancer les premières lances.", "quote": "Gamins et vieux meurent de même."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Selon ser Amory, lord Tywin est la Main du roi Joffrey.", "quote": "Main du roi. Du vrai roi, Joffrey."},
-  {"subject": "joffrey", "type": "rumeur", "text": "Selon ser Amory Lorch, Joffrey est le vrai roi.", "quote": "Du vrai roi, Joffrey."},
-  {"subject": "beric", "type": "rumeur", "text": "Selon les assaillants, ceux qui n'ouvrent pas sont soupçonnés d'être des pleutres de lord Béric, lui-même associé à des hors-la-loi ennemis du roi.", "quote": "L’un des pleutres de lord Béric ?"},
-  {"subject": "thoros-de-myr", "type": "rumeur", "text": "Selon le chevalier au heaume à pointe, Thoros serait avec la troupe de lord Béric, qu'il traite de gros pitre.", "quote": "Si ce gros pitre de Thoros est des vôtres"},
-  {"subject": "chevalier-heaume-a-pointe", "type": "événement", "text": "Il somme d'ouvrir au nom du roi et menace de tenir les occupants pour hors-la-loi ; il atteint le rempart et est poignardé par Yoren.", "quote": "le poignarda au défaut de l’armure"},
-  {"subject": "chevalier-a-la-guepe", "type": "événement", "text": "Il fracasse le visage de Qyle, qui lui demandait merci.", "quote": "Qyle demander merci à un chevalier"},
-  {"subject": "hommes-d-amory-lorch", "type": "statut", "text": "Une centaine à deux cents cavaliers, torches au poing, incendient la ville puis donnent l'assaut au fort sous une bannière à lion d'or sur champ cramoisi.", "quote": "Une centaine, estima-t-elle. Ou deux cents, je ne sais."},
-  {"subject": "gendry", "type": "trait", "text": "Il polit son heaume à cornes d'un air absent.", "quote": "se mit à polir une fois encore son heaume d’un air totalement absent"},
-  {"subject": "gendry", "type": "statut", "text": "Il propose de construire un radeau pour traverser le lac.", "quote": "Et un radeau ? suggéra Gendry."},
-  {"subject": "gendry", "type": "événement", "text": "Il revient chercher Arya et la fillette dans la cour et hisse la petite sur son épaule.", "quote": "Gendry ressortit à son tour et courut vers elles"},
-  {"subject": "tourte-chaude", "type": "trait", "text": "Il craint les fantômes de Harrenhal et ne sait pas se servir d'une épée ; il fuit la grange sans les filles avant de se battre.", "quote": "Y a des fantômes, à Harrenhal..."},
-  {"subject": "lommy-mains-vertes", "type": "événement", "text": "Il tue d'une pierre un assaillant avant d'être blessé au mollet par une lame.", "quote": "Lommy Mains-vertes qui gisait, le mollet percé d’une lame"},
-  {"subject": "koss", "type": "événement", "text": "Il abat d'une flèche quatre hommes qui attaquent la porte à la hache, puis se rend et est tué quand il se lève.", "quote": "elle vit les autres le tuer quand il se leva"},
-  {"subject": "kurz", "type": "statut", "text": "Posté au manoir, il donne l'alerte avec son cor de chasse ; il pêche à la main avec adresse.", "quote": "Kurz utiliserait son cor de chasse pour donner l’alerte."},
-  {"subject": "woth", "type": "événement", "text": "Ancien rameur de galère, trapu et ventru, il est tué d'une lance en pleine gorge lors de l'assaut.", "quote": "c’est son voisin, Woth, qu’elle atteignit en pleine gorge"},
-  {"subject": "gerren", "type": "événement", "text": "Il découvre sous la paille de la grange la trappe d'un tunnel, puis est trop grièvement blessé pour bouger.", "quote": "Gerren découvrit sous la paille d’une vieille grange une trappe"},
-  {"subject": "dobber", "type": "événement", "text": "Il fouille le cadavre d'un soldat puis meurt d'un coup de couteau dans le ventre lors du combat.", "quote": "Dobber, un couteau dans le ventre, ne se relèverait pas non plus"},
-  {"subject": "reysen", "type": "trait", "text": "Vieil homme du convoi, il interpelle ironiquement les assaillants pour savoir de quel roi ils parlent.", "quote": "Mmmouais, mais d’quel roi, dis ?"},
-  {"subject": "tarber", "type": "statut", "text": "Il est envoyé avec Kurz et Cutjack guetter depuis le manoir abandonné.", "quote": "envoya Tarber, Kurz et Cutjack au manoir abandonné"},
-  {"subject": "cutjack", "type": "statut", "text": "Il est envoyé avec Kurz et Tarber guetter depuis le manoir abandonné.", "quote": "envoya Tarber, Kurz et Cutjack au manoir abandonné"},
-  {"subject": "urreg", "type": "statut", "text": "Yoren lui ordonne, avec Koss, de tenir la poterne.", "quote": "Koss ? Urreg ? tenez la poterne."},
-  {"subject": "qyle", "type": "événement", "text": "Il demande merci à un chevalier et est tué d'un coup de plommée.", "quote": "Qyle demander merci à un chevalier"},
-  {"subject": "jaqen-h-ghar", "type": "relation", "text": "Enchaîné dans le fourgon, il appelle Arya « petit » et « mon mignon » et lui demande de les délivrer.", "quote": "Petit ! mon mignon ! c’est la guerre ? la guerre rouge ?"},
-  {"subject": "rorge", "type": "événement", "text": "Il brise l'arrière du fourgon à coups de hache après qu'Arya la lui a jetée.", "quote": "Rorge s’en saisit, l’éleva au-dessus de sa tête"},
-  {"subject": "mordeur", "type": "trait", "text": "Il tire comme un forcené sur ses chaînes jusqu'à saigner.", "quote": "Mordeur tira comme un forcené sur ses chaînes"},
-  {"subject": "fillette-du-village", "type": "trait", "text": "Elle piaule et geint sans cesse, mais mange l'oie que lui offre Tourte ; elle refuse de marcher dans le chaos du combat.", "quote": "la mioche refusait de marcher"},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Arya se rappelle son horrible face brûlée à la vue de la grange en flammes.", "quote": "l’horrible face brûlée du Limier"},
-  {"subject": "jeyne-poole", "type": "relation", "text": "Selon Arya, Jeyne s'était amourachée d'un hobereau du sud, présent au tournoi, dont l'écu portait un éclair.", "quote": "dont cette gourde de Jeyne s’était amourachée"},
-  {"subject": "syrio-forel", "type": "trait", "text": "Il avait appris à Arya que lame émoussée vaut cheval boiteux, à bien regarder les gens et à retomber en souplesse.", "quote": "Syrio Forel l’avait bien mise en garde, lame émoussée vaut cheval boiteux."},
-  {"subject": "vieille-nan", "type": "rumeur", "text": "Selon Vieille Nan, des spectres ardents hantent les tours carbonisées de Harrenhal et on y trouve parfois des hôtes calcinés.", "quote": "Nan affirmait que des spectres ardents persistaient à hanter les tours carbonisées."},
-  {"subject": "aegon-le-conquerant", "type": "rumeur", "text": "Selon les contes de Vieille Nan, Aegon a lancé ses dragons contre Harrenhal, où le roi Harren s'était renfermé, et ils l'ont embrasé.", "quote": "Aegon lança ses dragons contre le château, et ils l’embrasèrent."},
-  {"subject": "femme-manchote", "type": "statut", "text": "Arya se rappelle l'avoir trouvée avec la fillette dans les décombres fumants d'un fortin.", "quote": "la femme manchote et la mioche aux cris suraigus"}
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle se fait passer pour le garçon Arry, orphelin, sur le conseil de Yoren qui lui a dit de se taire.",
+   "quote": "Yoren m’a conseillé de la boucler."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle compte révéler son identité à lady Whent, à Harrenhal, pour obtenir une escorte de chevaliers qui la ramène chez elle.",
+   "quote": "révéler son identité à lady Whent"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle porte Aiguille, qu'elle dit tenir de son frère, et la fourbit comme Syrio le lui a enseigné.",
+   "quote": "C’est mon frère qui me l’a donnée"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle ressent sa vie de fille de la Main du roi comme celle de quelqu'un d'autre, désormais l'orphelin Arry.",
+   "quote": "à une certaine Arya Stark, fille de la Main du roi, pas à l’orphelin Arry"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Lors de l'attaque, elle tranche les doigts d'un assaillant en criant « Winterfell », puis tue avec Tourte et Gendry un autre adversaire.",
+   "quote": "« Winterfell ! » cria-t-elle."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle refuse d'abandonner la fillette et la traîne vers la grange ; elle jette une hache aux prisonniers enchaînés pour qu'ils brisent le fourgon, puis se jette dans le tunnel.",
+   "quote": "Elle jeta la hache dans le véhicule"
+  },
+  {
+   "subject": "yoren",
+   "type": "statut",
+   "text": "Il projette de longer l'Œildieu, de vendre de quoi louer un bateau pour gagner Ville-Harren, puis d'acheter des montures ou de demander asile à Harrenhal.",
+   "quote": "’vec l’aide des dieux, l’ vent nous port’ra jusqu’à Ville-Harren."
+  },
+  {
+   "subject": "yoren",
+   "type": "statut",
+   "text": "Il juge que la Garde de Nuit, ne prenant pas parti, n'a pas d'ennemis ; il choisit de dormir dans le fort de pierre.",
+   "quote": "Pisque la Garde d’ Nuit prend pas parti, personne est not’ enn’mi."
+  },
+  {
+   "subject": "yoren",
+   "type": "événement",
+   "text": "Il refuse d'ouvrir les portes à ser Amory, brandit son manteau noir pour prouver qu'il est de la Garde de Nuit et poignarde plus tard le chevalier au heaume à pointe ; il ordonne ensuite aux enfants de fuir par la trappe de la grange.",
+   "quote": "C’te trappe ! hurla-t-il."
+  },
+  {
+   "subject": "lady-whent",
+   "type": "rumeur",
+   "text": "Selon Yoren, lady Whent réside à Harrenhal et a toujours protégé la Garde de Nuit.",
+   "quote": "qu’a t’jours protégé la Garde"
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "trait",
+   "text": "Cavalier massif, il porte une manticore sur son écu et un pectoral niellé ; sa voix est perchée et ténue.",
+   "quote": "arborait une manticore sur son écu"
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "statut",
+   "text": "Il se présente comme banneret de lord Tywin Lannister, Main du roi, et réclame l'ouverture des portes au nom du roi Joffrey.",
+   "quote": "Ser Amory Lorch, banneret de lord Tywin Lannister de Castral Roc"
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "événement",
+   "text": "Devant le refus de Yoren, il traite les gens du fort de rebelles, ordonne de tuer tous les occupants, enfants et vieillards compris, et fait lancer les premières lances.",
+   "quote": "Gamins et vieux meurent de même."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Selon ser Amory, lord Tywin est la Main du roi Joffrey.",
+   "quote": "Main du roi. Du vrai roi, Joffrey."
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon ser Amory Lorch, Joffrey est le vrai roi.",
+   "quote": "Du vrai roi, Joffrey."
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Selon les assaillants, ceux qui n'ouvrent pas sont soupçonnés d'être des pleutres de lord Béric, lui-même associé à des hors-la-loi ennemis du roi.",
+   "quote": "L’un des pleutres de lord Béric ?"
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "rumeur",
+   "text": "Selon le chevalier au heaume à pointe, Thoros serait avec la troupe de lord Béric, qu'il traite de gros pitre.",
+   "quote": "Si ce gros pitre de Thoros est des vôtres"
+  },
+  {
+   "subject": "chevalier-heaume-a-pointe",
+   "type": "événement",
+   "text": "Il somme d'ouvrir au nom du roi et menace de tenir les occupants pour hors-la-loi ; il atteint le rempart et est poignardé par Yoren.",
+   "quote": "le poignarda au défaut de l’armure"
+  },
+  {
+   "subject": "chevalier-a-la-guepe",
+   "type": "événement",
+   "text": "Il fracasse le visage de Qyle, qui lui demandait merci.",
+   "quote": "Qyle demander merci à un chevalier"
+  },
+  {
+   "subject": "hommes-d-amory-lorch",
+   "type": "statut",
+   "text": "Une centaine à deux cents cavaliers, torches au poing, incendient la ville puis donnent l'assaut au fort sous une bannière à lion d'or sur champ cramoisi.",
+   "quote": "Une centaine, estima-t-elle. Ou deux cents, je ne sais."
+  },
+  {
+   "subject": "gendry",
+   "type": "trait",
+   "text": "Il polit son heaume à cornes d'un air absent.",
+   "quote": "se mit à polir une fois encore son heaume d’un air totalement absent"
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "Il propose de construire un radeau pour traverser le lac.",
+   "quote": "Et un radeau ? suggéra Gendry."
+  },
+  {
+   "subject": "gendry",
+   "type": "événement",
+   "text": "Il revient chercher Arya et la fillette dans la cour et hisse la petite sur son épaule.",
+   "quote": "Gendry ressortit à son tour et courut vers elles"
+  },
+  {
+   "subject": "tourte-chaude",
+   "type": "trait",
+   "text": "Il craint les fantômes de Harrenhal et ne sait pas se servir d'une épée ; il fuit la grange sans les filles avant de se battre.",
+   "quote": "Y a des fantômes, à Harrenhal..."
+  },
+  {
+   "subject": "lommy-mains-vertes",
+   "type": "événement",
+   "text": "Il tue d'une pierre un assaillant avant d'être blessé au mollet par une lame.",
+   "quote": "Lommy Mains-vertes qui gisait, le mollet percé d’une lame"
+  },
+  {
+   "subject": "koss",
+   "type": "événement",
+   "text": "Il abat d'une flèche quatre hommes qui attaquent la porte à la hache, puis se rend et est tué quand il se lève.",
+   "quote": "elle vit les autres le tuer quand il se leva"
+  },
+  {
+   "subject": "kurz",
+   "type": "statut",
+   "text": "Posté au manoir, il donne l'alerte avec son cor de chasse ; il pêche à la main avec adresse.",
+   "quote": "Kurz utiliserait son cor de chasse pour donner l’alerte."
+  },
+  {
+   "subject": "woth",
+   "type": "événement",
+   "text": "Ancien rameur de galère, trapu et ventru, il est tué d'une lance en pleine gorge lors de l'assaut.",
+   "quote": "c’est son voisin, Woth, qu’elle atteignit en pleine gorge"
+  },
+  {
+   "subject": "gerren",
+   "type": "événement",
+   "text": "Il découvre sous la paille de la grange la trappe d'un tunnel, puis est trop grièvement blessé pour bouger.",
+   "quote": "Gerren découvrit sous la paille d’une vieille grange une trappe"
+  },
+  {
+   "subject": "dobber",
+   "type": "événement",
+   "text": "Il fouille le cadavre d'un soldat puis meurt d'un coup de couteau dans le ventre lors du combat.",
+   "quote": "Dobber, un couteau dans le ventre, ne se relèverait pas non plus"
+  },
+  {
+   "subject": "reysen",
+   "type": "trait",
+   "text": "Vieil homme du convoi, il interpelle ironiquement les assaillants pour savoir de quel roi ils parlent.",
+   "quote": "Mmmouais, mais d’quel roi, dis ?"
+  },
+  {
+   "subject": "tarber",
+   "type": "statut",
+   "text": "Il est envoyé avec Kurz et Cutjack guetter depuis le manoir abandonné.",
+   "quote": "envoya Tarber, Kurz et Cutjack au manoir abandonné"
+  },
+  {
+   "subject": "cutjack",
+   "type": "statut",
+   "text": "Il est envoyé avec Kurz et Tarber guetter depuis le manoir abandonné.",
+   "quote": "envoya Tarber, Kurz et Cutjack au manoir abandonné"
+  },
+  {
+   "subject": "urreg",
+   "type": "statut",
+   "text": "Yoren lui ordonne, avec Koss, de tenir la poterne.",
+   "quote": "Koss ? Urreg ? tenez la poterne."
+  },
+  {
+   "subject": "qyle",
+   "type": "événement",
+   "text": "Il demande merci à un chevalier et est tué d'un coup de plommée.",
+   "quote": "Qyle demander merci à un chevalier"
+  },
+  {
+   "subject": "jaqen-h-ghar",
+   "type": "relation",
+   "text": "Enchaîné dans le fourgon, il appelle Arya « petit » et « mon mignon » et lui demande de les délivrer.",
+   "quote": "Petit ! mon mignon ! c’est la guerre ? la guerre rouge ?"
+  },
+  {
+   "subject": "rorge",
+   "type": "événement",
+   "text": "Il brise l'arrière du fourgon à coups de hache après qu'Arya la lui a jetée.",
+   "quote": "Rorge s’en saisit, l’éleva au-dessus de sa tête"
+  },
+  {
+   "subject": "mordeur",
+   "type": "trait",
+   "text": "Il tire comme un forcené sur ses chaînes jusqu'à saigner.",
+   "quote": "Mordeur tira comme un forcené sur ses chaînes"
+  },
+  {
+   "subject": "fillette-du-village",
+   "type": "trait",
+   "text": "Elle piaule et geint sans cesse, mais mange l'oie que lui offre Tourte ; elle refuse de marcher dans le chaos du combat.",
+   "quote": "la mioche refusait de marcher"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Arya se rappelle son horrible face brûlée à la vue de la grange en flammes.",
+   "quote": "l’horrible face brûlée du Limier"
+  },
+  {
+   "subject": "jeyne-poole",
+   "type": "relation",
+   "text": "Selon Arya, Jeyne s'était amourachée d'un hobereau du sud, présent au tournoi, dont l'écu portait un éclair.",
+   "quote": "dont cette gourde de Jeyne s’était amourachée"
+  },
+  {
+   "subject": "syrio-forel",
+   "type": "trait",
+   "text": "Il avait appris à Arya que lame émoussée vaut cheval boiteux, à bien regarder les gens et à retomber en souplesse.",
+   "quote": "Syrio Forel l’avait bien mise en garde, lame émoussée vaut cheval boiteux."
+  },
+  {
+   "subject": "vieille-nan",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, des spectres ardents hantent les tours carbonisées de Harrenhal et on y trouve parfois des hôtes calcinés.",
+   "quote": "Nan affirmait que des spectres ardents persistaient à hanter les tours carbonisées."
+  },
+  {
+   "subject": "aegon-le-conquerant",
+   "type": "rumeur",
+   "text": "Selon les contes de Vieille Nan, Aegon a lancé ses dragons contre Harrenhal, où le roi Harren s'était renfermé, et ils l'ont embrasé.",
+   "quote": "Aegon lança ses dragons contre le château, et ils l’embrasèrent."
+  },
+  {
+   "subject": "femme-manchote",
+   "type": "statut",
+   "text": "Arya se rappelle l'avoir trouvée avec la fillette dans les décombres fumants d'un fortin.",
+   "quote": "la femme manchote et la mioche aux cris suraigus"
+  }
  ],
  "houses": [
-  {"id": "dondarrion", "fact": "Lord Béric porte un éclair pourpre sur champ noir.", "quote": "Lord Béric porte à l’éclair pourpre sur champ noir."},
-  {"id": "lannister", "fact": "Bannière à lion d'or sur champ cramoisi, portée par les hommes de ser Amory.", "quote": "un lion d’or sur champ cramoisi"},
-  {"id": "lorch", "fact": "Ser Amory Lorch arbore une manticore sur son écu.", "quote": "arborait une manticore sur son écu"},
-  {"id": "whent", "fact": "Lady Whent réside à Harrenhal et a toujours protégé la Garde de Nuit, selon Yoren.", "quote": "d’mander asile à Harrenhal. C’ la résidenc’ d’lady Whent", "seat": "harrenhal"}
+  {
+   "id": "dondarrion",
+   "fact": "Lord Béric porte un éclair pourpre sur champ noir.",
+   "quote": "Lord Béric porte à l’éclair pourpre sur champ noir."
+  },
+  {
+   "id": "lannister",
+   "fact": "Bannière à lion d'or sur champ cramoisi, portée par les hommes de ser Amory.",
+   "quote": "un lion d’or sur champ cramoisi"
+  },
+  {
+   "id": "lorch",
+   "fact": "Ser Amory Lorch arbore une manticore sur son écu.",
+   "quote": "arborait une manticore sur son écu"
+  },
+  {
+   "id": "whent",
+   "fact": "Lady Whent réside à Harrenhal et a toujours protégé la Garde de Nuit, selon Yoren.",
+   "quote": "d’mander asile à Harrenhal. C’ la résidenc’ d’lady Whent",
+   "seat": "harrenhal"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Arya est réveillée par un hurlement de loup effroyable, que personne d'autre n'entend ; peu après, l'alerte est donnée.", "quote": "le hurlement d’un loup, un hurlement effroyable"}
+  {
+   "text": "Arya est réveillée par un hurlement de loup effroyable, que personne d'autre n'entend ; peu après, l'alerte est donnée.",
+   "quote": "le hurlement d’un loup, un hurlement effroyable"
+  }
  ],
  "reader_inferences": [
-  {"text": "Le hobereau du sud dont l'écu était zébré de foudre, qui plaisait à Jeyne et que le père d'Arya avait chargé d'une mission, serait lord Béric Dondarrion.", "subjects": ["beric", "jeyne-poole"], "evidence": ["B1C27", "B2C14"], "note": "Arya ne le nomme pas, mais le chevalier vient de dire que lord Béric porte un éclair pourpre sur champ noir."}
+  {
+   "text": "Le hobereau du sud dont l'écu était zébré de foudre, qui plaisait à Jeyne et que le père d'Arya avait chargé d'une mission, serait lord Béric Dondarrion.",
+   "subjects": [
+    "beric",
+    "jeyne-poole"
+   ],
+   "evidence": [
+    "B1C27",
+    "B2C14"
+   ],
+   "note": "Arya ne le nomme pas, mais le chevalier vient de dire que lord Béric porte un éclair pourpre sur champ noir."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "arya-stark",
+   "rel": "fratrie",
+   "b": "sansa-stark",
+   "text": "Sansa est la sœur d'Arya.",
+   "quote": "à une certaine Arya Stark, fille de la Main du roi, pas à l’orphelin Arry"
+  }
+ ]
 }

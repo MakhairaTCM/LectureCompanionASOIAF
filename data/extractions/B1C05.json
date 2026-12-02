@@ -7,69 +7,360 @@
  "summary_short": "Au festin d'accueil du roi, Jon, relégué parmi les écuyers, boit trop et demande à son oncle Benjen de l'emmener dans la Garde de Nuit. Humilié, il sort et rencontre Tyrion Lannister, qui lui donne un conseil sur sa bâtardise.",
  "summary": "Un grand festin célèbre l'arrivée du roi à Winterfell. Jon, placé à l'écart sur les bancs des écuyers parce que lady Stark craint d'offenser la famille royale, observe l'entrée du cortège : la reine Cersei, le roi Robert bien moins impressionnant que prévu, les enfants royaux Myrcella, Tommen et Joffrey, puis ser Jaime et Tyrion Lannister. Il boit beaucoup et nourrit en cachette son loup Fantôme. Son oncle Benjen, de la Garde de Nuit, vient s'asseoir près de lui et remarque que Ned n'a pas le cœur à la fête. Jon le supplie de l'emmener au Mur pour prendre le noir ; Benjen refuse, lui rappelant qu'il n'a que quatorze ans et ignore ce à quoi il renoncerait. Humilié devant la tablée, Jon s'enfuit en larmes dans la cour. Il y rencontre Tyrion, qui lui conseille de faire de sa bâtardise une armure.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell, la grand-salle et la cour", "role": "principal", "precision": "exacte", "quote": "on fêtait déjà depuis plus de trois heures l’arrivée du roi"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "Le Mur n’est pas un lieu de tout repos, Jon."},
-  {"place_id": "au-dela-du-mur", "name": "au-delà du Mur", "role": "mentionné", "precision": "zone", "quote": "On en trouve encore, au-delà du Mur."},
-  {"place_id": "dorne", "name": "Dorne", "role": "mentionné", "precision": "zone", "note": "conquête passée de Daeren Targaryen", "quote": "n’avait que quatorze ans lorsqu’il conquit Dorne"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "les fameux Lannister de Castral Roc"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell, la grand-salle et la cour",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "on fêtait déjà depuis plus de trois heures l’arrivée du roi"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le Mur n’est pas un lieu de tout repos, Jon."
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "au-delà du Mur",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "On en trouve encore, au-delà du Mur."
+  },
+  {
+   "place_id": "dorne",
+   "name": "Dorne",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "conquête passée de Daeren Targaryen",
+   "quote": "n’avait que quatorze ans lorsqu’il conquit Dorne"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les fameux Lannister de Castral Roc"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "jon-snow", "name": "Jon Snow", "present": true, "role": "POV, veut entrer dans la Garde de Nuit"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup-garou de Jon"},
-  {"id": "benjen-stark", "name": "Benjen Stark", "present": true, "role": "oncle de Jon, de la Garde de Nuit"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": true, "role": "conseille Jon dans la cour"},
-  {"id": "cersei-lannister", "name": "la reine", "present": true, "role": "reine, furieuse"},
-  {"id": "robert-baratheon", "name": "Robert Baratheon", "present": true, "role": "roi, festoie"},
-  {"id": "eddard-stark", "name": "Père", "present": true, "role": "hôte du festin, soucieux"},
-  {"id": "catelyn-stark", "name": "lady Stark", "present": true, "role": "a écarté Jon de la table familiale"},
-  {"id": "jaime-lannister", "name": "ser Jaime", "present": true, "role": "jumeau de la reine"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "héritier du trône, cavalier de Sansa"},
-  {"id": "myrcella", "name": "la princesse Myrcella", "present": true, "role": "fille du roi, cavalière de Robb"},
-  {"id": "tommen-baratheon", "name": "Tommen", "present": true, "role": "cavalier d'Arya"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "escorte Myrcella"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "escortée par Joffrey"},
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "escortée par Tommen"},
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "veille sur Rickon"},
-  {"id": "rickon-stark", "name": "Rickon", "present": true, "role": "ouvre le cortège des enfants"},
-  {"id": "theon-greyjoy", "name": "Theon Greyjoy", "present": true, "role": "escorte Benjen"},
-  {"id": "daeren-targaryen", "name": "Daeren Targaryen", "present": false, "role": "héros de Jon, conquérant de Dorne"},
-  {"id": "hullen", "name": "Hullen", "present": false, "role": "juge Jon bon cavalier"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": false, "role": "cité par Jon"}
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": true,
+   "role": "POV, veut entrer dans la Garde de Nuit"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup-garou de Jon"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen Stark",
+   "present": true,
+   "role": "oncle de Jon, de la Garde de Nuit"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": true,
+   "role": "conseille Jon dans la cour"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine",
+   "present": true,
+   "role": "reine, furieuse"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert Baratheon",
+   "present": true,
+   "role": "roi, festoie"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": true,
+   "role": "hôte du festin, soucieux"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Stark",
+   "present": true,
+   "role": "a écarté Jon de la table familiale"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime",
+   "present": true,
+   "role": "jumeau de la reine"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "héritier du trône, cavalier de Sansa"
+  },
+  {
+   "id": "myrcella",
+   "name": "la princesse Myrcella",
+   "present": true,
+   "role": "fille du roi, cavalière de Robb"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": true,
+   "role": "cavalier d'Arya"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "escorte Myrcella"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "escortée par Joffrey"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "escortée par Tommen"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "veille sur Rickon"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": true,
+   "role": "ouvre le cortège des enfants"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": true,
+   "role": "escorte Benjen"
+  },
+  {
+   "id": "daeren-targaryen",
+   "name": "Daeren Targaryen",
+   "present": false,
+   "role": "héros de Jon, conquérant de Dorne"
+  },
+  {
+   "id": "hullen",
+   "name": "Hullen",
+   "present": false,
+   "role": "juge Jon bon cavalier"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "cité par Jon"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "événement", "text": "Placé sur les bancs des écuyers, à l'écart de ses frères et sœurs, parce que lady Stark craint d'offenser la famille royale ; il y boit beaucoup.", "quote": "lady Stark a craint d’offenser la famille royale en mêlant un bâtard aux princes"},
-  {"subject": "jon-snow", "type": "trait", "text": "Meilleur que Robb à l'épée, moins bon à la lance ; Hullen le dit excellent cavalier.", "quote": "Robb manie mieux la lance, mais je le domine à l’épée."},
-  {"subject": "jon-snow", "type": "statut", "text": "Veut entrer dans la Garde de Nuit et demande à Benjen de l'emmener au Mur ; Benjen refuse pour l'instant.", "quote": "Je veux entrer dans la Garde de Nuit."},
-  {"subject": "jon-snow", "type": "trait", "text": "Ignore qui est sa mère.", "quote": "Moi, j’ignore même qui fut ma mère."},
-  {"subject": "jon-snow", "type": "événement", "text": "Après une dispute avec Benjen, il jure de ne jamais avoir de bâtard et s'enfuit en larmes du festin.", "quote": "Je n’aurai jamais de bâtard, répliqua Jon d’une voix tremblante"},
-  {"subject": "fantome", "type": "trait", "text": "Louveteau blanc aux yeux rouges de Jon, silencieux ; Jon l'a nommé Fantôme pour cela. Il tient tête à une chienne trois fois plus grosse.", "quote": "On ne l’entend jamais. C’est pour ça que je l’ai baptisé Fantôme."},
-  {"subject": "benjen-stark", "type": "trait", "text": "Frère de Ned, de la Garde de Nuit ; visage émacié, yeux gris-bleu rieurs. Il a de l'affection pour Jon.", "quote": "les yeux gris-bleu d’Oncle abritaient en permanence l’ombre d’une hilarité"},
-  {"subject": "benjen-stark", "type": "trait", "text": "Explique que les frères de la Garde de Nuit sont assermentés, sans famille ni fils.", "quote": "La Garde de Nuit se compose de frères assermentés. Nous n’avons pas de famille."},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Benjamin des Lannister, nain à grosse tête et jambes torses, aux yeux vairons, l'un vert et l'autre noir. Il est agile et acrobate.", "quote": "des yeux dépareillés, l’un vert et l’autre noir"},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Sa mère est morte en le mettant au monde ; il laisse entendre que son père le traite comme un bâtard.", "quote": "Comme ma mère est morte en me donnant le jour, il n’a jamais pu obtenir de confirmation."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Conseille à Jon de ne jamais oublier ce qu'il est et d'en faire une armure.", "quote": "Fais-t’en une armure, et nul ne pourra l’utiliser pour te blesser."},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Très belle, cheveux d'or, yeux verts ; furieuse que Ned ait emmené le roi dans les cryptes malgré elle.", "quote": "La reine est furieuse, observa Jon d’un air détaché."},
-  {"subject": "robert-baratheon", "type": "trait", "text": "Appelé le héros du Trident ; au festin, il boit et mange sans retenue.", "quote": "l’incomparable Robert Baratheon, le héros du Trident"},
-  {"subject": "eddard-stark", "type": "trait", "text": "Paraît raide et préoccupé pendant le festin.", "quote": "Mon frère n’a pas l’air d’avoir le cœur à la fête, aujourd’hui."},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Jumeau de la reine Cersei, surnommé le Lion ; dans son dos, on l'appelle le Régicide. Jon voit en lui l'image d'un roi.", "quote": "Jumeau de la reine Cersei, ser Jaime – le Lion –"},
-  {"subject": "joffrey", "type": "trait", "text": "Héritier du trône, douze ans, blond aux yeux vert sombre ; il regarde Winterfell avec dédain.", "quote": "Malgré ses douze ans, Joffrey dominait déjà d’un pouce"},
-  {"subject": "myrcella", "type": "trait", "text": "Princesse de presque huit ans, aux boucles d'or ; elle sourit timidement à Robb.", "quote": "la princesse Myrcella : un brin de fille allant sur ses huit ans"},
-  {"subject": "tommen-baratheon", "type": "trait", "text": "Grassouillet, aux cheveux platine.", "quote": "le grassouillet Tommen équipait Arya"},
-  {"subject": "sansa-stark", "type": "trait", "text": "Radieuse au bras de Joffrey.", "quote": "Agacé de voir Sansa radieuse en telle compagnie"},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Ignore délibérément Jon, comme à son habitude.", "quote": "le second l’ignora délibérément, comme à l’accoutumée"},
-  {"subject": "daeren-targaryen", "type": "trait", "text": "A conquis Dorne à quatorze ans au prix de lourdes pertes, sans pouvoir la garder ; mort à dix-huit ans.", "quote": "Sans compter qu’il mourut à dix-huit ans."}
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Placé sur les bancs des écuyers, à l'écart de ses frères et sœurs, parce que lady Stark craint d'offenser la famille royale ; il y boit beaucoup.",
+   "quote": "lady Stark a craint d’offenser la famille royale en mêlant un bâtard aux princes"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Meilleur que Robb à l'épée, moins bon à la lance ; Hullen le dit excellent cavalier.",
+   "quote": "Robb manie mieux la lance, mais je le domine à l’épée."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Veut entrer dans la Garde de Nuit et demande à Benjen de l'emmener au Mur ; Benjen refuse pour l'instant.",
+   "quote": "Je veux entrer dans la Garde de Nuit."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Ignore qui est sa mère.",
+   "quote": "Moi, j’ignore même qui fut ma mère."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Après une dispute avec Benjen, il jure de ne jamais avoir de bâtard et s'enfuit en larmes du festin.",
+   "quote": "Je n’aurai jamais de bâtard, répliqua Jon d’une voix tremblante"
+  },
+  {
+   "subject": "fantome",
+   "type": "trait",
+   "text": "Louveteau blanc aux yeux rouges de Jon, silencieux ; Jon l'a nommé Fantôme pour cela. Il tient tête à une chienne trois fois plus grosse.",
+   "quote": "On ne l’entend jamais. C’est pour ça que je l’ai baptisé Fantôme."
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "trait",
+   "text": "Frère de Ned, de la Garde de Nuit ; visage émacié, yeux gris-bleu rieurs. Il a de l'affection pour Jon.",
+   "quote": "les yeux gris-bleu d’Oncle abritaient en permanence l’ombre d’une hilarité"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "trait",
+   "text": "Explique que les frères de la Garde de Nuit sont assermentés, sans famille ni fils.",
+   "quote": "La Garde de Nuit se compose de frères assermentés. Nous n’avons pas de famille."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Benjamin des Lannister, nain à grosse tête et jambes torses, aux yeux vairons, l'un vert et l'autre noir. Il est agile et acrobate.",
+   "quote": "des yeux dépareillés, l’un vert et l’autre noir"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Sa mère est morte en le mettant au monde ; il laisse entendre que son père le traite comme un bâtard.",
+   "quote": "Comme ma mère est morte en me donnant le jour, il n’a jamais pu obtenir de confirmation."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Conseille à Jon de ne jamais oublier ce qu'il est et d'en faire une armure.",
+   "quote": "Fais-t’en une armure, et nul ne pourra l’utiliser pour te blesser."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Très belle, cheveux d'or, yeux verts ; furieuse que Ned ait emmené le roi dans les cryptes malgré elle.",
+   "quote": "La reine est furieuse, observa Jon d’un air détaché."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Appelé le héros du Trident ; au festin, il boit et mange sans retenue.",
+   "quote": "l’incomparable Robert Baratheon, le héros du Trident"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Paraît raide et préoccupé pendant le festin.",
+   "quote": "Mon frère n’a pas l’air d’avoir le cœur à la fête, aujourd’hui."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Jumeau de la reine Cersei, surnommé le Lion ; dans son dos, on l'appelle le Régicide. Jon voit en lui l'image d'un roi.",
+   "quote": "Jumeau de la reine Cersei, ser Jaime – le Lion –"
+  },
+  {
+   "subject": "joffrey",
+   "type": "trait",
+   "text": "Héritier du trône, douze ans, blond aux yeux vert sombre ; il regarde Winterfell avec dédain.",
+   "quote": "Malgré ses douze ans, Joffrey dominait déjà d’un pouce"
+  },
+  {
+   "subject": "myrcella",
+   "type": "trait",
+   "text": "Princesse de presque huit ans, aux boucles d'or ; elle sourit timidement à Robb.",
+   "quote": "la princesse Myrcella : un brin de fille allant sur ses huit ans"
+  },
+  {
+   "subject": "tommen-baratheon",
+   "type": "trait",
+   "text": "Grassouillet, aux cheveux platine.",
+   "quote": "le grassouillet Tommen équipait Arya"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Radieuse au bras de Joffrey.",
+   "quote": "Agacé de voir Sansa radieuse en telle compagnie"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Ignore délibérément Jon, comme à son habitude.",
+   "quote": "le second l’ignora délibérément, comme à l’accoutumée"
+  },
+  {
+   "subject": "daeren-targaryen",
+   "type": "trait",
+   "text": "A conquis Dorne à quatorze ans au prix de lourdes pertes, sans pouvoir la garder ; mort à dix-huit ans.",
+   "quote": "Sans compter qu’il mourut à dix-huit ans."
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Emblème : le lion.", "quote": "le lion des Lannister"}
+  {
+   "id": "lannister",
+   "fact": "Emblème : le lion.",
+   "quote": "le lion des Lannister"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Le « Joff » que Robert voulait fiancer à Sansa est sans doute Joffrey, l'héritier du trône, qui l'escorte au festin.", "subjects": ["joff", "joffrey"], "evidence": ["B1C04", "B1C05"], "note": "« Joff » n'est pas explicitement relié à Joffrey."}
+  {
+   "text": "Le « Joff » que Robert voulait fiancer à Sansa est sans doute Joffrey, l'héritier du trône, qui l'escorte au festin.",
+   "subjects": [
+    "joff",
+    "joffrey"
+   ],
+   "evidence": [
+    "B1C04",
+    "B1C05"
+   ],
+   "note": "« Joff » n'est pas explicitement relié à Joffrey."
+  }
  ],
  "identity_links": [
-  {"from": "prince-heritier", "to": "joffrey", "text": "Le prince héritier aperçu à l'arrivée s'appelle Joffrey.", "quote": "Sansa l’héritier du trône. Malgré ses douze ans, Joffrey dominait déjà d’un pouce"},
-  {"from": "le-regicide", "to": "jaime-lannister", "text": "Ser Jaime Lannister est celui qu'on surnomme le Régicide.", "quote": "du sobriquet moins noble de Régicide"}
+  {
+   "from": "prince-heritier",
+   "to": "joffrey",
+   "text": "Le prince héritier aperçu à l'arrivée s'appelle Joffrey.",
+   "quote": "Sansa l’héritier du trône. Malgré ses douze ans, Joffrey dominait déjà d’un pouce"
+  },
+  {
+   "from": "le-regicide",
+   "to": "jaime-lannister",
+   "text": "Ser Jaime Lannister est celui qu'on surnomme le Régicide.",
+   "quote": "du sobriquet moins noble de Régicide"
+  }
+ ],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "benjen-stark",
+   "text": "Benjen est le frère de Ned.",
+   "quote": "les yeux gris-bleu d’Oncle abritaient en permanence l’ombre d’une hilarité"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Jon est le bâtard de Ned, appelé Père.",
+   "quote": "lady Stark a craint d’offenser la famille royale en mêlant un bâtard aux princes"
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "note": "jumeaux",
+   "text": "Jaime est le jumeau de la reine Cersei.",
+   "quote": "Jumeau de la reine Cersei, ser Jaime – le Lion –"
+  }
  ]
 }

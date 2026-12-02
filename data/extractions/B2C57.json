@@ -7,68 +7,376 @@
  "summary_short": "Alors que Joffrey part à la bataille contre Stannis, Sansa prie au septuaire puis rejoint les dames réunies par Cersei dans la citadelle de Maegor. La reine y a posté ser Ilyn Payne et parle sans illusion du sort d'une ville prise.",
  "summary": "À l'annonce des voiles ennemies, Port-Réal chante dans les septuaires pendant que les troupes se préparent. Sansa assiste au départ de Joffrey, qui lui montre sa nouvelle épée Mangecœur et exige qu'elle la baise. Tyrion lui fait remarquer que la journée peut tout changer, pour elle comme pour les Lannister. Sansa se rend au septuaire, où elle chante l'hymne à la Mère et prie pour ses proches, pour Tyrion et pour le Limier, mais s'en va quand le septon invoque les dieux pour Joffrey. Dehors, elle perçoit au loin le bruit des combats. Près de la citadelle de Maegor, elle croise lady Tanda et ses filles, dont Lollys, terrifiée à l'idée d'entrer. Dans le Bal de la Reine, les dames de haut parage sont rassemblées, et ser Ilyn Payne se tient dans l'ombre avec l'épée de son père. Cersei, en robe blanche, y donne un banquet et explique à Sansa qu'elle ne compte pas sur la loyauté de ses gardes si la bataille est perdue. Elle raille la croyance de Sansa dans les véritables chevaliers.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "elle chantait avec la ville entière"},
-  {"place_id": "septuaire-du-donjon-rouge", "name": "le septuaire", "role": "principal", "precision": "exacte", "quote": "Sansa se dirigea vers le septuaire."},
-  {"place_id": "grand-septuaire-de-baelor", "name": "Grand Septuaire de Baelor", "role": "mentionné", "precision": "exacte", "quote": "dans le Grand Septuaire de Baelor, sur la colline de Visenya"},
-  {"place_id": "citadelle-de-maegor", "name": "citadelle de Maegor", "role": "destination", "precision": "exacte", "quote": "pressa le pas vers la citadelle de Maegor, château-dans-le-château"},
-  {"place_id": "nera", "name": "la Néra", "role": "mentionné", "precision": "exacte", "quote": "mon Stannis d’oncle ne traversera jamais la Néra"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "Mère le lui avait enseigné, voilà bien bien longtemps, à Winterfell."}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "elle chantait avec la ville entière"
+  },
+  {
+   "place_id": "septuaire-du-donjon-rouge",
+   "name": "le septuaire",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Sansa se dirigea vers le septuaire."
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "Grand Septuaire de Baelor",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans le Grand Septuaire de Baelor, sur la colline de Visenya"
+  },
+  {
+   "place_id": "citadelle-de-maegor",
+   "name": "citadelle de Maegor",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "pressa le pas vers la citadelle de Maegor, château-dans-le-château"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "mon Stannis d’oncle ne traversera jamais la Néra"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Mère le lui avait enseigné, voilà bien bien longtemps, à Winterfell."
+  }
  ],
- "movement": {"character": "sansa-stark", "from": "septuaire-du-donjon-rouge", "to": "citadelle-de-maegor", "note": "Sansa quitte le septuaire pour rejoindre les dames réunies dans la citadelle."},
+ "movement": {
+  "character": "sansa-stark",
+  "from": "septuaire-du-donjon-rouge",
+  "to": "citadelle-de-maegor",
+  "note": "Sansa quitte le septuaire pour rejoindre les dames réunies dans la citadelle."
+ },
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, fiancée de Joffrey"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "roi, part à la bataille"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": true, "role": "oncle de Joffrey, part à la bataille"},
-  {"id": "meryn", "name": "ser Meryn Trant", "present": true, "role": "tient le cheval de Joffrey"},
-  {"id": "mandon-moore", "name": "ser Mandon Moore", "present": true, "role": "escorte Joffrey et Tyrion"},
-  {"id": "osmund-potaunoir", "name": "ser Osmund", "present": true, "role": "membre de la Garde, escorte Joffrey"},
-  {"id": "osfryd-potaunoir", "name": "Osfryd Potaunoir", "present": true, "role": "capitaine de la nouvelle garde rouge de Cersei"},
-  {"id": "ilyn-payne", "name": "ser Ilyn Payne", "present": true, "role": "justice du roi, posté dans la salle"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine régente"},
-  {"id": "lady-tanda", "name": "lady Tanda", "present": true, "role": "mère de Lollys et de Falyse"},
-  {"id": "falyse", "name": "Falyse", "present": true, "role": "fille de lady Tanda, arrivée de Castelfoyer"},
-  {"id": "lollys", "name": "Lollys", "present": true, "role": "fille de lady Tanda, terrifiée"},
-  {"id": "shae", "name": "Shae", "present": true, "role": "camériste de Lollys"},
-  {"id": "septon-du-septuaire", "name": "le septon", "present": true, "role": "dirige la prière pour Joffrey"},
-  {"id": "intendant-du-roi", "name": "l'intendant royal", "present": true, "role": "annonce Cersei"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "Sansa prie pour lui"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "ennemi attendu devant la ville"},
-  {"id": "tommen-baratheon", "name": "Tommen", "present": false, "role": "déjà éloigné de Port-Réal"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère de Sansa"},
-  {"id": "manteaux-d-or", "name": "les manteaux d'or", "present": true, "role": "suivent le roi", "kind": "groupe"},
-  {"id": "gardes-lannister", "name": "les gardes en manteau rouge", "present": true, "role": "gardent la citadelle", "kind": "groupe"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, fiancée de Joffrey"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "roi, part à la bataille"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": true,
+   "role": "oncle de Joffrey, part à la bataille"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn Trant",
+   "present": true,
+   "role": "tient le cheval de Joffrey"
+  },
+  {
+   "id": "mandon-moore",
+   "name": "ser Mandon Moore",
+   "present": true,
+   "role": "escorte Joffrey et Tyrion"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund",
+   "present": true,
+   "role": "membre de la Garde, escorte Joffrey"
+  },
+  {
+   "id": "osfryd-potaunoir",
+   "name": "Osfryd Potaunoir",
+   "present": true,
+   "role": "capitaine de la nouvelle garde rouge de Cersei"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn Payne",
+   "present": true,
+   "role": "justice du roi, posté dans la salle"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine régente"
+  },
+  {
+   "id": "lady-tanda",
+   "name": "lady Tanda",
+   "present": true,
+   "role": "mère de Lollys et de Falyse"
+  },
+  {
+   "id": "fallys",
+   "name": "Falyse",
+   "present": true,
+   "role": "fille de lady Tanda, arrivée de Castelfoyer"
+  },
+  {
+   "id": "lollys",
+   "name": "Lollys",
+   "present": true,
+   "role": "fille de lady Tanda, terrifiée"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": true,
+   "role": "camériste de Lollys"
+  },
+  {
+   "id": "septon-du-septuaire",
+   "name": "le septon",
+   "present": true,
+   "role": "dirige la prière pour Joffrey"
+  },
+  {
+   "id": "intendant-du-roi",
+   "name": "l'intendant royal",
+   "present": true,
+   "role": "annonce Cersei"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "Sansa prie pour lui"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "ennemi attendu devant la ville"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": false,
+   "role": "déjà éloigné de Port-Réal"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère de Sansa"
+  },
+  {
+   "id": "manteaux-d-or",
+   "name": "les manteaux d'or",
+   "present": true,
+   "role": "suivent le roi",
+   "kind": "groupe"
+  },
+  {
+   "id": "gardes-lannister",
+   "name": "les gardes en manteau rouge",
+   "present": true,
+   "role": "gardent la citadelle",
+   "kind": "groupe"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "relation", "text": "Elle déteste Joffrey et souhaite qu'il échoue ; elle fait semblant d'embrasser sa nouvelle épée.", "quote": "Faites que se brise sa lame et que vole en éclats son écu"},
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle prie pour les vivants comme pour les morts, dont ses frères et sœurs, ses parents, Jon, ser Dontos, et même Tyrion et le Limier, qui l'a préservée.", "quote": "il ne m’en a pas moins préservée"},
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle occupe la place d'honneur à la droite de la reine en tant que fiancée de Joffrey.", "quote": "En sa qualité de fiancée de Joffrey, Sansa occupait la place d’honneur"},
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle croit que le Limier, malgré sa brutalité, ne tolérerait pas qu'on la touche.", "quote": "Sandor Clegane ne tolérerait pas que l’on touche à elle"},
-  {"subject": "joffrey", "type": "trait", "text": "Il porte une armure émaillée d'écarlate et un heaume en forme de lion d'or. Sa nouvelle épée s'appelle Mangecœur, à pommeau de rubis dans une gueule de lion ; la précédente, Dent-de-Lion, a été jetée à la rivière par Arya.", "quote": "Ma nouvelle épée, Mangecœur."},
-  {"subject": "joffrey", "type": "statut", "text": "Il part à la bataille escorté de trois membres de sa Garde et commande les Trois Putes ; il compte laisser Stannis à son oncle et ne croit pas qu'il franchira la Néra.", "quote": "Je commanderai toutefois les Trois Putes."},
-  {"subject": "joffrey", "type": "trait", "text": "Il menace de s'occuper de Robb, un homme plus âgé que lui, après avoir réglé le compte de son oncle Stannis.", "quote": "Je réglerai son compte à votre frère quand j’en aurai fini avec mon traître d’oncle."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Il part à la bataille sur un étalon pourpre, avec une hache de guerre sous son écu, flanqué de ser Mandon Moore.", "quote": "Le Lutin montait un étalon pourpre"},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Il avait demandé à Sansa de rejoindre les dames à la citadelle de Maegor et regrette de ne pas l'avoir envoyée avec Tommen ; il prévient que la journée peut tout bouleverser, pour elle comme pour les Lannister.", "quote": "Ce jour peut tout bouleverser."},
-  {"subject": "meryn", "type": "statut", "text": "Il tient le cheval de Joffrey et fait partie de sa Garde.", "quote": "Ser Meryn Trant maintenait le bai sang qu’allait enfourcher Joffrey."},
-  {"subject": "osmund-potaunoir", "type": "statut", "text": "Il fait partie de la Garde de Joffrey et l'accompagne à la bataille.", "quote": "Trois d’entre eux l’accompagnaient"},
-  {"subject": "osfryd-potaunoir", "type": "statut", "text": "Promu capitaine de la nouvelle garde rouge de Cersei, il laisse entendre que la reine aura besoin de ser Ilyn avant la nuit.", "quote": "Sa Grâce s’attend à en avoir besoin avant la fin de la nuit."},
-  {"subject": "ilyn-payne", "type": "trait", "text": "Visage émacié et marqué par la vérole, il se tient dans l'ombre avec Glace, l'épée du père de Sansa, posée devant lui.", "quote": "l’épée de Père, Glace"},
-  {"subject": "ilyn-payne", "type": "statut", "text": "Justice du roi, ancien chevalier, il est posté près des portes verrouillées pour défendre la reine ; Sansa se demande de qui Cersei veut la tête.", "quote": "De qui veut-elle donc la tête ?"},
-  {"subject": "cersei-lannister", "type": "statut", "text": "Annoncée comme reine régente et Protecteur du royaume, elle préside le banquet dans la citadelle de Maegor, en robe blanche.", "quote": "reine régente et Protecteur du royaume"},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Elle ne fait aucune confiance aux gardes en manteaux rouges, qui pilleraient la ville et s'enfuiraient en cas de défaite, et raille la croyance de Sansa dans les véritables chevaliers.", "quote": "Les reîtres loyaux sont aussi rares que les putains vierges."},
-  {"subject": "cersei-lannister", "type": "relation", "text": "Elle remarque la pâleur de Sansa et l'attribue à sa floraison.", "quote": "C’est votre floraison qui se poursuit ?"},
-  {"subject": "lady-tanda", "type": "relation", "text": "Mère de Falyse et de Lollys, elle s'excuse auprès de Sansa pour sa fille, dite souffrante.", "quote": "Veuillez pardonner à ma fille, elle est souffrante."},
-  {"subject": "falyse", "type": "événement", "text": "Elle est arrivée la veille de Castelfoyer avec un petit contingent de soldats et force sa sœur à entrer dans la citadelle.", "quote": "Arrivée la veille de Castelfoyer avec un petit contingent de soldats"},
-  {"subject": "lollys", "type": "trait", "text": "Aux yeux marron sombre, elle répète en pleurant qu'elle ne veut pas entrer ; elle est enceinte, et son état fait jaser.", "quote": "L’état de Lollys défrayait les cancans."},
-  {"subject": "shae", "type": "relation", "text": "Jolie fille mince, brune et aux cheveux courts, elle sert de camériste à Lollys et aide à la faire entrer.", "quote": "Aide-moi, Shae."},
-  {"subject": "gardes-lannister", "type": "trait", "text": "Les factionnaires de la citadelle portent le manteau et le heaume Lannister mais ne sont, aux yeux de Sansa, que de vulgaires reîtres.", "quote": "ils n’étaient, sous la défroque Lannister, au su de Sansa, que de vulgaires reîtres"},
-  {"subject": "septon-du-septuaire", "type": "événement", "text": "Il prie les dieux de protéger le roi et d'insuffler force et bravoure à Joffrey.", "quote": "défendre et protéger Sa noble et légitime Majesté le roi"}
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Elle déteste Joffrey et souhaite qu'il échoue ; elle fait semblant d'embrasser sa nouvelle épée.",
+   "quote": "Faites que se brise sa lame et que vole en éclats son écu"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle prie pour les vivants comme pour les morts, dont ses frères et sœurs, ses parents, Jon, ser Dontos, et même Tyrion et le Limier, qui l'a préservée.",
+   "quote": "il ne m’en a pas moins préservée"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle occupe la place d'honneur à la droite de la reine en tant que fiancée de Joffrey.",
+   "quote": "En sa qualité de fiancée de Joffrey, Sansa occupait la place d’honneur"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle croit que le Limier, malgré sa brutalité, ne tolérerait pas qu'on la touche.",
+   "quote": "Sandor Clegane ne tolérerait pas que l’on touche à elle"
+  },
+  {
+   "subject": "joffrey",
+   "type": "trait",
+   "text": "Il porte une armure émaillée d'écarlate et un heaume en forme de lion d'or. Sa nouvelle épée s'appelle Mangecœur, à pommeau de rubis dans une gueule de lion ; la précédente, Dent-de-Lion, a été jetée à la rivière par Arya.",
+   "quote": "Ma nouvelle épée, Mangecœur."
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Il part à la bataille escorté de trois membres de sa Garde et commande les Trois Putes ; il compte laisser Stannis à son oncle et ne croit pas qu'il franchira la Néra.",
+   "quote": "Je commanderai toutefois les Trois Putes."
+  },
+  {
+   "subject": "joffrey",
+   "type": "trait",
+   "text": "Il menace de s'occuper de Robb, un homme plus âgé que lui, après avoir réglé le compte de son oncle Stannis.",
+   "quote": "Je réglerai son compte à votre frère quand j’en aurai fini avec mon traître d’oncle."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Il part à la bataille sur un étalon pourpre, avec une hache de guerre sous son écu, flanqué de ser Mandon Moore.",
+   "quote": "Le Lutin montait un étalon pourpre"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Il avait demandé à Sansa de rejoindre les dames à la citadelle de Maegor et regrette de ne pas l'avoir envoyée avec Tommen ; il prévient que la journée peut tout bouleverser, pour elle comme pour les Lannister.",
+   "quote": "Ce jour peut tout bouleverser."
+  },
+  {
+   "subject": "meryn",
+   "type": "statut",
+   "text": "Il tient le cheval de Joffrey et fait partie de sa Garde.",
+   "quote": "Ser Meryn Trant maintenait le bai sang qu’allait enfourcher Joffrey."
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "statut",
+   "text": "Il fait partie de la Garde de Joffrey et l'accompagne à la bataille.",
+   "quote": "Trois d’entre eux l’accompagnaient"
+  },
+  {
+   "subject": "osfryd-potaunoir",
+   "type": "statut",
+   "text": "Promu capitaine de la nouvelle garde rouge de Cersei, il laisse entendre que la reine aura besoin de ser Ilyn avant la nuit.",
+   "quote": "Sa Grâce s’attend à en avoir besoin avant la fin de la nuit."
+  },
+  {
+   "subject": "ilyn-payne",
+   "type": "trait",
+   "text": "Visage émacié et marqué par la vérole, il se tient dans l'ombre avec Glace, l'épée du père de Sansa, posée devant lui.",
+   "quote": "l’épée de Père, Glace"
+  },
+  {
+   "subject": "ilyn-payne",
+   "type": "statut",
+   "text": "Justice du roi, ancien chevalier, il est posté près des portes verrouillées pour défendre la reine ; Sansa se demande de qui Cersei veut la tête.",
+   "quote": "De qui veut-elle donc la tête ?"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Annoncée comme reine régente et Protecteur du royaume, elle préside le banquet dans la citadelle de Maegor, en robe blanche.",
+   "quote": "reine régente et Protecteur du royaume"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Elle ne fait aucune confiance aux gardes en manteaux rouges, qui pilleraient la ville et s'enfuiraient en cas de défaite, et raille la croyance de Sansa dans les véritables chevaliers.",
+   "quote": "Les reîtres loyaux sont aussi rares que les putains vierges."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "relation",
+   "text": "Elle remarque la pâleur de Sansa et l'attribue à sa floraison.",
+   "quote": "C’est votre floraison qui se poursuit ?"
+  },
+  {
+   "subject": "lady-tanda",
+   "type": "relation",
+   "text": "Mère de Falyse et de Lollys, elle s'excuse auprès de Sansa pour sa fille, dite souffrante.",
+   "quote": "Veuillez pardonner à ma fille, elle est souffrante."
+  },
+  {
+   "subject": "fallys",
+   "type": "événement",
+   "text": "Elle est arrivée la veille de Castelfoyer avec un petit contingent de soldats et force sa sœur à entrer dans la citadelle.",
+   "quote": "Arrivée la veille de Castelfoyer avec un petit contingent de soldats"
+  },
+  {
+   "subject": "lollys",
+   "type": "trait",
+   "text": "Aux yeux marron sombre, elle répète en pleurant qu'elle ne veut pas entrer ; elle est enceinte, et son état fait jaser.",
+   "quote": "L’état de Lollys défrayait les cancans."
+  },
+  {
+   "subject": "shae",
+   "type": "relation",
+   "text": "Jolie fille mince, brune et aux cheveux courts, elle sert de camériste à Lollys et aide à la faire entrer.",
+   "quote": "Aide-moi, Shae."
+  },
+  {
+   "subject": "gardes-lannister",
+   "type": "trait",
+   "text": "Les factionnaires de la citadelle portent le manteau et le heaume Lannister mais ne sont, aux yeux de Sansa, que de vulgaires reîtres.",
+   "quote": "ils n’étaient, sous la défroque Lannister, au su de Sansa, que de vulgaires reîtres"
+  },
+  {
+   "subject": "septon-du-septuaire",
+   "type": "événement",
+   "text": "Il prie les dieux de protéger le roi et d'insuffler force et bravoure à Joffrey.",
+   "quote": "défendre et protéger Sa noble et légitime Majesté le roi"
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Joffrey et son cheval portent un lion d'or sur leur heaume, et le pommeau de son épée est une gueule de lion.", "quote": "cheval et cavalier étaient tous deux coiffés d’un lion d’or"},
-  {"id": "stark", "fact": "Glace, l'épée du père de Sansa, est aux mains de ser Ilyn Payne.", "quote": "l’épée de Père, Glace"}
+  {
+   "id": "lannister",
+   "fact": "Joffrey et son cheval portent un lion d'or sur leur heaume, et le pommeau de son épée est une gueule de lion.",
+   "quote": "cheval et cavalier étaient tous deux coiffés d’un lion d’or"
+  },
+  {
+   "id": "stark",
+   "fact": "Glace, l'épée du père de Sansa, est aux mains de ser Ilyn Payne.",
+   "quote": "l’épée de Père, Glace"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Robb est le frère de Sansa.",
+   "quote": "Je réglerai son compte à votre frère quand j’en aurai fini avec mon traître d’oncle."
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "sansa-stark",
+   "text": "Sansa est la fiancée de Joffrey.",
+   "quote": "En sa qualité de fiancée de Joffrey, Sansa occupait la place d’honneur"
+  },
+  {
+   "a": "lady-tanda",
+   "rel": "parent",
+   "b": "lollys",
+   "text": "Lollys est la fille de lady Tanda.",
+   "quote": "Veuillez pardonner à ma fille, elle est souffrante."
+  },
+  {
+   "a": "lady-tanda",
+   "rel": "parent",
+   "b": "fallys",
+   "text": "Falyse est la fille de lady Tanda.",
+   "quote": "Veuillez pardonner à ma fille, elle est souffrante."
+  },
+  {
+   "a": "fallys",
+   "rel": "fratrie",
+   "b": "lollys",
+   "text": "Falyse est la sœur de Lollys.",
+   "quote": "Arrivée la veille de Castelfoyer avec un petit contingent de soldats"
+  }
+ ]
 }

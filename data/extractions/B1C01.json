@@ -268,5 +268,39 @@
    "text": "Eddard Stark est seigneur de Winterfell et gouverneur du Nord.",
    "quote": "moi, seigneur de Winterfell et gouverneur du Nord"
   }
- ]
+ ],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "jon-snow",
+   "note": "bâtard",
+   "text": "Jon est le fils bâtard d'Eddard.",
+   "quote": "Flanqué de Jon le bâtard et de Robb"
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "note": "demi",
+   "text": "Jon est le demi-frère de Robb.",
+   "quote": "Flanqué de Jon le bâtard et de Robb"
+  },
+  {
+   "a": "jon-snow",
+   "rel": "fratrie",
+   "b": "bran-stark",
+   "note": "demi",
+   "text": "Jon est le demi-frère de Bran.",
+   "quote": "Flanqué de Jon le bâtard et de Robb"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "rickon-stark",
+   "text": "Rickon est le dernier-né d'Eddard.",
+   "quote": "vous avez cinq enfants légitimes : trois garçons, deux files"
+  }
+ ],
+ "identity_links": []
 }

@@ -7,71 +7,375 @@
  "summary_short": "Sam marche épuisé dans la neige avec les rescapés du Poing et se remémore la nuit où les morts ont attaqué le camp. Grenn et P'tit Paul l'aident, puis Sam tue un Autre avec son poignard de verredragon.",
  "summary": "Sam, à bout de forces, marche dans la neige avec les survivants de la Garde de Nuit qui ont fui le Poing des Premiers Hommes. Il se rappelle que Mormont lui avait ordonné d'envoyer des corbeaux en cas d'attaque et qu'il avait rédigé ses messages à l'avance. La nuit de l'attaque, les cors ont sonné trois fois, et des créatures mortes sont montées à l'assaut du camp malgré les flèches enflammées. Mormont a ordonné de percer vers le sud, et Sam a franchi l'enceinte à cheval au cœur du fer de lance. Il a ouvert les cages en pensant avoir envoyé ses messages, puis a constaté qu'aucun n'était parti. Dans sa fatigue, il se couche dans la neige, mais Grenn le force à se relever, et P'tit Paul le porte. Quand les torches de l'arrière-garde disparaissent, un Autre apparaît, tue P'tit Paul, et Sam le tue d'un coup de poignard de verredragon. Grenn et lui repartent vers l'est pour rattraper Mormont.",
  "locations": [
-  {"place_id": "poing-des-premiers-hommes", "name": "le Poing des Premiers Hommes", "role": "souvenir", "precision": "exacte", "quote": "Le dernier soir avant le départ du Mur"},
-  {"place_id": "au-dela-du-mur", "name": "la forêt au-delà du Mur", "role": "principal", "precision": "zone", "quote": "quelque part au-delà de l'orée du monde"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "destination", "precision": "exacte", "quote": "Ils sont en train de regagner le Mur."},
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "mentionné", "precision": "exacte", "quote": "l'un à Châteaunoir, l'autre à Tour Ombreuse"},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "l'autre à Tour Ombreuse"},
-  {"place_id": "corcolline", "name": "Corcolline", "role": "mentionné", "precision": "exacte", "quote": "dans le manoir de Corcolline"},
-  {"place_id": "fortin-de-craster", "name": "chez Craster", "role": "souvenir", "precision": "exacte", "quote": "cette fille, Vère, chez Craster"},
-  {"place_id": "col-museux", "name": "le col Museux", "role": "souvenir", "precision": "zone", "quote": "voilà que Jon était parti se perdre au col Museux avec Qhorin Mimain"}
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Le dernier soir avant le départ du Mur"
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "la forêt au-delà du Mur",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "quelque part au-delà de l'orée du monde"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Ils sont en train de regagner le Mur."
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "l'un à Châteaunoir, l'autre à Tour Ombreuse"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "l'autre à Tour Ombreuse"
+  },
+  {
+   "place_id": "corcolline",
+   "name": "Corcolline",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans le manoir de Corcolline"
+  },
+  {
+   "place_id": "fortin-de-craster",
+   "name": "chez Craster",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "cette fille, Vère, chez Craster"
+  },
+  {
+   "place_id": "col-museux",
+   "name": "le col Museux",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "voilà que Jon était parti se perdre au col Museux avec Qhorin Mimain"
+  }
  ],
- "movement": {"character": "samwell-tarly", "from": "poing-des-premiers-hommes", "to": "le-mur", "note": "Fuit le Poing vers le sud et le Mur avec les rescapés ; Grenn et lui repartent vers l'est."},
+ "movement": {
+  "character": "samwell-tarly",
+  "from": "poing-des-premiers-hommes",
+  "to": "le-mur",
+  "note": "Fuit le Poing vers le sud et le Mur avec les rescapés ; Grenn et lui repartent vers l'est."
+ },
  "characters": [
-  {"id": "samwell-tarly", "name": "Sam", "present": true, "role": "POV, rescapé épuisé"},
-  {"id": "grenn", "name": "Grenn", "present": true, "role": "ami de Sam, le force à marcher"},
-  {"id": "p-tit-paul", "name": "P'tit Paul", "present": true, "role": "colosse qui porte Sam, tué par l'Autre"},
-  {"id": "les-autres", "name": "l'Autre", "present": true, "role": "créature pâle à l'épée de glace, tuée par Sam"},
-  {"id": "eddison-tallett", "name": "Edd-la-Douleur", "present": false, "role": "frère noir, retrouve Sam"},
-  {"id": "mormont", "name": "le lord Commandant", "present": false, "role": "organise la sortie du Poing"},
-  {"id": "corbeau-de-mormont", "name": "le corbeau de Mormont", "present": false, "role": "oiseau parlant de Mormont"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": false, "role": "vieux mestre aveugle, évoqué"},
-  {"id": "chett", "name": "Chett", "present": false, "role": "adjoint de mestre Aemon, gardien des chiens"},
-  {"id": "thoren-petibois", "name": "Thoren Petibois", "present": false, "role": "officier, tué par l'ours mort"},
-  {"id": "ottyn-wythers", "name": "ser Ottyn Wythers", "present": false, "role": "vieux chevalier frappé par un cheval"},
-  {"id": "mallador-locke", "name": "ser Mallador Locke", "present": false, "role": "chevalier à cheval pendant la défense"},
-  {"id": "blane", "name": "Blane", "present": false, "role": "patrouilleur qui commande les archers de Tour Ombreuse"},
-  {"id": "dywen", "name": "Dywen", "present": false, "role": "forestier qui a sauvé des chevaux de bât"},
-  {"id": "maslyn", "name": "Maslyn", "present": false, "role": "tué par la créature, souvenir"},
-  {"id": "randyll-tarly", "name": "lord Randyll", "present": false, "role": "père de Sam"},
-  {"id": "dickon", "name": "Dickon", "present": false, "role": "frère de Sam, héritier"},
-  {"id": "jon-snow", "name": "Jon", "present": false, "role": "ami de Sam, qu'il croit mort"},
-  {"id": "pyp", "name": "Pyp", "present": false, "role": "ami évoqué par Sam"},
-  {"id": "alliser-thorne", "name": "ser Alliser", "present": false, "role": "maître d'armes évoqué"},
-  {"id": "rast", "name": "Rast", "present": false, "role": "évoqué"},
-  {"id": "vere", "name": "Vère", "present": false, "role": "jeune femme de chez Craster, évoquée"}
+  {
+   "id": "samwell-tarly",
+   "name": "Sam",
+   "present": true,
+   "role": "POV, rescapé épuisé"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "ami de Sam, le force à marcher"
+  },
+  {
+   "id": "p-tit-paul",
+   "name": "P'tit Paul",
+   "present": true,
+   "role": "colosse qui porte Sam, tué par l'Autre"
+  },
+  {
+   "id": "les-autres",
+   "name": "l'Autre",
+   "present": true,
+   "role": "créature pâle à l'épée de glace, tuée par Sam"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Edd-la-Douleur",
+   "present": false,
+   "role": "frère noir, retrouve Sam"
+  },
+  {
+   "id": "mormont",
+   "name": "le lord Commandant",
+   "present": false,
+   "role": "organise la sortie du Poing"
+  },
+  {
+   "id": "corbeau-de-mormont",
+   "name": "le corbeau de Mormont",
+   "present": false,
+   "role": "oiseau parlant de Mormont"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "vieux mestre aveugle, évoqué"
+  },
+  {
+   "id": "chett",
+   "name": "Chett",
+   "present": false,
+   "role": "adjoint de mestre Aemon, gardien des chiens"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "Thoren Petibois",
+   "present": false,
+   "role": "officier, tué par l'ours mort"
+  },
+  {
+   "id": "ottyn-wythers",
+   "name": "ser Ottyn Wythers",
+   "present": false,
+   "role": "vieux chevalier frappé par un cheval"
+  },
+  {
+   "id": "mallador-locke",
+   "name": "ser Mallador Locke",
+   "present": false,
+   "role": "chevalier à cheval pendant la défense"
+  },
+  {
+   "id": "blane",
+   "name": "Blane",
+   "present": false,
+   "role": "patrouilleur qui commande les archers de Tour Ombreuse"
+  },
+  {
+   "id": "dywen",
+   "name": "Dywen",
+   "present": false,
+   "role": "forestier qui a sauvé des chevaux de bât"
+  },
+  {
+   "id": "maslyn",
+   "name": "Maslyn",
+   "present": false,
+   "role": "tué par la créature, souvenir"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Randyll",
+   "present": false,
+   "role": "père de Sam"
+  },
+  {
+   "id": "dickon",
+   "name": "Dickon",
+   "present": false,
+   "role": "frère de Sam, héritier"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "ami de Sam, qu'il croit mort"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": false,
+   "role": "ami évoqué par Sam"
+  },
+  {
+   "id": "alliser-thorne",
+   "name": "ser Alliser",
+   "present": false,
+   "role": "maître d'armes évoqué"
+  },
+  {
+   "id": "rast",
+   "name": "Rast",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "vere",
+   "name": "Vère",
+   "present": false,
+   "role": "jeune femme de chez Craster, évoquée"
+  }
  ],
  "facts": [
-  {"subject": "samwell-tarly", "type": "statut", "text": "Il marche à bout de forces dans la neige avec les rescapés du Poing, chargé de vêtements et de maille ; il a perdu son épée mais porte le poignard de verredragon offert par Jon.", "quote": "L'épée, il l'avait perdue sur le Poing"},
-  {"subject": "samwell-tarly", "type": "statut", "text": "Il était chargé des corbeaux de l'expédition en raison de l'âge et de la cécité de mestre Aemon, et Mormont lui avait ordonné d'écrire lui-même des messages à envoyer à Châteaunoir et Tour Ombreuse en cas d'attaque.", "quote": "Écris-le toi-même et envoie deux corbeaux, l'un à Châteaunoir, l'autre à Tour Ombreuse."},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Lors de l'attaque, il lâche les corbeaux sans qu'aucun message ne parte, et réalise ensuite son oubli.", "quote": "aucun de ses messages n'avait pris l'air"},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Il franchit l'enceinte du Poing à cheval au cœur du fer de lance de Mormont et fuit vers le sud.", "quote": "sa monture l'enleva par-dessus"},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Il tue un Autre d'un coup de poignard de verredragon en pleine gorge.", "quote": "du poignard de verredragon planté dans sa gorge"},
-  {"subject": "samwell-tarly", "type": "relation", "text": "Il craint d'être un lâche, comme son père le disait ; lord Randyll l'a envoyé au Mur et a destiné ses titres et l'épée Corvenin à Dickon.", "quote": "peu tenté d'avoir pareille crevure pour héritier"},
-  {"subject": "samwell-tarly", "type": "rumeur", "text": "Sam croit que Jon est très probablement mort au col Museux avec Qhorin Mimain.", "quote": "voilà qu'il était très probablement mort"},
-  {"subject": "grenn", "type": "relation", "text": "Il force Sam à se relever en le battant, puis le fait porter par P'tit Paul ; il ramasse le poignard de verredragon.", "quote": "De- bout ! »"},
-  {"subject": "grenn", "type": "trait", "text": "Râblé et robuste, surnommé Aurochs par ser Alliser ; barbe brune givrée.", "quote": "aussi ser Alliser l'avait-il surnommé « Aurochs »"},
-  {"subject": "p-tit-paul", "type": "événement", "text": "Il porte Sam sur son dos, voulant un corbeau en échange, puis est empalé par l'épée de l'Autre.", "quote": "J' peux pus t' porter. J'voudrais ben, j' peux pus."},
-  {"subject": "p-tit-paul", "type": "trait", "text": "Colosse à la large face bestiale, qui dit avoir porté un veau plus lourd que Sam.", "quote": "Des fois qu' j'ai porté un veau qu'était plus lourd qu' ça."},
-  {"subject": "eddison-tallett", "type": "événement", "text": "Il porte une bannière noire pendant la sortie du Poing et retrouve Sam après sa chute.", "quote": "aurais-tu la bonté de me réveiller, je te prie ?"},
-  {"subject": "mormont", "type": "événement", "text": "Il ordonne de tirer des flèches enflammées, puis de former un coin pour percer vers le sud et l'est, puis organise la marche des rescapés avec des porteurs de torches.", "quote": "En fer de lance ! rugit-il."},
-  {"subject": "mormont", "type": "statut", "text": "Il a retiré leurs montures aux valides pour les donner aux blessés et réparti les vivres, l'huile et les torches sur plusieurs chevaux.", "quote": "Il retira leurs montures aux valides pour les donner aux blessés"},
-  {"subject": "thoren-petibois", "type": "événement", "text": "Il charge l'ours mort d'une épée enflammée et lui tranche presque la tête, mais l'ours lui prend la sienne.", "quote": "Et puis l'ours s'empara de la sienne."},
-  {"subject": "ottyn-wythers", "type": "événement", "text": "Il est frappé au visage par un cheval sans cavalier pendant la bataille.", "quote": "un cheval sans cavalier lui décocha au passage une ruade en pleine figure"},
-  {"subject": "blane", "type": "statut", "text": "Patrouilleur de Tour Ombreuse qui commande vingt archers sur le mur du Poing.", "quote": "des types de Tour Ombreuse commandés par un patrouilleur du nom de Blane"},
-  {"subject": "dywen", "type": "événement", "text": "Il a sauvé cinq chevaux de bât chargés de vivres, d'huile et de torches, dont trois ont survécu.", "quote": "Dywen s'était débrouillé pour emmener, lourdement chargés de vivres, d'huile et de torches, cinq chevaux de bât"},
-  {"subject": "maslyn", "type": "événement", "text": "Il a été tué par une créature qui lui a presque arraché la tête, alors qu'il demandait pitié.", "quote": "lui avait quasiment arraché la tête"},
-  {"subject": "les-autres", "type": "trait", "text": "L'Autre est une silhouette d'une blancheur laiteuse, svelte, à armure mouvante et épée à lueur bleuâtre, qui chevauche un cheval mort éventré ; ses pas n'entament pas la neige.", "quote": "Svelte comme une lame, il était, et d'une blancheur laiteuse."},
-  {"subject": "les-autres", "type": "événement", "text": "Il tue P'tit Paul, puis meurt sous le poignard de verredragon : sa chair se dissout en brume, ses os fondent, et ses mains fument au contact de l'obsidienne.", "quote": "ils se mirent à fumer"},
-  {"subject": "les-autres", "type": "trait", "text": "Les morts qui ont attaqué le Poing avaient des yeux bleu vif ; l'un d'eux était un ours écorché mort.", "quote": "L'ours était mort, écorché, livide, en putréfaction"}
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Il marche à bout de forces dans la neige avec les rescapés du Poing, chargé de vêtements et de maille ; il a perdu son épée mais porte le poignard de verredragon offert par Jon.",
+   "quote": "L'épée, il l'avait perdue sur le Poing"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Il était chargé des corbeaux de l'expédition en raison de l'âge et de la cécité de mestre Aemon, et Mormont lui avait ordonné d'écrire lui-même des messages à envoyer à Châteaunoir et Tour Ombreuse en cas d'attaque.",
+   "quote": "Écris-le toi-même et envoie deux corbeaux, l'un à Châteaunoir, l'autre à Tour Ombreuse."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Lors de l'attaque, il lâche les corbeaux sans qu'aucun message ne parte, et réalise ensuite son oubli.",
+   "quote": "aucun de ses messages n'avait pris l'air"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Il franchit l'enceinte du Poing à cheval au cœur du fer de lance de Mormont et fuit vers le sud.",
+   "quote": "sa monture l'enleva par-dessus"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Il tue un Autre d'un coup de poignard de verredragon en pleine gorge.",
+   "quote": "du poignard de verredragon planté dans sa gorge"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "relation",
+   "text": "Il craint d'être un lâche, comme son père le disait ; lord Randyll l'a envoyé au Mur et a destiné ses titres et l'épée Corvenin à Dickon.",
+   "quote": "peu tenté d'avoir pareille crevure pour héritier"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "rumeur",
+   "text": "Sam croit que Jon est très probablement mort au col Museux avec Qhorin Mimain.",
+   "quote": "voilà qu'il était très probablement mort"
+  },
+  {
+   "subject": "grenn",
+   "type": "relation",
+   "text": "Il force Sam à se relever en le battant, puis le fait porter par P'tit Paul ; il ramasse le poignard de verredragon.",
+   "quote": "De- bout ! »"
+  },
+  {
+   "subject": "grenn",
+   "type": "trait",
+   "text": "Râblé et robuste, surnommé Aurochs par ser Alliser ; barbe brune givrée.",
+   "quote": "aussi ser Alliser l'avait-il surnommé « Aurochs »"
+  },
+  {
+   "subject": "p-tit-paul",
+   "type": "événement",
+   "text": "Il porte Sam sur son dos, voulant un corbeau en échange, puis est empalé par l'épée de l'Autre.",
+   "quote": "J' peux pus t' porter. J'voudrais ben, j' peux pus."
+  },
+  {
+   "subject": "p-tit-paul",
+   "type": "trait",
+   "text": "Colosse à la large face bestiale, qui dit avoir porté un veau plus lourd que Sam.",
+   "quote": "Des fois qu' j'ai porté un veau qu'était plus lourd qu' ça."
+  },
+  {
+   "subject": "eddison-tallett",
+   "type": "événement",
+   "text": "Il porte une bannière noire pendant la sortie du Poing et retrouve Sam après sa chute.",
+   "quote": "aurais-tu la bonté de me réveiller, je te prie ?"
+  },
+  {
+   "subject": "mormont",
+   "type": "événement",
+   "text": "Il ordonne de tirer des flèches enflammées, puis de former un coin pour percer vers le sud et l'est, puis organise la marche des rescapés avec des porteurs de torches.",
+   "quote": "En fer de lance ! rugit-il."
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Il a retiré leurs montures aux valides pour les donner aux blessés et réparti les vivres, l'huile et les torches sur plusieurs chevaux.",
+   "quote": "Il retira leurs montures aux valides pour les donner aux blessés"
+  },
+  {
+   "subject": "thoren-petibois",
+   "type": "événement",
+   "text": "Il charge l'ours mort d'une épée enflammée et lui tranche presque la tête, mais l'ours lui prend la sienne.",
+   "quote": "Et puis l'ours s'empara de la sienne."
+  },
+  {
+   "subject": "ottyn-wythers",
+   "type": "événement",
+   "text": "Il est frappé au visage par un cheval sans cavalier pendant la bataille.",
+   "quote": "un cheval sans cavalier lui décocha au passage une ruade en pleine figure"
+  },
+  {
+   "subject": "blane",
+   "type": "statut",
+   "text": "Patrouilleur de Tour Ombreuse qui commande vingt archers sur le mur du Poing.",
+   "quote": "des types de Tour Ombreuse commandés par un patrouilleur du nom de Blane"
+  },
+  {
+   "subject": "dywen",
+   "type": "événement",
+   "text": "Il a sauvé cinq chevaux de bât chargés de vivres, d'huile et de torches, dont trois ont survécu.",
+   "quote": "Dywen s'était débrouillé pour emmener, lourdement chargés de vivres, d'huile et de torches, cinq chevaux de bât"
+  },
+  {
+   "subject": "maslyn",
+   "type": "événement",
+   "text": "Il a été tué par une créature qui lui a presque arraché la tête, alors qu'il demandait pitié.",
+   "quote": "lui avait quasiment arraché la tête"
+  },
+  {
+   "subject": "les-autres",
+   "type": "trait",
+   "text": "L'Autre est une silhouette d'une blancheur laiteuse, svelte, à armure mouvante et épée à lueur bleuâtre, qui chevauche un cheval mort éventré ; ses pas n'entament pas la neige.",
+   "quote": "Svelte comme une lame, il était, et d'une blancheur laiteuse."
+  },
+  {
+   "subject": "les-autres",
+   "type": "événement",
+   "text": "Il tue P'tit Paul, puis meurt sous le poignard de verredragon : sa chair se dissout en brume, ses os fondent, et ses mains fument au contact de l'obsidienne.",
+   "quote": "ils se mirent à fumer"
+  },
+  {
+   "subject": "les-autres",
+   "type": "trait",
+   "text": "Les morts qui ont attaqué le Poing avaient des yeux bleu vif ; l'un d'eux était un ours écorché mort.",
+   "quote": "L'ours était mort, écorché, livide, en putréfaction"
+  }
  ],
  "houses": [
-  {"id": "tarly", "fact": "Les sires de Corcolline portent depuis des siècles la grande épée Corvenin.", "quote": "la grande épée Corvenin que les sires de Corcolline portaient depuis des siècles", "seat": "corcolline"}
+  {
+   "id": "tarly",
+   "fact": "Les sires de Corcolline portent depuis des siècles la grande épée Corvenin.",
+   "quote": "la grande épée Corvenin que les sires de Corcolline portaient depuis des siècles",
+   "seat": "corcolline"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Le verredragon semble efficace contre les Autres, puisque l'obsidienne détruit l'Autre et fait fumer ses mains.", "subjects": ["les-autres", "samwell-tarly"], "evidence": ["B3C18"], "note": "Observation d'un seul cas."}
+  {
+   "text": "Le verredragon semble efficace contre les Autres, puisque l'obsidienne détruit l'Autre et fait fumer ses mains.",
+   "subjects": [
+    "les-autres",
+    "samwell-tarly"
+   ],
+   "evidence": [
+    "B3C18"
+   ],
+   "note": "Observation d'un seul cas."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "randyll-tarly",
+   "rel": "parent",
+   "b": "samwell-tarly",
+   "text": "Lord Randyll est le père de Sam.",
+   "quote": "peu tenté d'avoir pareille crevure pour héritier"
+  },
+  {
+   "a": "samwell-tarly",
+   "rel": "fratrie",
+   "b": "dickon",
+   "text": "Dickon est le frère de Sam.",
+   "quote": "peu tenté d'avoir pareille crevure pour héritier"
+  }
+ ]
 }

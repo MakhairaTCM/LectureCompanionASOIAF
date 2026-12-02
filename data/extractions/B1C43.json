@@ -1,83 +1,430 @@
 {
- "id": "B1C43", "book": 1, "chapter": 43, "pov": "Eddard", "pov_label": "Eddard",
+ "id": "B1C43",
+ "book": 1,
+ "chapter": 43,
+ "pov": "Eddard",
+ "pov_label": "Eddard",
  "summary_short": "Siégeant sur le Trône de Fer en l'absence du roi, Ned entend les rescapés de villages du Conflans incendiés par des cavaliers menés par un géant, que les chevaliers Tully identifient comme Gregor Clegane. Ned le condamne à mort et envoie lord Béric l'arrêter.",
  "summary": "Robert étant parti chasser au Bois-du-Roi, Ned tient audience à sa place sur le Trône de Fer. Trois chevaliers du Conflans amènent les survivants de Sherrer, dont les villages voisins ont été massacrés et brûlés par des cavaliers bien armés, sans bannières. Les témoins décrivent leur chef comme un colosse, et ser Marq Piper y reconnaît ser Gregor Clegane, homme de lord Tywin. Pycelle défend les Lannister et veut renvoyer l'affaire à lord Tywin ou au roi, mais Ned rappelle que toute justice relève du roi. Ned pense que Tywin cherche à pousser Edmure à disperser ses forces ou à rompre la paix du roi. Il refuse l'offre de ser Loras Tyrell, qu'il juge avide de vengeance. Il déchoit Gregor Clegane de ses titres et terres, le condamne à mort et charge lord Béric Dondarrion, avec Thoros de Myr et deux autres seigneurs, d'exécuter la sentence. Ser Robar Royce part avertir le roi. Varys fait remarquer à Ned qu'il a froissé à la fois les Tyrell et ser Ilyn Payne.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "note": "salle du Trône du Donjon Rouge", "quote": "Au Donjon Rouge, la sinistre salle du Trône ne prenait jour que par de longues meurtrières"},
-  {"place_id": "sherrer", "name": "Sherrer", "role": "mentionné", "precision": "exacte", "note": "village attaqué, d'où viennent les rescapés", "quote": "Voilà, dit-il, les seuls rescapés du fort de Sherrer, lord Eddard."},
-  {"place_id": "warbourg", "name": "Warbourg", "role": "mentionné", "precision": "exacte", "note": "village massacré", "quote": "A Warbourg, les habitants ont cherché refuge à la citadelle"},
-  {"place_id": "gue-cabot", "name": "le Gué-Cabot", "role": "mentionné", "precision": "exacte", "note": "village massacré", "quote": "et y z’ont filé sur le Gué-Cabot"},
-  {"place_id": "dent-d-or", "name": "la Dent d’Or", "role": "mentionné", "precision": "exacte", "quote": "des armées se massaient au col de la Dent d’Or"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "ser Edmure m’avait expédié devant Vivesaigues avec toutes mes forces"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Castral Roc avait, de même que Vivesaigues, convoqué le ban"},
-  {"place_id": "bois-du-roi", "name": "le Bois-du-Roi", "role": "mentionné", "precision": "zone", "quote": "On avait en effet signalé la présence d’un cerf blanc dans le Bois-du-Roi"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "salle du Trône du Donjon Rouge",
+   "quote": "Au Donjon Rouge, la sinistre salle du Trône ne prenait jour que par de longues meurtrières"
+  },
+  {
+   "place_id": "sherrer",
+   "name": "Sherrer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "village attaqué, d'où viennent les rescapés",
+   "quote": "Voilà, dit-il, les seuls rescapés du fort de Sherrer, lord Eddard."
+  },
+  {
+   "place_id": "warbourg",
+   "name": "Warbourg",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "village massacré",
+   "quote": "A Warbourg, les habitants ont cherché refuge à la citadelle"
+  },
+  {
+   "place_id": "gue-cabot",
+   "name": "le Gué-Cabot",
+   "role": "mentionné",
+   "precision": "exacte",
+   "note": "village massacré",
+   "quote": "et y z’ont filé sur le Gué-Cabot"
+  },
+  {
+   "place_id": "dent-d-or",
+   "name": "la Dent d’Or",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "des armées se massaient au col de la Dent d’Or"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "ser Edmure m’avait expédié devant Vivesaigues avec toutes mes forces"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Castral Roc avait, de même que Vivesaigues, convoqué le ban"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "le Bois-du-Roi",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "On avait en effet signalé la présence d’un cerf blanc dans le Bois-du-Roi"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "eddard-stark", "name": "Ned Stark", "present": true, "role": "POV, rend la justice sur le Trône de Fer"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "conseiller"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "conseiller, défend les Lannister"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "conseiller"},
-  {"id": "raymun-darry", "name": "ser Raymun Darry", "present": true, "role": "chevalier du Conflans, amène les témoins"},
-  {"id": "karyl-vance", "name": "ser Karyl Vance", "present": true, "role": "chevalier du Conflans, amène les témoins"},
-  {"id": "marq-piper", "name": "ser Marq Piper", "present": true, "role": "chevalier du Conflans, accuse Gregor Clegane"},
-  {"id": "joss", "name": "Joss", "present": true, "role": "brasseur de Sherrer, témoin"},
-  {"id": "rescapes-de-sherrer", "name": "les villageois", "present": true, "role": "rescapés venus témoigner", "kind": "groupe"},
-  {"id": "arys-du-rouvre", "name": "ser Arys du Rouvre", "present": true, "role": "chevalier de la Garde"},
-  {"id": "loras-tyrell", "name": "ser Loras Tyrell", "present": true, "role": "veut exécuter la sentence, refusé"},
-  {"id": "beric", "name": "lord Béric", "present": true, "role": "chargé d'arrêter Gregor Clegane"},
-  {"id": "thoros-de-myr", "name": "Thoros de Myr", "present": true, "role": "désigné pour l'expédition"},
-  {"id": "ser-gladden", "name": "ser Gladden", "present": true, "role": "désigné pour l'expédition"},
-  {"id": "lord-lothar", "name": "lord Lothar", "present": true, "role": "désigné pour l'expédition"},
-  {"id": "robar-royce", "name": "ser Robar Royce", "present": true, "role": "envoyé prévenir le roi"},
-  {"id": "septa-mordane", "name": "septa Mordane", "present": true, "role": "dans les tribunes"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "dans les tribunes"},
-  {"id": "alyn", "name": "Alyn", "present": true, "role": "aide Ned à descendre du trône"},
-  {"id": "porther", "name": "Porther", "present": true, "role": "aide Ned à descendre du trône"},
-  {"id": "ilyn-payne", "name": "ser Ilyn", "present": true, "role": "bourreau, écarté"},
-  {"id": "gregor-clegane", "name": "Gregor Clegane", "present": false, "role": "accusé des massacres, condamné"},
-  {"id": "tywin-lannister", "name": "lord Tywin Lannister", "present": false, "role": "suzerain de Gregor"},
-  {"id": "edmure", "name": "Edmure Tully", "present": false, "role": "défend le Conflans"},
-  {"id": "hoster-tully", "name": "lord Hoster", "present": false, "role": "a imposé de consulter le roi"},
-  {"id": "lord-vance", "name": "le seigneur mon père", "present": false, "role": "père de ser Karyl, au col de la Dent d'Or"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "à la chasse"},
-  {"id": "aegon-le-conquerant", "name": "Aegon", "present": false, "role": "a fait forger le Trône de Fer"}
+  {
+   "id": "eddard-stark",
+   "name": "Ned Stark",
+   "present": true,
+   "role": "POV, rend la justice sur le Trône de Fer"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "conseiller"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "conseiller, défend les Lannister"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "conseiller"
+  },
+  {
+   "id": "raymun-darry",
+   "name": "ser Raymun Darry",
+   "present": true,
+   "role": "chevalier du Conflans, amène les témoins"
+  },
+  {
+   "id": "karyl-vance",
+   "name": "ser Karyl Vance",
+   "present": true,
+   "role": "chevalier du Conflans, amène les témoins"
+  },
+  {
+   "id": "marq-piper",
+   "name": "ser Marq Piper",
+   "present": true,
+   "role": "chevalier du Conflans, accuse Gregor Clegane"
+  },
+  {
+   "id": "joss",
+   "name": "Joss",
+   "present": true,
+   "role": "brasseur de Sherrer, témoin"
+  },
+  {
+   "id": "rescapes-de-sherrer",
+   "name": "les villageois",
+   "present": true,
+   "role": "rescapés venus témoigner",
+   "kind": "groupe"
+  },
+  {
+   "id": "arys-du-rouvre",
+   "name": "ser Arys du Rouvre",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras Tyrell",
+   "present": true,
+   "role": "veut exécuter la sentence, refusé"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric",
+   "present": true,
+   "role": "chargé d'arrêter Gregor Clegane"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros de Myr",
+   "present": true,
+   "role": "désigné pour l'expédition"
+  },
+  {
+   "id": "ser-gladden",
+   "name": "ser Gladden",
+   "present": true,
+   "role": "désigné pour l'expédition"
+  },
+  {
+   "id": "lord-lothar",
+   "name": "lord Lothar",
+   "present": true,
+   "role": "désigné pour l'expédition"
+  },
+  {
+   "id": "robar-royce",
+   "name": "ser Robar Royce",
+   "present": true,
+   "role": "envoyé prévenir le roi"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": true,
+   "role": "dans les tribunes"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "dans les tribunes"
+  },
+  {
+   "id": "alyn",
+   "name": "Alyn",
+   "present": true,
+   "role": "aide Ned à descendre du trône"
+  },
+  {
+   "id": "porther",
+   "name": "Porther",
+   "present": true,
+   "role": "aide Ned à descendre du trône"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn",
+   "present": true,
+   "role": "bourreau, écarté"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "Gregor Clegane",
+   "present": false,
+   "role": "accusé des massacres, condamné"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin Lannister",
+   "present": false,
+   "role": "suzerain de Gregor"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure Tully",
+   "present": false,
+   "role": "défend le Conflans"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": false,
+   "role": "a imposé de consulter le roi"
+  },
+  {
+   "id": "lord-vance",
+   "name": "le seigneur mon père",
+   "present": false,
+   "role": "père de ser Karyl, au col de la Dent d'Or"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "à la chasse"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon",
+   "present": false,
+   "role": "a fait forger le Trône de Fer"
+  }
  ],
  "facts": [
-  {"subject": "eddard-stark", "type": "statut", "text": "Siège sur le Trône de Fer à la place du roi parti chasser.", "quote": "Grâce à quoi Ned devait suppléer Robert sur ce charmant Trône de Fer..."},
-  {"subject": "eddard-stark", "type": "rumeur", "text": "Selon Ned, Tywin a lâché Gregor sans bannières pour pousser Edmure à disperser ses forces ou à rompre le premier la paix du roi.", "quote": "Tywin Lannister était aussi renard que lion."},
-  {"subject": "eddard-stark", "type": "événement", "text": "Déchoit Gregor Clegane de ses titres et domaines et le condamne à mort ; il charge lord Béric, Thoros de Myr, ser Gladden et lord Lothar, avec leurs hommes et vingt gardes Stark, d'exécuter la sentence.", "quote": "le dépossède de tous ses domaines, revenus, tenures et le condamne à mort"},
-  {"subject": "eddard-stark", "type": "événement", "text": "Refuse que ser Loras exécute la sentence, le jugeant animé par la vengeance.", "quote": "mais c’est de justice qu’il s’agit ici, et vous ne brûlez que de vous venger"},
-  {"subject": "eddard-stark", "type": "trait", "text": "N'a pas fait appel à ser Ilyn Payne, car les Payne sont bannerets des Lannister.", "quote": "les Payne sont bannerets des Lannister"},
-  {"subject": "gregor-clegane", "type": "rumeur", "text": "Selon ser Marq Piper et les chevaliers du Conflans, c'est lui, colosse reconnaissable, qui a mené les cavaliers qui ont massacré et incendié Sherrer, Warbourg et le Gué-Cabot.", "quote": "Cette boucherie, c’est du Gregor Clegane tout cru."},
-  {"subject": "rescapes-de-sherrer", "type": "événement", "text": "Seuls rescapés de Sherrer ; leurs villages ont été brûlés et leurs proches tués par une troupe montée sans bannières, menée par un géant.", "quote": "les seuls rescapés du fort de Sherrer"},
-  {"subject": "joss", "type": "trait", "text": "Tenait un débit de bière à Sherrer, détruit par les cavaliers.", "quote": "je tenais un débit de bière à Sherrer"},
-  {"subject": "raymun-darry", "type": "événement", "text": "Amène les témoins et accuse les Lannister ; Edmure l'avait envoyé avec ses forces devant Vivesaigues.", "quote": "Des brigands Lannister."},
-  {"subject": "karyl-vance", "type": "relation", "text": "Chevalier au visage marqué d'une tache lie-de-vin ; il secondait son père au col de la Dent d'Or.", "quote": "Je secondais le seigneur mon père au col de la Dent d’Or, répondit Karyl Vance"},
-  {"subject": "marq-piper", "type": "trait", "text": "Jeune chevalier fougueux, ami intime d'Edmure Tully ; il réclame vengeance.", "quote": "il n’en était que mieux l’ami intime d’Edmure Tully"},
-  {"subject": "edmure", "type": "statut", "text": "A posté des hommes dans chaque village et fort proche de la frontière.", "quote": "Ser Edmure a garni d’hommes chaque village et chaque fort situé à moins d’une journée équestre de la frontière"},
-  {"subject": "hoster-tully", "type": "événement", "text": "A exigé qu'on demande l'aval du roi avant toute riposte.", "quote": "mais lord Hoster nous a imposé de demander d’abord son aval au roi"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Castral Roc a convoqué le ban, comme Vivesaigues ; des armées se massent au col de la Dent d'Or.", "quote": "Castral Roc avait, de même que Vivesaigues, convoqué le ban, des armées se massaient au col de la Dent d’Or."},
-  {"subject": "mestre-pycelle", "type": "événement", "text": "Défend ser Gregor et veut renvoyer l'affaire au jugement de lord Tywin.", "quote": "C’est à lord Tywin qu’il incombe d’en juger."},
-  {"subject": "loras-tyrell", "type": "événement", "text": "Seize ans ; il demande à exécuter la sentence à la place de Ned et se retire, vexé, après son refus.", "quote": "Une fois désarmé, ser Loras Tyrell ne paraissait même plus ses seize ans."},
-  {"subject": "beric", "type": "statut", "text": "Jeune seigneur aux cheveux d'or rouge, chargé de commander l'expédition contre Gregor.", "quote": "Eu égard à votre rang, lord Béric, vous exercerez le commandement."},
-  {"subject": "thoros-de-myr", "type": "statut", "text": "Désigné pour l'expédition contre Gregor.", "quote": "Lord Béric ? appela-t-il enfin, Thoros de Myr ? ser Gladden ? lord Lothar ?"},
-  {"subject": "ser-gladden", "type": "statut", "text": "Désigné pour l'expédition contre Gregor.", "quote": "Lord Béric ? appela-t-il enfin, Thoros de Myr ? ser Gladden ? lord Lothar ?"},
-  {"subject": "lord-lothar", "type": "statut", "text": "Désigné pour l'expédition contre Gregor.", "quote": "Lord Béric ? appela-t-il enfin, Thoros de Myr ? ser Gladden ? lord Lothar ?"},
-  {"subject": "robar-royce", "type": "événement", "text": "Envoyé informer le roi et son père, qui chasse avec lui.", "quote": "Puis-je vous prier d’aller leur conter ce qui s’est dit et résolu ici, aujourd’hui ?"},
-  {"subject": "arys-du-rouvre", "type": "trait", "text": "Chevalier de la Garde, en faction au pied du trône.", "quote": "ser Arys du Rouvre qui, fièrement campé au pied du trône en son armure immaculée de la Garde"},
-  {"subject": "robert-baratheon", "type": "statut", "text": "Chasse un cerf blanc au Bois-du-Roi avec Renly, ser Barristan, Joffrey, Sandor Clegane et Balon Swann.", "quote": "On avait en effet signalé la présence d’un cerf blanc dans le Bois-du-Roi"},
-  {"subject": "varys", "type": "rumeur", "text": "Selon Varys, Ned aurait dû envoyer ser Loras pour s'assurer l'amitié des Tyrell, et ser Ilyn s'est senti offensé.", "quote": "Sans compter que, lorsqu’on a les Lannister pour ennemis, mieux vaudrait se concilier l’amitié des Tyrell."},
-  {"subject": "sansa-stark", "type": "statut", "text": "Assiste à l'audience depuis les tribunes avec septa Mordane.", "quote": "Parmi les badauds se trouvaient septa Mordane et Sansa."}
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Siège sur le Trône de Fer à la place du roi parti chasser.",
+   "quote": "Grâce à quoi Ned devait suppléer Robert sur ce charmant Trône de Fer..."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "rumeur",
+   "text": "Selon Ned, Tywin a lâché Gregor sans bannières pour pousser Edmure à disperser ses forces ou à rompre le premier la paix du roi.",
+   "quote": "Tywin Lannister était aussi renard que lion."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Déchoit Gregor Clegane de ses titres et domaines et le condamne à mort ; il charge lord Béric, Thoros de Myr, ser Gladden et lord Lothar, avec leurs hommes et vingt gardes Stark, d'exécuter la sentence.",
+   "quote": "le dépossède de tous ses domaines, revenus, tenures et le condamne à mort"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "événement",
+   "text": "Refuse que ser Loras exécute la sentence, le jugeant animé par la vengeance.",
+   "quote": "mais c’est de justice qu’il s’agit ici, et vous ne brûlez que de vous venger"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "N'a pas fait appel à ser Ilyn Payne, car les Payne sont bannerets des Lannister.",
+   "quote": "les Payne sont bannerets des Lannister"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "rumeur",
+   "text": "Selon ser Marq Piper et les chevaliers du Conflans, c'est lui, colosse reconnaissable, qui a mené les cavaliers qui ont massacré et incendié Sherrer, Warbourg et le Gué-Cabot.",
+   "quote": "Cette boucherie, c’est du Gregor Clegane tout cru."
+  },
+  {
+   "subject": "rescapes-de-sherrer",
+   "type": "événement",
+   "text": "Seuls rescapés de Sherrer ; leurs villages ont été brûlés et leurs proches tués par une troupe montée sans bannières, menée par un géant.",
+   "quote": "les seuls rescapés du fort de Sherrer"
+  },
+  {
+   "subject": "joss",
+   "type": "trait",
+   "text": "Tenait un débit de bière à Sherrer, détruit par les cavaliers.",
+   "quote": "je tenais un débit de bière à Sherrer"
+  },
+  {
+   "subject": "raymun-darry",
+   "type": "événement",
+   "text": "Amène les témoins et accuse les Lannister ; Edmure l'avait envoyé avec ses forces devant Vivesaigues.",
+   "quote": "Des brigands Lannister."
+  },
+  {
+   "subject": "karyl-vance",
+   "type": "relation",
+   "text": "Chevalier au visage marqué d'une tache lie-de-vin ; il secondait son père au col de la Dent d'Or.",
+   "quote": "Je secondais le seigneur mon père au col de la Dent d’Or, répondit Karyl Vance"
+  },
+  {
+   "subject": "marq-piper",
+   "type": "trait",
+   "text": "Jeune chevalier fougueux, ami intime d'Edmure Tully ; il réclame vengeance.",
+   "quote": "il n’en était que mieux l’ami intime d’Edmure Tully"
+  },
+  {
+   "subject": "edmure",
+   "type": "statut",
+   "text": "A posté des hommes dans chaque village et fort proche de la frontière.",
+   "quote": "Ser Edmure a garni d’hommes chaque village et chaque fort situé à moins d’une journée équestre de la frontière"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "événement",
+   "text": "A exigé qu'on demande l'aval du roi avant toute riposte.",
+   "quote": "mais lord Hoster nous a imposé de demander d’abord son aval au roi"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Castral Roc a convoqué le ban, comme Vivesaigues ; des armées se massent au col de la Dent d'Or.",
+   "quote": "Castral Roc avait, de même que Vivesaigues, convoqué le ban, des armées se massaient au col de la Dent d’Or."
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "événement",
+   "text": "Défend ser Gregor et veut renvoyer l'affaire au jugement de lord Tywin.",
+   "quote": "C’est à lord Tywin qu’il incombe d’en juger."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Seize ans ; il demande à exécuter la sentence à la place de Ned et se retire, vexé, après son refus.",
+   "quote": "Une fois désarmé, ser Loras Tyrell ne paraissait même plus ses seize ans."
+  },
+  {
+   "subject": "beric",
+   "type": "statut",
+   "text": "Jeune seigneur aux cheveux d'or rouge, chargé de commander l'expédition contre Gregor.",
+   "quote": "Eu égard à votre rang, lord Béric, vous exercerez le commandement."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "statut",
+   "text": "Désigné pour l'expédition contre Gregor.",
+   "quote": "Lord Béric ? appela-t-il enfin, Thoros de Myr ? ser Gladden ? lord Lothar ?"
+  },
+  {
+   "subject": "ser-gladden",
+   "type": "statut",
+   "text": "Désigné pour l'expédition contre Gregor.",
+   "quote": "Lord Béric ? appela-t-il enfin, Thoros de Myr ? ser Gladden ? lord Lothar ?"
+  },
+  {
+   "subject": "lord-lothar",
+   "type": "statut",
+   "text": "Désigné pour l'expédition contre Gregor.",
+   "quote": "Lord Béric ? appela-t-il enfin, Thoros de Myr ? ser Gladden ? lord Lothar ?"
+  },
+  {
+   "subject": "robar-royce",
+   "type": "événement",
+   "text": "Envoyé informer le roi et son père, qui chasse avec lui.",
+   "quote": "Puis-je vous prier d’aller leur conter ce qui s’est dit et résolu ici, aujourd’hui ?"
+  },
+  {
+   "subject": "arys-du-rouvre",
+   "type": "trait",
+   "text": "Chevalier de la Garde, en faction au pied du trône.",
+   "quote": "ser Arys du Rouvre qui, fièrement campé au pied du trône en son armure immaculée de la Garde"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Chasse un cerf blanc au Bois-du-Roi avec Renly, ser Barristan, Joffrey, Sandor Clegane et Balon Swann.",
+   "quote": "On avait en effet signalé la présence d’un cerf blanc dans le Bois-du-Roi"
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Varys, Ned aurait dû envoyer ser Loras pour s'assurer l'amitié des Tyrell, et ser Ilyn s'est senti offensé.",
+   "quote": "Sans compter que, lorsqu’on a les Lannister pour ennemis, mieux vaudrait se concilier l’amitié des Tyrell."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Assiste à l'audience depuis les tribunes avec septa Mordane.",
+   "quote": "Parmi les badauds se trouvaient septa Mordane et Sansa."
+  }
  ],
  "houses": [
-  {"id": "payne", "fact": "Bannerets des Lannister.", "quote": "les Payne sont bannerets des Lannister"},
-  {"id": "tyrell", "fact": "Emblème : une rose d'or.", "quote": "une chaîne dont les roses d’or rappelaient l’emblème de sa maison"},
-  {"id": "targaryen", "fact": "Selon les chansons, le Trône de Fer a été forgé de mille épées chauffées par le souffle du dragon Balerion, la Terreur Noire.", "quote": "mille épées chauffées à blanc par le seul souffle de la Terreur Noire, Balerion"}
+  {
+   "id": "payne",
+   "fact": "Bannerets des Lannister.",
+   "quote": "les Payne sont bannerets des Lannister"
+  },
+  {
+   "id": "tyrell",
+   "fact": "Emblème : une rose d'or.",
+   "quote": "une chaîne dont les roses d’or rappelaient l’emblème de sa maison"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Selon les chansons, le Trône de Fer a été forgé de mille épées chauffées par le souffle du dragon Balerion, la Terreur Noire.",
+   "quote": "mille épées chauffées à blanc par le seul souffle de la Terreur Noire, Balerion"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Ned a l'impression que la salle du Trône baigne dans le sang.", "quote": "Ned Stark ne pouvait se défendre de l’impression que l’édifice entier barbotait dans le sang"}
+  {
+   "text": "Ned a l'impression que la salle du Trône baigne dans le sang.",
+   "quote": "Ned Stark ne pouvait se défendre de l’impression que l’édifice entier barbotait dans le sang"
+  }
  ],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "lord-vance",
+   "rel": "parent",
+   "b": "karyl-vance",
+   "text": "Karyl Vance secondait son père au col de la Dent d'Or.",
+   "quote": "Je secondais le seigneur mon père au col de la Dent d’Or, répondit Karyl Vance"
+  }
+ ],
+ "identity_links": []
 }

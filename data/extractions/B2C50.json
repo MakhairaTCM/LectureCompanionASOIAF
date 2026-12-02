@@ -7,94 +7,527 @@
  "summary_short": "Theon découvre que Bran, Rickon et plusieurs autres se sont évadés de Winterfell avec les loups ; sa battue échoue dans les bois, mais Schlingue lui livre une piste.",
  "summary": "Réveillé en pleine nuit, Theon s'inquiète du silence des loups et fait vérifier la chambre de Bran, puis celle de Rickon, qu'il trouve vides. Deux de ses gardes sont retrouvés morts à la porte du Veneur, et il conclut que les loups-garous ont été libérés et ont tué la sentinelle. Il rassemble les gens du château dans la cour : six manquent, dont Osha, Hodor et les Reed. Il refuse d'écorcher quiconque, comme le suggère Schlingue, contraint le maître-piqueux Farlen à diriger les chiens et emmène mestre Luwin et d'autres à la chasse. La piste se perd dans un ruisseau, et les recherches ne donnent rien jusqu'à la nuit. Luwin le dissuade d'user de cruauté en lui rappelant que les Reed pourraient menacer Moat Cailin. Schlingue lui désigne alors un vieux moulin au bord de la Gland et lui remet un objet pris dans son sac. Theon, persuadé de savoir où se cachent Bran et Rickon, renonce à toute miséricorde.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "quote": "Tu t’es emparé de Winterfell avec moins de trente hommes."},
-  {"place_id": "porte-du-veneur", "name": "la porte du Veneur", "role": "principal", "precision": "exacte", "quote": "La porte du Veneur, dit celui-ci. Autant voir vous-même."},
-  {"place_id": "ville-d-hiver", "name": "la ville d'hiver", "role": "mentionné", "precision": "zone", "quote": "elle avait vécu ses dix-huit printemps dans la ville d’hiver"},
-  {"place_id": "bois-aux-loups", "name": "le Bois-aux-Loups", "role": "principal", "precision": "zone", "quote": "soit en plein cœur du Bois-aux-Loups"},
-  {"place_id": "moulin-de-la-gland", "name": "le vieux moulin au bord de la Gland", "role": "destination", "precision": "zone", "quote": "c’ vieux moulin qu’est tout seul au bord d’ la Gland"},
-  {"place_id": "motte-la-foret", "name": "Motte-la-Forêt", "role": "mentionné", "precision": "exacte", "quote": "Stygg avait-il atteint Motte-la-Forêt ?"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "Moat Cailin se dresse à la lisière des paluds."},
-  {"place_id": "griseaux", "name": "Griseaux", "role": "mentionné", "precision": "exacte", "quote": "même les châteaux comme leur Griseaux"},
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "quote": "les vervoyants tentèrent d’abattre la masse des eaux sur le Neck"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "la soumission de Fort-Terreur par Winterfell"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Tu t’es emparé de Winterfell avec moins de trente hommes."
+  },
+  {
+   "place_id": "porte-du-veneur",
+   "name": "la porte du Veneur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "La porte du Veneur, dit celui-ci. Autant voir vous-même."
+  },
+  {
+   "place_id": "ville-d-hiver",
+   "name": "la ville d'hiver",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "elle avait vécu ses dix-huit printemps dans la ville d’hiver"
+  },
+  {
+   "place_id": "bois-aux-loups",
+   "name": "le Bois-aux-Loups",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "soit en plein cœur du Bois-aux-Loups"
+  },
+  {
+   "place_id": "moulin-de-la-gland",
+   "name": "le vieux moulin au bord de la Gland",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "c’ vieux moulin qu’est tout seul au bord d’ la Gland"
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Stygg avait-il atteint Motte-la-Forêt ?"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Moat Cailin se dresse à la lisière des paluds."
+  },
+  {
+   "place_id": "griseaux",
+   "name": "Griseaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "même les châteaux comme leur Griseaux"
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les vervoyants tentèrent d’abattre la masse des eaux sur le Neck"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la soumission de Fort-Terreur par Winterfell"
+  }
  ],
- "movement": {"character": "theon-greyjoy", "from": "winterfell", "to": "bois-aux-loups", "note": "Theon chasse les fugitifs dans les bois ; à la nuit il est prêt à se diriger vers le moulin."},
+ "movement": {
+  "character": "theon-greyjoy",
+  "from": "winterfell",
+  "to": "bois-aux-loups",
+  "note": "Theon chasse les fugitifs dans les bois ; à la nuit il est prêt à se diriger vers le moulin."
+ },
  "characters": [
-  {"id": "theon-greyjoy", "name": "Theon", "present": true, "role": "POV, tient Winterfell"},
-  {"id": "kyra", "name": "Kyra", "present": true, "role": "fille de taverne de dix-huit ans, avec Theon"},
-  {"id": "wex", "name": "Wex", "present": true, "role": "écuyer muet de Theon"},
-  {"id": "urzen", "name": "Urzen", "present": true, "role": "garde fer-né"},
-  {"id": "lorren-le-noir", "name": "Lorren le Noir", "present": true, "role": "Fer-né, laissé à Winterfell"},
-  {"id": "schlingue", "name": "Schlingue", "present": true, "role": "prisonnier rallié à Theon"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "emmené à la chasse, conseille la miséricorde"},
-  {"id": "farlen", "name": "Farlen", "present": true, "role": "maître-piqueux"},
-  {"id": "joseth", "name": "Joseth", "present": true, "role": "maître d'écuries"},
-  {"id": "gariss", "name": "Gariss", "present": true, "role": "chasseur de Winterfell"},
-  {"id": "murch", "name": "Murch", "present": true, "role": "chasseur de Winterfell"},
-  {"id": "tym-la-grele", "name": "Tym-la-Grêle", "present": true, "role": "archer"},
-  {"id": "ginyr-nez-rouge", "name": "Ginyr Nez-rouge", "present": true, "role": "homme de Theon"},
-  {"id": "aggar", "name": "Aggar", "present": true, "role": "homme de Theon"},
-  {"id": "gelmarr", "name": "Gelmarr", "present": true, "role": "homme de Theon, armé d'une hache"},
-  {"id": "pupille-frey-chasseur", "name": "le petit Frey (Walder Frey)", "present": true, "role": "gamin, pupille de lady Catelyn, suit la chasse"},
-  {"id": "gens-de-winterfell", "name": "les gens du château", "present": true, "role": "captifs rassemblés dans la cour"},
-  {"id": "gage", "name": "Gage", "present": true, "role": "cuisinier"},
-  {"id": "vieille-nan", "name": "Nan", "present": true, "role": "conteuse"},
-  {"id": "drennan", "name": "Drennan", "present": false, "role": "garde fer-né, retrouvé mort"},
-  {"id": "loucheur", "name": "Loucheur", "present": false, "role": "garde fer-né, retrouvé mort"},
-  {"id": "palla", "name": "Palla", "present": false, "role": "fille du chenil, violée"},
-  {"id": "stygg", "name": "Stygg", "present": false, "role": "parti vers Motte-la-Forêt"},
-  {"id": "asha", "name": "Asha", "present": false, "role": "sœur de Theon, attendue"},
-  {"id": "osha", "name": "Osha", "present": false, "role": "sauvageonne disparue"},
-  {"id": "hodor", "name": "Hodor", "present": false, "role": "disparu"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "disparu"},
-  {"id": "rickon-stark", "name": "Rickon", "present": false, "role": "disparu"},
-  {"id": "jojen-reed", "name": "Jojen", "present": false, "role": "disparu"},
-  {"id": "meera-reed", "name": "Meera", "present": false, "role": "disparue"},
-  {"id": "ete", "name": "Eté", "present": false, "role": "loup de Bran, disparu"},
-  {"id": "broussaille", "name": "Broussaille", "present": false, "role": "loup de Rickon, disparu"},
-  {"id": "howland-reed", "name": "lord Howland", "present": false, "role": "père de Jojen et Meera"},
-  {"id": "balon-greyjoy", "name": "Père", "present": false, "role": "père de Theon"},
-  {"id": "roose-bolton", "name": "lord Bolton", "present": false, "role": "cité par Schlingue"},
-  {"id": "chayle", "name": "Chayle", "present": false, "role": "septon précipité dans le puits"},
-  {"id": "bertha", "name": "Bertha", "present": false, "role": "femme du brasseur, première amante de Theon"}
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": true,
+   "role": "POV, tient Winterfell"
+  },
+  {
+   "id": "kyra",
+   "name": "Kyra",
+   "present": true,
+   "role": "fille de taverne de dix-huit ans, avec Theon"
+  },
+  {
+   "id": "wex",
+   "name": "Wex",
+   "present": true,
+   "role": "écuyer muet de Theon"
+  },
+  {
+   "id": "urzen",
+   "name": "Urzen",
+   "present": true,
+   "role": "garde fer-né"
+  },
+  {
+   "id": "lorren-le-noir",
+   "name": "Lorren le Noir",
+   "present": true,
+   "role": "Fer-né, laissé à Winterfell"
+  },
+  {
+   "id": "schlingue",
+   "name": "Schlingue",
+   "present": true,
+   "role": "prisonnier rallié à Theon"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "emmené à la chasse, conseille la miséricorde"
+  },
+  {
+   "id": "farlen",
+   "name": "Farlen",
+   "present": true,
+   "role": "maître-piqueux"
+  },
+  {
+   "id": "joseth",
+   "name": "Joseth",
+   "present": true,
+   "role": "maître d'écuries"
+  },
+  {
+   "id": "gariss",
+   "name": "Gariss",
+   "present": true,
+   "role": "chasseur de Winterfell"
+  },
+  {
+   "id": "murch",
+   "name": "Murch",
+   "present": true,
+   "role": "chasseur de Winterfell"
+  },
+  {
+   "id": "tym-la-grele",
+   "name": "Tym-la-Grêle",
+   "present": true,
+   "role": "archer"
+  },
+  {
+   "id": "ginyr-nez-rouge",
+   "name": "Ginyr Nez-rouge",
+   "present": true,
+   "role": "homme de Theon"
+  },
+  {
+   "id": "aggar",
+   "name": "Aggar",
+   "present": true,
+   "role": "homme de Theon"
+  },
+  {
+   "id": "gelmarr",
+   "name": "Gelmarr",
+   "present": true,
+   "role": "homme de Theon, armé d'une hache"
+  },
+  {
+   "id": "pupille-frey-chasseur",
+   "name": "le petit Frey (Walder Frey)",
+   "present": true,
+   "role": "gamin, pupille de lady Catelyn, suit la chasse"
+  },
+  {
+   "id": "gens-de-winterfell",
+   "name": "les gens du château",
+   "present": true,
+   "role": "captifs rassemblés dans la cour"
+  },
+  {
+   "id": "gage",
+   "name": "Gage",
+   "present": true,
+   "role": "cuisinier"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Nan",
+   "present": true,
+   "role": "conteuse"
+  },
+  {
+   "id": "drennan",
+   "name": "Drennan",
+   "present": false,
+   "role": "garde fer-né, retrouvé mort"
+  },
+  {
+   "id": "loucheur",
+   "name": "Loucheur",
+   "present": false,
+   "role": "garde fer-né, retrouvé mort"
+  },
+  {
+   "id": "palla",
+   "name": "Palla",
+   "present": false,
+   "role": "fille du chenil, violée"
+  },
+  {
+   "id": "stygg",
+   "name": "Stygg",
+   "present": false,
+   "role": "parti vers Motte-la-Forêt"
+  },
+  {
+   "id": "asha",
+   "name": "Asha",
+   "present": false,
+   "role": "sœur de Theon, attendue"
+  },
+  {
+   "id": "osha",
+   "name": "Osha",
+   "present": false,
+   "role": "sauvageonne disparue"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": false,
+   "role": "disparu"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "disparu"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "disparu"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen",
+   "present": false,
+   "role": "disparu"
+  },
+  {
+   "id": "meera-reed",
+   "name": "Meera",
+   "present": false,
+   "role": "disparue"
+  },
+  {
+   "id": "ete",
+   "name": "Eté",
+   "present": false,
+   "role": "loup de Bran, disparu"
+  },
+  {
+   "id": "broussaille",
+   "name": "Broussaille",
+   "present": false,
+   "role": "loup de Rickon, disparu"
+  },
+  {
+   "id": "howland-reed",
+   "name": "lord Howland",
+   "present": false,
+   "role": "père de Jojen et Meera"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Père",
+   "present": false,
+   "role": "père de Theon"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "lord Bolton",
+   "present": false,
+   "role": "cité par Schlingue"
+  },
+  {
+   "id": "chayle",
+   "name": "Chayle",
+   "present": false,
+   "role": "septon précipité dans le puits"
+  },
+  {
+   "id": "bertha",
+   "name": "Bertha",
+   "present": false,
+   "role": "femme du brasseur, première amante de Theon"
+  }
  ],
  "facts": [
-  {"subject": "theon-greyjoy", "type": "statut", "text": "Tient Winterfell avec moins de trente hommes ; il juge qu'il lui en manque et attend Asha.", "quote": "Trop peu d’hommes, songea-t-il avec aigreur."},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Couche avec Kyra dans le lit de lord Eddard Stark.", "quote": "dans le propre lit de lord Eddard Stark"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Découvre que les chambres de Bran et de Rickon sont vides ; il regrette de ne pas leur avoir affecté de garde.", "quote": "La chambre de Bran était vide, et vide celle de Rickon"},
-  {"subject": "theon-greyjoy", "type": "rumeur", "text": "Selon Theon, les loups-garous ont été libérés puis ont tué la sentinelle ; une femme a égorgé Drennan avec son propre couteau.", "quote": "Les loups-garous, décréta Theon. Ensemble, gageons."},
-  {"subject": "theon-greyjoy", "type": "statut", "text": "A fait fouetter deux de ses hommes pour le viol de Palla, mais on continue de lui imputer ce crime.", "quote": "il était même allé jusqu’à faire fouetter deux de ses hommes pour le viol de cette fille de chenil"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Refuse que l'on écorche quiconque dans le Nord tant qu'il gouverne Winterfell et se présente aux gens du château comme leur seul protecteur contre les gens de cette espèce.", "quote": "On n’écorchera personne dans le Nord tant que je gouvernerai Winterfell"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Part avant l'aube à la chasse aux fugitifs avec onze hommes, deux gamins et des chiens, confie Winterfell à Lorren le Noir et emmène mestre Luwin.", "quote": "A toi Winterfell pendant mon absence."},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Estime que son père ne pense qu'en termes de conquête alors qu'il faut pouvoir garder ce que l'on prend ; il regrette que les filles de Ned soient parties, car en épouser une aurait renforcé sa prise sur Winterfell.", "quote": "en épousant l’une d’elles, Theon eût resserré sa prise sur Winterfell"},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Se souvient d'avoir sauvé Bran d'une flèche, a vu les loups-garous tuer, et a un arc.", "quote": "Une seule flèche lui avait naguère permis de sauver la vie de Bran."},
-  {"subject": "theon-greyjoy", "type": "statut", "text": "À la fin, dit qu'il sait où se cachent Bran et Rickon ; la miséricorde était bonne pour le matin, dit-il ; il vaut mieux être redouté que gaussé.", "quote": "Miséricorde était bonne pour ce matin"},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Bertha, la femme du brasseur, avait été sa première ; elle refuse maintenant de croiser son regard.", "quote": "Bertha, la femme du brasseur, qui avait été sa première"},
-  {"subject": "kyra", "type": "trait", "text": "Fille de taverne de dix-huit ans de la ville d'hiver, venue dans la chambre de Theon.", "quote": "elle avait vécu ses dix-huit printemps dans la ville d’hiver"},
-  {"subject": "wex", "type": "trait", "text": "Écuyer muet de Theon, qui dort à ses pieds ; c'est lui qui montre l'absence de traces d'Hodor dans la boue.", "quote": "Le muet désigna le sol."},
-  {"subject": "drennan", "type": "événement", "text": "Retrouvé mort à la porterie, la gorge ouverte, le dos zébré par le fouet ; il était l'un des violeurs de Palla.", "quote": "Il avait la gorge ouverte d’une oreille à l’autre."},
-  {"subject": "loucheur", "type": "événement", "text": "Retrouvé mort dans la douve, éventré, un bras arraché.", "quote": "Loucheur flottait à plat ventre dans la douve"},
-  {"subject": "stygg", "type": "statut", "text": "Envoyé vers Motte-la-Forêt ; Theon se demande s'il y est arrivé.", "quote": "Stygg avait-il atteint Motte-la-Forêt ?"},
-  {"subject": "asha", "type": "statut", "text": "Peut-être en route vers Winterfell ; Theon craint qu'elle n'apprenne qu'il a perdu les Stark.", "quote": "Asha risquait donc de se trouver en route."},
-  {"subject": "lorren-le-noir", "type": "statut", "text": "Reçoit la garde de Winterfell en l'absence de Theon, qui l'autorise à en faire ce qu'il veut s'il ne revient pas.", "quote": "A toi Winterfell pendant mon absence."},
-  {"subject": "schlingue", "type": "trait", "text": "Prisonnier ayant juré fidélité à Theon, il suggère d'écorcher les gens, citant lord Bolton.", "quote": "Lord Bolton, y disait qu’un type à poil ç’a peu d’ secrets mais qu’ sans peau c’en a pus du tout."},
-  {"subject": "schlingue", "type": "événement", "text": "Désigne à Theon un vieux moulin au bord de la Gland, qu'il dit connaître, et lui fait toucher dans son sac une broche en tête de loup, jais et argent.", "quote": "une broche en tête de loup, jais et argent"},
-  {"subject": "mestre-luwin", "type": "trait", "text": "Plaide pour la miséricorde : les fugitifs sont les frères adoptifs de Theon ; il rappelle aussi que Moat Cailin, tenu par l'oncle de Theon, est exposé aux paludiers.", "quote": "Son occupation par votre oncle risque de se transformer en séjour aux enfers si lord Howland en décide ainsi."},
-  {"subject": "mestre-luwin", "type": "rumeur", "text": "Selon les chroniques citées par Luwin, les paludiers vivaient dans l'intimité des enfants de la forêt et pourraient détenir des savoirs secrets.", "quote": "les paludiers vivaient dans l’intimité des enfants de la forêt"},
-  {"subject": "pupille-frey-chasseur", "type": "rumeur", "text": "Selon ce jeune Frey, les paludiers sentent le marécage, ont de la mousse aux aisselles, vivent de tourbe et ont des maisons qui bougent.", "quote": "De la mousse leur pousse aux aisselles en guise de poils"},
-  {"subject": "farlen", "type": "statut", "text": "Maître-piqueux, contraint de mener la chasse malgré son refus de traquer ses seigneurs légitimes ; sa lice rouge connaît l'odeur des loups de Bran et de Rickon.", "quote": "Ma lice ne connaît que trop l’odeur de Broussaille et d’Eté."},
-  {"subject": "howland-reed", "type": "relation", "text": "Seigneur des paludiers, père de Jojen et Meera ; ses héritiers sont censés être gardés à Winterfell, ce qui retient une attaque contre Moat Cailin.", "quote": "Il lui faudra toutefois s’abstenir aussi longtemps que vous tiendrez ses héritiers."},
-  {"subject": "osha", "type": "rumeur", "text": "Selon Theon, Osha ne lui avait juré sa foi que pour pisser dessus et a dû changer de direction pour lancer les loups sur une fausse piste.", "quote": "Elle ne m’a juré sa foi que pour pisser dessus."},
-  {"subject": "hodor", "type": "statut", "text": "Absent du château ; selon Theon, il porte Bran dans sa hotte, mais aucune trace d'Hodor ne se voit dans la boue du ruisseau.", "quote": "Hodor charriait Bran dans sa hotte, forcément."},
-  {"subject": "balon-greyjoy", "type": "trait", "text": "Selon Theon, ne raisonne qu'en termes de conquête.", "quote": "Père ne raisonnait qu’en termes de conquête"},
-  {"subject": "chayle", "type": "événement", "text": "Précipité dans le puits, offert au dieu Noyé.", "quote": "avant qu’on ne le précipite dans le puits"}
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "Tient Winterfell avec moins de trente hommes ; il juge qu'il lui en manque et attend Asha.",
+   "quote": "Trop peu d’hommes, songea-t-il avec aigreur."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Couche avec Kyra dans le lit de lord Eddard Stark.",
+   "quote": "dans le propre lit de lord Eddard Stark"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Découvre que les chambres de Bran et de Rickon sont vides ; il regrette de ne pas leur avoir affecté de garde.",
+   "quote": "La chambre de Bran était vide, et vide celle de Rickon"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "rumeur",
+   "text": "Selon Theon, les loups-garous ont été libérés puis ont tué la sentinelle ; une femme a égorgé Drennan avec son propre couteau.",
+   "quote": "Les loups-garous, décréta Theon. Ensemble, gageons."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "A fait fouetter deux de ses hommes pour le viol de Palla, mais on continue de lui imputer ce crime.",
+   "quote": "il était même allé jusqu’à faire fouetter deux de ses hommes pour le viol de cette fille de chenil"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Refuse que l'on écorche quiconque dans le Nord tant qu'il gouverne Winterfell et se présente aux gens du château comme leur seul protecteur contre les gens de cette espèce.",
+   "quote": "On n’écorchera personne dans le Nord tant que je gouvernerai Winterfell"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Part avant l'aube à la chasse aux fugitifs avec onze hommes, deux gamins et des chiens, confie Winterfell à Lorren le Noir et emmène mestre Luwin.",
+   "quote": "A toi Winterfell pendant mon absence."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Estime que son père ne pense qu'en termes de conquête alors qu'il faut pouvoir garder ce que l'on prend ; il regrette que les filles de Ned soient parties, car en épouser une aurait renforcé sa prise sur Winterfell.",
+   "quote": "en épousant l’une d’elles, Theon eût resserré sa prise sur Winterfell"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Se souvient d'avoir sauvé Bran d'une flèche, a vu les loups-garous tuer, et a un arc.",
+   "quote": "Une seule flèche lui avait naguère permis de sauver la vie de Bran."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "À la fin, dit qu'il sait où se cachent Bran et Rickon ; la miséricorde était bonne pour le matin, dit-il ; il vaut mieux être redouté que gaussé.",
+   "quote": "Miséricorde était bonne pour ce matin"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Bertha, la femme du brasseur, avait été sa première ; elle refuse maintenant de croiser son regard.",
+   "quote": "Bertha, la femme du brasseur, qui avait été sa première"
+  },
+  {
+   "subject": "kyra",
+   "type": "trait",
+   "text": "Fille de taverne de dix-huit ans de la ville d'hiver, venue dans la chambre de Theon.",
+   "quote": "elle avait vécu ses dix-huit printemps dans la ville d’hiver"
+  },
+  {
+   "subject": "wex",
+   "type": "trait",
+   "text": "Écuyer muet de Theon, qui dort à ses pieds ; c'est lui qui montre l'absence de traces d'Hodor dans la boue.",
+   "quote": "Le muet désigna le sol."
+  },
+  {
+   "subject": "drennan",
+   "type": "événement",
+   "text": "Retrouvé mort à la porterie, la gorge ouverte, le dos zébré par le fouet ; il était l'un des violeurs de Palla.",
+   "quote": "Il avait la gorge ouverte d’une oreille à l’autre."
+  },
+  {
+   "subject": "loucheur",
+   "type": "événement",
+   "text": "Retrouvé mort dans la douve, éventré, un bras arraché.",
+   "quote": "Loucheur flottait à plat ventre dans la douve"
+  },
+  {
+   "subject": "stygg",
+   "type": "statut",
+   "text": "Envoyé vers Motte-la-Forêt ; Theon se demande s'il y est arrivé.",
+   "quote": "Stygg avait-il atteint Motte-la-Forêt ?"
+  },
+  {
+   "subject": "asha",
+   "type": "statut",
+   "text": "Peut-être en route vers Winterfell ; Theon craint qu'elle n'apprenne qu'il a perdu les Stark.",
+   "quote": "Asha risquait donc de se trouver en route."
+  },
+  {
+   "subject": "lorren-le-noir",
+   "type": "statut",
+   "text": "Reçoit la garde de Winterfell en l'absence de Theon, qui l'autorise à en faire ce qu'il veut s'il ne revient pas.",
+   "quote": "A toi Winterfell pendant mon absence."
+  },
+  {
+   "subject": "schlingue",
+   "type": "trait",
+   "text": "Prisonnier ayant juré fidélité à Theon, il suggère d'écorcher les gens, citant lord Bolton.",
+   "quote": "Lord Bolton, y disait qu’un type à poil ç’a peu d’ secrets mais qu’ sans peau c’en a pus du tout."
+  },
+  {
+   "subject": "schlingue",
+   "type": "événement",
+   "text": "Désigne à Theon un vieux moulin au bord de la Gland, qu'il dit connaître, et lui fait toucher dans son sac une broche en tête de loup, jais et argent.",
+   "quote": "une broche en tête de loup, jais et argent"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "trait",
+   "text": "Plaide pour la miséricorde : les fugitifs sont les frères adoptifs de Theon ; il rappelle aussi que Moat Cailin, tenu par l'oncle de Theon, est exposé aux paludiers.",
+   "quote": "Son occupation par votre oncle risque de se transformer en séjour aux enfers si lord Howland en décide ainsi."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "rumeur",
+   "text": "Selon les chroniques citées par Luwin, les paludiers vivaient dans l'intimité des enfants de la forêt et pourraient détenir des savoirs secrets.",
+   "quote": "les paludiers vivaient dans l’intimité des enfants de la forêt"
+  },
+  {
+   "subject": "pupille-frey-chasseur",
+   "type": "rumeur",
+   "text": "Selon ce jeune Frey, les paludiers sentent le marécage, ont de la mousse aux aisselles, vivent de tourbe et ont des maisons qui bougent.",
+   "quote": "De la mousse leur pousse aux aisselles en guise de poils"
+  },
+  {
+   "subject": "farlen",
+   "type": "statut",
+   "text": "Maître-piqueux, contraint de mener la chasse malgré son refus de traquer ses seigneurs légitimes ; sa lice rouge connaît l'odeur des loups de Bran et de Rickon.",
+   "quote": "Ma lice ne connaît que trop l’odeur de Broussaille et d’Eté."
+  },
+  {
+   "subject": "howland-reed",
+   "type": "relation",
+   "text": "Seigneur des paludiers, père de Jojen et Meera ; ses héritiers sont censés être gardés à Winterfell, ce qui retient une attaque contre Moat Cailin.",
+   "quote": "Il lui faudra toutefois s’abstenir aussi longtemps que vous tiendrez ses héritiers."
+  },
+  {
+   "subject": "osha",
+   "type": "rumeur",
+   "text": "Selon Theon, Osha ne lui avait juré sa foi que pour pisser dessus et a dû changer de direction pour lancer les loups sur une fausse piste.",
+   "quote": "Elle ne m’a juré sa foi que pour pisser dessus."
+  },
+  {
+   "subject": "hodor",
+   "type": "statut",
+   "text": "Absent du château ; selon Theon, il porte Bran dans sa hotte, mais aucune trace d'Hodor ne se voit dans la boue du ruisseau.",
+   "quote": "Hodor charriait Bran dans sa hotte, forcément."
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "trait",
+   "text": "Selon Theon, ne raisonne qu'en termes de conquête.",
+   "quote": "Père ne raisonnait qu’en termes de conquête"
+  },
+  {
+   "subject": "chayle",
+   "type": "événement",
+   "text": "Précipité dans le puits, offert au dieu Noyé.",
+   "quote": "avant qu’on ne le précipite dans le puits"
+  }
  ],
  "houses": [
-  {"id": "bolton", "fact": "L'écorché est l'emblème de la maison Bolton, dont certains seigneurs se faisaient jadis des manteaux en peau d'ennemi.", "quote": "L’écorché, la maison Bolton l’avait en effet pour emblème"},
-  {"id": "greyjoy", "fact": "Les Fer-nés offrent des victimes au dieu Noyé.", "quote": "il fallait bien donner quelqu’un au dieu Noyé, les Fer-nés y comptaient"}
+  {
+   "id": "bolton",
+   "fact": "L'écorché est l'emblème de la maison Bolton, dont certains seigneurs se faisaient jadis des manteaux en peau d'ennemi.",
+   "quote": "L’écorché, la maison Bolton l’avait en effet pour emblème"
+  },
+  {
+   "id": "greyjoy",
+   "fact": "Les Fer-nés offrent des victimes au dieu Noyé.",
+   "quote": "il fallait bien donner quelqu’un au dieu Noyé, les Fer-nés y comptaient"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "balon-greyjoy",
+   "rel": "parent",
+   "b": "theon-greyjoy",
+   "text": "Balon est le père de Theon.",
+   "quote": "en épousant l’une d’elles, Theon eût resserré sa prise sur Winterfell"
+  },
+  {
+   "a": "theon-greyjoy",
+   "rel": "fratrie",
+   "b": "asha",
+   "text": "Asha est la sœur de Theon.",
+   "quote": "en épousant l’une d’elles, Theon eût resserré sa prise sur Winterfell"
+  },
+  {
+   "a": "howland-reed",
+   "rel": "parent",
+   "b": "jojen-reed",
+   "text": "Lord Howland est le père de Jojen.",
+   "quote": "Il lui faudra toutefois s’abstenir aussi longtemps que vous tiendrez ses héritiers."
+  },
+  {
+   "a": "howland-reed",
+   "rel": "parent",
+   "b": "meera-reed",
+   "text": "Lord Howland est le père de Meera.",
+   "quote": "Il lui faudra toutefois s’abstenir aussi longtemps que vous tiendrez ses héritiers."
+  }
+ ]
 }

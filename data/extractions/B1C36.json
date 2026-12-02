@@ -1,67 +1,337 @@
 {
- "id": "B1C36", "book": 1, "chapter": 36, "pov": "Daenerys", "pov_label": "Daenerys",
+ "id": "B1C36",
+ "book": 1,
+ "chapter": 36,
+ "pov": "Daenerys",
+ "pov_label": "Daenerys",
  "summary_short": "Le khalasar arrive à Vaes Dothrak, cité sacrée des Dothrakis. Viserys, impatient d'obtenir son armée, rejette les présents de Daenerys et la brutalise ; elle le frappe et le chasse.",
  "summary": "Le khalasar de Khal Drogo franchit la porte du Cheval et entre dans Vaes Dothrak, ville sans remparts bordée de statues pillées dans le monde entier. Viserys, raillé par les Dothrakis sous des surnoms qu'il ne comprend pas, s'impatiente de recevoir l'armée promise. Ser Jorah explique à Daenerys que Drogo la considère comme un cadeau et rendra un cadeau à son heure, sans qu'on puisse rien exiger d'un khal ; il juge les Dothrakis redoutables en terrain découvert, mais incapables de prendre un château. Il laisse aussi éclater sa rancœur envers Eddard Stark. Drogo s'installe au pied de la Mère des Montagnes, où il doit monter de nuit pour un sacrifice, et Daenerys découvre le rôle de ses sang-coureurs. Elle prépare pour son frère des vêtements dothrakis afin qu'il soit mieux respecté. Viserys arrive furieux, après avoir frappé Doreah, refuse les présents et menace sa sœur enceinte. Daenerys le frappe au visage avec une ceinture à médaillons et le chasse. Seule, elle s'endort contre un œuf de dragon en sentant bouger son enfant.",
  "locations": [
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "principal", "precision": "exacte", "quote": "Vaes Dothrak. La cité des seigneurs du cheval."},
-  {"place_id": "mere-des-montagnes", "name": "la Mère des Montagnes", "role": "mentionné", "precision": "zone", "note": "montagne sacrée au pied de laquelle Drogo s'installe ; seuls les hommes peuvent y monter", "quote": "au pied même de l’impressionnante Mère des Montagnes"},
-  {"place_id": "mer-dothrak", "name": "la mer Dothrak", "role": "souvenir", "precision": "zone", "quote": "Ta mésaventure de la mer Dothrak ne t’aurait-elle rien appris ?"},
-  {"place_id": "contrees-de-l-ombre", "name": "les Contrées de l’Ombre", "role": "mentionné", "precision": "zone", "quote": "les secondes devaient provenir des Contrées de l’Ombre, au-delà d’Asshai"},
-  {"place_id": "pentos", "name": "Pentos", "role": "souvenir", "precision": "exacte", "quote": "Votre frère eût été mieux inspiré de rester à Pentos pour ronger son frein."}
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Vaes Dothrak. La cité des seigneurs du cheval."
+  },
+  {
+   "place_id": "mere-des-montagnes",
+   "name": "la Mère des Montagnes",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "montagne sacrée au pied de laquelle Drogo s'installe ; seuls les hommes peuvent y monter",
+   "quote": "au pied même de l’impressionnante Mère des Montagnes"
+  },
+  {
+   "place_id": "mer-dothrak",
+   "name": "la mer Dothrak",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Ta mésaventure de la mer Dothrak ne t’aurait-elle rien appris ?"
+  },
+  {
+   "place_id": "contrees-de-l-ombre",
+   "name": "les Contrées de l’Ombre",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les secondes devaient provenir des Contrées de l’Ombre, au-delà d’Asshai"
+  },
+  {
+   "place_id": "pentos",
+   "name": "Pentos",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Votre frère eût été mieux inspiré de rester à Pentos pour ronger son frein."
+  }
  ],
- "movement": {"character": "daenerys-targaryen", "from": "mer-dothrak", "to": "vaes-dothrak", "note": "fin du voyage du khalasar"},
+ "movement": {
+  "character": "daenerys-targaryen",
+  "from": "mer-dothrak",
+  "to": "vaes-dothrak",
+  "note": "fin du voyage du khalasar"
+ },
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, khaleesi enceinte"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": true, "role": "réclame son armée, rejette les présents de sa sœur"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "conseille Daenerys"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "mène le khalasar à Vaes Dothrak"},
-  {"id": "cohollo", "name": "Cohollo", "present": true, "role": "doyen des sang-coureurs de Drogo"},
-  {"id": "haggo", "name": "Haggo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "qotho", "name": "Qhoto", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "guerrier qui suit Daenerys"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "guerrier qui suit Daenerys"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante"},
-  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante, frappée par Viserys"},
-  {"id": "dosh-khaleen", "name": "le dosh khaleen", "present": false, "role": "reines douairières de Vaes Dothrak", "kind": "groupe"},
-  {"id": "illyrio-mopatis", "name": "Illyrio", "present": false, "role": "avait déconseillé à Viserys de suivre le khalasar"},
-  {"id": "eddard-stark", "name": "Eddard Stark", "present": false, "role": "haï de ser Jorah"},
-  {"id": "robert-baratheon", "name": "Robert Baratheon", "present": false, "role": "jugé par ser Jorah"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "tombé au Trident"},
-  {"id": "barristan-selmy", "name": "ser Barristan le Hardi", "present": false, "role": "a rallié l'Usurpateur"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, khaleesi enceinte"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": true,
+   "role": "réclame son armée, rejette les présents de sa sœur"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "conseille Daenerys"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": true,
+   "role": "mène le khalasar à Vaes Dothrak"
+  },
+  {
+   "id": "cohollo",
+   "name": "Cohollo",
+   "present": true,
+   "role": "doyen des sang-coureurs de Drogo"
+  },
+  {
+   "id": "haggo",
+   "name": "Haggo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "qotho",
+   "name": "Qhoto",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "guerrier qui suit Daenerys"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "guerrier qui suit Daenerys"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante"
+  },
+  {
+   "id": "doreah",
+   "name": "Doreah",
+   "present": true,
+   "role": "servante, frappée par Viserys"
+  },
+  {
+   "id": "dosh-khaleen",
+   "name": "le dosh khaleen",
+   "present": false,
+   "role": "reines douairières de Vaes Dothrak",
+   "kind": "groupe"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "Illyrio",
+   "present": false,
+   "role": "avait déconseillé à Viserys de suivre le khalasar"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "haï de ser Jorah"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert Baratheon",
+   "present": false,
+   "role": "jugé par ser Jorah"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "tombé au Trident"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan le Hardi",
+   "present": false,
+   "role": "a rallié l'Usurpateur"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Arrive avec le khalasar à Vaes Dothrak, où Drogo doit la présenter au dosh khaleen.", "quote": "Il doit d’abord présenter la princesse au dosh khaleen et..."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "A dû plaider longuement auprès de Drogo pour que Viserys retrouve son rang dans le cortège.", "quote": "pour vaincre ensuite la répugnance du khal à laisser Viserys recouvrer son rang dans le cortège"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Considère désormais les Dothrakis comme son peuple, et se demande s'ils pourraient reconquérir le royaume sous un chef plus énergique que Viserys.", "quote": "Ils sont mon peuple, désormais, protesta-t-elle."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Se promet de donner à son fils des sang-coureurs pour le protéger de la trahison de ses gardes.", "quote": "de doter son fils, dès qu’il remonterait sur le Trône de Fer, de sang-coureurs"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Quand Viserys la menace, elle le frappe au visage avec une ceinture à médaillons, lui entaille la joue et le chasse.", "quote": "C’est toi qui t’oublies, dit-elle."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Aime tenir contre elle ses œufs de dragon, qui lui donnent l'impression d'être plus forte.", "quote": "leur simple contact lui procurait l’impression d’être plus forte, plus brave"},
-  {"subject": "viserys-targaryen", "type": "trait", "text": "Les Dothrakis le surnomment « le roi claudicant », puis « le roi charrié » ; il ne comprend pas qu'on se moque de lui.", "quote": "les Dothrakis l’avaient affublé du surnom dérisoire de Khal Rhae Mhar, « le roi claudicant »"},
-  {"subject": "viserys-targaryen", "type": "statut", "text": "Attend de Drogo dix mille hommes et une couronne d'or ; il méprise les Dothrakis.", "quote": "Il repartira dès l’instant où il tiendra ses dix mille hommes. Mon seigneur et maître lui a promis une couronne d’or."},
-  {"subject": "viserys-targaryen", "type": "événement", "text": "Frappe Doreah, rejette les vêtements offerts par sa sœur et la menace ; blessé à la joue, il jure de se venger.", "quote": "Le jour où je rentrerai dans mon royaume, tu me paieras ça, salope !"},
-  {"subject": "jorah-mormont", "type": "rumeur", "text": "Selon ser Jorah, Drogo considère Daenerys comme un cadeau et rendra un cadeau à son heure ; rien ne se réclame à un khal.", "quote": "Or Khal Drogo, lui, vous considère comme un cadeau."},
-  {"subject": "jorah-mormont", "type": "rumeur", "text": "Selon ser Jorah, le khalasar de Drogo compte quarante mille cavaliers, redoutables en terrain découvert mais incapables de prendre un château.", "quote": "Songez que le seul khalasar de Drogo peut aligner quarante mille guerriers en selle..."},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Hait Eddard Stark, qui l'a dépouillé de tout pour une affaire de braconniers.", "quote": "Il m’a dépouillé de tout ce que j’aimais, et pourquoi, je vous prie ? Pour une poignée de braconniers pouilleux !"},
-  {"subject": "khal-drogo", "type": "événement", "text": "Doit monter de nuit au sommet de la Mère des Montagnes avec ses sang-coureurs pour un sacrifice d'action de grâces.", "quote": "il doit se rendre, cette nuit, au sommet de la Mère des Montagnes"},
-  {"subject": "cohollo", "type": "trait", "text": "Doyen des sang-coureurs, trapu et chauve ; il a eu les dents brisées vingt ans plus tôt en sauvant Drogo enfant. Il traite Daenerys avec gentillesse.", "quote": "Daenerys vit venir à elle le doyen des trois sang-coureurs de Drogo, Cohollo."},
-  {"subject": "haggo", "type": "trait", "text": "Sang-coureur massif et taciturne, qui effraie Daenerys.", "quote": "Haggo par sa masse taciturne"},
-  {"subject": "qotho", "type": "trait", "text": "Sang-coureur aux yeux féroces, brutal avec Doreah et Irri.", "quote": "Qhoto par ses yeux féroces et la prestesse de ses mains sadiques"},
-  {"subject": "aggo", "type": "statut", "text": "Guerrier dothraki qui chevauche derrière Daenerys et Viserys.", "quote": "lorgnant par-dessus l’épaule Aggo et Rakharo qui les talonnaient"},
-  {"subject": "rakharo", "type": "statut", "text": "Guerrier dothraki qui chevauche derrière Daenerys et Viserys.", "quote": "lorgnant par-dessus l’épaule Aggo et Rakharo qui les talonnaient"},
-  {"subject": "jhiqui", "type": "événement", "text": "Explique à Daenerys que les sang-coureurs sont les frères du khal et doivent mourir avec lui.", "quote": "mais Jhiqui ne tarda pas à la détromper"},
-  {"subject": "doreah", "type": "événement", "text": "Envoyée inviter Viserys, elle est frappée par lui.", "quote": "traînant par le bras Doreah dont la pommette se violaçait d’une ecchymose"},
-  {"subject": "dosh-khaleen", "type": "trait", "text": "Reines douairières, seules habitantes permanentes de Vaes Dothrak ; elles ont décrété qu'en la cité les Dothrakis ne forment qu'un seul sang.", "quote": "Seules résident en permanence dans la cité sacrée, avec leurs esclaves et leurs serviteurs, les reines douairières du dosh khaleen"},
-  {"subject": "rhaegar", "type": "rumeur", "text": "Selon ser Jorah, l'armée de Rhaegar au Trident comptait peu de chevaliers, et beaucoup ont fui en le voyant tomber.", "quote": "En voyant Rhaegar tomber, beaucoup lâchèrent leurs armes"},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon ser Jorah, Robert serait assez téméraire pour affronter les Dothrakis en terrain découvert, mais son entourage l'en empêcherait.", "quote": "Joignant la bravoure à la force physique, il est bien suffisamment... téméraire"},
-  {"subject": "barristan-selmy", "type": "rumeur", "text": "Selon ce que sait Daenerys, ser Barristan le Hardi s'est rallié à l'Usurpateur.", "quote": "ser Barristan le Hardi, n’avait pas craint de rallier l’Usurpateur"}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Arrive avec le khalasar à Vaes Dothrak, où Drogo doit la présenter au dosh khaleen.",
+   "quote": "Il doit d’abord présenter la princesse au dosh khaleen et..."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "A dû plaider longuement auprès de Drogo pour que Viserys retrouve son rang dans le cortège.",
+   "quote": "pour vaincre ensuite la répugnance du khal à laisser Viserys recouvrer son rang dans le cortège"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Considère désormais les Dothrakis comme son peuple, et se demande s'ils pourraient reconquérir le royaume sous un chef plus énergique que Viserys.",
+   "quote": "Ils sont mon peuple, désormais, protesta-t-elle."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Se promet de donner à son fils des sang-coureurs pour le protéger de la trahison de ses gardes.",
+   "quote": "de doter son fils, dès qu’il remonterait sur le Trône de Fer, de sang-coureurs"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Quand Viserys la menace, elle le frappe au visage avec une ceinture à médaillons, lui entaille la joue et le chasse.",
+   "quote": "C’est toi qui t’oublies, dit-elle."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Aime tenir contre elle ses œufs de dragon, qui lui donnent l'impression d'être plus forte.",
+   "quote": "leur simple contact lui procurait l’impression d’être plus forte, plus brave"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "trait",
+   "text": "Les Dothrakis le surnomment « le roi claudicant », puis « le roi charrié » ; il ne comprend pas qu'on se moque de lui.",
+   "quote": "les Dothrakis l’avaient affublé du surnom dérisoire de Khal Rhae Mhar, « le roi claudicant »"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "statut",
+   "text": "Attend de Drogo dix mille hommes et une couronne d'or ; il méprise les Dothrakis.",
+   "quote": "Il repartira dès l’instant où il tiendra ses dix mille hommes. Mon seigneur et maître lui a promis une couronne d’or."
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "événement",
+   "text": "Frappe Doreah, rejette les vêtements offerts par sa sœur et la menace ; blessé à la joue, il jure de se venger.",
+   "quote": "Le jour où je rentrerai dans mon royaume, tu me paieras ça, salope !"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "rumeur",
+   "text": "Selon ser Jorah, Drogo considère Daenerys comme un cadeau et rendra un cadeau à son heure ; rien ne se réclame à un khal.",
+   "quote": "Or Khal Drogo, lui, vous considère comme un cadeau."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "rumeur",
+   "text": "Selon ser Jorah, le khalasar de Drogo compte quarante mille cavaliers, redoutables en terrain découvert mais incapables de prendre un château.",
+   "quote": "Songez que le seul khalasar de Drogo peut aligner quarante mille guerriers en selle..."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Hait Eddard Stark, qui l'a dépouillé de tout pour une affaire de braconniers.",
+   "quote": "Il m’a dépouillé de tout ce que j’aimais, et pourquoi, je vous prie ? Pour une poignée de braconniers pouilleux !"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Doit monter de nuit au sommet de la Mère des Montagnes avec ses sang-coureurs pour un sacrifice d'action de grâces.",
+   "quote": "il doit se rendre, cette nuit, au sommet de la Mère des Montagnes"
+  },
+  {
+   "subject": "cohollo",
+   "type": "trait",
+   "text": "Doyen des sang-coureurs, trapu et chauve ; il a eu les dents brisées vingt ans plus tôt en sauvant Drogo enfant. Il traite Daenerys avec gentillesse.",
+   "quote": "Daenerys vit venir à elle le doyen des trois sang-coureurs de Drogo, Cohollo."
+  },
+  {
+   "subject": "haggo",
+   "type": "trait",
+   "text": "Sang-coureur massif et taciturne, qui effraie Daenerys.",
+   "quote": "Haggo par sa masse taciturne"
+  },
+  {
+   "subject": "qotho",
+   "type": "trait",
+   "text": "Sang-coureur aux yeux féroces, brutal avec Doreah et Irri.",
+   "quote": "Qhoto par ses yeux féroces et la prestesse de ses mains sadiques"
+  },
+  {
+   "subject": "aggo",
+   "type": "statut",
+   "text": "Guerrier dothraki qui chevauche derrière Daenerys et Viserys.",
+   "quote": "lorgnant par-dessus l’épaule Aggo et Rakharo qui les talonnaient"
+  },
+  {
+   "subject": "rakharo",
+   "type": "statut",
+   "text": "Guerrier dothraki qui chevauche derrière Daenerys et Viserys.",
+   "quote": "lorgnant par-dessus l’épaule Aggo et Rakharo qui les talonnaient"
+  },
+  {
+   "subject": "jhiqui",
+   "type": "événement",
+   "text": "Explique à Daenerys que les sang-coureurs sont les frères du khal et doivent mourir avec lui.",
+   "quote": "mais Jhiqui ne tarda pas à la détromper"
+  },
+  {
+   "subject": "doreah",
+   "type": "événement",
+   "text": "Envoyée inviter Viserys, elle est frappée par lui.",
+   "quote": "traînant par le bras Doreah dont la pommette se violaçait d’une ecchymose"
+  },
+  {
+   "subject": "dosh-khaleen",
+   "type": "trait",
+   "text": "Reines douairières, seules habitantes permanentes de Vaes Dothrak ; elles ont décrété qu'en la cité les Dothrakis ne forment qu'un seul sang.",
+   "quote": "Seules résident en permanence dans la cité sacrée, avec leurs esclaves et leurs serviteurs, les reines douairières du dosh khaleen"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "rumeur",
+   "text": "Selon ser Jorah, l'armée de Rhaegar au Trident comptait peu de chevaliers, et beaucoup ont fui en le voyant tomber.",
+   "quote": "En voyant Rhaegar tomber, beaucoup lâchèrent leurs armes"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon ser Jorah, Robert serait assez téméraire pour affronter les Dothrakis en terrain découvert, mais son entourage l'en empêcherait.",
+   "quote": "Joignant la bravoure à la force physique, il est bien suffisamment... téméraire"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "rumeur",
+   "text": "Selon ce que sait Daenerys, ser Barristan le Hardi s'est rallié à l'Usurpateur.",
+   "quote": "ser Barristan le Hardi, n’avait pas craint de rallier l’Usurpateur"
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Les veuves du dosh khaleen prophétisent qu'un jour tous les khalasars se réuniront à Vaes Dothrak.", "quote": "ainsi que l’ont dès longtemps prophétisé les veuves royales"},
-  {"text": "Une prophétie concerne l'enfant que porte Daenerys ; Viserys s'en moque.", "quote": "puis la pitrerie des prophéties sur le marmot"},
-  {"text": "Blottie contre un œuf de dragon, Daenerys sent son enfant bouger et lui murmure qu'il est le vrai dragon.", "quote": "C’est toi , le dragon, murmura-t-elle, le vrai dragon."}
+  {
+   "text": "Les veuves du dosh khaleen prophétisent qu'un jour tous les khalasars se réuniront à Vaes Dothrak.",
+   "quote": "ainsi que l’ont dès longtemps prophétisé les veuves royales"
+  },
+  {
+   "text": "Une prophétie concerne l'enfant que porte Daenerys ; Viserys s'en moque.",
+   "quote": "puis la pitrerie des prophéties sur le marmot"
+  },
+  {
+   "text": "Blottie contre un œuf de dragon, Daenerys sent son enfant bouger et lui murmure qu'il est le vrai dragon.",
+   "quote": "C’est toi , le dragon, murmura-t-elle, le vrai dragon."
+  }
  ],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "viserys-targaryen",
+   "rel": "fratrie",
+   "b": "daenerys-targaryen",
+   "text": "Viserys rejette les vêtements offerts par sa sœur.",
+   "quote": "Le jour où je rentrerai dans mon royaume, tu me paieras ça, salope !"
+  }
+ ],
+ "identity_links": []
 }

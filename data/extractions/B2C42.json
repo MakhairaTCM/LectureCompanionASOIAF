@@ -7,104 +7,598 @@
  "summary_short": "Cortnay Penrose refuse de nouveau de livrer Accalmie et Edric Storm à Stannis et lui propose un duel. Stannis charge alors Davos de conduire Mélisandre de nuit sous le château, où elle donne naissance à une ombre.",
  "summary": "Stannis, accompagné de ses bannerets et de Mélisandre, s'approche des murs d'Accalmie pour une dernière entrevue avec ser Cortnay Penrose. Celui-ci refuse de se rendre et de livrer Edric Storm, insulte Mélisandre et défie Stannis en combat singulier ; le roi refuse. Sur le chemin du retour, Stannis demande son avis à Davos : il lui parle de ses seigneurs inconstants, des rumeurs sur l'inceste de Cersei, de la mort de Renly, qu'il revoit en rêve, et de la pêche que lui avait offerte son frère. Dans sa tente, il explique à Davos que Mélisandre a lu dans les flammes la mort prochaine de ser Cortnay et lui ordonne de l'emmener de nuit sous le château. Davos obéit à contrecœur, converse avec Mélisandre sur les hommes gris et sur la mort de mestre Cressen et de Renly, qu'elle nie avoir tués. Dans la caverne sous les remparts, Mélisandre se dévêt et met au monde une ombre, qui passe la herse et file sur l'eau. Davos reconnaît cette ombre.",
  "locations": [
-  {"place_id": "accalmie", "name": "Accalmie", "role": "principal", "precision": "exacte", "quote": "De près, la hauteur et l’épaisseur des remparts d’Accalmie l’étonnèrent presque autant qu’une nouveauté."},
-  {"place_id": "camp-de-stannis", "name": "Le camp de Stannis", "role": "principal", "precision": "zone", "quote": "Ils avaient cependant pénétré dans le camp, dépassaient l’impeccable alignement des tentes"},
-  {"place_id": "baie-des-naufrageurs", "name": "La baie des Naufrageurs", "role": "principal", "precision": "zone", "quote": "Ainsi se retrouva-t-il traversant derechef la baie des Naufrageurs à la faveur des ténèbres"},
-  {"place_id": "caverne-sous-accalmie", "name": "La caverne sous Accalmie", "role": "destination", "precision": "exacte", "quote": "Le tunnel débouchait sous le château dans une caverne où les seigneurs de l’Orage avaient jadis bâti leurs appontements."},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "Stannis avait eu beau laisser Selyse et son oncle Axell à Peyredragon"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Davos prit son temps avant de répondre : « Aller sur-le-champ frapper Port-Réal. »"},
-  {"place_id": "pont-l-amer", "name": "Pont-l’Amer", "role": "mentionné", "precision": "exacte", "quote": "Mon frère avait laissé à Pont-l’Amer la plus grande partie de ses troupes"},
-  {"place_id": "la-vespree", "name": "La Vesprée", "role": "souvenir", "precision": "exacte", "quote": "dans la grand-salle de La Vesprée"}
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "De près, la hauteur et l’épaisseur des remparts d’Accalmie l’étonnèrent presque autant qu’une nouveauté."
+  },
+  {
+   "place_id": "camp-de-stannis",
+   "name": "Le camp de Stannis",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Ils avaient cependant pénétré dans le camp, dépassaient l’impeccable alignement des tentes"
+  },
+  {
+   "place_id": "baie-des-naufrageurs",
+   "name": "La baie des Naufrageurs",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Ainsi se retrouva-t-il traversant derechef la baie des Naufrageurs à la faveur des ténèbres"
+  },
+  {
+   "place_id": "caverne-sous-accalmie",
+   "name": "La caverne sous Accalmie",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Le tunnel débouchait sous le château dans une caverne où les seigneurs de l’Orage avaient jadis bâti leurs appontements."
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Stannis avait eu beau laisser Selyse et son oncle Axell à Peyredragon"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Davos prit son temps avant de répondre : « Aller sur-le-champ frapper Port-Réal. »"
+  },
+  {
+   "place_id": "pont-l-amer",
+   "name": "Pont-l’Amer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Mon frère avait laissé à Pont-l’Amer la plus grande partie de ses troupes"
+  },
+  {
+   "place_id": "la-vespree",
+   "name": "La Vesprée",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "dans la grand-salle de La Vesprée"
+  }
  ],
- "movement": {"character": "davos-mervault", "from": "camp-de-stannis", "to": "caverne-sous-accalmie", "note": "Après le conseil, il conduit Mélisandre en barque de nuit jusqu'à la caverne sous Accalmie."},
+ "movement": {
+  "character": "davos-mervault",
+  "from": "camp-de-stannis",
+  "to": "caverne-sous-accalmie",
+  "note": "Après le conseil, il conduit Mélisandre en barque de nuit jusqu'à la caverne sous Accalmie."
+ },
  "characters": [
-  {"id": "davos-mervault", "name": "ser Davos", "present": true, "role": "POV, chevalier Oignon, ancien contrebandier"},
-  {"id": "stannis", "name": "Stannis", "present": true, "role": "roi autoproclamé, assiège Accalmie"},
-  {"id": "cortnay-penrose", "name": "ser Cortnay Penrose", "present": true, "role": "gouverneur d'Accalmie, refuse de se rendre"},
-  {"id": "melisandre", "name": "Mélisandre", "present": true, "role": "prêtresse rouge du Maître de la Lumière"},
-  {"id": "devan", "name": "Devan", "present": true, "role": "fils de Davos, écuyer de Stannis"},
-  {"id": "alester-florent", "name": "lord Alester Florent", "present": true, "role": "seigneur de Rubriand, oncle de Selyse"},
-  {"id": "bryce-caron", "name": "lord Bryce Caron", "present": true, "role": "seigneur des Marches, passé à Stannis"},
-  {"id": "guyard-le-vert", "name": "ser Guyard Morrigen", "present": true, "role": "ancien de la garde Arc-en-ciel, passé à Stannis"},
-  {"id": "lord-estremont", "name": "lord Estremont", "present": true, "role": "grand-père maternel de Stannis, favorable à l'attente"},
-  {"id": "jon-fossovoie", "name": "ser Jon Fossovoie", "present": true, "role": "des Fossovoie pomme-verte, banneret de Stannis"},
-  {"id": "bryan-fossovoie", "name": "ser Bryan", "present": true, "role": "des Fossovoie pomme-rouge, banneret de Stannis"},
-  {"id": "lord-errol", "name": "lord Errol", "present": true, "role": "banneret de Stannis"},
-  {"id": "lord-varner", "name": "lord Varnier", "present": true, "role": "banneret de Stannis"},
-  {"id": "chevalier-oignon", "name": "le Chevalier Oignon", "present": true, "role": "surnom de Davos"},
-  {"id": "lord-penrose", "name": "lord Penrose", "present": false, "role": "père âgé de ser Cortnay"},
-  {"id": "lord-de-la-noue", "name": "lord de la Nouë", "present": false, "role": "lieutenant de ser Cortnay, vingt ans"},
-  {"id": "edric-storm", "name": "Edric Storm", "present": false, "role": "bâtard de Robert, que Stannis réclame"},
-  {"id": "delena-florent", "name": "Delena", "present": false, "role": "nièce de lord Alester, mère d'Edric selon lui"},
-  {"id": "selyse", "name": "Selyse", "present": false, "role": "épouse de Stannis, restée à Peyredragon"},
-  {"id": "axell-florent", "name": "ser Axell", "present": false, "role": "oncle de Selyse, resté à Peyredragon"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "frère de Stannis, mort"},
-  {"id": "brienne-de-torth", "name": "Brienne", "present": false, "role": "accusée de la mort de Renly, absente"},
-  {"id": "emmon-cuy", "name": "ser Emmon Cuy", "present": false, "role": "a juré que Brienne était coupable"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": false, "role": "ne s'est pas rallié à Stannis"},
-  {"id": "cressen", "name": "mestre Cressen", "present": false, "role": "mort empoisonné, selon Mélisandre de sa propre main"},
-  {"id": "sladhor-saan", "name": "Sladhor Saan", "present": false, "role": "pirate de Lys, conseiller écarté"},
-  {"id": "lord-velaryon", "name": "lord Velaryon", "present": false, "role": "conseiller de guerre"},
-  {"id": "lord-celtigar", "name": "lord Celtigar", "present": false, "role": "banneret de Stannis"},
-  {"id": "enol", "name": "ser Enol", "present": false, "role": "beau-frère de Stannis, envoyé à Pont-l'Amer"},
-  {"id": "parmen-crane", "name": "ser Parmen Crane", "present": false, "role": "envoyé à Pont-l'Amer, non revenu"},
-  {"id": "doran-martell", "name": "Doran Martell", "present": false, "role": "prince de Dorne, fortifie les cols"},
-  {"id": "tywin-lannister", "name": "lord Tywin Lannister", "present": false, "role": "dit foncer vers l'ouest"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "accusée d'inceste par Stannis"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "frère aîné de Stannis, mort"},
-  {"id": "selwyn-etoile-du-soir", "name": "l'Étoile-du-Soir", "present": false, "role": "père de Brienne"}
+  {
+   "id": "davos-mervault",
+   "name": "ser Davos",
+   "present": true,
+   "role": "POV, chevalier Oignon, ancien contrebandier"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": true,
+   "role": "roi autoproclamé, assiège Accalmie"
+  },
+  {
+   "id": "ser-cortnay",
+   "name": "ser Cortnay Penrose",
+   "present": true,
+   "role": "gouverneur d'Accalmie, refuse de se rendre"
+  },
+  {
+   "id": "melisandre",
+   "name": "Mélisandre",
+   "present": true,
+   "role": "prêtresse rouge du Maître de la Lumière"
+  },
+  {
+   "id": "devan",
+   "name": "Devan",
+   "present": true,
+   "role": "fils de Davos, écuyer de Stannis"
+  },
+  {
+   "id": "alester-florent",
+   "name": "lord Alester Florent",
+   "present": true,
+   "role": "seigneur de Rubriand, oncle de Selyse"
+  },
+  {
+   "id": "bryce-caron",
+   "name": "lord Bryce Caron",
+   "present": true,
+   "role": "seigneur des Marches, passé à Stannis"
+  },
+  {
+   "id": "guyard-le-vert",
+   "name": "ser Guyard Morrigen",
+   "present": true,
+   "role": "ancien de la garde Arc-en-ciel, passé à Stannis"
+  },
+  {
+   "id": "lord-estremont",
+   "name": "lord Estremont",
+   "present": true,
+   "role": "grand-père maternel de Stannis, favorable à l'attente"
+  },
+  {
+   "id": "jon-fossovoie",
+   "name": "ser Jon Fossovoie",
+   "present": true,
+   "role": "des Fossovoie pomme-verte, banneret de Stannis"
+  },
+  {
+   "id": "bryan-fossovoie",
+   "name": "ser Bryan",
+   "present": true,
+   "role": "des Fossovoie pomme-rouge, banneret de Stannis"
+  },
+  {
+   "id": "lord-errol",
+   "name": "lord Errol",
+   "present": true,
+   "role": "banneret de Stannis"
+  },
+  {
+   "id": "lord-varner",
+   "name": "lord Varnier",
+   "present": true,
+   "role": "banneret de Stannis"
+  },
+  {
+   "id": "chevalier-oignon",
+   "name": "le Chevalier Oignon",
+   "present": true,
+   "role": "surnom de Davos"
+  },
+  {
+   "id": "lord-penrose",
+   "name": "lord Penrose",
+   "present": false,
+   "role": "père âgé de ser Cortnay"
+  },
+  {
+   "id": "lord-de-la-noue",
+   "name": "lord de la Nouë",
+   "present": false,
+   "role": "lieutenant de ser Cortnay, vingt ans"
+  },
+  {
+   "id": "edric-storm",
+   "name": "Edric Storm",
+   "present": false,
+   "role": "bâtard de Robert, que Stannis réclame"
+  },
+  {
+   "id": "delena-florent",
+   "name": "Delena",
+   "present": false,
+   "role": "nièce de lord Alester, mère d'Edric selon lui"
+  },
+  {
+   "id": "selyse",
+   "name": "Selyse",
+   "present": false,
+   "role": "épouse de Stannis, restée à Peyredragon"
+  },
+  {
+   "id": "axell-florent",
+   "name": "ser Axell",
+   "present": false,
+   "role": "oncle de Selyse, resté à Peyredragon"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "frère de Stannis, mort"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": false,
+   "role": "accusée de la mort de Renly, absente"
+  },
+  {
+   "id": "emmon-cuy",
+   "name": "ser Emmon Cuy",
+   "present": false,
+   "role": "a juré que Brienne était coupable"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": false,
+   "role": "ne s'est pas rallié à Stannis"
+  },
+  {
+   "id": "cressen",
+   "name": "mestre Cressen",
+   "present": false,
+   "role": "mort empoisonné, selon Mélisandre de sa propre main"
+  },
+  {
+   "id": "sladhor-saan",
+   "name": "Sladhor Saan",
+   "present": false,
+   "role": "pirate de Lys, conseiller écarté"
+  },
+  {
+   "id": "lord-velaryon",
+   "name": "lord Velaryon",
+   "present": false,
+   "role": "conseiller de guerre"
+  },
+  {
+   "id": "lord-celtigar",
+   "name": "lord Celtigar",
+   "present": false,
+   "role": "banneret de Stannis"
+  },
+  {
+   "id": "enol",
+   "name": "ser Enol",
+   "present": false,
+   "role": "beau-frère de Stannis, envoyé à Pont-l'Amer"
+  },
+  {
+   "id": "parmen-crane",
+   "name": "ser Parmen Crane",
+   "present": false,
+   "role": "envoyé à Pont-l'Amer, non revenu"
+  },
+  {
+   "id": "doran-martell",
+   "name": "Doran Martell",
+   "present": false,
+   "role": "prince de Dorne, fortifie les cols"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin Lannister",
+   "present": false,
+   "role": "dit foncer vers l'ouest"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "accusée d'inceste par Stannis"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "frère aîné de Stannis, mort"
+  },
+  {
+   "id": "selwyn-etoile-du-soir",
+   "name": "l'Étoile-du-Soir",
+   "present": false,
+   "role": "père de Brienne"
+  }
  ],
  "facts": [
-  {"subject": "davos-mervault", "type": "statut", "text": "Revenu depuis huit jours à Accalmie, il peine à obtenir une audience du roi ; son fils Devan est écuyer de Stannis et adopte le culte du cœur ardent.", "quote": "A la demande d’audience formulée dans l’heure de son retour, fin de non-recevoir : le roi était occupé."},
-  {"subject": "davos-mervault", "type": "trait", "text": "Il porte une pochette avec ses phalanges coupées comme porte-bonheur, qui lui rappellent la justice de Stannis ; il se refuse à mentir au roi.", "quote": "Elles me rappellent ce que je fus. D’où je suis sorti."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Il conseille à Stannis d'attaquer Port-Réal plutôt qu'Accalmie, puis obéit à contrecœur à l'ordre d'amener Mélisandre sous le château, de nuit et sans le navire habituel.", "quote": "Aller sur-le-champ frapper Port-Réal."},
-  {"subject": "davos-mervault", "type": "relation", "text": "Il méprise sa mission, juge Mélisandre menteuse sur la mort de Renly et la tient pour dangereuse.", "quote": "Menteuse."},
-  {"subject": "davos-mervault", "type": "trait", "text": "Il avait déjà introduit des oignons à Accalmie seize ans plus tôt, par le même tunnel, pendant le siège.", "quote": "C’était à l’époque la vie que, sous des dehors d’oignons, j’apportais à Accalmie."},
-  {"subject": "stannis", "type": "trait", "text": "Il paraît épuisé, hanté par des cauchemars depuis la mort de Renly ; seule Mélisandre lui procure un sommeil paisible, et elle partage sa tente.", "quote": "Il est hanté, depuis la mort de lord Renly, par d’effroyables cauchemars."},
-  {"subject": "stannis", "type": "statut", "text": "Il dispose de vingt mille hommes, assiège Accalmie par terre et par mer et refuse tout duel, jugeant que la victoire lui est assurée ; il offre le pardon et menace de pendre les rebelles s'il doit donner l'assaut.", "quote": "J’ai vingt mille hommes."},
-  {"subject": "stannis", "type": "relation", "text": "Il méprise ses bannerets inconstants, qu'il a pardonnés par nécessité, et n'oubliera pas leur trahison ; il apprécie la franchise de Davos.", "quote": "Pardonné, j’ai. Fait grâce, oui, mais pas oublié."},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon Stannis, Renly lui a lancé que sa fille serait celle d'un bouffon simple d'esprit, conte que Stannis juge absurde.", "quote": "Renly m’a flanqué ça dans les gencives lors des pourparlers."},
-  {"subject": "stannis", "type": "rumeur", "text": "Il croit que Cersei a trempé dans la mort de Robert et se promet de faire justice pour Robert, Jon Arryn et Ned Stark.", "quote": "Je suis convaincu que Cersei a trempé dans la mort de Robert."},
-  {"subject": "stannis", "type": "relation", "text": "Il avoue avoir aimé Renly ; il se souvient de la pêche que Renly lui a offerte lors de leur entrevue.", "quote": "mais je l’aimais, Davos. Je le sais maintenant."},
-  {"subject": "stannis", "type": "statut", "text": "Il craint qu'une défaite à Accalmie ne passe pour une déconfiture, car on le suit par crainte plus que par amour ; il redoute aussi que ser Loras ait pris l'infanterie de Pont-l'Amer.", "quote": "On me suit parce qu’on me craint"},
-  {"subject": "stannis", "type": "statut", "text": "Il dit qu'un jour il fera Davos lord, ne serait-ce que pour contrarier Celtigar et Florent.", "quote": "Un jour, je te ferai lord, contrebandier."},
-  {"subject": "stannis", "type": "trait", "text": "Il ne veut plus entendre parler de Sladhor Saan, qu'il juge cupide.", "quote": "Sladhor Saan ne rêve que d’or !"},
-  {"subject": "cortnay-penrose", "type": "trait", "text": "Chauve, barbe fauve en pelle, il refuse l'offre de Stannis (liberté pour la garnison contre Accalmie et Edric Storm), insulte Mélisandre et défie Stannis en duel ; il fait observer que le nom du château rappelle que les éléments s'y sont brisés.", "quote": "Combat singulier. Epée, lance ou telle arme qu’il vous conviendra de stipuler."},
-  {"subject": "cortnay-penrose", "type": "relation", "text": "Il défend Brienne contre l'accusation de meurtre, l'ayant connue enfant et ayant constaté son amour pour Renly.", "quote": "Elle a aimé Renly Baratheon dès la seconde où il lui apparut"},
-  {"subject": "cortnay-penrose", "type": "rumeur", "text": "Selon Mélisandre rapportée par Stannis, sa mort est lue dans les flammes pour le lendemain, pas en combat.", "quote": "Ser Cortnay sera mort d’ici demain."},
-  {"subject": "melisandre", "type": "trait", "text": "Prêtresse rouge portant un grand rubis à la gorge, elle sert Stannis et le Maître de la Lumière.", "quote": "Servante de votre roi et du Maître de la Lumière."},
-  {"subject": "melisandre", "type": "trait", "text": "Elle se dit une espèce de chevalier, champion de la lumière et de la vie, et refuse l'appel au dieu des ténèbres.", "quote": "Un champion de la lumière et de la vie."},
-  {"subject": "melisandre", "type": "rumeur", "text": "Selon Mélisandre, mestre Cressen s'est empoisonné de sa propre main en voulant l'empoisonner, et elle nie avoir tué Renly, ce dont Davos doute.", "quote": "Votre mestre s’est empoisonné de sa propre main."},
-  {"subject": "melisandre", "type": "événement", "text": "Elle se dévoile enceinte dans la caverne sous Accalmie et met au monde une ombre qui s'échappe à travers la herse.", "quote": "jusqu’à ce que l’ombre tout entière se fut extirpée au monde"},
-  {"subject": "melisandre", "type": "trait", "text": "Elle voit plusieurs avenirs possibles dans les flammes, qui projettent plusieurs ombres.", "quote": "Et Mélisandre les voit toutes."},
-  {"subject": "alester-florent", "type": "trait", "text": "Grand, riche, il porte un renard d'or sur son corselet ; il fut le premier des bannerets de Renly à passer à Stannis et à adopter le Maître de la Lumière ; il propose d'exhiber le père de ser Cortnay, la corde au cou.", "quote": "Florent voudrait l’exhiber plus fragile encore."},
-  {"subject": "alester-florent", "type": "rumeur", "text": "Il croit que lady Stark, venue négocier avec Renly, l'a tué parce qu'il menaçait son fils.", "quote": "la meurtrière du roi fut lady Stark"},
-  {"subject": "alester-florent", "type": "rumeur", "text": "Il soutient que le garçon Edric est de son sang, par sa nièce Delena.", "quote": "Il a eu pour mère ma nièce Delena, comme nul n’ignore."},
-  {"subject": "bryce-caron", "type": "rumeur", "text": "Il affirme que Brienne a tué Renly, d'après ser Emmon Cuy mourant.", "quote": "Ser Emmon Cuy n’a cessé d’en jurer jusqu’à son dernier souffle."},
-  {"subject": "guyard-le-vert", "type": "rumeur", "text": "Selon ser Guyard, Brienne s'est enfuie et a tué Renly.", "quote": "C’est de sa main qu’est mort le roi."},
-  {"subject": "lord-estremont", "type": "trait", "text": "Vieux seigneur, grand-père maternel de Stannis, favorable à l'attente ou à un champion unique, qui réprouve le culte du cœur ardent.", "quote": "l’antique lord Estremont, grand-père maternel du roi"},
-  {"subject": "devan", "type": "trait", "text": "Écuyer de Stannis, il porte le cœur ardent et prie le Maître de la Lumière.", "quote": "portait fièrement sur son doublet l’emblème du cœur ardent"},
-  {"subject": "lord-de-la-noue", "type": "statut", "text": "Lieutenant d'Accalmie, un jeune homme de vingt ans, cousin des Fossovoie, qui hériterait du commandement si Cortnay mourait.", "quote": "Un bleu de vingt ans."},
-  {"subject": "edric-storm", "type": "statut", "text": "Bâtard de Robert, que Stannis exige de se faire livrer ; il est à Accalmie.", "quote": "Le bâtard de mon frère doit m’être livré."},
-  {"subject": "doran-martell", "type": "statut", "text": "Il a convoqué son ban et fortifie les cols, selon Stannis.", "quote": "Doran Martell fortifie les cols."},
-  {"subject": "enol", "type": "statut", "text": "Beau-frère de Stannis, envoyé avec ser Parmen Crane à Pont-l'Amer, sans retour.", "quote": "J’ai envoyé mon beau-frère, ser Enol, et ser Parmen Crane"}
+  {
+   "subject": "davos-mervault",
+   "type": "statut",
+   "text": "Revenu depuis huit jours à Accalmie, il peine à obtenir une audience du roi ; son fils Devan est écuyer de Stannis et adopte le culte du cœur ardent.",
+   "quote": "A la demande d’audience formulée dans l’heure de son retour, fin de non-recevoir : le roi était occupé."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il porte une pochette avec ses phalanges coupées comme porte-bonheur, qui lui rappellent la justice de Stannis ; il se refuse à mentir au roi.",
+   "quote": "Elles me rappellent ce que je fus. D’où je suis sorti."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Il conseille à Stannis d'attaquer Port-Réal plutôt qu'Accalmie, puis obéit à contrecœur à l'ordre d'amener Mélisandre sous le château, de nuit et sans le navire habituel.",
+   "quote": "Aller sur-le-champ frapper Port-Réal."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "relation",
+   "text": "Il méprise sa mission, juge Mélisandre menteuse sur la mort de Renly et la tient pour dangereuse.",
+   "quote": "Menteuse."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il avait déjà introduit des oignons à Accalmie seize ans plus tôt, par le même tunnel, pendant le siège.",
+   "quote": "C’était à l’époque la vie que, sous des dehors d’oignons, j’apportais à Accalmie."
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Il paraît épuisé, hanté par des cauchemars depuis la mort de Renly ; seule Mélisandre lui procure un sommeil paisible, et elle partage sa tente.",
+   "quote": "Il est hanté, depuis la mort de lord Renly, par d’effroyables cauchemars."
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il dispose de vingt mille hommes, assiège Accalmie par terre et par mer et refuse tout duel, jugeant que la victoire lui est assurée ; il offre le pardon et menace de pendre les rebelles s'il doit donner l'assaut.",
+   "quote": "J’ai vingt mille hommes."
+  },
+  {
+   "subject": "stannis",
+   "type": "relation",
+   "text": "Il méprise ses bannerets inconstants, qu'il a pardonnés par nécessité, et n'oubliera pas leur trahison ; il apprécie la franchise de Davos.",
+   "quote": "Pardonné, j’ai. Fait grâce, oui, mais pas oublié."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Stannis, Renly lui a lancé que sa fille serait celle d'un bouffon simple d'esprit, conte que Stannis juge absurde.",
+   "quote": "Renly m’a flanqué ça dans les gencives lors des pourparlers."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Il croit que Cersei a trempé dans la mort de Robert et se promet de faire justice pour Robert, Jon Arryn et Ned Stark.",
+   "quote": "Je suis convaincu que Cersei a trempé dans la mort de Robert."
+  },
+  {
+   "subject": "stannis",
+   "type": "relation",
+   "text": "Il avoue avoir aimé Renly ; il se souvient de la pêche que Renly lui a offerte lors de leur entrevue.",
+   "quote": "mais je l’aimais, Davos. Je le sais maintenant."
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il craint qu'une défaite à Accalmie ne passe pour une déconfiture, car on le suit par crainte plus que par amour ; il redoute aussi que ser Loras ait pris l'infanterie de Pont-l'Amer.",
+   "quote": "On me suit parce qu’on me craint"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il dit qu'un jour il fera Davos lord, ne serait-ce que pour contrarier Celtigar et Florent.",
+   "quote": "Un jour, je te ferai lord, contrebandier."
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Il ne veut plus entendre parler de Sladhor Saan, qu'il juge cupide.",
+   "quote": "Sladhor Saan ne rêve que d’or !"
+  },
+  {
+   "subject": "ser-cortnay",
+   "type": "trait",
+   "text": "Chauve, barbe fauve en pelle, il refuse l'offre de Stannis (liberté pour la garnison contre Accalmie et Edric Storm), insulte Mélisandre et défie Stannis en duel ; il fait observer que le nom du château rappelle que les éléments s'y sont brisés.",
+   "quote": "Combat singulier. Epée, lance ou telle arme qu’il vous conviendra de stipuler."
+  },
+  {
+   "subject": "ser-cortnay",
+   "type": "relation",
+   "text": "Il défend Brienne contre l'accusation de meurtre, l'ayant connue enfant et ayant constaté son amour pour Renly.",
+   "quote": "Elle a aimé Renly Baratheon dès la seconde où il lui apparut"
+  },
+  {
+   "subject": "ser-cortnay",
+   "type": "rumeur",
+   "text": "Selon Mélisandre rapportée par Stannis, sa mort est lue dans les flammes pour le lendemain, pas en combat.",
+   "quote": "Ser Cortnay sera mort d’ici demain."
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Prêtresse rouge portant un grand rubis à la gorge, elle sert Stannis et le Maître de la Lumière.",
+   "quote": "Servante de votre roi et du Maître de la Lumière."
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Elle se dit une espèce de chevalier, champion de la lumière et de la vie, et refuse l'appel au dieu des ténèbres.",
+   "quote": "Un champion de la lumière et de la vie."
+  },
+  {
+   "subject": "melisandre",
+   "type": "rumeur",
+   "text": "Selon Mélisandre, mestre Cressen s'est empoisonné de sa propre main en voulant l'empoisonner, et elle nie avoir tué Renly, ce dont Davos doute.",
+   "quote": "Votre mestre s’est empoisonné de sa propre main."
+  },
+  {
+   "subject": "melisandre",
+   "type": "événement",
+   "text": "Elle se dévoile enceinte dans la caverne sous Accalmie et met au monde une ombre qui s'échappe à travers la herse.",
+   "quote": "jusqu’à ce que l’ombre tout entière se fut extirpée au monde"
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Elle voit plusieurs avenirs possibles dans les flammes, qui projettent plusieurs ombres.",
+   "quote": "Et Mélisandre les voit toutes."
+  },
+  {
+   "subject": "alester-florent",
+   "type": "trait",
+   "text": "Grand, riche, il porte un renard d'or sur son corselet ; il fut le premier des bannerets de Renly à passer à Stannis et à adopter le Maître de la Lumière ; il propose d'exhiber le père de ser Cortnay, la corde au cou.",
+   "quote": "Florent voudrait l’exhiber plus fragile encore."
+  },
+  {
+   "subject": "alester-florent",
+   "type": "rumeur",
+   "text": "Il croit que lady Stark, venue négocier avec Renly, l'a tué parce qu'il menaçait son fils.",
+   "quote": "la meurtrière du roi fut lady Stark"
+  },
+  {
+   "subject": "alester-florent",
+   "type": "rumeur",
+   "text": "Il soutient que le garçon Edric est de son sang, par sa nièce Delena.",
+   "quote": "Il a eu pour mère ma nièce Delena, comme nul n’ignore."
+  },
+  {
+   "subject": "bryce-caron",
+   "type": "rumeur",
+   "text": "Il affirme que Brienne a tué Renly, d'après ser Emmon Cuy mourant.",
+   "quote": "Ser Emmon Cuy n’a cessé d’en jurer jusqu’à son dernier souffle."
+  },
+  {
+   "subject": "guyard-le-vert",
+   "type": "rumeur",
+   "text": "Selon ser Guyard, Brienne s'est enfuie et a tué Renly.",
+   "quote": "C’est de sa main qu’est mort le roi."
+  },
+  {
+   "subject": "lord-estremont",
+   "type": "trait",
+   "text": "Vieux seigneur, grand-père maternel de Stannis, favorable à l'attente ou à un champion unique, qui réprouve le culte du cœur ardent.",
+   "quote": "l’antique lord Estremont, grand-père maternel du roi"
+  },
+  {
+   "subject": "devan",
+   "type": "trait",
+   "text": "Écuyer de Stannis, il porte le cœur ardent et prie le Maître de la Lumière.",
+   "quote": "portait fièrement sur son doublet l’emblème du cœur ardent"
+  },
+  {
+   "subject": "lord-de-la-noue",
+   "type": "statut",
+   "text": "Lieutenant d'Accalmie, un jeune homme de vingt ans, cousin des Fossovoie, qui hériterait du commandement si Cortnay mourait.",
+   "quote": "Un bleu de vingt ans."
+  },
+  {
+   "subject": "edric-storm",
+   "type": "statut",
+   "text": "Bâtard de Robert, que Stannis exige de se faire livrer ; il est à Accalmie.",
+   "quote": "Le bâtard de mon frère doit m’être livré."
+  },
+  {
+   "subject": "doran-martell",
+   "type": "statut",
+   "text": "Il a convoqué son ban et fortifie les cols, selon Stannis.",
+   "quote": "Doran Martell fortifie les cols."
+  },
+  {
+   "subject": "enol",
+   "type": "statut",
+   "text": "Beau-frère de Stannis, envoyé avec ser Parmen Crane à Pont-l'Amer, sans retour.",
+   "quote": "J’ai envoyé mon beau-frère, ser Enol, et ser Parmen Crane"
+  }
  ],
  "houses": [
-  {"id": "penrose", "fact": "La maison Penrose arbore des plumes croisées blanches sur champ fauve.", "quote": "les plumes croisées Penrose, blanches sur champ fauve"},
-  {"id": "florent", "fact": "Lord Alester Florent, sire de Rubriand, porte un renard d'or parmi des fleurs de lapis-lazuli et est l'oncle de la reine Selyse.", "quote": "un renard d’or rouge pointait son museau brillant parmi des guirlandes de fleurs en lapis-lazuli"},
-  {"id": "baratheon", "fact": "Stannis porte un diadème d'or rouge à pointes de flamme ; sa bannière associe le cerf couronné et le cœur ardent.", "quote": "diadème d’or rouge qui lui ceignait les tempes"}
+  {
+   "id": "penrose",
+   "fact": "La maison Penrose arbore des plumes croisées blanches sur champ fauve.",
+   "quote": "les plumes croisées Penrose, blanches sur champ fauve"
+  },
+  {
+   "id": "florent",
+   "fact": "Lord Alester Florent, sire de Rubriand, porte un renard d'or parmi des fleurs de lapis-lazuli et est l'oncle de la reine Selyse.",
+   "quote": "un renard d’or rouge pointait son museau brillant parmi des guirlandes de fleurs en lapis-lazuli"
+  },
+  {
+   "id": "baratheon",
+   "fact": "Stannis porte un diadème d'or rouge à pointes de flamme ; sa bannière associe le cerf couronné et le cœur ardent.",
+   "quote": "diadème d’or rouge qui lui ceignait les tempes"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Mélisandre a lu dans les flammes que Renly mourrait et que Cortnay Penrose mourrait le lendemain, et qu'il faut s'emparer d'Edric Storm.", "quote": "Ses flammes ne mentent pas. Elle y avait lu aussi la fin de Renly."},
-  {"text": "Stannis rêve parfois de la mort de Renly : une tente verte, des chandelles, des cris de femme et du sang, alors qu'il dormait sous sa tente.", "quote": "Une tente verte, des chandelles, des cris de femme. Et du sang."},
-  {"text": "Mélisandre a lu une autre journée où Renly écrasait Stannis sous les remparts de Port-Réal, preuve selon Stannis que plusieurs avenirs coexistent.", "quote": "Certaines lumières projettent plus d’une ombre."},
-  {"text": "Davos reconnaît l'ombre née de Mélisandre, ainsi que l'homme qui la projette.", "quote": "Cette ombre, il la connaissait. Comme il connaissait l’homme qui la projetait."}
+  {
+   "text": "Mélisandre a lu dans les flammes que Renly mourrait et que Cortnay Penrose mourrait le lendemain, et qu'il faut s'emparer d'Edric Storm.",
+   "quote": "Ses flammes ne mentent pas. Elle y avait lu aussi la fin de Renly."
+  },
+  {
+   "text": "Stannis rêve parfois de la mort de Renly : une tente verte, des chandelles, des cris de femme et du sang, alors qu'il dormait sous sa tente.",
+   "quote": "Une tente verte, des chandelles, des cris de femme. Et du sang."
+  },
+  {
+   "text": "Mélisandre a lu une autre journée où Renly écrasait Stannis sous les remparts de Port-Réal, preuve selon Stannis que plusieurs avenirs coexistent.",
+   "quote": "Certaines lumières projettent plus d’une ombre."
+  },
+  {
+   "text": "Davos reconnaît l'ombre née de Mélisandre, ainsi que l'homme qui la projette.",
+   "quote": "Cette ombre, il la connaissait. Comme il connaissait l’homme qui la projetait."
+  }
  ],
  "reader_inferences": [
-  {"text": "L'ombre que Davos reconnaît semble être celle de Stannis, déjà vue par Catelyn à la mort de Renly.", "subjects": ["melisandre", "stannis", "davos-mervault"], "evidence": ["B2C33", "B2C42"], "note": "Le chapitre ne nomme pas l'homme dont Davos reconnaît l'ombre."}
+  {
+   "text": "L'ombre que Davos reconnaît semble être celle de Stannis, déjà vue par Catelyn à la mort de Renly.",
+   "subjects": [
+    "davos-mervault",
+    "melisandre",
+    "stannis"
+   ],
+   "evidence": [
+    "B2C33",
+    "B2C42"
+   ],
+   "note": "Le chapitre ne nomme pas l'homme dont Davos reconnaît l'ombre."
+  }
  ],
  "identity_links": [
-  {"from": "chevalier-oignon", "to": "davos-mervault", "text": "Le « Chevalier Oignon » est Davos Mervault.", "quote": "n’est-ce pas votre Chevalier Oignon que j’aperçois ? Dans le mille, ser Davos."}
+  {
+   "from": "chevalier-oignon",
+   "to": "davos-mervault",
+   "text": "Le « Chevalier Oignon » est Davos Mervault.",
+   "quote": "n’est-ce pas votre Chevalier Oignon que j’aperçois ? Dans le mille, ser Davos."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "devan",
+   "text": "Devan est le fils de Davos.",
+   "quote": "A la demande d’audience formulée dans l’heure de son retour, fin de non-recevoir : le roi était occupé."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "edric-storm",
+   "note": "bâtard",
+   "text": "Edric Storm est le bâtard de Robert.",
+   "quote": "Le bâtard de mon frère doit m’être livré."
+  },
+  {
+   "a": "delena-florent",
+   "rel": "parent",
+   "b": "edric-storm",
+   "rumeur": true,
+   "text": "Selon lord Alester, Delena est la mère d'Edric.",
+   "quote": "Il a eu pour mère ma nièce Delena, comme nul n’ignore."
+  },
+  {
+   "a": "stannis",
+   "rel": "conjoint",
+   "b": "selyse",
+   "text": "Selyse est l'épouse de Stannis.",
+   "quote": "Pardonné, j’ai. Fait grâce, oui, mais pas oublié."
+  },
+  {
+   "a": "stannis",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le frère de Stannis.",
+   "quote": "mais je l’aimais, Davos. Je le sais maintenant."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Robert est le frère aîné de Stannis.",
+   "quote": "Pardonné, j’ai. Fait grâce, oui, mais pas oublié."
+  },
+  {
+   "a": "lord-penrose",
+   "rel": "parent",
+   "b": "ser-cortnay",
+   "text": "Lord Penrose est le père de ser Cortnay.",
+   "quote": "Florent voudrait l’exhiber plus fragile encore."
+  },
+  {
+   "a": "selwyn-etoile-du-soir",
+   "rel": "parent",
+   "b": "brienne-de-torth",
+   "text": "L'Étoile-du-Soir est le père de Brienne.",
+   "quote": "Elle a aimé Renly Baratheon dès la seconde où il lui apparut"
+  }
  ]
 }

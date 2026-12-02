@@ -7,138 +7,839 @@
  "summary_short": "À Port-Réal, Tyrion apprend par un message de Walder Frey la mort de Robb Stark et reçoit de son père l'aveu que la manœuvre a été préparée. Lord Tywin expose ses plans pour le Nord, Harrenhal et les Dorniens.",
  "summary": "Tyrion soupe seul avec Sansa, qui s'excuse de tout et va prier dans le bois sacré. Il est convoqué dans la loggia de la tour de la Main, où lord Tywin, Cersei, Joffrey, ser Kevan et le Grand Mestre Pycelle ont reçu un message de lord Walder Frey, qui annonce en termes voilés la mort de Robb Stark. Tywin expose ses plans : les Frey retiendront Edmure en otage, bloqueront les Mallister, et tous les châteaux qui se rendront seront épargnés, sauf Harrenhal, dont Gregor Clegane doit passer la garnison au fil de l'épée. Joffrey réclame la tête de Robb et se querelle avec Tywin, qui le fait raccompagner et donner du vinsonge. Resté seul avec son père, Tyrion comprend que celui-ci a préparé le massacre avec Walder Frey. Tywin confie comment il compte apaiser le prince Oberyn en désignant ser Amory Lorch, mort, comme assassin d'Elia et de ses enfants. Il détaille les récompenses promises aux Frey et affirme que Roose Bolton gouvernera le Nord et mariera Arya Stark à son fils bâtard. Tyrion conclut en demandant ce qu'il dira à Sansa.",
  "locations": [
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "principal", "precision": "exacte", "quote": "à la porte du Donjon Rouge"},
-  {"place_id": "loggia-de-la-tour-de-la-main", "name": "la loggia de la tour de la Main", "role": "principal", "precision": "exacte", "quote": "introduit dans la loggia il y découvrit"},
-  {"place_id": "bois-sacre-du-donjon-rouge", "name": "le bois sacré", "role": "mentionné", "precision": "exacte", "quote": "pour se rendre dans le bois sacré"},
-  {"place_id": "culpucier", "name": "Culpucier", "role": "mentionné", "precision": "exacte", "quote": "dans un boui-boui de Culpucier"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "mentionné", "precision": "exacte", "quote": "les tours jumelles de la maison Frey"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "Vivesaigues demeure, certes"},
-  {"place_id": "salvemer", "name": "Salvemer", "role": "mentionné", "precision": "exacte", "quote": "bloquer les Mallister à Salvemer"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "Harrenhal ? suggéra Tyrion"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "dans les entrailles de Castral Roc"},
-  {"place_id": "lancehelion", "name": "Lancehélion", "role": "mentionné", "precision": "exacte", "quote": "Jon Arryn appareilla pour Lancehélion"},
-  {"place_id": "val-d-arryn", "name": "le Val", "role": "mentionné", "precision": "zone", "quote": "y était-il parvenu, au Val"},
-  {"place_id": "nera", "name": "la Néra", "role": "mentionné", "precision": "exacte", "quote": "jusqu'à la Néra"}
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "à la porte du Donjon Rouge"
+  },
+  {
+   "place_id": "loggia-de-la-tour-de-la-main",
+   "name": "la loggia de la tour de la Main",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "introduit dans la loggia il y découvrit"
+  },
+  {
+   "place_id": "bois-sacre-du-donjon-rouge",
+   "name": "le bois sacré",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pour se rendre dans le bois sacré"
+  },
+  {
+   "place_id": "culpucier",
+   "name": "Culpucier",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans un boui-boui de Culpucier"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les tours jumelles de la maison Frey"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Vivesaigues demeure, certes"
+  },
+  {
+   "place_id": "salvemer",
+   "name": "Salvemer",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "bloquer les Mallister à Salvemer"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Harrenhal ? suggéra Tyrion"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans les entrailles de Castral Roc"
+  },
+  {
+   "place_id": "lancehelion",
+   "name": "Lancehélion",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Jon Arryn appareilla pour Lancehélion"
+  },
+  {
+   "place_id": "val-d-arryn",
+   "name": "le Val",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "y était-il parvenu, au Val"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusqu'à la Néra"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "donjon-rouge", "to": "loggia-de-la-tour-de-la-main", "note": "Convoqué par son père, il se rend à la tour de la Main."},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "donjon-rouge",
+  "to": "loggia-de-la-tour-de-la-main",
+  "note": "Convoqué par son père, il se rend à la tour de la Main."
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, Main du roi en fait, époux de Sansa"},
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "épouse de Tyrion, présente au souper"},
-  {"id": "podrick-payne", "name": "Podrick Payne", "present": true, "role": "écuyer de Tyrion"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "père de Tyrion, dirige la guerre"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine mère"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "roi, treize ans"},
-  {"id": "kevan-lannister", "name": "ser Kevan", "present": true, "role": "oncle de Tyrion"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "conseiller du roi"},
-  {"id": "boros", "name": "ser Boros Blount", "present": true, "role": "messager de lord Tywin"},
-  {"id": "oberyn-martell", "name": "le prince Oberyn", "present": false, "role": "envoyé de Dorne, loge au Donjon Rouge"},
-  {"id": "ellaria-sand", "name": "Ellaria Sand", "present": false, "role": "compagne d'Oberyn"},
-  {"id": "suite-dornienne", "name": "trois cents Dorniens", "present": false, "role": "suite d'Oberyn", "kind": "groupe"},
-  {"id": "mace-tyrell", "name": "Mace Tyrell", "present": false, "role": "seigneur de Hautjardin, hôte du Donjon Rouge"},
-  {"id": "mere-de-mace-tyrell", "name": "ce chétif résidu de mère dont Mace Tyrell était équipé", "present": false, "role": "a insulté Ellaria Sand"},
-  {"id": "margaery-tyrell", "name": "Margaery Tyrell", "present": false, "role": "future épouse de Joffrey"},
-  {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "roi du Nord, annoncé mort"},
-  {"id": "catelyn-stark", "name": "lady Catelyn", "present": false, "role": "mère de Robb"},
-  {"id": "arya-stark", "name": "Arya Stark", "present": false, "role": "cadette des Stark, cherchée"},
-  {"id": "walder-frey", "name": "lord Walder", "present": false, "role": "seigneur du Pont, auteur du message"},
-  {"id": "edmure", "name": "Edmure Tully", "present": false, "role": "otage de Walder Frey"},
-  {"id": "brynden-tully", "name": "le Silure", "present": false, "role": "tient Vivesaigues"},
-  {"id": "jason-mallister", "name": "Jason Mallister", "present": false, "role": "seigneur riverain en lutte"},
-  {"id": "lord-nerbosc", "name": "Tytos Nerbosc", "present": false, "role": "seigneur riverain en lutte"},
-  {"id": "jonos-bracken", "name": "Jonos Bracken", "present": false, "role": "seigneur riverain que Tywin veut retourner"},
-  {"id": "emmon-frey", "name": "ser Emmon Frey", "present": false, "role": "futur seigneur de Vivesaigues selon Tywin"},
-  {"id": "lancel", "name": "Lancel", "present": false, "role": "cousin du roi, doit épouser une Frey"},
-  {"id": "daven-lannister", "name": "Daven", "present": false, "role": "chevalier Lannister, doit épouser une Frey"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": false, "role": "doit devenir gouverneur du Nord selon Tywin"},
-  {"id": "ramsay", "name": "son bâtard de fils", "present": false, "role": "fils de Bolton, promis à Arya selon Tywin"},
-  {"id": "gregor-clegane", "name": "ser Gregor", "present": false, "role": "reçoit l'ordre de détruire Harrenhal"},
-  {"id": "braves-compaings", "name": "les Braves Compaings", "present": false, "role": "mercenaires d'Harrenhal", "kind": "groupe"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": false, "role": "ancien maître des finances, parti pour le Val"},
-  {"id": "varys", "name": "Varys", "present": false, "role": "a cherché Arya"},
-  {"id": "jacelyn-predeaux", "name": "ser Jacelyn", "present": false, "role": "a cherché Arya"},
-  {"id": "bronn", "name": "Bronn", "present": false, "role": "envoyé en recherche des héritiers des Epois"},
-  {"id": "epois", "name": "les Epois", "present": false, "role": "créanciers jetés par-dessus les murs", "kind": "groupe"},
-  {"id": "amory-lorch", "name": "ser Amory Lorch", "present": false, "role": "désigné comme assassin d'Elia et de ses enfants"},
-  {"id": "varshe-hevre", "name": "Varshé Hèvre", "present": false, "role": "a fait déchiqueter ser Amory"},
-  {"id": "elia-de-dorne", "name": "la princesse Elia", "present": false, "role": "morte, évoquée"},
-  {"id": "rhaenys-fille-de-rhaegar", "name": "Rhaenys", "present": false, "role": "petite fille de Rhaegar, morte"},
-  {"id": "fils-de-rhaegar", "name": "le nouveau-né", "present": false, "role": "enfant d'Elia, mort"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "père des enfants morts"},
-  {"id": "aerys-targaryen", "name": "Aerys", "present": false, "role": "roi déchu évoqué par Tywin"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "ancien roi, évoqué"},
-  {"id": "ilyn-payne", "name": "ser Ilyn Payne", "present": false, "role": "ne parle pas"},
-  {"id": "doran-martell", "name": "le prince Doran", "present": false, "role": "frère d'Oberyn"},
-  {"id": "lewyn-martell", "name": "le prince Lewyn", "present": false, "role": "mort, ses restes ramenés à Dorne"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "a négocié avec Doran à Dorne"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "prétendant évoqué"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, Main du roi en fait, époux de Sansa"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "épouse de Tyrion, présente au souper"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Podrick Payne",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "père de Tyrion, dirige la guerre"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine mère"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "roi, treize ans"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "ser Kevan",
+   "present": true,
+   "role": "oncle de Tyrion"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "conseiller du roi"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": true,
+   "role": "messager de lord Tywin"
+  },
+  {
+   "id": "oberyn-martell",
+   "name": "le prince Oberyn",
+   "present": false,
+   "role": "envoyé de Dorne, loge au Donjon Rouge"
+  },
+  {
+   "id": "ellaria-sand",
+   "name": "Ellaria Sand",
+   "present": false,
+   "role": "compagne d'Oberyn"
+  },
+  {
+   "id": "suite-dornienne",
+   "name": "trois cents Dorniens",
+   "present": false,
+   "role": "suite d'Oberyn",
+   "kind": "groupe"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "Mace Tyrell",
+   "present": false,
+   "role": "seigneur de Hautjardin, hôte du Donjon Rouge"
+  },
+  {
+   "id": "mere-de-mace-tyrell",
+   "name": "ce chétif résidu de mère dont Mace Tyrell était équipé",
+   "present": false,
+   "role": "a insulté Ellaria Sand"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery Tyrell",
+   "present": false,
+   "role": "future épouse de Joffrey"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "roi du Nord, annoncé mort"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "mère de Robb"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya Stark",
+   "present": false,
+   "role": "cadette des Stark, cherchée"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": false,
+   "role": "seigneur du Pont, auteur du message"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure Tully",
+   "present": false,
+   "role": "otage de Walder Frey"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "le Silure",
+   "present": false,
+   "role": "tient Vivesaigues"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "Jason Mallister",
+   "present": false,
+   "role": "seigneur riverain en lutte"
+  },
+  {
+   "id": "lord-nerbosc",
+   "name": "Tytos Nerbosc",
+   "present": false,
+   "role": "seigneur riverain en lutte"
+  },
+  {
+   "id": "jonos-bracken",
+   "name": "Jonos Bracken",
+   "present": false,
+   "role": "seigneur riverain que Tywin veut retourner"
+  },
+  {
+   "id": "emmon-frey",
+   "name": "ser Emmon Frey",
+   "present": false,
+   "role": "futur seigneur de Vivesaigues selon Tywin"
+  },
+  {
+   "id": "lancel",
+   "name": "Lancel",
+   "present": false,
+   "role": "cousin du roi, doit épouser une Frey"
+  },
+  {
+   "id": "daven-lannister",
+   "name": "Daven",
+   "present": false,
+   "role": "chevalier Lannister, doit épouser une Frey"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "doit devenir gouverneur du Nord selon Tywin"
+  },
+  {
+   "id": "ramsay",
+   "name": "son bâtard de fils",
+   "present": false,
+   "role": "fils de Bolton, promis à Arya selon Tywin"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor",
+   "present": false,
+   "role": "reçoit l'ordre de détruire Harrenhal"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": false,
+   "role": "mercenaires d'Harrenhal",
+   "kind": "groupe"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": false,
+   "role": "ancien maître des finances, parti pour le Val"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "a cherché Arya"
+  },
+  {
+   "id": "jacelyn-predeaux",
+   "name": "ser Jacelyn",
+   "present": false,
+   "role": "a cherché Arya"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": false,
+   "role": "envoyé en recherche des héritiers des Epois"
+  },
+  {
+   "id": "epois",
+   "name": "les Epois",
+   "present": false,
+   "role": "créanciers jetés par-dessus les murs",
+   "kind": "groupe"
+  },
+  {
+   "id": "amory-lorch",
+   "name": "ser Amory Lorch",
+   "present": false,
+   "role": "désigné comme assassin d'Elia et de ses enfants"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "Varshé Hèvre",
+   "present": false,
+   "role": "a fait déchiqueter ser Amory"
+  },
+  {
+   "id": "elia-de-dorne",
+   "name": "la princesse Elia",
+   "present": false,
+   "role": "morte, évoquée"
+  },
+  {
+   "id": "rhaenys",
+   "name": "Rhaenys",
+   "present": false,
+   "role": "petite fille de Rhaegar, morte"
+  },
+  {
+   "id": "fils-de-rhaegar",
+   "name": "le nouveau-né",
+   "present": false,
+   "role": "enfant d'Elia, mort"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "père des enfants morts"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "roi déchu évoqué par Tywin"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "ancien roi, évoqué"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn Payne",
+   "present": false,
+   "role": "ne parle pas"
+  },
+  {
+   "id": "doran-martell",
+   "name": "le prince Doran",
+   "present": false,
+   "role": "frère d'Oberyn"
+  },
+  {
+   "id": "lewyn-martell",
+   "name": "le prince Lewyn",
+   "present": false,
+   "role": "mort, ses restes ramenés à Dorne"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "a négocié avec Doran à Dorne"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "prétendant évoqué"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Tyrion a logé Oberyn et sa suite dans un bastion d'angle du Donjon Rouge, aussi loin que possible des Tyrell, pour éviter les bagarres.", "quote": "Il avait installé le prince Oberyn et sa noble suite dans un bastion d'angle"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Tyrion travaille sur les livres de comptes de Littlefinger et y découvre des emprunts de la Couronne qu'il regrette de n'avoir pas connus avant d'avoir fait jeter les Epois par-dessus les murs.", "quote": "tâcher de traquer quelques dragons d'or dans l'inextricable dédale des livres de comptes de Littlefinger"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Tyrion comprend que son père a organisé la mort de Robb avec Walder Frey et qu'il en a été tenu à l'écart ; Tywin le lui dit en toutes lettres.", "quote": "Cette partie-là se jouait sans toi."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Sansa s'excuse constamment auprès de Tyrion ; elle prie chaque nuit dans le bois sacré et au septuaire, et refuse que Tyrion l'accompagne, disant qu'il n'y a ni prêtres, ni chants, ni cierges.", "quote": "Il n'y a là ni prêtres ni chants ni cierges."},
-  {"subject": "sansa-stark", "type": "statut", "text": "Tywin rappelle à Tyrion que le mariage n'est pas encore consommé ; Sansa porte le Nord à ses enfants dans les plans de Tywin.", "quote": "il n'y a pas que Joffrey qui ait à prendre un pucelage"},
-  {"subject": "podrick-payne", "type": "trait", "text": "Podrick sert à Tyrion une louchée de pois trop copieuse.", "quote": "Podrick Payne lui en flanqua dans l'assiette une louchée si copieuse"},
-  {"subject": "boros", "type": "trait", "text": "Ser Boros Blount vient chercher Tyrion de la part de son père.", "quote": "lorsque celui-ci survint le mander de la part de messire son père"},
-  {"subject": "oberyn-martell", "type": "statut", "text": "Oberyn demande à Tyrion quand viendra la justice promise ; sa suite se heurte aux Tyrell.", "quote": "Eh bien, la justice que vous nous aviez promise, c'est pour bientôt ?"},
-  {"subject": "oberyn-martell", "type": "rumeur", "text": "Selon Tywin, Oberyn a toujours été à demi dément et aurait tenté de soulever Dorne en faveur de Viserys, sans que personne n'en parle.", "quote": "Personne n'en parle, mais oui."},
-  {"subject": "ellaria-sand", "type": "événement", "text": "La mère de Mace Tyrell a qualifié Ellaria Sand de « catin de l'aspic », provoquant une échauffourée dans la cour.", "quote": "avait qualifié Ellaria Sand de"},
-  {"subject": "mere-de-mace-tyrell", "type": "événement", "text": "Elle a insulté Ellaria Sand dans la cour du Donjon Rouge, ce qui a déclenché une vilaine échauffourée.", "quote": "il s'était produit une vilaine échauffourée dans la cour"},
-  {"subject": "mace-tyrell", "type": "statut", "text": "Une bagarre à Culpucier a fait un mort parmi les hommes d'armes de Mace Tyrell et deux ébouillantés du côté de lord Gargalen.", "quote": "faisant un mort parmi les hommes d'armes Tyrell"},
-  {"subject": "suite-dornienne", "type": "statut", "text": "Environ trois cents Dorniens accompagnent Oberyn au Donjon Rouge et causent des tensions.", "quote": "j'ai trois cents maudits Dorniens"},
-  {"subject": "joffrey", "type": "statut", "text": "Joffrey a treize ans, selon Tywin, et il aura besoin d'une leçon sévère.", "quote": "Il n'a que treize ans."},
-  {"subject": "joffrey", "type": "événement", "text": "Joffrey veut que tous les seigneurs rebelles soient tués, réclame la tête de Robb Stark pour la servir à Sansa à son banquet de noces, et refuse de s'excuser auprès de Tywin.", "quote": "Je vais la faire servir à Sansa lors de mon banquet de noce."},
-  {"subject": "joffrey", "type": "événement", "text": "Joffrey défie Tywin, en disant qu'Aerys lui faisait peur et que son grand-père se planquait à Castral Roc ; il est renvoyé dans sa chambre avec du vinsonge.", "quote": "n'empêche qu'il vous fichait une sacrée trouille"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Tywin dit à Tyrion que l'objectif était de se défaire à bas prix d'un ennemi dangereux, et que seuls ceux qui devaient jouer un rôle étaient informés ; Tyrion en conclut qu'il a préparé l'opération avec Walder Frey.", "quote": "Nous défaire au prix le plus bas possible d'un ennemi dangereux, voilà quel était mon objectif"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Tywin refuse de croire la guerre gagnée tant qu'il reste des ennemis, et promet des conditions généreuses aux châteaux qui se rendront, sauf à Harrenhal.", "quote": "Rien n'est gagné tant qu'il reste des ennemis sur le terrain"},
-  {"subject": "tywin-lannister", "type": "trait", "text": "Tywin apprend à Joffrey qu'un roi qui doit affirmer qu'il est le roi n'en est pas un, et que son devoir est d'aider à se relever ceux qui tombent à genoux.", "quote": "est tout sauf un véritable roi"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Tywin compte dire à Oberyn que ser Amory Lorch, mort, a tué Elia et ses enfants, et que Gregor Clegane n'y est pour rien ; il demande à Tyrion de répéter cette version.", "quote": "Je lui dirai que c'était ser Amory Lorch, l'assassin d'Elia et de ses enfants"},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Tywin affirme que Gregor Clegane a tué Elia parce qu'il avait omis de lui dire de l'épargner, et que le meurtre d'enfants était indispensable pour convaincre Robert de la loyauté des Lannister.", "quote": "Parce que j'avais omis de lui dire de l'épargner."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Tywin juge la présence d'Oberyn malencontreuse : son frère Doran est circonspect, alors qu'Oberyn a toujours été à demi dément.", "quote": "La présence du prince Oberyn est malencontreuse."},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Cersei excuse les propos de Joffrey et reproche à Tyrion d'avoir traité Joffrey de monstre ; Tywin la renvoie.", "quote": "Joffrey ne parlait pas sérieusement."},
-  {"subject": "kevan-lannister", "type": "événement", "text": "Ser Kevan s'étonne que Joffrey veuille faire embrasser à Sansa la tête de Robb, puisqu'elle est devenue sa tante par mariage, puis raccompagne le roi.", "quote": "dame Sansa est devenue votre tante, par son mariage"},
-  {"subject": "mestre-pycelle", "type": "événement", "text": "Tywin demande à Pycelle une tisane de vinsonge pour Joffrey ; le roi proteste.", "quote": "Pycelle, une bonne tisane, peut-être, pour permettre à Sa Majesté de reposer en paix ?"},
-  {"subject": "robb-stark", "type": "événement", "text": "Un message de lord Walder, scellé du sceau des Frey, annonce la mort de Robb Stark aux Lannister.", "quote": "Il est mort !"},
-  {"subject": "catelyn-stark", "type": "rumeur", "text": "Selon Tywin, Catelyn aurait été tuée aussi, même si Frey comptait la garder en captivité.", "quote": "Tuée aussi, je dirais."},
-  {"subject": "walder-frey", "type": "événement", "text": "Lord Walder envoie un message en termes voilés (une truite ferrée, deux peaux de loup) pour annoncer la mort de Robb.", "quote": "Roslin a ferré une belle grosse truite"},
-  {"subject": "walder-frey", "type": "rumeur", "text": "Selon Tyrion, Walder Frey n'aurait pas osé exécuter ce plan sans l'assurance d'une protection.", "quote": "jamais il n'aurait osé l'exécuter sans l'assurance d'une protection"},
-  {"subject": "edmure", "type": "statut", "text": "Walder Frey détient Edmure Tully en otage, ce qui doit tenir le Silure tranquille.", "quote": "tant que Walder Frey détient en otage Edmure Tully"},
-  {"subject": "brynden-tully", "type": "statut", "text": "Selon Tywin, le Silure n'osera pas trop faire le méchant à Vivesaigues tant qu'Edmure est otage.", "quote": "le Silure n'osera pas trop faire le méchant"},
-  {"subject": "jason-mallister", "type": "statut", "text": "Selon Tywin, Jason Mallister continuera de se battre pour l'honneur, mais les Frey sont en mesure de le bloquer à Salvemer.", "quote": "les Frey sont en mesure de bloquer les Mallister à Salvemer"},
-  {"subject": "lord-nerbosc", "type": "statut", "text": "Selon Tywin, Tytos Nerbosc continuera de se battre pour l'honneur.", "quote": "Jason Mallister et Tytos Nerbosc continueront de se battre pour l'honneur"},
-  {"subject": "jonos-bracken", "type": "statut", "text": "Tywin pense pouvoir convaincre Jonos Bracken, par quelques appâts, de changer de bord et d'attaquer les Nerbosc.", "quote": "quelques bons appâts devraient suffire à convaincre Jonos Bracken de changer de bord et d'attaquer les Nerbosc"},
-  {"subject": "emmon-frey", "type": "statut", "text": "La Couronne doit accorder Vivesaigues à ser Emmon Frey dès la reddition du Silure.", "quote": "La Couronne accordera Vivesaigues à ser Emmon Frey dès la reddition du Silure."},
-  {"subject": "lancel", "type": "statut", "text": "Lancel doit épouser une fille Frey.", "quote": "Lancel et Daven épouseront des filles Frey"},
-  {"subject": "daven-lannister", "type": "statut", "text": "Daven doit épouser une fille Frey.", "quote": "Lancel et Daven épouseront des filles Frey"},
-  {"subject": "roose-bolton", "type": "statut", "text": "Selon Tywin, Roose Bolton doit devenir gouverneur du Nord et emmener Arya Stark chez lui.", "quote": "Roose Bolton devient gouverneur du Nord et emmène Arya Stark chez lui."},
-  {"subject": "arya-stark", "type": "rumeur", "text": "Selon Tywin, Arya Stark est peut-être vivante, car Littlefinger a pu la retrouver, et Bolton la marierait à son bâtard.", "quote": "Lord Bolton mariera la petite à son bâtard de fils."},
-  {"subject": "ramsay", "type": "statut", "text": "Selon Tywin, Ramsay épouserait Arya Stark, sous l'autorité de Roose Bolton.", "quote": "Lord Bolton mariera la petite à son bâtard de fils."},
-  {"subject": "gregor-clegane", "type": "événement", "text": "Tywin a ordonné à ser Gregor de passer Harrenhal tout entière au fil de l'épée ; il veut aussi le tenir éloigné de Port-Réal tant que les Dorniens y séjournent.", "quote": "J'ai ordonné à ser Gregor de passer la place tout entière au fil de l'épée."},
-  {"subject": "braves-compaings", "type": "statut", "text": "Tywin veut débarrasser le royaume des Braves Compaings en détruisant Harrenhal.", "quote": "Mieux vaut que le royaume soit débarrassé de ces Braves Compaings."},
-  {"subject": "petyr-baelish", "type": "rumeur", "text": "Selon Tywin, Littlefinger a peut-être réussi à retrouver Arya ; Tyrion pense qu'il entrerait à Harrenhal sans une goutte de sang sur ses habits.", "quote": "Peut-être Littlefinger a-t-il réussi là où toi et Varys aviez échoué."},
-  {"subject": "varys", "type": "statut", "text": "Varys et ser Jacelyn ont cherché Arya Stark pendant plus de six mois sans succès.", "quote": "Varys et ser Jacelyn l'ont cherchée pendant plus de six mois."},
-  {"subject": "jacelyn-predeaux", "type": "statut", "text": "Ser Jacelyn a cherché Arya Stark plus de six mois avec Varys.", "quote": "Varys et ser Jacelyn l'ont cherchée pendant plus de six mois."},
-  {"subject": "epois", "type": "événement", "text": "Joffrey a fait jeter les Epois par-dessus les murs, alors que beaucoup avaient emprunté à la Couronne.", "quote": "ces salauds d'Epois par-dessus les murs"},
-  {"subject": "amory-lorch", "type": "événement", "text": "Selon Tywin, ser Amory a apporté le corps de la petite fille de Rhaegar et s'est montré bestial avec elle ; il est mort, déchiqueté par un ours sur ordre de Varshé Hèvre après la chute d'Harrenhal.", "quote": "Varshé Hèvre a fait déchiqueter ser Amory par un ours après la chute d'Harrenhal."},
-  {"subject": "varshe-hevre", "type": "événement", "text": "Varshé Hèvre a fait déchiqueter ser Amory Lorch par un ours après la chute d'Harrenhal.", "quote": "Varshé Hèvre a fait déchiqueter ser Amory par un ours après la chute d'Harrenhal."},
-  {"subject": "rhaenys-fille-de-rhaegar", "type": "rumeur", "text": "Selon Tywin, la petite Rhaenys a été trouvée cachée sous le lit de son père, puis tuée ; son corps lui a été apporté.", "quote": "Il l'avait découverte cachée sous le lit de son père"},
-  {"subject": "elia-de-dorne", "type": "rumeur", "text": "Selon Tywin, la princesse Elia et le nouveau-né se trouvaient dans la nursery, un étage plus bas, quand ils ont été tués ; elle aurait dû être épargnée.", "quote": "La princesse Elia et le nouveau-né se trouvaient dans la nursery, un étage plus bas."},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Cersei, Robert frappa un jour Joffrey si fort qu'il lui fit sauter deux dents de lait.", "quote": "qu'il lui fit sauter deux dents de lait"},
-  {"subject": "robert-baratheon", "type": "rumeur", "text": "Selon Tywin, Robert se voyait en héros et ne voulait pas tuer d'enfants, mais comprenait que les enfants de Rhaegar devaient mourir.", "quote": "Seulement, il se voyait sous les espèces d'un héros, et les héros ne tuent pas d'enfants."},
-  {"subject": "aerys-targaryen", "type": "trait", "text": "Aerys rappelait aux gens qu'il était le roi et était friand d'arracher les langues.", "quote": "Et il était lui aussi follement friand d'arracher les langues."},
-  {"subject": "ilyn-payne", "type": "trait", "text": "Ser Ilyn Payne ne répondrait pas à une question, selon Tywin.", "quote": "il te serait loisible de questionner ser Ilyn Payne, à ce détail près que tu n'en obtiendrais point de réponse"},
-  {"subject": "margaery-tyrell", "type": "statut", "text": "La seule chose capitale pour Joffrey, selon Tywin, est le pucelage de Margaery Tyrell.", "quote": "c'est le pucelage de Margaery Tyrell"},
-  {"subject": "jon-arryn", "type": "événement", "text": "Jon Arryn alla à Lancehélion ramener les restes du prince Lewyn et s'entretint avec Doran, mettant fin aux rumeurs de guerre.", "quote": "Jon Arryn appareilla pour Lancehélion sous couleur d'y ramener les restes du prince Lewyn"},
-  {"subject": "lewyn-martell", "type": "statut", "text": "Les restes du prince Lewyn ont été ramenés à Lancehélion par Jon Arryn.", "quote": "Jon Arryn appareilla pour Lancehélion sous couleur d'y ramener les restes du prince Lewyn"},
-  {"subject": "doran-martell", "type": "trait", "text": "Selon Tywin, Doran est circonspect, subtil et réfléchi, voire indolent, et pèse chaque geste et chaque mot.", "quote": "Son frère est un homme circonspect"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion a logé Oberyn et sa suite dans un bastion d'angle du Donjon Rouge, aussi loin que possible des Tyrell, pour éviter les bagarres.",
+   "quote": "Il avait installé le prince Oberyn et sa noble suite dans un bastion d'angle"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Tyrion travaille sur les livres de comptes de Littlefinger et y découvre des emprunts de la Couronne qu'il regrette de n'avoir pas connus avant d'avoir fait jeter les Epois par-dessus les murs.",
+   "quote": "tâcher de traquer quelques dragons d'or dans l'inextricable dédale des livres de comptes de Littlefinger"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion comprend que son père a organisé la mort de Robb avec Walder Frey et qu'il en a été tenu à l'écart ; Tywin le lui dit en toutes lettres.",
+   "quote": "Cette partie-là se jouait sans toi."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Sansa s'excuse constamment auprès de Tyrion ; elle prie chaque nuit dans le bois sacré et au septuaire, et refuse que Tyrion l'accompagne, disant qu'il n'y a ni prêtres, ni chants, ni cierges.",
+   "quote": "Il n'y a là ni prêtres ni chants ni cierges."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Tywin rappelle à Tyrion que le mariage n'est pas encore consommé ; Sansa porte le Nord à ses enfants dans les plans de Tywin.",
+   "quote": "il n'y a pas que Joffrey qui ait à prendre un pucelage"
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "trait",
+   "text": "Podrick sert à Tyrion une louchée de pois trop copieuse.",
+   "quote": "Podrick Payne lui en flanqua dans l'assiette une louchée si copieuse"
+  },
+  {
+   "subject": "boros",
+   "type": "trait",
+   "text": "Ser Boros Blount vient chercher Tyrion de la part de son père.",
+   "quote": "lorsque celui-ci survint le mander de la part de messire son père"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "statut",
+   "text": "Oberyn demande à Tyrion quand viendra la justice promise ; sa suite se heurte aux Tyrell.",
+   "quote": "Eh bien, la justice que vous nous aviez promise, c'est pour bientôt ?"
+  },
+  {
+   "subject": "oberyn-martell",
+   "type": "rumeur",
+   "text": "Selon Tywin, Oberyn a toujours été à demi dément et aurait tenté de soulever Dorne en faveur de Viserys, sans que personne n'en parle.",
+   "quote": "Personne n'en parle, mais oui."
+  },
+  {
+   "subject": "ellaria-sand",
+   "type": "événement",
+   "text": "La mère de Mace Tyrell a qualifié Ellaria Sand de « catin de l'aspic », provoquant une échauffourée dans la cour.",
+   "quote": "avait qualifié Ellaria Sand de"
+  },
+  {
+   "subject": "mere-de-mace-tyrell",
+   "type": "événement",
+   "text": "Elle a insulté Ellaria Sand dans la cour du Donjon Rouge, ce qui a déclenché une vilaine échauffourée.",
+   "quote": "il s'était produit une vilaine échauffourée dans la cour"
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "statut",
+   "text": "Une bagarre à Culpucier a fait un mort parmi les hommes d'armes de Mace Tyrell et deux ébouillantés du côté de lord Gargalen.",
+   "quote": "faisant un mort parmi les hommes d'armes Tyrell"
+  },
+  {
+   "subject": "suite-dornienne",
+   "type": "statut",
+   "text": "Environ trois cents Dorniens accompagnent Oberyn au Donjon Rouge et causent des tensions.",
+   "quote": "j'ai trois cents maudits Dorniens"
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Joffrey a treize ans, selon Tywin, et il aura besoin d'une leçon sévère.",
+   "quote": "Il n'a que treize ans."
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Joffrey veut que tous les seigneurs rebelles soient tués, réclame la tête de Robb Stark pour la servir à Sansa à son banquet de noces, et refuse de s'excuser auprès de Tywin.",
+   "quote": "Je vais la faire servir à Sansa lors de mon banquet de noce."
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Joffrey défie Tywin, en disant qu'Aerys lui faisait peur et que son grand-père se planquait à Castral Roc ; il est renvoyé dans sa chambre avec du vinsonge.",
+   "quote": "n'empêche qu'il vous fichait une sacrée trouille"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tywin dit à Tyrion que l'objectif était de se défaire à bas prix d'un ennemi dangereux, et que seuls ceux qui devaient jouer un rôle étaient informés ; Tyrion en conclut qu'il a préparé l'opération avec Walder Frey.",
+   "quote": "Nous défaire au prix le plus bas possible d'un ennemi dangereux, voilà quel était mon objectif"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Tywin refuse de croire la guerre gagnée tant qu'il reste des ennemis, et promet des conditions généreuses aux châteaux qui se rendront, sauf à Harrenhal.",
+   "quote": "Rien n'est gagné tant qu'il reste des ennemis sur le terrain"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Tywin apprend à Joffrey qu'un roi qui doit affirmer qu'il est le roi n'en est pas un, et que son devoir est d'aider à se relever ceux qui tombent à genoux.",
+   "quote": "est tout sauf un véritable roi"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tywin compte dire à Oberyn que ser Amory Lorch, mort, a tué Elia et ses enfants, et que Gregor Clegane n'y est pour rien ; il demande à Tyrion de répéter cette version.",
+   "quote": "Je lui dirai que c'était ser Amory Lorch, l'assassin d'Elia et de ses enfants"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Tywin affirme que Gregor Clegane a tué Elia parce qu'il avait omis de lui dire de l'épargner, et que le meurtre d'enfants était indispensable pour convaincre Robert de la loyauté des Lannister.",
+   "quote": "Parce que j'avais omis de lui dire de l'épargner."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Tywin juge la présence d'Oberyn malencontreuse : son frère Doran est circonspect, alors qu'Oberyn a toujours été à demi dément.",
+   "quote": "La présence du prince Oberyn est malencontreuse."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Cersei excuse les propos de Joffrey et reproche à Tyrion d'avoir traité Joffrey de monstre ; Tywin la renvoie.",
+   "quote": "Joffrey ne parlait pas sérieusement."
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "événement",
+   "text": "Ser Kevan s'étonne que Joffrey veuille faire embrasser à Sansa la tête de Robb, puisqu'elle est devenue sa tante par mariage, puis raccompagne le roi.",
+   "quote": "dame Sansa est devenue votre tante, par son mariage"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "événement",
+   "text": "Tywin demande à Pycelle une tisane de vinsonge pour Joffrey ; le roi proteste.",
+   "quote": "Pycelle, une bonne tisane, peut-être, pour permettre à Sa Majesté de reposer en paix ?"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Un message de lord Walder, scellé du sceau des Frey, annonce la mort de Robb Stark aux Lannister.",
+   "quote": "Il est mort !"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "rumeur",
+   "text": "Selon Tywin, Catelyn aurait été tuée aussi, même si Frey comptait la garder en captivité.",
+   "quote": "Tuée aussi, je dirais."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "événement",
+   "text": "Lord Walder envoie un message en termes voilés (une truite ferrée, deux peaux de loup) pour annoncer la mort de Robb.",
+   "quote": "Roslin a ferré une belle grosse truite"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "rumeur",
+   "text": "Selon Tyrion, Walder Frey n'aurait pas osé exécuter ce plan sans l'assurance d'une protection.",
+   "quote": "jamais il n'aurait osé l'exécuter sans l'assurance d'une protection"
+  },
+  {
+   "subject": "edmure",
+   "type": "statut",
+   "text": "Walder Frey détient Edmure Tully en otage, ce qui doit tenir le Silure tranquille.",
+   "quote": "tant que Walder Frey détient en otage Edmure Tully"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "statut",
+   "text": "Selon Tywin, le Silure n'osera pas trop faire le méchant à Vivesaigues tant qu'Edmure est otage.",
+   "quote": "le Silure n'osera pas trop faire le méchant"
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "statut",
+   "text": "Selon Tywin, Jason Mallister continuera de se battre pour l'honneur, mais les Frey sont en mesure de le bloquer à Salvemer.",
+   "quote": "les Frey sont en mesure de bloquer les Mallister à Salvemer"
+  },
+  {
+   "subject": "lord-nerbosc",
+   "type": "statut",
+   "text": "Selon Tywin, Tytos Nerbosc continuera de se battre pour l'honneur.",
+   "quote": "Jason Mallister et Tytos Nerbosc continueront de se battre pour l'honneur"
+  },
+  {
+   "subject": "jonos-bracken",
+   "type": "statut",
+   "text": "Tywin pense pouvoir convaincre Jonos Bracken, par quelques appâts, de changer de bord et d'attaquer les Nerbosc.",
+   "quote": "quelques bons appâts devraient suffire à convaincre Jonos Bracken de changer de bord et d'attaquer les Nerbosc"
+  },
+  {
+   "subject": "emmon-frey",
+   "type": "statut",
+   "text": "La Couronne doit accorder Vivesaigues à ser Emmon Frey dès la reddition du Silure.",
+   "quote": "La Couronne accordera Vivesaigues à ser Emmon Frey dès la reddition du Silure."
+  },
+  {
+   "subject": "lancel",
+   "type": "statut",
+   "text": "Lancel doit épouser une fille Frey.",
+   "quote": "Lancel et Daven épouseront des filles Frey"
+  },
+  {
+   "subject": "daven-lannister",
+   "type": "statut",
+   "text": "Daven doit épouser une fille Frey.",
+   "quote": "Lancel et Daven épouseront des filles Frey"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Selon Tywin, Roose Bolton doit devenir gouverneur du Nord et emmener Arya Stark chez lui.",
+   "quote": "Roose Bolton devient gouverneur du Nord et emmène Arya Stark chez lui."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "rumeur",
+   "text": "Selon Tywin, Arya Stark est peut-être vivante, car Littlefinger a pu la retrouver, et Bolton la marierait à son bâtard.",
+   "quote": "Lord Bolton mariera la petite à son bâtard de fils."
+  },
+  {
+   "subject": "ramsay",
+   "type": "statut",
+   "text": "Selon Tywin, Ramsay épouserait Arya Stark, sous l'autorité de Roose Bolton.",
+   "quote": "Lord Bolton mariera la petite à son bâtard de fils."
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "événement",
+   "text": "Tywin a ordonné à ser Gregor de passer Harrenhal tout entière au fil de l'épée ; il veut aussi le tenir éloigné de Port-Réal tant que les Dorniens y séjournent.",
+   "quote": "J'ai ordonné à ser Gregor de passer la place tout entière au fil de l'épée."
+  },
+  {
+   "subject": "braves-compaings",
+   "type": "statut",
+   "text": "Tywin veut débarrasser le royaume des Braves Compaings en détruisant Harrenhal.",
+   "quote": "Mieux vaut que le royaume soit débarrassé de ces Braves Compaings."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Selon Tywin, Littlefinger a peut-être réussi à retrouver Arya ; Tyrion pense qu'il entrerait à Harrenhal sans une goutte de sang sur ses habits.",
+   "quote": "Peut-être Littlefinger a-t-il réussi là où toi et Varys aviez échoué."
+  },
+  {
+   "subject": "varys",
+   "type": "statut",
+   "text": "Varys et ser Jacelyn ont cherché Arya Stark pendant plus de six mois sans succès.",
+   "quote": "Varys et ser Jacelyn l'ont cherchée pendant plus de six mois."
+  },
+  {
+   "subject": "jacelyn-predeaux",
+   "type": "statut",
+   "text": "Ser Jacelyn a cherché Arya Stark plus de six mois avec Varys.",
+   "quote": "Varys et ser Jacelyn l'ont cherchée pendant plus de six mois."
+  },
+  {
+   "subject": "epois",
+   "type": "événement",
+   "text": "Joffrey a fait jeter les Epois par-dessus les murs, alors que beaucoup avaient emprunté à la Couronne.",
+   "quote": "ces salauds d'Epois par-dessus les murs"
+  },
+  {
+   "subject": "amory-lorch",
+   "type": "événement",
+   "text": "Selon Tywin, ser Amory a apporté le corps de la petite fille de Rhaegar et s'est montré bestial avec elle ; il est mort, déchiqueté par un ours sur ordre de Varshé Hèvre après la chute d'Harrenhal.",
+   "quote": "Varshé Hèvre a fait déchiqueter ser Amory par un ours après la chute d'Harrenhal."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "événement",
+   "text": "Varshé Hèvre a fait déchiqueter ser Amory Lorch par un ours après la chute d'Harrenhal.",
+   "quote": "Varshé Hèvre a fait déchiqueter ser Amory par un ours après la chute d'Harrenhal."
+  },
+  {
+   "subject": "rhaenys",
+   "type": "rumeur",
+   "text": "Selon Tywin, la petite Rhaenys a été trouvée cachée sous le lit de son père, puis tuée ; son corps lui a été apporté.",
+   "quote": "Il l'avait découverte cachée sous le lit de son père"
+  },
+  {
+   "subject": "elia-de-dorne",
+   "type": "rumeur",
+   "text": "Selon Tywin, la princesse Elia et le nouveau-né se trouvaient dans la nursery, un étage plus bas, quand ils ont été tués ; elle aurait dû être épargnée.",
+   "quote": "La princesse Elia et le nouveau-né se trouvaient dans la nursery, un étage plus bas."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Cersei, Robert frappa un jour Joffrey si fort qu'il lui fit sauter deux dents de lait.",
+   "quote": "qu'il lui fit sauter deux dents de lait"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "rumeur",
+   "text": "Selon Tywin, Robert se voyait en héros et ne voulait pas tuer d'enfants, mais comprenait que les enfants de Rhaegar devaient mourir.",
+   "quote": "Seulement, il se voyait sous les espèces d'un héros, et les héros ne tuent pas d'enfants."
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "trait",
+   "text": "Aerys rappelait aux gens qu'il était le roi et était friand d'arracher les langues.",
+   "quote": "Et il était lui aussi follement friand d'arracher les langues."
+  },
+  {
+   "subject": "ilyn-payne",
+   "type": "trait",
+   "text": "Ser Ilyn Payne ne répondrait pas à une question, selon Tywin.",
+   "quote": "il te serait loisible de questionner ser Ilyn Payne, à ce détail près que tu n'en obtiendrais point de réponse"
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "statut",
+   "text": "La seule chose capitale pour Joffrey, selon Tywin, est le pucelage de Margaery Tyrell.",
+   "quote": "c'est le pucelage de Margaery Tyrell"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "événement",
+   "text": "Jon Arryn alla à Lancehélion ramener les restes du prince Lewyn et s'entretint avec Doran, mettant fin aux rumeurs de guerre.",
+   "quote": "Jon Arryn appareilla pour Lancehélion sous couleur d'y ramener les restes du prince Lewyn"
+  },
+  {
+   "subject": "lewyn-martell",
+   "type": "statut",
+   "text": "Les restes du prince Lewyn ont été ramenés à Lancehélion par Jon Arryn.",
+   "quote": "Jon Arryn appareilla pour Lancehélion sous couleur d'y ramener les restes du prince Lewyn"
+  },
+  {
+   "subject": "doran-martell",
+   "type": "trait",
+   "text": "Selon Tywin, Doran est circonspect, subtil et réfléchi, voire indolent, et pèse chaque geste et chaque mot.",
+   "quote": "Son frère est un homme circonspect"
+  }
  ],
  "houses": [
-  {"id": "frey", "fact": "Le sceau de lord Walder est de cire gris argenté et porte les tours jumelles de la maison Frey.", "quote": "les tours jumelles de la maison Frey"},
-  {"id": "lannister", "fact": "Tywin dit que les Lannister se sont ralliés tardivement à Robert et qu'ils devaient prouver leur loyauté.", "quote": "Nous nous étions tardivement ralliés à la cause de Robert."},
-  {"id": "martell", "fact": "Oberyn Martell attend la justice promise pour la mort d'Elia et de ses enfants.", "quote": "Eh bien, la justice que vous nous aviez promise, c'est pour bientôt ?"}
+  {
+   "id": "frey",
+   "fact": "Le sceau de lord Walder est de cire gris argenté et porte les tours jumelles de la maison Frey.",
+   "quote": "les tours jumelles de la maison Frey"
+  },
+  {
+   "id": "lannister",
+   "fact": "Tywin dit que les Lannister se sont ralliés tardivement à Robert et qu'ils devaient prouver leur loyauté.",
+   "quote": "Nous nous étions tardivement ralliés à la cause de Robert."
+  },
+  {
+   "id": "martell",
+   "fact": "Oberyn Martell attend la justice promise pour la mort d'Elia et de ses enfants.",
+   "quote": "Eh bien, la justice que vous nous aviez promise, c'est pour bientôt ?"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Lord Tywin est le père de Tyrion.",
+   "quote": "Cette partie-là se jouait sans toi."
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "conjoint",
+   "b": "sansa-stark",
+   "text": "Sansa est l'épouse de Tyrion, mariage non consommé.",
+   "quote": "il n'y a pas que Joffrey qui ait à prendre un pucelage"
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Cersei est la mère du roi Joffrey.",
+   "quote": "Je vais la faire servir à Sansa lors de mon banquet de noce."
+  },
+  {
+   "a": "oberyn-martell",
+   "rel": "fratrie",
+   "b": "doran-martell",
+   "text": "Doran est le frère d'Oberyn.",
+   "quote": "La présence du prince Oberyn est malencontreuse."
+  },
+  {
+   "a": "elia-de-dorne",
+   "rel": "parent",
+   "b": "fils-de-rhaegar",
+   "text": "Le nouveau-né est l'enfant d'Elia.",
+   "quote": "Je lui dirai que c'était ser Amory Lorch, l'assassin d'Elia et de ses enfants"
+  },
+  {
+   "a": "rhaegar",
+   "rel": "parent",
+   "b": "fils-de-rhaegar",
+   "text": "Le nouveau-né est l'enfant de Rhaegar.",
+   "quote": "Je lui dirai que c'était ser Amory Lorch, l'assassin d'Elia et de ses enfants"
+  },
+  {
+   "a": "rhaegar",
+   "rel": "parent",
+   "b": "rhaenys",
+   "text": "Rhaenys est la fille de Rhaegar.",
+   "quote": "Je lui dirai que c'était ser Amory Lorch, l'assassin d'Elia et de ses enfants"
+  },
+  {
+   "a": "roose-bolton",
+   "rel": "parent",
+   "b": "ramsay",
+   "note": "bâtard",
+   "text": "Ramsay est le bâtard de Roose Bolton.",
+   "quote": "Lord Bolton mariera la petite à son bâtard de fils."
+  },
+  {
+   "a": "ramsay",
+   "rel": "fiance",
+   "b": "arya-stark",
+   "rumeur": true,
+   "text": "Selon Tywin, Bolton marierait Arya à son bâtard.",
+   "quote": "Lord Bolton mariera la petite à son bâtard de fils."
+  },
+  {
+   "a": "mere-de-mace-tyrell",
+   "rel": "parent",
+   "b": "mace-tyrell",
+   "text": "La mère de Mace Tyrell.",
+   "quote": "avait qualifié Ellaria Sand de"
+  }
+ ]
 }

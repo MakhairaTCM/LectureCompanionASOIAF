@@ -39,10 +39,12 @@ Tu connais peut-être la saga. **Fais comme si tu ne la connaissais pas.** Le co
   "control": [ {"region": "voir liste", "house": "slug", "holder": "id", "text": "…", "quote": "…"} ],
   "omens": [ {"text": "…", "quote": "…"} ],
   "reader_inferences": [ {"text": "…", "subjects": ["id"], "evidence": ["B1C00", "B1C01"], "note": "…"} ],
-  "identity_links": [ {"from": "ancien id", "to": "id", "text": "…", "quote": "…"} ]
+  "identity_links": [ {"from": "ancien id", "to": "id", "text": "…", "quote": "…"} ],
+  "kinship": [ {"a": "id", "rel": "parent|conjoint|fiance|fratrie", "b": "id", "note": "bâtard|demi|veuf|…", "rumeur": true, "text": "…", "quote": "…"} ]
 }
 ```
 
+- `kinship` : liens de parenté que le texte établit (parent = a est le père ou la mère de b). Rien de déduit d'ailleurs ; un lien affirmé sans confirmation a `"rumeur": true`. Les arbres généalogiques du site en sont construits, chapitre par chapitre.
 - Le personnage POV a `"role": "POV, …"`.
 - `facts` couvre tous les personnages présents qui reçoivent une information nouvelle (âge, apparence, titre, relation, ce qu'ils font, ce qui leur arrive). Pas de redite d'un fait déjà établi, sauf s'il change.
 - `control.region` : `royaume` (qui règne), `nord`, `conflans`, `iles-de-fer`, `dorne`, `terres-orage`, `val`, `ouest`, `terres-couronne`, `bief`, `nouveau-don`, `don-brandon`, `au-dela-du-mur`, `essos`. N'ajoute une entrée que si le texte dit explicitement qui tient ou gouverne la région, ou qu'elle change de mains.

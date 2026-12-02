@@ -1,57 +1,259 @@
 {
-  "id": "B3C21",
-  "book": 3,
-  "chapter": 21,
-  "pov": "jaime-lannister",
-  "pov_label": "Jaime",
-  "summary_short": "Sur la route royale, Jaime et Brienne perdent ser Cleos dans une embuscade, puis tombent aux mains des Braves Compaings.",
-  "summary": "Jaime, enchaîné, chevauche avec Brienne et ser Cleos à travers des terres ravagées, et traverse Viergétang déserte. Il provoque Brienne, que ses moqueries exaspèrent, et se remémore avec nostalgie son intimité avec Cersei. Une embuscade d'archers tue ser Cleos. Jaime s'empare de l'épée du mort et affronte Brienne, qui finit par le désarmer, après un long combat dans un ruisseau. Des hommes en armes les entourent alors : ce sont les Braves Compaings, qui servent désormais lord Bolton et le roi du Nord. Brienne et Jaime sont malmenés et emmenés prisonniers. Jaime tente en vain de corrompre Urswyck avec une promesse de rançon. Au crépuscule, ils sont livrés à Varshé Hèvre, qui fait infliger un châtiment à Jaime au sabre. Le chapitre s'achève sur le cri de Jaime.",
-  "locations": [
-    {"place_id": "viergetang", "name": "Viergétang", "role": "principal", "precision": "exacte", "quote": "À Viergétang, le saumon rouge de lord Mouton flottait toujours sur le château"},
-    {"place_id": "route-royale-viergetang-sombreval", "name": "La route royale entre Viergétang et Sombreval", "role": "principal", "precision": "zone", "quote": "Elle emprunte la route de Sombreval"},
-    {"place_id": "septuaire-pille-des-braves-compaings", "name": "Le petit septuaire pillé", "role": "principal", "precision": "zone", "quote": "occupé à piller un petit septuaire"},
-    {"place_id": "sombreval", "name": "Sombreval", "role": "destination", "precision": "zone", "quote": "Sombreval me va, cousinet."},
-    {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "Lord Tywin risque de nous garder rancune pour la vente d'Harrenhal à lord Bolton."},
-    {"place_id": "castral-roc", "name": "Castral Roc", "role": "souvenir", "precision": "exacte", "quote": "Il savonnait celui de Cersei, à Castral Roc, durant leur enfance."},
-    {"place_id": "port-real", "name": "Port-Réal", "role": "destination", "precision": "exacte", "quote": "Désenchaînez-moi les poignets, et je jouerai les muets jusqu'à Port-Réal."}
-  ],
-  "movement": null,
-  "characters": [
-    {"id": "jaime-lannister", "name": "Jaime", "present": true, "role": "POV, prisonnier enchaîné"},
-    {"id": "brienne-de-torth", "name": "Brienne", "present": true, "role": "escorte Jaime, capturée"},
-    {"id": "cleos-frey", "name": "ser Cleos", "present": true, "role": "cousin de Jaime, tué dans l'embuscade"},
-    {"id": "loyal-ursywck", "name": "Urswyck", "present": true, "role": "chef du groupe qui capture Jaime"},
-    {"id": "rorge", "name": "Rorge", "present": true, "role": "membre des Braves Compaings, frappe Jaime"},
-    {"id": "timeon", "name": "Timeon", "present": true, "role": "Dornien des Braves Compaings"},
-    {"id": "varshe-hevre", "name": "Varshé Hèvre", "present": true, "role": "chef des Braves Compaings, à qui ils sont livrés"},
-    {"id": "braves-compaings", "name": "les Braves Compaings", "present": true, "role": "troupe de reîtres au service de lord Bolton"},
-    {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "soeur de Jaime, évoquée"},
-    {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "père de Jaime, évoqué"},
-    {"id": "roose-bolton", "name": "lord Bolton", "present": false, "role": "employeur des Braves Compaings"},
-    {"id": "catelyn-stark", "name": "lady Catelyn", "present": false, "role": "a envoyé Brienne"},
-    {"id": "aerys-targaryen", "name": "Aerys", "present": false, "role": "ancien roi, évoqué"}
-  ],
-  "facts": [
-    {"subject": "jaime-lannister", "type": "statut", "text": "Jaime voyage enchaîné et désarmé, sous la garde de Brienne.", "quote": "Désenchaînez-moi les poignets"},
-    {"subject": "jaime-lannister", "type": "trait", "text": "Jaime songe à restituer Sansa et Arya à leur mère, pour le plaisir de tenir sa parole quand chacun l'attend parjure.", "quote": "l'idée de tenir parole quand chacun l'attendait parjure le divertissait"},
-    {"subject": "jaime-lannister", "type": "relation", "text": "Jaime se rappelle une intimité de longue date avec Cersei, et pense que la révélation de l'inceste lui laisse peut-être une liberté nouvelle.", "quote": "En éventant l'inceste aux quatre coins des Sept Couronnes"},
-    {"subject": "cleos-frey", "type": "événement", "text": "Ser Cleos meurt dans une embuscade d'archers cachés derrière un mur de pierre.", "quote": "Une flèche avait eu beau l'atteindre à la poitrine"},
-    {"subject": "jaime-lannister", "type": "événement", "text": "Jaime tente de reprendre une épée et affronte Brienne en duel ; elle le désarme, le maîtrise et le menace de le noyer.", "quote": "Rendez-vous ! Mettez bas l'épée !"},
-    {"subject": "brienne-de-torth", "type": "trait", "text": "Brienne, plus forte que Jaime dans ce combat, est blessée à la cuisse mais reste redoutable.", "quote": "Elle est plus forte que moi."},
-    {"subject": "braves-compaings", "type": "statut", "text": "Les Braves Compaings ne sont plus à la solde des Lannister et servent à présent lord Bolton et le roi du Nord.", "quote": "les Braves Compaings ne sont plus à la solde des Lannister"},
-    {"subject": "brienne-de-torth", "type": "relation", "text": "Brienne déclare aux Braves Compaings que lady Catelyn l'envoie pour un échange de prisonniers.", "quote": "C'est lady Catelyn qui nous envoie"},
-    {"subject": "loyal-ursywck", "type": "statut", "text": "Urswyck commande le groupe qui capture Jaime et Brienne, et se fait appeler Loyal Urswyck.", "quote": "Urswyck, que j'suis. Et appelé Loyal Urswyck."},
-    {"subject": "varshe-hevre", "type": "statut", "text": "Varshé Hèvre, appelé lord d'Harrenhal par ses hommes, dirige la bande.", "quote": "D'Harrenhal. C'est une promesse."},
-    {"subject": "loyal-ursywck", "type": "relation", "text": "Urswyck refuse l'offre de Jaime de les mener à Port-Réal contre rançon et pardon, et dit craindre la rancune de Tywin pour la vente d'Harrenhal à Bolton.", "quote": "C'est loin, Port-Réal, et votre père y est."},
-    {"subject": "varshe-hevre", "type": "événement", "text": "Varshé Hèvre, après avoir promis d'envoyer un message pour obtenir une rançon, fait infliger un châtiment au sabre à Jaime, qui hurle ; l'issue n'est pas précisée.", "quote": "Et Jaime hurla."},
-    {"subject": "braves-compaings", "type": "trait", "text": "Les Braves Compaings pillent un septuaire et profanent un septon pendu à un arbre.", "quote": "Ils avaient enfoncé les réseaux de plomb des fenêtres"},
-    {"subject": "brienne-de-torth", "type": "relation", "text": "Brienne dit que Torth est surnommée l'île Saphir à cause du bleu de ses eaux, et non de ses pierreries.", "quote": "On surnomme Torth l'île Saphir à cause du bleu de ses eaux."}
-  ],
-  "houses": [],
-  "control": [],
-  "omens": [],
-  "reader_inferences": [
-    {"text": "Le Sans-pif des Braves Compaings semble être Rorge, que le texte nomme dans les répliques voisines.", "subjects": ["rorge"], "evidence": ["B3C21"], "note": "Le Dornien lui adresse la parole sous le nom de Rorge juste après que le texte l'a appelé Sans-pif."}
-  ],
-  "identity_links": []
+ "id": "B3C21",
+ "book": 3,
+ "chapter": 21,
+ "pov": "jaime-lannister",
+ "pov_label": "Jaime",
+ "summary_short": "Sur la route royale, Jaime et Brienne perdent ser Cleos dans une embuscade, puis tombent aux mains des Braves Compaings.",
+ "summary": "Jaime, enchaîné, chevauche avec Brienne et ser Cleos à travers des terres ravagées, et traverse Viergétang déserte. Il provoque Brienne, que ses moqueries exaspèrent, et se remémore avec nostalgie son intimité avec Cersei. Une embuscade d'archers tue ser Cleos. Jaime s'empare de l'épée du mort et affronte Brienne, qui finit par le désarmer, après un long combat dans un ruisseau. Des hommes en armes les entourent alors : ce sont les Braves Compaings, qui servent désormais lord Bolton et le roi du Nord. Brienne et Jaime sont malmenés et emmenés prisonniers. Jaime tente en vain de corrompre Urswyck avec une promesse de rançon. Au crépuscule, ils sont livrés à Varshé Hèvre, qui fait infliger un châtiment à Jaime au sabre. Le chapitre s'achève sur le cri de Jaime.",
+ "locations": [
+  {
+   "place_id": "viergetang",
+   "name": "Viergétang",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "À Viergétang, le saumon rouge de lord Mouton flottait toujours sur le château"
+  },
+  {
+   "place_id": "route-royale-viergetang-sombreval",
+   "name": "La route royale entre Viergétang et Sombreval",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Elle emprunte la route de Sombreval"
+  },
+  {
+   "place_id": "septuaire-pille-des-braves-compaings",
+   "name": "Le petit septuaire pillé",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "occupé à piller un petit septuaire"
+  },
+  {
+   "place_id": "sombreval",
+   "name": "Sombreval",
+   "role": "destination",
+   "precision": "zone",
+   "quote": "Sombreval me va, cousinet."
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lord Tywin risque de nous garder rancune pour la vente d'Harrenhal à lord Bolton."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Il savonnait celui de Cersei, à Castral Roc, durant leur enfance."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Désenchaînez-moi les poignets, et je jouerai les muets jusqu'à Port-Réal."
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "POV, prisonnier enchaîné"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "escorte Jaime, capturée"
+  },
+  {
+   "id": "cleos-frey",
+   "name": "ser Cleos",
+   "present": true,
+   "role": "cousin de Jaime, tué dans l'embuscade"
+  },
+  {
+   "id": "loyal-ursywck",
+   "name": "Urswyck",
+   "present": true,
+   "role": "chef du groupe qui capture Jaime"
+  },
+  {
+   "id": "rorge",
+   "name": "Rorge",
+   "present": true,
+   "role": "membre des Braves Compaings, frappe Jaime"
+  },
+  {
+   "id": "timeon",
+   "name": "Timeon",
+   "present": true,
+   "role": "Dornien des Braves Compaings"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "Varshé Hèvre",
+   "present": true,
+   "role": "chef des Braves Compaings, à qui ils sont livrés"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": true,
+   "role": "troupe de reîtres au service de lord Bolton"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "soeur de Jaime, évoquée"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Jaime, évoqué"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "lord Bolton",
+   "present": false,
+   "role": "employeur des Braves Compaings"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "a envoyé Brienne"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "ancien roi, évoqué"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Jaime voyage enchaîné et désarmé, sous la garde de Brienne.",
+   "quote": "Désenchaînez-moi les poignets"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Jaime songe à restituer Sansa et Arya à leur mère, pour le plaisir de tenir sa parole quand chacun l'attend parjure.",
+   "quote": "l'idée de tenir parole quand chacun l'attendait parjure le divertissait"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Jaime se rappelle une intimité de longue date avec Cersei, et pense que la révélation de l'inceste lui laisse peut-être une liberté nouvelle.",
+   "quote": "En éventant l'inceste aux quatre coins des Sept Couronnes"
+  },
+  {
+   "subject": "cleos-frey",
+   "type": "événement",
+   "text": "Ser Cleos meurt dans une embuscade d'archers cachés derrière un mur de pierre.",
+   "quote": "Une flèche avait eu beau l'atteindre à la poitrine"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Jaime tente de reprendre une épée et affronte Brienne en duel ; elle le désarme, le maîtrise et le menace de le noyer.",
+   "quote": "Rendez-vous ! Mettez bas l'épée !"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Brienne, plus forte que Jaime dans ce combat, est blessée à la cuisse mais reste redoutable.",
+   "quote": "Elle est plus forte que moi."
+  },
+  {
+   "subject": "braves-compaings",
+   "type": "statut",
+   "text": "Les Braves Compaings ne sont plus à la solde des Lannister et servent à présent lord Bolton et le roi du Nord.",
+   "quote": "les Braves Compaings ne sont plus à la solde des Lannister"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "relation",
+   "text": "Brienne déclare aux Braves Compaings que lady Catelyn l'envoie pour un échange de prisonniers.",
+   "quote": "C'est lady Catelyn qui nous envoie"
+  },
+  {
+   "subject": "loyal-ursywck",
+   "type": "statut",
+   "text": "Urswyck commande le groupe qui capture Jaime et Brienne, et se fait appeler Loyal Urswyck.",
+   "quote": "Urswyck, que j'suis. Et appelé Loyal Urswyck."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "statut",
+   "text": "Varshé Hèvre, appelé lord d'Harrenhal par ses hommes, dirige la bande.",
+   "quote": "D'Harrenhal. C'est une promesse."
+  },
+  {
+   "subject": "loyal-ursywck",
+   "type": "relation",
+   "text": "Urswyck refuse l'offre de Jaime de les mener à Port-Réal contre rançon et pardon, et dit craindre la rancune de Tywin pour la vente d'Harrenhal à Bolton.",
+   "quote": "C'est loin, Port-Réal, et votre père y est."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "événement",
+   "text": "Varshé Hèvre, après avoir promis d'envoyer un message pour obtenir une rançon, fait infliger un châtiment au sabre à Jaime, qui hurle ; l'issue n'est pas précisée.",
+   "quote": "Et Jaime hurla."
+  },
+  {
+   "subject": "braves-compaings",
+   "type": "trait",
+   "text": "Les Braves Compaings pillent un septuaire et profanent un septon pendu à un arbre.",
+   "quote": "Ils avaient enfoncé les réseaux de plomb des fenêtres"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "relation",
+   "text": "Brienne dit que Torth est surnommée l'île Saphir à cause du bleu de ses eaux, et non de ses pierreries.",
+   "quote": "On surnomme Torth l'île Saphir à cause du bleu de ses eaux."
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [
+  {
+   "text": "Le Sans-pif des Braves Compaings semble être Rorge, que le texte nomme dans les répliques voisines.",
+   "subjects": [
+    "rorge"
+   ],
+   "evidence": [
+    "B3C21"
+   ],
+   "note": "Le Dornien lui adresse la parole sous le nom de Rorge juste après que le texte l'a appelé Sans-pif."
+  }
+ ],
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "jaime-lannister",
+   "text": "Lord Tywin est le père de Jaime.",
+   "quote": "C'est loin, Port-Réal, et votre père y est."
+  },
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "Cersei est la sœur de Jaime.",
+   "quote": "En éventant l'inceste aux quatre coins des Sept Couronnes"
+  }
+ ]
 }

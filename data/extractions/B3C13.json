@@ -7,74 +7,409 @@
  "summary_short": "Arya, Gendry et Tourte sont rattrapés au bord du Trident par trois hommes qui disent servir le roi et les mènent à une auberge. Quand une troupe armée arrive, Arya reconnaît Harwin, un homme de son père.",
  "summary": "Arya fouille le potager d'une chaumière ruinée avec Tourte quand elle entend un chanteur approcher sur le chemin de halage. Elle se cache avec son épée volée, mais trois hommes les découvrent : Tom Sept-cordes, un chanteur à la harpe, le grand Lim au manteau jaune et un jeune archer roux, Anguy. Ils reconnaissent à son doublet le page de lord Bolton et disent servir le roi Robert, ce qu'Arya ne croit pas. Menacée par l'archer, elle accepte de les suivre jusqu'à une auberge tenue par Sherna, son mari et un garçon. À table, Tom tente de lui acheter leurs chevaux avec un parchemin de promesse, puis l'arrivée d'une douzaine de cavaliers provoque la panique des enfants. Lim la maîtrise quand elle tire l'épée, et elle lui casse le nez avec une chope. La troupe qui entre est hétéroclite, menée par un Tyroshi à barbe verte. Arya y reconnaît Harwin, fils de Hullen et homme de son père, qui s'agenouille devant elle en l'appelant Arya Stark de Winterfell.",
  "locations": [
-  {"place_id": "trident", "name": "le Trident", "role": "principal", "precision": "zone", "quote": "pas maintenant que nous avions fini par trouver le Trident"},
-  {"place_id": "chaumiere-de-vieux-pat", "name": "le potager de Vieux Pat", "role": "principal", "precision": "exacte", "quote": "Et ce que vous avez volé dans le potager de Vieux Pat, en plus."},
-  {"place_id": "auberge-de-l-homme-a-genoux", "name": "l'auberge", "role": "principal", "precision": "exacte", "quote": "l'enseigne représentait quelque chose comme un vieux roi agenouillé"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "destination", "precision": "exacte", "quote": "On cherche Vivesaigues"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "souvenir", "precision": "exacte", "quote": "du fromage et du pain volés à Harrenhal"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "frappé à l'écorché de Fort-Terreur"},
-  {"place_id": "plan-d-agne", "name": "Plan-d'Agne", "role": "mentionné", "precision": "zone", "quote": "la vieille, elle était montée à Plan-d'Agne"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "il n'avait jamais porté de barbe, à Winterfell"},
-  {"place_id": "dorne", "name": "Dorne", "role": "mentionné", "precision": "zone", "quote": "Une fille de Dorne m'a fait du canard aux citrons"}
+  {
+   "place_id": "trident",
+   "name": "le Trident",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "pas maintenant que nous avions fini par trouver le Trident"
+  },
+  {
+   "place_id": "chaumiere-de-vieux-pat",
+   "name": "le potager de Vieux Pat",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Et ce que vous avez volé dans le potager de Vieux Pat, en plus."
+  },
+  {
+   "place_id": "auberge-de-l-homme-a-genoux",
+   "name": "l'auberge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "l'enseigne représentait quelque chose comme un vieux roi agenouillé"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "On cherche Vivesaigues"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "du fromage et du pain volés à Harrenhal"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "frappé à l'écorché de Fort-Terreur"
+  },
+  {
+   "place_id": "plan-d-agne",
+   "name": "Plan-d'Agne",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "la vieille, elle était montée à Plan-d'Agne"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "il n'avait jamais porté de barbe, à Winterfell"
+  },
+  {
+   "place_id": "dorne",
+   "name": "Dorne",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Une fille de Dorne m'a fait du canard aux citrons"
+  }
  ],
- "movement": {"character": "arya-stark", "from": "chaumiere-de-vieux-pat", "to": "auberge-de-l-homme-a-genoux", "note": "Suit les trois inconnus à une lieue en amont, le long du Trident."},
+ "movement": {
+  "character": "arya-stark",
+  "from": "chaumiere-de-vieux-pat",
+  "to": "auberge-de-l-homme-a-genoux",
+  "note": "Suit les trois inconnus à une lieue en amont, le long du Trident."
+ },
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, évadée d'Harrenhal, se fait appeler Pigeonneau"},
-  {"id": "tourte-chaude", "name": "Tourte Chaude", "present": true, "role": "compagnon d'Arya"},
-  {"id": "gendry", "name": "Gendry", "present": true, "role": "compagnon d'Arya, dit s'appeler Taureau"},
-  {"id": "tom-sept-cordes", "name": "Tom Sept-cordes", "present": true, "role": "chanteur à la harpe, chef des trois hommes"},
-  {"id": "lim-limonbure", "name": "Lim Limonbure", "present": true, "role": "grand soldat au manteau jaune"},
-  {"id": "anguy-l-archer", "name": "Anguy", "present": true, "role": "jeune archer roux"},
-  {"id": "sherna", "name": "Sherna", "present": true, "role": "aubergiste"},
-  {"id": "mari-de-sherna", "name": "l'homme de Sherna", "present": true, "role": "mari de l'aubergiste"},
-  {"id": "garcon-de-l-auberge", "name": "le garçon de l'auberge", "present": true, "role": "garçon de quinze ou seize ans, orphelin recueilli"},
-  {"id": "harwin", "name": "Harwin", "present": true, "role": "homme de la troupe, reconnaît Arya"},
-  {"id": "tyroshi-barbe-verte", "name": "le Tyroshi à barbe verte", "present": true, "role": "chef apparent de la troupe arrivée"},
-  {"id": "troupe-de-l-auberge", "name": "la troupe de cavaliers", "present": true, "role": "bande hétéroclite bien armée", "kind": "groupe"},
-  {"id": "vieux-pat", "name": "Vieux Pat", "present": false, "role": "propriétaire mort du potager"},
-  {"id": "feuge", "name": "Feuge", "present": false, "role": "femme de Plan-d'Agne, enceinte"},
-  {"id": "roose-bolton", "name": "lord Bolton", "present": false, "role": "seigneur dont Arya portait le doublet"},
-  {"id": "hullen", "name": "Hullen", "present": false, "role": "père de Harwin"},
-  {"id": "robert-baratheon", "name": "le roi Robert", "present": false, "role": "roi mort, dont les trois hommes se disent les hommes"},
-  {"id": "lord-sangsues", "name": "lord Sangsues", "present": false, "role": "seigneur évoqué par Harwin"},
-  {"id": "syrio-forel", "name": "Syrio", "present": false, "role": "maître d'Arya, évoqué"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "père d'Arya, évoqué"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, évadée d'Harrenhal, se fait appeler Pigeonneau"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte Chaude",
+   "present": true,
+   "role": "compagnon d'Arya"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "compagnon d'Arya, dit s'appeler Taureau"
+  },
+  {
+   "id": "tom-sept-cordes",
+   "name": "Tom Sept-cordes",
+   "present": true,
+   "role": "chanteur à la harpe, chef des trois hommes"
+  },
+  {
+   "id": "lim-limonbure",
+   "name": "Lim Limonbure",
+   "present": true,
+   "role": "grand soldat au manteau jaune"
+  },
+  {
+   "id": "anguy",
+   "name": "Anguy",
+   "present": true,
+   "role": "jeune archer roux"
+  },
+  {
+   "id": "sherna",
+   "name": "Sherna",
+   "present": true,
+   "role": "aubergiste"
+  },
+  {
+   "id": "mari-de-sherna",
+   "name": "l'homme de Sherna",
+   "present": true,
+   "role": "mari de l'aubergiste"
+  },
+  {
+   "id": "garcon-de-l-auberge",
+   "name": "le garçon de l'auberge",
+   "present": true,
+   "role": "garçon de quinze ou seize ans, orphelin recueilli"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "homme de la troupe, reconnaît Arya"
+  },
+  {
+   "id": "tyroshi-barbe-verte",
+   "name": "le Tyroshi à barbe verte",
+   "present": true,
+   "role": "chef apparent de la troupe arrivée"
+  },
+  {
+   "id": "troupe-de-l-auberge",
+   "name": "la troupe de cavaliers",
+   "present": true,
+   "role": "bande hétéroclite bien armée",
+   "kind": "groupe"
+  },
+  {
+   "id": "vieux-pat",
+   "name": "Vieux Pat",
+   "present": false,
+   "role": "propriétaire mort du potager"
+  },
+  {
+   "id": "feuge",
+   "name": "Feuge",
+   "present": false,
+   "role": "femme de Plan-d'Agne, enceinte"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "lord Bolton",
+   "present": false,
+   "role": "seigneur dont Arya portait le doublet"
+  },
+  {
+   "id": "hullen",
+   "name": "Hullen",
+   "present": false,
+   "role": "père de Harwin"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "le roi Robert",
+   "present": false,
+   "role": "roi mort, dont les trois hommes se disent les hommes"
+  },
+  {
+   "id": "lord-sangsues",
+   "name": "lord Sangsues",
+   "present": false,
+   "role": "seigneur évoqué par Harwin"
+  },
+  {
+   "id": "syrio-forel",
+   "name": "Syrio",
+   "present": false,
+   "role": "maître d'Arya, évoqué"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "père d'Arya, évoqué"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "statut", "text": "Elle voyage avec Gendry et Tourte depuis Harrenhal, tous trois affamés, et cherche à rejoindre Vivesaigues ; elle porte le doublet de page de Bolton et dit s'appeler Pigeonneau.", "quote": "Pigeonneau, si vous voulez, dit-elle."},
-  {"subject": "arya-stark", "type": "trait", "text": "Elle possède une épée d'adulte volée, trop lourde, et regrette Aiguille ; elle a aussi volé une dague à Roose Bolton.", "quote": "toute au regret d'Aiguille"},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle accepte de suivre les trois hommes à l'auberge sous la menace de l'archer, tout en pensant au bateau de l'auberge comme moyen de remonter jusqu'à Vivesaigues.", "quote": "Ils ont un bateau."},
-  {"subject": "arya-stark", "type": "événement", "text": "Elle tente de dégainer, puis casse le nez de Lim d'un coup de chope pour se libérer.", "quote": "elle entendit se briser le nez"},
-  {"subject": "arya-stark", "type": "événement", "text": "Harwin la reconnaît et la salue comme Arya Stark de Winterfell, fille de la Main ; il l'appelle aussi Arya Sous-mes-pieds.", "quote": "Arya Stark de Winterfell."},
-  {"subject": "tourte-chaude", "type": "trait", "text": "Il chante bien, sait la chanson de l'ours, et parle volontiers de pains et de tourtes ; il lâche leur but à Tom.", "quote": "Il avait une bonne voix, et il chantait bien."},
-  {"subject": "gendry", "type": "statut", "text": "Il porte une cotte de mailles et une épée, dit s'appeler Taureau et fait le guet des chevaux ; il repère les soldats.", "quote": "Moi, c'est Taureau"},
-  {"subject": "tom-sept-cordes", "type": "trait", "text": "Petit chanteur d'une cinquantaine d'années à la harpe, couteaux à lancer et hache ; il se présente comme Tom des Sept-Rus, dit Tom Sept-cordes ou Tom des Sept.", "quote": "je suis Tom des Sept-Rus, mais on m'appelle Tom Sept-cordes ou bien Tom des Sept"},
-  {"subject": "tom-sept-cordes", "type": "rumeur", "text": "Selon Tom et ses compagnons, ils sont des hommes du roi Robert ; Tom propose trois dragons d'or sous forme de parchemin pour acheter les chevaux.", "quote": "après la guerre, on vous en fera du solide, vous avez ma parole d'homme du roi"},
-  {"subject": "tom-sept-cordes", "type": "événement", "text": "Il a enterré Vieux Pat sous le saule où Arya s'était cachée.", "quote": "J'ai enterré Vieux Pat de mes propres mains"},
-  {"subject": "lim-limonbure", "type": "trait", "text": "Grand soldat à la voix de basse, mailles, demi-heaume noir, barbe brune et manteau jaune ; surnommé Lim, diminutif de Limonbure.", "quote": "Lim, diminutif de Limonbure"},
-  {"subject": "lim-limonbure", "type": "rumeur", "text": "Selon Lim, ils servent le roi Robert.", "quote": "Le roi Robert, dit Lim au manteau jaune."},
-  {"subject": "anguy-l-archer", "type": "trait", "text": "Jeune archer roux et tacheté de son, d'une grande précision, originaire des Marches selon ses chansons ; il est surnommé Archer.", "quote": "Elles vont où je les envoie."},
-  {"subject": "sherna", "type": "trait", "text": "Aubergiste très grande et autoritaire, à la dent dure, qui sert du lapin et de la bière à tous.", "quote": "C'est bière pour tous."},
-  {"subject": "mari-de-sherna", "type": "trait", "text": "Teint jaune et grumeleux, marqué par une vérole ; il dit avoir vendu trois chevaux et une barque.", "quote": "J'les ai vendus, et un bon prix, et j' nous ai eu la barque en plus."},
-  {"subject": "mari-de-sherna", "type": "rumeur", "text": "Selon lui, sa femme était partie à Plan-d'Agne aider Feuge à mettre bas, et c'est l'un des hommes de Tom qui a mis Feuge enceinte.", "quote": "elle était montée à Plan-d'Agne aider c'te Feuge à mett' bas son môme"},
-  {"subject": "mari-de-sherna", "type": "rumeur", "text": "Selon lui, les trois voyageurs à qui il a vendu des chevaux comprenaient une grande femme habillée en homme et un enchaîné au regard qui lui a déplu.", "quote": "Une grande femme, et habillée comme un homme."},
-  {"subject": "garcon-de-l-auberge", "type": "trait", "text": "Garçon trapu de quinze ou seize ans, orphelin recueilli, qui sert à boire et surgit avec une arbalète.", "quote": "un garçon trapu de quinze ou seize ans"},
-  {"subject": "harwin", "type": "trait", "text": "Fils de Hullen, il menait jadis le poney d'Arya à Winterfell ; barbu, plus maigre et plus dur, il est désormais dans la troupe et ne reconnaît pas d'abord Arya.", "quote": "les traits du fils de Hullen"},
-  {"subject": "harwin", "type": "rumeur", "text": "Il prend d'abord Arya pour un mioche au service de lord Sangsues.", "quote": "qui es-tu, un mioche au service de lord Sangsues ?"},
-  {"subject": "tyroshi-barbe-verte", "type": "trait", "text": "Tyroshi plus grand que Lim, à la grosse barbe teinte en vert aux pointes et grise ; il entre le premier dans l'auberge.", "quote": "dont l'énorme barbe drue, teinte en vert vif aux pointes, était envahie de gris"},
-  {"subject": "troupe-de-l-auberge", "type": "trait", "text": "Bande loqueteuse mais bien armée, comprenant des archers, un borgne, un reître de Braavos, un vieux boiteux et des arbalétriers soutenant un blessé.", "quote": "Jamais Arya n'avait vu bande plus loqueteuse"},
-  {"subject": "vieux-pat", "type": "statut", "text": "Propriétaire mort de la chaumière et du potager.", "quote": "J'ai enterré Vieux Pat de mes propres mains"},
-  {"subject": "roose-bolton", "type": "statut", "text": "Selon Arya, il allait la laisser à sa chèvre ; elle l'a quitté avec Gendry et Tourte.", "quote": "mais il allait me laisser à sa chèvre"}
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle voyage avec Gendry et Tourte depuis Harrenhal, tous trois affamés, et cherche à rejoindre Vivesaigues ; elle porte le doublet de page de Bolton et dit s'appeler Pigeonneau.",
+   "quote": "Pigeonneau, si vous voulez, dit-elle."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle possède une épée d'adulte volée, trop lourde, et regrette Aiguille ; elle a aussi volé une dague à Roose Bolton.",
+   "quote": "toute au regret d'Aiguille"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle accepte de suivre les trois hommes à l'auberge sous la menace de l'archer, tout en pensant au bateau de l'auberge comme moyen de remonter jusqu'à Vivesaigues.",
+   "quote": "Ils ont un bateau."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle tente de dégainer, puis casse le nez de Lim d'un coup de chope pour se libérer.",
+   "quote": "elle entendit se briser le nez"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Harwin la reconnaît et la salue comme Arya Stark de Winterfell, fille de la Main ; il l'appelle aussi Arya Sous-mes-pieds.",
+   "quote": "Arya Stark de Winterfell."
+  },
+  {
+   "subject": "tourte-chaude",
+   "type": "trait",
+   "text": "Il chante bien, sait la chanson de l'ours, et parle volontiers de pains et de tourtes ; il lâche leur but à Tom.",
+   "quote": "Il avait une bonne voix, et il chantait bien."
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "Il porte une cotte de mailles et une épée, dit s'appeler Taureau et fait le guet des chevaux ; il repère les soldats.",
+   "quote": "Moi, c'est Taureau"
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "trait",
+   "text": "Petit chanteur d'une cinquantaine d'années à la harpe, couteaux à lancer et hache ; il se présente comme Tom des Sept-Rus, dit Tom Sept-cordes ou Tom des Sept.",
+   "quote": "je suis Tom des Sept-Rus, mais on m'appelle Tom Sept-cordes ou bien Tom des Sept"
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "rumeur",
+   "text": "Selon Tom et ses compagnons, ils sont des hommes du roi Robert ; Tom propose trois dragons d'or sous forme de parchemin pour acheter les chevaux.",
+   "quote": "après la guerre, on vous en fera du solide, vous avez ma parole d'homme du roi"
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "événement",
+   "text": "Il a enterré Vieux Pat sous le saule où Arya s'était cachée.",
+   "quote": "J'ai enterré Vieux Pat de mes propres mains"
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "trait",
+   "text": "Grand soldat à la voix de basse, mailles, demi-heaume noir, barbe brune et manteau jaune ; surnommé Lim, diminutif de Limonbure.",
+   "quote": "Lim, diminutif de Limonbure"
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "rumeur",
+   "text": "Selon Lim, ils servent le roi Robert.",
+   "quote": "Le roi Robert, dit Lim au manteau jaune."
+  },
+  {
+   "subject": "anguy",
+   "type": "trait",
+   "text": "Jeune archer roux et tacheté de son, d'une grande précision, originaire des Marches selon ses chansons ; il est surnommé Archer.",
+   "quote": "Elles vont où je les envoie."
+  },
+  {
+   "subject": "sherna",
+   "type": "trait",
+   "text": "Aubergiste très grande et autoritaire, à la dent dure, qui sert du lapin et de la bière à tous.",
+   "quote": "C'est bière pour tous."
+  },
+  {
+   "subject": "mari-de-sherna",
+   "type": "trait",
+   "text": "Teint jaune et grumeleux, marqué par une vérole ; il dit avoir vendu trois chevaux et une barque.",
+   "quote": "J'les ai vendus, et un bon prix, et j' nous ai eu la barque en plus."
+  },
+  {
+   "subject": "mari-de-sherna",
+   "type": "rumeur",
+   "text": "Selon lui, sa femme était partie à Plan-d'Agne aider Feuge à mettre bas, et c'est l'un des hommes de Tom qui a mis Feuge enceinte.",
+   "quote": "elle était montée à Plan-d'Agne aider c'te Feuge à mett' bas son môme"
+  },
+  {
+   "subject": "mari-de-sherna",
+   "type": "rumeur",
+   "text": "Selon lui, les trois voyageurs à qui il a vendu des chevaux comprenaient une grande femme habillée en homme et un enchaîné au regard qui lui a déplu.",
+   "quote": "Une grande femme, et habillée comme un homme."
+  },
+  {
+   "subject": "garcon-de-l-auberge",
+   "type": "trait",
+   "text": "Garçon trapu de quinze ou seize ans, orphelin recueilli, qui sert à boire et surgit avec une arbalète.",
+   "quote": "un garçon trapu de quinze ou seize ans"
+  },
+  {
+   "subject": "harwin",
+   "type": "trait",
+   "text": "Fils de Hullen, il menait jadis le poney d'Arya à Winterfell ; barbu, plus maigre et plus dur, il est désormais dans la troupe et ne reconnaît pas d'abord Arya.",
+   "quote": "les traits du fils de Hullen"
+  },
+  {
+   "subject": "harwin",
+   "type": "rumeur",
+   "text": "Il prend d'abord Arya pour un mioche au service de lord Sangsues.",
+   "quote": "qui es-tu, un mioche au service de lord Sangsues ?"
+  },
+  {
+   "subject": "tyroshi-barbe-verte",
+   "type": "trait",
+   "text": "Tyroshi plus grand que Lim, à la grosse barbe teinte en vert aux pointes et grise ; il entre le premier dans l'auberge.",
+   "quote": "dont l'énorme barbe drue, teinte en vert vif aux pointes, était envahie de gris"
+  },
+  {
+   "subject": "troupe-de-l-auberge",
+   "type": "trait",
+   "text": "Bande loqueteuse mais bien armée, comprenant des archers, un borgne, un reître de Braavos, un vieux boiteux et des arbalétriers soutenant un blessé.",
+   "quote": "Jamais Arya n'avait vu bande plus loqueteuse"
+  },
+  {
+   "subject": "vieux-pat",
+   "type": "statut",
+   "text": "Propriétaire mort de la chaumière et du potager.",
+   "quote": "J'ai enterré Vieux Pat de mes propres mains"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Selon Arya, il allait la laisser à sa chèvre ; elle l'a quitté avec Gendry et Tourte.",
+   "quote": "mais il allait me laisser à sa chèvre"
+  }
  ],
  "houses": [
-  {"id": "bolton", "fact": "Son blason est l'écorché, porté sur le doublet de page d'Arya.", "quote": "frappé à l'écorché de Fort-Terreur", "seat": "fort-terreur"}
+  {
+   "id": "bolton",
+   "fact": "Son blason est l'écorché, porté sur le doublet de page d'Arya.",
+   "quote": "frappé à l'écorché de Fort-Terreur",
+   "seat": "fort-terreur"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "L'auberge où Sherna et son mari reçoivent Arya semble être celle de l'Homme à genoux, où Jaime, Brienne et ser Cleos avaient été reçus et avaient acheté trois chevaux et une barque.", "subjects": ["auberge-de-l-homme-a-genoux", "mari-de-sherna", "faux-aubergiste"], "evidence": ["B3C11", "B3C13"], "note": "Même enseigne, mêmes chevaux vendus, mari au teint grêlé ; le texte ne le dit pas."},
-  {"text": "Les trois voyageurs dont parle le mari de Sherna (une grande femme en habits d'homme et un enchaîné) pourraient être Brienne et Jaime.", "subjects": ["mari-de-sherna", "brienne-de-torth", "jaime-lannister"], "evidence": ["B3C11", "B3C13"], "note": "Le texte ne les nomme pas."},
-  {"text": "Anguy porte le même nom que le vainqueur du concours à l'arc du tournoi, et il est lui aussi un archer très adroit.", "subjects": ["anguy-l-archer", "anguy"], "evidence": ["B1C30", "B3C13"], "note": "Aucun lien d'identité n'est établi par le texte."}
+  {
+   "text": "L'auberge où Sherna et son mari reçoivent Arya semble être celle de l'Homme à genoux, où Jaime, Brienne et ser Cleos avaient été reçus et avaient acheté trois chevaux et une barque.",
+   "subjects": [
+    "auberge-de-l-homme-a-genoux",
+    "faux-aubergiste",
+    "mari-de-sherna"
+   ],
+   "evidence": [
+    "B3C11",
+    "B3C13"
+   ],
+   "note": "Même enseigne, mêmes chevaux vendus, mari au teint grêlé ; le texte ne le dit pas."
+  },
+  {
+   "text": "Les trois voyageurs dont parle le mari de Sherna (une grande femme en habits d'homme et un enchaîné) pourraient être Brienne et Jaime.",
+   "subjects": [
+    "brienne-de-torth",
+    "jaime-lannister",
+    "mari-de-sherna"
+   ],
+   "evidence": [
+    "B3C11",
+    "B3C13"
+   ],
+   "note": "Le texte ne les nomme pas."
+  },
+  {
+   "text": "Anguy porte le même nom que le vainqueur du concours à l'arc du tournoi, et il est lui aussi un archer très adroit.",
+   "subjects": [
+    "anguy"
+   ],
+   "evidence": [
+    "B1C30",
+    "B3C13"
+   ],
+   "note": "Aucun lien d'identité n'est établi par le texte."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "hullen",
+   "rel": "parent",
+   "b": "harwin",
+   "text": "Harwin est le fils de Hullen.",
+   "quote": "les traits du fils de Hullen"
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Eddard Stark est le père d'Arya.",
+   "quote": "Arya Stark de Winterfell."
+  }
+ ]
 }

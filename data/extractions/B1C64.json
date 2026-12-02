@@ -7,81 +7,448 @@
  "summary_short": "Khal Drogo, affaibli par sa blessure infectée, tombe de cheval. Daenerys accepte que Mirri Maz Duur tente un rite de sang-magie pour le sauver, au prix d'un combat sanglant dans le khalasar.",
  "summary": "Pendant la marche du khalasar, Khal Drogo, brûlant de fièvre, tombe de son cheval. Daenerys fait dresser le camp malgré les protestations des sang-coureurs et ordonne qu'on amène Mirri Maz Duur. Ser Jorah retire le pansement, découvre la plaie pourrie et déclare Drogo perdu ; il presse Daenerys de fuir vers Asshai en lui expliquant ce qu'elle et son fils risquent si le khal meurt. Mirri Maz Duur, d'abord brutalisée par les sang-coureurs, affirme que seule une incantation de sang-magie peut encore le sauver, au prix d'une mort. Daenerys accepte, et la guérisseuse égorge l'étalon de Drogo au-dessus du bain où repose le khal. Elle exige ensuite que Daenerys sorte de la tente et que nul n'y entre. Dehors, les sang-coureurs, scandalisés par ce qui se déroule, attaquent ; un combat éclate où Quaro est blessé, Qotho et Haggo sont tués, et Cohollo meurt d'une flèche d'Aggo alors qu'il menaçait Daenerys. Daenerys est prise de douleurs violentes. Les sages-femmes refusent de venir et l'on s'en remet à Mirri Maz Duur, tandis que Jorah, blessé, emporte Daenerys dans la tente.",
  "locations": [
-  {"place_id": "camp-collines-brunes", "name": "Campement du khalasar dans les collines brunes", "role": "principal", "precision": "zone", "note": "Lieu non nommé : région brune, aride, sous un ressaut de roches noires.", "quote": "La région était brune, aride, inhospitalière."},
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "mentionné", "precision": "exacte", "quote": "Ils vous emmèneront à Vaes Dothrak pour vous remettre à ces sorcières"},
-  {"place_id": "asshai", "name": "Asshai", "role": "destination", "precision": "exacte", "quote": "Asshai se trouve au diable, vers le sud, aux confins du monde connu, mais c’est un grand port, dit-on."},
-  {"place_id": "pentos", "name": "Pentos", "role": "mentionné", "precision": "exacte", "quote": "Nous y trouverons un bateau pour regagner Pentos."},
-  {"place_id": "contrees-de-l-ombre", "name": "Contrées de l’Ombre", "role": "souvenir", "precision": "zone", "quote": "Mon maître était un sang-mage des Contrées de l’Ombre."},
-  {"place_id": "ville-lhazareenne", "name": "Ville des Agnelets", "role": "souvenir", "precision": "zone", "quote": "les murs de torchis de la ville des Agnelets"}
+  {
+   "place_id": "camp-collines-brunes",
+   "name": "Campement du khalasar dans les collines brunes",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Lieu non nommé : région brune, aride, sous un ressaut de roches noires.",
+   "quote": "La région était brune, aride, inhospitalière."
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Ils vous emmèneront à Vaes Dothrak pour vous remettre à ces sorcières"
+  },
+  {
+   "place_id": "asshai",
+   "name": "Asshai",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Asshai se trouve au diable, vers le sud, aux confins du monde connu, mais c’est un grand port, dit-on."
+  },
+  {
+   "place_id": "pentos",
+   "name": "Pentos",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Nous y trouverons un bateau pour regagner Pentos."
+  },
+  {
+   "place_id": "contrees-de-l-ombre",
+   "name": "Contrées de l’Ombre",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Mon maître était un sang-mage des Contrées de l’Ombre."
+  },
+  {
+   "place_id": "ville-lhazareenne",
+   "name": "Ville des Agnelets",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "les murs de torchis de la ville des Agnelets"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, khaleesi enceinte"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "mari de Daenerys, blessé, tombe de cheval"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "conseiller de Daenerys, combat Qotho"},
-  {"id": "mirri-maz-duur", "name": "Mirri Maz Duur", "present": true, "role": "épouse divine devenue esclave, pratique la sang-magie"},
-  {"id": "qotho", "name": "Qotho", "present": true, "role": "sang-coureur de Drogo, hostile à Daenerys"},
-  {"id": "haggo", "name": "Haggo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "cohollo", "name": "Cohollo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante de Daenerys"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante de Daenerys"},
-  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante de Daenerys"},
-  {"id": "eroeh", "name": "Eroeh", "present": true, "role": "jeune fille secourue par Daenerys sous les murs de la ville prise"},
-  {"id": "jhogo", "name": "Jhogo", "present": true, "role": "membre du khas de Daenerys"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "membre du khas de Daenerys"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "membre du khas de Daenerys"},
-  {"id": "quaro", "name": "Quaro", "present": true, "role": "membre du khas de Daenerys, blessé"},
-  {"id": "rhaego", "name": "Rhaego", "present": false, "role": "fils à naître de Daenerys et Drogo", "kind": "enfant à naître"},
-  {"id": "jhaqo", "name": "Jhaqo", "present": false, "role": "ko du khalasar cité par Jorah"},
-  {"id": "pono", "name": "Pono", "present": false, "role": "ko du khalasar cité par Jorah"},
-  {"id": "femmes-aux-herbes", "name": "les femmes-aux-herbes", "present": false, "role": "ont préparé un second pansement pour Drogo", "kind": "groupe"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "frère de Daenerys, évoqué en souvenir"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "frère de Daenerys, évoqué"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, khaleesi enceinte"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": true,
+   "role": "mari de Daenerys, blessé, tombe de cheval"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "conseiller de Daenerys, combat Qotho"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "name": "Mirri Maz Duur",
+   "present": true,
+   "role": "épouse divine devenue esclave, pratique la sang-magie"
+  },
+  {
+   "id": "qotho",
+   "name": "Qotho",
+   "present": true,
+   "role": "sang-coureur de Drogo, hostile à Daenerys"
+  },
+  {
+   "id": "haggo",
+   "name": "Haggo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "cohollo",
+   "name": "Cohollo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "doreah",
+   "name": "Doreah",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "eroeh",
+   "name": "Eroeh",
+   "present": true,
+   "role": "jeune fille secourue par Daenerys sous les murs de la ville prise"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": true,
+   "role": "membre du khas de Daenerys"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "membre du khas de Daenerys"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "membre du khas de Daenerys"
+  },
+  {
+   "id": "quaro",
+   "name": "Quaro",
+   "present": true,
+   "role": "membre du khas de Daenerys, blessé"
+  },
+  {
+   "id": "rhaego",
+   "name": "Rhaego",
+   "present": false,
+   "role": "fils à naître de Daenerys et Drogo",
+   "kind": "enfant à naître"
+  },
+  {
+   "id": "ko-jhaquo",
+   "name": "Jhaqo",
+   "present": false,
+   "role": "ko du khalasar cité par Jorah"
+  },
+  {
+   "id": "pono",
+   "name": "Pono",
+   "present": false,
+   "role": "ko du khalasar cité par Jorah"
+  },
+  {
+   "id": "femmes-aux-herbes",
+   "name": "les femmes-aux-herbes",
+   "present": false,
+   "role": "ont préparé un second pansement pour Drogo",
+   "kind": "groupe"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère de Daenerys, évoqué en souvenir"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère de Daenerys, évoqué"
+  }
  ],
  "facts": [
-  {"subject": "khal-drogo", "type": "statut", "text": "Drogo est affaibli : il mange à peine, dort mal, boit beaucoup de vin opiacé, de kéfir et de bière au poivre, et ne parle presque plus.", "quote": "Et, depuis trois jours, il buvait plus que de raison, du kéfir ou de la bière au poivre quand ce n’était pas du vin opiacé."},
-  {"subject": "khal-drogo", "type": "événement", "text": "Il avait arraché six jours plus tôt le pansement de Mirri Maz Duur, qui le brûlait, et l'avait maudite en la traitant de maegi ; les femmes-aux-herbes lui ont appliqué une boue bleue à la place.", "quote": "il l’avait arraché six jours plus tôt, non sans la maudire et la qualifier de maegi."},
-  {"subject": "khal-drogo", "type": "événement", "text": "Drogo tombe de cheval au milieu de la marche, en proie à la fièvre, sans reconnaître Daenerys.", "quote": "Il chancela, bascula comme au ralenti, tomba lourdement de selle."},
-  {"subject": "khal-drogo", "type": "statut", "text": "Selon les Dothrakis, un khal qui ne peut monter ne peut gouverner ; Daenerys sait que la chute ne restera pas secrète.", "quote": "Un khal qui ne pouvait monter ne pouvait gouverner, et Drogo était tombé de son cheval."},
-  {"subject": "khal-drogo", "type": "statut", "text": "La plaie de Drogo est infectée, pleine de pus et de chair noircie ; Jorah le tient pour condamné.", "quote": "Votre khal est autant dire un homme mort, princesse."},
-  {"subject": "khal-drogo", "type": "statut", "text": "Mirri Maz Duur affirme que la blessure dépasse désormais les pouvoirs d'une guérisseuse et que Drogo ne vivra pas jusqu'au lendemain matin sans autre secours.", "quote": "Demain matin, il ne sera plus."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys ordonne de dresser le camp et de ramener Mirri Maz Duur, malgré le refus de Haggo et de Qotho de lui obéir de bon gré.", "quote": "Nous campons ici, répéta-t-elle."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Daenerys refuse d'abandonner Drogo et de fuir, même après les avertissements de Jorah.", "quote": "Je ne l’abandonnerai pas, s’opiniâtra-t-elle d’un ton misérable"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys promet à Mirri Maz Duur de l'affranchir si elle sauve Drogo, puis accepte le prix de la sang-magie, en veillant à ce que ce ne soit pas sa propre mort.", "quote": "sauve-le, sauve-le, et je t’affranchirai, je le jure."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys déclare devant son khas que la sang-magie n'est pas interdite, la comparant à l'étalon sacrifié à Vaes Dothrak dont elle a mangé le cœur.", "quote": "Hé bien, en tant que khaleesi, je déclare, moi, que ce n’est pas interdit."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Daenerys est blessée à l'épaule par une pierre, puis ses douleurs commencent et elle perd l'usage de la voix ; Jorah la relève et la porte dans la tente.", "quote": "Et ser Jorah l’emporta dans la tente."},
-  {"subject": "daenerys-targaryen", "type": "relation", "text": "Daenerys a gagné la confiance de ser Jorah, qu'elle considère comme un conseiller, et il la nomme toujours sa princesse.", "quote": "En lui, elle avait confiance."},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Jorah conseille de fuir vers Asshai pour rejoindre Pentos par bateau, car le khalasar se déchirera à la mort de Drogo et le vainqueur tuera l'enfant à naître.", "quote": "Votre fils, il vous l’ôtera dès sa naissance et le donnera aux chiens."},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Jorah juge Daenerys imprudente d'avoir accepté la sang-magie mais reste à ses côtés et la défend les armes à la main.", "quote": "Qu’avez-vous fait, petite sotte ?"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Jorah tue Qotho au cours d'un combat où lui-même est blessé à la hanche, au visage et à l'oreille.", "quote": "il lui manquait la moitié d’une oreille."},
-  {"subject": "qotho", "type": "relation", "text": "Qotho refuse de reconnaître l'autorité de Daenerys et la tient pour aussi coupable que Mirri Maz Duur ; il estime que sa position de khaleesi ne vaut que tant que Drogo vit.", "quote": "A sa mort, elle n’est plus rien."},
-  {"subject": "qotho", "type": "événement", "text": "Qotho blesse gravement Quaro, puis meurt sous les coups de Jorah.", "quote": "Quaro hoqueta, stupide, recula, libérant l’ arakh."},
-  {"subject": "haggo", "type": "événement", "text": "Haggo frappe Mirri Maz Duur, puis meurt au combat, tué par Rakharo après avoir été entravé par le fouet de Jhogo.", "quote": "lui fendit le crâne jusqu’aux yeux"},
-  {"subject": "cohollo", "type": "relation", "text": "Cohollo, qui avait voué sa vie à Drogo dès la naissance du khal et s'était toujours montré bienveillant envers Daenerys, crache sur elle puis l'attaque ; Aggo le tue d'une flèche.", "quote": "Cohollo lui cracha à la figure."},
-  {"subject": "mirri-maz-duur", "type": "relation", "text": "Mirri Maz Duur dit avoir appris la sang-magie à Asshai auprès d'un maître venu des Contrées de l'Ombre ; elle se désigne comme esclave et appelle Daenerys « dame Argentée ».", "quote": "Moi, je l’ai apprise à Asshai, et je l’ai payée cher, très cher."},
-  {"subject": "mirri-maz-duur", "type": "événement", "text": "Mirri Maz Duur égorge l'étalon rouge de Drogo avec un coutelas de bronze rouge couvert de glyphes, puis fait baigner Drogo dans le sang.", "quote": "va, va, vigueur de la bête, passe dans l’homme, va."},
-  {"subject": "mirri-maz-duur", "type": "événement", "text": "Mirri Maz Duur exige que Daenerys sorte de la tente et que nul n'y entre pendant son incantation ; des ombres, dont certaines inhumaines, y dansent avec elle.", "quote": "Mirri Maz Duur dansait, et pas seule."},
-  {"subject": "mirri-maz-duur", "type": "relation", "text": "Mirri Maz Duur fait remarquer à Daenerys que celle-ci l'a sauvée une fois de plus, avant d'accepter de soigner Drogo ; les sang-coureurs la tiennent pour responsable de l'état du khal.", "quote": "C’est ton œuvre, maegi ! »"},
-  {"subject": "quaro", "type": "événement", "text": "Quaro est grièvement blessé au flanc par Qotho en tentant de défendre la tente.", "quote": "la lame courbe atteignit le jeune homme au flanc"},
-  {"subject": "jhogo", "type": "trait", "text": "Jhogo a seize ans, est mince, rieur et intrépide ; il s'oppose à la sang-magie qu'il juge interdite.", "quote": "avec ses seize ans, mince comme un fouet"},
-  {"subject": "jhogo", "type": "événement", "text": "Jhogo immobilise Haggo avec son fouet, permettant à Rakharo de le tuer.", "quote": "le fouet de Jhogo vint s’enrouler autour de la gorge du sang-coureur"},
-  {"subject": "aggo", "type": "événement", "text": "Aggo tue Cohollo d'une flèche.", "quote": "Une flèche d’Aggo venait de lui percer l’aisselle, les poumons, le cœur."},
-  {"subject": "rakharo", "type": "événement", "text": "Rakharo affronte Haggo au sabre et le tue.", "quote": "Rakharo affrontait Haggo, arakh contre arakh"},
-  {"subject": "doreah", "type": "relation", "text": "Doreah rapporte que les sages-femmes refusent de venir parce qu'elles disent Daenerys endiablée.", "quote": "Elles ne viendront pas. Elles la disent endiablée."},
-  {"subject": "irri", "type": "relation", "text": "Irri affirme que la femme agnelet connaît les secrets de l'enfantement.", "quote": "La femme agnelet connaît les secrets de l’enfantement, confirma Irri."},
-  {"subject": "eroeh", "type": "trait", "text": "Eroeh est une jeune fille effarouchée que Daenerys a secourue sous les murs de la ville prise ; elle sert dans la tente de Drogo.", "quote": "Eroeh, la jeune fille effarouchée qu’elle avait secourue sous les murs de la ville prise"},
-  {"subject": "rhaego", "type": "rumeur", "text": "Selon Jorah, les devineresses ont vu dans Rhaego l'étalon qui montera le monde et le héros des prophéties, ce qui pousserait un vainqueur à le tuer.", "quote": "Parce que les devineresses ont vu en lui l’étalon qui montera le monde, le héros que promettent les prophéties."},
-  {"subject": "jhaqo", "type": "rumeur", "text": "Selon Jorah, Jhaqo, Pono et les autres kos se disputeront la succession de Drogo, et le khalasar se déchirera.", "quote": "Jhaqo, Pono et les autres kos vont se battre pour sa succession"},
-  {"subject": "viserys-targaryen", "type": "rumeur", "text": "Daenerys se rappelle l'histoire racontée par Viserys sur le sort réservé par les chiens de l'Usurpateur à l'enfant de Rhaegar.", "quote": "les tueurs l’avaient arraché des bras de sa mère pour lui fracasser la tête contre un mur"},
-  {"subject": "rhaegar", "type": "rumeur", "text": "Daenerys se demande si Rhaegar n'est pas mort pour la femme qu'il aimait.", "quote": "Rhaegar, son frère, n’était-il pas mort pour la femme qu’il aimait ?"},
-  {"subject": "femmes-aux-herbes", "type": "événement", "text": "Les femmes-aux-herbes ont préparé pour Drogo un pansement de boue bleue sur feuilles de figuier, avec du vin opiacé.", "quote": "Un pansement confectionné tout spécialement par les femmes-aux-herbes."}
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Drogo est affaibli : il mange à peine, dort mal, boit beaucoup de vin opiacé, de kéfir et de bière au poivre, et ne parle presque plus.",
+   "quote": "Et, depuis trois jours, il buvait plus que de raison, du kéfir ou de la bière au poivre quand ce n’était pas du vin opiacé."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Il avait arraché six jours plus tôt le pansement de Mirri Maz Duur, qui le brûlait, et l'avait maudite en la traitant de maegi ; les femmes-aux-herbes lui ont appliqué une boue bleue à la place.",
+   "quote": "il l’avait arraché six jours plus tôt, non sans la maudire et la qualifier de maegi."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Drogo tombe de cheval au milieu de la marche, en proie à la fièvre, sans reconnaître Daenerys.",
+   "quote": "Il chancela, bascula comme au ralenti, tomba lourdement de selle."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Selon les Dothrakis, un khal qui ne peut monter ne peut gouverner ; Daenerys sait que la chute ne restera pas secrète.",
+   "quote": "Un khal qui ne pouvait monter ne pouvait gouverner, et Drogo était tombé de son cheval."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "La plaie de Drogo est infectée, pleine de pus et de chair noircie ; Jorah le tient pour condamné.",
+   "quote": "Votre khal est autant dire un homme mort, princesse."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Mirri Maz Duur affirme que la blessure dépasse désormais les pouvoirs d'une guérisseuse et que Drogo ne vivra pas jusqu'au lendemain matin sans autre secours.",
+   "quote": "Demain matin, il ne sera plus."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys ordonne de dresser le camp et de ramener Mirri Maz Duur, malgré le refus de Haggo et de Qotho de lui obéir de bon gré.",
+   "quote": "Nous campons ici, répéta-t-elle."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Daenerys refuse d'abandonner Drogo et de fuir, même après les avertissements de Jorah.",
+   "quote": "Je ne l’abandonnerai pas, s’opiniâtra-t-elle d’un ton misérable"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys promet à Mirri Maz Duur de l'affranchir si elle sauve Drogo, puis accepte le prix de la sang-magie, en veillant à ce que ce ne soit pas sa propre mort.",
+   "quote": "sauve-le, sauve-le, et je t’affranchirai, je le jure."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys déclare devant son khas que la sang-magie n'est pas interdite, la comparant à l'étalon sacrifié à Vaes Dothrak dont elle a mangé le cœur.",
+   "quote": "Hé bien, en tant que khaleesi, je déclare, moi, que ce n’est pas interdit."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys est blessée à l'épaule par une pierre, puis ses douleurs commencent et elle perd l'usage de la voix ; Jorah la relève et la porte dans la tente.",
+   "quote": "Et ser Jorah l’emporta dans la tente."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "relation",
+   "text": "Daenerys a gagné la confiance de ser Jorah, qu'elle considère comme un conseiller, et il la nomme toujours sa princesse.",
+   "quote": "En lui, elle avait confiance."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Jorah conseille de fuir vers Asshai pour rejoindre Pentos par bateau, car le khalasar se déchirera à la mort de Drogo et le vainqueur tuera l'enfant à naître.",
+   "quote": "Votre fils, il vous l’ôtera dès sa naissance et le donnera aux chiens."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Jorah juge Daenerys imprudente d'avoir accepté la sang-magie mais reste à ses côtés et la défend les armes à la main.",
+   "quote": "Qu’avez-vous fait, petite sotte ?"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Jorah tue Qotho au cours d'un combat où lui-même est blessé à la hanche, au visage et à l'oreille.",
+   "quote": "il lui manquait la moitié d’une oreille."
+  },
+  {
+   "subject": "qotho",
+   "type": "relation",
+   "text": "Qotho refuse de reconnaître l'autorité de Daenerys et la tient pour aussi coupable que Mirri Maz Duur ; il estime que sa position de khaleesi ne vaut que tant que Drogo vit.",
+   "quote": "A sa mort, elle n’est plus rien."
+  },
+  {
+   "subject": "qotho",
+   "type": "événement",
+   "text": "Qotho blesse gravement Quaro, puis meurt sous les coups de Jorah.",
+   "quote": "Quaro hoqueta, stupide, recula, libérant l’ arakh."
+  },
+  {
+   "subject": "haggo",
+   "type": "événement",
+   "text": "Haggo frappe Mirri Maz Duur, puis meurt au combat, tué par Rakharo après avoir été entravé par le fouet de Jhogo.",
+   "quote": "lui fendit le crâne jusqu’aux yeux"
+  },
+  {
+   "subject": "cohollo",
+   "type": "relation",
+   "text": "Cohollo, qui avait voué sa vie à Drogo dès la naissance du khal et s'était toujours montré bienveillant envers Daenerys, crache sur elle puis l'attaque ; Aggo le tue d'une flèche.",
+   "quote": "Cohollo lui cracha à la figure."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "relation",
+   "text": "Mirri Maz Duur dit avoir appris la sang-magie à Asshai auprès d'un maître venu des Contrées de l'Ombre ; elle se désigne comme esclave et appelle Daenerys « dame Argentée ».",
+   "quote": "Moi, je l’ai apprise à Asshai, et je l’ai payée cher, très cher."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "événement",
+   "text": "Mirri Maz Duur égorge l'étalon rouge de Drogo avec un coutelas de bronze rouge couvert de glyphes, puis fait baigner Drogo dans le sang.",
+   "quote": "va, va, vigueur de la bête, passe dans l’homme, va."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "événement",
+   "text": "Mirri Maz Duur exige que Daenerys sorte de la tente et que nul n'y entre pendant son incantation ; des ombres, dont certaines inhumaines, y dansent avec elle.",
+   "quote": "Mirri Maz Duur dansait, et pas seule."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "relation",
+   "text": "Mirri Maz Duur fait remarquer à Daenerys que celle-ci l'a sauvée une fois de plus, avant d'accepter de soigner Drogo ; les sang-coureurs la tiennent pour responsable de l'état du khal.",
+   "quote": "C’est ton œuvre, maegi ! »"
+  },
+  {
+   "subject": "quaro",
+   "type": "événement",
+   "text": "Quaro est grièvement blessé au flanc par Qotho en tentant de défendre la tente.",
+   "quote": "la lame courbe atteignit le jeune homme au flanc"
+  },
+  {
+   "subject": "jhogo",
+   "type": "trait",
+   "text": "Jhogo a seize ans, est mince, rieur et intrépide ; il s'oppose à la sang-magie qu'il juge interdite.",
+   "quote": "avec ses seize ans, mince comme un fouet"
+  },
+  {
+   "subject": "jhogo",
+   "type": "événement",
+   "text": "Jhogo immobilise Haggo avec son fouet, permettant à Rakharo de le tuer.",
+   "quote": "le fouet de Jhogo vint s’enrouler autour de la gorge du sang-coureur"
+  },
+  {
+   "subject": "aggo",
+   "type": "événement",
+   "text": "Aggo tue Cohollo d'une flèche.",
+   "quote": "Une flèche d’Aggo venait de lui percer l’aisselle, les poumons, le cœur."
+  },
+  {
+   "subject": "rakharo",
+   "type": "événement",
+   "text": "Rakharo affronte Haggo au sabre et le tue.",
+   "quote": "Rakharo affrontait Haggo, arakh contre arakh"
+  },
+  {
+   "subject": "doreah",
+   "type": "relation",
+   "text": "Doreah rapporte que les sages-femmes refusent de venir parce qu'elles disent Daenerys endiablée.",
+   "quote": "Elles ne viendront pas. Elles la disent endiablée."
+  },
+  {
+   "subject": "irri",
+   "type": "relation",
+   "text": "Irri affirme que la femme agnelet connaît les secrets de l'enfantement.",
+   "quote": "La femme agnelet connaît les secrets de l’enfantement, confirma Irri."
+  },
+  {
+   "subject": "eroeh",
+   "type": "trait",
+   "text": "Eroeh est une jeune fille effarouchée que Daenerys a secourue sous les murs de la ville prise ; elle sert dans la tente de Drogo.",
+   "quote": "Eroeh, la jeune fille effarouchée qu’elle avait secourue sous les murs de la ville prise"
+  },
+  {
+   "subject": "rhaego",
+   "type": "rumeur",
+   "text": "Selon Jorah, les devineresses ont vu dans Rhaego l'étalon qui montera le monde et le héros des prophéties, ce qui pousserait un vainqueur à le tuer.",
+   "quote": "Parce que les devineresses ont vu en lui l’étalon qui montera le monde, le héros que promettent les prophéties."
+  },
+  {
+   "subject": "ko-jhaquo",
+   "type": "rumeur",
+   "text": "Selon Jorah, Jhaqo, Pono et les autres kos se disputeront la succession de Drogo, et le khalasar se déchirera.",
+   "quote": "Jhaqo, Pono et les autres kos vont se battre pour sa succession"
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "rumeur",
+   "text": "Daenerys se rappelle l'histoire racontée par Viserys sur le sort réservé par les chiens de l'Usurpateur à l'enfant de Rhaegar.",
+   "quote": "les tueurs l’avaient arraché des bras de sa mère pour lui fracasser la tête contre un mur"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "rumeur",
+   "text": "Daenerys se demande si Rhaegar n'est pas mort pour la femme qu'il aimait.",
+   "quote": "Rhaegar, son frère, n’était-il pas mort pour la femme qu’il aimait ?"
+  },
+  {
+   "subject": "femmes-aux-herbes",
+   "type": "événement",
+   "text": "Les femmes-aux-herbes ont préparé pour Drogo un pansement de boue bleue sur feuilles de figuier, avec du vin opiacé.",
+   "quote": "Un pansement confectionné tout spécialement par les femmes-aux-herbes."
+  }
  ],
  "houses": [],
  "control": [],
  "omens": [
-  {"text": "Mirri Maz Duur dit que ses incantations réveilleront de vieilles puissances noires et que les morts danseront dans la tente cette nuit.", "quote": "Ici danseront les morts, cette nuit."},
-  {"text": "Daenerys voit des ombres non humaines danser dans la tente, dont l'une a la forme d'un loup gigantesque et une autre celle d'un homme nimbé de flammes.", "quote": "L’une avait la forme d’un loup gigantesque, une autre vaguement celle d’un homme, mais nimbé de flammes."}
+  {
+   "text": "Mirri Maz Duur dit que ses incantations réveilleront de vieilles puissances noires et que les morts danseront dans la tente cette nuit.",
+   "quote": "Ici danseront les morts, cette nuit."
+  },
+  {
+   "text": "Daenerys voit des ombres non humaines danser dans la tente, dont l'une a la forme d'un loup gigantesque et une autre celle d'un homme nimbé de flammes.",
+   "quote": "L’une avait la forme d’un loup gigantesque, une autre vaguement celle d’un homme, mais nimbé de flammes."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "khal-drogo",
+   "rel": "conjoint",
+   "b": "daenerys-targaryen",
+   "text": "Drogo est le mari de Daenerys.",
+   "quote": "il l’avait arraché six jours plus tôt, non sans la maudire et la qualifier de maegi."
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "parent",
+   "b": "rhaego",
+   "text": "Rhaego est le fils de Daenerys.",
+   "quote": "sauve-le, sauve-le, et je t’affranchirai, je le jure."
+  },
+  {
+   "a": "khal-drogo",
+   "rel": "parent",
+   "b": "rhaego",
+   "text": "Rhaego est le fils de Drogo.",
+   "quote": "sauve-le, sauve-le, et je t’affranchirai, je le jure."
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "les tueurs l’avaient arraché des bras de sa mère pour lui fracasser la tête contre un mur"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "rhaegar",
+   "text": "Rhaegar est le frère de Daenerys.",
+   "quote": "Rhaegar, son frère, n’était-il pas mort pour la femme qu’il aimait ?"
+  }
+ ]
 }

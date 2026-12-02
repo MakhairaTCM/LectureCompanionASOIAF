@@ -7,97 +7,551 @@
  "summary_short": "Après la victoire de Drogo sur le khal Ogo, Daenerys fait cesser des viols et revendique plusieurs captives. Elle fait soigner Drogo, blessé, par l'une d'elles, Mirri Maz Duur.",
  "summary": "La bataille est finie : Drogo a vaincu le khalasar du khal Ogo devant une ville lhazaréenne et l'a incendiée. Daenerys traverse le champ de mort et apprend de ser Jorah que son époux a tué Ogo et son fils Fogo, et que dix mille prisonniers seront vendus comme esclaves, de préférence à Meeren. Révoltée par les viols commis à la lisière de la route, elle ordonne à son khas de les faire cesser et revendique les victimes, au risque de défier les guerriers. Jorah juge qu'elle est bien la sœur de Rhaegar. Drogo, blessé à l'épaule et à la poitrine, refuse d'abord de se faire soigner avant ses hommes et tranche en sa faveur contre Mago, qui lui réclamait une captive. Une esclave lhazaréenne, Mirri Maz Duur, offre de le soigner malgré l'hostilité de Qotho. Elle raconte avoir étudié l'art de guérir à Asshai et dit avoir appris sa langue d'un mestre. Elle extrait la flèche, panse Drogo et prescrit dix jours de repos sans vin ni lait de pavot. Daenerys lui demande de l'assister à l'accouchement, et le khalasar se prépare à repartir.",
  "locations": [
-  {"place_id": "ville-lhazareenne", "name": "la ville des Lhazaréens", "role": "principal", "precision": "zone", "note": "Ville des Agnelets, prise et incendiée par les Dothrakis, près d'un fleuve.", "quote": "De la ville incendiée montaient, roulaient sans trêve à gros bouillons"},
-  {"place_id": "mer-dothrak", "name": "la mer Dothrak", "role": "mentionné", "precision": "zone", "quote": "les nobles herbages de la mer Dothrak"},
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "souvenir", "precision": "exacte", "quote": "Mais cela se passait à Vaes Dothrak"},
-  {"place_id": "mere-des-montagnes", "name": "la Mère des Montagnes", "role": "souvenir", "precision": "exacte", "quote": "au pied de la Mère des Montagnes"},
-  {"place_id": "meeren", "name": "Meeren", "role": "mentionné", "precision": "exacte", "quote": "J’ai conseillé au khal de se rendre à Meeren"},
-  {"place_id": "baie-des-serfs", "name": "la Baie des Serfs", "role": "mentionné", "precision": "zone", "quote": "dans quelqu’un des ports de la Baie des Serfs"},
-  {"place_id": "asshai", "name": "Asshai", "role": "mentionné", "precision": "exacte", "quote": "je me rendis en caravane à Asshai"},
-  {"place_id": "villevieille", "name": "Villevieille", "role": "mentionné", "precision": "exacte", "quote": "la citadelle de Villevieille"}
+  {
+   "place_id": "ville-lhazareenne",
+   "name": "la ville des Lhazaréens",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Ville des Agnelets, prise et incendiée par les Dothrakis, près d'un fleuve.",
+   "quote": "De la ville incendiée montaient, roulaient sans trêve à gros bouillons"
+  },
+  {
+   "place_id": "mer-dothrak",
+   "name": "la mer Dothrak",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les nobles herbages de la mer Dothrak"
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Mais cela se passait à Vaes Dothrak"
+  },
+  {
+   "place_id": "mere-des-montagnes",
+   "name": "la Mère des Montagnes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "au pied de la Mère des Montagnes"
+  },
+  {
+   "place_id": "meeren",
+   "name": "Meeren",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "J’ai conseillé au khal de se rendre à Meeren"
+  },
+  {
+   "place_id": "baie-des-serfs",
+   "name": "la Baie des Serfs",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "dans quelqu’un des ports de la Baie des Serfs"
+  },
+  {
+   "place_id": "asshai",
+   "name": "Asshai",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "je me rendis en caravane à Asshai"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la citadelle de Villevieille"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys", "present": true, "role": "POV, khaleesi enceinte"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "époux de Daenerys, vainqueur de la bataille, blessé"},
-  {"id": "jorah-mormont", "name": "ser Jorah", "present": true, "role": "conseiller de Daenerys"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante de Daenerys"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante de Daenerys"},
-  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante de Daenerys"},
-  {"id": "jhogo", "name": "Jhogo", "present": true, "role": "guerrier du khas de Daenerys"},
-  {"id": "quaro", "name": "Quaro", "present": true, "role": "guerrier du khas de Daenerys"},
-  {"id": "aggo", "name": "Aggo", "present": true, "role": "guerrier du khas de Daenerys"},
-  {"id": "rakharo", "name": "Rakharo", "present": true, "role": "guerrier du khas de Daenerys"},
-  {"id": "haggo", "name": "Haggo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "qotho", "name": "Qotho", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "cohollo", "name": "Cohollo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "mago", "name": "Mago", "present": true, "role": "cavalier du khas de Ko Jhaquo"},
-  {"id": "mirri-maz-duur", "name": "Mirri Maz Duur", "present": true, "role": "esclave lhazaréenne, guérisseuse"},
-  {"id": "fille-agnelet", "name": "une jeune fille", "present": true, "role": "captive lhazaréenne arrachée aux violeurs"},
-  {"id": "lhazareens", "name": "les Lhazaréens", "present": true, "role": "habitants de la ville prise, dits Agnelets", "kind": "groupe"},
-  {"id": "jaqqa-rhan", "name": "le jaqqa rhan", "present": true, "role": "escouade des miséricordes du khalasar", "kind": "groupe"},
-  {"id": "khal-ogo", "name": "Khal Ogo", "present": false, "role": "khal vaincu et tué par Drogo"},
-  {"id": "fogo", "name": "Fogo", "present": false, "role": "fils et successeur d'Ogo, tué"},
-  {"id": "ko-jhaquo", "name": "Ko Jhaquo", "present": false, "role": "chef du khas de Mago"},
-  {"id": "rhaego", "name": "Rhaego", "present": false, "role": "fils à naître"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": false, "role": "frère de Daenerys, évoqué"},
-  {"id": "rhaegar", "name": "Rhaegar", "present": false, "role": "frère de Daenerys, évoqué par Jorah"},
-  {"id": "illyrio-mopatis", "name": "Illyrio", "present": false, "role": "correspondant de Jorah"},
-  {"id": "marwyn", "name": "Marwyn", "present": false, "role": "mestre rencontré par Mirri à Asshai"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, khaleesi enceinte"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": true,
+   "role": "époux de Daenerys, vainqueur de la bataille, blessé"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah",
+   "present": true,
+   "role": "conseiller de Daenerys"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "doreah",
+   "name": "Doreah",
+   "present": true,
+   "role": "servante de Daenerys"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": true,
+   "role": "guerrier du khas de Daenerys"
+  },
+  {
+   "id": "quaro",
+   "name": "Quaro",
+   "present": true,
+   "role": "guerrier du khas de Daenerys"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "guerrier du khas de Daenerys"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "guerrier du khas de Daenerys"
+  },
+  {
+   "id": "haggo",
+   "name": "Haggo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "qotho",
+   "name": "Qotho",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "cohollo",
+   "name": "Cohollo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "mago",
+   "name": "Mago",
+   "present": true,
+   "role": "cavalier du khas de Ko Jhaquo"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "name": "Mirri Maz Duur",
+   "present": true,
+   "role": "esclave lhazaréenne, guérisseuse"
+  },
+  {
+   "id": "fille-agnelet",
+   "name": "une jeune fille",
+   "present": true,
+   "role": "captive lhazaréenne arrachée aux violeurs"
+  },
+  {
+   "id": "lhazareens",
+   "name": "les Lhazaréens",
+   "present": true,
+   "role": "habitants de la ville prise, dits Agnelets",
+   "kind": "groupe"
+  },
+  {
+   "id": "jaqqa-rhan",
+   "name": "le jaqqa rhan",
+   "present": true,
+   "role": "escouade des miséricordes du khalasar",
+   "kind": "groupe"
+  },
+  {
+   "id": "khal-ogo",
+   "name": "Khal Ogo",
+   "present": false,
+   "role": "khal vaincu et tué par Drogo"
+  },
+  {
+   "id": "fogo",
+   "name": "Fogo",
+   "present": false,
+   "role": "fils et successeur d'Ogo, tué"
+  },
+  {
+   "id": "ko-jhaquo",
+   "name": "Ko Jhaquo",
+   "present": false,
+   "role": "chef du khas de Mago"
+  },
+  {
+   "id": "rhaego",
+   "name": "Rhaego",
+   "present": false,
+   "role": "fils à naître"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": false,
+   "role": "frère de Daenerys, évoqué"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "frère de Daenerys, évoqué par Jorah"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "Illyrio",
+   "present": false,
+   "role": "correspondant de Jorah"
+  },
+  {
+   "id": "marwyn",
+   "name": "Marwyn",
+   "present": false,
+   "role": "mestre rencontré par Mirri à Asshai"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "statut", "text": "Sa grossesse est avancée : elle est de plus en plus épaissie.", "quote": "De plus en plus épaissie par sa grossesse"},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle se répète qu'elle est le sang du dragon pour supporter le spectacle de la guerre.", "quote": "Je suis le sang du dragon, s’invectiva-t-elle"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle ordonne à son khas de faire cesser les viols et revendique les victimes comme ses esclaves, au risque d'un conflit avec les guerriers.", "quote": "Pas de viols."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Elle rappelle à Jorah qu'elle est khaleesi, héritière des Sept Couronnes et sang du dragon, et qu'il ne lui dicte pas sa conduite.", "quote": "l’héritière des Sept Couronnes et le sang du dragon"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle plaide devant Drogo pour que les femmes soient gardées comme épouses plutôt que brutalisées, et réplique à Qotho que le dragon se repaît de cheval comme de brebis.", "quote": "Le dragon se repaît de cheval comme de brebis."},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Elle prend Mirri Maz Duur sous sa protection et lui demande de l'assister à son accouchement.", "quote": "Je souhaiterais que tu m’assistes, le moment venu, si cela t’agrée."},
-  {"subject": "khal-drogo", "type": "événement", "text": "Il a tué deux khals dans la bataille, Ogo puis son fils Fogo, et a reçu leurs clochettes dans sa chevelure.", "quote": "Il a tué deux khals en ce jour."},
-  {"subject": "khal-drogo", "type": "statut", "text": "Il est blessé : une flèche lui traverse le bras et un coup d'arakh lui a entaillé la poitrine, mais il minimise ses blessures.", "quote": "un pan de chair et de peau sanglante pendait sur le torse"},
-  {"subject": "khal-drogo", "type": "trait", "text": "Il méprise la douleur, refuse les soins avant ses blessés et boit ce qu'il veut malgré les conseils de la guérisseuse.", "quote": "je méprise la douleur et bois ce que je veux"},
-  {"subject": "khal-drogo", "type": "événement", "text": "Il tranche en faveur de Daenerys contre Mago : les captives qu'elle a revendiquées lui appartiennent.", "quote": "Celles que voici appartiennent à ma khaleesi."},
-  {"subject": "khal-drogo", "type": "événement", "text": "Après les soins de Mirri, il annonce qu'il est temps de partir, la place étant en cendres.", "quote": "la place est en cendres, il est temps de partir"},
-  {"subject": "khal-ogo", "type": "statut", "text": "Son khalasar assiégeait la ville quand celui de Drogo l'a attaqué ; Ogo a été tué par Drogo.", "quote": "Le khalasar d’Ogo assiégeait déjà la ville"},
-  {"subject": "fogo", "type": "statut", "text": "Fils et successeur d'Ogo, il a été tué par Drogo après son père.", "quote": "puis khal après que je le tue"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Il informe Daenerys de dix mille prisonniers et conseille à Drogo de les vendre à Meeren, selon les informations d'Illyrio.", "quote": "J’ai conseillé au khal de se rendre à Meeren"},
-  {"subject": "jorah-mormont", "type": "événement", "text": "Il relève la fille arrachée aux violeurs, l'enveloppe dans son manteau et la mène à Daenerys après avoir écarté son agresseur.", "quote": "Mormont releva la fille d’entre les cadavres"},
-  {"subject": "jorah-mormont", "type": "trait", "text": "Il porte désormais armure et heaume ; un Dothraki moqueur est mort sous sa lame. Il affirme que Daenerys est bien la sœur de Rhaegar.", "quote": "le plus bruyant des goguenards se fut en moins de rien vidé de sa dernière goutte de sang"},
-  {"subject": "jorah-mormont", "type": "rumeur", "text": "Selon Jorah, les habitants de la ville sont des Lhazaréens, surnommés Agnelets par les Dothrakis.", "quote": "Il s’agissait là, selon ser Jorah, de Lhazaréens, surnommés Agnelets par les Dothrakis."},
-  {"subject": "jorah-mormont", "type": "relation", "text": "Il reconnaît dans la chaîne décrite par Mirri celle des mestres de la citadelle de Villevieille.", "quote": "Seuls en portent de semblables les mestres initiés dans la citadelle de Villevieille"},
-  {"subject": "jhogo", "type": "événement", "text": "Il monte un étalon gris offert par Drogo et intervient le premier contre les violeurs, prêt à trancher la langue de la victime pour apaiser les oreilles de Daenerys.", "quote": "A l’interpellation brutale du jeune khashi répondit d’abord un concert rigolard des violeurs"},
-  {"subject": "quaro", "type": "trait", "text": "Il juge que les Agnelets ne sont rien et doivent s'estimer honorés par les cavaliers.", "quote": "C’est une Agnelet, dit Quaro dans sa rude langue."},
-  {"subject": "aggo", "type": "événement", "text": "Il tue d'une flèche un Dothraki qui menaçait Jorah, puis fait mine de trancher la langue de Mirri sur l'ordre de Qotho avant que Daenerys l'arrête.", "quote": "quand Aggo lui perça la gorge d’une flèche"},
-  {"subject": "rakharo", "type": "événement", "text": "Il rejoint Aggo et Quaro pour imposer la volonté de Daenerys aux violeurs.", "quote": "Aggo, Quaro et Rakharo survinrent à leur tour"},
-  {"subject": "irri", "type": "trait", "text": "Elle abonde dans le sens de Quaro : « c'est connu ».", "quote": "C’est connu, confirma Irri en écho."},
-  {"subject": "jhiqui", "type": "événement", "text": "Elle aide Daenerys à descendre de cheval devant Drogo.", "quote": "aidée de Jhiqui"},
-  {"subject": "doreah", "type": "événement", "text": "Daenerys lui ordonne de panser les blessures de la fille arrachée aux violeurs.", "quote": "Panse ses blessures, Doreah."},
-  {"subject": "haggo", "type": "trait", "text": "Il traduit l'accusation de Mago et traite Mirri de maegi.", "quote": "Maegi"},
-  {"subject": "qotho", "type": "trait", "text": "Le plus hostile des sang-coureurs, il méprise les Lhazaréennes, gifle Mirri et la menace pour la santé du khal.", "quote": "Des sang-coureurs, Qotho s’était toujours montré le plus hostile."},
-  {"subject": "cohollo", "type": "statut", "text": "Le vieux sang-coureur est lui-même blessé à l'épaule gauche et refuse de quitter Drogo pendant les soins.", "quote": "lui-même arborait une profonde entaille à l’épaule gauche"},
-  {"subject": "mago", "type": "événement", "text": "Cavalier du khas de Ko Jhaquo, il accuse Daenerys de lui avoir dérobé sa proie, une captive agnelet.", "quote": "Il accuse la khaleesi de lui avoir dérobé sa proie"},
-  {"subject": "ko-jhaquo", "type": "relation", "text": "Mago appartient à son khas.", "quote": "Cet homme est Mago, du khas de Ko Jhaquo."},
-  {"subject": "mirri-maz-duur", "type": "trait", "text": "Femme mûre, trapue, camuse, elle se dit épouse du dieu du temple et guérisseuse, fille d'une épouse divine, parle dothrak couramment et valyrien.", "quote": "Je m’appelle Mirri Maz Duur. J’ai épousé le dieu du temple que vous voyez là."},
-  {"subject": "mirri-maz-duur", "type": "trait", "text": "Elle a étudié l'art de guérir à Asshai auprès de mages et d'un mestre nommé Marwyn.", "quote": "je me rendis en caravane à Asshai pour étudier auprès des mages"},
-  {"subject": "mirri-maz-duur", "type": "événement", "text": "Elle extrait la flèche et soigne Drogo dans le temple, lui prescrit dix jours de pansement et lui déconseille vin et lait de pavot.", "quote": "Ne buvez ni vin ni lait du pavot"},
-  {"subject": "mirri-maz-duur", "type": "rumeur", "text": "Selon Mirri, elle n'a jamais perdu de nouveau-né.", "quote": "de ma vie je n’ai perdu de nouveau-né"},
-  {"subject": "mirri-maz-duur", "type": "statut", "text": "Elle devient l'esclave de Daenerys, qui l'empêche d'être maltraitée.", "quote": "Non. Elle m’appartient. Laisse-la parler."},
-  {"subject": "mirri-maz-duur", "type": "rumeur", "text": "Selon Mirri, le Pâtre Suprême l'a envoyée soigner ses agneaux, tous les hommes formant un seul troupeau.", "quote": "Le Pâtre Suprême m’a envoyée sur terre afin de soigner ses agneaux"},
-  {"subject": "marwyn", "type": "trait", "text": "Mestre venu de par-delà la mer, des Sept Pays selon Mirri, il portait une chaîne de métaux étroite.", "quote": "Il se nommait Marwyn"},
-  {"subject": "fille-agnelet", "type": "statut", "text": "Jeune fille de l'âge de Daenerys, violée à la lisière de la route puis arrachée à ses agresseurs, elle tremble, le regard vide.", "quote": "une jeune fille – mon âge à peu près... – sanglotait"},
-  {"subject": "lhazareens", "type": "trait", "text": "Pasteurs et végétariens, issus du sud du méandre ; les Dothrakis leur reprochent de mener du mouton dans les herbages de la mer Dothrak.", "quote": "Issus du sud du méandre, assurait Khal Drogo, pasteurs et végétariens"},
-  {"subject": "jaqqa-rhan", "type": "trait", "text": "Escouade des miséricordes du khalasar, elle achève blessés et morts à la hache d'armes.", "quote": "moissonnait indistinctement têtes de morts et têtes de vivants"},
-  {"subject": "rhaego", "type": "relation", "text": "Drogo se dit père de l'étalon qui montera le monde, qui embrase Daenerys de son feu.", "quote": "C’est mon fils, l’étalon qui montera le monde, qui l’embrase de son propre feu."},
-  {"subject": "viserys-targaryen", "type": "événement", "text": "Daenerys se rappelle qu'Ogo et Fogo siégeaient près de Drogo au couronnement de Viserys.", "quote": "le jour du couronnement de Viserys"},
-  {"subject": "rhaegar", "type": "rumeur", "text": "Selon Jorah, Daenerys est la sœur de Rhaegar par son caractère.", "quote": "Non. De Rhaegar."},
-  {"subject": "illyrio-mopatis", "type": "relation", "text": "Il écrit à Jorah et lui apprend qu'une épidémie a ravagé Meeren l'an dernier.", "quote": "m’écrit Illyrio"}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Sa grossesse est avancée : elle est de plus en plus épaissie.",
+   "quote": "De plus en plus épaissie par sa grossesse"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle se répète qu'elle est le sang du dragon pour supporter le spectacle de la guerre.",
+   "quote": "Je suis le sang du dragon, s’invectiva-t-elle"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle ordonne à son khas de faire cesser les viols et revendique les victimes comme ses esclaves, au risque d'un conflit avec les guerriers.",
+   "quote": "Pas de viols."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Elle rappelle à Jorah qu'elle est khaleesi, héritière des Sept Couronnes et sang du dragon, et qu'il ne lui dicte pas sa conduite.",
+   "quote": "l’héritière des Sept Couronnes et le sang du dragon"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle plaide devant Drogo pour que les femmes soient gardées comme épouses plutôt que brutalisées, et réplique à Qotho que le dragon se repaît de cheval comme de brebis.",
+   "quote": "Le dragon se repaît de cheval comme de brebis."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle prend Mirri Maz Duur sous sa protection et lui demande de l'assister à son accouchement.",
+   "quote": "Je souhaiterais que tu m’assistes, le moment venu, si cela t’agrée."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Il a tué deux khals dans la bataille, Ogo puis son fils Fogo, et a reçu leurs clochettes dans sa chevelure.",
+   "quote": "Il a tué deux khals en ce jour."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Il est blessé : une flèche lui traverse le bras et un coup d'arakh lui a entaillé la poitrine, mais il minimise ses blessures.",
+   "quote": "un pan de chair et de peau sanglante pendait sur le torse"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "trait",
+   "text": "Il méprise la douleur, refuse les soins avant ses blessés et boit ce qu'il veut malgré les conseils de la guérisseuse.",
+   "quote": "je méprise la douleur et bois ce que je veux"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Il tranche en faveur de Daenerys contre Mago : les captives qu'elle a revendiquées lui appartiennent.",
+   "quote": "Celles que voici appartiennent à ma khaleesi."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Après les soins de Mirri, il annonce qu'il est temps de partir, la place étant en cendres.",
+   "quote": "la place est en cendres, il est temps de partir"
+  },
+  {
+   "subject": "khal-ogo",
+   "type": "statut",
+   "text": "Son khalasar assiégeait la ville quand celui de Drogo l'a attaqué ; Ogo a été tué par Drogo.",
+   "quote": "Le khalasar d’Ogo assiégeait déjà la ville"
+  },
+  {
+   "subject": "fogo",
+   "type": "statut",
+   "text": "Fils et successeur d'Ogo, il a été tué par Drogo après son père.",
+   "quote": "puis khal après que je le tue"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il informe Daenerys de dix mille prisonniers et conseille à Drogo de les vendre à Meeren, selon les informations d'Illyrio.",
+   "quote": "J’ai conseillé au khal de se rendre à Meeren"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Il relève la fille arrachée aux violeurs, l'enveloppe dans son manteau et la mène à Daenerys après avoir écarté son agresseur.",
+   "quote": "Mormont releva la fille d’entre les cadavres"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "trait",
+   "text": "Il porte désormais armure et heaume ; un Dothraki moqueur est mort sous sa lame. Il affirme que Daenerys est bien la sœur de Rhaegar.",
+   "quote": "le plus bruyant des goguenards se fut en moins de rien vidé de sa dernière goutte de sang"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "rumeur",
+   "text": "Selon Jorah, les habitants de la ville sont des Lhazaréens, surnommés Agnelets par les Dothrakis.",
+   "quote": "Il s’agissait là, selon ser Jorah, de Lhazaréens, surnommés Agnelets par les Dothrakis."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "Il reconnaît dans la chaîne décrite par Mirri celle des mestres de la citadelle de Villevieille.",
+   "quote": "Seuls en portent de semblables les mestres initiés dans la citadelle de Villevieille"
+  },
+  {
+   "subject": "jhogo",
+   "type": "événement",
+   "text": "Il monte un étalon gris offert par Drogo et intervient le premier contre les violeurs, prêt à trancher la langue de la victime pour apaiser les oreilles de Daenerys.",
+   "quote": "A l’interpellation brutale du jeune khashi répondit d’abord un concert rigolard des violeurs"
+  },
+  {
+   "subject": "quaro",
+   "type": "trait",
+   "text": "Il juge que les Agnelets ne sont rien et doivent s'estimer honorés par les cavaliers.",
+   "quote": "C’est une Agnelet, dit Quaro dans sa rude langue."
+  },
+  {
+   "subject": "aggo",
+   "type": "événement",
+   "text": "Il tue d'une flèche un Dothraki qui menaçait Jorah, puis fait mine de trancher la langue de Mirri sur l'ordre de Qotho avant que Daenerys l'arrête.",
+   "quote": "quand Aggo lui perça la gorge d’une flèche"
+  },
+  {
+   "subject": "rakharo",
+   "type": "événement",
+   "text": "Il rejoint Aggo et Quaro pour imposer la volonté de Daenerys aux violeurs.",
+   "quote": "Aggo, Quaro et Rakharo survinrent à leur tour"
+  },
+  {
+   "subject": "irri",
+   "type": "trait",
+   "text": "Elle abonde dans le sens de Quaro : « c'est connu ».",
+   "quote": "C’est connu, confirma Irri en écho."
+  },
+  {
+   "subject": "jhiqui",
+   "type": "événement",
+   "text": "Elle aide Daenerys à descendre de cheval devant Drogo.",
+   "quote": "aidée de Jhiqui"
+  },
+  {
+   "subject": "doreah",
+   "type": "événement",
+   "text": "Daenerys lui ordonne de panser les blessures de la fille arrachée aux violeurs.",
+   "quote": "Panse ses blessures, Doreah."
+  },
+  {
+   "subject": "haggo",
+   "type": "trait",
+   "text": "Il traduit l'accusation de Mago et traite Mirri de maegi.",
+   "quote": "Maegi"
+  },
+  {
+   "subject": "qotho",
+   "type": "trait",
+   "text": "Le plus hostile des sang-coureurs, il méprise les Lhazaréennes, gifle Mirri et la menace pour la santé du khal.",
+   "quote": "Des sang-coureurs, Qotho s’était toujours montré le plus hostile."
+  },
+  {
+   "subject": "cohollo",
+   "type": "statut",
+   "text": "Le vieux sang-coureur est lui-même blessé à l'épaule gauche et refuse de quitter Drogo pendant les soins.",
+   "quote": "lui-même arborait une profonde entaille à l’épaule gauche"
+  },
+  {
+   "subject": "mago",
+   "type": "événement",
+   "text": "Cavalier du khas de Ko Jhaquo, il accuse Daenerys de lui avoir dérobé sa proie, une captive agnelet.",
+   "quote": "Il accuse la khaleesi de lui avoir dérobé sa proie"
+  },
+  {
+   "subject": "ko-jhaquo",
+   "type": "relation",
+   "text": "Mago appartient à son khas.",
+   "quote": "Cet homme est Mago, du khas de Ko Jhaquo."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "trait",
+   "text": "Femme mûre, trapue, camuse, elle se dit épouse du dieu du temple et guérisseuse, fille d'une épouse divine, parle dothrak couramment et valyrien.",
+   "quote": "Je m’appelle Mirri Maz Duur. J’ai épousé le dieu du temple que vous voyez là."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "trait",
+   "text": "Elle a étudié l'art de guérir à Asshai auprès de mages et d'un mestre nommé Marwyn.",
+   "quote": "je me rendis en caravane à Asshai pour étudier auprès des mages"
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "événement",
+   "text": "Elle extrait la flèche et soigne Drogo dans le temple, lui prescrit dix jours de pansement et lui déconseille vin et lait de pavot.",
+   "quote": "Ne buvez ni vin ni lait du pavot"
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "rumeur",
+   "text": "Selon Mirri, elle n'a jamais perdu de nouveau-né.",
+   "quote": "de ma vie je n’ai perdu de nouveau-né"
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "statut",
+   "text": "Elle devient l'esclave de Daenerys, qui l'empêche d'être maltraitée.",
+   "quote": "Non. Elle m’appartient. Laisse-la parler."
+  },
+  {
+   "subject": "mirri-maz-duur",
+   "type": "rumeur",
+   "text": "Selon Mirri, le Pâtre Suprême l'a envoyée soigner ses agneaux, tous les hommes formant un seul troupeau.",
+   "quote": "Le Pâtre Suprême m’a envoyée sur terre afin de soigner ses agneaux"
+  },
+  {
+   "subject": "marwyn",
+   "type": "trait",
+   "text": "Mestre venu de par-delà la mer, des Sept Pays selon Mirri, il portait une chaîne de métaux étroite.",
+   "quote": "Il se nommait Marwyn"
+  },
+  {
+   "subject": "fille-agnelet",
+   "type": "statut",
+   "text": "Jeune fille de l'âge de Daenerys, violée à la lisière de la route puis arrachée à ses agresseurs, elle tremble, le regard vide.",
+   "quote": "une jeune fille – mon âge à peu près... – sanglotait"
+  },
+  {
+   "subject": "lhazareens",
+   "type": "trait",
+   "text": "Pasteurs et végétariens, issus du sud du méandre ; les Dothrakis leur reprochent de mener du mouton dans les herbages de la mer Dothrak.",
+   "quote": "Issus du sud du méandre, assurait Khal Drogo, pasteurs et végétariens"
+  },
+  {
+   "subject": "jaqqa-rhan",
+   "type": "trait",
+   "text": "Escouade des miséricordes du khalasar, elle achève blessés et morts à la hache d'armes.",
+   "quote": "moissonnait indistinctement têtes de morts et têtes de vivants"
+  },
+  {
+   "subject": "rhaego",
+   "type": "relation",
+   "text": "Drogo se dit père de l'étalon qui montera le monde, qui embrase Daenerys de son feu.",
+   "quote": "C’est mon fils, l’étalon qui montera le monde, qui l’embrase de son propre feu."
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "événement",
+   "text": "Daenerys se rappelle qu'Ogo et Fogo siégeaient près de Drogo au couronnement de Viserys.",
+   "quote": "le jour du couronnement de Viserys"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "rumeur",
+   "text": "Selon Jorah, Daenerys est la sœur de Rhaegar par son caractère.",
+   "quote": "Non. De Rhaegar."
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "relation",
+   "text": "Il écrit à Jorah et lui apprend qu'une épidémie a ravagé Meeren l'an dernier.",
+   "quote": "m’écrit Illyrio"
+  }
  ],
  "houses": [
-  {"id": "targaryen", "fact": "Daenerys se répète qu'elle est le sang du dragon.", "quote": "Je suis le sang du dragon, s’invectiva-t-elle"}
+  {
+   "id": "targaryen",
+   "fact": "Daenerys se répète qu'elle est le sang du dragon.",
+   "quote": "Je suis le sang du dragon, s’invectiva-t-elle"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "Le « Khal Rhaggat » que citait Irri pour désigner le frère de Daenerys est probablement Viserys couronné ; Daenerys parle ici du « couronnement de Viserys » à Vaes Dothrak.", "subjects": ["viserys-targaryen", "khal-rhaggat"], "evidence": ["B1C54", "B1C61"], "note": "Le texte ne dit pas que Rhaggat et Viserys sont la même personne."}
+  {
+   "text": "Le « Khal Rhaggat » que citait Irri pour désigner le frère de Daenerys est probablement Viserys couronné ; Daenerys parle ici du « couronnement de Viserys » à Vaes Dothrak.",
+   "subjects": [
+    "khal-rhaggat",
+    "viserys-targaryen"
+   ],
+   "evidence": [
+    "B1C54",
+    "B1C61"
+   ],
+   "note": "Le texte ne dit pas que Rhaggat et Viserys sont la même personne."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "khal-drogo",
+   "rel": "conjoint",
+   "b": "daenerys-targaryen",
+   "text": "Drogo est l'époux de Daenerys.",
+   "quote": "Il a tué deux khals en ce jour."
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "viserys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "l’héritière des Sept Couronnes et le sang du dragon"
+  },
+  {
+   "a": "daenerys-targaryen",
+   "rel": "fratrie",
+   "b": "rhaegar",
+   "rumeur": true,
+   "text": "Rhaegar est présenté comme le frère de Daenerys.",
+   "quote": "Non. De Rhaegar."
+  },
+  {
+   "a": "khal-ogo",
+   "rel": "parent",
+   "b": "fogo",
+   "text": "Fogo est le fils d'Ogo.",
+   "quote": "puis khal après que je le tue"
+  },
+  {
+   "a": "khal-drogo",
+   "rel": "parent",
+   "b": "rhaego",
+   "text": "Rhaego est le fils de Drogo.",
+   "quote": "C’est mon fils, l’étalon qui montera le monde, qui l’embrase de son propre feu."
+  }
+ ]
 }

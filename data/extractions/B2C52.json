@@ -7,72 +7,389 @@
  "summary_short": "À la veille de l'assaut de Stannis, Sansa, terrifiée, rencontre le Limier sur la terrasse, puis a ses premières règles et tente de les cacher avant d'être convoquée par Cersei.",
  "summary": "Dans la nuit enfumée, Sansa rejoint ser Dontos dans le bois sacré du Donjon Rouge et lui demande de la faire quitter la ville avant la bataille ; il lui répond d'attendre le bateau que doit louer son ami. Il lui rapporte aussi ce que dit la ville sur Stannis, sa prêtresse rouge et l'armée qui s'est installée sur l'autre rive de la Néra. Sansa remonte seule sur la terrasse de sa tour, où le Limier la surprend et lui parle durement de la mort, des chevaliers et des dieux. Elle en repart troublée et refait le cauchemar de l'émeute. Au réveil, elle découvre du sang sur ses draps et, prise de panique, tente de les détruire en les brûlant, ce qui déclenche un début d'incendie. Les servantes la lavent et l'habillent, et la reine Cersei la reçoit pour le déjeuner. Cersei lui explique ce que signifie devenir femme, lui parle de la naissance de Joffrey et de Robert et lui dit que l'amour est un poison.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "quote": "Mais la ville entière mourait de peur."},
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "principal", "precision": "exacte", "quote": "Même au Donjon Rouge, l’air avait un goût de cendres."},
-  {"place_id": "bois-sacre-du-donjon-rouge", "name": "le bois sacré", "role": "principal", "precision": "exacte", "quote": "En retrouvant Sansa dans le silence du bois sacré, ser Dontos s’inquiéta"},
-  {"place_id": "citadelle-de-maegor", "name": "la Citadelle de Maegor", "role": "principal", "precision": "exacte", "quote": "On ne gardait plus le pont-levis d’accès à la Citadelle de Maegor."},
-  {"place_id": "porte-de-la-gadoue", "name": "la porte de la Gadoue", "role": "mentionné", "precision": "exacte", "quote": "A la porte de la Gadoue se discernait vaguement"},
-  {"place_id": "grand-septuaire-de-baelor", "name": "le Grand Septuaire de Baelor", "role": "souvenir", "precision": "exacte", "quote": "avant que Joffrey ne commande d’exécuter Père sur son parvis"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "Est-il vrai que lord Stannis ait incendié le bois sacré d’Accalmie ?"},
-  {"place_id": "bois-du-roi", "name": "le Bois-du-Roi", "role": "mentionné", "precision": "zone", "quote": "On jurerait que brûle une moitié du Bois-du-Roi."},
-  {"place_id": "baie-de-la-nera", "name": "la baie de la Néra", "role": "mentionné", "precision": "zone", "quote": "franchir le Gosier puis enfiler la baie de la Néra"},
-  {"place_id": "gue-du-trident", "name": "le Trident", "role": "souvenir", "precision": "zone", "quote": "ce fameux jour où, dans le Trident, elle l’a mortifié sous tes yeux"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Mais la ville entière mourait de peur."
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Même au Donjon Rouge, l’air avait un goût de cendres."
+  },
+  {
+   "place_id": "bois-sacre-du-donjon-rouge",
+   "name": "le bois sacré",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "En retrouvant Sansa dans le silence du bois sacré, ser Dontos s’inquiéta"
+  },
+  {
+   "place_id": "citadelle-de-maegor",
+   "name": "la Citadelle de Maegor",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "On ne gardait plus le pont-levis d’accès à la Citadelle de Maegor."
+  },
+  {
+   "place_id": "porte-de-la-gadoue",
+   "name": "la porte de la Gadoue",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "A la porte de la Gadoue se discernait vaguement"
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "le Grand Septuaire de Baelor",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "avant que Joffrey ne commande d’exécuter Père sur son parvis"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Est-il vrai que lord Stannis ait incendié le bois sacré d’Accalmie ?"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "le Bois-du-Roi",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "On jurerait que brûle une moitié du Bois-du-Roi."
+  },
+  {
+   "place_id": "baie-de-la-nera",
+   "name": "la baie de la Néra",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "franchir le Gosier puis enfiler la baie de la Néra"
+  },
+  {
+   "place_id": "gue-du-trident",
+   "name": "le Trident",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "ce fameux jour où, dans le Trident, elle l’a mortifié sous tes yeux"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa (Jonquil pour ser Dontos)", "present": true, "role": "POV, otage à la Cour"},
-  {"id": "dontos", "name": "ser Dontos (Florian)", "present": true, "role": "fou ivre, promet d'aider Sansa"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane (le Limier)", "present": true, "role": "garde du roi, sauveur de Sansa lors de l'émeute"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine, reçoit Sansa"},
-  {"id": "tyrion-lannister", "name": "le Lutin", "present": false, "role": "Main du roi, a fait brûler les faubourgs"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "arrive avec son armée"},
-  {"id": "guyard-le-vert", "name": "ser Guyard le Vert", "present": false, "role": "commande l'avant-garde de Stannis"},
-  {"id": "pretresse-rouge", "name": "la prêtresse rouge", "present": false, "role": "gouverne Stannis selon la rumeur"},
-  {"id": "varys", "name": "l'Araignée", "present": false, "role": "paie ses informateurs à prix d'or"},
-  {"id": "lunarion", "name": "Lunarion", "present": false, "role": "serait un homme de l'Araignée"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi, fiancé de Sansa"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "défunt roi, évoqué par Cersei"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère de Cersei, évoqué"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": false, "role": "évoqué par Cersei"},
-  {"id": "eddard-stark", "name": "lord Eddard Stark", "present": false, "role": "père de Sansa, exécuté"},
-  {"id": "ilyn-payne", "name": "Ilyn Payne", "present": false, "role": "bourreau d'Eddard Stark"},
-  {"id": "arya-stark", "name": "la sœur de Sansa", "present": false, "role": "évoquée par Cersei"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": false, "role": "souvenir de la rose rouge"},
-  {"id": "nouveau-grand-septon", "name": "le nouveau Grand Septon", "present": false, "role": "cité par Sansa"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa (Jonquil pour ser Dontos)",
+   "present": true,
+   "role": "POV, otage à la Cour"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos (Florian)",
+   "present": true,
+   "role": "fou ivre, promet d'aider Sansa"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane (le Limier)",
+   "present": true,
+   "role": "garde du roi, sauveur de Sansa lors de l'émeute"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine, reçoit Sansa"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le Lutin",
+   "present": false,
+   "role": "Main du roi, a fait brûler les faubourgs"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "arrive avec son armée"
+  },
+  {
+   "id": "guyard-le-vert",
+   "name": "ser Guyard le Vert",
+   "present": false,
+   "role": "commande l'avant-garde de Stannis"
+  },
+  {
+   "id": "melisandre",
+   "name": "la prêtresse rouge",
+   "present": false,
+   "role": "gouverne Stannis selon la rumeur"
+  },
+  {
+   "id": "varys",
+   "name": "l'Araignée",
+   "present": false,
+   "role": "paie ses informateurs à prix d'or"
+  },
+  {
+   "id": "lunarion",
+   "name": "Lunarion",
+   "present": false,
+   "role": "serait un homme de l'Araignée"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, fiancé de Sansa"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "défunt roi, évoqué par Cersei"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Cersei, évoqué"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": false,
+   "role": "évoqué par Cersei"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard Stark",
+   "present": false,
+   "role": "père de Sansa, exécuté"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "Ilyn Payne",
+   "present": false,
+   "role": "bourreau d'Eddard Stark"
+  },
+  {
+   "id": "arya-stark",
+   "name": "la sœur de Sansa",
+   "present": false,
+   "role": "évoquée par Cersei"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": false,
+   "role": "souvenir de la rose rouge"
+  },
+  {
+   "id": "nouveau-grand-septon",
+   "name": "le nouveau Grand Septon",
+   "present": false,
+   "role": "cité par Sansa"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "statut", "text": "Pleure souvent et fait des cauchemars d'émeute depuis le départ de Myrcella ; elle est libre de circuler dans le château pourvu qu'elle ne le quitte pas.", "quote": "Libre à elle, pourvu qu’elle n’essayât pas de quitter le château, de se rendre où elle en avait envie"},
-  {"subject": "sansa-stark", "type": "relation", "text": "Presse ser Dontos de la faire partir avant le début des combats et se sent prisonnière de sa chambre.", "quote": "C’est tout de suite, le moment, répliqua-t-elle avec force, avant que ne débutent les combats."},
-  {"subject": "sansa-stark", "type": "statut", "text": "Joffrey et sa mère la tiennent pour idiote, ce qui la protège selon Dontos.", "quote": "Joffrey et sa mère me disent idiote."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Découvre du sang sur ses draps à son réveil, prend peur d'être mariée à Joffrey et tente de brûler la literie ; un début d'incendie dans sa chambre alerte les servantes.", "quote": "Perdant la tête, elle n’eut plus qu’une hantise, l’éliminer, coûte que coûte"},
-  {"subject": "sansa-stark", "type": "statut", "text": "Cersei lui dit qu'elle vient d'avoir sa première floraison et qu'elle est désormais femme, donc propre à être mariée et à porter les enfants du roi.", "quote": "Le sang est le sceau de votre féminité."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Conclut après le Limier qu'il y a des dieux et de véritables chevaliers : il ne se peut pas que les contes soient mensongers.", "quote": "Il y a des dieux, se dit-elle, et il y a aussi de véritables chevaliers."},
-  {"subject": "dontos", "type": "trait", "text": "Fou ivre, qui se nomme lui-même « Florian » et appelle Sansa sa Jonquil ; il entend beaucoup de choses que nul ne dit devant un chevalier.", "quote": "J’entends des tas de choses, en tant que fou, que jamais je n’avais entendues du temps où j’étais chevalier."},
-  {"subject": "dontos", "type": "événement", "text": "Dit avoir parlé à un ami qui louera un vaisseau rapide pour les emmener, le moment venu.", "quote": "Il louera un vaisseau rapide pour nous conduire en lieu sûr, le moment venu."},
-  {"subject": "dontos", "type": "rumeur", "text": "Selon Dontos, Lunarion serait depuis des années un homme de l'Araignée, qui paie à prix d'or la moindre broutille.", "quote": "Ça fait des années, je crois, que Lunarion est un homme à lui."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Dit tuer par plaisir, avoir tué son premier homme à douze ans et ne croire ni aux dieux ni aux véritables chevaliers ; pour lui, seuls comptent l'acier et les bras forts.", "quote": "Il n’y a pas de véritables chevaliers, pas plus qu’il n’y a de dieux."},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Lors de l'émeute, a sauvé Sansa de la foule en frappant ses assaillants, ce qu'il minimise.", "quote": "Un chien n’a que faire de bravoure contre des rats."},
-  {"subject": "sandor-clegane", "type": "statut", "text": "Compte se battre, tuer et mourir éventuellement quand Stannis traversera la rivière ; il méprise ceux qui font du feu une arme.", "quote": "Me battre. Tuer. Mourir, éventuellement."},
-  {"subject": "ilyn-payne", "type": "événement", "text": "A tranché le cou d'Eddard Stark sur le parvis de Baelor.", "quote": "L’acier d’Ilyn Payne ne lui en a pas moins tranché le cou, non ?"},
-  {"subject": "cersei-lannister", "type": "trait", "text": "Dit à Sansa qu'elle lui apprendra les mensonges neufs dont elle aura besoin et que l'amour est un poison délicieux mais mortel.", "quote": "L’amour est un poison."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon Cersei, Robert chassait chaque fois qu'approchait l'heure de ses accouchements, Joffrey pleurait dans ses bras et il aimait ses bâtards qui lui souriaient ; elle dit que Tyrion souffre du même besoin d'être aimé.", "quote": "Robert voulait être aimé."},
-  {"subject": "cersei-lannister", "type": "relation", "text": "Raconte que Jaime se trouvait à ses côtés lors de son accouchement, avec le Grand Mestre Pycelle et des sages-femmes, et ne se laissa pas chasser.", "quote": "Jaime sourit et demanda : \"Qui compte me jeter dehors ?\""},
-  {"subject": "arya-stark", "type": "rumeur", "text": "Selon Cersei, Joffrey n'a jamais oublié le jour où la sœur de Sansa l'a mortifié au Trident ; Cersei en parle comme de quelqu'un qui aurait péri.", "quote": "Tu en aurais pu rendre grâces à ta sœur, n’eût-elle péri."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "A fait incendier tous les bâtiments en dehors des murs, a bouclé la Néra et saisi les galères marchandes pour les armer.", "quote": "l’incendie commandé par Tyrion Lannister avait anéanti tous les bâtiments situés en dehors des murs"},
-  {"subject": "stannis", "type": "statut", "text": "Son avant-garde de cinq mille hommes campe sur l'autre rive de la Néra, avec les bannières Fossovoie, Estremont, Florent et le cœur ardent du Maître de la Lumière ; à son arrivée, on lui prête dix fois plus d'hommes que Joffrey.", "quote": "Cinq mille hommes, à ce qu’on disait, soit presque autant que de manteaux d’or."},
-  {"subject": "stannis", "type": "rumeur", "text": "Selon Dontos, Stannis a fait un bûcher du bois sacré d'Accalmie sur l'ordre de la prêtresse rouge et a juré de brûler le Grand Septuaire de Baelor.", "quote": "Il a fait des arbres un énorme bûcher, en offrande à son nouveau dieu."},
-  {"subject": "pretresse-rouge", "type": "rumeur", "text": "On dit qu'elle gouverne Stannis corps et âme.", "quote": "On dit qu’elle le gouverne corps et âme."},
-  {"subject": "guyard-le-vert", "type": "statut", "text": "Célèbre chevalier du sud surnommé Guyard le Vert, il commande l'avant-garde de Stannis, sous un étendard de corbeau noir sur ciel vert d'orage.", "quote": "sous le commandement de ser Guyard Morrigen, célèbre chevalier du sud que l’on appelait à présent Guyard le Vert"}
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Pleure souvent et fait des cauchemars d'émeute depuis le départ de Myrcella ; elle est libre de circuler dans le château pourvu qu'elle ne le quitte pas.",
+   "quote": "Libre à elle, pourvu qu’elle n’essayât pas de quitter le château, de se rendre où elle en avait envie"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Presse ser Dontos de la faire partir avant le début des combats et se sent prisonnière de sa chambre.",
+   "quote": "C’est tout de suite, le moment, répliqua-t-elle avec force, avant que ne débutent les combats."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Joffrey et sa mère la tiennent pour idiote, ce qui la protège selon Dontos.",
+   "quote": "Joffrey et sa mère me disent idiote."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Découvre du sang sur ses draps à son réveil, prend peur d'être mariée à Joffrey et tente de brûler la literie ; un début d'incendie dans sa chambre alerte les servantes.",
+   "quote": "Perdant la tête, elle n’eut plus qu’une hantise, l’éliminer, coûte que coûte"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Cersei lui dit qu'elle vient d'avoir sa première floraison et qu'elle est désormais femme, donc propre à être mariée et à porter les enfants du roi.",
+   "quote": "Le sang est le sceau de votre féminité."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Conclut après le Limier qu'il y a des dieux et de véritables chevaliers : il ne se peut pas que les contes soient mensongers.",
+   "quote": "Il y a des dieux, se dit-elle, et il y a aussi de véritables chevaliers."
+  },
+  {
+   "subject": "dontos",
+   "type": "trait",
+   "text": "Fou ivre, qui se nomme lui-même « Florian » et appelle Sansa sa Jonquil ; il entend beaucoup de choses que nul ne dit devant un chevalier.",
+   "quote": "J’entends des tas de choses, en tant que fou, que jamais je n’avais entendues du temps où j’étais chevalier."
+  },
+  {
+   "subject": "dontos",
+   "type": "événement",
+   "text": "Dit avoir parlé à un ami qui louera un vaisseau rapide pour les emmener, le moment venu.",
+   "quote": "Il louera un vaisseau rapide pour nous conduire en lieu sûr, le moment venu."
+  },
+  {
+   "subject": "dontos",
+   "type": "rumeur",
+   "text": "Selon Dontos, Lunarion serait depuis des années un homme de l'Araignée, qui paie à prix d'or la moindre broutille.",
+   "quote": "Ça fait des années, je crois, que Lunarion est un homme à lui."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Dit tuer par plaisir, avoir tué son premier homme à douze ans et ne croire ni aux dieux ni aux véritables chevaliers ; pour lui, seuls comptent l'acier et les bras forts.",
+   "quote": "Il n’y a pas de véritables chevaliers, pas plus qu’il n’y a de dieux."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Lors de l'émeute, a sauvé Sansa de la foule en frappant ses assaillants, ce qu'il minimise.",
+   "quote": "Un chien n’a que faire de bravoure contre des rats."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "Compte se battre, tuer et mourir éventuellement quand Stannis traversera la rivière ; il méprise ceux qui font du feu une arme.",
+   "quote": "Me battre. Tuer. Mourir, éventuellement."
+  },
+  {
+   "subject": "ilyn-payne",
+   "type": "événement",
+   "text": "A tranché le cou d'Eddard Stark sur le parvis de Baelor.",
+   "quote": "L’acier d’Ilyn Payne ne lui en a pas moins tranché le cou, non ?"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Dit à Sansa qu'elle lui apprendra les mensonges neufs dont elle aura besoin et que l'amour est un poison délicieux mais mortel.",
+   "quote": "L’amour est un poison."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Cersei, Robert chassait chaque fois qu'approchait l'heure de ses accouchements, Joffrey pleurait dans ses bras et il aimait ses bâtards qui lui souriaient ; elle dit que Tyrion souffre du même besoin d'être aimé.",
+   "quote": "Robert voulait être aimé."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "relation",
+   "text": "Raconte que Jaime se trouvait à ses côtés lors de son accouchement, avec le Grand Mestre Pycelle et des sages-femmes, et ne se laissa pas chasser.",
+   "quote": "Jaime sourit et demanda : \"Qui compte me jeter dehors ?\""
+  },
+  {
+   "subject": "arya-stark",
+   "type": "rumeur",
+   "text": "Selon Cersei, Joffrey n'a jamais oublié le jour où la sœur de Sansa l'a mortifié au Trident ; Cersei en parle comme de quelqu'un qui aurait péri.",
+   "quote": "Tu en aurais pu rendre grâces à ta sœur, n’eût-elle péri."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "A fait incendier tous les bâtiments en dehors des murs, a bouclé la Néra et saisi les galères marchandes pour les armer.",
+   "quote": "l’incendie commandé par Tyrion Lannister avait anéanti tous les bâtiments situés en dehors des murs"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Son avant-garde de cinq mille hommes campe sur l'autre rive de la Néra, avec les bannières Fossovoie, Estremont, Florent et le cœur ardent du Maître de la Lumière ; à son arrivée, on lui prête dix fois plus d'hommes que Joffrey.",
+   "quote": "Cinq mille hommes, à ce qu’on disait, soit presque autant que de manteaux d’or."
+  },
+  {
+   "subject": "stannis",
+   "type": "rumeur",
+   "text": "Selon Dontos, Stannis a fait un bûcher du bois sacré d'Accalmie sur l'ordre de la prêtresse rouge et a juré de brûler le Grand Septuaire de Baelor.",
+   "quote": "Il a fait des arbres un énorme bûcher, en offrande à son nouveau dieu."
+  },
+  {
+   "subject": "melisandre",
+   "type": "rumeur",
+   "text": "On dit qu'elle gouverne Stannis corps et âme.",
+   "quote": "On dit qu’elle le gouverne corps et âme."
+  },
+  {
+   "subject": "guyard-le-vert",
+   "type": "statut",
+   "text": "Célèbre chevalier du sud surnommé Guyard le Vert, il commande l'avant-garde de Stannis, sous un étendard de corbeau noir sur ciel vert d'orage.",
+   "quote": "sous le commandement de ser Guyard Morrigen, célèbre chevalier du sud que l’on appelait à présent Guyard le Vert"
+  }
  ],
  "houses": [
-  {"id": "fossovoie", "fact": "Pommes verte et rouge des Fossovoie sur l'armée de Stannis.", "quote": "les pommes respectivement verte et rouge des Fossovoie"},
-  {"id": "estremont", "fact": "Palombe des Estremont dans l'armée de Stannis.", "quote": "la palombe Estremont"},
-  {"id": "florent", "fact": "Renard-aux-guirlandes des Florent dans l'armée de Stannis.", "quote": "le renard-aux-guirlandes Florent"}
+  {
+   "id": "fossovoie",
+   "fact": "Pommes verte et rouge des Fossovoie sur l'armée de Stannis.",
+   "quote": "les pommes respectivement verte et rouge des Fossovoie"
+  },
+  {
+   "id": "estremont",
+   "fact": "Palombe des Estremont dans l'armée de Stannis.",
+   "quote": "la palombe Estremont"
+  },
+  {
+   "id": "florent",
+   "fact": "Renard-aux-guirlandes des Florent dans l'armée de Stannis.",
+   "quote": "le renard-aux-guirlandes Florent"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Sansa refait le cauchemar de l'émeute : la foule l'arrache de selle et un couteau la déchire, et, au réveil, elle n'a qu'à demi rêvé.", "quote": "Elle rêva de nouveau de l’émeute, cette nuit-là."}
+  {
+   "text": "Sansa refait le cauchemar de l'émeute : la foule l'arrache de selle et un couteau la déchire, et, au réveil, elle n'a qu'à demi rêvé.",
+   "quote": "Elle rêva de nouveau de l’émeute, cette nuit-là."
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Lord Eddard est le père de Sansa.",
+   "quote": "Joffrey et sa mère me disent idiote."
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Sansa.",
+   "quote": "Joffrey et sa mère me disent idiote."
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "fratrie",
+   "b": "jaime-lannister",
+   "text": "Jaime est le frère de Cersei.",
+   "quote": "Jaime sourit et demanda : \"Qui compte me jeter dehors ?\""
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "sansa-stark",
+   "text": "Sansa est la fiancée de Joffrey.",
+   "quote": "Joffrey et sa mère me disent idiote."
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "parent",
+   "b": "joffrey",
+   "text": "Joffrey est le fils de Cersei.",
+   "quote": "Robert voulait être aimé."
+  }
+ ]
 }

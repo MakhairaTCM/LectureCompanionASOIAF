@@ -7,73 +7,387 @@
  "summary_short": "Après avoir massacré les hommes de Benfred Tallhart près des Roches, Theon, vexé que sa sœur Asha ait reçu un château, expose à Dagmer un plan pour s'illustrer en menaçant Quart-Torrhen.",
  "summary": "Theon, chargé par son père de commander les raids des Fer-nés sur les Roches, doit décider du sort de Benfred Tallhart, capturé après une embuscade. Benfred l'insulte, et son oncle Aeron exige qu'il soit offert au dieu Noyé selon l'Antique Voie. Theon laisse son oncle s'en charger et inspecte le champ de bataille, où il fait abattre un homme ivre qui provoquait une bagarre pour le butin. Il se rappelle l'attaque nocturne d'un village de pêcheurs, dont les hommes ont été tués et les femmes capturées ou violentées. Il en veut à sa sœur Asha, partie vers le nord avec une flotte pour prendre un château, tandis qu'il mène une diversion ignorée du continent. Il va voir Dagmer Gueule-en-deux, son ancien maître d'armes, et le flatte pour obtenir son soutien. Il lui propose de marcher sur Quart-Torrhen avec la majorité des forces et d'y construire des engins de siège, afin d'attirer ser Rodrik hors de Winterfell. Dagmer objecte que la place ne tombera jamais ; Theon répond que ce n'est pas Quart-Torrhen qu'il veut prendre.",
  "locations": [
-  {"place_id": "village-de-pecheurs-roches", "name": "Le village de pêcheurs incendié", "role": "principal", "precision": "zone", "quote": "Du village de pêcheurs ne subsistaient que des cendres froides et leur puanteur sous la pluie."},
-  {"place_id": "les-roches", "name": "Les Roches", "role": "principal", "precision": "zone", "quote": "le sale boulot de diversion qu’il se tapait, lui, du côté des Roches"},
-  {"place_id": "quart-torrhen", "name": "Quart-Torrhen", "role": "destination", "precision": "exacte", "quote": "Tu prendras la majorité de nos forces et marcheras sur Quart-Torrhen."},
-  {"place_id": "bois-aux-murmures", "name": "Le Bois-aux-Murmures", "role": "souvenir", "precision": "exacte", "quote": "au Bois-aux-Murmures, j’ai chargé avec la première vague"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "quand Moat Cailin et Motte-la-Forêt seraient à leur tour pilonnés"},
-  {"place_id": "motte-la-foret", "name": "Motte-la-Forêt", "role": "mentionné", "precision": "exacte", "quote": "quand Moat Cailin et Motte-la-Forêt seraient à leur tour pilonnés"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "Le gouverneur de Winterfell est un brave"},
-  {"place_id": "vieux-wyk", "name": "Vieux-Wyk", "role": "mentionné", "precision": "exacte", "quote": "Il est au service de lord Timbal de Vieux-Wyk."}
+  {
+   "place_id": "village-de-pecheurs-roches",
+   "name": "Le village de pêcheurs incendié",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Du village de pêcheurs ne subsistaient que des cendres froides et leur puanteur sous la pluie."
+  },
+  {
+   "place_id": "les-roches",
+   "name": "Les Roches",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "le sale boulot de diversion qu’il se tapait, lui, du côté des Roches"
+  },
+  {
+   "place_id": "quart-torrhen",
+   "name": "Quart-Torrhen",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Tu prendras la majorité de nos forces et marcheras sur Quart-Torrhen."
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "Le Bois-aux-Murmures",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "au Bois-aux-Murmures, j’ai chargé avec la première vague"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "quand Moat Cailin et Motte-la-Forêt seraient à leur tour pilonnés"
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "quand Moat Cailin et Motte-la-Forêt seraient à leur tour pilonnés"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le gouverneur de Winterfell est un brave"
+  },
+  {
+   "place_id": "vieux-wyk",
+   "name": "Vieux-Wyk",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il est au service de lord Timbal de Vieux-Wyk."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "theon-greyjoy", "name": "Theon", "present": true, "role": "POV, commande le raid des Fer-nés"},
-  {"id": "benfred-tallhart", "name": "Benfred Tallhart", "present": true, "role": "prisonnier, capturé après une embuscade"},
-  {"id": "aeron-greyjoy", "name": "Oncle Aeron", "present": true, "role": "prêtre du dieu Noyé, Tifs-trempes"},
-  {"id": "dagmer-gueule-en-deux", "name": "Dagmer Gueule-en-deux", "present": true, "role": "vieux capitaine, ancien maître d'armes de Theon"},
-  {"id": "wex", "name": "Wex", "present": true, "role": "écuyer de Theon"},
-  {"id": "stygg", "name": "Stygg", "present": true, "role": "bourreau"},
-  {"id": "werlag", "name": "Werlag", "present": true, "role": "tient le prisonnier"},
-  {"id": "todric", "name": "Todric", "present": true, "role": "ivrogne abattu par Theon"},
-  {"id": "botley-barbilles", "name": "le vieux Botley, dit Barbilles", "present": true, "role": "garde le butin avec ses trois fils"},
-  {"id": "tymor", "name": "Tymor", "present": true, "role": "rassemble les chevaux"},
-  {"id": "urzen", "name": "Urzen", "present": true, "role": "achève les chevaux blessés"},
-  {"id": "lorren-le-noir", "name": "Lorren le Noir", "present": true, "role": "achève les chevaux blessés, combattant redouté"},
-  {"id": "gewin-harloi", "name": "Gewin Harloi", "present": true, "role": "dépouille les morts"},
-  {"id": "balon-greyjoy", "name": "lord Balon", "present": false, "role": "père de Theon"},
-  {"id": "asha", "name": "Asha", "present": false, "role": "sœur de Theon, en route vers le nord"},
-  {"id": "eddard-stark", "name": "Eddard Stark", "present": false, "role": "ancien tuteur de Theon"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "ami de Theon, le Jeune Loup"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "sauvé par Theon, selon son souvenir"},
-  {"id": "helman-tallhart", "name": "ser Helman", "present": false, "role": "a emmené ses hommes au sud"},
-  {"id": "leobald-tallhart", "name": "Leobald", "present": false, "role": "frère de Helman, tient Quart-Torrhen"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": false, "role": "gouverneur de Winterfell, cité par Theon"},
-  {"id": "andrik-l-insouriant", "name": "Andrik l'Insouriant", "present": false, "role": "combattant fer-né de renom"},
-  {"id": "lord-timbal", "name": "lord Timbal", "present": false, "role": "seigneur de Vieux-Wyk"},
-  {"id": "qarl-pucelle", "name": "Qarl Pucelle", "present": false, "role": "combattant redoutable"},
-  {"id": "le-silure", "name": "Brynden Silure", "present": false, "role": "a sélectionné les éclaireurs du Bois-aux-Murmures"},
-  {"id": "daryn-corbois", "name": "Daryn Corbois", "present": false, "role": "mort au Bois-aux-Murmures"}
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": true,
+   "role": "POV, commande le raid des Fer-nés"
+  },
+  {
+   "id": "benfred-tallhart",
+   "name": "Benfred Tallhart",
+   "present": true,
+   "role": "prisonnier, capturé après une embuscade"
+  },
+  {
+   "id": "aeron-greyjoy",
+   "name": "Oncle Aeron",
+   "present": true,
+   "role": "prêtre du dieu Noyé, Tifs-trempes"
+  },
+  {
+   "id": "dagmer-gueule-en-deux",
+   "name": "Dagmer Gueule-en-deux",
+   "present": true,
+   "role": "vieux capitaine, ancien maître d'armes de Theon"
+  },
+  {
+   "id": "wex",
+   "name": "Wex",
+   "present": true,
+   "role": "écuyer de Theon"
+  },
+  {
+   "id": "stygg",
+   "name": "Stygg",
+   "present": true,
+   "role": "bourreau"
+  },
+  {
+   "id": "werlag",
+   "name": "Werlag",
+   "present": true,
+   "role": "tient le prisonnier"
+  },
+  {
+   "id": "todric",
+   "name": "Todric",
+   "present": true,
+   "role": "ivrogne abattu par Theon"
+  },
+  {
+   "id": "lord-botley",
+   "name": "le vieux Botley, dit Barbilles",
+   "present": true,
+   "role": "garde le butin avec ses trois fils"
+  },
+  {
+   "id": "tymor",
+   "name": "Tymor",
+   "present": true,
+   "role": "rassemble les chevaux"
+  },
+  {
+   "id": "urzen",
+   "name": "Urzen",
+   "present": true,
+   "role": "achève les chevaux blessés"
+  },
+  {
+   "id": "lorren-le-noir",
+   "name": "Lorren le Noir",
+   "present": true,
+   "role": "achève les chevaux blessés, combattant redouté"
+  },
+  {
+   "id": "gewin-harloi",
+   "name": "Gewin Harloi",
+   "present": true,
+   "role": "dépouille les morts"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "lord Balon",
+   "present": false,
+   "role": "père de Theon"
+  },
+  {
+   "id": "asha",
+   "name": "Asha",
+   "present": false,
+   "role": "sœur de Theon, en route vers le nord"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "ancien tuteur de Theon"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "ami de Theon, le Jeune Loup"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "sauvé par Theon, selon son souvenir"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "ser Helman",
+   "present": false,
+   "role": "a emmené ses hommes au sud"
+  },
+  {
+   "id": "leobald-tallhart",
+   "name": "Leobald",
+   "present": false,
+   "role": "frère de Helman, tient Quart-Torrhen"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": false,
+   "role": "gouverneur de Winterfell, cité par Theon"
+  },
+  {
+   "id": "andrik-l-insouriant",
+   "name": "Andrik l'Insouriant",
+   "present": false,
+   "role": "combattant fer-né de renom"
+  },
+  {
+   "id": "lord-timbal",
+   "name": "lord Timbal",
+   "present": false,
+   "role": "seigneur de Vieux-Wyk"
+  },
+  {
+   "id": "qarl-pucelle",
+   "name": "Qarl Pucelle",
+   "present": false,
+   "role": "combattant redoutable"
+  },
+  {
+   "id": "le-silure",
+   "name": "Brynden Silure",
+   "present": false,
+   "role": "a sélectionné les éclaireurs du Bois-aux-Murmures"
+  },
+  {
+   "id": "daryn-corbois",
+   "name": "Daryn Corbois",
+   "present": false,
+   "role": "mort au Bois-aux-Murmures"
+  }
  ],
  "facts": [
-  {"subject": "theon-greyjoy", "type": "statut", "text": "Lord Balon lui a confié le commandement du raid sur les Roches, sous la surveillance de son oncle Aeron ; certains hommes le jugent amolli par les pays verts.", "quote": "Ici, c’est à moi que Père a confié le commandement, Oncle."},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Il a abattu Todric d'une flèche involontairement, puis a fait finir le blessé.", "quote": "Pas d’ivrognes, j’ai dit, pas de bagarres pour le butin."},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Il en veut à sa sœur Asha, qui prend un château au nord alors qu'il fait diversion, et craint que les chansons ne célèbrent qu'elle.", "quote": "Ma sœur a eu ce qui me revenait"},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Il a passé dix ans chez les Stark, dit avoir chargé au Bois-aux-Murmures et croit que son père doute de sa valeur ; il veut être l'héritier de lord Balon.", "quote": "Je suis un Greyjoy. Et j’entends être l’héritier de mon père"},
-  {"subject": "theon-greyjoy", "type": "événement", "text": "Il a conçu et mené l'attaque nocturne d'un village de pêcheurs : les hommes ont été tués, les jeunes femmes prises comme femmes-sel, d'autres violées ou réduites en esclavage.", "quote": "Egalement conçue, tout comme l’accostage au plus froid de la nuit, par Theon"},
-  {"subject": "theon-greyjoy", "type": "statut", "text": "Il propose à Dagmer un plan : marcher sur Quart-Torrhen avec la majorité des forces et dresser des engins de siège pour attirer ser Rodrik ; il dit ne pas vouloir prendre Quart-Torrhen.", "quote": "Ce n’est pas Quart-Torrhen que je compte prendre."},
-  {"subject": "theon-greyjoy", "type": "relation", "text": "Il se souvient d'avoir passé une quinzaine chez ser Helman à Quart-Torrhen, avec Benfred, il y a trois ans.", "quote": "Emmené par Ned Stark en visite chez ser Helman"},
-  {"subject": "benfred-tallhart", "type": "événement", "text": "Capturé après l'embuscade, il couvre Theon d'insultes, crache sur lui et est emmené par Aeron pour être noyé en offrande.", "quote": "Robb t’étripera, Greyjoy !"},
-  {"subject": "benfred-tallhart", "type": "trait", "text": "Il avait mené une troupe sous la bannière aux trois arbres, avec des peaux de lapin nouées aux lances, sans envoyer d'éclaireurs.", "quote": "tu n’avais même pas envoyé d’éclaireurs"},
-  {"subject": "aeron-greyjoy", "type": "trait", "text": "Prêtre du dieu Noyé, surnommé Tifs-trempes, il impose l'Antique Voie et inspire la crainte aux hommes.", "quote": "Il faut le donner au dieu. Selon l’Antique Voie."},
-  {"subject": "dagmer-gueule-en-deux", "type": "trait", "text": "Vieux capitaine à la crinière blanche, il a quatre lèvres à cause d'un coup de hache d'enfance ; il porte beaucoup de bagues et a appris à Theon le maniement des armes.", "quote": "de posséder non pas deux, comme un chacun, mais quatre lèvres"},
-  {"subject": "dagmer-gueule-en-deux", "type": "relation", "text": "Theon l'appelle Oncle bien qu'il soit un simple vassal, avec un peu de sang Greyjoy lointain ; il se dit le meilleur homme de lord Balon.", "quote": "Son meilleur homme, et depuis toujours."},
-  {"subject": "dagmer-gueule-en-deux", "type": "statut", "text": "Il objecte que le plan mènerait à une bataille perdue et que Quart-Torrhen ne tombera pas.", "quote": "Ton Quart-Torrhen ne tombera jamais."},
-  {"subject": "dagmer-gueule-en-deux", "type": "rumeur", "text": "Selon Dagmer, lord Balon ne connaît pas Theon et s'appuie sur sa fille Asha depuis la mort de ses fils et la captivité de Theon.", "quote": "messire ton père ne te connaît pas"},
-  {"subject": "asha", "type": "statut", "text": "Elle navigue vers le nord à bord du Vent noir avec bien plus d'hommes que Theon, pour prendre un château.", "quote": "Elle a quatre ou cinq fois plus d’hommes que nous."},
-  {"subject": "todric", "type": "événement", "text": "Ivre et en train de se battre pour le butin, il est abattu par Theon puis achevé par Botley.", "quote": "la flèche lui creva la panse"},
-  {"subject": "leobald-tallhart", "type": "statut", "text": "D'après Theon, il tient Quart-Torrhen avec une garnison modeste, ser Helman ayant emmené ses meilleurs hommes au sud.", "quote": "Son frère, Leobald, n’aura qu’une modeste garnison."},
-  {"subject": "ser-rodrik", "type": "trait", "text": "Selon Theon, il gouverne Winterfell et ne vit que pour son devoir, ce qui le pousserait à secourir un banneret.", "quote": "ser Rodrik n’est rien qu’un homme de devoir"},
-  {"subject": "andrik-l-insouriant", "type": "trait", "text": "Colosse au service de lord Timbal de Vieux-Wyk, désormais le plus célébré par les chanteurs.", "quote": "Andrik l’Insouriant, qu’ils l’appellent."},
-  {"subject": "wex", "type": "relation", "text": "Écuyer de Theon, il lui apporte son arc et son carquois.", "quote": "L’écuyer galopa les lui chercher."},
-  {"subject": "botley-barbilles", "type": "relation", "text": "Surnommé Barbilles, il garde la pile de butin avec ses trois fils et achève Todric sur l'ordre de Theon.", "quote": "le vieux Botley, dit Barbilles"}
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "Lord Balon lui a confié le commandement du raid sur les Roches, sous la surveillance de son oncle Aeron ; certains hommes le jugent amolli par les pays verts.",
+   "quote": "Ici, c’est à moi que Père a confié le commandement, Oncle."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Il a abattu Todric d'une flèche involontairement, puis a fait finir le blessé.",
+   "quote": "Pas d’ivrognes, j’ai dit, pas de bagarres pour le butin."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Il en veut à sa sœur Asha, qui prend un château au nord alors qu'il fait diversion, et craint que les chansons ne célèbrent qu'elle.",
+   "quote": "Ma sœur a eu ce qui me revenait"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Il a passé dix ans chez les Stark, dit avoir chargé au Bois-aux-Murmures et croit que son père doute de sa valeur ; il veut être l'héritier de lord Balon.",
+   "quote": "Je suis un Greyjoy. Et j’entends être l’héritier de mon père"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Il a conçu et mené l'attaque nocturne d'un village de pêcheurs : les hommes ont été tués, les jeunes femmes prises comme femmes-sel, d'autres violées ou réduites en esclavage.",
+   "quote": "Egalement conçue, tout comme l’accostage au plus froid de la nuit, par Theon"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "statut",
+   "text": "Il propose à Dagmer un plan : marcher sur Quart-Torrhen avec la majorité des forces et dresser des engins de siège pour attirer ser Rodrik ; il dit ne pas vouloir prendre Quart-Torrhen.",
+   "quote": "Ce n’est pas Quart-Torrhen que je compte prendre."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "relation",
+   "text": "Il se souvient d'avoir passé une quinzaine chez ser Helman à Quart-Torrhen, avec Benfred, il y a trois ans.",
+   "quote": "Emmené par Ned Stark en visite chez ser Helman"
+  },
+  {
+   "subject": "benfred-tallhart",
+   "type": "événement",
+   "text": "Capturé après l'embuscade, il couvre Theon d'insultes, crache sur lui et est emmené par Aeron pour être noyé en offrande.",
+   "quote": "Robb t’étripera, Greyjoy !"
+  },
+  {
+   "subject": "benfred-tallhart",
+   "type": "trait",
+   "text": "Il avait mené une troupe sous la bannière aux trois arbres, avec des peaux de lapin nouées aux lances, sans envoyer d'éclaireurs.",
+   "quote": "tu n’avais même pas envoyé d’éclaireurs"
+  },
+  {
+   "subject": "aeron-greyjoy",
+   "type": "trait",
+   "text": "Prêtre du dieu Noyé, surnommé Tifs-trempes, il impose l'Antique Voie et inspire la crainte aux hommes.",
+   "quote": "Il faut le donner au dieu. Selon l’Antique Voie."
+  },
+  {
+   "subject": "dagmer-gueule-en-deux",
+   "type": "trait",
+   "text": "Vieux capitaine à la crinière blanche, il a quatre lèvres à cause d'un coup de hache d'enfance ; il porte beaucoup de bagues et a appris à Theon le maniement des armes.",
+   "quote": "de posséder non pas deux, comme un chacun, mais quatre lèvres"
+  },
+  {
+   "subject": "dagmer-gueule-en-deux",
+   "type": "relation",
+   "text": "Theon l'appelle Oncle bien qu'il soit un simple vassal, avec un peu de sang Greyjoy lointain ; il se dit le meilleur homme de lord Balon.",
+   "quote": "Son meilleur homme, et depuis toujours."
+  },
+  {
+   "subject": "dagmer-gueule-en-deux",
+   "type": "statut",
+   "text": "Il objecte que le plan mènerait à une bataille perdue et que Quart-Torrhen ne tombera pas.",
+   "quote": "Ton Quart-Torrhen ne tombera jamais."
+  },
+  {
+   "subject": "dagmer-gueule-en-deux",
+   "type": "rumeur",
+   "text": "Selon Dagmer, lord Balon ne connaît pas Theon et s'appuie sur sa fille Asha depuis la mort de ses fils et la captivité de Theon.",
+   "quote": "messire ton père ne te connaît pas"
+  },
+  {
+   "subject": "asha",
+   "type": "statut",
+   "text": "Elle navigue vers le nord à bord du Vent noir avec bien plus d'hommes que Theon, pour prendre un château.",
+   "quote": "Elle a quatre ou cinq fois plus d’hommes que nous."
+  },
+  {
+   "subject": "todric",
+   "type": "événement",
+   "text": "Ivre et en train de se battre pour le butin, il est abattu par Theon puis achevé par Botley.",
+   "quote": "la flèche lui creva la panse"
+  },
+  {
+   "subject": "leobald-tallhart",
+   "type": "statut",
+   "text": "D'après Theon, il tient Quart-Torrhen avec une garnison modeste, ser Helman ayant emmené ses meilleurs hommes au sud.",
+   "quote": "Son frère, Leobald, n’aura qu’une modeste garnison."
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "trait",
+   "text": "Selon Theon, il gouverne Winterfell et ne vit que pour son devoir, ce qui le pousserait à secourir un banneret.",
+   "quote": "ser Rodrik n’est rien qu’un homme de devoir"
+  },
+  {
+   "subject": "andrik-l-insouriant",
+   "type": "trait",
+   "text": "Colosse au service de lord Timbal de Vieux-Wyk, désormais le plus célébré par les chanteurs.",
+   "quote": "Andrik l’Insouriant, qu’ils l’appellent."
+  },
+  {
+   "subject": "wex",
+   "type": "relation",
+   "text": "Écuyer de Theon, il lui apporte son arc et son carquois.",
+   "quote": "L’écuyer galopa les lui chercher."
+  },
+  {
+   "subject": "lord-botley",
+   "type": "relation",
+   "text": "Surnommé Barbilles, il garde la pile de butin avec ses trois fils et achève Todric sur l'ordre de Theon.",
+   "quote": "le vieux Botley, dit Barbilles"
+  }
  ],
  "houses": [
-  {"id": "greyjoy", "fact": "Lord Balon a ordonné à ses Fer-nés de saccager la côte.", "quote": "Messire ton père nous a ordonné de saccager la côte, et c’est tout."},
-  {"id": "tallhart", "fact": "Les Tallhart se battent sous une bannière aux trois arbres, avec des peaux de lapin sur les lances.", "quote": "sous la bannière aux trois arbres"}
+  {
+   "id": "greyjoy",
+   "fact": "Lord Balon a ordonné à ses Fer-nés de saccager la côte.",
+   "quote": "Messire ton père nous a ordonné de saccager la côte, et c’est tout."
+  },
+  {
+   "id": "tallhart",
+   "fact": "Les Tallhart se battent sous une bannière aux trois arbres, avec des peaux de lapin sur les lances.",
+   "quote": "sous la bannière aux trois arbres"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "balon-greyjoy",
+   "rel": "parent",
+   "b": "theon-greyjoy",
+   "text": "Lord Balon est le père de Theon.",
+   "quote": "Ici, c’est à moi que Père a confié le commandement, Oncle."
+  },
+  {
+   "a": "theon-greyjoy",
+   "rel": "fratrie",
+   "b": "asha",
+   "text": "Asha est la sœur de Theon.",
+   "quote": "Ma sœur a eu ce qui me revenait"
+  },
+  {
+   "a": "balon-greyjoy",
+   "rel": "parent",
+   "b": "asha",
+   "text": "Asha est la fille de lord Balon.",
+   "quote": "messire ton père ne te connaît pas"
+  }
+ ]
 }

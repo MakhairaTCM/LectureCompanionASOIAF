@@ -408,5 +408,50 @@
    ],
    "note": "Rapprochement du lecteur ; rien n'est avoué dans la conversation."
   }
- ]
+ ],
+ "kinship": [
+  {
+   "a": "homme-de-la-tour",
+   "rel": "fratrie",
+   "b": "cersei-lannister",
+   "text": "L'homme appelle la reine « ma sœur ».",
+   "quote": "Aussi semblable à elle que le reflet dans le miroir."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Stannis est le frère du roi.",
+   "quote": "Robert peut à peine gober ses véritables frères."
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Renly est le frère du roi.",
+   "quote": "Robert peut à peine gober ses véritables frères."
+  },
+  {
+   "a": "stannis",
+   "rel": "fratrie",
+   "b": "renly",
+   "text": "Stannis et Renly sont les deux frères du roi.",
+   "quote": "Robert peut à peine gober ses véritables frères."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Père de Bran.",
+   "quote": "Mais c’est de Père qu’on parlait !"
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Mère de Bran.",
+   "quote": "Tu n’es pas mon fils, lui dit-il quand on l’eut descendu de son perchoir, mais un écureuil."
+  }
+ ],
+ "identity_links": []
 }

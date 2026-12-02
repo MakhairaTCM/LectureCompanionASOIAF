@@ -7,89 +7,493 @@
  "summary_short": "À Winterfell, Bran apprend la victoire de Robb à Croixbœuf, puis Jojen lui annonce ses rêves verts et l'invite à ouvrir son troisième œil. Ser Rodrik revient avec un prisonnier, serviteur du bâtard de Bolton.",
  "summary": "Mestre Luwin annonce que Robb a écrasé une armée lannister près de Croixbœuf, pris plusieurs châteaux et écrit de Cendremarc ; ser Stafford Lannister et ser Stevron Frey sont morts. Rickon réclame son frère, et les deux petits Frey parlent de succession avec cynisme. Bran, resté anxieux, interroge Osha sur la route du Nord. Jojen lui raconte son rêve de mer qui submerge Winterfell et noie plusieurs gens du château. Il apprend aussi à Bran qu'il est un zoman, un homme-bête qui rêve en loup, et le presse d'ouvrir son troisième œil. Bran essaie en vain d'avertir les futurs noyés, qui se moquent de lui, sauf Panse-à-bière qui cesse de se laver. Ser Rodrik revient avec Schlingue, serviteur du bâtard de Bolton, qui aurait épousé puis laissé mourir lady Corbois, avant d'être tué. Rodrik s'inquiète des droits de Roose Bolton, de querelles entre hommes de Fort-Terreur et Manderly et de pillards sur la côte. Meera et Jojen disent à Bran que Schlingue est lié à un autre rêve vert funeste, concernant Bran et Rickon.",
  "locations": [
-  {"place_id": "winterfell", "name": "Winterfell", "role": "principal", "precision": "exacte", "quote": "C’est dans la forge, occupé à manier les soufflets pour Mikken, que le dénicha Panse-à-bière."},
-  {"place_id": "cendremarc", "name": "Cendremarc", "role": "mentionné", "precision": "exacte", "quote": "Il nous écrit de Cendremarc, forteresse naguère aux Marpheux."},
-  {"place_id": "croixboeuf", "name": "Croixbœuf", "role": "mentionné", "precision": "exacte", "quote": "près d’un village nommé Croixbœuf"},
-  {"place_id": "griseaux", "name": "Griseaux", "role": "souvenir", "precision": "exacte", "quote": "La première fois que je fis ce rêve, à Griseaux"},
-  {"place_id": "cryptes-de-winterfell", "name": "Les cryptes de Winterfell", "role": "mentionné", "precision": "exacte", "quote": "dans le noir de vos cryptes, en bas, parmi tous les rois morts et leurs loups de pierre"},
-  {"place_id": "foret-corbois", "name": "Les forêts Corbois", "role": "mentionné", "precision": "zone", "quote": "s’entre-tuent dans les forêts Corbois"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "les gens de Fort-Terreur et les chevaliers Manderly"},
-  {"place_id": "les-roches", "name": "Les Roches", "role": "mentionné", "precision": "zone", "quote": "il se passe effectivement des choses fâcheuses du côté des Roches"}
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "C’est dans la forge, occupé à manier les soufflets pour Mikken, que le dénicha Panse-à-bière."
+  },
+  {
+   "place_id": "cendremarc",
+   "name": "Cendremarc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il nous écrit de Cendremarc, forteresse naguère aux Marpheux."
+  },
+  {
+   "place_id": "croixboeuf",
+   "name": "Croixbœuf",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "près d’un village nommé Croixbœuf"
+  },
+  {
+   "place_id": "griseaux",
+   "name": "Griseaux",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "La première fois que je fis ce rêve, à Griseaux"
+  },
+  {
+   "place_id": "cryptes-de-winterfell",
+   "name": "Les cryptes de Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "dans le noir de vos cryptes, en bas, parmi tous les rois morts et leurs loups de pierre"
+  },
+  {
+   "place_id": "foret-corbois",
+   "name": "Les forêts Corbois",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "s’entre-tuent dans les forêts Corbois"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les gens de Fort-Terreur et les chevaliers Manderly"
+  },
+  {
+   "place_id": "les-roches",
+   "name": "Les Roches",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "il se passe effectivement des choses fâcheuses du côté des Roches"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "bran-stark", "name": "Bran", "present": true, "role": "POV, prince de Winterfell"},
-  {"id": "mestre-luwin", "name": "mestre Luwin", "present": true, "role": "lit le message de Robb"},
-  {"id": "rickon-stark", "name": "Rickon", "present": true, "role": "frère de Bran, quatre ans"},
-  {"id": "grand-walder", "name": "Grand-Walder", "present": true, "role": "pupille Frey"},
-  {"id": "petit-walder", "name": "Petit-Walder", "present": true, "role": "pupille Frey"},
-  {"id": "panse-a-biere", "name": "Panse-à-bière", "present": true, "role": "garde du château"},
-  {"id": "osha", "name": "Osha", "present": true, "role": "sauvageonne, porte Bran"},
-  {"id": "jojen-reed", "name": "Jojen Reed", "present": true, "role": "rêveur de rêves verts"},
-  {"id": "meera-reed", "name": "Meera", "present": true, "role": "sœur de Jojen"},
-  {"id": "mikken", "name": "Mikken", "present": true, "role": "forgeron de Winterfell"},
-  {"id": "chayle", "name": "septon Chayle", "present": true, "role": "septon de Winterfell"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "revient avec un prisonnier"},
-  {"id": "bille-de-foin", "name": "Bille-de-foin", "present": true, "role": "garde, renseigne Bran"},
-  {"id": "schlingue", "name": "Schlingue", "present": true, "role": "prisonnier, serviteur du bâtard de Bolton"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère de Bran, vainqueur à Croixbœuf"},
-  {"id": "stafford-lannister", "name": "ser Stafford Lannister", "present": false, "role": "battu et tué à Croixbœuf"},
-  {"id": "stevron-frey", "name": "ser Stevron", "present": false, "role": "oncle des Walder, mort de ses blessures"},
-  {"id": "ryman-frey", "name": "ser Ryman", "present": false, "role": "héritier de lord Walder, selon Grand-Walder"},
-  {"id": "emmon-frey", "name": "ser Emmon", "present": false, "role": "cadet cité par Petit-Walder"},
-  {"id": "edwyn-frey", "name": "Edwyn", "present": false, "role": "nommé dans l'ordre d'héritage"},
-  {"id": "walder-le-noir", "name": "Walder le Noir", "present": false, "role": "nommé dans l'ordre d'héritage"},
-  {"id": "petyr-boutonneux", "name": "Petyr Boutonneux", "present": false, "role": "nommé dans l'ordre d'héritage"},
-  {"id": "aegon-frey", "name": "Aegon", "present": false, "role": "nommé dans l'ordre d'héritage"},
-  {"id": "batard-de-bolton", "name": "le bâtard Bolton", "present": false, "role": "mort, a épousé lady Corbois"},
-  {"id": "lady-corbois", "name": "lady Corbois", "present": false, "role": "morte de faim dans une tour"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": false, "role": "seigneur, père du bâtard"},
-  {"id": "leobald-tallhart", "name": "Leobald Tallhart", "present": false, "role": "envoie son neveu contre les pillards"},
-  {"id": "benfred-tallhart", "name": "Benfred", "present": false, "role": "neveu de Leobald, envoyé contre les pillards"},
-  {"id": "tym-la-grele", "name": "Tym-la-Grêle", "present": false, "role": "garde de Bran"},
-  {"id": "vieille-nan", "name": "Vieille Nan", "present": false, "role": "conteuse d'histoires d'hommes-bêtes"},
-  {"id": "eddard-stark", "name": "Père", "present": false, "role": "mort, père de Bran et Rickon"}
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, prince de Winterfell"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": true,
+   "role": "lit le message de Robb"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": true,
+   "role": "frère de Bran, quatre ans"
+  },
+  {
+   "id": "grand-walder",
+   "name": "Grand-Walder",
+   "present": true,
+   "role": "pupille Frey"
+  },
+  {
+   "id": "petit-walder",
+   "name": "Petit-Walder",
+   "present": true,
+   "role": "pupille Frey"
+  },
+  {
+   "id": "panse-a-biere",
+   "name": "Panse-à-bière",
+   "present": true,
+   "role": "garde du château"
+  },
+  {
+   "id": "osha",
+   "name": "Osha",
+   "present": true,
+   "role": "sauvageonne, porte Bran"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen Reed",
+   "present": true,
+   "role": "rêveur de rêves verts"
+  },
+  {
+   "id": "meera-reed",
+   "name": "Meera",
+   "present": true,
+   "role": "sœur de Jojen"
+  },
+  {
+   "id": "mikken",
+   "name": "Mikken",
+   "present": true,
+   "role": "forgeron de Winterfell"
+  },
+  {
+   "id": "chayle",
+   "name": "septon Chayle",
+   "present": true,
+   "role": "septon de Winterfell"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "revient avec un prisonnier"
+  },
+  {
+   "id": "bille-de-foin",
+   "name": "Bille-de-foin",
+   "present": true,
+   "role": "garde, renseigne Bran"
+  },
+  {
+   "id": "schlingue",
+   "name": "Schlingue",
+   "present": true,
+   "role": "prisonnier, serviteur du bâtard de Bolton"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère de Bran, vainqueur à Croixbœuf"
+  },
+  {
+   "id": "stafford-lannister",
+   "name": "ser Stafford Lannister",
+   "present": false,
+   "role": "battu et tué à Croixbœuf"
+  },
+  {
+   "id": "stevron-frey",
+   "name": "ser Stevron",
+   "present": false,
+   "role": "oncle des Walder, mort de ses blessures"
+  },
+  {
+   "id": "ryman-frey",
+   "name": "ser Ryman",
+   "present": false,
+   "role": "héritier de lord Walder, selon Grand-Walder"
+  },
+  {
+   "id": "emmon-frey",
+   "name": "ser Emmon",
+   "present": false,
+   "role": "cadet cité par Petit-Walder"
+  },
+  {
+   "id": "edwyn-frey",
+   "name": "Edwyn",
+   "present": false,
+   "role": "nommé dans l'ordre d'héritage"
+  },
+  {
+   "id": "walder-le-noir",
+   "name": "Walder le Noir",
+   "present": false,
+   "role": "nommé dans l'ordre d'héritage"
+  },
+  {
+   "id": "petyr-boutonneux",
+   "name": "Petyr Boutonneux",
+   "present": false,
+   "role": "nommé dans l'ordre d'héritage"
+  },
+  {
+   "id": "aegon-frey",
+   "name": "Aegon",
+   "present": false,
+   "role": "nommé dans l'ordre d'héritage"
+  },
+  {
+   "id": "batard-de-bolton",
+   "name": "le bâtard Bolton",
+   "present": false,
+   "role": "mort, a épousé lady Corbois"
+  },
+  {
+   "id": "donella-corbois",
+   "name": "lady Corbois",
+   "present": false,
+   "role": "morte de faim dans une tour"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "seigneur, père du bâtard"
+  },
+  {
+   "id": "leobald-tallhart",
+   "name": "Leobald Tallhart",
+   "present": false,
+   "role": "envoie son neveu contre les pillards"
+  },
+  {
+   "id": "benfred-tallhart",
+   "name": "Benfred",
+   "present": false,
+   "role": "neveu de Leobald, envoyé contre les pillards"
+  },
+  {
+   "id": "tym-la-grele",
+   "name": "Tym-la-Grêle",
+   "present": false,
+   "role": "garde de Bran"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse d'histoires d'hommes-bêtes"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Père",
+   "present": false,
+   "role": "mort, père de Bran et Rickon"
+  }
  ],
  "facts": [
-  {"subject": "bran-stark", "type": "trait", "text": "Il est resté inquiet depuis que Osha a dit que Robb « part du mauvais côté », le jour de son départ.", "quote": "Il part du mauvais côté"},
-  {"subject": "bran-stark", "type": "trait", "text": "Il rêve de loup, d'une corneille qui l'incite à voler, de l'arbre-cœur qui l'appelle par son nom, et de chutes ; il ne tombait jamais quand il grimpait.", "quote": "Mais les pires sont ceux où je tombe."},
-  {"subject": "bran-stark", "type": "statut", "text": "Jojen le nomme zoman et lui dit que ses rêves de loup sont réels ; il veut être chevalier, n'accepte pas cela et ne sait pas ouvrir son troisième œil.", "quote": "Chevalier en désir, mais zoman vous êtes."},
-  {"subject": "bran-stark", "type": "événement", "text": "Il avertit en vain Mikken, septon Chayle et Panse-à-bière ; seul le dernier prend l'avertissement au sérieux.", "quote": "Seul Panse-à-bière prit la chose assez au sérieux."},
-  {"subject": "rickon-stark", "type": "trait", "text": "Âgé de quatre ans, têtu, il réclame le retour de Robb avec son loup, sa mère et son père, bien qu'il sache que son père est mort.", "quote": "il était aussi têtu que peut l’être un mioche de quatre ans."},
-  {"subject": "mestre-luwin", "type": "événement", "text": "Il annonce la victoire de Robb à Croixbœuf, la mort de ser Stafford et de ser Stevron ; il juge les prophéties de Jojen douteuses.", "quote": "Le petit Reed s’imagine avoir des rêves prophétiques, ser."},
-  {"subject": "robb-stark", "type": "événement", "text": "Il a écrasé une armée lannister près de Croixbœuf, pris plusieurs châteaux et écrit de Cendremarc ; il ne revient pas tout de suite car il doit livrer de nouvelles batailles.", "quote": "Il lui faudra d’abord livrer de nouvelles batailles."},
-  {"subject": "stafford-lannister", "type": "statut", "text": "Tué lors de la bataille de Croixbœuf, selon la lettre de Robb.", "quote": "Non. Ser Stafford Lannister. Qui a été tué durant le combat."},
-  {"subject": "stevron-frey", "type": "statut", "text": "Mort trois jours après Croixbœuf, de blessures qu'on croyait légères ; il avait environ soixante-cinq ans selon son neveu.", "quote": "il y a succombé trois jours plus tard durant son sommeil"},
-  {"subject": "grand-walder", "type": "trait", "text": "Il ne montre aucun chagrin pour ser Stevron, l'estime trop vieux, et déclare qu'il sera lord lui-même ; il énumère l'ordre d'héritage de lord Walder.", "quote": "Moi, je serai lord. M’en fous bien s’il l’est."},
-  {"subject": "petit-walder", "type": "trait", "text": "Il plaisante sur la mort de son oncle et sur l'âge de ser Ryman, qu'il dit avoir plus de quarante ans.", "quote": "Ryman aussi est vieux, dit Petit-Walder."},
-  {"subject": "ryman-frey", "type": "statut", "text": "Selon Grand-Walder, il vient en tête de la succession de lord Walder, avant Edwyn, Walder le Noir, Petyr Boutonneux et Aegon.", "quote": "Ser Ryman vient en tête, puis Edwyn, puis Walder le Noir, puis Petyr Boutonneux."},
-  {"subject": "osha", "type": "trait", "text": "Elle connaît la route du Nord jusqu'au Mur et au-delà, a vu des géants et entendu parler des enfants de la forêt, mais n'a pas vu la corneille à trois yeux.", "quote": "Les géants, je les ai vus, les enfants, j’en ai entendu parler"},
-  {"subject": "jojen-reed", "type": "trait", "text": "Il a des rêves verts, qu'il dit toujours véridiques.", "quote": "les rêves verts ne mentent jamais"},
-  {"subject": "jojen-reed", "type": "relation", "text": "Il tape le front de Bran pour lui signifier d'ouvrir son troisième œil, lui disant de le chercher avec son cœur.", "quote": "C’est avec votre cœur qu’il vous le faut chercher."},
-  {"subject": "meera-reed", "type": "relation", "text": "Elle soutient Bran, dit qu'on doit pouvoir changer les événements annoncés par les rêves et propose même de tuer Schlingue dans sa cellule.", "quote": "Si j’allais lui percer le cœur dans sa cellule ?"},
-  {"subject": "mikken", "type": "trait", "text": "Il prend la mise en garde à la rigolade et dit avoir toujours voulu voir la mer.", "quote": "Se trouve que j’ai toujours eu envie de la voir, la mer."},
-  {"subject": "chayle", "type": "trait", "text": "Il a grandi sur les rives de la Blanchedague et se dit bon nageur.", "quote": "Ayant grandi sur les rives de la Blanchedague"},
-  {"subject": "panse-a-biere", "type": "événement", "text": "Il cesse de se laver et refuse le puits, puis des gardes le plongent de force dans l'eau bouillante ; il en veut ensuite à Bran et à Jojen.", "quote": "Z-allez me noyer comme a dit la Grenouille !"},
-  {"subject": "ser-rodrik", "type": "événement", "text": "Il revient à Winterfell avec Schlingue, après avoir fait tuer le bâtard de Bolton par ses hommes.", "quote": "ser Rodrik reparut à Winterfell, escorté d’un prisonnier"},
-  {"subject": "ser-rodrik", "type": "statut", "text": "Il craint que Roose Bolton conteste les droits sur les terres Corbois et garde Schlingue comme unique témoin jusqu'au retour de Robb.", "quote": "Il est l’unique témoin des pires crimes du bâtard."},
-  {"subject": "schlingue", "type": "trait", "text": "Jeune homme rondouillard à la lippe grasse, qui sent les latrines ; son vrai nom est inconnu.", "quote": "Schlingue, qu’on l’appelle"},
-  {"subject": "schlingue", "type": "rumeur", "text": "Selon Bille-de-foin, il a aidé le bâtard Bolton à assassiner lady Corbois.", "quote": "l’a aidé à assassiner lady Corbois, paraît"},
-  {"subject": "batard-de-bolton", "type": "événement", "text": "Il est mort, criblé de flèches par les hommes de ser Rodrik, alors qu'il commettait un forfait sur les terres Corbois.", "quote": "criblé de flèches alors qu’il tentait de s’enfuir"},
-  {"subject": "lady-corbois", "type": "événement", "text": "Après l'avoir épousée de force, le bâtard l'a enfermée dans une tour où elle est morte de faim ; elle l'avait désigné héritier dans un testament.", "quote": "Après l’avoir épousée, le bâtard l’avait enfermée dans une tour et laissée mourir de faim."},
-  {"subject": "roose-bolton", "type": "statut", "text": "Il pourrait contester l'héritage de lady Corbois, ce qui inquiète ser Rodrik.", "quote": "Et si Roose Bolton conteste le fait ?"},
-  {"subject": "leobald-tallhart", "type": "événement", "text": "Il envoie son neveu Benfred contre les pillards qui razzient les villages de pêcheurs.", "quote": "Leobald Tallhart a envoyé contre eux son neveu Benfred"}
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il est resté inquiet depuis que Osha a dit que Robb « part du mauvais côté », le jour de son départ.",
+   "quote": "Il part du mauvais côté"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Il rêve de loup, d'une corneille qui l'incite à voler, de l'arbre-cœur qui l'appelle par son nom, et de chutes ; il ne tombait jamais quand il grimpait.",
+   "quote": "Mais les pires sont ceux où je tombe."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Jojen le nomme zoman et lui dit que ses rêves de loup sont réels ; il veut être chevalier, n'accepte pas cela et ne sait pas ouvrir son troisième œil.",
+   "quote": "Chevalier en désir, mais zoman vous êtes."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Il avertit en vain Mikken, septon Chayle et Panse-à-bière ; seul le dernier prend l'avertissement au sérieux.",
+   "quote": "Seul Panse-à-bière prit la chose assez au sérieux."
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "trait",
+   "text": "Âgé de quatre ans, têtu, il réclame le retour de Robb avec son loup, sa mère et son père, bien qu'il sache que son père est mort.",
+   "quote": "il était aussi têtu que peut l’être un mioche de quatre ans."
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "événement",
+   "text": "Il annonce la victoire de Robb à Croixbœuf, la mort de ser Stafford et de ser Stevron ; il juge les prophéties de Jojen douteuses.",
+   "quote": "Le petit Reed s’imagine avoir des rêves prophétiques, ser."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il a écrasé une armée lannister près de Croixbœuf, pris plusieurs châteaux et écrit de Cendremarc ; il ne revient pas tout de suite car il doit livrer de nouvelles batailles.",
+   "quote": "Il lui faudra d’abord livrer de nouvelles batailles."
+  },
+  {
+   "subject": "stafford-lannister",
+   "type": "statut",
+   "text": "Tué lors de la bataille de Croixbœuf, selon la lettre de Robb.",
+   "quote": "Non. Ser Stafford Lannister. Qui a été tué durant le combat."
+  },
+  {
+   "subject": "stevron-frey",
+   "type": "statut",
+   "text": "Mort trois jours après Croixbœuf, de blessures qu'on croyait légères ; il avait environ soixante-cinq ans selon son neveu.",
+   "quote": "il y a succombé trois jours plus tard durant son sommeil"
+  },
+  {
+   "subject": "grand-walder",
+   "type": "trait",
+   "text": "Il ne montre aucun chagrin pour ser Stevron, l'estime trop vieux, et déclare qu'il sera lord lui-même ; il énumère l'ordre d'héritage de lord Walder.",
+   "quote": "Moi, je serai lord. M’en fous bien s’il l’est."
+  },
+  {
+   "subject": "petit-walder",
+   "type": "trait",
+   "text": "Il plaisante sur la mort de son oncle et sur l'âge de ser Ryman, qu'il dit avoir plus de quarante ans.",
+   "quote": "Ryman aussi est vieux, dit Petit-Walder."
+  },
+  {
+   "subject": "ryman-frey",
+   "type": "statut",
+   "text": "Selon Grand-Walder, il vient en tête de la succession de lord Walder, avant Edwyn, Walder le Noir, Petyr Boutonneux et Aegon.",
+   "quote": "Ser Ryman vient en tête, puis Edwyn, puis Walder le Noir, puis Petyr Boutonneux."
+  },
+  {
+   "subject": "osha",
+   "type": "trait",
+   "text": "Elle connaît la route du Nord jusqu'au Mur et au-delà, a vu des géants et entendu parler des enfants de la forêt, mais n'a pas vu la corneille à trois yeux.",
+   "quote": "Les géants, je les ai vus, les enfants, j’en ai entendu parler"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "trait",
+   "text": "Il a des rêves verts, qu'il dit toujours véridiques.",
+   "quote": "les rêves verts ne mentent jamais"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "relation",
+   "text": "Il tape le front de Bran pour lui signifier d'ouvrir son troisième œil, lui disant de le chercher avec son cœur.",
+   "quote": "C’est avec votre cœur qu’il vous le faut chercher."
+  },
+  {
+   "subject": "meera-reed",
+   "type": "relation",
+   "text": "Elle soutient Bran, dit qu'on doit pouvoir changer les événements annoncés par les rêves et propose même de tuer Schlingue dans sa cellule.",
+   "quote": "Si j’allais lui percer le cœur dans sa cellule ?"
+  },
+  {
+   "subject": "mikken",
+   "type": "trait",
+   "text": "Il prend la mise en garde à la rigolade et dit avoir toujours voulu voir la mer.",
+   "quote": "Se trouve que j’ai toujours eu envie de la voir, la mer."
+  },
+  {
+   "subject": "chayle",
+   "type": "trait",
+   "text": "Il a grandi sur les rives de la Blanchedague et se dit bon nageur.",
+   "quote": "Ayant grandi sur les rives de la Blanchedague"
+  },
+  {
+   "subject": "panse-a-biere",
+   "type": "événement",
+   "text": "Il cesse de se laver et refuse le puits, puis des gardes le plongent de force dans l'eau bouillante ; il en veut ensuite à Bran et à Jojen.",
+   "quote": "Z-allez me noyer comme a dit la Grenouille !"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "Il revient à Winterfell avec Schlingue, après avoir fait tuer le bâtard de Bolton par ses hommes.",
+   "quote": "ser Rodrik reparut à Winterfell, escorté d’un prisonnier"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "statut",
+   "text": "Il craint que Roose Bolton conteste les droits sur les terres Corbois et garde Schlingue comme unique témoin jusqu'au retour de Robb.",
+   "quote": "Il est l’unique témoin des pires crimes du bâtard."
+  },
+  {
+   "subject": "schlingue",
+   "type": "trait",
+   "text": "Jeune homme rondouillard à la lippe grasse, qui sent les latrines ; son vrai nom est inconnu.",
+   "quote": "Schlingue, qu’on l’appelle"
+  },
+  {
+   "subject": "schlingue",
+   "type": "rumeur",
+   "text": "Selon Bille-de-foin, il a aidé le bâtard Bolton à assassiner lady Corbois.",
+   "quote": "l’a aidé à assassiner lady Corbois, paraît"
+  },
+  {
+   "subject": "batard-de-bolton",
+   "type": "événement",
+   "text": "Il est mort, criblé de flèches par les hommes de ser Rodrik, alors qu'il commettait un forfait sur les terres Corbois.",
+   "quote": "criblé de flèches alors qu’il tentait de s’enfuir"
+  },
+  {
+   "subject": "donella-corbois",
+   "type": "événement",
+   "text": "Après l'avoir épousée de force, le bâtard l'a enfermée dans une tour où elle est morte de faim ; elle l'avait désigné héritier dans un testament.",
+   "quote": "Après l’avoir épousée, le bâtard l’avait enfermée dans une tour et laissée mourir de faim."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Il pourrait contester l'héritage de lady Corbois, ce qui inquiète ser Rodrik.",
+   "quote": "Et si Roose Bolton conteste le fait ?"
+  },
+  {
+   "subject": "leobald-tallhart",
+   "type": "événement",
+   "text": "Il envoie son neveu Benfred contre les pillards qui razzient les villages de pêcheurs.",
+   "quote": "Leobald Tallhart a envoyé contre eux son neveu Benfred"
+  }
  ],
  "houses": [
-  {"id": "bolton", "fact": "Roose Bolton pourrait réclamer l'héritage de lady Corbois ; les gens de Fort-Terreur se battent contre les chevaliers Manderly dans les forêts Corbois.", "quote": "les gens de Fort-Terreur et les chevaliers Manderly s’entre-tuent dans les forêts Corbois"},
-  {"id": "marpheux", "fact": "Cendremarc était naguère une forteresse de la maison Marpheux.", "quote": "forteresse naguère aux Marpheux", "seat": "cendremarc"},
-  {"id": "frey", "fact": "Lord Walder a une nombreuse descendance, avec un ordre d'héritage précis.", "quote": "Les fils de l’aîné précèdent le cadet, voyons"}
+  {
+   "id": "bolton",
+   "fact": "Roose Bolton pourrait réclamer l'héritage de lady Corbois ; les gens de Fort-Terreur se battent contre les chevaliers Manderly dans les forêts Corbois.",
+   "quote": "les gens de Fort-Terreur et les chevaliers Manderly s’entre-tuent dans les forêts Corbois"
+  },
+  {
+   "id": "marpheux",
+   "fact": "Cendremarc était naguère une forteresse de la maison Marpheux.",
+   "quote": "forteresse naguère aux Marpheux",
+   "seat": "cendremarc"
+  },
+  {
+   "id": "frey",
+   "fact": "Lord Walder a une nombreuse descendance, avec un ordre d'héritage précis.",
+   "quote": "Les fils de l’aîné précèdent le cadet, voyons"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Jojen a rêvé que la mer submergeait Winterfell et noyait Panse-à-bière, le septon et le forgeron.", "quote": "C’est la mer qui vient."},
-  {"text": "Jojen a vu Bran et Rickon morts devant Schlingue, qui leur dépeçait la face avec une longue épée rouge.", "quote": "Votre frère et vous gisiez morts à ses pieds, et il vous dépeçait la face avec une longue épée rouge."},
-  {"text": "Jojen a vu Rickon et Bran dans les cryptes, parmi les rois morts.", "quote": "Je vous ai vus, Rickon et vous, dans le noir de vos cryptes"}
+  {
+   "text": "Jojen a rêvé que la mer submergeait Winterfell et noyait Panse-à-bière, le septon et le forgeron.",
+   "quote": "C’est la mer qui vient."
+  },
+  {
+   "text": "Jojen a vu Bran et Rickon morts devant Schlingue, qui leur dépeçait la face avec une longue épée rouge.",
+   "quote": "Votre frère et vous gisiez morts à ses pieds, et il vous dépeçait la face avec une longue épée rouge."
+  },
+  {
+   "text": "Jojen a vu Rickon et Bran dans les cryptes, parmi les rois morts.",
+   "quote": "Je vous ai vus, Rickon et vous, dans le noir de vos cryptes"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "rickon-stark",
+   "text": "Rickon est le frère de Bran.",
+   "quote": "il était aussi têtu que peut l’être un mioche de quatre ans."
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Robb est le frère de Bran.",
+   "quote": "Chevalier en désir, mais zoman vous êtes."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Eddard est le père de Bran.",
+   "quote": "Chevalier en désir, mais zoman vous êtes."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "rickon-stark",
+   "text": "Eddard est le père de Rickon.",
+   "quote": "il était aussi têtu que peut l’être un mioche de quatre ans."
+  },
+  {
+   "a": "meera-reed",
+   "rel": "fratrie",
+   "b": "jojen-reed",
+   "text": "Meera est la sœur de Jojen.",
+   "quote": "C’est avec votre cœur qu’il vous le faut chercher."
+  },
+  {
+   "a": "batard-de-bolton",
+   "rel": "conjoint",
+   "b": "donella-corbois",
+   "text": "Le bâtard Bolton a épousé de force lady Corbois.",
+   "quote": "Après l’avoir épousée, le bâtard l’avait enfermée dans une tour et laissée mourir de faim."
+  }
+ ]
 }

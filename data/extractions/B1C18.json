@@ -7,67 +7,380 @@
  "summary_short": "Catelyn arrive en secret à Port-Réal, mais Littlefinger la fait aussitôt conduire au Donjon Rouge, prévenu par Varys. Littlefinger affirme que le poignard de l'assassin lui appartenait et qu'il l'a perdu, dans un pari, au profit de Tyrion Lannister.",
  "summary": "Après une traversée rapide depuis Blancport sur la galère d'un capitaine tyroshi, Catelyn et ser Rodrik arrivent à Port-Réal. Catelyn a gardé des séquelles de ses blessures aux mains ; ser Rodrik, malade en mer, a dû se raser les favoris. Elle se souvient de Petyr Baelish, dit Littlefinger, pupille de son père, qui l'aimait et avait défié Brandon Stark en duel. Ils s'installent discrètement dans une auberge, et ser Rodrik part chercher ser Aron Santagar, le maître d'armes du roi. Au crépuscule, des hommes du guet emmènent Catelyn au château sur ordre de Littlefinger, devenu Grand Argentier et membre du Conseil. L'eunuque Varys les rejoint : ses espions l'ont prévenu de l'arrivée de Catelyn, et il sait déjà tout du poignard. Littlefinger reconnaît l'arme comme la sienne : il dit l'avoir perdue dans un pari lors d'un tournoi, au profit de Tyrion Lannister.",
  "locations": [
-  {"place_id": "port-real", "name": "Port-Réal", "role": "principal", "precision": "exacte", "note": "auberge du passage de l'Anguille, puis une tour du Donjon Rouge", "quote": "apparut, perché sur ses trois collines, Port-Réal"},
-  {"place_id": "blancport", "name": "Blancport", "role": "souvenir", "precision": "exacte", "note": "port d'embarquement", "quote": "Plus rapide, en tout cas, qu’aucun des bateaux disponibles à Blancport"},
-  {"place_id": "la-morsure", "name": "le golfe de la Morsure", "role": "souvenir", "precision": "zone", "quote": "Peu charmé par les rafales du golfe de la Morsure"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "souvenir", "precision": "exacte", "note": "tempête au large pendant la traversée", "quote": "la tempête qui les surprit au large de Peyredragon"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "souvenir", "precision": "exacte", "note": "jeunesse de Catelyn et de Petyr", "quote": "Il m’écrivit à Vivesaigues après le meurtre de Brandon"},
-  {"place_id": "tyrosh", "name": "Tyrosh", "role": "mentionné", "precision": "exacte", "quote": "jusqu’à notre retour à Tyrosh"}
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "auberge du passage de l'Anguille, puis une tour du Donjon Rouge",
+   "quote": "apparut, perché sur ses trois collines, Port-Réal"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "souvenir",
+   "precision": "exacte",
+   "note": "port d'embarquement",
+   "quote": "Plus rapide, en tout cas, qu’aucun des bateaux disponibles à Blancport"
+  },
+  {
+   "place_id": "la-morsure",
+   "name": "le golfe de la Morsure",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Peu charmé par les rafales du golfe de la Morsure"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "souvenir",
+   "precision": "exacte",
+   "note": "tempête au large pendant la traversée",
+   "quote": "la tempête qui les surprit au large de Peyredragon"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "note": "jeunesse de Catelyn et de Petyr",
+   "quote": "Il m’écrivit à Vivesaigues après le meurtre de Brandon"
+  },
+  {
+   "place_id": "tyrosh",
+   "name": "Tyrosh",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusqu’à notre retour à Tyrosh"
+  }
  ],
- "movement": {"character": "catelyn-stark", "from": "blancport", "to": "port-real", "note": "par mer, à bord de la Cavalière des Tornades"},
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "blancport",
+  "to": "port-real",
+  "note": "par mer, à bord de la Cavalière des Tornades"
+ },
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, arrive en secret à Port-Réal"},
-  {"id": "ser-rodrik", "name": "ser Rodrik", "present": true, "role": "accompagne Catelyn"},
-  {"id": "moreo-tumitis", "name": "Moreo Tumitis", "present": true, "role": "capitaine tyroshi de la galère"},
-  {"id": "petyr-baelish", "name": "Littlefinger", "present": true, "role": "lord Baelish, Grand Argentier"},
-  {"id": "varys", "name": "lord Varys", "present": true, "role": "eunuque, maître des espions"},
-  {"id": "aron-santagar", "name": "ser Aron Santagar", "present": false, "role": "maître d'armes du roi"},
-  {"id": "brandon-stark", "name": "Brandon Stark", "present": false, "role": "premier fiancé de Catelyn, assassiné"},
-  {"id": "edmure", "name": "Edmure", "present": false, "role": "a donné son surnom à Littlefinger"},
-  {"id": "hoster-tully", "name": "mon père", "present": false, "role": "tuteur de Petyr"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "amie de Littlefinger"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "en route vers Port-Réal"},
-  {"id": "aegon-le-conquerant", "name": "Aegon le Conquérant", "present": false, "role": "fondateur de Port-Réal"},
-  {"id": "maegor-le-cruel", "name": "Maegor le Cruel", "present": false, "role": "fils d'Aegon, a achevé le Donjon Rouge"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "absent de Port-Réal"},
-  {"id": "mestre-pycelle", "name": "mestre Pycelle", "present": false, "role": "seul autre conseiller resté en ville"},
-  {"id": "lord-tyrell", "name": "Lord Tyrell", "present": false, "role": "a désarçonné ser Jaime au tournoi"},
-  {"id": "jaime-lannister", "name": "ser Jaime", "present": false, "role": "battu au tournoi, selon Littlefinger"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": false, "role": "propriétaire du poignard, selon Littlefinger"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, arrive en secret à Port-Réal"
+  },
+  {
+   "id": "ser-rodrik",
+   "name": "ser Rodrik",
+   "present": true,
+   "role": "accompagne Catelyn"
+  },
+  {
+   "id": "moreo-tumitis",
+   "name": "Moreo Tumitis",
+   "present": true,
+   "role": "capitaine tyroshi de la galère"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Littlefinger",
+   "present": true,
+   "role": "lord Baelish, Grand Argentier"
+  },
+  {
+   "id": "varys",
+   "name": "lord Varys",
+   "present": true,
+   "role": "eunuque, maître des espions"
+  },
+  {
+   "id": "aron-santagar",
+   "name": "ser Aron Santagar",
+   "present": false,
+   "role": "maître d'armes du roi"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon Stark",
+   "present": false,
+   "role": "premier fiancé de Catelyn, assassiné"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": false,
+   "role": "a donné son surnom à Littlefinger"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "mon père",
+   "present": false,
+   "role": "tuteur de Petyr"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "amie de Littlefinger"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "en route vers Port-Réal"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon le Conquérant",
+   "present": false,
+   "role": "fondateur de Port-Réal"
+  },
+  {
+   "id": "maegor-le-cruel",
+   "name": "Maegor le Cruel",
+   "present": false,
+   "role": "fils d'Aegon, a achevé le Donjon Rouge"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "absent de Port-Réal"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "mestre Pycelle",
+   "present": false,
+   "role": "seul autre conseiller resté en ville"
+  },
+  {
+   "id": "lord-tyrell",
+   "name": "Lord Tyrell",
+   "present": false,
+   "role": "a désarçonné ser Jaime au tournoi"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime",
+   "present": false,
+   "role": "battu au tournoi, selon Littlefinger"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": false,
+   "role": "propriétaire du poignard, selon Littlefinger"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "statut", "text": "Garde des séquelles de l'attaque : elle ne peut plus plier les deux derniers doigts de la main gauche.", "quote": "Elle ne pouvait plus plier les deux derniers de la main gauche"},
-  {"subject": "catelyn-stark", "type": "relation", "text": "Devait épouser Brandon Stark ; après le meurtre de Brandon, elle a épousé Ned à la place de son frère.", "quote": "A l’époque, je savais que Ned m’épouserait aux lieu et place de son frère."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Arrive à Port-Réal et se loge discrètement dans une auberge, mais des hommes du guet la conduisent au château sur ordre de Littlefinger.", "quote": "M’sire Littlefinger a simplement dit d’vous am’ner et d’ vous traiter avec égards."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Montre le poignard de l'assassin à Littlefinger et Varys.", "quote": "Peut-être vos oisillons nous gazouilleront-ils le nom de son propriétaire ?"},
-  {"subject": "ser-rodrik", "type": "événement", "text": "Malade pendant la traversée, il a dû se raser les favoris ; à Port-Réal, il va consulter ser Aron Santagar sur le poignard.", "quote": "La suppression de ses grands favoris blancs le faisait bizarrement paraître moins grand"},
-  {"subject": "moreo-tumitis", "type": "trait", "text": "Capitaine tyroshi à la barbe fourchue teinte en vert, quarante ans de navigation dans le détroit ; sa galère, la Cavalière des Tornades, a soixante rameurs.", "quote": "La Cavalière des Tornades était sa quatrième et, avec ses deux mâts et ses bancs pour soixante rameurs, la plus rapide."},
-  {"subject": "moreo-tumitis", "type": "rumeur", "text": "Selon Catelyn, c'est lui qui a révélé sa présence à Port-Réal.", "quote": "Moreo , pensa-t-elle brusquement. Le maudit !"},
-  {"subject": "petyr-baelish", "type": "trait", "text": "Lord Baelish, surnommé Littlefinger par Edmure parce que ses terres sont dans le plus petit des Quatre Doigts et qu'il était chétif ; petit, mince, yeux gris-vert, barbiche, moins de trente ans, broche en moqueur d'argent.", "quote": "Parce que les modestes domaines des Baelish se trouvaient dans le plus exigu des Quatre Doigts"},
-  {"subject": "petyr-baelish", "type": "relation", "text": "Pupille de lord Hoster, il a grandi avec Catelyn et l'aimait ; à quinze ans, il a défié Brandon Stark en duel pour sa main, puis a été renvoyé.", "quote": "Brandon avait vingt ans, Petyr quinze à peine."},
-  {"subject": "petyr-baelish", "type": "statut", "text": "Grand Argentier et membre du Conseil restreint ; il se dit ami de Lysa.", "quote": "Je suis le Grand Argentier, le conseiller privé du roi."},
-  {"subject": "petyr-baelish", "type": "rumeur", "text": "Selon Littlefinger, le poignard lui appartenait ; il l'a perdu en pariant sur ser Jaime au tournoi de la fête de Joffrey, et le gagnant fut Tyrion.", "quote": "A moi. Il le fut du moins jusqu’au tournoi donné pour la fête du prince Joffrey"},
-  {"subject": "varys", "type": "trait", "text": "Eunuque grassouillet, chauve, poudré et parfumé, vêtu de soie ; il a des espions partout, qu'il appelle ses oisillons, et on le surnomme l'Araignée du Roi.", "quote": "Ses mouchards sont partout. Ses oisillons, comme il les appelle."},
-  {"subject": "varys", "type": "événement", "text": "A appris l'arrivée de Catelyn et prévenu Littlefinger ; il sait aussi que ser Rodrik a parlé d'un poignard avec ser Aron.", "quote": "Ce poignard, vous le portez sur vous, n’est-ce pas ?"},
-  {"subject": "aron-santagar", "type": "trait", "text": "Maître d'armes du roi ; selon ser Rodrik, un fat mais un honnête homme.", "quote": "Ser Aron Santagar est un fat mais un honnête homme."},
-  {"subject": "brandon-stark", "type": "événement", "text": "Était fiancé à Catelyn ; il a épargné Petyr à sa demande lors d'un duel, puis a été assassiné.", "quote": "Quand on annonça que j’épouserais Brandon Stark, il prétendit lui disputer ma main en duel."},
-  {"subject": "edmure", "type": "relation", "text": "Frère de Catelyn ; c'est lui qui a surnommé Petyr Littlefinger.", "quote": "D’après le sobriquet dont l’avait affublé, jadis, Edmure, à Vivesaigues."},
-  {"subject": "aegon-le-conquerant", "type": "événement", "text": "Débarqua à l'embouchure de la Néra, venant de Peyredragon, et y bâtit son premier fort, origine de Port-Réal ; il fit commencer le Donjon Rouge.", "quote": "Et c’est en ces lieux qu’appareillant de Peyredragon vint débarquer Aegon le Conquérant"},
-  {"subject": "maegor-le-cruel", "type": "événement", "text": "Fils d'Aegon, il acheva le Donjon Rouge et fit décapiter tous ceux qui y avaient travaillé.", "quote": "achevé par son fils Maegor le Cruel"},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon Littlefinger, ser Jaime a été désarçonné par lord Tyrell au tournoi de la fête de Joffrey et y a perdu cent dragons d'or.", "quote": "Ser Jaime perdit cent dragons d’or, la reine un pendentif d’émeraudes, et moi ceci."},
-  {"subject": "lord-tyrell", "type": "rumeur", "text": "Selon Littlefinger, il a désarçonné ser Jaime lors du tournoi.", "quote": "Or, Lord Tyrell le démonta"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Littlefinger, Tyrion a gagné le poignard lors d'un pari au tournoi de la fête de Joffrey.", "quote": "Le Lutin, lâcha-t-il, tandis que lord Varys ne la quittait pas des yeux. Tyrion Lannister."}
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Garde des séquelles de l'attaque : elle ne peut plus plier les deux derniers doigts de la main gauche.",
+   "quote": "Elle ne pouvait plus plier les deux derniers de la main gauche"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "relation",
+   "text": "Devait épouser Brandon Stark ; après le meurtre de Brandon, elle a épousé Ned à la place de son frère.",
+   "quote": "A l’époque, je savais que Ned m’épouserait aux lieu et place de son frère."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Arrive à Port-Réal et se loge discrètement dans une auberge, mais des hommes du guet la conduisent au château sur ordre de Littlefinger.",
+   "quote": "M’sire Littlefinger a simplement dit d’vous am’ner et d’ vous traiter avec égards."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Montre le poignard de l'assassin à Littlefinger et Varys.",
+   "quote": "Peut-être vos oisillons nous gazouilleront-ils le nom de son propriétaire ?"
+  },
+  {
+   "subject": "ser-rodrik",
+   "type": "événement",
+   "text": "Malade pendant la traversée, il a dû se raser les favoris ; à Port-Réal, il va consulter ser Aron Santagar sur le poignard.",
+   "quote": "La suppression de ses grands favoris blancs le faisait bizarrement paraître moins grand"
+  },
+  {
+   "subject": "moreo-tumitis",
+   "type": "trait",
+   "text": "Capitaine tyroshi à la barbe fourchue teinte en vert, quarante ans de navigation dans le détroit ; sa galère, la Cavalière des Tornades, a soixante rameurs.",
+   "quote": "La Cavalière des Tornades était sa quatrième et, avec ses deux mâts et ses bancs pour soixante rameurs, la plus rapide."
+  },
+  {
+   "subject": "moreo-tumitis",
+   "type": "rumeur",
+   "text": "Selon Catelyn, c'est lui qui a révélé sa présence à Port-Réal.",
+   "quote": "Moreo , pensa-t-elle brusquement. Le maudit !"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Lord Baelish, surnommé Littlefinger par Edmure parce que ses terres sont dans le plus petit des Quatre Doigts et qu'il était chétif ; petit, mince, yeux gris-vert, barbiche, moins de trente ans, broche en moqueur d'argent.",
+   "quote": "Parce que les modestes domaines des Baelish se trouvaient dans le plus exigu des Quatre Doigts"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Pupille de lord Hoster, il a grandi avec Catelyn et l'aimait ; à quinze ans, il a défié Brandon Stark en duel pour sa main, puis a été renvoyé.",
+   "quote": "Brandon avait vingt ans, Petyr quinze à peine."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Grand Argentier et membre du Conseil restreint ; il se dit ami de Lysa.",
+   "quote": "Je suis le Grand Argentier, le conseiller privé du roi."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, le poignard lui appartenait ; il l'a perdu en pariant sur ser Jaime au tournoi de la fête de Joffrey, et le gagnant fut Tyrion.",
+   "quote": "A moi. Il le fut du moins jusqu’au tournoi donné pour la fête du prince Joffrey"
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Eunuque grassouillet, chauve, poudré et parfumé, vêtu de soie ; il a des espions partout, qu'il appelle ses oisillons, et on le surnomme l'Araignée du Roi.",
+   "quote": "Ses mouchards sont partout. Ses oisillons, comme il les appelle."
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "A appris l'arrivée de Catelyn et prévenu Littlefinger ; il sait aussi que ser Rodrik a parlé d'un poignard avec ser Aron.",
+   "quote": "Ce poignard, vous le portez sur vous, n’est-ce pas ?"
+  },
+  {
+   "subject": "aron-santagar",
+   "type": "trait",
+   "text": "Maître d'armes du roi ; selon ser Rodrik, un fat mais un honnête homme.",
+   "quote": "Ser Aron Santagar est un fat mais un honnête homme."
+  },
+  {
+   "subject": "brandon-stark",
+   "type": "événement",
+   "text": "Était fiancé à Catelyn ; il a épargné Petyr à sa demande lors d'un duel, puis a été assassiné.",
+   "quote": "Quand on annonça que j’épouserais Brandon Stark, il prétendit lui disputer ma main en duel."
+  },
+  {
+   "subject": "edmure",
+   "type": "relation",
+   "text": "Frère de Catelyn ; c'est lui qui a surnommé Petyr Littlefinger.",
+   "quote": "D’après le sobriquet dont l’avait affublé, jadis, Edmure, à Vivesaigues."
+  },
+  {
+   "subject": "aegon-le-conquerant",
+   "type": "événement",
+   "text": "Débarqua à l'embouchure de la Néra, venant de Peyredragon, et y bâtit son premier fort, origine de Port-Réal ; il fit commencer le Donjon Rouge.",
+   "quote": "Et c’est en ces lieux qu’appareillant de Peyredragon vint débarquer Aegon le Conquérant"
+  },
+  {
+   "subject": "maegor-le-cruel",
+   "type": "événement",
+   "text": "Fils d'Aegon, il acheva le Donjon Rouge et fit décapiter tous ceux qui y avaient travaillé.",
+   "quote": "achevé par son fils Maegor le Cruel"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, ser Jaime a été désarçonné par lord Tyrell au tournoi de la fête de Joffrey et y a perdu cent dragons d'or.",
+   "quote": "Ser Jaime perdit cent dragons d’or, la reine un pendentif d’émeraudes, et moi ceci."
+  },
+  {
+   "subject": "lord-tyrell",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, il a désarçonné ser Jaime lors du tournoi.",
+   "quote": "Or, Lord Tyrell le démonta"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Littlefinger, Tyrion a gagné le poignard lors d'un pari au tournoi de la fête de Joffrey.",
+   "quote": "Le Lutin, lâcha-t-il, tandis que lord Varys ne la quittait pas des yeux. Tyrion Lannister."
+  }
  ],
  "houses": [
-  {"id": "tully", "fact": "Devise : « Famille, Devoir, Honneur ».", "quote": "Famille, Devoir, Honneur"},
-  {"id": "baelish", "fact": "Maison modeste dont les terres se trouvent dans le plus petit des Quatre Doigts ; Petyr en a hérité le titre.", "quote": "Son père était mort depuis des années, lui léguant son titre de lord Baelish"},
-  {"id": "baratheon", "fact": "Le cerf couronné des Baratheon flotte sur le Donjon Rouge, à la place du dragon tricéphale.", "quote": "se pavanait désormais le cerf couronné des Baratheon"},
-  {"id": "targaryen", "fact": "Emblème : un dragon tricéphale ; le Donjon Rouge fut bâti par Aegon et Maegor, qui en firent tuer les bâtisseurs pour en garder les secrets.", "quote": "Ainsi prétendait-il réserver au seul sang du dragon les secrets de la forteresse"}
+  {
+   "id": "tully",
+   "fact": "Devise : « Famille, Devoir, Honneur ».",
+   "quote": "Famille, Devoir, Honneur"
+  },
+  {
+   "id": "baelish",
+   "fact": "Maison modeste dont les terres se trouvent dans le plus petit des Quatre Doigts ; Petyr en a hérité le titre.",
+   "quote": "Son père était mort depuis des années, lui léguant son titre de lord Baelish"
+  },
+  {
+   "id": "baratheon",
+   "fact": "Le cerf couronné des Baratheon flotte sur le Donjon Rouge, à la place du dragon tricéphale.",
+   "quote": "se pavanait désormais le cerf couronné des Baratheon"
+  },
+  {
+   "id": "targaryen",
+   "fact": "Emblème : un dragon tricéphale ; le Donjon Rouge fut bâti par Aegon et Maegor, qui en firent tuer les bâtisseurs pour en garder les secrets.",
+   "quote": "Ainsi prétendait-il réserver au seul sang du dragon les secrets de la forteresse"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
  "identity_links": [
-  {"from": "littlefinger", "to": "petyr-baelish", "text": "Littlefinger est le surnom de Petyr, lord Baelish.", "quote": "Son père était mort depuis des années, lui léguant son titre de lord Baelish, mais tout le monde persistait à l’appeler Littlefinger."}
+  {
+   "from": "littlefinger",
+   "to": "petyr-baelish",
+   "text": "Littlefinger est le surnom de Petyr, lord Baelish.",
+   "quote": "Son père était mort depuis des années, lui léguant son titre de lord Baelish, mais tout le monde persistait à l’appeler Littlefinger."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "brandon-stark",
+   "rel": "fiance",
+   "b": "catelyn-stark",
+   "text": "Catelyn était fiancée à Brandon.",
+   "quote": "Quand on annonça que j’épouserais Brandon Stark, il prétendit lui disputer ma main en duel."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "conjoint",
+   "b": "catelyn-stark",
+   "text": "Ned a épousé Catelyn à la place de son frère.",
+   "quote": "A l’époque, je savais que Ned m’épouserait aux lieu et place de son frère."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "fratrie",
+   "b": "brandon-stark",
+   "text": "Brandon est le frère de Ned.",
+   "quote": "A l’époque, je savais que Ned m’épouserait aux lieu et place de son frère."
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "petyr-baelish",
+   "note": "pupille",
+   "text": "Petyr est le pupille de lord Hoster.",
+   "quote": "Brandon avait vingt ans, Petyr quinze à peine."
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Hoster est le père de Catelyn.",
+   "quote": "A l’époque, je savais que Ned m’épouserait aux lieu et place de son frère."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "edmure",
+   "text": "Edmure est le frère de Catelyn.",
+   "quote": "D’après le sobriquet dont l’avait affublé, jadis, Edmure, à Vivesaigues."
+  },
+  {
+   "a": "aegon-le-conquerant",
+   "rel": "parent",
+   "b": "maegor-le-cruel",
+   "text": "Maegor est le fils d'Aegon.",
+   "quote": "achevé par son fils Maegor le Cruel"
+  }
  ]
 }

@@ -7,58 +7,306 @@
  "summary_short": "Naufragé sur un écueil de la baie après la bataille de la Néra, Davos pleure ses fils. Il renonce à mourir lorsqu'une galère de Lys paraît et apprend que Stannis est vivant.",
  "summary": "Ser Davos Mervault, fiévreux et affamé, vit seul sur un écueil de l'archipel des piques du roi triton, où les flots l'ont rejeté après la bataille. Il hésite à se laisser mourir en voyant une voile approcher. Il revit la bataille de la Néra, où le feu grégeois a embrasé la flotte de Stannis, et la mort de ses fils sur leurs navires. Il se souvient d'avoir plongé sous la chaîne tendue en travers de la rivière, puis de s'être noyé presque, avant de se réveiller sur la grève. Il constate la perte de sa bourse contenant les phalanges que Stannis lui avait coupées. Il blâme Mélisandre, venue d'Asshaï, pour le feu et l'abandon des anciens dieux, mais s'accuse aussi de ne pas s'être interposé. Résolu à vivre pour accomplir une tâche, il grimpe sur le rocher et appelle le navire. Une chaloupe de la galère lysienne de Sladhor Saan vient le chercher, et il apprend que l'équipage sert toujours Stannis.",
  "locations": [
-  {"place_id": "piques-du-roi-triton", "name": "Les piques du roi triton", "role": "principal", "precision": "zone", "note": "Archipel d'écueils où Davos est échoué.", "quote": "Les navigateurs les appelaient piques du roi triton"},
-  {"place_id": "baie-de-la-nera", "name": "La baie", "role": "principal", "precision": "zone", "quote": "L'îlot n'était jamais qu'un chicot stérile dardé sur l'immensité de la baie."},
-  {"place_id": "nera", "name": "La Néra", "role": "souvenir", "precision": "zone", "quote": "la flotte pénétrait dans la Néra"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "les parages maritimes de Port-Réal"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "souvenir", "precision": "exacte", "quote": "venue à Peyredragon gagner à son dieu étranger la reine Selyse"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "souvenir", "precision": "exacte", "quote": "brûler, par la suite, le bois sacré d'Accalmie lui-même"},
-  {"place_id": "asshai", "name": "Asshaï", "role": "mentionné", "precision": "exacte", "quote": "venue d'Asshaï, à l'est"}
+  {
+   "place_id": "piques-du-roi-triton",
+   "name": "Les piques du roi triton",
+   "role": "principal",
+   "precision": "zone",
+   "note": "Archipel d'écueils où Davos est échoué.",
+   "quote": "Les navigateurs les appelaient piques du roi triton"
+  },
+  {
+   "place_id": "baie-de-la-nera",
+   "name": "La baie",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "L'îlot n'était jamais qu'un chicot stérile dardé sur l'immensité de la baie."
+  },
+  {
+   "place_id": "nera",
+   "name": "La Néra",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "la flotte pénétrait dans la Néra"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les parages maritimes de Port-Réal"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "venue à Peyredragon gagner à son dieu étranger la reine Selyse"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "brûler, par la suite, le bois sacré d'Accalmie lui-même"
+  },
+  {
+   "place_id": "asshai",
+   "name": "Asshaï",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "venue d'Asshaï, à l'est"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "davos-mervault", "name": "Davos", "present": true, "role": "POV, naufragé, ancien contrebandier"},
-  {"id": "equipage-de-sladhor-saan", "name": "l'équipage de la galère lysienne", "present": true, "role": "marins qui recueillent Davos", "kind": "groupe"},
-  {"id": "sladhor-saan", "name": "Sladhor Saan", "present": false, "role": "propriétaire de la galère zébrée"},
-  {"id": "stannis", "name": "Stannis", "present": false, "role": "roi de Davos, vivant"},
-  {"id": "melisandre", "name": "Mélisandre", "present": false, "role": "femme rouge d'Asshaï"},
-  {"id": "selyse", "name": "la reine Selyse", "present": false, "role": "gagnée à R'hllor"},
-  {"id": "cressen", "name": "mestre Cressen", "present": false, "role": "mort, selon Davos tué par Mélisandre"},
-  {"id": "dale", "name": "Dale", "present": false, "role": "fils aîné de Davos, mort"},
-  {"id": "blurd", "name": "Blurd", "present": false, "role": "fils de Davos, mort"},
-  {"id": "maric", "name": "Maric", "present": false, "role": "fils de Davos, mort"},
-  {"id": "matthos", "name": "Matthos", "present": false, "role": "fils de Davos, mort"},
-  {"id": "devan", "name": "Devan", "present": false, "role": "fils de Davos, peut-être mort"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "ennemi de Stannis"}
+  {
+   "id": "davos-mervault",
+   "name": "Davos",
+   "present": true,
+   "role": "POV, naufragé, ancien contrebandier"
+  },
+  {
+   "id": "equipage-de-sladhor-saan",
+   "name": "l'équipage de la galère lysienne",
+   "present": true,
+   "role": "marins qui recueillent Davos",
+   "kind": "groupe"
+  },
+  {
+   "id": "sladhor-saan",
+   "name": "Sladhor Saan",
+   "present": false,
+   "role": "propriétaire de la galère zébrée"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": false,
+   "role": "roi de Davos, vivant"
+  },
+  {
+   "id": "melisandre",
+   "name": "Mélisandre",
+   "present": false,
+   "role": "femme rouge d'Asshaï"
+  },
+  {
+   "id": "selyse",
+   "name": "la reine Selyse",
+   "present": false,
+   "role": "gagnée à R'hllor"
+  },
+  {
+   "id": "cressen",
+   "name": "mestre Cressen",
+   "present": false,
+   "role": "mort, selon Davos tué par Mélisandre"
+  },
+  {
+   "id": "dale",
+   "name": "Dale",
+   "present": false,
+   "role": "fils aîné de Davos, mort"
+  },
+  {
+   "id": "blurd",
+   "name": "Blurd",
+   "present": false,
+   "role": "fils de Davos, mort"
+  },
+  {
+   "id": "maric",
+   "name": "Maric",
+   "present": false,
+   "role": "fils de Davos, mort"
+  },
+  {
+   "id": "matthos",
+   "name": "Matthos",
+   "present": false,
+   "role": "fils de Davos, mort"
+  },
+  {
+   "id": "devan",
+   "name": "Devan",
+   "present": false,
+   "role": "fils de Davos, peut-être mort"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "ennemi de Stannis"
+  }
  ],
  "facts": [
-  {"subject": "davos-mervault", "type": "statut", "text": "Rejeté par les flots après la bataille, il survit seul sur un îlot rocheux, fiévreux, sans feu ni nourriture, avec peu d'eau de pluie.", "quote": "où les flots l'avaient rejeté lui-même après la bataille"},
-  {"subject": "davos-mervault", "type": "événement", "text": "Il pleure la mort de ses fils Dale, Blurd, Maric et Matthos, et craint celle de Devan.", "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Lors de la bataille de la Néra, le feu grégeois a embrasé sa flotte ; il a plongé sous la chaîne et failli se noyer avant d'échouer sur l'écueil.", "quote": "il avala une furieuse goulée d'air et plongea à grands coups de pied vers le fond"},
-  {"subject": "davos-mervault", "type": "trait", "text": "Ancien contrebandier élevé à la chevalerie, il a perdu les phalanges que Stannis lui avait coupées et la bourse où il les gardait.", "quote": "les restes des quatre doigts dont son roi l'avait amputé, juste avant de l'élever à la chevalerie"},
-  {"subject": "davos-mervault", "type": "trait", "text": "Il ne sait pas lire.", "quote": "Un nom était peint sur le flanc, mais Davos ne savait pas lire."},
-  {"subject": "davos-mervault", "type": "relation", "text": "Il blâme Mélisandre pour le feu, tout en s'accusant d'avoir laissé brûler les Sept sans intervenir.", "quote": "C'est elle qui vous a brûlés, la femme rouge, Mélisandre, elle !"},
-  {"subject": "davos-mervault", "type": "événement", "text": "Il appelle le navire et déclare servir Stannis ; l'équipage répond qu'il le sert aussi.", "quote": "Stannis ! répondit-il à pleine voix."},
-  {"subject": "melisandre", "type": "trait", "text": "Femme rouge au visage en cœur, aux yeux rouges et aux cheveux cuivrés, venue d'Asshaï à Peyredragon gagner la reine Selyse puis Stannis à son dieu R'hllor.", "quote": "venue d'Asshaï, à l'est, venue à Peyredragon gagner à son dieu étranger la reine Selyse"},
-  {"subject": "melisandre", "type": "rumeur", "text": "Selon Davos, elle a livré au feu les statues des Sept de Peyredragon et le bois sacré d'Accalmie, et Davos l'a conduite à Accalmie pour y mettre bas un rejeton d'ombre.", "quote": "pour y mettre bas son rejeton d'ombre au plus noir de la nuit"},
-  {"subject": "cressen", "type": "rumeur", "text": "Selon Davos, le vieux mestre Cressen a été tué par Mélisandre.", "quote": "quand elle a tué le vieux mestre Cressen"},
-  {"subject": "stannis", "type": "événement", "text": "Il a fait arborer à ses bannières le cœur ardent de R'hllor et fait brûler les Sept de Peyredragon sur les instances de Mélisandre.", "quote": "jusqu'à affubler ses bannières du cœur ardent"},
-  {"subject": "stannis", "type": "statut", "text": "Davos comprend qu'il est vivant d'après l'équipage qui le sert.", "quote": "Stannis est vivant"},
-  {"subject": "selyse", "type": "statut", "text": "Elle a été gagnée au dieu de Mélisandre.", "quote": "gagner à son dieu étranger la reine Selyse et sa clique"},
-  {"subject": "sladhor-saan", "type": "événement", "text": "Sa galère zébrée de Lys recueille Davos sur l'écueil.", "quote": "Originaire de Lys, elle appartenait à Sladhor Saan."},
-  {"subject": "dale", "type": "statut", "text": "Fils aîné de Davos, il commandait la Lady Maria et espérait un enfant de sa femme.", "quote": "Jamais Dale ne donnerait à sa femme l'enfant qu'ils appelaient de tous leurs vœux"},
-  {"subject": "blurd", "type": "statut", "text": "Fils de Davos, il commandait un navire ; ses maîtresses de Villevieille, Braavos et Port-Réal le pleureront.", "quote": "Blurd, bientôt le pleureraient ses maîtresses"},
-  {"subject": "maric", "type": "statut", "text": "Troisième fils de Davos, maître de nage sur La Fureur.", "quote": "son troisième-né, Maric, était maître de nage sur La Fureur"},
-  {"subject": "matthos", "type": "statut", "text": "Cadet de Davos, son second à bord de la Botha noire ; il rêvait de commander son propre bateau.", "quote": "Jamais Matthos ne commanderait, comme il en rêvait, son propre bateau."},
-  {"subject": "devan", "type": "rumeur", "text": "Davos craint que Devan soit mort lui aussi.", "quote": "Devan aussi, peut-être"}
+  {
+   "subject": "davos-mervault",
+   "type": "statut",
+   "text": "Rejeté par les flots après la bataille, il survit seul sur un îlot rocheux, fiévreux, sans feu ni nourriture, avec peu d'eau de pluie.",
+   "quote": "où les flots l'avaient rejeté lui-même après la bataille"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Il pleure la mort de ses fils Dale, Blurd, Maric et Matthos, et craint celle de Devan.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Lors de la bataille de la Néra, le feu grégeois a embrasé sa flotte ; il a plongé sous la chaîne et failli se noyer avant d'échouer sur l'écueil.",
+   "quote": "il avala une furieuse goulée d'air et plongea à grands coups de pied vers le fond"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Ancien contrebandier élevé à la chevalerie, il a perdu les phalanges que Stannis lui avait coupées et la bourse où il les gardait.",
+   "quote": "les restes des quatre doigts dont son roi l'avait amputé, juste avant de l'élever à la chevalerie"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il ne sait pas lire.",
+   "quote": "Un nom était peint sur le flanc, mais Davos ne savait pas lire."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "relation",
+   "text": "Il blâme Mélisandre pour le feu, tout en s'accusant d'avoir laissé brûler les Sept sans intervenir.",
+   "quote": "C'est elle qui vous a brûlés, la femme rouge, Mélisandre, elle !"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Il appelle le navire et déclare servir Stannis ; l'équipage répond qu'il le sert aussi.",
+   "quote": "Stannis ! répondit-il à pleine voix."
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Femme rouge au visage en cœur, aux yeux rouges et aux cheveux cuivrés, venue d'Asshaï à Peyredragon gagner la reine Selyse puis Stannis à son dieu R'hllor.",
+   "quote": "venue d'Asshaï, à l'est, venue à Peyredragon gagner à son dieu étranger la reine Selyse"
+  },
+  {
+   "subject": "melisandre",
+   "type": "rumeur",
+   "text": "Selon Davos, elle a livré au feu les statues des Sept de Peyredragon et le bois sacré d'Accalmie, et Davos l'a conduite à Accalmie pour y mettre bas un rejeton d'ombre.",
+   "quote": "pour y mettre bas son rejeton d'ombre au plus noir de la nuit"
+  },
+  {
+   "subject": "cressen",
+   "type": "rumeur",
+   "text": "Selon Davos, le vieux mestre Cressen a été tué par Mélisandre.",
+   "quote": "quand elle a tué le vieux mestre Cressen"
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Il a fait arborer à ses bannières le cœur ardent de R'hllor et fait brûler les Sept de Peyredragon sur les instances de Mélisandre.",
+   "quote": "jusqu'à affubler ses bannières du cœur ardent"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Davos comprend qu'il est vivant d'après l'équipage qui le sert.",
+   "quote": "Stannis est vivant"
+  },
+  {
+   "subject": "selyse",
+   "type": "statut",
+   "text": "Elle a été gagnée au dieu de Mélisandre.",
+   "quote": "gagner à son dieu étranger la reine Selyse et sa clique"
+  },
+  {
+   "subject": "sladhor-saan",
+   "type": "événement",
+   "text": "Sa galère zébrée de Lys recueille Davos sur l'écueil.",
+   "quote": "Originaire de Lys, elle appartenait à Sladhor Saan."
+  },
+  {
+   "subject": "dale",
+   "type": "statut",
+   "text": "Fils aîné de Davos, il commandait la Lady Maria et espérait un enfant de sa femme.",
+   "quote": "Jamais Dale ne donnerait à sa femme l'enfant qu'ils appelaient de tous leurs vœux"
+  },
+  {
+   "subject": "blurd",
+   "type": "statut",
+   "text": "Fils de Davos, il commandait un navire ; ses maîtresses de Villevieille, Braavos et Port-Réal le pleureront.",
+   "quote": "Blurd, bientôt le pleureraient ses maîtresses"
+  },
+  {
+   "subject": "maric",
+   "type": "statut",
+   "text": "Troisième fils de Davos, maître de nage sur La Fureur.",
+   "quote": "son troisième-né, Maric, était maître de nage sur La Fureur"
+  },
+  {
+   "subject": "matthos",
+   "type": "statut",
+   "text": "Cadet de Davos, son second à bord de la Botha noire ; il rêvait de commander son propre bateau.",
+   "quote": "Jamais Matthos ne commanderait, comme il en rêvait, son propre bateau."
+  },
+  {
+   "subject": "devan",
+   "type": "rumeur",
+   "text": "Davos craint que Devan soit mort lui aussi.",
+   "quote": "Devan aussi, peut-être"
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Stannis a fait orner ses bannières du cœur ardent de R'hllor.", "quote": "jusqu'à affubler ses bannières du cœur ardent"}
+  {
+   "id": "baratheon",
+   "fact": "Stannis a fait orner ses bannières du cœur ardent de R'hllor.",
+   "quote": "jusqu'à affubler ses bannières du cœur ardent"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Davos croit entendre la Mère répondre dans le bruit des vagues qu'il a appelé le feu et brûlé les siens.", "quote": "Vous avez appelé le feu, chuchotait-elle d'une voix aussi faible que le bruit des vagues dans les coquillages"}
+  {
+   "text": "Davos croit entendre la Mère répondre dans le bruit des vagues qu'il a appelé le feu et brûlé les siens.",
+   "quote": "Vous avez appelé le feu, chuchotait-elle d'une voix aussi faible que le bruit des vagues dans les coquillages"
+  }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "dale",
+   "text": "Dale est le fils aîné de Davos.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "blurd",
+   "text": "Blurd est un fils de Davos.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "maric",
+   "text": "Maric est le troisième fils de Davos.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "matthos",
+   "text": "Matthos est le cadet de Davos.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "devan",
+   "text": "Devan est un fils de Davos.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  }
+ ]
 }

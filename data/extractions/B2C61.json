@@ -7,48 +7,216 @@
  "summary_short": "Tyrion mène la sortie contre les hommes de Stannis débarqués devant la porte du Roi, puis combat sur un pont d'épaves jeté sur la Néra. Ser Mandon Moore tente de le tuer et Tyrion, blessé au visage, est secouru par une voix qui ressemble à celle de Pod.",
  "summary": "Tyrion sort avec ses hommes par la poterne, en formation de coin, flanqué de ser Mandon Moore et de son écuyer Podrick Payne. Ils chargent les soldats qui manœuvrent un bélier contre la porte du Roi et les mettent en fuite. Les soldats crient « Port-Réal ! », puis « Bout-d'Homme ! » en le voyant. Tyrion gagne la porte de la Gadoue avec ser Mandon, puis combat dans l'ivresse du carnage ; il reçoit la reddition d'un chevalier amputé, tandis que ser Balon Swann le rejoint. Des centaines d'hommes de Stannis traversent la Néra sur un pont d'épaves, que les navires sabordés par Tyrion ont involontairement formé. Il charge sur la jetée, perd sa monture, puis combat sur les ponts, protégé par Balon Swann et Mandon Moore. Quand les épaves se disloquent, il se retrouve à demi noyé, une flèche dans l'épaule. Ser Mandon feint de lui tendre la main, le frappe au visage, puis lève son épée pour l'achever, mais une secousse du navire le jette à l'eau. Tyrion, à demi conscient, entend une voix de garçon qui lui dit de ne pas bouger.",
  "locations": [
-  {"place_id": "porte-du-roi", "name": "porte du Roi", "role": "principal", "precision": "exacte", "quote": "Droit devant se profila l’énorme silhouette de la porte du Roi"},
-  {"place_id": "porte-de-la-gadoue", "name": "porte de la Gadoue", "role": "destination", "precision": "exacte", "quote": "A la porte de la Gadoue ! » ordonna-t-il."},
-  {"place_id": "nera", "name": "la Néra", "role": "principal", "precision": "exacte", "quote": "La Néra roulait toujours ses flots noirs et puissants sous sa couverture de flammes et de sang."},
-  {"place_id": "lices-de-port-real", "name": "les lices", "role": "mentionné", "precision": "zone", "quote": "trois galères échouées près des lices"},
-  {"place_id": "donjon-rouge", "name": "Donjon Rouge", "role": "mentionné", "precision": "exacte", "quote": "la silhouette du Donjon Rouge crachant le feu"}
+  {
+   "place_id": "porte-du-roi",
+   "name": "porte du Roi",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Droit devant se profila l’énorme silhouette de la porte du Roi"
+  },
+  {
+   "place_id": "porte-de-la-gadoue",
+   "name": "porte de la Gadoue",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "A la porte de la Gadoue ! » ordonna-t-il."
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "La Néra roulait toujours ses flots noirs et puissants sous sa couverture de flammes et de sang."
+  },
+  {
+   "place_id": "lices-de-port-real",
+   "name": "les lices",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "trois galères échouées près des lices"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "Donjon Rouge",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "la silhouette du Donjon Rouge crachant le feu"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "porte-du-roi", "to": "nera", "note": "Tyrion charge de la porte du Roi vers les rives de la Néra, où il combat sur un pont d'épaves."},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "porte-du-roi",
+  "to": "nera",
+  "note": "Tyrion charge de la porte du Roi vers les rives de la Néra, où il combat sur un pont d'épaves."
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion", "present": true, "role": "POV, mène la sortie"},
-  {"id": "mandon-moore", "name": "ser Mandon Moore", "present": true, "role": "porte l'étendard du roi, puis tente de tuer Tyrion"},
-  {"id": "podrick-payne", "name": "Podrick Payne", "present": true, "role": "écuyer de Tyrion"},
-  {"id": "balon-swann", "name": "ser Balon Swann", "present": true, "role": "se joint à Tyrion, protège son flanc"},
-  {"id": "chevalier-manchot", "name": "le chevalier qui se rend", "present": true, "role": "chevalier de Stannis amputé d'une main"},
-  {"id": "shagga", "name": "Shagga", "present": false, "role": "évoqué en pensée par Tyrion"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": false, "role": "frère de Tyrion, évoqué"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "évoqué, craint les flammes"},
-  {"id": "lancel", "name": "Lancel", "present": false, "role": "défenseur probable de la rive"},
-  {"id": "hommes-de-stannis", "name": "les hommes de Stannis", "present": true, "role": "assaillants débarqués", "kind": "groupe"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": true,
+   "role": "POV, mène la sortie"
+  },
+  {
+   "id": "mandon-moore",
+   "name": "ser Mandon Moore",
+   "present": true,
+   "role": "porte l'étendard du roi, puis tente de tuer Tyrion"
+  },
+  {
+   "id": "podrick-payne",
+   "name": "Podrick Payne",
+   "present": true,
+   "role": "écuyer de Tyrion"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": true,
+   "role": "se joint à Tyrion, protège son flanc"
+  },
+  {
+   "id": "chevalier-manchot",
+   "name": "le chevalier qui se rend",
+   "present": true,
+   "role": "chevalier de Stannis amputé d'une main"
+  },
+  {
+   "id": "shagga",
+   "name": "Shagga",
+   "present": false,
+   "role": "évoqué en pensée par Tyrion"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": false,
+   "role": "frère de Tyrion, évoqué"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "évoqué, craint les flammes"
+  },
+  {
+   "id": "lancel",
+   "name": "Lancel",
+   "present": false,
+   "role": "défenseur probable de la rive"
+  },
+  {
+   "id": "hommes-de-stannis",
+   "name": "les hommes de Stannis",
+   "present": true,
+   "role": "assaillants débarqués",
+   "kind": "groupe"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il mène la sortie par la poterne en formation de coin, hache à la main, contre ceux qui attaquent la porte du Roi, qu'ils mettent en fuite.", "quote": "Tyrion brandit sa hache et beugla : « Port-Réal ! »"},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Ses hommes crient son surnom, « Bout-d'Homme », après qu'il a tué en pleine mêlée.", "quote": "« Bout-d’Homme ! Bout-d’Homme ! »"},
-  {"subject": "tyrion-lannister", "type": "trait", "text": "Il éprouve la fièvre de la bataille décrite par Jaime et se sent saoul de carnage, jusqu'à rire.", "quote": "La fièvre de la bataille. Jaime avait eu beau l’en entretenir maintes fois"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il comprend que les navires qu'il a fait saborder dans les bassins forment un pont d'épaves, sur lequel des centaines d'hommes de Stannis traversent la rivière.", "quote": "Un sacré pont, que nous leur avons fabriqué"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Il charge sur la jetée, perd sa monture, tue son cheval blessé à la dague et combat sur les ponts d'épaves ; une flèche se loge dans son épaule.", "quote": "l’une se logea au défaut de la spallière et du pectoral"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Alors que l'épave se disloque, ser Mandon lui tend la main gauche puis le frappe de son épée sous les yeux ; Tyrion échappe de justesse à la mort quand un choc jette ser Mandon à l'eau.", "quote": "La pointe l’atteignit juste sous les yeux"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Gravement blessé, il croit entendre Jaime et reconnaît ensuite une voix de garçon, qui ressemble à celle de Pod.", "quote": "Une voix de gosse, c’est insensé, songea Tyrion."},
-  {"subject": "mandon-moore", "type": "trait", "text": "Il chevauche un destrier noir caparaçonné de blanc, porte l'écu de neige de la Garde et l'étendard écarlate et or de Joffrey ; il combat avec une efficacité redoutable.", "quote": "ser Mandon ne fut guère qu’un éclair neigeux et soyeux de mort"},
-  {"subject": "mandon-moore", "type": "événement", "text": "Il tente d'abord de tuer Tyrion en feignant de le sauver, puis de l'achever sur le pont ; une secousse l'envoie à l'eau.", "quote": "Ser Mandon lui poussa la pointe de son épée au creux de la gorge"},
-  {"subject": "podrick-payne", "type": "statut", "text": "Il refuse de rentrer, affirmant être l'écuyer de Tyrion, et se bat à ses côtés avant de disparaître dans la mêlée.", "quote": "Je suis votre écuyer, messire."},
-  {"subject": "balon-swann", "type": "événement", "text": "Couvert de suie et de sang, il rejoint Tyrion avec ses gens, montre à Tyrion le pont d'épaves ; son cheval est tué par une pique et il combat à pied près de lui.", "quote": "Ser Balon Swann était de pied en cap maculé de caillots, barbouillé de suie."},
-  {"subject": "chevalier-manchot", "type": "événement", "text": "Un chevalier ennemi se rend à Tyrion en lui tendant son gantelet, qui contient encore sa main ; Tyrion le rejette, écœuré.", "quote": "Le gantelet remis par le chevalier contenait encore sa main."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Tyrion comprend mieux la terreur du Limier face aux flammes.", "quote": "pas étonnant, la trouille du Limier"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il mène la sortie par la poterne en formation de coin, hache à la main, contre ceux qui attaquent la porte du Roi, qu'ils mettent en fuite.",
+   "quote": "Tyrion brandit sa hache et beugla : « Port-Réal ! »"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Ses hommes crient son surnom, « Bout-d'Homme », après qu'il a tué en pleine mêlée.",
+   "quote": "« Bout-d’Homme ! Bout-d’Homme ! »"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "trait",
+   "text": "Il éprouve la fièvre de la bataille décrite par Jaime et se sent saoul de carnage, jusqu'à rire.",
+   "quote": "La fièvre de la bataille. Jaime avait eu beau l’en entretenir maintes fois"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il comprend que les navires qu'il a fait saborder dans les bassins forment un pont d'épaves, sur lequel des centaines d'hommes de Stannis traversent la rivière.",
+   "quote": "Un sacré pont, que nous leur avons fabriqué"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Il charge sur la jetée, perd sa monture, tue son cheval blessé à la dague et combat sur les ponts d'épaves ; une flèche se loge dans son épaule.",
+   "quote": "l’une se logea au défaut de la spallière et du pectoral"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Alors que l'épave se disloque, ser Mandon lui tend la main gauche puis le frappe de son épée sous les yeux ; Tyrion échappe de justesse à la mort quand un choc jette ser Mandon à l'eau.",
+   "quote": "La pointe l’atteignit juste sous les yeux"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Gravement blessé, il croit entendre Jaime et reconnaît ensuite une voix de garçon, qui ressemble à celle de Pod.",
+   "quote": "Une voix de gosse, c’est insensé, songea Tyrion."
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "trait",
+   "text": "Il chevauche un destrier noir caparaçonné de blanc, porte l'écu de neige de la Garde et l'étendard écarlate et or de Joffrey ; il combat avec une efficacité redoutable.",
+   "quote": "ser Mandon ne fut guère qu’un éclair neigeux et soyeux de mort"
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "événement",
+   "text": "Il tente d'abord de tuer Tyrion en feignant de le sauver, puis de l'achever sur le pont ; une secousse l'envoie à l'eau.",
+   "quote": "Ser Mandon lui poussa la pointe de son épée au creux de la gorge"
+  },
+  {
+   "subject": "podrick-payne",
+   "type": "statut",
+   "text": "Il refuse de rentrer, affirmant être l'écuyer de Tyrion, et se bat à ses côtés avant de disparaître dans la mêlée.",
+   "quote": "Je suis votre écuyer, messire."
+  },
+  {
+   "subject": "balon-swann",
+   "type": "événement",
+   "text": "Couvert de suie et de sang, il rejoint Tyrion avec ses gens, montre à Tyrion le pont d'épaves ; son cheval est tué par une pique et il combat à pied près de lui.",
+   "quote": "Ser Balon Swann était de pied en cap maculé de caillots, barbouillé de suie."
+  },
+  {
+   "subject": "chevalier-manchot",
+   "type": "événement",
+   "text": "Un chevalier ennemi se rend à Tyrion en lui tendant son gantelet, qui contient encore sa main ; Tyrion le rejette, écœuré.",
+   "quote": "Le gantelet remis par le chevalier contenait encore sa main."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Tyrion comprend mieux la terreur du Limier face aux flammes.",
+   "quote": "pas étonnant, la trouille du Limier"
+  }
  ],
  "houses": [
-  {"id": "swann", "fact": "Les cygnes noirs et blancs de la maison de ser Balon Swann ornent le caparaçon de son destrier.", "quote": "les cygnes noirs et blancs de sa maison frappaient le caparaçon de son destrier"},
-  {"id": "florent", "fact": "Un renard dissimulé sous des guirlandes est le blason d'un chevalier ennemi, que Tyrion croit être un Florent.", "quote": "épiait un renard dissimulé sous des guirlandes"},
-  {"id": "velaryon", "fact": "Des piques Velaryon combattent parmi les troupes de Stannis sur les ponts d'épaves.", "quote": "Cernés par des piques Velaryon"},
-  {"id": "celtigar", "fact": "Le crabe rouge est l'emblème d'une pique ennemie, d'après Tyrion celui de Celtigar.", "quote": "Une pique arborant le crabe rouge Celtigar"}
+  {
+   "id": "swann",
+   "fact": "Les cygnes noirs et blancs de la maison de ser Balon Swann ornent le caparaçon de son destrier.",
+   "quote": "les cygnes noirs et blancs de sa maison frappaient le caparaçon de son destrier"
+  },
+  {
+   "id": "florent",
+   "fact": "Un renard dissimulé sous des guirlandes est le blason d'un chevalier ennemi, que Tyrion croit être un Florent.",
+   "quote": "épiait un renard dissimulé sous des guirlandes"
+  },
+  {
+   "id": "velaryon",
+   "fact": "Des piques Velaryon combattent parmi les troupes de Stannis sur les ponts d'épaves.",
+   "quote": "Cernés par des piques Velaryon"
+  },
+  {
+   "id": "celtigar",
+   "fact": "Le crabe rouge est l'emblème d'une pique ennemie, d'après Tyrion celui de Celtigar.",
+   "quote": "Une pique arborant le crabe rouge Celtigar"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": []
 }

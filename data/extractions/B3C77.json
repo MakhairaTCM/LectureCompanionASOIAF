@@ -7,97 +7,551 @@
  "summary_short": "Jaime délivre Tyrion de sa cellule et lui avoue la vérité sur Tysha. Guidé par Varys dans les souterrains, Tyrion monte jusqu'à la chambre de son père, y trouve Shae, puis tue lord Tywin d'un carreau d'arbalète.",
  "summary": "Tyrion, qui attend la mort dans sa cellule, voit entrer Jaime, amputé de la main droite, qui vient le sauver. Jaime lui annonce qu'il doit être exécuté le lendemain sur les anciennes lices, et que Varys l'attend pour le conduire jusqu'à la rivière et à une galère. Il avoue alors que Tysha n'était pas une prostituée et qu'il a menti sur l'ordre de leur père ; Tyrion le gifle de toutes ses forces. Jaime lui demande s'il a tué Joffrey, et Tyrion lui répond oui, en l'insultant, ainsi que Cersei. Varys, déguisé en septon, mène Tyrion à travers les étages de geôles de Maegor puis les souterrains, et lui dit n'avoir trouvé aucune trace de Sansa ni de ser Dontos. Dans une rotonde sous la tour de la Main, Tyrion renonce à fuir et escalade deux cent trente barreaux jusqu'à l'ancienne chambre qui est désormais celle de son père. En chemin, il entend deux gardes de Tywin, Lum et Lester, parier sur sa mort. Il trouve Shae dans le lit de lord Tywin, nue, la chaîne de mains d'or au cou, et l'étrangle avec cette chaîne. Il prend l'arbalète de son père et le surprend dans la garde-robe ; Tywin nie devoir l'exécuter et ne se souvient de Tysha que comme d'une prostituée. Tyrion tire alors sur lui, et Tywin meurt sur place.",
  "locations": [
-  {"place_id": "culs-de-basse-fosse", "name": "les geôles du château", "role": "principal", "precision": "zone", "quote": "Maegor le Cruel avait exigé quatre étages de geôles pour son château"},
-  {"place_id": "souterrains-du-donjon-rouge", "name": "les tunnels", "role": "principal", "precision": "zone", "quote": "Ces tunnels foisonnent de pièges, pour l'imprudent."},
-  {"place_id": "rotonde-sous-la-tour-de-la-main", "name": "la rotonde", "role": "principal", "precision": "exacte", "quote": "Ils pénétrèrent dans une petite pièce ronde."},
-  {"place_id": "tour-de-la-main", "name": "la tour de la Main", "role": "mentionné", "precision": "exacte", "quote": "Nous nous trouvons sous la tour de la Main."},
-  {"place_id": "chambre-de-tywin", "name": "la chambre à coucher de lord Tywin", "role": "destination", "precision": "exacte", "quote": "Chambre à coucher, présentement, de votre seigneur père."},
-  {"place_id": "garde-robe-de-tywin", "name": "la garde-robe", "role": "principal", "precision": "exacte", "quote": "dans la pénombre de l'échauguette aux goguenots"},
-  {"place_id": "egouts-de-port-real", "name": "les égouts", "role": "mentionné", "precision": "zone", "quote": "Tu descendras dans les égouts"},
-  {"place_id": "lices-de-port-real", "name": "les anciennes lices", "role": "mentionné", "precision": "exacte", "quote": "en plein air, sur les anciennes lices."},
-  {"place_id": "marches-serpentines", "name": "les marches serpentines", "role": "souvenir", "precision": "exacte", "quote": "dans les marches serpentines"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "Je n'ai pas trouvé trace de lady Sansa dans tout Port-Réal"},
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "souvenir", "precision": "exacte", "quote": "j'ai franchi les portes du Donjon Rouge"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "souvenir", "precision": "exacte", "quote": "mon cachot de Vivesaigues"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "souvenir", "precision": "exacte", "quote": "J'ai laissé une main à Harrenhal."},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "un Lannister de Castral Roc"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "mentionné", "precision": "exacte", "quote": "J'ai plus que jamais l'intention de t'expédier au Mur"}
+  {
+   "place_id": "culs-de-basse-fosse",
+   "name": "les geôles du château",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Maegor le Cruel avait exigé quatre étages de geôles pour son château"
+  },
+  {
+   "place_id": "souterrains-du-donjon-rouge",
+   "name": "les tunnels",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Ces tunnels foisonnent de pièges, pour l'imprudent."
+  },
+  {
+   "place_id": "rotonde-sous-la-tour-de-la-main",
+   "name": "la rotonde",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Ils pénétrèrent dans une petite pièce ronde."
+  },
+  {
+   "place_id": "tour-de-la-main",
+   "name": "la tour de la Main",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Nous nous trouvons sous la tour de la Main."
+  },
+  {
+   "place_id": "chambre-de-tywin",
+   "name": "la chambre à coucher de lord Tywin",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Chambre à coucher, présentement, de votre seigneur père."
+  },
+  {
+   "place_id": "garde-robe-de-tywin",
+   "name": "la garde-robe",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "dans la pénombre de l'échauguette aux goguenots"
+  },
+  {
+   "place_id": "egouts-de-port-real",
+   "name": "les égouts",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Tu descendras dans les égouts"
+  },
+  {
+   "place_id": "lices-de-port-real",
+   "name": "les anciennes lices",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "en plein air, sur les anciennes lices."
+  },
+  {
+   "place_id": "marches-serpentines",
+   "name": "les marches serpentines",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "dans les marches serpentines"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Je n'ai pas trouvé trace de lady Sansa dans tout Port-Réal"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "j'ai franchi les portes du Donjon Rouge"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "mon cachot de Vivesaigues"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "J'ai laissé une main à Harrenhal."
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "un Lannister de Castral Roc"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "J'ai plus que jamais l'intention de t'expédier au Mur"
+  }
  ],
- "movement": {"character": "tyrion-lannister", "from": "culs-de-basse-fosse", "to": "chambre-de-tywin", "note": "Tyrion quitte sa cellule, traverse les geôles et les tunnels avec Varys, puis monte seul l'échelle qui mène à la chambre de son père."},
+ "movement": {
+  "character": "tyrion-lannister",
+  "from": "culs-de-basse-fosse",
+  "to": "chambre-de-tywin",
+  "note": "Tyrion quitte sa cellule, traverse les geôles et les tunnels avec Varys, puis monte seul l'échelle qui mène à la chambre de son père."
+ },
  "characters": [
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": true, "role": "POV, prisonnier évadé"},
-  {"id": "jaime-lannister", "name": "Jaime", "present": true, "role": "frère de Tyrion, libérateur"},
-  {"id": "geolier-endormi", "name": "le geôlier", "present": true, "role": "geôlier endormi"},
-  {"id": "varys", "name": "Varys", "present": true, "role": "eunuque, déguisé en septon"},
-  {"id": "lum", "name": "Lum", "present": false, "role": "garde de Tywin, entendu"},
-  {"id": "lester", "name": "Lester", "present": false, "role": "garde de Tywin, entendu"},
-  {"id": "shae", "name": "Shae", "present": true, "role": "dans le lit de Tywin"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": true, "role": "Main du roi, père de Tyrion"},
-  {"id": "tysha", "name": "Tysha", "present": false, "role": "première épouse de Tyrion, évoquée"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": false, "role": "évoquée"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi mort, évoqué"},
-  {"id": "sansa-stark", "name": "lady Sansa", "present": false, "role": "épouse de Tyrion, disparue"},
-  {"id": "dontos", "name": "ser Dontos Hollard", "present": false, "role": "disparu avec Sansa"},
-  {"id": "maegor-le-cruel", "name": "Maegor le Cruel", "present": false, "role": "ancien roi, évoqué"},
-  {"id": "eddard-stark", "name": "Eddard Stark", "present": false, "role": "ancien prisonnier du château, évoqué"},
-  {"id": "ilyn-payne", "name": "ser Ilyn Payne", "present": false, "role": "bourreau possible, évoqué"},
-  {"id": "braves-compaings", "name": "les Braves Compaings", "present": false, "role": "évoqués"},
-  {"id": "sans-visage", "name": "les Sans-Visage", "present": false, "role": "évoqués"},
-  {"id": "lancel", "name": "Lancel", "present": false, "role": "évoqué"},
-  {"id": "osmund-potaunoir", "name": "Osmund Potaunoir", "present": false, "role": "évoqué"},
-  {"id": "lunarion", "name": "Lunarion", "present": false, "role": "évoqué"},
-  {"id": "lord-tyrell", "name": "lord Tyrell", "present": false, "role": "dont le consentement est requis, évoqué"}
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": true,
+   "role": "POV, prisonnier évadé"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "frère de Tyrion, libérateur"
+  },
+  {
+   "id": "geolier-endormi",
+   "name": "le geôlier",
+   "present": true,
+   "role": "geôlier endormi"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": true,
+   "role": "eunuque, déguisé en septon"
+  },
+  {
+   "id": "lum",
+   "name": "Lum",
+   "present": false,
+   "role": "garde de Tywin, entendu"
+  },
+  {
+   "id": "lester",
+   "name": "Lester",
+   "present": false,
+   "role": "garde de Tywin, entendu"
+  },
+  {
+   "id": "shae",
+   "name": "Shae",
+   "present": true,
+   "role": "dans le lit de Tywin"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": true,
+   "role": "Main du roi, père de Tyrion"
+  },
+  {
+   "id": "tysha",
+   "name": "Tysha",
+   "present": false,
+   "role": "première épouse de Tyrion, évoquée"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "évoquée"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi mort, évoqué"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "lady Sansa",
+   "present": false,
+   "role": "épouse de Tyrion, disparue"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos Hollard",
+   "present": false,
+   "role": "disparu avec Sansa"
+  },
+  {
+   "id": "maegor-le-cruel",
+   "name": "Maegor le Cruel",
+   "present": false,
+   "role": "ancien roi, évoqué"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "ancien prisonnier du château, évoqué"
+  },
+  {
+   "id": "ilyn-payne",
+   "name": "ser Ilyn Payne",
+   "present": false,
+   "role": "bourreau possible, évoqué"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": false,
+   "role": "évoqués"
+  },
+  {
+   "id": "sans-visage",
+   "name": "les Sans-Visage",
+   "present": false,
+   "role": "évoqués"
+  },
+  {
+   "id": "lancel",
+   "name": "Lancel",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "Osmund Potaunoir",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "lunarion",
+   "name": "Lunarion",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "lord-tyrell",
+   "name": "lord Tyrell",
+   "present": false,
+   "role": "dont le consentement est requis, évoqué"
+  }
  ],
  "facts": [
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Tyrion est libéré de sa cellule par Jaime, à trois heures du matin, tandis que la ville dort.", "quote": "Il est trois heures du matin."},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Jaime, Tyrion doit être exécuté le lendemain en plein air, sur les anciennes lices.", "quote": "Tu dois être raccourci demain, en plein air, sur les anciennes lices."},
-  {"subject": "tyrion-lannister", "type": "statut", "text": "Tyrion était gardé dans les cellules noires du troisième étage, comme Eddard Stark avant lui.", "quote": "C'est là que vous étiez gardé, tout comme Eddard Stark avant vous."},
-  {"subject": "tyrion-lannister", "type": "relation", "text": "Tyrion parle de Sansa comme de son épouse et demande à Varys où elle se trouve.", "quote": "où se trouve mon innocente vierge d'épouse"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Tyrion donne une gifle à Jaime, qui s'étale sur le dos, après l'aveu sur Tysha.", "quote": "Il le frappa."},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Tyrion escalade l'échelle de deux cent trente barreaux jusqu'au tunnel qui mène à la chambre de son père.", "quote": "Deux cent trente barreaux"},
-  {"subject": "tyrion-lannister", "type": "événement", "text": "Tyrion s'empare de la dague de lord Tywin, puis de son arbalète et d'un carquois, qu'il bande avant de sortir.", "quote": "rafla sur la table de chevet la dague de lord Tywin"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Tyrion déclare à Tywin qu'il est sa miniature, et non pas un autre.", "quote": "Je crois bien, moi, que je suis votre miniature."},
-  {"subject": "jaime-lannister", "type": "trait", "text": "Jaime a maigri, s'est coupé les cheveux très court et a perdu une main à Harrenhal.", "quote": "J'ai laissé une main à Harrenhal."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Jaime vient délivrer Tyrion et lui dit qu'il avait une dette envers lui.", "quote": "Je viens te sauver."},
-  {"subject": "jaime-lannister", "type": "événement", "text": "Jaime avoue à Tyrion avoir menti, sur l'ordre de Tywin, en lui disant qu'il avait acheté Tysha.", "quote": "Jamais je ne l'avais achetée pour toi."},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Tyrion dit à Jaime que lui, Cersei et Tywin ont mérité bien pire que la gifle.", "quote": "Oh, tu as mérité beaucoup mieux que ça, Jaime."},
-  {"subject": "tysha", "type": "rumeur", "text": "Selon Jaime, Tysha n'était pas une prostituée mais une fille de métayer, croisée par hasard sur la route.", "quote": "Une fille de métayer, croisée par hasard sur la route."},
-  {"subject": "tysha", "type": "relation", "text": "Tysha avait épousé Tyrion ; selon Jaime, Tywin disait qu'elle ne voulait que son or.", "quote": "Pour ton or, a dit Père."},
-  {"subject": "tysha", "type": "rumeur", "text": "Selon Tywin, Tysha avait été royalement payée pour sa journée de travail, puis renvoyée par son intendant, il ne sait où.", "quote": "on lui avait royalement payé sa journée de travail"},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Tyrion rappelle que Tywin a livré Tysha à ses gardes et l'a forcé à regarder.", "quote": "Il l'a livrée à ses gardes."},
-  {"subject": "tywin-lannister", "type": "trait", "text": "Tywin se montre sans peur face à Tyrion armé ; il est trouvé sur son siège dans la garde-robe, la robe de chambre relevée.", "quote": "S'il avait la trouille, il n'en laissait strictement rien paraître."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Tywin devine que l'eunuque a libéré Tyrion et déclare qu'il le paiera de sa tête.", "quote": "Il me le paiera de sa tête."},
-  {"subject": "tywin-lannister", "type": "rumeur", "text": "Tywin affirme que Tyrion ne doit pas être exécuté et qu'il compte l'envoyer au Mur, après le consentement de lord Tyrell.", "quote": "Tu ne dois pas être exécuté, si c'est cela que tu redoutes."},
-  {"subject": "tywin-lannister", "type": "relation", "text": "Tywin dit que le départ de Tyrion au Mur dépend du consentement de lord Tyrell.", "quote": "il me fallait d'abord obtenir le consentement de lord Tyrell"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Tywin déclare n'avoir jamais cherché à savoir ce qu'était devenue Tysha.", "quote": "Je n'ai jamais eu la curiosité de m'en enquérir."},
-  {"subject": "tywin-lannister", "type": "événement", "text": "Tyrion lui tire un carreau d'arbalète au-dessus de l'aine ; Tywin s'assoit en grognant et saigne.", "quote": "Le carreau le frappa au-dessus de l'aine"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Tywin meurt sur place, sur le siège de la garde-robe.", "quote": "la mort venait de lui relâcher les boyaux"},
-  {"subject": "tywin-lannister", "type": "trait", "text": "Le texte note que la plaisanterie sur l'or de Tywin était une calomnie.", "quote": "Lord Tywin Lannister, tout compte fait, ne chiait point d'or."},
-  {"subject": "joffrey", "type": "rumeur", "text": "Selon Tyrion, Joffrey avait volé un poignard à son père et l'avait remis à un tueur à gages pour égorger Brandon Stark.", "quote": "Il avait volé un poignard à son père"},
-  {"subject": "joffrey", "type": "rumeur", "text": "Tyrion déclare à Jaime avoir tué Joffrey, après avoir refusé de répondre d'abord et l'avoir insulté.", "quote": "Oui, j'ai tué ton ignoble fils."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Tyrion accuse Cersei d'avoir couché avec Lancel, Osmund Potaunoir et probablement Lunarion.", "quote": "elle s'est baisé Lancel et Osmund Potaunoir et probablement Lunarion"},
-  {"subject": "varys", "type": "trait", "text": "Varys attend dans l'escalier déguisé en septon, en robe brune mitée, la coule sur son visage.", "quote": "nippé d'une robe brune mangée aux mites"},
-  {"subject": "varys", "type": "événement", "text": "Selon Jaime, Varys a drogué le vin des geôliers pour les endormir sans les tuer.", "quote": "L'eunuque a sucré leur pinard au bonsomme, mais pas assez pour les tuer."},
-  {"subject": "varys", "type": "statut", "text": "Selon Jaime, Varys a des agents dans les cités libres qui veilleront à ce que Tyrion ne manque pas de fonds.", "quote": "Varys a des agents dans les cités libres"},
-  {"subject": "varys", "type": "rumeur", "text": "Varys dit n'être pas venu pendant le procès parce que la reine le faisait surveiller nuit et jour.", "quote": "La reine me faisait surveiller nuit et jour."},
-  {"subject": "varys", "type": "rumeur", "text": "Varys dit n'avoir trouvé aucune trace de Sansa dans tout Port-Réal.", "quote": "Je n'ai pas trouvé trace de lady Sansa dans tout Port-Réal"},
-  {"subject": "dontos", "type": "rumeur", "text": "Selon Varys, ser Dontos Hollard n'a pas reparu et on l'a vu avec Sansa dans les marches serpentines la nuit de sa disparition.", "quote": "On les a vus ensemble dans les marches serpentines"},
-  {"subject": "maegor-le-cruel", "type": "événement", "text": "Selon Varys, Maegor le Cruel a fait construire quatre étages de geôles, dont le dernier servait de chambres de torture.", "quote": "Maegor le Cruel avait exigé quatre étages de geôles pour son château"},
-  {"subject": "shae", "type": "relation", "text": "Tyrion reconnaît dans la rotonde l'endroit dont Shae lui avait parlé, la première fois que Varys l'avait menée dans son lit.", "quote": "C'est l'endroit dont m'a parlé Shae"},
-  {"subject": "shae", "type": "statut", "text": "Shae est nue dans le lit de lord Tywin, ne portant que la chaîne de mains d'or autour du cou.", "quote": "Elle était entièrement nue, mis à part la chaîne qui ornait son cou."},
-  {"subject": "shae", "type": "rumeur", "text": "Shae dit à Tyrion qu'elle n'avait jamais voulu dire ce qu'elle avait dit et que la reine l'y avait forcée.", "quote": "c'est la reine qui m'a forcée"},
-  {"subject": "shae", "type": "événement", "text": "Tyrion étrangle Shae avec la chaîne de mains d'or de Tywin, après qu'elle lui a dit avoir pris plus de plaisir avec lui qu'avec tout au monde.", "quote": "Les maillons se resserrèrent et s'enfoncèrent dans la chair du cou."},
-  {"subject": "lum", "type": "statut", "text": "Lum est un garde de Tywin ; il prédit que Tyrion pleurera et suppliera.", "quote": "Va chialer comme une gonzesse et gueuler grâce, tu verras"},
-  {"subject": "lester", "type": "statut", "text": "Lester, garde de Tywin, parie ses bottes neuves que Tyrion se montrera brave face à la hache.", "quote": "brave comme un lion, Lannister oblige"},
-  {"subject": "geolier-endormi", "type": "statut", "text": "Le geôlier de Tyrion est endormi, ainsi que les trois autres gardes.", "quote": "Endormi. Les trois autres aussi."},
-  {"subject": "braves-compaings", "type": "relation", "text": "Selon Jaime, c'est Tywin qui a fait traverser le détroit aux Braves Compaings.", "quote": "L'une des plus brillantes idées de notre père, que de faire traverser le détroit aux Braves Compaings."},
-  {"subject": "ilyn-payne", "type": "rumeur", "text": "Tyrion imagine qu'il pourrait être décapité par ser Ilyn Payne.", "quote": "par ser Ilyn Payne"}
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion est libéré de sa cellule par Jaime, à trois heures du matin, tandis que la ville dort.",
+   "quote": "Il est trois heures du matin."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Jaime, Tyrion doit être exécuté le lendemain en plein air, sur les anciennes lices.",
+   "quote": "Tu dois être raccourci demain, en plein air, sur les anciennes lices."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "statut",
+   "text": "Tyrion était gardé dans les cellules noires du troisième étage, comme Eddard Stark avant lui.",
+   "quote": "C'est là que vous étiez gardé, tout comme Eddard Stark avant vous."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "relation",
+   "text": "Tyrion parle de Sansa comme de son épouse et demande à Varys où elle se trouve.",
+   "quote": "où se trouve mon innocente vierge d'épouse"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion donne une gifle à Jaime, qui s'étale sur le dos, après l'aveu sur Tysha.",
+   "quote": "Il le frappa."
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion escalade l'échelle de deux cent trente barreaux jusqu'au tunnel qui mène à la chambre de son père.",
+   "quote": "Deux cent trente barreaux"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "événement",
+   "text": "Tyrion s'empare de la dague de lord Tywin, puis de son arbalète et d'un carquois, qu'il bande avant de sortir.",
+   "quote": "rafla sur la table de chevet la dague de lord Tywin"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Tyrion déclare à Tywin qu'il est sa miniature, et non pas un autre.",
+   "quote": "Je crois bien, moi, que je suis votre miniature."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Jaime a maigri, s'est coupé les cheveux très court et a perdu une main à Harrenhal.",
+   "quote": "J'ai laissé une main à Harrenhal."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Jaime vient délivrer Tyrion et lui dit qu'il avait une dette envers lui.",
+   "quote": "Je viens te sauver."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Jaime avoue à Tyrion avoir menti, sur l'ordre de Tywin, en lui disant qu'il avait acheté Tysha.",
+   "quote": "Jamais je ne l'avais achetée pour toi."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Tyrion dit à Jaime que lui, Cersei et Tywin ont mérité bien pire que la gifle.",
+   "quote": "Oh, tu as mérité beaucoup mieux que ça, Jaime."
+  },
+  {
+   "subject": "tysha",
+   "type": "rumeur",
+   "text": "Selon Jaime, Tysha n'était pas une prostituée mais une fille de métayer, croisée par hasard sur la route.",
+   "quote": "Une fille de métayer, croisée par hasard sur la route."
+  },
+  {
+   "subject": "tysha",
+   "type": "relation",
+   "text": "Tysha avait épousé Tyrion ; selon Jaime, Tywin disait qu'elle ne voulait que son or.",
+   "quote": "Pour ton or, a dit Père."
+  },
+  {
+   "subject": "tysha",
+   "type": "rumeur",
+   "text": "Selon Tywin, Tysha avait été royalement payée pour sa journée de travail, puis renvoyée par son intendant, il ne sait où.",
+   "quote": "on lui avait royalement payé sa journée de travail"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tyrion rappelle que Tywin a livré Tysha à ses gardes et l'a forcé à regarder.",
+   "quote": "Il l'a livrée à ses gardes."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Tywin se montre sans peur face à Tyrion armé ; il est trouvé sur son siège dans la garde-robe, la robe de chambre relevée.",
+   "quote": "S'il avait la trouille, il n'en laissait strictement rien paraître."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Tywin devine que l'eunuque a libéré Tyrion et déclare qu'il le paiera de sa tête.",
+   "quote": "Il me le paiera de sa tête."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "rumeur",
+   "text": "Tywin affirme que Tyrion ne doit pas être exécuté et qu'il compte l'envoyer au Mur, après le consentement de lord Tyrell.",
+   "quote": "Tu ne dois pas être exécuté, si c'est cela que tu redoutes."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "relation",
+   "text": "Tywin dit que le départ de Tyrion au Mur dépend du consentement de lord Tyrell.",
+   "quote": "il me fallait d'abord obtenir le consentement de lord Tyrell"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Tywin déclare n'avoir jamais cherché à savoir ce qu'était devenue Tysha.",
+   "quote": "Je n'ai jamais eu la curiosité de m'en enquérir."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "événement",
+   "text": "Tyrion lui tire un carreau d'arbalète au-dessus de l'aine ; Tywin s'assoit en grognant et saigne.",
+   "quote": "Le carreau le frappa au-dessus de l'aine"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Tywin meurt sur place, sur le siège de la garde-robe.",
+   "quote": "la mort venait de lui relâcher les boyaux"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Le texte note que la plaisanterie sur l'or de Tywin était une calomnie.",
+   "quote": "Lord Tywin Lannister, tout compte fait, ne chiait point d'or."
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Selon Tyrion, Joffrey avait volé un poignard à son père et l'avait remis à un tueur à gages pour égorger Brandon Stark.",
+   "quote": "Il avait volé un poignard à son père"
+  },
+  {
+   "subject": "joffrey",
+   "type": "rumeur",
+   "text": "Tyrion déclare à Jaime avoir tué Joffrey, après avoir refusé de répondre d'abord et l'avoir insulté.",
+   "quote": "Oui, j'ai tué ton ignoble fils."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Tyrion accuse Cersei d'avoir couché avec Lancel, Osmund Potaunoir et probablement Lunarion.",
+   "quote": "elle s'est baisé Lancel et Osmund Potaunoir et probablement Lunarion"
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Varys attend dans l'escalier déguisé en septon, en robe brune mitée, la coule sur son visage.",
+   "quote": "nippé d'une robe brune mangée aux mites"
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Selon Jaime, Varys a drogué le vin des geôliers pour les endormir sans les tuer.",
+   "quote": "L'eunuque a sucré leur pinard au bonsomme, mais pas assez pour les tuer."
+  },
+  {
+   "subject": "varys",
+   "type": "statut",
+   "text": "Selon Jaime, Varys a des agents dans les cités libres qui veilleront à ce que Tyrion ne manque pas de fonds.",
+   "quote": "Varys a des agents dans les cités libres"
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Varys dit n'être pas venu pendant le procès parce que la reine le faisait surveiller nuit et jour.",
+   "quote": "La reine me faisait surveiller nuit et jour."
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Varys dit n'avoir trouvé aucune trace de Sansa dans tout Port-Réal.",
+   "quote": "Je n'ai pas trouvé trace de lady Sansa dans tout Port-Réal"
+  },
+  {
+   "subject": "dontos",
+   "type": "rumeur",
+   "text": "Selon Varys, ser Dontos Hollard n'a pas reparu et on l'a vu avec Sansa dans les marches serpentines la nuit de sa disparition.",
+   "quote": "On les a vus ensemble dans les marches serpentines"
+  },
+  {
+   "subject": "maegor-le-cruel",
+   "type": "événement",
+   "text": "Selon Varys, Maegor le Cruel a fait construire quatre étages de geôles, dont le dernier servait de chambres de torture.",
+   "quote": "Maegor le Cruel avait exigé quatre étages de geôles pour son château"
+  },
+  {
+   "subject": "shae",
+   "type": "relation",
+   "text": "Tyrion reconnaît dans la rotonde l'endroit dont Shae lui avait parlé, la première fois que Varys l'avait menée dans son lit.",
+   "quote": "C'est l'endroit dont m'a parlé Shae"
+  },
+  {
+   "subject": "shae",
+   "type": "statut",
+   "text": "Shae est nue dans le lit de lord Tywin, ne portant que la chaîne de mains d'or autour du cou.",
+   "quote": "Elle était entièrement nue, mis à part la chaîne qui ornait son cou."
+  },
+  {
+   "subject": "shae",
+   "type": "rumeur",
+   "text": "Shae dit à Tyrion qu'elle n'avait jamais voulu dire ce qu'elle avait dit et que la reine l'y avait forcée.",
+   "quote": "c'est la reine qui m'a forcée"
+  },
+  {
+   "subject": "shae",
+   "type": "événement",
+   "text": "Tyrion étrangle Shae avec la chaîne de mains d'or de Tywin, après qu'elle lui a dit avoir pris plus de plaisir avec lui qu'avec tout au monde.",
+   "quote": "Les maillons se resserrèrent et s'enfoncèrent dans la chair du cou."
+  },
+  {
+   "subject": "lum",
+   "type": "statut",
+   "text": "Lum est un garde de Tywin ; il prédit que Tyrion pleurera et suppliera.",
+   "quote": "Va chialer comme une gonzesse et gueuler grâce, tu verras"
+  },
+  {
+   "subject": "lester",
+   "type": "statut",
+   "text": "Lester, garde de Tywin, parie ses bottes neuves que Tyrion se montrera brave face à la hache.",
+   "quote": "brave comme un lion, Lannister oblige"
+  },
+  {
+   "subject": "geolier-endormi",
+   "type": "statut",
+   "text": "Le geôlier de Tyrion est endormi, ainsi que les trois autres gardes.",
+   "quote": "Endormi. Les trois autres aussi."
+  },
+  {
+   "subject": "braves-compaings",
+   "type": "relation",
+   "text": "Selon Jaime, c'est Tywin qui a fait traverser le détroit aux Braves Compaings.",
+   "quote": "L'une des plus brillantes idées de notre père, que de faire traverser le détroit aux Braves Compaings."
+  },
+  {
+   "subject": "ilyn-payne",
+   "type": "rumeur",
+   "text": "Tyrion imagine qu'il pourrait être décapité par ser Ilyn Payne.",
+   "quote": "par ser Ilyn Payne"
+  }
  ],
  "houses": [
-  {"id": "lannister", "fact": "Tyrion déclare qu'un Lannister paie toujours ses dettes.", "quote": "Un Lannister paie toujours ses dettes."}
+  {
+   "id": "lannister",
+   "fact": "Tyrion déclare qu'un Lannister paie toujours ses dettes.",
+   "quote": "Un Lannister paie toujours ses dettes."
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "jaime-lannister",
+   "rel": "fratrie",
+   "b": "tyrion-lannister",
+   "text": "Jaime est le frère de Tyrion.",
+   "quote": "Deux cent trente barreaux"
+  },
+  {
+   "a": "tywin-lannister",
+   "rel": "parent",
+   "b": "tyrion-lannister",
+   "text": "Tywin est le père de Tyrion.",
+   "quote": "il me fallait d'abord obtenir le consentement de lord Tyrell"
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "conjoint",
+   "b": "tysha",
+   "text": "Tysha avait épousé Tyrion.",
+   "quote": "Pour ton or, a dit Père."
+  },
+  {
+   "a": "tyrion-lannister",
+   "rel": "conjoint",
+   "b": "sansa-stark",
+   "text": "Sansa est l'épouse de Tyrion.",
+   "quote": "où se trouve mon innocente vierge d'épouse"
+  }
+ ]
 }

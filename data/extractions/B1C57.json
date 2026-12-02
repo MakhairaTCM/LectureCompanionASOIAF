@@ -7,134 +7,767 @@
  "summary_short": "À l'audience inaugurale de Joffrey, un long décret convoque les ennemis du trône, nomme Tywin Main du Roi et destitue ser Barristan. Sansa plaide pour son père, et Joffrey promet la clémence s'il avoue.",
  "summary": "Dans la salle du Trône dépouillée de ses tapisseries de chasse, Sansa assiste à la première audience du règne de Joffrey, escortée comme toujours par la Garde. Peu de seigneurs sont venus, et tous évitent son regard. Pycelle lit une longue liste de personnes sommées de jurer fidélité au roi, où figurent la famille Stark, Stannis, Renly, lady Lysa et le prince de Dorne. Il annonce ensuite que Tywin Lannister remplace Eddard Stark comme Main du Roi, que Cersei siège au Conseil restreint à la place de Stannis, et que Janos Slynt devient lord et seigneur de Harrenhal. Cersei relève ser Barristan de son commandement de la Garde pour y nommer Jaime ; le vieux chevalier refuse le domaine offert, jette ses armes et son manteau blanc, puis quitte la salle sous les rires. Joffrey fait arrêter Barristan par les manteaux d'or, et Sandor Clegane est choisi pour le remplacer dans la Garde. Sansa s'avance alors, s'agenouille sur le manteau abandonné et implore miséricorde pour son père. Cersei, Pycelle et Littlefinger la rabrouent, tandis que Varys la plaint. Joffrey promet de faire ce qu'elle demande si Eddard avoue son crime et le reconnaît pour roi.",
  "locations": [
-  {"place_id": "port-real", "name": "le Donjon Rouge", "role": "principal", "precision": "exacte", "note": "Salle du Trône du Donjon Rouge, à Port-Réal.", "quote": "aller et venir à sa guise dans le Donjon Rouge"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "fieffé de la ci-devant résidence de Harrenhal"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Tywin Lannister, sire de Castral Roc et gouverneur de l’Ouest"},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "au nord de Port-Lannis"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "saine et sauve, à Winterfell"},
-  {"place_id": "dorne", "name": "Dorne", "role": "mentionné", "precision": "zone", "quote": "Doran Martell, prince de Dorne"}
+  {
+   "place_id": "port-real",
+   "name": "le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "Salle du Trône du Donjon Rouge, à Port-Réal.",
+   "quote": "aller et venir à sa guise dans le Donjon Rouge"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "fieffé de la ci-devant résidence de Harrenhal"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Tywin Lannister, sire de Castral Roc et gouverneur de l’Ouest"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "au nord de Port-Lannis"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "saine et sauve, à Winterfell"
+  },
+  {
+   "place_id": "dorne",
+   "name": "Dorne",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Doran Martell, prince de Dorne"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, fille d'Eddard Stark, plaide pour son père"},
-  {"id": "joffrey", "name": "Joffrey", "present": true, "role": "roi, tient sa première audience"},
-  {"id": "cersei-lannister", "name": "Cersei", "present": true, "role": "reine régente"},
-  {"id": "mestre-pycelle", "name": "le Grand Mestre Pycelle", "present": true, "role": "lit les décrets du roi"},
-  {"id": "varys", "name": "lord Varys", "present": true, "role": "membre du Conseil"},
-  {"id": "petyr-baelish", "name": "lord Baelish", "present": true, "role": "membre du Conseil, Littlefinger"},
-  {"id": "janos-slynt", "name": "Janos Slynt", "present": true, "role": "commandant du guet, élevé lord et au Conseil"},
-  {"id": "barristan-selmy", "name": "ser Barristan Selmy", "present": true, "role": "Grand Maître de la Garde, destitué"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane", "present": true, "role": "le Limier, nommé à la Garde"},
-  {"id": "boros", "name": "ser Boros Blount", "present": true, "role": "chevalier de la Garde"},
-  {"id": "meryn", "name": "ser Meryn", "present": true, "role": "chevalier de la Garde"},
-  {"id": "arys-du-rouvre", "name": "ser Arys du Rouvre", "present": true, "role": "chevalier de la Garde"},
-  {"id": "mandon-moore", "name": "ser Mandon Moore", "present": true, "role": "chevalier de la Garde"},
-  {"id": "gardes-lannister", "name": "une ligne de Lannister", "present": true, "role": "soldats de la salle", "kind": "groupe"},
-  {"id": "manteaux-d-or", "name": "les manteaux d’or", "present": true, "role": "garde de la ville", "kind": "groupe"},
-  {"id": "jalabhar-xho", "name": "Jalabhar Xho", "present": true, "role": "seigneur présent"},
-  {"id": "aron-santagar", "name": "ser Aron Santagar", "present": true, "role": "chevalier présent"},
-  {"id": "jumeaux-redwyne", "name": "les jumeaux Redwyne", "present": true, "role": "alias l'Horreur et le Baveux", "kind": "groupe"},
-  {"id": "lord-gyles", "name": "lord Gyles", "present": true, "role": "seigneur présent"},
-  {"id": "dontos", "name": "ser Dontos", "present": true, "role": "chevalier jovial et poivrot"},
-  {"id": "balon-swann", "name": "ser Balon Swann", "present": true, "role": "chevalier présent"},
-  {"id": "tywin-lannister", "name": "Tywin Lannister", "present": false, "role": "nommé Main du Roi"},
-  {"id": "jaime-lannister", "name": "ser Jaime", "present": false, "role": "nommé Grand Maître de la Garde"},
-  {"id": "eddard-stark", "name": "Eddard Stark", "present": false, "role": "père de Sansa, accusé de trahison"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "roi défunt"},
-  {"id": "stannis", "name": "Stannis Baratheon", "present": false, "role": "convoqué, déclaré traître"},
-  {"id": "renly", "name": "Renly Baratheon", "present": false, "role": "convoqué"},
-  {"id": "catelyn-stark", "name": "Catelyn Stark", "present": false, "role": "convoquée"},
-  {"id": "robb-stark", "name": "Robb Stark", "present": false, "role": "convoqué"},
-  {"id": "bran-stark", "name": "Brandon Stark", "present": false, "role": "convoqué"},
-  {"id": "rickon-stark", "name": "Rickon Stark", "present": false, "role": "convoqué"},
-  {"id": "arya-stark", "name": "Arya Stark", "present": false, "role": "convoquée, sœur de Sansa"},
-  {"id": "lysa", "name": "Lysa Arryn", "present": false, "role": "convoquée"},
-  {"id": "hoster-tully", "name": "Hoster Tully", "present": false, "role": "convoqué"},
-  {"id": "mace-tyrell", "name": "Mace Tyrell", "present": false, "role": "convoqué"},
-  {"id": "loras-tyrell", "name": "ser Loras Tyrell", "present": false, "role": "convoqué"},
-  {"id": "doran-martell", "name": "Doran Martell", "present": false, "role": "prince de Dorne, convoqué"},
-  {"id": "thoros-de-myr", "name": "Thoros de Myr", "present": false, "role": "convoqué"},
-  {"id": "beric", "name": "Béric Dondarrion", "present": false, "role": "convoqué"},
-  {"id": "jason-mallister", "name": "Jason Mallister", "present": false, "role": "convoqué"},
-  {"id": "bryce-caron", "name": "Bryce Caron des Marches", "present": false, "role": "convoqué"},
-  {"id": "lord-nerbosc", "name": "Tytos Nerbosc", "present": false, "role": "convoqué"},
-  {"id": "walder-frey", "name": "Walder Frey", "present": false, "role": "convoqué"},
-  {"id": "karyl-vance", "name": "Karyl Vance", "present": false, "role": "convoqué"},
-  {"id": "jonos-bracken", "name": "Jonos Bracken", "present": false, "role": "convoqué"},
-  {"id": "lady-whent", "name": "Shella Whent", "present": false, "role": "convoquée"},
-  {"id": "gerold-hightower", "name": "Gerold Hightower", "present": false, "role": "a fait prononcer ses vœux à Barristan"},
-  {"id": "arthur-dayne", "name": "ser Arthur Dayne", "present": false, "role": "compagnon d'armes de Barristan"},
-  {"id": "aerys-targaryen", "name": "le roi Aerys", "present": false, "role": "roi que Barristan a servi"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, fille d'Eddard Stark, plaide pour son père"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": true,
+   "role": "roi, tient sa première audience"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": true,
+   "role": "reine régente"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "le Grand Mestre Pycelle",
+   "present": true,
+   "role": "lit les décrets du roi"
+  },
+  {
+   "id": "varys",
+   "name": "lord Varys",
+   "present": true,
+   "role": "membre du Conseil"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "lord Baelish",
+   "present": true,
+   "role": "membre du Conseil, Littlefinger"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "Janos Slynt",
+   "present": true,
+   "role": "commandant du guet, élevé lord et au Conseil"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan Selmy",
+   "present": true,
+   "role": "Grand Maître de la Garde, destitué"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane",
+   "present": true,
+   "role": "le Limier, nommé à la Garde"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "meryn",
+   "name": "ser Meryn",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "arys-du-rouvre",
+   "name": "ser Arys du Rouvre",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "mandon-moore",
+   "name": "ser Mandon Moore",
+   "present": true,
+   "role": "chevalier de la Garde"
+  },
+  {
+   "id": "gardes-lannister",
+   "name": "une ligne de Lannister",
+   "present": true,
+   "role": "soldats de la salle",
+   "kind": "groupe"
+  },
+  {
+   "id": "manteaux-d-or",
+   "name": "les manteaux d’or",
+   "present": true,
+   "role": "garde de la ville",
+   "kind": "groupe"
+  },
+  {
+   "id": "jalabhar-xho",
+   "name": "Jalabhar Xho",
+   "present": true,
+   "role": "seigneur présent"
+  },
+  {
+   "id": "aron-santagar",
+   "name": "ser Aron Santagar",
+   "present": true,
+   "role": "chevalier présent"
+  },
+  {
+   "id": "jumeaux-redwyne",
+   "name": "les jumeaux Redwyne",
+   "present": true,
+   "role": "alias l'Horreur et le Baveux",
+   "kind": "groupe"
+  },
+  {
+   "id": "lord-gyles",
+   "name": "lord Gyles",
+   "present": true,
+   "role": "seigneur présent"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos",
+   "present": true,
+   "role": "chevalier jovial et poivrot"
+  },
+  {
+   "id": "balon-swann",
+   "name": "ser Balon Swann",
+   "present": true,
+   "role": "chevalier présent"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "Tywin Lannister",
+   "present": false,
+   "role": "nommé Main du Roi"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "ser Jaime",
+   "present": false,
+   "role": "nommé Grand Maître de la Garde"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "père de Sansa, accusé de trahison"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi défunt"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis Baratheon",
+   "present": false,
+   "role": "convoqué, déclaré traître"
+  },
+  {
+   "id": "renly",
+   "name": "Renly Baratheon",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn Stark",
+   "present": false,
+   "role": "convoquée"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb Stark",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Brandon Stark",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon Stark",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya Stark",
+   "present": false,
+   "role": "convoquée, sœur de Sansa"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa Arryn",
+   "present": false,
+   "role": "convoquée"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "Hoster Tully",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "Mace Tyrell",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras Tyrell",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "doran-martell",
+   "name": "Doran Martell",
+   "present": false,
+   "role": "prince de Dorne, convoqué"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros de Myr",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "beric",
+   "name": "Béric Dondarrion",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "Jason Mallister",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "bryce-caron",
+   "name": "Bryce Caron des Marches",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "lord-nerbosc",
+   "name": "Tytos Nerbosc",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "walder-frey",
+   "name": "Walder Frey",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "karyl-vance",
+   "name": "Karyl Vance",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "jonos-bracken",
+   "name": "Jonos Bracken",
+   "present": false,
+   "role": "convoqué"
+  },
+  {
+   "id": "lady-whent",
+   "name": "Shella Whent",
+   "present": false,
+   "role": "convoquée"
+  },
+  {
+   "id": "gerold-hightower",
+   "name": "Gerold Hightower",
+   "present": false,
+   "role": "a fait prononcer ses vœux à Barristan"
+  },
+  {
+   "id": "arthur-dayne",
+   "name": "ser Arthur Dayne",
+   "present": false,
+   "role": "compagnon d'armes de Barristan"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "le roi Aerys",
+   "present": false,
+   "role": "roi que Barristan a servi"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle a toute liberté dans le Donjon Rouge sous parole de n'en point sortir, mais reste partout sous escorte, présentée par Cersei comme garde d'honneur pour sa future bru.", "quote": "garde d’honneur pour ma future bru"},
-  {"subject": "sansa-stark", "type": "trait", "text": "Les seigneurs l'évitent comme une lépreuse et personne ne lui offre un visage amical.", "quote": "Tous les regards fuyaient le sien."},
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle croit encore que Joffrey l'aime.", "quote": "Il m’aime, oui, il m’aime."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle s'agenouille sur le manteau blanc abandonné par ser Barristan et demande miséricorde pour son père, sans nier ses torts ; elle avance que la douleur et le lait de pavot lui ont troublé l'esprit.", "quote": "Plaise à Votre Majesté, Sire, de m’accorder miséricorde pour mon père"},
-  {"subject": "joffrey", "type": "statut", "text": "Le héraut le proclame roi des Andals, de Rhoynar et des Premiers Hommes ; il tient ce jour l'audience inaugurale de son règne.", "quote": "Sa Majesté Joffrey Baratheon Lannister, premier du nom"},
-  {"subject": "joffrey", "type": "trait", "text": "Il accuse ser Barristan d'avoir laissé tuer son père et le juge trop vieux pour protéger quiconque.", "quote": "Vous avez laissé tuer mon père !"},
-  {"subject": "joffrey", "type": "événement", "text": "Soupçonnant ser Barristan d'être complice de ses oncles, il ordonne son arrestation.", "quote": "Mais s’il était du complot ? complice de mes oncles ?"},
-  {"subject": "joffrey", "type": "événement", "text": "Il promet à Sansa la miséricorde pour son père à condition qu'il avoue et le reconnaisse pour roi.", "quote": "Qu’il avoue et me reconnaisse pour roi, ou point de miséricorde pour lui."},
-  {"subject": "cersei-lannister", "type": "statut", "text": "Elle est annoncée comme reine régente, Lumière de l'Ouest et Protecteur du royaume, et siège au Conseil restreint à la place de Stannis.", "quote": "Cersei Lannister, reine régente"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle relève ser Barristan de son commandement de la Garde pour y faire nommer Jaime, puis déclare que Tywin ne douterait plus du repentir d'Eddard si celui-ci confessait.", "quote": "Si lord Eddard consentait à confesser son crime"},
-  {"subject": "mestre-pycelle", "type": "événement", "text": "Il lit à la demande du roi une longue liste de personnes sommées de jurer fidélité, puis les décrets de nomination du Conseil.", "quote": "une longue liste de personnes sommées, au nom du roi et du Conseil, de comparaître et de jurer fidélité à Joffrey"},
-  {"subject": "mestre-pycelle", "type": "trait", "text": "Il juge qu'on doit anéantir racine et graine de la trahison.", "quote": "La trahison est une mauvaise herbe"},
-  {"subject": "varys", "type": "événement", "text": "Il offre à ser Barristan, au nom de Tywin, un vaste domaine au nord de Port-Lannis, puis plaint ironiquement Sansa.", "quote": "lord Tywin Lannister consent à vous accorder un vaste et beau domaine au nord de Port-Lannis"},
-  {"subject": "petyr-baelish", "type": "trait", "text": "Il raille ser Barristan et pousse le Conseil à pourvoir la place vacante de la Garde.", "quote": "Il nous faut une nouvelle épée pour compléter votre Garde"},
-  {"subject": "janos-slynt", "type": "événement", "text": "Il est élevé à la dignité de lord, fieffé de Harrenhal à titre perpétuel et appelé au Conseil restreint.", "quote": "soit dès à présent élevé à la dignité de lord et fieffé de la ci-devant résidence de Harrenhal"},
-  {"subject": "janos-slynt", "type": "trait", "text": "Il a pris pour blason une pertuisane sanglante d'or sur champ nocturne et arrive avec deux fils qui portent un énorme bouclier.", "quote": "Il avait adopté pour blason, d’or sur champ nocturne, une pertuisane sanglante"},
-  {"subject": "janos-slynt", "type": "événement", "text": "Il se charge de faire arrêter ser Barristan par ses manteaux d'or.", "quote": "Mes manteaux d’or vont s’en occuper, Sire."},
-  {"subject": "barristan-selmy", "type": "événement", "text": "Il est relevé du commandement de la Garde et remplacé par Jaime ; il rappelle que ses vœux engagent à vie.", "quote": "Vous êtes relevé du commandement de la Garde."},
-  {"subject": "barristan-selmy", "type": "trait", "text": "Choisi pour la Blanche Epée à vingt-deux ans, il a renoncé à ses terres et à toute famille ; il a servi trois rois et prononcé ses vœux devant Gerold Hightower.", "quote": "j’avais vingt-deux ans lorsqu’on fit choix de moi pour la Blanche Epée"},
-  {"subject": "barristan-selmy", "type": "événement", "text": "Il refuse le domaine offert, ôte manteau, heaume et corselet, se proclame chevalier jusqu'à la mort, puis jette son épée au pied du Trône de Fer et quitte la salle.", "quote": "Il jeta son épée au pied du Trône de Fer."},
-  {"subject": "sandor-clegane", "type": "statut", "text": "Il est désigné comme bouclier lige du roi et nouveau membre de la Garde ; il refuse de prononcer les vœux de chevalier.", "quote": "je ne prononcerai pas les vœux de chevalier"},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Joffrey l'appelle « Chien » ; son visage est brûlé et indéchiffrable.", "quote": "Que te dit, Chien ?"},
-  {"subject": "boros", "type": "trait", "text": "Il affirme que les Frères Jurés de la Garde ont toujours été chevaliers, puis n'insiste pas.", "quote": "Les Frères Jurés de la Garde ont toujours été chevaliers"},
-  {"subject": "meryn", "type": "événement", "text": "Il s'avance avec ser Boros, menaçant, contre ser Barristan qui dégaine.", "quote": "Ser Boros et ser Meryn s’avançaient, menaçants"},
-  {"subject": "arys-du-rouvre", "type": "trait", "text": "Il escorte la reine à l'entrée de la salle.", "quote": "Ser Arys du Rouvre escortait la reine"},
-  {"subject": "mandon-moore", "type": "trait", "text": "Il rejoint deux autres chevaliers de la Garde au pied du trône.", "quote": "Ser Mandon Moore alla rejoindre, au bas du trône, deux de ses collègues de la Garde."},
-  {"subject": "jalabhar-xho", "type": "trait", "text": "Seigneur à la peau d'ébène, présent parmi les rares seigneurs de l'audience.", "quote": "Jalabhar Xho et sa peau d’ébène"},
-  {"subject": "aron-santagar", "type": "trait", "text": "Chevalier présent, décrit comme morne.", "quote": "le morne ser Aron Santagar"},
-  {"subject": "jumeaux-redwyne", "type": "trait", "text": "Les jumeaux Redwyne sont surnommés l'Horreur et le Baveux.", "quote": "les jumeaux Redwyne – alias l’Horreur et le Baveux"},
-  {"subject": "lord-gyles", "type": "événement", "text": "À l'approche de Sansa, il enfouit son visage dans ses mains et feint une quinte de toux.", "quote": "lord Gyles enfouit son visage dans ses mains d’un air de souffrance et affecta une quinte de toux"},
-  {"subject": "dontos", "type": "trait", "text": "Chevalier jovial et poivrot, il s'apprête à saluer Sansa mais se détourne quand ser Balon Swann lui parle à l'oreille.", "quote": "ce jovial poivrot de ser Dontos"},
-  {"subject": "balon-swann", "type": "événement", "text": "Il chuchote à l'oreille de ser Dontos pour l'empêcher de saluer Sansa.", "quote": "aussitôt ser Balon Swann lui chuchota à l’oreille"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Il remplace Eddard Stark comme Main du Roi : il parle avec la voix du roi et mène ses armées.", "quote": "assume désormais les fonctions de Main du Roi"},
-  {"subject": "jaime-lannister", "type": "statut", "text": "Le Conseil décide qu'il succédera à ser Barristan comme Grand Maître de la Garde ; ser Barristan le traite de faux chevalier qui a profané sa lame dans le sang du roi.", "quote": "ser Jaime Lannister vous succéderait comme Grand Maître des Frères Jurés de la Blanche Epée"},
-  {"subject": "eddard-stark", "type": "statut", "text": "Eddard Stark est déclaré traître et remplacé comme Main du Roi ; Joffrey l'accuse d'avoir dit qu'il n'était pas le roi.", "quote": "En lieu et place du traître Eddard Stark"},
-  {"subject": "robert-baratheon", "type": "statut", "text": "Robert est décédé brutalement ; sa mort est donnée comme début des troubles.", "quote": "le décès brutal de notre bien-aimé Robert"},
-  {"subject": "stannis", "type": "statut", "text": "Il est déclaré traître, remplacé au Conseil restreint par Cersei, et sommé de comparaître avec sa femme et sa fille.", "quote": "En lieu et place du traître Stannis Baratheon"},
-  {"subject": "renly", "type": "événement", "text": "Il est sommé de comparaître et de jurer fidélité à Joffrey.", "quote": "Lord Renly Baratheon."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle est sommée de comparaître et de jurer fidélité à Joffrey.", "quote": "Lady Catelyn Stark."},
-  {"subject": "robb-stark", "type": "événement", "text": "Il est sommé de comparaître et de jurer fidélité à Joffrey.", "quote": "Robb Stark."},
-  {"subject": "bran-stark", "type": "événement", "text": "Il est nommé dans la liste des personnes sommées de jurer fidélité.", "quote": "Brandon Stark."},
-  {"subject": "rickon-stark", "type": "événement", "text": "Il est nommé dans la liste des personnes sommées de jurer fidélité.", "quote": "Rickon Stark."},
-  {"subject": "arya-stark", "type": "rumeur", "text": "Selon Sansa, puisqu'on assigne Arya à prêter serment, c'est qu'elle s'est enfuie sur la galère et se trouve à Winterfell.", "quote": "cela signifiait qu’Arya s’était enfuie"},
-  {"subject": "lysa", "type": "événement", "text": "Elle est sommée de comparaître avec son fils.", "quote": "Lady Lysa Arryn et son fils, lord Robert."},
-  {"subject": "hoster-tully", "type": "événement", "text": "Lui, son frère Brynden et son fils Edmure sont sommés de comparaître.", "quote": "Lord Hoster Tully, son frère, ser Brynden, et son fils, ser Edmure."},
-  {"subject": "mace-tyrell", "type": "événement", "text": "Il est sommé de comparaître avec ses frères, oncles et fils.", "quote": "Lord Mace Tyrell, ses frères, oncles et fils."},
-  {"subject": "loras-tyrell", "type": "événement", "text": "Il est sommé de comparaître.", "quote": "Ser Loras Tyrell."},
-  {"subject": "doran-martell", "type": "événement", "text": "Prince de Dorne, il est sommé de comparaître avec tous ses fils.", "quote": "Doran Martell, prince de Dorne, et tous ses fils"},
-  {"subject": "thoros-de-myr", "type": "événement", "text": "Il est sommé de comparaître.", "quote": "Le prêtre rouge Thoros de Myr."},
-  {"subject": "beric", "type": "événement", "text": "Il est sommé de comparaître.", "quote": "Lord Béric Dondarrion."},
-  {"subject": "jason-mallister", "type": "événement", "text": "Il est sommé de comparaître.", "quote": "Lord Jason Mallister."},
-  {"subject": "bryce-caron", "type": "événement", "text": "Il est sommé de comparaître.", "quote": "Lord Bryce Caron des Marches."},
-  {"subject": "lord-nerbosc", "type": "événement", "text": "Lord Tytos Nerbosc est sommé de comparaître.", "quote": "Lord Tytos Nerbosc."},
-  {"subject": "walder-frey", "type": "événement", "text": "Il est sommé de comparaître avec son héritier, ser Stevron.", "quote": "Lord Walder Frey et son héritier, ser Stevron."},
-  {"subject": "karyl-vance", "type": "événement", "text": "Il est sommé de comparaître.", "quote": "Lord Karyl Vance."},
-  {"subject": "jonos-bracken", "type": "événement", "text": "Il est sommé de comparaître.", "quote": "Lord Jonos Bracken."},
-  {"subject": "lady-whent", "type": "événement", "text": "Lady Shella Whent est sommée de comparaître.", "quote": "Lady Shella Whent."},
-  {"subject": "gerold-hightower", "type": "relation", "text": "Il a fait prononcer à ser Barristan ses vœux de garder le roi.", "quote": "C’est Gerold Hightower en personne qui me fit prononcer mes vœux"},
-  {"subject": "arthur-dayne", "type": "trait", "text": "Il est surnommé l'Épée du Matin ; ser Barristan a combattu à ses côtés.", "quote": "ser Arthur Dayne, l’Epée du Matin"},
-  {"subject": "aerys-targaryen", "type": "relation", "text": "Ser Barristan a été l'un des boucliers du roi Aerys avant de servir le père de Joffrey.", "quote": "j’ai été l’un des boucliers du roi Aerys"}
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle a toute liberté dans le Donjon Rouge sous parole de n'en point sortir, mais reste partout sous escorte, présentée par Cersei comme garde d'honneur pour sa future bru.",
+   "quote": "garde d’honneur pour ma future bru"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Les seigneurs l'évitent comme une lépreuse et personne ne lui offre un visage amical.",
+   "quote": "Tous les regards fuyaient le sien."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle croit encore que Joffrey l'aime.",
+   "quote": "Il m’aime, oui, il m’aime."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle s'agenouille sur le manteau blanc abandonné par ser Barristan et demande miséricorde pour son père, sans nier ses torts ; elle avance que la douleur et le lait de pavot lui ont troublé l'esprit.",
+   "quote": "Plaise à Votre Majesté, Sire, de m’accorder miséricorde pour mon père"
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Le héraut le proclame roi des Andals, de Rhoynar et des Premiers Hommes ; il tient ce jour l'audience inaugurale de son règne.",
+   "quote": "Sa Majesté Joffrey Baratheon Lannister, premier du nom"
+  },
+  {
+   "subject": "joffrey",
+   "type": "trait",
+   "text": "Il accuse ser Barristan d'avoir laissé tuer son père et le juge trop vieux pour protéger quiconque.",
+   "quote": "Vous avez laissé tuer mon père !"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Soupçonnant ser Barristan d'être complice de ses oncles, il ordonne son arrestation.",
+   "quote": "Mais s’il était du complot ? complice de mes oncles ?"
+  },
+  {
+   "subject": "joffrey",
+   "type": "événement",
+   "text": "Il promet à Sansa la miséricorde pour son père à condition qu'il avoue et le reconnaisse pour roi.",
+   "quote": "Qu’il avoue et me reconnaisse pour roi, ou point de miséricorde pour lui."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "statut",
+   "text": "Elle est annoncée comme reine régente, Lumière de l'Ouest et Protecteur du royaume, et siège au Conseil restreint à la place de Stannis.",
+   "quote": "Cersei Lannister, reine régente"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle relève ser Barristan de son commandement de la Garde pour y faire nommer Jaime, puis déclare que Tywin ne douterait plus du repentir d'Eddard si celui-ci confessait.",
+   "quote": "Si lord Eddard consentait à confesser son crime"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "événement",
+   "text": "Il lit à la demande du roi une longue liste de personnes sommées de jurer fidélité, puis les décrets de nomination du Conseil.",
+   "quote": "une longue liste de personnes sommées, au nom du roi et du Conseil, de comparaître et de jurer fidélité à Joffrey"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "trait",
+   "text": "Il juge qu'on doit anéantir racine et graine de la trahison.",
+   "quote": "La trahison est une mauvaise herbe"
+  },
+  {
+   "subject": "varys",
+   "type": "événement",
+   "text": "Il offre à ser Barristan, au nom de Tywin, un vaste domaine au nord de Port-Lannis, puis plaint ironiquement Sansa.",
+   "quote": "lord Tywin Lannister consent à vous accorder un vaste et beau domaine au nord de Port-Lannis"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Il raille ser Barristan et pousse le Conseil à pourvoir la place vacante de la Garde.",
+   "quote": "Il nous faut une nouvelle épée pour compléter votre Garde"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Il est élevé à la dignité de lord, fieffé de Harrenhal à titre perpétuel et appelé au Conseil restreint.",
+   "quote": "soit dès à présent élevé à la dignité de lord et fieffé de la ci-devant résidence de Harrenhal"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "trait",
+   "text": "Il a pris pour blason une pertuisane sanglante d'or sur champ nocturne et arrive avec deux fils qui portent un énorme bouclier.",
+   "quote": "Il avait adopté pour blason, d’or sur champ nocturne, une pertuisane sanglante"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Il se charge de faire arrêter ser Barristan par ses manteaux d'or.",
+   "quote": "Mes manteaux d’or vont s’en occuper, Sire."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Il est relevé du commandement de la Garde et remplacé par Jaime ; il rappelle que ses vœux engagent à vie.",
+   "quote": "Vous êtes relevé du commandement de la Garde."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "trait",
+   "text": "Choisi pour la Blanche Epée à vingt-deux ans, il a renoncé à ses terres et à toute famille ; il a servi trois rois et prononcé ses vœux devant Gerold Hightower.",
+   "quote": "j’avais vingt-deux ans lorsqu’on fit choix de moi pour la Blanche Epée"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Il refuse le domaine offert, ôte manteau, heaume et corselet, se proclame chevalier jusqu'à la mort, puis jette son épée au pied du Trône de Fer et quitte la salle.",
+   "quote": "Il jeta son épée au pied du Trône de Fer."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "Il est désigné comme bouclier lige du roi et nouveau membre de la Garde ; il refuse de prononcer les vœux de chevalier.",
+   "quote": "je ne prononcerai pas les vœux de chevalier"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Joffrey l'appelle « Chien » ; son visage est brûlé et indéchiffrable.",
+   "quote": "Que te dit, Chien ?"
+  },
+  {
+   "subject": "boros",
+   "type": "trait",
+   "text": "Il affirme que les Frères Jurés de la Garde ont toujours été chevaliers, puis n'insiste pas.",
+   "quote": "Les Frères Jurés de la Garde ont toujours été chevaliers"
+  },
+  {
+   "subject": "meryn",
+   "type": "événement",
+   "text": "Il s'avance avec ser Boros, menaçant, contre ser Barristan qui dégaine.",
+   "quote": "Ser Boros et ser Meryn s’avançaient, menaçants"
+  },
+  {
+   "subject": "arys-du-rouvre",
+   "type": "trait",
+   "text": "Il escorte la reine à l'entrée de la salle.",
+   "quote": "Ser Arys du Rouvre escortait la reine"
+  },
+  {
+   "subject": "mandon-moore",
+   "type": "trait",
+   "text": "Il rejoint deux autres chevaliers de la Garde au pied du trône.",
+   "quote": "Ser Mandon Moore alla rejoindre, au bas du trône, deux de ses collègues de la Garde."
+  },
+  {
+   "subject": "jalabhar-xho",
+   "type": "trait",
+   "text": "Seigneur à la peau d'ébène, présent parmi les rares seigneurs de l'audience.",
+   "quote": "Jalabhar Xho et sa peau d’ébène"
+  },
+  {
+   "subject": "aron-santagar",
+   "type": "trait",
+   "text": "Chevalier présent, décrit comme morne.",
+   "quote": "le morne ser Aron Santagar"
+  },
+  {
+   "subject": "jumeaux-redwyne",
+   "type": "trait",
+   "text": "Les jumeaux Redwyne sont surnommés l'Horreur et le Baveux.",
+   "quote": "les jumeaux Redwyne – alias l’Horreur et le Baveux"
+  },
+  {
+   "subject": "lord-gyles",
+   "type": "événement",
+   "text": "À l'approche de Sansa, il enfouit son visage dans ses mains et feint une quinte de toux.",
+   "quote": "lord Gyles enfouit son visage dans ses mains d’un air de souffrance et affecta une quinte de toux"
+  },
+  {
+   "subject": "dontos",
+   "type": "trait",
+   "text": "Chevalier jovial et poivrot, il s'apprête à saluer Sansa mais se détourne quand ser Balon Swann lui parle à l'oreille.",
+   "quote": "ce jovial poivrot de ser Dontos"
+  },
+  {
+   "subject": "balon-swann",
+   "type": "événement",
+   "text": "Il chuchote à l'oreille de ser Dontos pour l'empêcher de saluer Sansa.",
+   "quote": "aussitôt ser Balon Swann lui chuchota à l’oreille"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Il remplace Eddard Stark comme Main du Roi : il parle avec la voix du roi et mène ses armées.",
+   "quote": "assume désormais les fonctions de Main du Roi"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Le Conseil décide qu'il succédera à ser Barristan comme Grand Maître de la Garde ; ser Barristan le traite de faux chevalier qui a profané sa lame dans le sang du roi.",
+   "quote": "ser Jaime Lannister vous succéderait comme Grand Maître des Frères Jurés de la Blanche Epée"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Eddard Stark est déclaré traître et remplacé comme Main du Roi ; Joffrey l'accuse d'avoir dit qu'il n'était pas le roi.",
+   "quote": "En lieu et place du traître Eddard Stark"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Robert est décédé brutalement ; sa mort est donnée comme début des troubles.",
+   "quote": "le décès brutal de notre bien-aimé Robert"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il est déclaré traître, remplacé au Conseil restreint par Cersei, et sommé de comparaître avec sa femme et sa fille.",
+   "quote": "En lieu et place du traître Stannis Baratheon"
+  },
+  {
+   "subject": "renly",
+   "type": "événement",
+   "text": "Il est sommé de comparaître et de jurer fidélité à Joffrey.",
+   "quote": "Lord Renly Baratheon."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle est sommée de comparaître et de jurer fidélité à Joffrey.",
+   "quote": "Lady Catelyn Stark."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il est sommé de comparaître et de jurer fidélité à Joffrey.",
+   "quote": "Robb Stark."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Il est nommé dans la liste des personnes sommées de jurer fidélité.",
+   "quote": "Brandon Stark."
+  },
+  {
+   "subject": "rickon-stark",
+   "type": "événement",
+   "text": "Il est nommé dans la liste des personnes sommées de jurer fidélité.",
+   "quote": "Rickon Stark."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "rumeur",
+   "text": "Selon Sansa, puisqu'on assigne Arya à prêter serment, c'est qu'elle s'est enfuie sur la galère et se trouve à Winterfell.",
+   "quote": "cela signifiait qu’Arya s’était enfuie"
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Elle est sommée de comparaître avec son fils.",
+   "quote": "Lady Lysa Arryn et son fils, lord Robert."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "événement",
+   "text": "Lui, son frère Brynden et son fils Edmure sont sommés de comparaître.",
+   "quote": "Lord Hoster Tully, son frère, ser Brynden, et son fils, ser Edmure."
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "événement",
+   "text": "Il est sommé de comparaître avec ses frères, oncles et fils.",
+   "quote": "Lord Mace Tyrell, ses frères, oncles et fils."
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "événement",
+   "text": "Il est sommé de comparaître.",
+   "quote": "Ser Loras Tyrell."
+  },
+  {
+   "subject": "doran-martell",
+   "type": "événement",
+   "text": "Prince de Dorne, il est sommé de comparaître avec tous ses fils.",
+   "quote": "Doran Martell, prince de Dorne, et tous ses fils"
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "événement",
+   "text": "Il est sommé de comparaître.",
+   "quote": "Le prêtre rouge Thoros de Myr."
+  },
+  {
+   "subject": "beric",
+   "type": "événement",
+   "text": "Il est sommé de comparaître.",
+   "quote": "Lord Béric Dondarrion."
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "événement",
+   "text": "Il est sommé de comparaître.",
+   "quote": "Lord Jason Mallister."
+  },
+  {
+   "subject": "bryce-caron",
+   "type": "événement",
+   "text": "Il est sommé de comparaître.",
+   "quote": "Lord Bryce Caron des Marches."
+  },
+  {
+   "subject": "lord-nerbosc",
+   "type": "événement",
+   "text": "Lord Tytos Nerbosc est sommé de comparaître.",
+   "quote": "Lord Tytos Nerbosc."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "événement",
+   "text": "Il est sommé de comparaître avec son héritier, ser Stevron.",
+   "quote": "Lord Walder Frey et son héritier, ser Stevron."
+  },
+  {
+   "subject": "karyl-vance",
+   "type": "événement",
+   "text": "Il est sommé de comparaître.",
+   "quote": "Lord Karyl Vance."
+  },
+  {
+   "subject": "jonos-bracken",
+   "type": "événement",
+   "text": "Il est sommé de comparaître.",
+   "quote": "Lord Jonos Bracken."
+  },
+  {
+   "subject": "lady-whent",
+   "type": "événement",
+   "text": "Lady Shella Whent est sommée de comparaître.",
+   "quote": "Lady Shella Whent."
+  },
+  {
+   "subject": "gerold-hightower",
+   "type": "relation",
+   "text": "Il a fait prononcer à ser Barristan ses vœux de garder le roi.",
+   "quote": "C’est Gerold Hightower en personne qui me fit prononcer mes vœux"
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "trait",
+   "text": "Il est surnommé l'Épée du Matin ; ser Barristan a combattu à ses côtés.",
+   "quote": "ser Arthur Dayne, l’Epée du Matin"
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "relation",
+   "text": "Ser Barristan a été l'un des boucliers du roi Aerys avant de servir le père de Joffrey.",
+   "quote": "j’ai été l’un des boucliers du roi Aerys"
+  }
  ],
  "houses": [
-  {"id": "slynt", "fact": "Janos Slynt est fieffé de Harrenhal et adopte pour blason une pertuisane sanglante.", "quote": "fieffé de la ci-devant résidence de Harrenhal", "seat": "harrenhal"}
+  {
+   "id": "slynt",
+   "fact": "Janos Slynt est fieffé de Harrenhal et adopte pour blason une pertuisane sanglante.",
+   "quote": "fieffé de la ci-devant résidence de Harrenhal",
+   "seat": "harrenhal"
+  }
  ],
  "control": [
-  {"region": "royaume", "house": "baratheon", "holder": "joffrey", "text": "Joffrey est proclamé roi, seigneur et maître des Sept Couronnes, avec sa mère comme reine régente.", "quote": "Joffrey Baratheon Lannister, premier du nom, roi des Andals"}
+  {
+   "region": "royaume",
+   "house": "baratheon",
+   "holder": "joffrey",
+   "text": "Joffrey est proclamé roi, seigneur et maître des Sept Couronnes, avec sa mère comme reine régente.",
+   "quote": "Joffrey Baratheon Lannister, premier du nom, roi des Andals"
+  }
  ],
  "omens": [],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "sansa-stark",
+   "text": "Eddard Stark est le père de Sansa.",
+   "quote": "Plaise à Votre Majesté, Sire, de m’accorder miséricorde pour mon père"
+  },
+  {
+   "a": "sansa-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Arya est la sœur de Sansa.",
+   "quote": "Plaise à Votre Majesté, Sire, de m’accorder miséricorde pour mon père"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "edmure",
+   "text": "Edmure est le fils de lord Hoster.",
+   "quote": "Lord Hoster Tully, son frère, ser Brynden, et son fils, ser Edmure."
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "fratrie",
+   "b": "brynden-tully",
+   "text": "Brynden est le frère de lord Hoster.",
+   "quote": "Lord Hoster Tully, son frère, ser Brynden, et son fils, ser Edmure."
+  },
+  {
+   "a": "lysa",
+   "rel": "parent",
+   "b": "robert-arryn",
+   "text": "Robert est le fils de Lysa Arryn.",
+   "quote": "Lady Lysa Arryn et son fils, lord Robert."
+  }
+ ]
 }

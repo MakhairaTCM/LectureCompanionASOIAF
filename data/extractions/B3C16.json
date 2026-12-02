@@ -7,69 +7,356 @@
  "summary_short": "Cersei fait faire une robe neuve à Sansa, qui songe à son avenir : elle espère épouser Willos Tyrell à Hautjardin et refuse l'évasion préparée par ser Dontos.",
  "summary": "Une couturière prend les mesures de Sansa pour une robe neuve commandée par la reine Cersei, à livrer avant le mariage du roi. Sansa s'inquiète des intentions de la reine mais se réjouit de la compagnie de Margaery et de ses dames, notamment les cousines Elinor, Alla et Megga. Elle repense à la sortie de chasse au faucon avec Margaery, au cours de laquelle elle l'a mise en garde contre Joffrey. Margaery répond que la présence de Loras dans la Garde la protégera, et Sansa reste inquiète. Elle raconte aussi à ser Dontos qu'elle compte partir pour Hautjardin épouser Willos Tyrell, et il s'y oppose violemment, lui disant que les Tyrell convoitent ses droits d'héritière de Winterfell. Sansa renonce à l'évasion prévue, rêve d'une vie à Hautjardin et prie pour Margaery et Loras. Elle attend avec impatience le moment de porter sa robe.",
  "locations": [
-  {"place_id": "donjon-rouge", "name": "le Donjon Rouge", "role": "principal", "precision": "exacte", "quote": "on chantait en chœur au septuaire du Donjon Rouge"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "destination", "precision": "exacte", "quote": "elle allait partir pour Hautjardin et y épouser Willos Tyrell"},
-  {"place_id": "porte-de-la-gadoue", "name": "la Gadoue", "role": "souvenir", "precision": "exacte", "quote": "les vantaux lacérés, défoncés de la Gadoue"},
-  {"place_id": "bois-du-roi", "name": "le Bois-du-Roi", "role": "souvenir", "precision": "exacte", "quote": "lorsqu'on atteignit le Bois-du-Roi"},
-  {"place_id": "bois-sacre-du-donjon-rouge", "name": "le bois sacré", "role": "souvenir", "precision": "exacte", "quote": "sous l'arbre-cœur. Elle n'avait pas, depuis, remis les pieds dans le bois sacré."},
-  {"place_id": "grand-septuaire-de-baelor", "name": "le Grand Septuaire de Baelor", "role": "destination", "precision": "exacte", "quote": "la cérémonie au Grand Septuaire de Baelor"},
-  {"place_id": "la-mander", "name": "la Mander", "role": "mentionné", "precision": "zone", "quote": "descendant mollement la Mander aux accords d'un luth"}
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "on chantait en chœur au septuaire du Donjon Rouge"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "elle allait partir pour Hautjardin et y épouser Willos Tyrell"
+  },
+  {
+   "place_id": "porte-de-la-gadoue",
+   "name": "la Gadoue",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "les vantaux lacérés, défoncés de la Gadoue"
+  },
+  {
+   "place_id": "bois-du-roi",
+   "name": "le Bois-du-Roi",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "lorsqu'on atteignit le Bois-du-Roi"
+  },
+  {
+   "place_id": "bois-sacre-du-donjon-rouge",
+   "name": "le bois sacré",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "sous l'arbre-cœur. Elle n'avait pas, depuis, remis les pieds dans le bois sacré."
+  },
+  {
+   "place_id": "grand-septuaire-de-baelor",
+   "name": "le Grand Septuaire de Baelor",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "la cérémonie au Grand Septuaire de Baelor"
+  },
+  {
+   "place_id": "la-mander",
+   "name": "la Mander",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "descendant mollement la Mander aux accords d'un luth"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "sansa-stark", "name": "Sansa", "present": true, "role": "POV, hôte forcée à Port-Réal"},
-  {"id": "couturiere-de-la-reine", "name": "la couturière", "present": true, "role": "vieille couturière qui prend les mesures de Sansa"},
-  {"id": "cersei-lannister", "name": "la reine Cersei", "present": false, "role": "reine régente, commande la robe"},
-  {"id": "margaery-tyrell", "name": "Margaery", "present": false, "role": "fiancée de Joffrey, bienveillante envers Sansa"},
-  {"id": "elinor-tyrell", "name": "Elinor", "present": false, "role": "cousine de Margaery, fiancée à Alyn"},
-  {"id": "alla-tyrell", "name": "Alla", "present": false, "role": "cousine de Margaery, chanteuse timide"},
-  {"id": "megga-tyrell", "name": "Megga", "present": false, "role": "cousine de Margaery, exubérante"},
-  {"id": "dame-leonette", "name": "lady Leonette", "present": false, "role": "dame de Margaery, enseigne la harpe"},
-  {"id": "dame-janna", "name": "lady Janna", "present": false, "role": "dame de Margaery, colporte les potins"},
-  {"id": "merry-crane", "name": "Merry Crane", "present": false, "role": "dame de Margaery"},
-  {"id": "dame-bulwer", "name": "la petite lady Bulwer", "present": false, "role": "dame de Margaery"},
-  {"id": "alyn-fiance-d-elinor", "name": "Alyn", "present": false, "role": "écuyer fils de lord Ambrose, fiancé d'Elinor"},
-  {"id": "dontos", "name": "ser Dontos", "present": false, "role": "propose à Sansa de s'évader"},
-  {"id": "willos-tyrell", "name": "Willos Tyrell", "present": false, "role": "prétendant pressenti de Sansa"},
-  {"id": "loras-tyrell", "name": "ser Loras", "present": false, "role": "chevalier de la Garde, frère de Margaery"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi, fiancé de Margaery"},
-  {"id": "sandor-clegane", "name": "le Limier", "present": false, "role": "souvenir de la nuit de la bataille"},
-  {"id": "aegon-l-indigne", "name": "Aegon l'Indigne", "present": false, "role": "ancien roi, évoqué"},
-  {"id": "naerys", "name": "la reine Naerys", "present": false, "role": "épouse d'Aegon l'Indigne, évoquée"},
-  {"id": "prince-chevalier-dragon", "name": "le prince Aemon", "present": false, "role": "frère du roi, protecteur de la reine Naerys"}
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": true,
+   "role": "POV, hôte forcée à Port-Réal"
+  },
+  {
+   "id": "couturiere-de-la-reine",
+   "name": "la couturière",
+   "present": true,
+   "role": "vieille couturière qui prend les mesures de Sansa"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "la reine Cersei",
+   "present": false,
+   "role": "reine régente, commande la robe"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery",
+   "present": false,
+   "role": "fiancée de Joffrey, bienveillante envers Sansa"
+  },
+  {
+   "id": "elinor-tyrell",
+   "name": "Elinor",
+   "present": false,
+   "role": "cousine de Margaery, fiancée à Alyn"
+  },
+  {
+   "id": "alla-tyrell",
+   "name": "Alla",
+   "present": false,
+   "role": "cousine de Margaery, chanteuse timide"
+  },
+  {
+   "id": "megga-tyrell",
+   "name": "Megga",
+   "present": false,
+   "role": "cousine de Margaery, exubérante"
+  },
+  {
+   "id": "dame-leonette",
+   "name": "lady Leonette",
+   "present": false,
+   "role": "dame de Margaery, enseigne la harpe"
+  },
+  {
+   "id": "dame-janna",
+   "name": "lady Janna",
+   "present": false,
+   "role": "dame de Margaery, colporte les potins"
+  },
+  {
+   "id": "merry-crane",
+   "name": "Merry Crane",
+   "present": false,
+   "role": "dame de Margaery"
+  },
+  {
+   "id": "dame-bulwer",
+   "name": "la petite lady Bulwer",
+   "present": false,
+   "role": "dame de Margaery"
+  },
+  {
+   "id": "alyn-fiance-d-elinor",
+   "name": "Alyn",
+   "present": false,
+   "role": "écuyer fils de lord Ambrose, fiancé d'Elinor"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos",
+   "present": false,
+   "role": "propose à Sansa de s'évader"
+  },
+  {
+   "id": "willos-tyrell",
+   "name": "Willos Tyrell",
+   "present": false,
+   "role": "prétendant pressenti de Sansa"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": false,
+   "role": "chevalier de la Garde, frère de Margaery"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi, fiancé de Margaery"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "souvenir de la nuit de la bataille"
+  },
+  {
+   "id": "aegon-l-indigne",
+   "name": "Aegon l'Indigne",
+   "present": false,
+   "role": "ancien roi, évoqué"
+  },
+  {
+   "id": "naerys",
+   "name": "la reine Naerys",
+   "present": false,
+   "role": "épouse d'Aegon l'Indigne, évoquée"
+  },
+  {
+   "id": "prince-chevalier-dragon",
+   "name": "le prince Aemon",
+   "present": false,
+   "role": "frère du roi, protecteur de la reine Naerys"
+  }
  ],
  "facts": [
-  {"subject": "sansa-stark", "type": "trait", "text": "Elle a grandi de trois pouces en un an et sa poitrine se développe ; la plupart de ses anciens vêtements ont été détruits par la fumée quand elle a tenté de brûler sa literie.", "quote": "elle avait tenté de brûler sa literie"},
-  {"subject": "sansa-stark", "type": "statut", "text": "Elle bénéficie de l'accueil de Margaery et de ses dames d'atour et partage leurs après-midi.", "quote": "Ses dames d'atour réservaient à Sansa un accueil aussi gracieux."},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle met Margaery en garde contre Joffrey, qu'elle dit cruel ; Margaery répond que la présence de Loras dans la Garde la protégera.", "quote": "Il ne faut pas vous marier avec lui."},
-  {"subject": "sansa-stark", "type": "relation", "text": "Elle rêve de partir à Hautjardin pour épouser Willos Tyrell, plus âgé qu'elle de la moitié et boiteux, et de lui donner des fils ; elle l'imagine souvent avec les traits de Loras.", "quote": "Willos Tyrell avait le double de son âge"},
-  {"subject": "sansa-stark", "type": "événement", "text": "Elle refuse l'évasion préparée par ser Dontos et lui dit qu'elle n'a plus besoin de bateau ni de barque.", "quote": "je n'ai plus besoin de bateau ni de barque"},
-  {"subject": "sansa-stark", "type": "statut", "text": "Selon Dontos, elle est l'héritière de Winterfell et les Tyrell cherchent à épouser ses droits ; elle pense que Robb aura un fils et que Willos aura Hautjardin.", "quote": "vous êtes l'héritière de Winterfell"},
-  {"subject": "sansa-stark", "type": "relation", "text": "Elle projette d'allumer des cierges au septuaire pour Margaery et pour Loras.", "quote": "elle allumerait un cierge devant la Mère d'En-Haut"},
-  {"subject": "couturiere-de-la-reine", "type": "statut", "text": "Couturière qui sert la reine depuis des années ; elle a six ouvrières et douze apprenties pour la robe de dentelle de Myr et soie de Sansa.", "quote": "J'ai six ouvrières et douze apprenties"},
-  {"subject": "cersei-lannister", "type": "événement", "text": "Elle a commandé à Sansa une robe neuve, car elle doit cesser de s'habiller comme une fillette ; Sansa pense que c'est pour le mariage du roi.", "quote": "C'est la reine en personne qui l'a commandée pour vous."},
-  {"subject": "margaery-tyrell", "type": "relation", "text": "Elle appelle Sansa sa sœur et l'emmène chasser au faucon ; elle estime Joffrey vaniteux et cruel mais se croit protégée par Loras.", "quote": "Joff est pourri de vanité"},
-  {"subject": "margaery-tyrell", "type": "événement", "text": "Son père a contraint Joffrey à prendre Loras dans sa Garde avant de lui accorder sa main.", "quote": "avant de lui accorder ma main, Père l'a contraint à prendre Loras dans sa Garde"},
-  {"subject": "elinor-tyrell", "type": "relation", "text": "Spirituelle et élancée, cousine de Margaery, elle est promise à Alyn, fils de lord Ambrose, qu'elle épousera quand il aura gagné ses éperons.", "quote": "Elinor, elle, était promise à un jeune écuyer, fils de lord Ambrose"},
-  {"subject": "alyn-fiance-d-elinor", "type": "événement", "text": "À la bataille de la Néra, il a abattu un arbalétrier myrote et un homme d'armes Mullendor en portant la faveur d'Elinor.", "quote": "Alyn avait abattu un arbalétrier myrote et un homme d'armes Mullendor"},
-  {"subject": "megga-tyrell", "type": "trait", "text": "Ronde et exubérante, elle raffole de se faire embrasser et regrette que Sansa ait perdu Joffrey.", "quote": "Le roi Joffrey a de si belles lèvres"},
-  {"subject": "alla-tyrell", "type": "trait", "text": "Jolie et timide, elle a une belle voix et chante des chansons de chevalerie en jouant de la harpe.", "quote": "Alla, qui possédait une voix ravissante"},
-  {"subject": "dame-leonette", "type": "relation", "text": "Elle donne à Sansa des leçons de harpe.", "quote": "Lady Leonette lui donnait des leçons de harpe"},
-  {"subject": "dontos", "type": "événement", "text": "Apprenant que Sansa veut épouser Willos Tyrell, il s'y oppose avec horreur, la traite d'héritière de Winterfell et lui rappelle d'exécuter ses consignes pour la nuit des noces de Joffrey avec sa résille d'argent.", "quote": "ces Tyrell ne sont que des Lannister fleuris"},
-  {"subject": "willos-tyrell", "type": "trait", "text": "Il a le double de l'âge de Sansa, boite et héritera de Hautjardin ; il possède les meilleurs oiseaux des Sept Couronnes, selon Margaery.", "quote": "Willos a les meilleurs oiseaux des Sept Couronnes"},
-  {"subject": "loras-tyrell", "type": "statut", "text": "Chevalier de la Garde, il est considéré comme la fleur des chevaliers, et protège Margaery de jour comme de nuit.", "quote": "Que ser Loras fût la fleur des chevaliers"},
-  {"subject": "aegon-l-indigne", "type": "événement", "text": "Il n'a jamais levé la main sur la reine Naerys, mais a fait décapiter les amants quand un membre de sa Garde s'est épris d'une de ses maîtresses.", "quote": "les amants l'avaient bel et bien payé de leurs têtes"},
-  {"subject": "sandor-clegane", "type": "événement", "text": "La nuit de la bataille, ivre, il a embrassé Sansa, menacé de la tuer et obligé à chanter une chanson.", "quote": "m'a obligée à lui chanter une chanson"}
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle a grandi de trois pouces en un an et sa poitrine se développe ; la plupart de ses anciens vêtements ont été détruits par la fumée quand elle a tenté de brûler sa literie.",
+   "quote": "elle avait tenté de brûler sa literie"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle bénéficie de l'accueil de Margaery et de ses dames d'atour et partage leurs après-midi.",
+   "quote": "Ses dames d'atour réservaient à Sansa un accueil aussi gracieux."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle met Margaery en garde contre Joffrey, qu'elle dit cruel ; Margaery répond que la présence de Loras dans la Garde la protégera.",
+   "quote": "Il ne faut pas vous marier avec lui."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Elle rêve de partir à Hautjardin pour épouser Willos Tyrell, plus âgé qu'elle de la moitié et boiteux, et de lui donner des fils ; elle l'imagine souvent avec les traits de Loras.",
+   "quote": "Willos Tyrell avait le double de son âge"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle refuse l'évasion préparée par ser Dontos et lui dit qu'elle n'a plus besoin de bateau ni de barque.",
+   "quote": "je n'ai plus besoin de bateau ni de barque"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Selon Dontos, elle est l'héritière de Winterfell et les Tyrell cherchent à épouser ses droits ; elle pense que Robb aura un fils et que Willos aura Hautjardin.",
+   "quote": "vous êtes l'héritière de Winterfell"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Elle projette d'allumer des cierges au septuaire pour Margaery et pour Loras.",
+   "quote": "elle allumerait un cierge devant la Mère d'En-Haut"
+  },
+  {
+   "subject": "couturiere-de-la-reine",
+   "type": "statut",
+   "text": "Couturière qui sert la reine depuis des années ; elle a six ouvrières et douze apprenties pour la robe de dentelle de Myr et soie de Sansa.",
+   "quote": "J'ai six ouvrières et douze apprenties"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle a commandé à Sansa une robe neuve, car elle doit cesser de s'habiller comme une fillette ; Sansa pense que c'est pour le mariage du roi.",
+   "quote": "C'est la reine en personne qui l'a commandée pour vous."
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "relation",
+   "text": "Elle appelle Sansa sa sœur et l'emmène chasser au faucon ; elle estime Joffrey vaniteux et cruel mais se croit protégée par Loras.",
+   "quote": "Joff est pourri de vanité"
+  },
+  {
+   "subject": "margaery-tyrell",
+   "type": "événement",
+   "text": "Son père a contraint Joffrey à prendre Loras dans sa Garde avant de lui accorder sa main.",
+   "quote": "avant de lui accorder ma main, Père l'a contraint à prendre Loras dans sa Garde"
+  },
+  {
+   "subject": "elinor-tyrell",
+   "type": "relation",
+   "text": "Spirituelle et élancée, cousine de Margaery, elle est promise à Alyn, fils de lord Ambrose, qu'elle épousera quand il aura gagné ses éperons.",
+   "quote": "Elinor, elle, était promise à un jeune écuyer, fils de lord Ambrose"
+  },
+  {
+   "subject": "alyn-fiance-d-elinor",
+   "type": "événement",
+   "text": "À la bataille de la Néra, il a abattu un arbalétrier myrote et un homme d'armes Mullendor en portant la faveur d'Elinor.",
+   "quote": "Alyn avait abattu un arbalétrier myrote et un homme d'armes Mullendor"
+  },
+  {
+   "subject": "megga-tyrell",
+   "type": "trait",
+   "text": "Ronde et exubérante, elle raffole de se faire embrasser et regrette que Sansa ait perdu Joffrey.",
+   "quote": "Le roi Joffrey a de si belles lèvres"
+  },
+  {
+   "subject": "alla-tyrell",
+   "type": "trait",
+   "text": "Jolie et timide, elle a une belle voix et chante des chansons de chevalerie en jouant de la harpe.",
+   "quote": "Alla, qui possédait une voix ravissante"
+  },
+  {
+   "subject": "dame-leonette",
+   "type": "relation",
+   "text": "Elle donne à Sansa des leçons de harpe.",
+   "quote": "Lady Leonette lui donnait des leçons de harpe"
+  },
+  {
+   "subject": "dontos",
+   "type": "événement",
+   "text": "Apprenant que Sansa veut épouser Willos Tyrell, il s'y oppose avec horreur, la traite d'héritière de Winterfell et lui rappelle d'exécuter ses consignes pour la nuit des noces de Joffrey avec sa résille d'argent.",
+   "quote": "ces Tyrell ne sont que des Lannister fleuris"
+  },
+  {
+   "subject": "willos-tyrell",
+   "type": "trait",
+   "text": "Il a le double de l'âge de Sansa, boite et héritera de Hautjardin ; il possède les meilleurs oiseaux des Sept Couronnes, selon Margaery.",
+   "quote": "Willos a les meilleurs oiseaux des Sept Couronnes"
+  },
+  {
+   "subject": "loras-tyrell",
+   "type": "statut",
+   "text": "Chevalier de la Garde, il est considéré comme la fleur des chevaliers, et protège Margaery de jour comme de nuit.",
+   "quote": "Que ser Loras fût la fleur des chevaliers"
+  },
+  {
+   "subject": "aegon-l-indigne",
+   "type": "événement",
+   "text": "Il n'a jamais levé la main sur la reine Naerys, mais a fait décapiter les amants quand un membre de sa Garde s'est épris d'une de ses maîtresses.",
+   "quote": "les amants l'avaient bel et bien payé de leurs têtes"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "La nuit de la bataille, ivre, il a embrassé Sansa, menacé de la tuer et obligé à chanter une chanson.",
+   "quote": "m'a obligée à lui chanter une chanson"
+  }
  ],
  "houses": [
-  {"id": "tyrell", "fact": "Les cousines Elinor, Alla et Megga viennent de branches cadettes de la maison Tyrell.", "quote": "toutes issues de branches cadettes de la maison Tyrell"}
+  {
+   "id": "tyrell",
+   "fact": "Les cousines Elinor, Alla et Megga viennent de branches cadettes de la maison Tyrell.",
+   "quote": "toutes issues de branches cadettes de la maison Tyrell"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Sansa fait le cauchemar d'épouser Joffrey et de devenir Ilyn Payne, le bourreau, la nuit de noces.", "quote": "quitte, au cours de leur nuit de noces, à devenir Ilyn Payne, le bourreau"}
+  {
+   "text": "Sansa fait le cauchemar d'épouser Joffrey et de devenir Ilyn Payne, le bourreau, la nuit de noces.",
+   "quote": "quitte, au cours de leur nuit de noces, à devenir Ilyn Payne, le bourreau"
+  }
  ],
  "reader_inferences": [
-  {"text": "Ser Dontos s'oppose à ce que Sansa épouse un Tyrell, car il tient à son propre plan d'évasion pour la nuit des noces de Joffrey.", "subjects": ["dontos", "sansa-stark"], "evidence": ["B3C16"], "note": "Il ne donne pas d'autre raison que la sécurité de Sansa."}
+  {
+   "text": "Ser Dontos s'oppose à ce que Sansa épouse un Tyrell, car il tient à son propre plan d'évasion pour la nuit des noces de Joffrey.",
+   "subjects": [
+    "dontos",
+    "sansa-stark"
+   ],
+   "evidence": [
+    "B3C16"
+   ],
+   "note": "Il ne donne pas d'autre raison que la sécurité de Sansa."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "margaery-tyrell",
+   "rel": "fratrie",
+   "b": "loras-tyrell",
+   "text": "Loras est le frère de Margaery.",
+   "quote": "avant de lui accorder ma main, Père l'a contraint à prendre Loras dans sa Garde"
+  },
+  {
+   "a": "joffrey",
+   "rel": "fiance",
+   "b": "margaery-tyrell",
+   "text": "Margaery est la fiancée de Joffrey.",
+   "quote": "avant de lui accorder ma main, Père l'a contraint à prendre Loras dans sa Garde"
+  },
+  {
+   "a": "elinor-tyrell",
+   "rel": "fiance",
+   "b": "alyn-fiance-d-elinor",
+   "text": "Elinor est promise à Alyn, fils de lord Ambrose.",
+   "quote": "Elinor, elle, était promise à un jeune écuyer, fils de lord Ambrose"
+  }
+ ]
 }

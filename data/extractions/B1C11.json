@@ -7,52 +7,251 @@
  "summary_short": "Aux portes de Pentos, Daenerys est mariée à Khal Drogo devant tout son khalasar. Parmi ses présents figurent trois œufs de dragon pétrifiés offerts par Illyrio et une pouliche argentée offerte par Drogo.",
  "summary": "Khal Drogo a réuni son khalasar de quarante mille guerriers hors des murs de Pentos pour ses noces avec Daenerys. Viserys s'impatiente de recevoir la couronne promise, mais Illyrio et ser Jorah Mormont, qui s'est mis au service des exilés, lui conseillent la patience : Drogo doit d'abord présenter sa femme à Vaes Dothrak. La fête dure tout le jour, au milieu de beuveries et de duels mortels que les Dothrakis jugent de bon augure ; Daenerys, terrifiée et seule, se répète qu'elle est du sang du dragon. Elle reçoit ses présents : trois servantes de la part de Viserys, des livres de ser Jorah, trois œufs de dragon pétrifiés d'Illyrio, et les armes des sang-coureurs, qu'elle cède à son époux selon la coutume. Drogo lui offre une pouliche gris argent ; en la montant, Daenerys perd sa peur pour la première fois et saute par-dessus un feu, ce qui fait sourire son mari. Viserys la menace de nouveau. À la nuit tombée, Drogo l'emmène loin du camp.",
  "locations": [
-  {"place_id": "pentos", "name": "aux portes de Pentos", "role": "principal", "precision": "exacte", "note": "camp du khalasar hors des murs", "quote": "C’est en rase campagne, aux portes de Pentos"},
-  {"place_id": "vaes-dothrak", "name": "Vaes Dothrak", "role": "destination", "precision": "exacte", "note": "Drogo doit y présenter sa femme", "quote": "il lui faut encore se rendre en grand cortège à Vaes Dothrak pour présenter sa femme au dosh khaleen"},
-  {"place_id": "lys", "name": "Lys", "role": "mentionné", "precision": "exacte", "quote": "Doreah la blondeur et le regard clair des filles de Lys"},
-  {"place_id": "contrees-de-l-ombre", "name": "les Contrées de l'Ombre, par-delà Asshai", "role": "mentionné", "precision": "zone", "note": "origine des œufs de dragon", "quote": "Ils proviennent des Contrées de l’Ombre, par-delà Asshai."}
+  {
+   "place_id": "pentos",
+   "name": "aux portes de Pentos",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "camp du khalasar hors des murs",
+   "quote": "C’est en rase campagne, aux portes de Pentos"
+  },
+  {
+   "place_id": "vaes-dothrak",
+   "name": "Vaes Dothrak",
+   "role": "destination",
+   "precision": "exacte",
+   "note": "Drogo doit y présenter sa femme",
+   "quote": "il lui faut encore se rendre en grand cortège à Vaes Dothrak pour présenter sa femme au dosh khaleen"
+  },
+  {
+   "place_id": "lys",
+   "name": "Lys",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Doreah la blondeur et le regard clair des filles de Lys"
+  },
+  {
+   "place_id": "contrees-de-l-ombre",
+   "name": "les Contrées de l'Ombre, par-delà Asshai",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "origine des œufs de dragon",
+   "quote": "Ils proviennent des Contrées de l’Ombre, par-delà Asshai."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "daenerys-targaryen", "name": "Daenerys Targaryen", "present": true, "role": "POV, épouse Khal Drogo"},
-  {"id": "khal-drogo", "name": "Khal Drogo", "present": true, "role": "époux de Daenerys"},
-  {"id": "viserys-targaryen", "name": "Viserys", "present": true, "role": "frère de Daenerys, attend sa couronne"},
-  {"id": "illyrio-mopatis", "name": "maître Illyrio", "present": true, "role": "organisateur du mariage, traducteur"},
-  {"id": "jorah-mormont", "name": "ser Jorah Mormont", "present": true, "role": "au service des exilés"},
-  {"id": "irri", "name": "Irri", "present": true, "role": "servante dothrak de Daenerys"},
-  {"id": "jhiqui", "name": "Jhiqui", "present": true, "role": "servante dothrak de Daenerys"},
-  {"id": "doreah", "name": "Doreah", "present": true, "role": "servante lysienne de Daenerys"},
-  {"id": "haggo", "name": "Haggo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "cohollo", "name": "Cohollo", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "qotho", "name": "Qotho", "present": true, "role": "sang-coureur de Drogo"},
-  {"id": "aegon-le-conquerant", "name": "Aegon le Conquérant", "present": false, "role": "ancêtre invoqué par Daenerys"},
-  {"id": "l-usurpateur", "name": "l'usurpateur", "present": false, "role": "occupe le trône du père de Viserys"}
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys Targaryen",
+   "present": true,
+   "role": "POV, épouse Khal Drogo"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": true,
+   "role": "époux de Daenerys"
+  },
+  {
+   "id": "viserys-targaryen",
+   "name": "Viserys",
+   "present": true,
+   "role": "frère de Daenerys, attend sa couronne"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "maître Illyrio",
+   "present": true,
+   "role": "organisateur du mariage, traducteur"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah Mormont",
+   "present": true,
+   "role": "au service des exilés"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "servante dothrak de Daenerys"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "servante dothrak de Daenerys"
+  },
+  {
+   "id": "doreah",
+   "name": "Doreah",
+   "present": true,
+   "role": "servante lysienne de Daenerys"
+  },
+  {
+   "id": "haggo",
+   "name": "Haggo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "cohollo",
+   "name": "Cohollo",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "qotho",
+   "name": "Qotho",
+   "present": true,
+   "role": "sang-coureur de Drogo"
+  },
+  {
+   "id": "aegon-le-conquerant",
+   "name": "Aegon le Conquérant",
+   "present": false,
+   "role": "ancêtre invoqué par Daenerys"
+  },
+  {
+   "id": "l-usurpateur",
+   "name": "l'usurpateur",
+   "present": false,
+   "role": "occupe le trône du père de Viserys"
+  }
  ],
  "facts": [
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Épouse Khal Drogo devant le khalasar, aux portes de Pentos ; on l'appelle désormais Khaleesi.", "quote": "que Daenerys Targaryen devint avec terreur l’épouse de Khal Drogo"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "Reçoit trois œufs de dragon pétrifiés, l'un vert sombre, l'un crème pailleté d'or, l'un noir veiné de rouge.", "quote": "trois œufs gigantesques qu’elle contempla, suffoquée"},
-  {"subject": "daenerys-targaryen", "type": "événement", "text": "En montant la pouliche offerte par Drogo, elle perd sa peur, saute par-dessus un feu et déclare que Drogo lui a donné le vent.", "quote": "Dites à Khal Drogo qu’il m’a donné le vent."},
-  {"subject": "daenerys-targaryen", "type": "trait", "text": "Se répète qu'elle est du sang du dragon pour se donner du courage.", "quote": "Je suis le sang du dragon. Je suis Daenerys du Typhon, princesse de Peyredragon, semence et sang d’Aegon le Conquérant."},
-  {"subject": "khal-drogo", "type": "trait", "text": "Commande un khalasar de quarante mille guerriers ; il ne parle presque pas la langue des Sept Couronnes.", "quote": "étaient accourus quarante mille guerriers"},
-  {"subject": "khal-drogo", "type": "événement", "text": "Offre à Daenerys une pouliche gris argent, orgueil du khalasar, et sourit pour la première fois quand elle la monte.", "quote": "D’argent, pour l’argent de votre chevelure."},
-  {"subject": "khal-drogo", "type": "statut", "text": "Doit se rendre à Vaes Dothrak pour présenter sa femme au dosh khaleen avant toute expédition, si les oracles sont favorables.", "quote": "Si les oracles sont favorables à l’expédition."},
-  {"subject": "viserys-targaryen", "type": "trait", "text": "Impatient d'obtenir la couronne promise par Drogo ; il enrage que sa sœur ait le pas sur lui et la menace de nouveau.", "quote": "Le trône de mon père geint sous l’usurpateur. Combien de temps devrai-je attendre ?"},
-  {"subject": "illyrio-mopatis", "type": "événement", "text": "Offre les œufs de dragon ; selon Daenerys, il s'est enrichi en esclaves et en chevaux en la vendant à Drogo.", "quote": "la fortune en esclaves et en chevaux qu’il venait d’amasser en la vendant elle-même à Drogo"},
-  {"subject": "jorah-mormont", "type": "relation", "text": "A offert son épée aux exilés le soir où Viserys a conclu le mariage, et ne les quitte plus ; il a voyagé jusqu'à Vaes Dothrak et offre des livres à Daenerys.", "quote": "Il avait offert son épée le soir même où le frère concluait la vente de sa sœur"},
-  {"subject": "irri", "type": "trait", "text": "Servante dothrak offerte à Daenerys, chargée de lui apprendre l'équitation.", "quote": "Irri t’apprendra l’équitation"},
-  {"subject": "jhiqui", "type": "trait", "text": "Servante dothrak offerte à Daenerys, chargée de lui apprendre la langue dothrak.", "quote": "Jhiqui la langue des siens"},
-  {"subject": "doreah", "type": "trait", "text": "Servante blonde aux yeux clairs, originaire de Lys, offerte à Daenerys.", "quote": "Doreah la blondeur et le regard clair des filles de Lys"},
-  {"subject": "haggo", "type": "événement", "text": "Sang-coureur de Drogo ; il offre un fouet à manche d'argent.", "quote": "Haggo lui remit un grand fouet de cuir à manche d’argent"},
-  {"subject": "cohollo", "type": "événement", "text": "Sang-coureur de Drogo ; il offre un arakh repoussé d'or.", "quote": "Cohollo un arakh repoussé d’or"},
-  {"subject": "qotho", "type": "événement", "text": "Sang-coureur de Drogo ; il offre un arc en os de dragon.", "quote": "Qotho an arc plus haut qu’elle, en os de dragon"}
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Épouse Khal Drogo devant le khalasar, aux portes de Pentos ; on l'appelle désormais Khaleesi.",
+   "quote": "que Daenerys Targaryen devint avec terreur l’épouse de Khal Drogo"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Reçoit trois œufs de dragon pétrifiés, l'un vert sombre, l'un crème pailleté d'or, l'un noir veiné de rouge.",
+   "quote": "trois œufs gigantesques qu’elle contempla, suffoquée"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "En montant la pouliche offerte par Drogo, elle perd sa peur, saute par-dessus un feu et déclare que Drogo lui a donné le vent.",
+   "quote": "Dites à Khal Drogo qu’il m’a donné le vent."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Se répète qu'elle est du sang du dragon pour se donner du courage.",
+   "quote": "Je suis le sang du dragon. Je suis Daenerys du Typhon, princesse de Peyredragon, semence et sang d’Aegon le Conquérant."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "trait",
+   "text": "Commande un khalasar de quarante mille guerriers ; il ne parle presque pas la langue des Sept Couronnes.",
+   "quote": "étaient accourus quarante mille guerriers"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "événement",
+   "text": "Offre à Daenerys une pouliche gris argent, orgueil du khalasar, et sourit pour la première fois quand elle la monte.",
+   "quote": "D’argent, pour l’argent de votre chevelure."
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Doit se rendre à Vaes Dothrak pour présenter sa femme au dosh khaleen avant toute expédition, si les oracles sont favorables.",
+   "quote": "Si les oracles sont favorables à l’expédition."
+  },
+  {
+   "subject": "viserys-targaryen",
+   "type": "trait",
+   "text": "Impatient d'obtenir la couronne promise par Drogo ; il enrage que sa sœur ait le pas sur lui et la menace de nouveau.",
+   "quote": "Le trône de mon père geint sous l’usurpateur. Combien de temps devrai-je attendre ?"
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "événement",
+   "text": "Offre les œufs de dragon ; selon Daenerys, il s'est enrichi en esclaves et en chevaux en la vendant à Drogo.",
+   "quote": "la fortune en esclaves et en chevaux qu’il venait d’amasser en la vendant elle-même à Drogo"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "relation",
+   "text": "A offert son épée aux exilés le soir où Viserys a conclu le mariage, et ne les quitte plus ; il a voyagé jusqu'à Vaes Dothrak et offre des livres à Daenerys.",
+   "quote": "Il avait offert son épée le soir même où le frère concluait la vente de sa sœur"
+  },
+  {
+   "subject": "irri",
+   "type": "trait",
+   "text": "Servante dothrak offerte à Daenerys, chargée de lui apprendre l'équitation.",
+   "quote": "Irri t’apprendra l’équitation"
+  },
+  {
+   "subject": "jhiqui",
+   "type": "trait",
+   "text": "Servante dothrak offerte à Daenerys, chargée de lui apprendre la langue dothrak.",
+   "quote": "Jhiqui la langue des siens"
+  },
+  {
+   "subject": "doreah",
+   "type": "trait",
+   "text": "Servante blonde aux yeux clairs, originaire de Lys, offerte à Daenerys.",
+   "quote": "Doreah la blondeur et le regard clair des filles de Lys"
+  },
+  {
+   "subject": "haggo",
+   "type": "événement",
+   "text": "Sang-coureur de Drogo ; il offre un fouet à manche d'argent.",
+   "quote": "Haggo lui remit un grand fouet de cuir à manche d’argent"
+  },
+  {
+   "subject": "cohollo",
+   "type": "événement",
+   "text": "Sang-coureur de Drogo ; il offre un arakh repoussé d'or.",
+   "quote": "Cohollo un arakh repoussé d’or"
+  },
+  {
+   "subject": "qotho",
+   "type": "événement",
+   "text": "Sang-coureur de Drogo ; il offre un arc en os de dragon.",
+   "quote": "Qotho an arc plus haut qu’elle, en os de dragon"
+  }
  ],
  "houses": [
-  {"id": "targaryen", "fact": "Viserys porte un dragon écarlate sur fond noir.", "quote": "une tunique de laine noire frappée d’un dragon écarlate"}
+  {
+   "id": "targaryen",
+   "fact": "Viserys porte un dragon écarlate sur fond noir.",
+   "quote": "une tunique de laine noire frappée d’un dragon écarlate"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "La nuit précédant ses noces, Daenerys rêve d'un dragon au milieu de colonnes de feu, qui la fixe de ses yeux embrasés.", "quote": "d’immenses colonnes de feu s’élevaient tout autour, dont le dragon occupait le centre"},
-  {"text": "Pour les Dothrakis, une noce sans au moins trois morts présage le pire ; une douzaine d'hommes meurent ce jour-là, signe très favorable.", "quote": "Une noce que ne bénissent pas au moins trois morts leur paraît présager du pire."}
+  {
+   "text": "La nuit précédant ses noces, Daenerys rêve d'un dragon au milieu de colonnes de feu, qui la fixe de ses yeux embrasés.",
+   "quote": "d’immenses colonnes de feu s’élevaient tout autour, dont le dragon occupait le centre"
+  },
+  {
+   "text": "Pour les Dothrakis, une noce sans au moins trois morts présage le pire ; une douzaine d'hommes meurent ce jour-là, signe très favorable.",
+   "quote": "Une noce que ne bénissent pas au moins trois morts leur paraît présager du pire."
+  }
  ],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "khal-drogo",
+   "rel": "conjoint",
+   "b": "daenerys-targaryen",
+   "text": "Daenerys épouse Khal Drogo.",
+   "quote": "que Daenerys Targaryen devint avec terreur l’épouse de Khal Drogo"
+  },
+  {
+   "a": "viserys-targaryen",
+   "rel": "fratrie",
+   "b": "daenerys-targaryen",
+   "text": "Viserys est le frère de Daenerys.",
+   "quote": "Le trône de mon père geint sous l’usurpateur. Combien de temps devrai-je attendre ?"
+  }
+ ],
+ "identity_links": []
 }

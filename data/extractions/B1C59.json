@@ -7,122 +7,802 @@
  "summary_short": "L'armée de Robb est bloquée par les Jumeaux, dont lord Walder Frey tient les portes closes. Catelyn négocie seule avec lui un accord de passage contre des alliances matrimoniales et des pupilles.",
  "summary": "L'armée du Nord sort du Neck et marche vers le Conflans, tandis que Catelyn s'inquiète pour son père, son frère et les siens. Les éclaireurs apprennent que Walder Frey a concentré quatre mille hommes aux Jumeaux, seul passage sur la Verfurque, et Catelyn conseille à Robb de ne rien présumer de lui. Ser Brynden rapporte ensuite la défaite d'Edmure sous Vivesaigues et la fermeture des portes des Jumeaux. Devant les murailles, les bannerets jugent un assaut vain et se méfient de l'invitation que lord Frey leur adresse. Catelyn se propose pour négocier, laisse ser Perwyn Frey en gage et entre dans le château. Lord Walder, nonagénaire et acariâtre, fait d'abord valoir ses griefs envers les Tully, puis marchande. Au soir, Catelyn annonce à Robb le prix du passage : les épées de Frey, sauf quatre cents, deux petits-fils de Frey placés à Winterfell, Olyvar comme écuyer, un mariage pour Arya et un autre pour Robb. Robb accepte, l'armée traverse la nuit, et le gros de l'infanterie, sous les ordres de Roose Bolton, reste sur la rive gauche pour marcher vers le sud.",
  "locations": [
-  {"place_id": "le-neck", "name": "le Neck", "role": "mentionné", "precision": "zone", "note": "L'armée en sort au début du chapitre.", "quote": "entre les noires fondrières du Neck"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "principal", "precision": "exacte", "note": "Deux châteaux jumeaux de part et d'autre du pont sur la Verfurque, avec la tour de l'Eau en son milieu.", "quote": "résidence et siège des sires du Pont"},
-  {"place_id": "verfurque", "name": "la Verfurque", "role": "principal", "precision": "zone", "quote": "Si preste et profonde que fût en ce lieu la Verfurque"},
-  {"place_id": "vivesaigues", "name": "Vivesaigues", "role": "mentionné", "precision": "exacte", "quote": "On s’est battu sous les remparts de Vivesaigues"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "mentionné", "precision": "exacte", "quote": "pour escorter à Winterfell deux de ses petits-fils"},
-  {"place_id": "moat-cailin", "name": "Moat Cailin", "role": "mentionné", "precision": "exacte", "quote": "battre en retraite sur Moat Cailin"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "mentionné", "precision": "exacte", "quote": "sous le Donjon Rouge"},
-  {"place_id": "castral-roc", "name": "Castral Roc", "role": "mentionné", "precision": "exacte", "quote": "Les relations de lord Walder avec Castral Roc"},
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "mentionné", "precision": "exacte", "quote": "chez lord Stannis à Peyredragon"}
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "L'armée en sort au début du chapitre.",
+   "quote": "entre les noires fondrières du Neck"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "Deux châteaux jumeaux de part et d'autre du pont sur la Verfurque, avec la tour de l'Eau en son milieu.",
+   "quote": "résidence et siège des sires du Pont"
+  },
+  {
+   "place_id": "verfurque",
+   "name": "la Verfurque",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Si preste et profonde que fût en ce lieu la Verfurque"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "On s’est battu sous les remparts de Vivesaigues"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "pour escorter à Winterfell deux de ses petits-fils"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "battre en retraite sur Moat Cailin"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "sous le Donjon Rouge"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Les relations de lord Walder avec Castral Roc"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "chez lord Stannis à Peyredragon"
+  }
  ],
- "movement": {"character": "catelyn-stark", "from": "le-neck", "to": "les-jumeaux", "note": "Catelyn avance avec l'armée de Robb jusqu'aux Jumeaux puis traverse la Verfurque."},
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "le-neck",
+  "to": "les-jumeaux",
+  "note": "Catelyn avance avec l'armée de Robb jusqu'aux Jumeaux puis traverse la Verfurque."
+ },
  "characters": [
-  {"id": "catelyn-stark", "name": "Catelyn", "present": true, "role": "POV, négocie le passage"},
-  {"id": "robb-stark", "name": "Robb", "present": true, "role": "commande l'armée du Nord"},
-  {"id": "walder-frey", "name": "lord Walder Frey", "present": true, "role": "seigneur des Jumeaux, dit le Tardif"},
-  {"id": "stevron-frey", "name": "ser Stevron Frey", "present": true, "role": "héritier de lord Walder"},
-  {"id": "perwyn-frey", "name": "ser Perwyn", "present": true, "role": "plus jeune fils de Walder Frey, laissé en gage"},
-  {"id": "ryger", "name": "Ryger", "present": true, "role": "fils de lord Walder, congédié par lui"},
-  {"id": "danwell-frey", "name": "Danwell", "present": true, "role": "fils de lord Walder"},
-  {"id": "whalen-frey", "name": "Whalen", "present": true, "role": "fils de lord Walder"},
-  {"id": "jared-frey", "name": "ser Jared Frey", "present": true, "role": "fils du second lit de lord Walder"},
-  {"id": "hosteen-frey", "name": "ser Hosteen Frey", "present": true, "role": "fils de lord Walder"},
-  {"id": "ron-rivers", "name": "Ron Rivers", "present": true, "role": "bâtard de lord Walder"},
-  {"id": "huitieme-epouse-de-walder", "name": "lady Frey", "present": true, "role": "huitième épouse de lord Walder, seize ans"},
-  {"id": "olyvar-frey", "name": "Olyvar", "present": false, "role": "fils de lord Walder, futur écuyer de Robb"},
-  {"id": "elmar-frey", "name": "Elmar", "present": false, "role": "dernier fils de lord Walder, promis à Arya"},
-  {"id": "petits-fils-walder-frey", "name": "Walder et Walder", "present": false, "role": "petits-fils de lord Walder, pupilles de Catelyn", "kind": "groupe"},
-  {"id": "brynden-tully", "name": "le Silure", "present": true, "role": "oncle de Catelyn, éclaireur"},
-  {"id": "theon-greyjoy", "name": "Theon", "present": true, "role": "compagnon de Robb, porte les messages"},
-  {"id": "ser-addam", "name": "ser Addam Marpheux", "present": false, "role": "commande le détachement lannister"},
-  {"id": "robett-glover", "name": "Robett Glover", "present": true, "role": "banneret de Robb"},
-  {"id": "galbart-glover", "name": "Galbart Glover", "present": true, "role": "banneret de Robb"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": true, "role": "banneret, commande le gros de l'infanterie"},
-  {"id": "lord-omble", "name": "Lard-Jon", "present": true, "role": "banneret de Robb"},
-  {"id": "rickard-karstark", "name": "Rickard Karstark", "present": true, "role": "banneret de Robb"},
-  {"id": "helman-tallhart", "name": "Helman Tallhart", "present": true, "role": "banneret, futur chef de la garnison"},
-  {"id": "wendel-manderly", "name": "ser Wendel Manderly", "present": true, "role": "fils de lord Manderly"},
-  {"id": "wylis-manderly", "name": "ser Wylis", "present": true, "role": "fils de lord Manderly"},
-  {"id": "vent-gris", "name": "Vent Gris", "present": true, "role": "loup-garou de Robb"},
-  {"id": "hoster-tully", "name": "lord Hoster", "present": false, "role": "père de Catelyn, malade"},
-  {"id": "edmure", "name": "Edmure", "present": false, "role": "frère de Catelyn, capturé"},
-  {"id": "lord-nerbosc", "name": "lord Nerbosc", "present": false, "role": "réfugié dans Vivesaigues"},
-  {"id": "jaime-lannister", "name": "le Régicide", "present": false, "role": "assiège Vivesaigues"},
-  {"id": "tywin-lannister", "name": "lord Tywin", "present": false, "role": "avance au sud"},
-  {"id": "eddard-stark", "name": "Ned", "present": false, "role": "prisonnier au Donjon Rouge"},
-  {"id": "lysa", "name": "Lysa", "present": false, "role": "sœur de Catelyn"},
-  {"id": "jon-arryn", "name": "Jon Arryn", "present": false, "role": "ancien Main du Roi, mort"},
-  {"id": "robert-arryn", "name": "le fils de Lysa", "present": false, "role": "fils de Jon Arryn et de Lysa"},
-  {"id": "bran-stark", "name": "Bran", "present": false, "role": "fils de Catelyn, à Winterfell"},
-  {"id": "arya-stark", "name": "Arya", "present": false, "role": "fille de Catelyn, absente"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi"},
-  {"id": "stannis", "name": "lord Stannis", "present": false, "role": "à Peyredragon"}
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, négocie le passage"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "commande l'armée du Nord"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder Frey",
+   "present": true,
+   "role": "seigneur des Jumeaux, dit le Tardif"
+  },
+  {
+   "id": "stevron-frey",
+   "name": "ser Stevron Frey",
+   "present": true,
+   "role": "héritier de lord Walder"
+  },
+  {
+   "id": "perwyn-frey",
+   "name": "ser Perwyn",
+   "present": true,
+   "role": "plus jeune fils de Walder Frey, laissé en gage"
+  },
+  {
+   "id": "ryger",
+   "name": "Ryger",
+   "present": true,
+   "role": "fils de lord Walder, congédié par lui"
+  },
+  {
+   "id": "danwell-frey",
+   "name": "Danwell",
+   "present": true,
+   "role": "fils de lord Walder"
+  },
+  {
+   "id": "whalen-frey",
+   "name": "Whalen",
+   "present": true,
+   "role": "fils de lord Walder"
+  },
+  {
+   "id": "jared-frey",
+   "name": "ser Jared Frey",
+   "present": true,
+   "role": "fils du second lit de lord Walder"
+  },
+  {
+   "id": "hosteen-frey",
+   "name": "ser Hosteen Frey",
+   "present": true,
+   "role": "fils de lord Walder"
+  },
+  {
+   "id": "ron-rivers",
+   "name": "Ron Rivers",
+   "present": true,
+   "role": "bâtard de lord Walder"
+  },
+  {
+   "id": "huitieme-epouse-de-walder",
+   "name": "lady Frey",
+   "present": true,
+   "role": "huitième épouse de lord Walder, seize ans"
+  },
+  {
+   "id": "olyvar-frey",
+   "name": "Olyvar",
+   "present": false,
+   "role": "fils de lord Walder, futur écuyer de Robb"
+  },
+  {
+   "id": "elmar-frey",
+   "name": "Elmar",
+   "present": false,
+   "role": "dernier fils de lord Walder, promis à Arya"
+  },
+  {
+   "id": "petits-fils-walder-frey",
+   "name": "Walder et Walder",
+   "present": false,
+   "role": "petits-fils de lord Walder, pupilles de Catelyn",
+   "kind": "groupe"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "le Silure",
+   "present": true,
+   "role": "oncle de Catelyn, éclaireur"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": true,
+   "role": "compagnon de Robb, porte les messages"
+  },
+  {
+   "id": "ser-addam",
+   "name": "ser Addam Marpheux",
+   "present": false,
+   "role": "commande le détachement lannister"
+  },
+  {
+   "id": "robett-glover",
+   "name": "Robett Glover",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "galbart-glover",
+   "name": "Galbart Glover",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": true,
+   "role": "banneret, commande le gros de l'infanterie"
+  },
+  {
+   "id": "lord-omble",
+   "name": "Lard-Jon",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "rickard-karstark",
+   "name": "Rickard Karstark",
+   "present": true,
+   "role": "banneret de Robb"
+  },
+  {
+   "id": "helman-tallhart",
+   "name": "Helman Tallhart",
+   "present": true,
+   "role": "banneret, futur chef de la garnison"
+  },
+  {
+   "id": "wendel-manderly",
+   "name": "ser Wendel Manderly",
+   "present": true,
+   "role": "fils de lord Manderly"
+  },
+  {
+   "id": "wylis-manderly",
+   "name": "ser Wylis",
+   "present": true,
+   "role": "fils de lord Manderly"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": true,
+   "role": "loup-garou de Robb"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster",
+   "present": false,
+   "role": "père de Catelyn, malade"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": false,
+   "role": "frère de Catelyn, capturé"
+  },
+  {
+   "id": "lord-nerbosc",
+   "name": "lord Nerbosc",
+   "present": false,
+   "role": "réfugié dans Vivesaigues"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "assiège Vivesaigues"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "avance au sud"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "prisonnier au Donjon Rouge"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "ancien Main du Roi, mort"
+  },
+  {
+   "id": "robert-arryn",
+   "name": "le fils de Lysa",
+   "present": false,
+   "role": "fils de Jon Arryn et de Lysa"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "fils de Catelyn, à Winterfell"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "fille de Catelyn, absente"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi"
+  },
+  {
+   "id": "stannis",
+   "name": "lord Stannis",
+   "present": false,
+   "role": "à Peyredragon"
+  }
  ],
  "facts": [
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle redoute pour son père, son frère, Ned et ses enfants, mais se force à rester inflexible pour aider Robb.", "quote": "Tu dois te montrer aussi farouche, aussi inflexible que le nord, Catelyn Tully."},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle se défie de Walder Frey et conseille à Robb de ne rien présumer de sa part.", "quote": "Ne présume rien de sa part, tu t’épargneras toute déconvenue."},
-  {"subject": "catelyn-stark", "type": "trait", "text": "Elle reproche à Robb de trépigner et lui enseigne qu'un seigneur doit obtenir de la diplomatie ce que la force ne garantit pas.", "quote": "un seigneur, lui, doit apprendre à obtenir parfois de la diplomatie ce que ne garantit la force"},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle se propose pour aller seule négocier avec lord Walder, devant la méfiance des bannerets.", "quote": "C’est moi qui irai, dit-elle d’une voix forte."},
-  {"subject": "catelyn-stark", "type": "événement", "text": "Elle revient avec l'accord : lord Walder laisse passer l'armée et lui donne ses épées, sauf quatre cents ; en échange, elle accepte la tutelle de deux petits-fils de Frey, l'écuyage d'Olyvar, le futur mariage d'Arya avec Elmar et celui de Robb avec l'une de ses filles.", "quote": "Lord Walder consent à te laisser passer."},
-  {"subject": "robb-stark", "type": "trait", "text": "Il chevauche en tête sous la bannière de Winterfell, invite chaque jour un vassal à marcher avec lui et écoute comme son père.", "quote": "écoutait comme savait écouter le seigneur son père"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il consent à épouser, la guerre finie, l'une des filles de lord Walder, à son choix.", "quote": "tu dois épouser l’une de ses filles dès la fin des hostilités"},
-  {"subject": "robb-stark", "type": "événement", "text": "Il passe la Verfurque et laisse le gros de l'infanterie sur la rive gauche, sous les ordres de Roose Bolton, pour affronter Tywin.", "quote": "Robb lui avait commandé de poursuivre vers le sud et d’y affronter la puissante armée de lord Tywin"},
-  {"subject": "walder-frey", "type": "trait", "text": "Seigneur des Jumeaux, surnommé le Tardif, il est le sire du Pont de la Verfurque.", "quote": "le sire du Pont, Walder Frey, Walder le Tardif..."},
-  {"subject": "walder-frey", "type": "trait", "text": "À quatre-vingt-dix ans, chauve, podagre et acariâtre, il est porté sur une civière et vient d'épouser, pour la huitième fois, une jeune fille de seize ans ; il a vingt fils vivants, trente-six petits-fils et dix-neuf arrière-petits-fils.", "quote": "A quatre-vingt-dix ans, le bonhomme se présentait"},
-  {"subject": "walder-frey", "type": "événement", "text": "Il a concentré près de quatre mille hommes dans ses citadelles de la Verfurque, puis les retire derrière ses murs et ferme les portes à l'arrivée de l'armée.", "quote": "avait concentré près de quatre mille hommes dans ses citadelles de la Verfurque"},
-  {"subject": "walder-frey", "type": "relation", "text": "Selon Catelyn, l'un de ses fils a épousé la sœur de Tywin et ses relations avec Castral Roc ont toujours déplu à lord Hoster.", "quote": "L’un de ses fils a épousé la sœur de lord Tywin."},
-  {"subject": "walder-frey", "type": "trait", "text": "Il affirme avoir juré fidélité à la Couronne autant qu'à lord Hoster, et tient désormais les Stark et leurs bannerets pour des rebelles ; il prétend aussi que Tywin peut lui demander son aide.", "quote": "j’ai aussi juré fidélité à la Couronne"},
-  {"subject": "walder-frey", "type": "trait", "text": "Il se plaint d'être traité de haut par les Tully et les Stark et fait durer le marchandage ; sa troisième épouse était une Crakehall.", "quote": "Les Tully et les Stark n’ont jamais été de mes amis."},
-  {"subject": "walder-frey", "type": "événement", "text": "Il accorde le passage et ses épées sauf quatre cents qu'il garde pour tenir les Jumeaux.", "quote": "Il t’accorde aussi ses épées, sauf quatre centaines qu’il se réserve pour tenir les Jumeaux."},
-  {"subject": "stevron-frey", "type": "trait", "text": "Héritier présomptif de lord Walder, il a plus de soixante ans, un museau de belette fatiguée, plusieurs fois grand-père, et se montre poli.", "quote": "à soixante ans passés (il était plusieurs fois grand-père)"},
-  {"subject": "stevron-frey", "type": "événement", "text": "Il porte à Robb l'invitation de son père et promet que Catelyn sera ramenée avant la nuit.", "quote": "Le seigneur mon père tiendrait à honneur de vous recevoir à sa table"},
-  {"subject": "perwyn-frey", "type": "événement", "text": "Plus jeune fils de lord Walder présent, il reste auprès de Robb en gage pendant l'entrevue de Catelyn.", "quote": "ser Perwyn, demeurera des vôtres jusqu’à la fin de l’entrevue"},
-  {"subject": "ryger", "type": "événement", "text": "Il est humilié et congédié par lord Walder pour avoir plaidé la courtoisie.", "quote": "Ta mère trayait des chèvres"},
-  {"subject": "danwell-frey", "type": "trait", "text": "Fils de lord Walder, il a été culbuté lors d'un tournoi par un chevalier de peu ; il accompagne ensuite Catelyn dans l'escorte.", "quote": "Et Danwell, culbuté par un chevalier trois fois rien !"},
-  {"subject": "whalen-frey", "type": "événement", "text": "Il aide à porter lord Walder jusqu'à son siège.", "quote": "Tous deux le soulevèrent du brancard"},
-  {"subject": "jared-frey", "type": "trait", "text": "Grand diable voûté d'une cinquantaine d'années, fils du second lit, il confirme les dires de lord Walder.", "quote": "confirma ce fils du second lit"},
-  {"subject": "hosteen-frey", "type": "trait", "text": "Fils de lord Walder, il a été démonté en tournoi par un jeune Tyrell ; il fait partie de l'escorte.", "quote": "Hosteen démonté par ce garnement de Tyrell"},
-  {"subject": "ron-rivers", "type": "relation", "text": "Bâtard de lord Walder, il mène une colonne de piquiers dans l'armée de Robb.", "quote": "le bâtard de lord Walder, Ron Rivers"},
-  {"subject": "huitieme-epouse-de-walder", "type": "trait", "text": "Huitième épouse de lord Walder, frêle et pâle, elle a seize ans.", "quote": "un tendron de seize ans, frêle et pâle"},
-  {"subject": "olyvar-frey", "type": "relation", "text": "Fils de lord Walder, il devient l'écuyer personnel de Robb, avec la perspective d'être fait chevalier.", "quote": "Le fils de lord Frey, Olyvar, nous accompagnera"},
-  {"subject": "elmar-frey", "type": "relation", "text": "Dernier fils de lord Walder, il serait promis à Arya dès l'âge requis, si elle revenait saine et sauve.", "quote": "elle épouserait le dernier fils de lord Walder, Elmar"},
-  {"subject": "petits-fils-walder-frey", "type": "relation", "text": "Deux petits-fils de lord Walder, huit et sept ans, tous deux nommés Walder, sont confiés à Catelyn pour être élevés à Winterfell.", "quote": "Deux gamins, huit et sept ans. Walder et Walder, semble-t-il."},
-  {"subject": "brynden-tully", "type": "événement", "text": "Il éclaire la route avec une centaine de piques et de chevau-légers, a une première escarmouche avec les Lannister et rapporte la défaite d'Edmure ainsi que la fermeture des Jumeaux.", "quote": "le Silure avait pris les devants pour éclairer les mouvements et sonder le terrain"},
-  {"subject": "theon-greyjoy", "type": "trait", "text": "Jeune fat léger, il porte à Catelyn et Robb les nouvelles de ser Brynden et se plaît à un jeu de mots.", "quote": "Il souligna d’un sourire son jeu de mots."},
-  {"subject": "ser-addam", "type": "statut", "text": "Ser Addam Marpheux commande le détachement lannister, qui se replie vers le sud en pratiquant la terre brûlée.", "quote": "Ser Addam Marpheux, qui commande leur détachement"},
-  {"subject": "robett-glover", "type": "événement", "text": "Il demande à Catelyn si elle suppose lord Walder prêt à trahir en faveur des Lannister.", "quote": "Vous lui supposez l’intention de nous trahir en faveur des Lannister, madame ?"},
-  {"subject": "galbart-glover", "type": "événement", "text": "Il conseille à Robb de refuser l'invitation de lord Walder.", "quote": "il faut vous défier de lord Walder"},
-  {"subject": "roose-bolton", "type": "événement", "text": "Il juge vain l'assaut contre les Jumeaux, puis reçoit le commandement du gros de l'infanterie restée sur la rive gauche.", "quote": "Il serait vain de tenter l’assaut, messires."},
-  {"subject": "lord-omble", "type": "trait", "text": "Il jure et blasphème devant l'accueil fermé des Jumeaux.", "quote": "le Lard-Jon se mit à jurer, blasphémer"},
-  {"subject": "rickard-karstark", "type": "trait", "text": "Il s'assombrit, muet, devant les portes closes.", "quote": "lord Rickard Karstark s’assombrit, muet"},
-  {"subject": "helman-tallhart", "type": "événement", "text": "Il note qu'un siège exigerait une seconde armée sur l'autre rive ; Robb le propose pour commander les hommes laissés en garnison aux Jumeaux.", "quote": "Que vous dirait de ser Helman Tallhart ?"},
-  {"subject": "wendel-manderly", "type": "trait", "text": "Il se méfie de l'invitation et réclame que lord Walder ouvre ses portes.", "quote": "S’il souhaite nous parler, qu’il ouvre ses portes"},
-  {"subject": "wylis-manderly", "type": "trait", "text": "Il suggère que lord Walder vienne négocier ouvertement devant les deux armées.", "quote": "qu’il sorte et vienne ici même négocier avec Robb"},
-  {"subject": "vent-gris", "type": "trait", "text": "Sa présence effraie le cheval de Robb.", "quote": "son hongre effrayé par la proximité du loup"},
-  {"subject": "hoster-tully", "type": "rumeur", "text": "Selon lord Walder, lord Hoster est malade, peut-être à la mort, a refusé jadis de marier son fils à une fille Frey et s'est abstenu de ses noces ; il l'appelle Frey le Tardif.", "quote": "votre père est malade, peut-être à la mort"},
-  {"subject": "edmure", "type": "rumeur", "text": "Selon un prisonnier cité par ser Brynden, Edmure est blessé et capturé après la défaite sous Vivesaigues.", "quote": "Blessé, capturé."},
-  {"subject": "lord-nerbosc", "type": "rumeur", "text": "Selon ser Brynden, lord Nerbosc et les survivants se sont réfugiés dans Vivesaigues.", "quote": "Lord Nerbosc et les survivants se sont réfugiés dans le château"},
-  {"subject": "jaime-lannister", "type": "rumeur", "text": "Selon ser Brynden, le Régicide a écrasé l'armée d'Edmure, mis en déroute les sires du Conflans et investi le château.", "quote": "Le Régicide a écrasé l’armée d’Edmure et mis en déroute les sires du Conflans."},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Selon les éclaireurs, lord Tywin se trouve encore à plusieurs journées au sud.", "quote": "Si lord Tywin se trouvait encore à pas mal de journées au sud"},
-  {"subject": "eddard-stark", "type": "statut", "text": "Selon lord Walder, Ned croupit dans un cachot de traître sous le Donjon Rouge.", "quote": "Votre mari croupit dans un cachot de traître sous le Donjon Rouge"},
-  {"subject": "jon-arryn", "type": "rumeur", "text": "Selon lord Walder, Jon Arryn avait refusé de lui confier son fils et prévoyait de l'envoyer chez lord Stannis à Peyredragon.", "quote": "quand lord Arryn a dit qu’il allait l’envoyer chez lord Stannis à Peyredragon"},
-  {"subject": "lysa", "type": "rumeur", "text": "Selon lord Walder, elle aurait quitté la pièce en trombe quand il avait proposé de prendre son fils en fosterage.", "quote": "sortie en trombe, sans un mot de regrets"},
-  {"subject": "robert-arryn", "type": "rumeur", "text": "Selon lord Walder, il avait offert aux Arryn de prendre leur fils aux Jumeaux, ce qui fut refusé.", "quote": "de me confier leur lardon ici, aux Jumeaux"},
-  {"subject": "bran-stark", "type": "relation", "text": "Catelyn pense que Bran sera content d'avoir à Winterfell deux compagnons de son âge.", "quote": "Bran ne sera pas mécontent, je pense, d’avoir des compagnons à peu près de son âge."},
-  {"subject": "arya-stark", "type": "statut", "text": "Si Arya revient saine et sauve, elle sera promise au dernier fils de lord Walder ; Robb juge qu'elle n'aimera pas cela.", "quote": "Arya n’aimera pas ça du tout"},
-  {"subject": "joffrey", "type": "statut", "text": "Selon lord Walder, l'accession de Joffrey au trône fait des Stark, de Robb et de leurs bannerets des rebelles.", "quote": "Avec l’accès de Joffrey au trône"}
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle redoute pour son père, son frère, Ned et ses enfants, mais se force à rester inflexible pour aider Robb.",
+   "quote": "Tu dois te montrer aussi farouche, aussi inflexible que le nord, Catelyn Tully."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle se défie de Walder Frey et conseille à Robb de ne rien présumer de sa part.",
+   "quote": "Ne présume rien de sa part, tu t’épargneras toute déconvenue."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle reproche à Robb de trépigner et lui enseigne qu'un seigneur doit obtenir de la diplomatie ce que la force ne garantit pas.",
+   "quote": "un seigneur, lui, doit apprendre à obtenir parfois de la diplomatie ce que ne garantit la force"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle se propose pour aller seule négocier avec lord Walder, devant la méfiance des bannerets.",
+   "quote": "C’est moi qui irai, dit-elle d’une voix forte."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle revient avec l'accord : lord Walder laisse passer l'armée et lui donne ses épées, sauf quatre cents ; en échange, elle accepte la tutelle de deux petits-fils de Frey, l'écuyage d'Olyvar, le futur mariage d'Arya avec Elmar et celui de Robb avec l'une de ses filles.",
+   "quote": "Lord Walder consent à te laisser passer."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Il chevauche en tête sous la bannière de Winterfell, invite chaque jour un vassal à marcher avec lui et écoute comme son père.",
+   "quote": "écoutait comme savait écouter le seigneur son père"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il consent à épouser, la guerre finie, l'une des filles de lord Walder, à son choix.",
+   "quote": "tu dois épouser l’une de ses filles dès la fin des hostilités"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il passe la Verfurque et laisse le gros de l'infanterie sur la rive gauche, sous les ordres de Roose Bolton, pour affronter Tywin.",
+   "quote": "Robb lui avait commandé de poursuivre vers le sud et d’y affronter la puissante armée de lord Tywin"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Seigneur des Jumeaux, surnommé le Tardif, il est le sire du Pont de la Verfurque.",
+   "quote": "le sire du Pont, Walder Frey, Walder le Tardif..."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "À quatre-vingt-dix ans, chauve, podagre et acariâtre, il est porté sur une civière et vient d'épouser, pour la huitième fois, une jeune fille de seize ans ; il a vingt fils vivants, trente-six petits-fils et dix-neuf arrière-petits-fils.",
+   "quote": "A quatre-vingt-dix ans, le bonhomme se présentait"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "événement",
+   "text": "Il a concentré près de quatre mille hommes dans ses citadelles de la Verfurque, puis les retire derrière ses murs et ferme les portes à l'arrivée de l'armée.",
+   "quote": "avait concentré près de quatre mille hommes dans ses citadelles de la Verfurque"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "relation",
+   "text": "Selon Catelyn, l'un de ses fils a épousé la sœur de Tywin et ses relations avec Castral Roc ont toujours déplu à lord Hoster.",
+   "quote": "L’un de ses fils a épousé la sœur de lord Tywin."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Il affirme avoir juré fidélité à la Couronne autant qu'à lord Hoster, et tient désormais les Stark et leurs bannerets pour des rebelles ; il prétend aussi que Tywin peut lui demander son aide.",
+   "quote": "j’ai aussi juré fidélité à la Couronne"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Il se plaint d'être traité de haut par les Tully et les Stark et fait durer le marchandage ; sa troisième épouse était une Crakehall.",
+   "quote": "Les Tully et les Stark n’ont jamais été de mes amis."
+  },
+  {
+   "subject": "walder-frey",
+   "type": "événement",
+   "text": "Il accorde le passage et ses épées sauf quatre cents qu'il garde pour tenir les Jumeaux.",
+   "quote": "Il t’accorde aussi ses épées, sauf quatre centaines qu’il se réserve pour tenir les Jumeaux."
+  },
+  {
+   "subject": "stevron-frey",
+   "type": "trait",
+   "text": "Héritier présomptif de lord Walder, il a plus de soixante ans, un museau de belette fatiguée, plusieurs fois grand-père, et se montre poli.",
+   "quote": "à soixante ans passés (il était plusieurs fois grand-père)"
+  },
+  {
+   "subject": "stevron-frey",
+   "type": "événement",
+   "text": "Il porte à Robb l'invitation de son père et promet que Catelyn sera ramenée avant la nuit.",
+   "quote": "Le seigneur mon père tiendrait à honneur de vous recevoir à sa table"
+  },
+  {
+   "subject": "perwyn-frey",
+   "type": "événement",
+   "text": "Plus jeune fils de lord Walder présent, il reste auprès de Robb en gage pendant l'entrevue de Catelyn.",
+   "quote": "ser Perwyn, demeurera des vôtres jusqu’à la fin de l’entrevue"
+  },
+  {
+   "subject": "ryger",
+   "type": "événement",
+   "text": "Il est humilié et congédié par lord Walder pour avoir plaidé la courtoisie.",
+   "quote": "Ta mère trayait des chèvres"
+  },
+  {
+   "subject": "danwell-frey",
+   "type": "trait",
+   "text": "Fils de lord Walder, il a été culbuté lors d'un tournoi par un chevalier de peu ; il accompagne ensuite Catelyn dans l'escorte.",
+   "quote": "Et Danwell, culbuté par un chevalier trois fois rien !"
+  },
+  {
+   "subject": "whalen-frey",
+   "type": "événement",
+   "text": "Il aide à porter lord Walder jusqu'à son siège.",
+   "quote": "Tous deux le soulevèrent du brancard"
+  },
+  {
+   "subject": "jared-frey",
+   "type": "trait",
+   "text": "Grand diable voûté d'une cinquantaine d'années, fils du second lit, il confirme les dires de lord Walder.",
+   "quote": "confirma ce fils du second lit"
+  },
+  {
+   "subject": "hosteen-frey",
+   "type": "trait",
+   "text": "Fils de lord Walder, il a été démonté en tournoi par un jeune Tyrell ; il fait partie de l'escorte.",
+   "quote": "Hosteen démonté par ce garnement de Tyrell"
+  },
+  {
+   "subject": "ron-rivers",
+   "type": "relation",
+   "text": "Bâtard de lord Walder, il mène une colonne de piquiers dans l'armée de Robb.",
+   "quote": "le bâtard de lord Walder, Ron Rivers"
+  },
+  {
+   "subject": "huitieme-epouse-de-walder",
+   "type": "trait",
+   "text": "Huitième épouse de lord Walder, frêle et pâle, elle a seize ans.",
+   "quote": "un tendron de seize ans, frêle et pâle"
+  },
+  {
+   "subject": "olyvar-frey",
+   "type": "relation",
+   "text": "Fils de lord Walder, il devient l'écuyer personnel de Robb, avec la perspective d'être fait chevalier.",
+   "quote": "Le fils de lord Frey, Olyvar, nous accompagnera"
+  },
+  {
+   "subject": "elmar-frey",
+   "type": "relation",
+   "text": "Dernier fils de lord Walder, il serait promis à Arya dès l'âge requis, si elle revenait saine et sauve.",
+   "quote": "elle épouserait le dernier fils de lord Walder, Elmar"
+  },
+  {
+   "subject": "petits-fils-walder-frey",
+   "type": "relation",
+   "text": "Deux petits-fils de lord Walder, huit et sept ans, tous deux nommés Walder, sont confiés à Catelyn pour être élevés à Winterfell.",
+   "quote": "Deux gamins, huit et sept ans. Walder et Walder, semble-t-il."
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "événement",
+   "text": "Il éclaire la route avec une centaine de piques et de chevau-légers, a une première escarmouche avec les Lannister et rapporte la défaite d'Edmure ainsi que la fermeture des Jumeaux.",
+   "quote": "le Silure avait pris les devants pour éclairer les mouvements et sonder le terrain"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Jeune fat léger, il porte à Catelyn et Robb les nouvelles de ser Brynden et se plaît à un jeu de mots.",
+   "quote": "Il souligna d’un sourire son jeu de mots."
+  },
+  {
+   "subject": "ser-addam",
+   "type": "statut",
+   "text": "Ser Addam Marpheux commande le détachement lannister, qui se replie vers le sud en pratiquant la terre brûlée.",
+   "quote": "Ser Addam Marpheux, qui commande leur détachement"
+  },
+  {
+   "subject": "robett-glover",
+   "type": "événement",
+   "text": "Il demande à Catelyn si elle suppose lord Walder prêt à trahir en faveur des Lannister.",
+   "quote": "Vous lui supposez l’intention de nous trahir en faveur des Lannister, madame ?"
+  },
+  {
+   "subject": "galbart-glover",
+   "type": "événement",
+   "text": "Il conseille à Robb de refuser l'invitation de lord Walder.",
+   "quote": "il faut vous défier de lord Walder"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Il juge vain l'assaut contre les Jumeaux, puis reçoit le commandement du gros de l'infanterie restée sur la rive gauche.",
+   "quote": "Il serait vain de tenter l’assaut, messires."
+  },
+  {
+   "subject": "lord-omble",
+   "type": "trait",
+   "text": "Il jure et blasphème devant l'accueil fermé des Jumeaux.",
+   "quote": "le Lard-Jon se mit à jurer, blasphémer"
+  },
+  {
+   "subject": "rickard-karstark",
+   "type": "trait",
+   "text": "Il s'assombrit, muet, devant les portes closes.",
+   "quote": "lord Rickard Karstark s’assombrit, muet"
+  },
+  {
+   "subject": "helman-tallhart",
+   "type": "événement",
+   "text": "Il note qu'un siège exigerait une seconde armée sur l'autre rive ; Robb le propose pour commander les hommes laissés en garnison aux Jumeaux.",
+   "quote": "Que vous dirait de ser Helman Tallhart ?"
+  },
+  {
+   "subject": "wendel-manderly",
+   "type": "trait",
+   "text": "Il se méfie de l'invitation et réclame que lord Walder ouvre ses portes.",
+   "quote": "S’il souhaite nous parler, qu’il ouvre ses portes"
+  },
+  {
+   "subject": "wylis-manderly",
+   "type": "trait",
+   "text": "Il suggère que lord Walder vienne négocier ouvertement devant les deux armées.",
+   "quote": "qu’il sorte et vienne ici même négocier avec Robb"
+  },
+  {
+   "subject": "vent-gris",
+   "type": "trait",
+   "text": "Sa présence effraie le cheval de Robb.",
+   "quote": "son hongre effrayé par la proximité du loup"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "rumeur",
+   "text": "Selon lord Walder, lord Hoster est malade, peut-être à la mort, a refusé jadis de marier son fils à une fille Frey et s'est abstenu de ses noces ; il l'appelle Frey le Tardif.",
+   "quote": "votre père est malade, peut-être à la mort"
+  },
+  {
+   "subject": "edmure",
+   "type": "rumeur",
+   "text": "Selon un prisonnier cité par ser Brynden, Edmure est blessé et capturé après la défaite sous Vivesaigues.",
+   "quote": "Blessé, capturé."
+  },
+  {
+   "subject": "lord-nerbosc",
+   "type": "rumeur",
+   "text": "Selon ser Brynden, lord Nerbosc et les survivants se sont réfugiés dans Vivesaigues.",
+   "quote": "Lord Nerbosc et les survivants se sont réfugiés dans le château"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon ser Brynden, le Régicide a écrasé l'armée d'Edmure, mis en déroute les sires du Conflans et investi le château.",
+   "quote": "Le Régicide a écrasé l’armée d’Edmure et mis en déroute les sires du Conflans."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Selon les éclaireurs, lord Tywin se trouve encore à plusieurs journées au sud.",
+   "quote": "Si lord Tywin se trouvait encore à pas mal de journées au sud"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "statut",
+   "text": "Selon lord Walder, Ned croupit dans un cachot de traître sous le Donjon Rouge.",
+   "quote": "Votre mari croupit dans un cachot de traître sous le Donjon Rouge"
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "rumeur",
+   "text": "Selon lord Walder, Jon Arryn avait refusé de lui confier son fils et prévoyait de l'envoyer chez lord Stannis à Peyredragon.",
+   "quote": "quand lord Arryn a dit qu’il allait l’envoyer chez lord Stannis à Peyredragon"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Selon lord Walder, elle aurait quitté la pièce en trombe quand il avait proposé de prendre son fils en fosterage.",
+   "quote": "sortie en trombe, sans un mot de regrets"
+  },
+  {
+   "subject": "robert-arryn",
+   "type": "rumeur",
+   "text": "Selon lord Walder, il avait offert aux Arryn de prendre leur fils aux Jumeaux, ce qui fut refusé.",
+   "quote": "de me confier leur lardon ici, aux Jumeaux"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "relation",
+   "text": "Catelyn pense que Bran sera content d'avoir à Winterfell deux compagnons de son âge.",
+   "quote": "Bran ne sera pas mécontent, je pense, d’avoir des compagnons à peu près de son âge."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Si Arya revient saine et sauve, elle sera promise au dernier fils de lord Walder ; Robb juge qu'elle n'aimera pas cela.",
+   "quote": "Arya n’aimera pas ça du tout"
+  },
+  {
+   "subject": "joffrey",
+   "type": "statut",
+   "text": "Selon lord Walder, l'accession de Joffrey au trône fait des Stark, de Robb et de leurs bannerets des rebelles.",
+   "quote": "Avec l’accès de Joffrey au trône"
+  }
  ],
  "houses": [
-  {"id": "frey", "fact": "Les Jumeaux sont la résidence et le siège des sires du Pont ; leur bannière montre deux tours jumelles, bleu sombre sur gris argenté.", "quote": "résidence et siège des sires du Pont", "seat": "les-jumeaux"},
-  {"id": "frey", "fact": "Les Frey contrôlent le passage depuis six siècles et ont toujours fait valoir leur droit de péage.", "quote": "Les Frey contrôlent le passage depuis six siècles"},
-  {"id": "marpheux", "fact": "Ser Addam Marpheux commande un détachement lannister.", "quote": "Ser Addam Marpheux, qui commande leur détachement"}
+  {
+   "id": "frey",
+   "fact": "Les Jumeaux sont la résidence et le siège des sires du Pont ; leur bannière montre deux tours jumelles, bleu sombre sur gris argenté.",
+   "quote": "résidence et siège des sires du Pont",
+   "seat": "les-jumeaux"
+  },
+  {
+   "id": "frey",
+   "fact": "Les Frey contrôlent le passage depuis six siècles et ont toujours fait valoir leur droit de péage.",
+   "quote": "Les Frey contrôlent le passage depuis six siècles"
+  },
+  {
+   "id": "marpheux",
+   "fact": "Ser Addam Marpheux commande un détachement lannister.",
+   "quote": "Ser Addam Marpheux, qui commande leur détachement"
+  }
  ],
  "control": [],
  "omens": [],
  "reader_inferences": [
-  {"text": "La neutralité de Walder Frey est conditionnelle : il affirme qu'il aiderait les Lannister si on le lui demandait et ne cède que contre des avantages matrimoniaux.", "subjects": ["walder-frey"], "evidence": ["B1C59"], "note": "Il dit lui-même que lord Tywin n'a qu'à lui demander son aide."}
+  {
+   "text": "La neutralité de Walder Frey est conditionnelle : il affirme qu'il aiderait les Lannister si on le lui demandait et ne cède que contre des avantages matrimoniaux.",
+   "subjects": [
+    "walder-frey"
+   ],
+   "evidence": [
+    "B1C59"
+   ],
+   "note": "Il dit lui-même que lord Tywin n'a qu'à lui demander son aide."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "stevron-frey",
+   "text": "Stevron est le fils de lord Walder.",
+   "quote": "Le seigneur mon père tiendrait à honneur de vous recevoir à sa table"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "perwyn-frey",
+   "text": "Perwyn est le plus jeune fils de lord Walder.",
+   "quote": "ser Perwyn, demeurera des vôtres jusqu’à la fin de l’entrevue"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "ryger",
+   "text": "Ryger est un fils de lord Walder.",
+   "quote": "A quatre-vingt-dix ans, le bonhomme se présentait"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "whalen-frey",
+   "text": "Whalen est un fils de lord Walder.",
+   "quote": "A quatre-vingt-dix ans, le bonhomme se présentait"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "danwell-frey",
+   "text": "Danwell est un fils de lord Walder.",
+   "quote": "Et Danwell, culbuté par un chevalier trois fois rien !"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "jared-frey",
+   "text": "Jared est un fils de lord Walder, du second lit.",
+   "quote": "confirma ce fils du second lit"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "hosteen-frey",
+   "text": "Hosteen est un fils de lord Walder.",
+   "quote": "Hosteen démonté par ce garnement de Tyrell"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "ron-rivers",
+   "note": "bâtard",
+   "text": "Ron Rivers est le bâtard de lord Walder.",
+   "quote": "le bâtard de lord Walder, Ron Rivers"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "olyvar-frey",
+   "text": "Olyvar est un fils de lord Walder.",
+   "quote": "Le fils de lord Frey, Olyvar, nous accompagnera"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "parent",
+   "b": "elmar-frey",
+   "text": "Elmar est le dernier fils de lord Walder.",
+   "quote": "elle épouserait le dernier fils de lord Walder, Elmar"
+  },
+  {
+   "a": "elmar-frey",
+   "rel": "fiance",
+   "b": "arya-stark",
+   "text": "Arya serait promise à Elmar Frey.",
+   "quote": "elle épouserait le dernier fils de lord Walder, Elmar"
+  },
+  {
+   "a": "walder-frey",
+   "rel": "conjoint",
+   "b": "huitieme-epouse-de-walder",
+   "text": "Lady Frey est la huitième épouse de lord Walder.",
+   "quote": "un tendron de seize ans, frêle et pâle"
+  },
+  {
+   "a": "hoster-tully",
+   "rel": "parent",
+   "b": "catelyn-stark",
+   "text": "Catelyn est la fille de lord Hoster.",
+   "quote": "Tu dois te montrer aussi farouche, aussi inflexible que le nord, Catelyn Tully."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "edmure",
+   "text": "Edmure est le frère de Catelyn.",
+   "quote": "Tu dois te montrer aussi farouche, aussi inflexible que le nord, Catelyn Tully."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "fratrie",
+   "b": "lysa",
+   "text": "Lysa est la sœur de Catelyn.",
+   "quote": "Tu dois te montrer aussi farouche, aussi inflexible que le nord, Catelyn Tully."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "bran-stark",
+   "text": "Bran est le fils de Catelyn.",
+   "quote": "Bran ne sera pas mécontent, je pense, d’avoir des compagnons à peu près de son âge."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Arya est la fille de Catelyn.",
+   "quote": "Arya n’aimera pas ça du tout"
+  },
+  {
+   "a": "lysa",
+   "rel": "parent",
+   "b": "robert-arryn",
+   "text": "Robert est le fils de Lysa.",
+   "quote": "de me confier leur lardon ici, aux Jumeaux"
+  },
+  {
+   "a": "jon-arryn",
+   "rel": "parent",
+   "b": "robert-arryn",
+   "text": "Robert est le fils de Jon Arryn.",
+   "quote": "de me confier leur lardon ici, aux Jumeaux"
+  }
+ ]
 }

@@ -7,80 +7,430 @@
  "summary_short": "À Châteaunoir, Jon prend la défense d'une nouvelle recrue obèse et peureuse, Samwell Tarly, que ser Alliser fait malmener. Il apprend son histoire et rallie les autres recrues pour le protéger.",
  "summary": "Une nouvelle recrue arrive à Châteaunoir : un garçon très gros venu du sud, que ser Alliser Thorne affuble de surnoms et fait rosser par Halder alors qu'il s'est rendu. Jon s'interpose ; Thorne lui oppose trois adversaires, mais Pyp et Grenn se rangent à ses côtés et ils l'emportent. Le nouveau se présente : Samwell Tarly, fils aîné de lord Randyll, qui s'avoue lâche. Le soir, au pied du Mur, Jon lui raconte un rêve récurrent où il erre dans un Winterfell désert jusqu'à l'entrée des cryptes. Sam révèle à son tour que son père l'a contraint à prendre le noir pour laisser l'héritage à son cadet, sous peine d'être tué. Jon pense aussi à Benjen, toujours introuvable malgré les recherches. Il convainc ensuite les recrues de ne plus frapper Sam ; seul Rast refuse, jusqu'à ce qu'une visite nocturne le fasse changer d'avis. Sam s'intègre peu à peu, et Jon finit par considérer ses compagnons de la Garde comme ses frères.",
  "locations": [
-  {"place_id": "chateaunoir", "name": "Châteaunoir", "role": "principal", "precision": "exacte", "quote": "A Châteaunoir, l’emploi du temps était immuable"},
-  {"place_id": "le-mur", "name": "le Mur", "role": "principal", "precision": "exacte", "note": "Jon y répand du gravillon", "quote": "Sûr que je l’ai vu, il a sept cents pieds de haut."},
-  {"place_id": "corcolline", "name": "Corcolline", "role": "souvenir", "precision": "exacte", "note": "d'où vient Samwell Tarly", "quote": "Je veux dire, j’étais de Corcolline avant de... d’en partir."},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "Mace Tyrell, sire de Hautjardin et gouverneur du Sud"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "note": "dans le rêve de Jon", "quote": "Jon Snow, bâtard d’Eddard Stark, de Winterfell."},
-  {"place_id": "tour-ombreuse", "name": "Tour Ombreuse", "role": "mentionné", "precision": "exacte", "quote": "Quorin Halfhand opérait une sortie depuis Tour Ombreuse"},
-  {"place_id": "au-dela-du-mur", "name": "les hautes terres pierreuses du nord-est", "role": "mentionné", "precision": "zone", "note": "où s'arrête la piste de Benjen", "quote": "Et celles-ci s’interrompaient subitement dans les hautes terres pierreuses du nord-est."},
-  {"place_id": "qarth", "name": "Qarth", "role": "mentionné", "precision": "exacte", "quote": "des sorciers de Qarth, avec la peau blanche et les lèvres bleues"},
-  {"place_id": "boisdore", "name": "Boisdoré", "role": "mentionné", "precision": "exacte", "quote": "Lord Rowan de Boisdoré l’a surpris dans le lit de sa fille."}
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "A Châteaunoir, l’emploi du temps était immuable"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "Jon y répand du gravillon",
+   "quote": "Sûr que je l’ai vu, il a sept cents pieds de haut."
+  },
+  {
+   "place_id": "corcolline",
+   "name": "Corcolline",
+   "role": "souvenir",
+   "precision": "exacte",
+   "note": "d'où vient Samwell Tarly",
+   "quote": "Je veux dire, j’étais de Corcolline avant de... d’en partir."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Mace Tyrell, sire de Hautjardin et gouverneur du Sud"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "note": "dans le rêve de Jon",
+   "quote": "Jon Snow, bâtard d’Eddard Stark, de Winterfell."
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Quorin Halfhand opérait une sortie depuis Tour Ombreuse"
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "les hautes terres pierreuses du nord-est",
+   "role": "mentionné",
+   "precision": "zone",
+   "note": "où s'arrête la piste de Benjen",
+   "quote": "Et celles-ci s’interrompaient subitement dans les hautes terres pierreuses du nord-est."
+  },
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "des sorciers de Qarth, avec la peau blanche et les lèvres bleues"
+  },
+  {
+   "place_id": "boisdore",
+   "name": "Boisdoré",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lord Rowan de Boisdoré l’a surpris dans le lit de sa fille."
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "jon-snow", "name": "Jon", "present": true, "role": "POV, recrue de la Garde de Nuit"},
-  {"id": "samwell-tarly", "name": "Samwell Tarly", "present": true, "role": "nouvelle recrue, se dit lâche"},
-  {"id": "alliser-thorne", "name": "ser Alliser Thorne", "present": true, "role": "maître d'armes"},
-  {"id": "halder", "name": "Halder", "present": true, "role": "recrue, frappe Samwell"},
-  {"id": "rast", "name": "Rast", "present": true, "role": "recrue, hostile à Samwell"},
-  {"id": "albett", "name": "Albett", "present": true, "role": "recrue"},
-  {"id": "pyp", "name": "Pyp", "present": true, "role": "recrue, soutient Jon"},
-  {"id": "grenn", "name": "Grenn", "present": true, "role": "recrue, soutient Jon"},
-  {"id": "dareon", "name": "Dareon", "present": true, "role": "recrue"},
-  {"id": "jeren", "name": "Jeren", "present": true, "role": "recrue"},
-  {"id": "todder", "name": "Crapaud", "present": true, "role": "recrue"},
-  {"id": "donal-noye", "name": "Donald Noye", "present": true, "role": "armurier"},
-  {"id": "fantome", "name": "Fantôme", "present": true, "role": "loup de Jon"},
-  {"id": "randyll-tarly", "name": "lord Randyll", "present": false, "role": "père de Samwell"},
-  {"id": "dickon", "name": "Dickon", "present": false, "role": "frère cadet de Samwell"},
-  {"id": "mace-tyrell", "name": "Mace Tyrell", "present": false, "role": "sire de Hautjardin"},
-  {"id": "lord-rowan", "name": "Lord Rowan de Boisdoré", "present": false, "role": "a fait envoyer Dareon au Mur"},
-  {"id": "benjen-stark", "name": "Benjen Stark", "present": false, "role": "toujours disparu"},
-  {"id": "mormont", "name": "le Vieil Ours", "present": false, "role": "a envoyé des hommes chercher Benjen"},
-  {"id": "jaremy-rykker", "name": "ser Jaremy Rykker", "present": false, "role": "a mené deux patrouilles"},
-  {"id": "quorin-halfhand", "name": "Quorin Halfhand", "present": false, "role": "a fait une sortie depuis Tour Ombreuse"},
-  {"id": "tyrion-lannister", "name": "Tyrion Lannister", "present": false, "role": "souvenir de Jon"},
-  {"id": "catelyn-stark", "name": "Catelyn Stark", "present": false, "role": "souvenir de Jon"},
-  {"id": "mestre-aemon", "name": "mestre Aemon", "present": false, "role": "mestre de Châteaunoir"}
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, recrue de la Garde de Nuit"
+  },
+  {
+   "id": "samwell-tarly",
+   "name": "Samwell Tarly",
+   "present": true,
+   "role": "nouvelle recrue, se dit lâche"
+  },
+  {
+   "id": "alliser-thorne",
+   "name": "ser Alliser Thorne",
+   "present": true,
+   "role": "maître d'armes"
+  },
+  {
+   "id": "halder",
+   "name": "Halder",
+   "present": true,
+   "role": "recrue, frappe Samwell"
+  },
+  {
+   "id": "rast",
+   "name": "Rast",
+   "present": true,
+   "role": "recrue, hostile à Samwell"
+  },
+  {
+   "id": "albett",
+   "name": "Albett",
+   "present": true,
+   "role": "recrue"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": true,
+   "role": "recrue, soutient Jon"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "recrue, soutient Jon"
+  },
+  {
+   "id": "dareon",
+   "name": "Dareon",
+   "present": true,
+   "role": "recrue"
+  },
+  {
+   "id": "jeren",
+   "name": "Jeren",
+   "present": true,
+   "role": "recrue"
+  },
+  {
+   "id": "todder",
+   "name": "Crapaud",
+   "present": true,
+   "role": "recrue"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donald Noye",
+   "present": true,
+   "role": "armurier"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": true,
+   "role": "loup de Jon"
+  },
+  {
+   "id": "randyll-tarly",
+   "name": "lord Randyll",
+   "present": false,
+   "role": "père de Samwell"
+  },
+  {
+   "id": "dickon",
+   "name": "Dickon",
+   "present": false,
+   "role": "frère cadet de Samwell"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "Mace Tyrell",
+   "present": false,
+   "role": "sire de Hautjardin"
+  },
+  {
+   "id": "lord-rowan",
+   "name": "Lord Rowan de Boisdoré",
+   "present": false,
+   "role": "a fait envoyer Dareon au Mur"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen Stark",
+   "present": false,
+   "role": "toujours disparu"
+  },
+  {
+   "id": "mormont",
+   "name": "le Vieil Ours",
+   "present": false,
+   "role": "a envoyé des hommes chercher Benjen"
+  },
+  {
+   "id": "jaremy-rykker",
+   "name": "ser Jaremy Rykker",
+   "present": false,
+   "role": "a mené deux patrouilles"
+  },
+  {
+   "id": "quorin-halfhand",
+   "name": "Quorin Halfhand",
+   "present": false,
+   "role": "a fait une sortie depuis Tour Ombreuse"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion Lannister",
+   "present": false,
+   "role": "souvenir de Jon"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn Stark",
+   "present": false,
+   "role": "souvenir de Jon"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "mestre de Châteaunoir"
+  }
  ],
  "facts": [
-  {"subject": "jon-snow", "type": "événement", "text": "S'interpose quand Halder continue de frapper Samwell qui s'est rendu ; ser Alliser lui oppose alors trois recrues, que Jon, Pyp et Grenn battent.", "quote": "Quel honneur y a-t-il à frapper un adversaire à terre ? Il s’est rendu."},
-  {"subject": "jon-snow", "type": "statut", "text": "À Châteaunoir, les recrues s'entraînent le matin et travaillent l'après-midi ; Jon chasse avec Fantôme, aide à l'armurerie, monte la garde, assiste mestre Aemon et Bowen Marsh.", "quote": "on consacrait les matinées à l’exercice, les après-midi au travail"},
-  {"subject": "jon-snow", "type": "événement", "text": "Persuade les recrues de ne plus frapper Samwell ; Rast, seul réfractaire, est menacé la nuit par Jon, Grenn, Pyp et Fantôme, puis cède.", "quote": "N’oublie pas, dit Jon d’une voix suave, que nous connaissons ta niche."},
-  {"subject": "jon-snow", "type": "relation", "text": "Estime n'avoir jamais vraiment fait partie des Stark, ce à quoi Catelyn veillait ; ses frères sont désormais Sam, Grenn, Halder et Pyp.", "quote": "Nous ne sommes pas amis, répondit Jon en lui posant la main sur le gras de l’épaule. Nous sommes frères."},
-  {"subject": "samwell-tarly", "type": "trait", "text": "Garçon très gros, environ deux cent cinquante livres, venu de Corcolline ; il s'avoue lâche, aime la musique, les livres, les chansons, et déteste la chasse, le froid et la hauteur.", "quote": "Je... j’ai peur d’être un lâche."},
-  {"subject": "samwell-tarly", "type": "événement", "text": "À son arrivée, ser Alliser le surnomme « ser Goret » et le fait battre par Halder ; il se rend aussitôt.", "quote": "Halder, montre-nous voir ce que sait faire ser Goret."},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Fils aîné de lord Randyll, il a été contraint par son père, à quinze ans, de prendre le noir et de renoncer à sa succession, sous menace d'un « accident » de chasse.", "quote": "La Garde de Nuit, ou bien"},
-  {"subject": "samwell-tarly", "type": "événement", "text": "Son père a fait venir dix maîtres d'armes et deux sorciers de Qarth pour l'endurcir, en vain.", "quote": "Dix maîtres d’armes se succédèrent en pure perte à Corcolline"},
-  {"subject": "samwell-tarly", "type": "relation", "text": "Devient l'ami de Jon et finit par se mêler aux autres recrues.", "quote": "Je n’avais jamais eu d’ami."},
-  {"subject": "alliser-thorne", "type": "trait", "text": "Humilie Samwell par des surnoms (ser Goret, seigneur Jambonneau, dame Truie) et oppose trois recrues à Jon, qu'il appelle lord Snow ou le Bâtard.", "quote": "Rat, Pustule, venez seconder le cher Cap-de-roc."},
-  {"subject": "halder", "type": "trait", "text": "Seize ans, ancien apprenti tailleur de pierre, grand et puissant ; il s'arrête à la demande de Jon, puis se rallie à lui.", "quote": "Né dans une carrière où il avait fait son apprentissage de tailleur de pierre, Halder était, à seize ans, aussi grand que musclé"},
-  {"subject": "rast", "type": "événement", "text": "Le seul à refuser d'épargner Samwell ; après la visite nocturne, il prétend que son rasoir a dérapé.", "quote": "Rast le divertit sous cape en expliquant à Albett et Crapaud que la lame de son rasoir avait dérapé."},
-  {"subject": "albett", "type": "événement", "text": "Envoyé par Thorne contre Jon avec Rast et Halder, il se rend.", "quote": "Rast et Albett se placèrent aux côtés de Halder."},
-  {"subject": "pyp", "type": "trait", "text": "A parcouru les Sept Couronnes avec une troupe de baladins ; il imite toutes les voix et devine l'origine des gens à leur accent. Il se range aux côtés de Jon.", "quote": "Pour avoir parcouru les Sept Couronnes avec une troupe de baladins"},
-  {"subject": "grenn", "type": "événement", "text": "Se joint à Jon contre les trois recrues et bat Albett, mais méprise d'abord Samwell.", "quote": "C’est imbuvable, les poltrons."},
-  {"subject": "dareon", "type": "trait", "text": "Ancien apprenti chanteur, envoyé au Mur après avoir été surpris dans le lit de la fille de lord Rowan ; selon mestre Aemon, sa voix est de la foudre enrobée de miel.", "quote": "Lord Rowan de Boisdoré l’a surpris dans le lit de sa fille."},
-  {"subject": "todder", "type": "trait", "text": "Chante des chansons à boire apprises dans la taverne de son père ; il se moque de Samwell.", "quote": "Des chansons à boire qu’il a apprises dans la cambuse de son papa."},
-  {"subject": "donal-noye", "type": "événement", "text": "Adapte une cotte de mailles à la corpulence de Samwell.", "quote": "La circonférence du poitrail obligea Donald Noye à défaire un haubert de mailles"},
-  {"subject": "randyll-tarly", "type": "trait", "text": "Lord, banneret des Tyrell de Hautjardin ; méprise son fils aîné et lui préfère son cadet, Dickon, à qui il destine terres, titre et l'épée Corvenin.", "quote": "Mon père, lord Randyll, est un banneret des Tyrell de Hautjardin."},
-  {"subject": "dickon", "type": "statut", "text": "Fils cadet de lord Randyll, robuste ; désigné héritier à la place de Samwell.", "quote": "je ne saurais toutefois te laisser hériter des terres et du titre que je destine à Dickon"},
-  {"subject": "mace-tyrell", "type": "trait", "text": "Sire de Hautjardin et gouverneur du Sud ; les Tarly sont ses bannerets.", "quote": "Bannerets vassaux de Mace Tyrell, sire de Hautjardin et gouverneur du Sud"},
-  {"subject": "benjen-stark", "type": "événement", "text": "Toujours introuvable : les patrouilles de ser Jaremy Rykker et la sortie de Quorin Halfhand n'ont trouvé que des encoches laissées par lui, qui s'arrêtent dans les hautes terres du nord-est.", "quote": "des encoches pratiquées sur les troncs par Ben afin de marquer sa route"},
-  {"subject": "quorin-halfhand", "type": "événement", "text": "A mené une sortie depuis Tour Ombreuse à la recherche de Benjen.", "quote": "Quorin Halfhand opérait une sortie depuis Tour Ombreuse"},
-  {"subject": "fantome", "type": "événement", "text": "Console Samwell en le léchant, et menace Rast la nuit.", "quote": "Fantôme, lui, trouva la solution."}
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "S'interpose quand Halder continue de frapper Samwell qui s'est rendu ; ser Alliser lui oppose alors trois recrues, que Jon, Pyp et Grenn battent.",
+   "quote": "Quel honneur y a-t-il à frapper un adversaire à terre ? Il s’est rendu."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "À Châteaunoir, les recrues s'entraînent le matin et travaillent l'après-midi ; Jon chasse avec Fantôme, aide à l'armurerie, monte la garde, assiste mestre Aemon et Bowen Marsh.",
+   "quote": "on consacrait les matinées à l’exercice, les après-midi au travail"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Persuade les recrues de ne plus frapper Samwell ; Rast, seul réfractaire, est menacé la nuit par Jon, Grenn, Pyp et Fantôme, puis cède.",
+   "quote": "N’oublie pas, dit Jon d’une voix suave, que nous connaissons ta niche."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Estime n'avoir jamais vraiment fait partie des Stark, ce à quoi Catelyn veillait ; ses frères sont désormais Sam, Grenn, Halder et Pyp.",
+   "quote": "Nous ne sommes pas amis, répondit Jon en lui posant la main sur le gras de l’épaule. Nous sommes frères."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "trait",
+   "text": "Garçon très gros, environ deux cent cinquante livres, venu de Corcolline ; il s'avoue lâche, aime la musique, les livres, les chansons, et déteste la chasse, le froid et la hauteur.",
+   "quote": "Je... j’ai peur d’être un lâche."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "À son arrivée, ser Alliser le surnomme « ser Goret » et le fait battre par Halder ; il se rend aussitôt.",
+   "quote": "Halder, montre-nous voir ce que sait faire ser Goret."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Fils aîné de lord Randyll, il a été contraint par son père, à quinze ans, de prendre le noir et de renoncer à sa succession, sous menace d'un « accident » de chasse.",
+   "quote": "La Garde de Nuit, ou bien"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Son père a fait venir dix maîtres d'armes et deux sorciers de Qarth pour l'endurcir, en vain.",
+   "quote": "Dix maîtres d’armes se succédèrent en pure perte à Corcolline"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "relation",
+   "text": "Devient l'ami de Jon et finit par se mêler aux autres recrues.",
+   "quote": "Je n’avais jamais eu d’ami."
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "trait",
+   "text": "Humilie Samwell par des surnoms (ser Goret, seigneur Jambonneau, dame Truie) et oppose trois recrues à Jon, qu'il appelle lord Snow ou le Bâtard.",
+   "quote": "Rat, Pustule, venez seconder le cher Cap-de-roc."
+  },
+  {
+   "subject": "halder",
+   "type": "trait",
+   "text": "Seize ans, ancien apprenti tailleur de pierre, grand et puissant ; il s'arrête à la demande de Jon, puis se rallie à lui.",
+   "quote": "Né dans une carrière où il avait fait son apprentissage de tailleur de pierre, Halder était, à seize ans, aussi grand que musclé"
+  },
+  {
+   "subject": "rast",
+   "type": "événement",
+   "text": "Le seul à refuser d'épargner Samwell ; après la visite nocturne, il prétend que son rasoir a dérapé.",
+   "quote": "Rast le divertit sous cape en expliquant à Albett et Crapaud que la lame de son rasoir avait dérapé."
+  },
+  {
+   "subject": "albett",
+   "type": "événement",
+   "text": "Envoyé par Thorne contre Jon avec Rast et Halder, il se rend.",
+   "quote": "Rast et Albett se placèrent aux côtés de Halder."
+  },
+  {
+   "subject": "pyp",
+   "type": "trait",
+   "text": "A parcouru les Sept Couronnes avec une troupe de baladins ; il imite toutes les voix et devine l'origine des gens à leur accent. Il se range aux côtés de Jon.",
+   "quote": "Pour avoir parcouru les Sept Couronnes avec une troupe de baladins"
+  },
+  {
+   "subject": "grenn",
+   "type": "événement",
+   "text": "Se joint à Jon contre les trois recrues et bat Albett, mais méprise d'abord Samwell.",
+   "quote": "C’est imbuvable, les poltrons."
+  },
+  {
+   "subject": "dareon",
+   "type": "trait",
+   "text": "Ancien apprenti chanteur, envoyé au Mur après avoir été surpris dans le lit de la fille de lord Rowan ; selon mestre Aemon, sa voix est de la foudre enrobée de miel.",
+   "quote": "Lord Rowan de Boisdoré l’a surpris dans le lit de sa fille."
+  },
+  {
+   "subject": "todder",
+   "type": "trait",
+   "text": "Chante des chansons à boire apprises dans la taverne de son père ; il se moque de Samwell.",
+   "quote": "Des chansons à boire qu’il a apprises dans la cambuse de son papa."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "événement",
+   "text": "Adapte une cotte de mailles à la corpulence de Samwell.",
+   "quote": "La circonférence du poitrail obligea Donald Noye à défaire un haubert de mailles"
+  },
+  {
+   "subject": "randyll-tarly",
+   "type": "trait",
+   "text": "Lord, banneret des Tyrell de Hautjardin ; méprise son fils aîné et lui préfère son cadet, Dickon, à qui il destine terres, titre et l'épée Corvenin.",
+   "quote": "Mon père, lord Randyll, est un banneret des Tyrell de Hautjardin."
+  },
+  {
+   "subject": "dickon",
+   "type": "statut",
+   "text": "Fils cadet de lord Randyll, robuste ; désigné héritier à la place de Samwell.",
+   "quote": "je ne saurais toutefois te laisser hériter des terres et du titre que je destine à Dickon"
+  },
+  {
+   "subject": "mace-tyrell",
+   "type": "trait",
+   "text": "Sire de Hautjardin et gouverneur du Sud ; les Tarly sont ses bannerets.",
+   "quote": "Bannerets vassaux de Mace Tyrell, sire de Hautjardin et gouverneur du Sud"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "événement",
+   "text": "Toujours introuvable : les patrouilles de ser Jaremy Rykker et la sortie de Quorin Halfhand n'ont trouvé que des encoches laissées par lui, qui s'arrêtent dans les hautes terres du nord-est.",
+   "quote": "des encoches pratiquées sur les troncs par Ben afin de marquer sa route"
+  },
+  {
+   "subject": "quorin-halfhand",
+   "type": "événement",
+   "text": "A mené une sortie depuis Tour Ombreuse à la recherche de Benjen.",
+   "quote": "Quorin Halfhand opérait une sortie depuis Tour Ombreuse"
+  },
+  {
+   "subject": "fantome",
+   "type": "événement",
+   "text": "Console Samwell en le léchant, et menace Rast la nuit.",
+   "quote": "Fantôme, lui, trouva la solution."
+  }
  ],
  "houses": [
-  {"id": "tarly", "fact": "Bannière : un chasseur écarlate en marche. Bannerets des Tyrell ; ils possèdent Corvenin, épée d'acier valyrien transmise depuis près de cinq siècles.", "quote": "Corvenin, la fameuse épée d’acier valyrien qui se transmettait de génération en génération depuis près de cinq siècles"},
-  {"id": "tarly", "fact": "Samwell est de Corcolline.", "quote": "Je veux dire, j’étais de Corcolline avant de... d’en partir.", "seat": "corcolline"},
-  {"id": "tyrell", "fact": "Mace Tyrell est sire de Hautjardin et gouverneur du Sud.", "quote": "Mace Tyrell, sire de Hautjardin et gouverneur du Sud", "seat": "hautjardin"},
-  {"id": "rowan", "fact": "Lord Rowan est seigneur de Boisdoré.", "quote": "Lord Rowan de Boisdoré l’a surpris dans le lit de sa fille.", "seat": "boisdore"}
+  {
+   "id": "tarly",
+   "fact": "Bannière : un chasseur écarlate en marche. Bannerets des Tyrell ; ils possèdent Corvenin, épée d'acier valyrien transmise depuis près de cinq siècles.",
+   "quote": "Corvenin, la fameuse épée d’acier valyrien qui se transmettait de génération en génération depuis près de cinq siècles"
+  },
+  {
+   "id": "tarly",
+   "fact": "Samwell est de Corcolline.",
+   "quote": "Je veux dire, j’étais de Corcolline avant de... d’en partir.",
+   "seat": "corcolline"
+  },
+  {
+   "id": "tyrell",
+   "fact": "Mace Tyrell est sire de Hautjardin et gouverneur du Sud.",
+   "quote": "Mace Tyrell, sire de Hautjardin et gouverneur du Sud",
+   "seat": "hautjardin"
+  },
+  {
+   "id": "rowan",
+   "fact": "Lord Rowan est seigneur de Boisdoré.",
+   "quote": "Lord Rowan de Boisdoré l’a surpris dans le lit de sa fille.",
+   "seat": "boisdore"
+  }
  ],
  "control": [
-  {"region": "bief", "house": "tyrell", "holder": "mace-tyrell", "text": "Mace Tyrell est sire de Hautjardin et gouverneur du Sud.", "quote": "Mace Tyrell, sire de Hautjardin et gouverneur du Sud"}
+  {
+   "region": "bief",
+   "house": "tyrell",
+   "holder": "mace-tyrell",
+   "text": "Mace Tyrell est sire de Hautjardin et gouverneur du Sud.",
+   "quote": "Mace Tyrell, sire de Hautjardin et gouverneur du Sud"
+  }
  ],
  "omens": [
-  {"text": "Jon rêve souvent d'un Winterfell désert où il cherche quelqu'un, jusqu'à l'entrée des cryptes où il doit descendre dans le noir malgré sa peur ; il se réveille toujours à ce moment.", "quote": "Puis je finis par me retrouver devant l’entrée des cryptes"}
+  {
+   "text": "Jon rêve souvent d'un Winterfell désert où il cherche quelqu'un, jusqu'à l'entrée des cryptes où il doit descendre dans le noir malgré sa peur ; il se réveille toujours à ce moment.",
+   "quote": "Puis je finis par me retrouver devant l’entrée des cryptes"
+  }
  ],
- "reader_inferences": []
+ "reader_inferences": [],
+ "kinship": [
+  {
+   "a": "randyll-tarly",
+   "rel": "parent",
+   "b": "samwell-tarly",
+   "text": "Samwell est le fils aîné de lord Randyll.",
+   "quote": "Mon père, lord Randyll, est un banneret des Tyrell de Hautjardin."
+  },
+  {
+   "a": "randyll-tarly",
+   "rel": "parent",
+   "b": "dickon",
+   "text": "Dickon est le fils cadet de lord Randyll.",
+   "quote": "je ne saurais toutefois te laisser hériter des terres et du titre que je destine à Dickon"
+  },
+  {
+   "a": "samwell-tarly",
+   "rel": "fratrie",
+   "b": "dickon",
+   "text": "Dickon est le frère cadet de Samwell.",
+   "quote": "je ne saurais toutefois te laisser hériter des terres et du titre que je destine à Dickon"
+  }
+ ],
+ "identity_links": []
 }

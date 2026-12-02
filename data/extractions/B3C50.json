@@ -7,73 +7,391 @@
  "summary_short": "Déguisés en fermiers avec une carriole de porc salé, Arya et le Limier passent une patrouille, puis arrivent de nuit au camp de Robb devant les Jumeaux, où l'on fête le mariage d'Edmure. Arya ne reconnaît aucun visage de Winterfell et s'inquiète de la présence de Roose Bolton.",
  "summary": "Arya et Sandor Clegane approchent de la Verfurque dans une carriole chargée de porc salé, que le Limier a prise à un fermier. Il porte de la bure verte et se fait passer pour un serviteur de la vieille lady Whent. Une patrouille menée par un chevalier à la fourche noire les laisse passer sans reconnaître Clegane. Arya songe à sa mère et à son frère, mais elle craint Roose Bolton, que les brigands appelaient le seigneur Sangsue, et elle redoute qu'on ne la reconnaisse pas avec ses cheveux massacrés. Elle a fait un rêve effroyable dont elle ne se souvient plus. En arrivant, ils entendent la musique des noces. Aux abords du camp, des hommes de Fort-Terreur les arrêtent, et un sergent leur dit de décharger près des tentes à festin et de demander Deslaîches. Arya parcourt le camp des yeux sans trouver ni bannières ni visages de Winterfell, et entend un toast au Jeune Loup et à la reine Jeyne. Elle voit des Omble, des Karstark et des montagnards des clans sous les tentes. Clegane refuse de s'attarder auprès des tentes et dit vouloir son frère.",
  "locations": [
-  {"place_id": "camp-de-robb-aux-jumeaux", "name": "le camp devant les Jumeaux", "role": "principal", "precision": "zone", "quote": "Robb avait eu beau établir son camp fort en retrait des murs, en terrain plus élevé, plus sec"},
-  {"place_id": "verfurque", "name": "la Verfurque", "role": "principal", "precision": "zone", "quote": "Ils tombèrent sur la patrouille à une heure de la Verfurque"},
-  {"place_id": "les-jumeaux", "name": "les Jumeaux", "role": "destination", "precision": "exacte", "quote": "les châteaux jumeaux de lord Frey"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "souvenir", "precision": "exacte", "quote": "elle s'était enfuie d'Harrenhal"},
-  {"place_id": "fort-terreur", "name": "Fort-Terreur", "role": "mentionné", "precision": "exacte", "quote": "l'écorché de Fort-Terreur"},
-  {"place_id": "winterfell", "name": "Winterfell", "role": "souvenir", "precision": "exacte", "quote": "la dernière fois qu'ils l'avaient vue tous deux, à Winterfell"},
-  {"place_id": "la-glandee", "name": "La Glandée", "role": "souvenir", "precision": "exacte", "quote": "de son passage à La Glandée"},
-  {"place_id": "port-lannis", "name": "Port-Lannis", "role": "mentionné", "precision": "exacte", "quote": "des vieilles sourdes, à Port-Lannis"}
+  {
+   "place_id": "camp-de-robb-aux-jumeaux",
+   "name": "le camp devant les Jumeaux",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Robb avait eu beau établir son camp fort en retrait des murs, en terrain plus élevé, plus sec"
+  },
+  {
+   "place_id": "verfurque",
+   "name": "la Verfurque",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Ils tombèrent sur la patrouille à une heure de la Verfurque"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "les châteaux jumeaux de lord Frey"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "elle s'était enfuie d'Harrenhal"
+  },
+  {
+   "place_id": "fort-terreur",
+   "name": "Fort-Terreur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "l'écorché de Fort-Terreur"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "la dernière fois qu'ils l'avaient vue tous deux, à Winterfell"
+  },
+  {
+   "place_id": "la-glandee",
+   "name": "La Glandée",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "de son passage à La Glandée"
+  },
+  {
+   "place_id": "port-lannis",
+   "name": "Port-Lannis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "des vieilles sourdes, à Port-Lannis"
+  }
  ],
- "movement": {"character": "arya-stark", "from": "rive-nord-du-trident", "to": "camp-de-robb-aux-jumeaux", "note": "Elle voyage en carriole avec Clegane jusqu'au camp de Robb devant les Jumeaux, de nuit."},
+ "movement": {
+  "character": "arya-stark",
+  "from": "rive-nord-du-trident",
+  "to": "camp-de-robb-aux-jumeaux",
+  "note": "Elle voyage en carriole avec Clegane jusqu'au camp de Robb devant les Jumeaux, de nuit."
+ },
  "characters": [
-  {"id": "arya-stark", "name": "Arya", "present": true, "role": "POV, captive de Sandor Clegane déguisée en fils de fermier"},
-  {"id": "sandor-clegane", "name": "Sandor Clegane", "present": true, "role": "le Limier, déguisé en fermier"},
-  {"id": "etranger-cheval", "name": "Étranger", "present": true, "role": "étalon de Clegane, attaché derrière la carriole"},
-  {"id": "donnel-haigh", "name": "le chevalier à la fourche", "present": true, "role": "chef de la patrouille, nommé ser Donnel Haigh par Clegane"},
-  {"id": "ecuyers-de-donnel-haigh", "name": "deux écuyers", "present": true, "role": "archers de la patrouille", "kind": "groupe"},
-  {"id": "hommes-de-fort-terreur", "name": "les hommes de Fort-Terreur", "present": true, "role": "sentinelles du camp", "kind": "groupe"},
-  {"id": "sergent-de-fort-terreur", "name": "le sergent", "present": true, "role": "sergent de Bolton qui interroge Clegane"},
-  {"id": "fermier-depouille", "name": "un fermier", "present": false, "role": "dépouillé de sa carriole et de ses bottes par Clegane"},
-  {"id": "hommes-du-nord-aux-tentes", "name": "les gens du Nord", "present": true, "role": "festoyeurs sous les tentes", "kind": "groupe"},
-  {"id": "roose-bolton", "name": "Roose Bolton", "present": false, "role": "dans l'armée de Robb, appelé le seigneur Sangsue"},
-  {"id": "lord-sangsues", "name": "le seigneur Sangsue", "present": false, "role": "surnom donné par les brigands"},
-  {"id": "pitres-sanglants", "name": "les Pitres Sanglants", "present": false, "role": "Arya les a fuis à Harrenhal", "kind": "groupe"},
-  {"id": "tourte-chaude", "name": "Tourte", "present": false, "role": "soupçonné d'avoir tué un garde, selon Arya"},
-  {"id": "gendry", "name": "Gendry", "present": false, "role": "soupçonné d'avoir tué un garde, selon Arya"},
-  {"id": "robb-stark", "name": "Robb", "present": false, "role": "frère d'Arya, dont l'armée est au camp"},
-  {"id": "catelyn-stark", "name": "Mère", "present": false, "role": "mère d'Arya, aux Jumeaux selon Clegane"},
-  {"id": "eddard-stark", "name": "lord Eddard Stark", "present": false, "role": "père d'Arya"},
-  {"id": "edmure", "name": "lord Edmure", "present": false, "role": "dont on fête le mariage"},
-  {"id": "roslin-frey", "name": "lady Roslin", "present": false, "role": "mariée d'Edmure"},
-  {"id": "jeyne-westerling", "name": "la reine Jeyne", "present": false, "role": "citée dans un toast"},
-  {"id": "lady-whent", "name": "la vieille lady Whent", "present": false, "role": "maîtresse supposée de Clegane, selon sa fable"},
-  {"id": "walder-frey", "name": "Walder Frey", "present": false, "role": "seigneur des Jumeaux"},
-  {"id": "deslaiches", "name": "Deslaîches", "present": false, "role": "homme à voir pour décharger les vivres, selon le sergent"},
-  {"id": "thoren-petibois", "name": "lord Petibois", "present": false, "role": "souvenir d'Arya à La Glandée"},
-  {"id": "yoren", "name": "Yoren", "present": false, "role": "terme de comparaison de Clegane barbier"}
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, captive de Sandor Clegane déguisée en fils de fermier"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane",
+   "present": true,
+   "role": "le Limier, déguisé en fermier"
+  },
+  {
+   "id": "etranger-cheval",
+   "name": "Étranger",
+   "present": true,
+   "role": "étalon de Clegane, attaché derrière la carriole"
+  },
+  {
+   "id": "donnel-haigh",
+   "name": "le chevalier à la fourche",
+   "present": true,
+   "role": "chef de la patrouille, nommé ser Donnel Haigh par Clegane"
+  },
+  {
+   "id": "ecuyers-de-donnel-haigh",
+   "name": "deux écuyers",
+   "present": true,
+   "role": "archers de la patrouille",
+   "kind": "groupe"
+  },
+  {
+   "id": "hommes-de-fort-terreur",
+   "name": "les hommes de Fort-Terreur",
+   "present": true,
+   "role": "sentinelles du camp",
+   "kind": "groupe"
+  },
+  {
+   "id": "sergent-de-fort-terreur",
+   "name": "le sergent",
+   "present": true,
+   "role": "sergent de Bolton qui interroge Clegane"
+  },
+  {
+   "id": "fermier-depouille",
+   "name": "un fermier",
+   "present": false,
+   "role": "dépouillé de sa carriole et de ses bottes par Clegane"
+  },
+  {
+   "id": "hommes-du-nord-aux-tentes",
+   "name": "les gens du Nord",
+   "present": true,
+   "role": "festoyeurs sous les tentes",
+   "kind": "groupe"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "dans l'armée de Robb, appelé le seigneur Sangsue"
+  },
+  {
+   "id": "lord-sangsues",
+   "name": "le seigneur Sangsue",
+   "present": false,
+   "role": "surnom donné par les brigands"
+  },
+  {
+   "id": "pitres-sanglants",
+   "name": "les Pitres Sanglants",
+   "present": false,
+   "role": "Arya les a fuis à Harrenhal",
+   "kind": "groupe"
+  },
+  {
+   "id": "tourte-chaude",
+   "name": "Tourte",
+   "present": false,
+   "role": "soupçonné d'avoir tué un garde, selon Arya"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": false,
+   "role": "soupçonné d'avoir tué un garde, selon Arya"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère d'Arya, dont l'armée est au camp"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Mère",
+   "present": false,
+   "role": "mère d'Arya, aux Jumeaux selon Clegane"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard Stark",
+   "present": false,
+   "role": "père d'Arya"
+  },
+  {
+   "id": "edmure",
+   "name": "lord Edmure",
+   "present": false,
+   "role": "dont on fête le mariage"
+  },
+  {
+   "id": "roslin-frey",
+   "name": "lady Roslin",
+   "present": false,
+   "role": "mariée d'Edmure"
+  },
+  {
+   "id": "jeyne-westerling",
+   "name": "la reine Jeyne",
+   "present": false,
+   "role": "citée dans un toast"
+  },
+  {
+   "id": "lady-whent",
+   "name": "la vieille lady Whent",
+   "present": false,
+   "role": "maîtresse supposée de Clegane, selon sa fable"
+  },
+  {
+   "id": "walder-frey",
+   "name": "Walder Frey",
+   "present": false,
+   "role": "seigneur des Jumeaux"
+  },
+  {
+   "id": "deslaiches",
+   "name": "Deslaîches",
+   "present": false,
+   "role": "homme à voir pour décharger les vivres, selon le sergent"
+  },
+  {
+   "id": "thoren-petibois",
+   "name": "lord Petibois",
+   "present": false,
+   "role": "souvenir d'Arya à La Glandée"
+  },
+  {
+   "id": "yoren",
+   "name": "Yoren",
+   "present": false,
+   "role": "terme de comparaison de Clegane barbier"
+  }
  ],
  "facts": [
-  {"subject": "arya-stark", "type": "trait", "text": "Arya passe pour un fils de fermier ; ses cheveux ont été massacrés par Clegane, laissant un côté à demi chauve, et elle est fiévreuse.", "quote": "lui avait, juste l'avant-veille, massacré les cheveux"},
-  {"subject": "arya-stark", "type": "événement", "text": "Arya s'est enfuie d'Harrenhal pour échapper à Roose Bolton et aux Pitres Sanglants, en tranchant la gorge d'un garde ; elle se demande si Bolton la croit coupable ou en a averti sa mère.", "quote": "elle s'était enfuie d'Harrenhal et qu'elle avait dû pour ce faire trancher la gorge d'un de ses gardes"},
-  {"subject": "arya-stark", "type": "statut", "text": "Arya espère retrouver sa mère et Robb aux Jumeaux, mais se sent le ventre noué ; elle craint de n'être reconnue ni par eux, ni par Bolton, avec ses cheveux massacrés.", "quote": "La peur est plus tranchante qu'aucune épée."},
-  {"subject": "arya-stark", "type": "événement", "text": "Arya entend un toast au Jeune Loup et à la reine Jeyne et se demande qui est cette reine.", "quote": "pour le Jeune Loup et la reine Jeyne !"},
-  {"subject": "arya-stark", "type": "événement", "text": "Arya cherche en vain, dans le camp, la bannière du loup-garou ou un visage de Winterfell ; elle reconnaît des Omble, des Karstark et des montagnards des clans.", "quote": "elle les identifiait sans peine pour des Omble et des Karstark et des montagnards des clans"},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Clegane dépouille un fermier de sa carriole, de ses tonneaux de porc salé, de ses chevaux et de ses bottes, puis se fait passer pour un serviteur de la vieille lady Whent allant livrer un cheval en cadeau de noces au jeune lord Tully.", "quote": "De la vieille lady Whent, ser."},
-  {"subject": "sandor-clegane", "type": "trait", "text": "Clegane dissimule son visage brûlé sous un capuchon, car son heaume a la forme d'un mufle de chien grondant ; il dit qu'il ne veut pas être traîné enchaîné devant Robb.", "quote": "Comme je ne compte pas me laisser traîner enchaîné devant ton frère"},
-  {"subject": "sandor-clegane", "type": "événement", "text": "Clegane dit avoir coûté à ser Donnel Haigh bien des chevaux et armures, et l'avoir presque tué dans une mêlée ; il juge que les chevaliers regardent les chevaux plutôt que les gens du commun.", "quote": "Ils consentent plus d'attention aux chevaux qu'aux petites gens."},
-  {"subject": "sandor-clegane", "type": "statut", "text": "Clegane compte se débarrasser d'Arya en la remettant à Robb aux Jumeaux ; il refuse de s'arrêter près des tentes et réclame le frère d'Arya.", "quote": "C'est ton putain de frère que je veux, moi."},
-  {"subject": "etranger-cheval", "type": "trait", "text": "Étranger, grand étalon noir sans harnais, tente de mordre la monture d'un écuyer ; il trahit son maître par son allure de cheval de guerre.", "quote": "Le grand étalon noir n'avait rien d'un cheval de labour"},
-  {"subject": "donnel-haigh", "type": "trait", "text": "Chevalier armé d'une pique et d'une épée, il porte au surcot une barre d'or frappée d'une fourche noire sur champ brun ; il laisse passer Clegane sans le reconnaître, jugeant que lady Whent est folle de croire racheter Harrenhal avec un cheval.", "quote": "une barre d'or frappée d'une fourche noire sur champ brun"},
-  {"subject": "sergent-de-fort-terreur", "type": "trait", "text": "Le sergent porte un manteau rose pâle tacheté de larmes sanglantes ; originaire du Nord, il se méfie plus de Clegane que le chevalier et lui dit de décharger près des tentes à festin.", "quote": "Puis je suis un type du Nord, ho, pas un de tes têtards de chevaliers du sud."},
-  {"subject": "roose-bolton", "type": "statut", "text": "Roose Bolton est présent dans l'armée de Robb ; les brigands l'appelaient le seigneur Sangsue, et les hommes qui gardent le camp portent son emblème.", "quote": "Le seigneur Sangsue, comme l'appelaient les brigands."},
-  {"subject": "lady-whent", "type": "rumeur", "text": "Selon ser Donnel Haigh, la vieille lady Whent croit pouvoir racheter Harrenhal avec un cheval en cadeau de noces.", "quote": "Elle s'imagine peut-être qu'un canasson va suffire à lui racheter Harrenhal ?"},
-  {"subject": "walder-frey", "type": "rumeur", "text": "Selon Clegane, la vue de Walder Frey baisse.", "quote": "Que sa vue baissait, le Walder Frey, j'avais déjà entendu dire"},
-  {"subject": "robb-stark", "type": "événement", "text": "Robb a établi son camp en retrait des Jumeaux, sur un terrain plus élevé et plus sec, avec trois immenses tentes à festin face aux poternes.", "quote": "Robb avait eu beau établir son camp fort en retrait des murs, en terrain plus élevé, plus sec"},
-  {"subject": "edmure", "type": "événement", "text": "La cérémonie du mariage d'Edmure est passée ; le banquet bat son plein dans les tentes et dans le château, et on porte un toast à lui et à lady Roslin.", "quote": "À lord Edmure et à lady Roslin, ç'coup-là !"},
-  {"subject": "deslaiches", "type": "relation", "text": "Le sergent de Bolton dit à Clegane de demander Deslaîches, qui saurait que faire du porc salé ; Clegane le rejette.", "quote": "Demande à voir Deslaîches, il saura quoi faire de toi, lui."}
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Arya passe pour un fils de fermier ; ses cheveux ont été massacrés par Clegane, laissant un côté à demi chauve, et elle est fiévreuse.",
+   "quote": "lui avait, juste l'avant-veille, massacré les cheveux"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Arya s'est enfuie d'Harrenhal pour échapper à Roose Bolton et aux Pitres Sanglants, en tranchant la gorge d'un garde ; elle se demande si Bolton la croit coupable ou en a averti sa mère.",
+   "quote": "elle s'était enfuie d'Harrenhal et qu'elle avait dû pour ce faire trancher la gorge d'un de ses gardes"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Arya espère retrouver sa mère et Robb aux Jumeaux, mais se sent le ventre noué ; elle craint de n'être reconnue ni par eux, ni par Bolton, avec ses cheveux massacrés.",
+   "quote": "La peur est plus tranchante qu'aucune épée."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Arya entend un toast au Jeune Loup et à la reine Jeyne et se demande qui est cette reine.",
+   "quote": "pour le Jeune Loup et la reine Jeyne !"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Arya cherche en vain, dans le camp, la bannière du loup-garou ou un visage de Winterfell ; elle reconnaît des Omble, des Karstark et des montagnards des clans.",
+   "quote": "elle les identifiait sans peine pour des Omble et des Karstark et des montagnards des clans"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Clegane dépouille un fermier de sa carriole, de ses tonneaux de porc salé, de ses chevaux et de ses bottes, puis se fait passer pour un serviteur de la vieille lady Whent allant livrer un cheval en cadeau de noces au jeune lord Tully.",
+   "quote": "De la vieille lady Whent, ser."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Clegane dissimule son visage brûlé sous un capuchon, car son heaume a la forme d'un mufle de chien grondant ; il dit qu'il ne veut pas être traîné enchaîné devant Robb.",
+   "quote": "Comme je ne compte pas me laisser traîner enchaîné devant ton frère"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Clegane dit avoir coûté à ser Donnel Haigh bien des chevaux et armures, et l'avoir presque tué dans une mêlée ; il juge que les chevaliers regardent les chevaux plutôt que les gens du commun.",
+   "quote": "Ils consentent plus d'attention aux chevaux qu'aux petites gens."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "statut",
+   "text": "Clegane compte se débarrasser d'Arya en la remettant à Robb aux Jumeaux ; il refuse de s'arrêter près des tentes et réclame le frère d'Arya.",
+   "quote": "C'est ton putain de frère que je veux, moi."
+  },
+  {
+   "subject": "etranger-cheval",
+   "type": "trait",
+   "text": "Étranger, grand étalon noir sans harnais, tente de mordre la monture d'un écuyer ; il trahit son maître par son allure de cheval de guerre.",
+   "quote": "Le grand étalon noir n'avait rien d'un cheval de labour"
+  },
+  {
+   "subject": "donnel-haigh",
+   "type": "trait",
+   "text": "Chevalier armé d'une pique et d'une épée, il porte au surcot une barre d'or frappée d'une fourche noire sur champ brun ; il laisse passer Clegane sans le reconnaître, jugeant que lady Whent est folle de croire racheter Harrenhal avec un cheval.",
+   "quote": "une barre d'or frappée d'une fourche noire sur champ brun"
+  },
+  {
+   "subject": "sergent-de-fort-terreur",
+   "type": "trait",
+   "text": "Le sergent porte un manteau rose pâle tacheté de larmes sanglantes ; originaire du Nord, il se méfie plus de Clegane que le chevalier et lui dit de décharger près des tentes à festin.",
+   "quote": "Puis je suis un type du Nord, ho, pas un de tes têtards de chevaliers du sud."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Roose Bolton est présent dans l'armée de Robb ; les brigands l'appelaient le seigneur Sangsue, et les hommes qui gardent le camp portent son emblème.",
+   "quote": "Le seigneur Sangsue, comme l'appelaient les brigands."
+  },
+  {
+   "subject": "lady-whent",
+   "type": "rumeur",
+   "text": "Selon ser Donnel Haigh, la vieille lady Whent croit pouvoir racheter Harrenhal avec un cheval en cadeau de noces.",
+   "quote": "Elle s'imagine peut-être qu'un canasson va suffire à lui racheter Harrenhal ?"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "rumeur",
+   "text": "Selon Clegane, la vue de Walder Frey baisse.",
+   "quote": "Que sa vue baissait, le Walder Frey, j'avais déjà entendu dire"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Robb a établi son camp en retrait des Jumeaux, sur un terrain plus élevé et plus sec, avec trois immenses tentes à festin face aux poternes.",
+   "quote": "Robb avait eu beau établir son camp fort en retrait des murs, en terrain plus élevé, plus sec"
+  },
+  {
+   "subject": "edmure",
+   "type": "événement",
+   "text": "La cérémonie du mariage d'Edmure est passée ; le banquet bat son plein dans les tentes et dans le château, et on porte un toast à lui et à lady Roslin.",
+   "quote": "À lord Edmure et à lady Roslin, ç'coup-là !"
+  },
+  {
+   "subject": "deslaiches",
+   "type": "relation",
+   "text": "Le sergent de Bolton dit à Clegane de demander Deslaîches, qui saurait que faire du porc salé ; Clegane le rejette.",
+   "quote": "Demande à voir Deslaîches, il saura quoi faire de toi, lui."
+  }
  ],
  "houses": [
-  {"id": "haigh", "fact": "Ser Donnel Haigh porte comme emblème une barre d'or frappée d'une fourche noire sur champ brun, ainsi que ses écuyers.", "quote": "une barre d'or frappée d'une fourche noire sur champ brun"},
-  {"id": "bolton", "fact": "Les hommes de Roose Bolton portent sur le cœur l'écorché de Fort-Terreur ; le sergent a un manteau rose pâle taché de larmes sanglantes.", "quote": "l'emblème du seigneur Sangsue, l'écorché de Fort-Terreur"}
+  {
+   "id": "haigh",
+   "fact": "Ser Donnel Haigh porte comme emblème une barre d'or frappée d'une fourche noire sur champ brun, ainsi que ses écuyers.",
+   "quote": "une barre d'or frappée d'une fourche noire sur champ brun"
+  },
+  {
+   "id": "bolton",
+   "fact": "Les hommes de Roose Bolton portent sur le cœur l'écorché de Fort-Terreur ; le sergent a un manteau rose pâle taché de larmes sanglantes.",
+   "quote": "l'emblème du seigneur Sangsue, l'écorché de Fort-Terreur"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Arya a fait un rêve effroyable la nuit précédente, dont elle ne se rappelle plus le contenu, mais dont l'angoisse persiste.", "quote": "Elle avait fait un rêve, la nuit d'avant, un rêve effroyable"}
+  {
+   "text": "Arya a fait un rêve effroyable la nuit précédente, dont elle ne se rappelle plus le contenu, mais dont l'angoisse persiste.",
+   "quote": "Elle avait fait un rêve, la nuit d'avant, un rêve effroyable"
+  }
  ],
  "reader_inferences": [],
  "identity_links": [
-  {"from": "lord-sangsues", "to": "roose-bolton", "text": "Le texte établit que le seigneur Sangsue des brigands est Roose Bolton.", "quote": "Le seigneur Sangsue, comme l'appelaient les brigands."}
+  {
+   "from": "lord-sangsues",
+   "to": "roose-bolton",
+   "text": "Le texte établit que le seigneur Sangsue des brigands est Roose Bolton.",
+   "quote": "Le seigneur Sangsue, comme l'appelaient les brigands."
+  }
+ ],
+ "kinship": [
+  {
+   "a": "robb-stark",
+   "rel": "fratrie",
+   "b": "arya-stark",
+   "text": "Robb est le frère d'Arya.",
+   "quote": "La peur est plus tranchante qu'aucune épée."
+  },
+  {
+   "a": "catelyn-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Catelyn est la mère d'Arya.",
+   "quote": "La peur est plus tranchante qu'aucune épée."
+  },
+  {
+   "a": "eddard-stark",
+   "rel": "parent",
+   "b": "arya-stark",
+   "text": "Lord Eddard est le père d'Arya.",
+   "quote": "La peur est plus tranchante qu'aucune épée."
+  },
+  {
+   "a": "edmure",
+   "rel": "conjoint",
+   "b": "roslin-frey",
+   "text": "Edmure vient d'épouser Roslin.",
+   "quote": "À lord Edmure et à lady Roslin, ç'coup-là !"
+  }
  ]
 }

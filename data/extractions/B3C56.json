@@ -550,5 +550,28 @@
   }
  ],
  "reader_inferences": [],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "jon-snow",
+   "text": "Jon est le frère de Bran.",
+   "quote": "Jon le disait bien, que vous aviez tous un loup chacun."
+  },
+  {
+   "a": "bran-stark",
+   "rel": "fratrie",
+   "b": "robb-stark",
+   "text": "Robb est le frère de Bran.",
+   "quote": "Je suis un prince du Nord, un Stark de Winterfell, presque un homme fait"
+  },
+  {
+   "a": "vere",
+   "rel": "parent",
+   "b": "enfant-de-vere",
+   "text": "Vère est la mère du nouveau-né.",
+   "quote": "cherchait à faire taire le nouveau-né qu'elle tenait entre ses bras"
+  }
+ ]
 }

@@ -7,115 +7,709 @@
  "summary_short": "À Peyredragon, Stannis, conseillé par Mélisandre, fait brûler les statues des Sept et en retire une épée de feu. Davos reçoit de lui la mission de diffuser sa proclamation par mer, qui dénonce l'inceste de Cersei et de Jaime.",
  "summary": "À Peyredragon, la prêtresse rouge Mélisandre fait brûler les statues des Sept sur un bûcher, devant Stannis, la reine Selyse et l'armée, dont certains hommes sont mal à l'aise. Stannis plonge la main dans les flammes et en retire une épée rougeoyante, qu'elle proclame Illumination, signe qu'il est Azor Ahai. Davos Mervault, chevalier contrebandier loyal à Stannis, observe la scène avec ses fils. Au port, le pirate lysien Sladhor Saan lui raconte la légende de la forge d'Illumination et se moque de l'épée, tout en réclamant son or et en évoquant la faiblesse de Port-Réal. Il lui apprend que Renly a quitté Hautjardin avec son armée. Convoqué dans la salle de la Table peinte, Davos reçoit de Stannis la proclamation que mestre Pylos lui lit : Stannis y revendique le Trône de Fer et accuse Joffrey, Tommen et Myrcella d'être les enfants de l'inceste. Il lui ordonne de la diffuser au nord, tandis que Dale ira vers le sud. Davos objecte à la formule invoquant le Maître de la Lumière, et Stannis explique pourquoi il a recours à la prêtresse.",
  "locations": [
-  {"place_id": "peyredragon", "name": "Peyredragon", "role": "principal", "precision": "exacte", "quote": "C’est au septuaire de Peyredragon qu’Aegon le Conquérant s’était abîmé en prières"},
-  {"place_id": "port-real", "name": "Port-Réal", "role": "destination", "precision": "exacte", "quote": "Sous peu, nous festoierons ensemble à Port-Réal"},
-  {"place_id": "harrenhal", "name": "Harrenhal", "role": "mentionné", "precision": "exacte", "quote": "On sait que Tywin Lannister se trouve à Harrenhal à la tête d’une grande armée"},
-  {"place_id": "hautjardin", "name": "Hautjardin", "role": "mentionné", "precision": "exacte", "quote": "Le frère Renly a quitté Hautjardin"},
-  {"place_id": "accalmie", "name": "Accalmie", "role": "mentionné", "precision": "exacte", "quote": "Il existe une espèce de preuve à Accalmie."},
-  {"place_id": "goeville", "name": "Goëville", "role": "destination", "precision": "exacte", "quote": "de Goëville aux Quatre Doigts, aux Trois Sœurs et même à Blancport"},
-  {"place_id": "blancport", "name": "Blancport", "role": "destination", "precision": "exacte", "quote": "de Goëville aux Quatre Doigts, aux Trois Sœurs et même à Blancport"},
-  {"place_id": "la-treille", "name": "La Treille", "role": "destination", "precision": "exacte", "quote": "longera la côte de Dorne jusqu’à La Treille"},
-  {"place_id": "culpucier", "name": "Culpucier", "role": "souvenir", "precision": "exacte", "quote": "Davos de Culpucier, chevalier Oignon"},
-  {"place_id": "lys", "name": "Lys", "role": "souvenir", "precision": "exacte", "quote": "Davos s’était en personne rendu à Lys"},
-  {"place_id": "braavos", "name": "Braavos", "role": "destination", "precision": "exacte", "quote": "les principaux dignitaires de Braavos et autres cités libres"},
-  {"place_id": "le-mur", "name": "Le Mur", "role": "mentionné", "precision": "exacte", "quote": "et depuis La Treille jusqu’au Mur"},
-  {"place_id": "asshai", "name": "Asshai", "role": "mentionné", "precision": "exacte", "quote": "Les livres d’Asshai l’ont dès longtemps annoncé"}
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "C’est au septuaire de Peyredragon qu’Aegon le Conquérant s’était abîmé en prières"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Sous peu, nous festoierons ensemble à Port-Réal"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "On sait que Tywin Lannister se trouve à Harrenhal à la tête d’une grande armée"
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le frère Renly a quitté Hautjardin"
+  },
+  {
+   "place_id": "accalmie",
+   "name": "Accalmie",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Il existe une espèce de preuve à Accalmie."
+  },
+  {
+   "place_id": "goeville",
+   "name": "Goëville",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "de Goëville aux Quatre Doigts, aux Trois Sœurs et même à Blancport"
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "de Goëville aux Quatre Doigts, aux Trois Sœurs et même à Blancport"
+  },
+  {
+   "place_id": "la-treille",
+   "name": "La Treille",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "longera la côte de Dorne jusqu’à La Treille"
+  },
+  {
+   "place_id": "culpucier",
+   "name": "Culpucier",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Davos de Culpucier, chevalier Oignon"
+  },
+  {
+   "place_id": "lys",
+   "name": "Lys",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Davos s’était en personne rendu à Lys"
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "les principaux dignitaires de Braavos et autres cités libres"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "Le Mur",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "et depuis La Treille jusqu’au Mur"
+  },
+  {
+   "place_id": "asshai",
+   "name": "Asshai",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Les livres d’Asshai l’ont dès longtemps annoncé"
+  }
  ],
  "movement": null,
  "characters": [
-  {"id": "davos-mervault", "name": "ser Davos Mervault", "present": true, "role": "POV, chevalier Oignon, ancien contrebandier"},
-  {"id": "stannis", "name": "Stannis", "present": true, "role": "prétendant au trône, adepte de R'hllor"},
-  {"id": "melisandre", "name": "Mélisandre", "present": true, "role": "prêtresse rouge de R'hllor"},
-  {"id": "selyse", "name": "la reine Selyse", "present": true, "role": "épouse de Stannis"},
-  {"id": "axell-florent", "name": "ser Axell Florent", "present": true, "role": "oncle de la reine, gouverneur de Peyredragon"},
-  {"id": "sladhor-saan", "name": "Sladhor Saan", "present": true, "role": "pirate lysien, prince du Détroit"},
-  {"id": "pylos", "name": "mestre Pylos", "present": true, "role": "mestre de Stannis"},
-  {"id": "devan", "name": "Devan", "present": true, "role": "fils de Davos, écuyer du roi"},
-  {"id": "dale", "name": "Dale", "present": true, "role": "fils de Davos, capitaine du Spectre"},
-  {"id": "blurd", "name": "Blurd", "present": true, "role": "fils de Davos, capitaine de la Lady Marya"},
-  {"id": "lord-celtigar", "name": "lord Celtigar", "present": true, "role": "seigneur de Stannis"},
-  {"id": "lord-velaryon", "name": "lord Velaryon", "present": true, "role": "sire des Marées"},
-  {"id": "lord-bar-emmon", "name": "lord Bar Emmon", "present": true, "role": "jeune seigneur de Stannis"},
-  {"id": "bryen-farring", "name": "Bryen Farring", "present": true, "role": "écuyer de Stannis"},
-  {"id": "bariol", "name": "Bariol", "present": true, "role": "chanteur de la suite du roi"},
-  {"id": "guncer-solverre", "name": "Guncer Solverre", "present": false, "role": "lord emprisonné pour avoir retiré son soutien"},
-  {"id": "hubard-rambton", "name": "ser Hubard Rambton", "present": false, "role": "tué en défendant le septuaire"},
-  {"id": "septon-barre", "name": "septon Barre", "present": false, "role": "septon emprisonné"},
-  {"id": "cressen", "name": "mestre Cressen", "present": false, "role": "ancien mestre, mort"},
-  {"id": "maric", "name": "Maric", "present": false, "role": "fils de Davos, maître de nage de la Fureur"},
-  {"id": "matthos", "name": "Matthos", "present": false, "role": "fils de Davos, adjoint de son père"},
-  {"id": "marya", "name": "Marya", "present": false, "role": "épouse de Davos"},
-  {"id": "edric-storm", "name": "Edric Storm", "present": false, "role": "bâtard de Robert à Accalmie"},
-  {"id": "steffon-baratheon", "name": "Steffon Baratheon", "present": false, "role": "père de Stannis, noyé"},
-  {"id": "robert-baratheon", "name": "Robert", "present": false, "role": "frère de Stannis, feu roi"},
-  {"id": "renly", "name": "Renly", "present": false, "role": "frère de Stannis, marche sur Port-Réal selon Saan"},
-  {"id": "margaery-tyrell", "name": "la reine de Renly", "present": false, "role": "épouse de Renly"},
-  {"id": "tywin-lannister", "name": "Tywin Lannister", "present": false, "role": "à Harrenhal avec son armée"},
-  {"id": "tyrion-lannister", "name": "le nain", "present": false, "role": "gère Port-Réal pour son père"},
-  {"id": "cersei-lannister", "name": "Cersei Lannister", "present": false, "role": "accusée d'inceste par Stannis"},
-  {"id": "jaime-lannister", "name": "Jaime le Régicide", "present": false, "role": "accusé d'inceste avec sa sœur"},
-  {"id": "joffrey", "name": "Joffrey", "present": false, "role": "roi contesté"},
-  {"id": "thoros-de-myr", "name": "Thoros de Myr", "present": false, "role": "prêtre rouge, épée de flammes à un tournoi"}
+  {
+   "id": "davos-mervault",
+   "name": "ser Davos Mervault",
+   "present": true,
+   "role": "POV, chevalier Oignon, ancien contrebandier"
+  },
+  {
+   "id": "stannis",
+   "name": "Stannis",
+   "present": true,
+   "role": "prétendant au trône, adepte de R'hllor"
+  },
+  {
+   "id": "melisandre",
+   "name": "Mélisandre",
+   "present": true,
+   "role": "prêtresse rouge de R'hllor"
+  },
+  {
+   "id": "selyse",
+   "name": "la reine Selyse",
+   "present": true,
+   "role": "épouse de Stannis"
+  },
+  {
+   "id": "axell-florent",
+   "name": "ser Axell Florent",
+   "present": true,
+   "role": "oncle de la reine, gouverneur de Peyredragon"
+  },
+  {
+   "id": "sladhor-saan",
+   "name": "Sladhor Saan",
+   "present": true,
+   "role": "pirate lysien, prince du Détroit"
+  },
+  {
+   "id": "pylos",
+   "name": "mestre Pylos",
+   "present": true,
+   "role": "mestre de Stannis"
+  },
+  {
+   "id": "devan",
+   "name": "Devan",
+   "present": true,
+   "role": "fils de Davos, écuyer du roi"
+  },
+  {
+   "id": "dale",
+   "name": "Dale",
+   "present": true,
+   "role": "fils de Davos, capitaine du Spectre"
+  },
+  {
+   "id": "blurd",
+   "name": "Blurd",
+   "present": true,
+   "role": "fils de Davos, capitaine de la Lady Marya"
+  },
+  {
+   "id": "lord-celtigar",
+   "name": "lord Celtigar",
+   "present": true,
+   "role": "seigneur de Stannis"
+  },
+  {
+   "id": "lord-velaryon",
+   "name": "lord Velaryon",
+   "present": true,
+   "role": "sire des Marées"
+  },
+  {
+   "id": "lord-bar-emmon",
+   "name": "lord Bar Emmon",
+   "present": true,
+   "role": "jeune seigneur de Stannis"
+  },
+  {
+   "id": "bryen-farring",
+   "name": "Bryen Farring",
+   "present": true,
+   "role": "écuyer de Stannis"
+  },
+  {
+   "id": "bariol",
+   "name": "Bariol",
+   "present": true,
+   "role": "chanteur de la suite du roi"
+  },
+  {
+   "id": "guncer-solverre",
+   "name": "Guncer Solverre",
+   "present": false,
+   "role": "lord emprisonné pour avoir retiré son soutien"
+  },
+  {
+   "id": "hubard-rambton",
+   "name": "ser Hubard Rambton",
+   "present": false,
+   "role": "tué en défendant le septuaire"
+  },
+  {
+   "id": "septon-barre",
+   "name": "septon Barre",
+   "present": false,
+   "role": "septon emprisonné"
+  },
+  {
+   "id": "cressen",
+   "name": "mestre Cressen",
+   "present": false,
+   "role": "ancien mestre, mort"
+  },
+  {
+   "id": "maric",
+   "name": "Maric",
+   "present": false,
+   "role": "fils de Davos, maître de nage de la Fureur"
+  },
+  {
+   "id": "matthos",
+   "name": "Matthos",
+   "present": false,
+   "role": "fils de Davos, adjoint de son père"
+  },
+  {
+   "id": "marya",
+   "name": "Marya",
+   "present": false,
+   "role": "épouse de Davos"
+  },
+  {
+   "id": "edric-storm",
+   "name": "Edric Storm",
+   "present": false,
+   "role": "bâtard de Robert à Accalmie"
+  },
+  {
+   "id": "steffon-baratheon",
+   "name": "Steffon Baratheon",
+   "present": false,
+   "role": "père de Stannis, noyé"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "frère de Stannis, feu roi"
+  },
+  {
+   "id": "renly",
+   "name": "Renly",
+   "present": false,
+   "role": "frère de Stannis, marche sur Port-Réal selon Saan"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "la reine de Renly",
+   "present": false,
+   "role": "épouse de Renly"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "Tywin Lannister",
+   "present": false,
+   "role": "à Harrenhal avec son armée"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "le nain",
+   "present": false,
+   "role": "gère Port-Réal pour son père"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei Lannister",
+   "present": false,
+   "role": "accusée d'inceste par Stannis"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime le Régicide",
+   "present": false,
+   "role": "accusé d'inceste avec sa sœur"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi contesté"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros de Myr",
+   "present": false,
+   "role": "prêtre rouge, épée de flammes à un tournoi"
+  }
  ],
  "facts": [
-  {"subject": "davos-mervault", "type": "statut", "text": "Chevalier fait par Stannis, ancien contrebandier, il tire de lui sa fortune et sa loyauté ; il n'a perdu que des phalanges.", "quote": "Ma loyauté lui est due, pleine et entière."},
-  {"subject": "davos-mervault", "type": "trait", "text": "Il porte autour du cou une bourse contenant ses bouts de doigts, son porte-bonheur.", "quote": "Il toucha la petite bourse attachée à son cou par une lanière de cuir et qui contenait ses bouts de doigts."},
-  {"subject": "davos-mervault", "type": "trait", "text": "Il ne sait pas lire, mais sait déchiffrer cartes et plans.", "quote": "je suis au regret de ne savoir lire."},
-  {"subject": "davos-mervault", "type": "statut", "text": "Sceptique, il juge que Stannis n'a aucun espoir de vaincre.", "quote": "Nous n’avons aucun espoir de vaincre."},
-  {"subject": "davos-mervault", "type": "événement", "text": "Il est chargé de mettre cap au nord avec La Botha noire pour diffuser la proclamation de Stannis, avec des chevaliers pour lecteurs.", "quote": "J’entends que vous mettiez cap au nord avec La Botha noire"},
-  {"subject": "davos-mervault", "type": "relation", "text": "Il objecte à Stannis que la formule invoquant le Maître de la Lumière déplaira à ses peuples, et que Stannis perdra l'amour de ses sujets en leur imposant un dieu nouveau.", "quote": "Vos peuples ne vous aimeront pas si vous leur retirez les dieux qu’ils ont toujours adorés"},
-  {"subject": "stannis", "type": "événement", "text": "Il retire de la main d'une statue en flammes une épée rougeoyante, qui doit être Illumination, selon Mélisandre.", "quote": "empoigna l’épée de sa main gantée et, d’une seule traction, l’arracha brutalement du bois"},
-  {"subject": "stannis", "type": "trait", "text": "Il a cessé de croire aux dieux quand ses parents ont péri noyés lors du naufrage de La Fière-à-vent, et dit n'avoir jamais vu dans les dieux que la main des hommes.", "quote": "J’ai cessé de croire dans les dieux le jour où je vis"},
-  {"subject": "stannis", "type": "statut", "text": "Il revendique le Trône de Fer, se dit seul fils légitime de Steffon Baratheon, et fait copier sa proclamation sur ses corbeaux.", "quote": "cent dix-sept copies de ma lettre expédiées aux quatre coins du royaume"},
-  {"subject": "stannis", "type": "statut", "text": "Il reconnaît qu'il y a quatre rois dans le royaume et que les trois autres ont plus d'hommes et d'or ; il compte sur ses bateaux et sur Mélisandre.", "quote": "Il y a quatre rois dans le royaume, et les trois autres possèdent plus d’hommes et plus d’or que moi."},
-  {"subject": "stannis", "type": "relation", "text": "Il affirme n'avoir pas voulu la mort de Cressen et se féliciter de l'habileté de Pylos.", "quote": "Je ne voulais à aucun prix que Cressen assiste à ce banquet."},
-  {"subject": "stannis", "type": "relation", "text": "Il estime que la prêtresse rouge a des pouvoirs et décide de l'essayer, comme il l'a fait jadis avec son faucon.", "quote": "Il est temps que je tâte d’un autre faucon, Davos."},
-  {"subject": "cersei-lannister", "type": "rumeur", "text": "Selon la proclamation de Stannis, les enfants de Cersei sont les fruits de ses relations incestueuses avec Jaime.", "quote": "les fruits abominables des relations incestueuses de Cersei Lannister et de son frère Jaime le Régicide"},
-  {"subject": "edric-storm", "type": "trait", "text": "Bâtard de Robert, conçu la nuit des noces de Stannis, il a été reconnu par Robert et vit à Accalmie ; il ressemblerait à son père.", "quote": "Robert reconnut l’enfant."},
-  {"subject": "steffon-baratheon", "type": "événement", "text": "Il est mort noyé avec sa femme lors du naufrage de La Fière-à-vent, dans la baie.", "quote": "Des dieux assez monstrueux pour noyer mes père et mère"},
-  {"subject": "melisandre", "type": "trait", "text": "Prêtresse rouge au gros rubis au col, elle prie dans trois langues autour du bûcher et lit la prophétie d'Azor Ahai.", "quote": "La femme rouge en fît le tour à trois reprises"},
-  {"subject": "melisandre", "type": "statut", "text": "Elle a conseillé à Stannis de brûler les dieux des Sept pour plaire à R'hllor ; la moitié de ses chevaliers tremblent à son nom.", "quote": "Leur beauté les rendra d’autant plus agréables à R’hllor"},
-  {"subject": "melisandre", "type": "rumeur", "text": "Selon les commères, le Maître de la Lumière a châtié mestre Cressen pour l'avoir défié ; Davos croit qu'il avait versé du poison dans la coupe et qu'elle en a été protégée.", "quote": "Pour avoir été défié, le Maître de la Lumière avait châtié le vieillard impie, caquetaient les commères."},
-  {"subject": "cressen", "type": "événement", "text": "Il est mort lors d'un banquet ; Davos l'avait vu verser quelque chose dans la coupe de Mélisandre, et croit à une tentative d'empoisonnement.", "quote": "Il avait vu le mestre verser quelque chose dans la coupe, à la dérobée."},
-  {"subject": "selyse", "type": "statut", "text": "La reine fait écho à Mélisandre, et ses hommes ont saccagé le septuaire de Peyredragon.", "quote": "Les hommes de la reine ne l’avaient pas épargné pour autant, renversant ses autels"},
-  {"subject": "axell-florent", "type": "trait", "text": "Oncle de la reine Selyse, gros et à grandes oreilles, ancien gouverneur de Peyredragon, le plus avancé du clan de la reine.", "quote": "il s’était révélé depuis peu le plus avancé du clan de la reine"},
-  {"subject": "axell-florent", "type": "rumeur", "text": "Il prétend avoir vu dans le brasier une vision prophétique de danseuses devant un grand roi.", "quote": "j’ai eu l’impression qu’une troupe de belles danseuses"},
-  {"subject": "hubard-rambton", "type": "événement", "text": "Il a défendu le septuaire contre les hommes de la reine ; il a tué quatre assaillants avant de succomber avec trois de ses fils.", "quote": "ser Hubard Rambton vint, lui, défendre ses dieux avec ses trois fils"},
-  {"subject": "guncer-solverre", "type": "événement", "text": "Il a retiré son soutien à Stannis après le saccage du septuaire et croupit dans la même cellule que le septon.", "quote": "informa Stannis qu’il lui devenait impossible de le soutenir"},
-  {"subject": "septon-barre", "type": "statut", "text": "Septon de Peyredragon, emprisonné ; il raconte que les statues des Sept étaient sculptées dans les mâts des navires des premiers Targaryens.", "quote": "A en croire septon Barre, on les avait sculptés à même les mâts des navires"},
-  {"subject": "lord-velaryon", "type": "trait", "text": "Sire des Marées, de sang valyrien, sa maison a donné trois épouses à des princes targaryens ; il observe le roi plus que le bûcher et méprise Davos.", "quote": "sa maison avait donné trois épouses à des princes targaryens"},
-  {"subject": "lord-celtigar", "type": "trait", "text": "Secoué de toux, il porte les crabes incarnats de sa maison sur son mouchoir.", "quote": "lord Celtigar enfouissait ses rides dans un carré de tissu brodé de crabes incarnats"},
-  {"subject": "lord-bar-emmon", "type": "trait", "text": "Jeune seigneur, devenu gris verdâtre devant le bûcher.", "quote": "le jeune lord Bar Emmon avait viré au gris verdâtre"},
-  {"subject": "devan", "type": "statut", "text": "Fils aîné de Davos, écuyer du roi, il porte un doublet au cœur ardent et assiste Stannis lors de l'épreuve.", "quote": "Devan serait un jour, en sa qualité d’écuyer du roi, fait à son tour chevalier"},
-  {"subject": "dale", "type": "statut", "text": "Fils de Davos, il commande Le Spectre ; il partira vers le sud avec des lettres.", "quote": "Dale et Blurd commandaient aussi chacun la sienne"},
-  {"subject": "blurd", "type": "trait", "text": "Fils de Davos, capitaine de la Lady Marya, plus dévot et plus acerbe que ses frères.", "quote": "Blurd, assez sensé du moins pour parler tout bas"},
-  {"subject": "maric", "type": "statut", "text": "Fils de Davos, maître de nage à bord de La Fureur.", "quote": "Maric était maître de nage à bord de La Fureur"},
-  {"subject": "matthos", "type": "statut", "text": "Fils de Davos, adjoint de son père à bord de La Botha noire.", "quote": "Matthos l’adjoint de son père à bord de La Botha noire"},
-  {"subject": "marya", "type": "statut", "text": "Épouse de Davos, elle règne sur le manoir du cap de l'Ire.", "quote": "Marya régnait sur le manoir du cap de l’Ire"},
-  {"subject": "sladhor-saan", "type": "trait", "text": "Pirate et marchand lysien, prince du Détroit autoproclamé, vêtu avec outrance ; il se plaint que Stannis ne le paie qu'en promesses.", "quote": "Sladhor Saan s’était de son propre chef intitulé prince du Détroit"},
-  {"subject": "sladhor-saan", "type": "rumeur", "text": "Selon Saan, l'épée tirée du feu n'est pas Illumination, mais une épée brûlée.", "quote": "Cette épée n’était pas Illumination, mon bon."},
-  {"subject": "renly", "type": "rumeur", "text": "Selon Saan, Renly a quitté Hautjardin avec son épouse et son armée pour marcher sur Port-Réal par la route de la Rose.", "quote": "Le frère Renly a quitté Hautjardin, en compagnie de sa jeune et ravissante reine"},
-  {"subject": "tyrion-lannister", "type": "rumeur", "text": "Selon Saan, le nain a remplacé le chef des manteaux d'or par un chevalier à la main de fer, mais les défenses de Port-Réal restent insuffisantes.", "quote": "Le nain a congédié le rustre qui commandait les manteaux d’or en le remplaçant par un chevalier muni d’une main de fer."},
-  {"subject": "pylos", "type": "statut", "text": "Mestre de Stannis après Cressen, il lit la proclamation et défend l'idée de la lire publiquement.", "quote": "Stannis était assis à sa table peinte, mestre Pylos à hauteur d’épaule"},
-  {"subject": "tywin-lannister", "type": "statut", "text": "Selon Davos, il est à Harrenhal avec une grande armée.", "quote": "On sait que Tywin Lannister se trouve à Harrenhal à la tête d’une grande armée"},
-  {"subject": "thoros-de-myr", "type": "trait", "text": "Prêtre rouge qui avait brandi une épée de flammes lors d'un tournoi à Port-Réal ; Davos juge le spectacle exempt de magie.", "quote": "Thoros de Myr brandir son épée de flammes au-dessus de la mêlée"}
+  {
+   "subject": "davos-mervault",
+   "type": "statut",
+   "text": "Chevalier fait par Stannis, ancien contrebandier, il tire de lui sa fortune et sa loyauté ; il n'a perdu que des phalanges.",
+   "quote": "Ma loyauté lui est due, pleine et entière."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il porte autour du cou une bourse contenant ses bouts de doigts, son porte-bonheur.",
+   "quote": "Il toucha la petite bourse attachée à son cou par une lanière de cuir et qui contenait ses bouts de doigts."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "trait",
+   "text": "Il ne sait pas lire, mais sait déchiffrer cartes et plans.",
+   "quote": "je suis au regret de ne savoir lire."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "statut",
+   "text": "Sceptique, il juge que Stannis n'a aucun espoir de vaincre.",
+   "quote": "Nous n’avons aucun espoir de vaincre."
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "événement",
+   "text": "Il est chargé de mettre cap au nord avec La Botha noire pour diffuser la proclamation de Stannis, avec des chevaliers pour lecteurs.",
+   "quote": "J’entends que vous mettiez cap au nord avec La Botha noire"
+  },
+  {
+   "subject": "davos-mervault",
+   "type": "relation",
+   "text": "Il objecte à Stannis que la formule invoquant le Maître de la Lumière déplaira à ses peuples, et que Stannis perdra l'amour de ses sujets en leur imposant un dieu nouveau.",
+   "quote": "Vos peuples ne vous aimeront pas si vous leur retirez les dieux qu’ils ont toujours adorés"
+  },
+  {
+   "subject": "stannis",
+   "type": "événement",
+   "text": "Il retire de la main d'une statue en flammes une épée rougeoyante, qui doit être Illumination, selon Mélisandre.",
+   "quote": "empoigna l’épée de sa main gantée et, d’une seule traction, l’arracha brutalement du bois"
+  },
+  {
+   "subject": "stannis",
+   "type": "trait",
+   "text": "Il a cessé de croire aux dieux quand ses parents ont péri noyés lors du naufrage de La Fière-à-vent, et dit n'avoir jamais vu dans les dieux que la main des hommes.",
+   "quote": "J’ai cessé de croire dans les dieux le jour où je vis"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il revendique le Trône de Fer, se dit seul fils légitime de Steffon Baratheon, et fait copier sa proclamation sur ses corbeaux.",
+   "quote": "cent dix-sept copies de ma lettre expédiées aux quatre coins du royaume"
+  },
+  {
+   "subject": "stannis",
+   "type": "statut",
+   "text": "Il reconnaît qu'il y a quatre rois dans le royaume et que les trois autres ont plus d'hommes et d'or ; il compte sur ses bateaux et sur Mélisandre.",
+   "quote": "Il y a quatre rois dans le royaume, et les trois autres possèdent plus d’hommes et plus d’or que moi."
+  },
+  {
+   "subject": "stannis",
+   "type": "relation",
+   "text": "Il affirme n'avoir pas voulu la mort de Cressen et se féliciter de l'habileté de Pylos.",
+   "quote": "Je ne voulais à aucun prix que Cressen assiste à ce banquet."
+  },
+  {
+   "subject": "stannis",
+   "type": "relation",
+   "text": "Il estime que la prêtresse rouge a des pouvoirs et décide de l'essayer, comme il l'a fait jadis avec son faucon.",
+   "quote": "Il est temps que je tâte d’un autre faucon, Davos."
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon la proclamation de Stannis, les enfants de Cersei sont les fruits de ses relations incestueuses avec Jaime.",
+   "quote": "les fruits abominables des relations incestueuses de Cersei Lannister et de son frère Jaime le Régicide"
+  },
+  {
+   "subject": "edric-storm",
+   "type": "trait",
+   "text": "Bâtard de Robert, conçu la nuit des noces de Stannis, il a été reconnu par Robert et vit à Accalmie ; il ressemblerait à son père.",
+   "quote": "Robert reconnut l’enfant."
+  },
+  {
+   "subject": "steffon-baratheon",
+   "type": "événement",
+   "text": "Il est mort noyé avec sa femme lors du naufrage de La Fière-à-vent, dans la baie.",
+   "quote": "Des dieux assez monstrueux pour noyer mes père et mère"
+  },
+  {
+   "subject": "melisandre",
+   "type": "trait",
+   "text": "Prêtresse rouge au gros rubis au col, elle prie dans trois langues autour du bûcher et lit la prophétie d'Azor Ahai.",
+   "quote": "La femme rouge en fît le tour à trois reprises"
+  },
+  {
+   "subject": "melisandre",
+   "type": "statut",
+   "text": "Elle a conseillé à Stannis de brûler les dieux des Sept pour plaire à R'hllor ; la moitié de ses chevaliers tremblent à son nom.",
+   "quote": "Leur beauté les rendra d’autant plus agréables à R’hllor"
+  },
+  {
+   "subject": "melisandre",
+   "type": "rumeur",
+   "text": "Selon les commères, le Maître de la Lumière a châtié mestre Cressen pour l'avoir défié ; Davos croit qu'il avait versé du poison dans la coupe et qu'elle en a été protégée.",
+   "quote": "Pour avoir été défié, le Maître de la Lumière avait châtié le vieillard impie, caquetaient les commères."
+  },
+  {
+   "subject": "cressen",
+   "type": "événement",
+   "text": "Il est mort lors d'un banquet ; Davos l'avait vu verser quelque chose dans la coupe de Mélisandre, et croit à une tentative d'empoisonnement.",
+   "quote": "Il avait vu le mestre verser quelque chose dans la coupe, à la dérobée."
+  },
+  {
+   "subject": "selyse",
+   "type": "statut",
+   "text": "La reine fait écho à Mélisandre, et ses hommes ont saccagé le septuaire de Peyredragon.",
+   "quote": "Les hommes de la reine ne l’avaient pas épargné pour autant, renversant ses autels"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "trait",
+   "text": "Oncle de la reine Selyse, gros et à grandes oreilles, ancien gouverneur de Peyredragon, le plus avancé du clan de la reine.",
+   "quote": "il s’était révélé depuis peu le plus avancé du clan de la reine"
+  },
+  {
+   "subject": "axell-florent",
+   "type": "rumeur",
+   "text": "Il prétend avoir vu dans le brasier une vision prophétique de danseuses devant un grand roi.",
+   "quote": "j’ai eu l’impression qu’une troupe de belles danseuses"
+  },
+  {
+   "subject": "hubard-rambton",
+   "type": "événement",
+   "text": "Il a défendu le septuaire contre les hommes de la reine ; il a tué quatre assaillants avant de succomber avec trois de ses fils.",
+   "quote": "ser Hubard Rambton vint, lui, défendre ses dieux avec ses trois fils"
+  },
+  {
+   "subject": "guncer-solverre",
+   "type": "événement",
+   "text": "Il a retiré son soutien à Stannis après le saccage du septuaire et croupit dans la même cellule que le septon.",
+   "quote": "informa Stannis qu’il lui devenait impossible de le soutenir"
+  },
+  {
+   "subject": "septon-barre",
+   "type": "statut",
+   "text": "Septon de Peyredragon, emprisonné ; il raconte que les statues des Sept étaient sculptées dans les mâts des navires des premiers Targaryens.",
+   "quote": "A en croire septon Barre, on les avait sculptés à même les mâts des navires"
+  },
+  {
+   "subject": "lord-velaryon",
+   "type": "trait",
+   "text": "Sire des Marées, de sang valyrien, sa maison a donné trois épouses à des princes targaryens ; il observe le roi plus que le bûcher et méprise Davos.",
+   "quote": "sa maison avait donné trois épouses à des princes targaryens"
+  },
+  {
+   "subject": "lord-celtigar",
+   "type": "trait",
+   "text": "Secoué de toux, il porte les crabes incarnats de sa maison sur son mouchoir.",
+   "quote": "lord Celtigar enfouissait ses rides dans un carré de tissu brodé de crabes incarnats"
+  },
+  {
+   "subject": "lord-bar-emmon",
+   "type": "trait",
+   "text": "Jeune seigneur, devenu gris verdâtre devant le bûcher.",
+   "quote": "le jeune lord Bar Emmon avait viré au gris verdâtre"
+  },
+  {
+   "subject": "devan",
+   "type": "statut",
+   "text": "Fils aîné de Davos, écuyer du roi, il porte un doublet au cœur ardent et assiste Stannis lors de l'épreuve.",
+   "quote": "Devan serait un jour, en sa qualité d’écuyer du roi, fait à son tour chevalier"
+  },
+  {
+   "subject": "dale",
+   "type": "statut",
+   "text": "Fils de Davos, il commande Le Spectre ; il partira vers le sud avec des lettres.",
+   "quote": "Dale et Blurd commandaient aussi chacun la sienne"
+  },
+  {
+   "subject": "blurd",
+   "type": "trait",
+   "text": "Fils de Davos, capitaine de la Lady Marya, plus dévot et plus acerbe que ses frères.",
+   "quote": "Blurd, assez sensé du moins pour parler tout bas"
+  },
+  {
+   "subject": "maric",
+   "type": "statut",
+   "text": "Fils de Davos, maître de nage à bord de La Fureur.",
+   "quote": "Maric était maître de nage à bord de La Fureur"
+  },
+  {
+   "subject": "matthos",
+   "type": "statut",
+   "text": "Fils de Davos, adjoint de son père à bord de La Botha noire.",
+   "quote": "Matthos l’adjoint de son père à bord de La Botha noire"
+  },
+  {
+   "subject": "marya",
+   "type": "statut",
+   "text": "Épouse de Davos, elle règne sur le manoir du cap de l'Ire.",
+   "quote": "Marya régnait sur le manoir du cap de l’Ire"
+  },
+  {
+   "subject": "sladhor-saan",
+   "type": "trait",
+   "text": "Pirate et marchand lysien, prince du Détroit autoproclamé, vêtu avec outrance ; il se plaint que Stannis ne le paie qu'en promesses.",
+   "quote": "Sladhor Saan s’était de son propre chef intitulé prince du Détroit"
+  },
+  {
+   "subject": "sladhor-saan",
+   "type": "rumeur",
+   "text": "Selon Saan, l'épée tirée du feu n'est pas Illumination, mais une épée brûlée.",
+   "quote": "Cette épée n’était pas Illumination, mon bon."
+  },
+  {
+   "subject": "renly",
+   "type": "rumeur",
+   "text": "Selon Saan, Renly a quitté Hautjardin avec son épouse et son armée pour marcher sur Port-Réal par la route de la Rose.",
+   "quote": "Le frère Renly a quitté Hautjardin, en compagnie de sa jeune et ravissante reine"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Selon Saan, le nain a remplacé le chef des manteaux d'or par un chevalier à la main de fer, mais les défenses de Port-Réal restent insuffisantes.",
+   "quote": "Le nain a congédié le rustre qui commandait les manteaux d’or en le remplaçant par un chevalier muni d’une main de fer."
+  },
+  {
+   "subject": "pylos",
+   "type": "statut",
+   "text": "Mestre de Stannis après Cressen, il lit la proclamation et défend l'idée de la lire publiquement.",
+   "quote": "Stannis était assis à sa table peinte, mestre Pylos à hauteur d’épaule"
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Selon Davos, il est à Harrenhal avec une grande armée.",
+   "quote": "On sait que Tywin Lannister se trouve à Harrenhal à la tête d’une grande armée"
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "trait",
+   "text": "Prêtre rouge qui avait brandi une épée de flammes lors d'un tournoi à Port-Réal ; Davos juge le spectacle exempt de magie.",
+   "quote": "Thoros de Myr brandir son épée de flammes au-dessus de la mêlée"
+  }
  ],
  "houses": [
-  {"id": "baratheon", "fact": "Stannis se dit fils légitime de Steffon Baratheon, seigneur d'Accalmie.", "quote": "fils légitime de Steffon Baratheon, seigneur d’Accalmie", "seat": "accalmie"},
-  {"id": "florent", "fact": "La maison Florent s'est déclarée pour Renly.", "quote": "La maison Florent s’était déclarée pour Renly."},
-  {"id": "mervault", "fact": "Le blason de Davos est un vaisseau noir et un oignon.", "quote": "un grand vaisseau noir cinglant toutes voiles dehors"},
-  {"id": "velaryon", "fact": "La maison Velaryon, de sang valyrien, a donné trois épouses à des princes targaryens.", "quote": "sa maison avait donné trois épouses à des princes targaryens"}
+  {
+   "id": "baratheon",
+   "fact": "Stannis se dit fils légitime de Steffon Baratheon, seigneur d'Accalmie.",
+   "quote": "fils légitime de Steffon Baratheon, seigneur d’Accalmie",
+   "seat": "accalmie"
+  },
+  {
+   "id": "florent",
+   "fact": "La maison Florent s'est déclarée pour Renly.",
+   "quote": "La maison Florent s’était déclarée pour Renly."
+  },
+  {
+   "id": "mervault",
+   "fact": "Le blason de Davos est un vaisseau noir et un oignon.",
+   "quote": "un grand vaisseau noir cinglant toutes voiles dehors"
+  },
+  {
+   "id": "velaryon",
+   "fact": "La maison Velaryon, de sang valyrien, a donné trois épouses à des princes targaryens.",
+   "quote": "sa maison avait donné trois épouses à des princes targaryens"
+  }
  ],
  "control": [],
  "omens": [
-  {"text": "Mélisandre lit la prophétie des livres d'Asshai : après un long été viendra un guerrier qui tirera une épée de feu des flammes, Azor Ahai.", "quote": "viendra un guerrier qui tirera des flammes une épée de feu"},
-  {"text": "Mélisandre proclame que l'épée retirée du bûcher est le signe promis, et Stannis Azor Ahai.", "quote": "Un signe était promis, et le voici manifesté !"},
-  {"text": "Selon Sladhor Saan, la légende dit qu'Azor Ahai a forgé Illumination en trempant la lame dans le cœur de sa femme Nissa Nissa.", "quote": "Azor Ahai lui plongea l’épée fumante dans le cœur."},
-  {"text": "Axell Florent prétend avoir vu dans les flammes des danseuses vêtues de jaune virevolter devant un grand roi.", "quote": "j’ai eu l’impression qu’une troupe de belles danseuses"}
+  {
+   "text": "Mélisandre lit la prophétie des livres d'Asshai : après un long été viendra un guerrier qui tirera une épée de feu des flammes, Azor Ahai.",
+   "quote": "viendra un guerrier qui tirera des flammes une épée de feu"
+  },
+  {
+   "text": "Mélisandre proclame que l'épée retirée du bûcher est le signe promis, et Stannis Azor Ahai.",
+   "quote": "Un signe était promis, et le voici manifesté !"
+  },
+  {
+   "text": "Selon Sladhor Saan, la légende dit qu'Azor Ahai a forgé Illumination en trempant la lame dans le cœur de sa femme Nissa Nissa.",
+   "quote": "Azor Ahai lui plongea l’épée fumante dans le cœur."
+  },
+  {
+   "text": "Axell Florent prétend avoir vu dans les flammes des danseuses vêtues de jaune virevolter devant un grand roi.",
+   "quote": "j’ai eu l’impression qu’une troupe de belles danseuses"
+  }
  ],
  "reader_inferences": [
-  {"text": "Les flammes vertes qui entourent l'épée tirée du bûcher évoquent celles de l'épée de Thoros de Myr, que Davos juge sans magie : le prodige pourrait être un tour.", "subjects": ["stannis", "melisandre", "thoros-de-myr"], "evidence": ["B2C10"], "note": "Davos rapproche l'épée de feu de Thoros de ce qu'il vient de voir."},
-  {"text": "La proclamation de Stannis rejoint l'allusion de Tyrion à une liaison entre Cersei et Jaime.", "subjects": ["stannis", "cersei-lannister", "jaime-lannister"], "evidence": ["B2C03", "B2C10"], "note": "Stannis affirme que les enfants de Cersei sont de Jaime, mais n'a pas de preuve selon Davos."}
+  {
+   "text": "Les flammes vertes qui entourent l'épée tirée du bûcher évoquent celles de l'épée de Thoros de Myr, que Davos juge sans magie : le prodige pourrait être un tour.",
+   "subjects": [
+    "melisandre",
+    "stannis",
+    "thoros-de-myr"
+   ],
+   "evidence": [
+    "B2C10"
+   ],
+   "note": "Davos rapproche l'épée de feu de Thoros de ce qu'il vient de voir."
+  },
+  {
+   "text": "La proclamation de Stannis rejoint l'allusion de Tyrion à une liaison entre Cersei et Jaime.",
+   "subjects": [
+    "cersei-lannister",
+    "jaime-lannister",
+    "stannis"
+   ],
+   "evidence": [
+    "B2C03",
+    "B2C10"
+   ],
+   "note": "Stannis affirme que les enfants de Cersei sont de Jaime, mais n'a pas de preuve selon Davos."
+  }
  ],
- "identity_links": []
+ "identity_links": [],
+ "kinship": [
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "devan",
+   "text": "Devan est le fils aîné de Davos.",
+   "quote": "Devan serait un jour, en sa qualité d’écuyer du roi, fait à son tour chevalier"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "dale",
+   "text": "Dale est un fils de Davos.",
+   "quote": "Dale et Blurd commandaient aussi chacun la sienne"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "blurd",
+   "text": "Blurd est un fils de Davos.",
+   "quote": "Blurd, assez sensé du moins pour parler tout bas"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "maric",
+   "text": "Maric est un fils de Davos.",
+   "quote": "Maric était maître de nage à bord de La Fureur"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "parent",
+   "b": "matthos",
+   "text": "Matthos est un fils de Davos.",
+   "quote": "Matthos l’adjoint de son père à bord de La Botha noire"
+  },
+  {
+   "a": "davos-mervault",
+   "rel": "conjoint",
+   "b": "marya",
+   "text": "Marya est l'épouse de Davos.",
+   "quote": "Marya régnait sur le manoir du cap de l’Ire"
+  },
+  {
+   "a": "steffon-baratheon",
+   "rel": "parent",
+   "b": "stannis",
+   "text": "Stannis est le fils de Steffon Baratheon.",
+   "quote": "cent dix-sept copies de ma lettre expédiées aux quatre coins du royaume"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Robert est le frère de Stannis.",
+   "quote": "cent dix-sept copies de ma lettre expédiées aux quatre coins du royaume"
+  },
+  {
+   "a": "renly",
+   "rel": "fratrie",
+   "b": "stannis",
+   "text": "Renly est le frère de Stannis.",
+   "quote": "Le frère Renly a quitté Hautjardin, en compagnie de sa jeune et ravissante reine"
+  },
+  {
+   "a": "selyse",
+   "rel": "conjoint",
+   "b": "stannis",
+   "text": "Selyse est l'épouse de Stannis.",
+   "quote": "Il est temps que je tâte d’un autre faucon, Davos."
+  },
+  {
+   "a": "renly",
+   "rel": "conjoint",
+   "b": "margaery-tyrell",
+   "text": "Margaery est la reine et épouse de Renly.",
+   "quote": "Le frère Renly a quitté Hautjardin, en compagnie de sa jeune et ravissante reine"
+  },
+  {
+   "a": "robert-baratheon",
+   "rel": "parent",
+   "b": "edric-storm",
+   "note": "bâtard",
+   "text": "Edric Storm est le bâtard de Robert.",
+   "quote": "Robert reconnut l’enfant."
+  },
+  {
+   "a": "cersei-lannister",
+   "rel": "fratrie",
+   "b": "jaime-lannister",
+   "text": "Jaime est le frère de Cersei.",
+   "quote": "les fruits abominables des relations incestueuses de Cersei Lannister et de son frère Jaime le Régicide"
+  }
+ ]
 }
