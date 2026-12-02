@@ -1,0 +1,554 @@
+{
+ "id": "B3C56",
+ "book": 3,
+ "chapter": 56,
+ "pov": "Bran",
+ "pov_label": "Bran",
+ "summary_short": "À Fort Nox, Bran et ses compagnons trouvent la porte du Mur condamnée. La nuit, Sam surgit du puits avec Vère et son nourrisson et les conduit vers une porte dérobée, la porte Noire, que tous franchissent.",
+ "summary": "Bran, Meera, Jojen et Hodor arrivent à Fort Nox, abandonné depuis deux siècles, et trouvent la porte du Mur scellée de pierres et de glace. Bran évoque les sauvageons croisés près du lac, la flèche reçue par Été et Jon qu'il a vu s'enfuir. Meera gravit l'escalier de glace jusqu'au sommet du Mur, y voit la forêt hantée mais aucun moyen de descendre. Bran rapporte à Jojen les contes de Vieille Nan sur le château, dont celui du roi de la Nuit. Le groupe s'installe pour dormir dans les cuisines, près d'un puits profond, où Hodor jette une ardoise. Dans la nuit, Bran entend des pas monter du puits et tente de passer dans le corps d'Hodor, mais Meera emprisonne dans son filet la créature, qui est Samwell Tarly, frère de la Garde. Il est accompagné de Vère et de son nouveau-né, venus de chez Craster, et dit avoir été guidé par un homme appelé Mains-froides, qui ne peut franchir le Mur. Sam explique qu'une porte dérobée, la porte Noire, ne s'ouvre que pour un frère juré, et apprend en secret que Bran est le frère de Jon. Vère reste près du feu, et le groupe descend dans le puits derrière Sam. Une porte de barral blanc à visage s'ouvre quand Sam récite les mots de la Garde, et tous passent.",
+ "locations": [
+  {
+   "place_id": "fort-nox",
+   "name": "Fort Nox",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "c'est Fort Nox, et nous voici parvenus aux confins du monde"
+  },
+  {
+   "place_id": "puits-de-fort-nox",
+   "name": "le puits de Fort Nox",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Il était large d'une bonne douzaine de pieds, tout en pierre"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Elle gravissait seulement des marches taillées des centaines et des milliers d'années plus tôt par la Garde de Nuit."
+  },
+  {
+   "place_id": "au-dela-du-mur",
+   "name": "la forêt hantée",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "J'ai vu la forêt hantée"
+  },
+  {
+   "place_id": "noirlac",
+   "name": "Noirlac",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "vous tomberez sur Noirlac puis sur Porte Reine"
+  },
+  {
+   "place_id": "porte-reine",
+   "name": "Porte Reine",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "vous tomberez sur Noirlac puis sur Porte Reine"
+  },
+  {
+   "place_id": "glaciere",
+   "name": "Glacière",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "À l'ouest se trouve Glacière."
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "excepté celles de Châteaunoir, de Tour Ombreuse et de Fort Levant"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "excepté celles de Châteaunoir, de Tour Ombreuse et de Fort Levant"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort Levant",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "excepté celles de Châteaunoir, de Tour Ombreuse et de Fort Levant"
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Je les ai perdus au Poing, toutefois."
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "il est parti en reconnaissance dans les Crocgivre avec Qhorin Mimain"
+  },
+  {
+   "place_id": "fortin-de-craster",
+   "name": "chez Craster",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "De chez Craster, fit la fille."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Il avait escaladé les murailles de Winterfell quand il n'était encore qu'un bambin"
+  },
+  {
+   "place_id": "ile-aux-ours",
+   "name": "l'île aux Ours",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Piébois qui gouvernaient l'île-aux-Ours avant l'arrivée des Fer-nés"
+  }
+ ],
+ "movement": {
+  "character": "bran-stark",
+  "from": "fort-nox",
+  "to": "puits-de-fort-nox",
+  "note": "Il descend l'escalier du puits avec les Reed, Hodor, Été et Sam vers la porte Noire."
+ },
+ "characters": [
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": true,
+   "role": "POV, porté par Hodor, voyage vers le nord"
+  },
+  {
+   "id": "meera-reed",
+   "name": "Meera",
+   "present": true,
+   "role": "paludière, grimpe au sommet du Mur"
+  },
+  {
+   "id": "jojen-reed",
+   "name": "Jojen",
+   "present": true,
+   "role": "paludier, guide par ses rêves verts"
+  },
+  {
+   "id": "hodor",
+   "name": "Hodor",
+   "present": true,
+   "role": "porteur de Bran"
+  },
+  {
+   "id": "ete",
+   "name": "Été",
+   "present": true,
+   "role": "loup-garou de Bran, blessé à la patte"
+  },
+  {
+   "id": "samwell-tarly",
+   "name": "Sam",
+   "present": true,
+   "role": "frère de la Garde sorti du puits"
+  },
+  {
+   "id": "vere",
+   "name": "Vère",
+   "present": true,
+   "role": "femme venue de chez Craster, mère du nouveau-né"
+  },
+  {
+   "id": "enfant-de-vere",
+   "name": "le nouveau-né de Vère",
+   "present": true,
+   "role": "nourrisson de Vère"
+  },
+  {
+   "id": "cavalier-a-l-orignac",
+   "name": "Mains-froides",
+   "present": false,
+   "role": "cavalier surnommé, évoqué par Vère et Sam"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "frère de Bran, vu fuyant, cherché par Sam"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère de Bran, évoqué"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": false,
+   "role": "loup-garou de Robb, évoqué"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": false,
+   "role": "loup de Jon, que Sam connaît"
+  },
+  {
+   "id": "vieille-nan",
+   "name": "Vieille Nan",
+   "present": false,
+   "role": "conteuse des légendes de Fort Nox"
+  },
+  {
+   "id": "mestre-luwin",
+   "name": "mestre Luwin",
+   "present": false,
+   "role": "mestre de Winterfell, évoqué"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Oncle Benjen",
+   "present": false,
+   "role": "souvenir de Bran"
+  },
+  {
+   "id": "craster",
+   "name": "Craster",
+   "present": false,
+   "role": "ancien maître de Vère"
+  },
+  {
+   "id": "roi-de-la-nuit",
+   "name": "le roi de la Nuit",
+   "present": false,
+   "role": "figure du conte de Vieille Nan"
+  },
+  {
+   "id": "hache-en-folie",
+   "name": "Hache-en-folie",
+   "present": false,
+   "role": "figure du conte de Vieille Nan"
+  },
+  {
+   "id": "rat-coq",
+   "name": "le Rat Coq",
+   "present": false,
+   "role": "figure du conte de Vieille Nan"
+  },
+  {
+   "id": "lord-ryswell",
+   "name": "lord Ryswell",
+   "present": false,
+   "role": "figure du conte des soixante-dix-neuf sentinelles"
+  },
+  {
+   "id": "alysanne",
+   "name": "la reine Alysanne",
+   "present": false,
+   "role": "a suggéré un château de moindres dimensions"
+  },
+  {
+   "id": "jaehaerys-le-conciliateur",
+   "name": "le Vieux Roi",
+   "present": false,
+   "role": "a fait construire Noirlac"
+  },
+  {
+   "id": "joramun",
+   "name": "Joramun",
+   "present": false,
+   "role": "figure du conte du roi de la Nuit"
+  },
+  {
+   "id": "corneille-a-trois-yeux",
+   "name": "la corneille à trois yeux",
+   "present": false,
+   "role": "but du voyage de Bran"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Bran voyage dans une hotte d'osier portée par Hodor, car ses jambes sont inutiles.",
+   "quote": "Bran juché dans sa hotte sur le dos d'Hodor"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Bran a peur mais veut se montrer courageux : prince du Nord, il se compare à Robb.",
+   "quote": "Je suis un prince du Nord, un Stark de Winterfell, presque un homme fait"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "trait",
+   "text": "Bran n'a parlé à personne d'un rêve fait par Été, et évite d'y penser.",
+   "quote": "Il n'en avait pas même parlé aux Reed"
+  },
+  {
+   "subject": "bran-stark",
+   "type": "événement",
+   "text": "Bran quitte sa peau pour entrer dans celle d'Hodor, se lève et marche, mais l'effroi le rejette dans son propre corps.",
+   "quote": "Bran quitta sa peau pour essayer d'endosser celle d'Hodor."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "statut",
+   "text": "Jojen déclare à Sam que le garçon est mort, à la demande de Bran qui veut que son identité reste secrète.",
+   "quote": "Non, dit Jojen. Ce garçon-là est mort."
+  },
+  {
+   "subject": "bran-stark",
+   "type": "rumeur",
+   "text": "Bran suppose que Jon est parti pour Châteaunoir.",
+   "quote": "Je gagerais volontiers qu'il est parti pour Châteaunoir."
+  },
+  {
+   "subject": "meera-reed",
+   "type": "événement",
+   "text": "Meera atteint le sommet du Mur par l'escalier de glace, d'où elle ne trouve aucun moyen de descendre.",
+   "quote": "Meera finit par atteindre le faîte et y disparut"
+  },
+  {
+   "subject": "meera-reed",
+   "type": "événement",
+   "text": "Meera piège Sam dans son filet avec son trident à grenouilles pendant la nuit.",
+   "quote": "son trident à grenouilles dans la main droite et, prêt à se déployer, son filet dans la gauche"
+  },
+  {
+   "subject": "meera-reed",
+   "type": "trait",
+   "text": "Meera s'éveille plus vite que quiconque Bran ait connu.",
+   "quote": "Jamais il n'avait connu personne qui s'éveille aussi vite que Meera Reed"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "trait",
+   "text": "Jojen affirme que ses rêves verts ne mentent pas.",
+   "quote": "ses rêves verts ne mentaient pas"
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "statut",
+   "text": "Jojen assure que Fort Nox est le bon château, car il y a une porte.",
+   "quote": "Si. C'est bien le bon. Il y a une porte, ici."
+  },
+  {
+   "subject": "jojen-reed",
+   "type": "relation",
+   "text": "Jojen dit à Sam qu'il n'est pas celui qu'on l'a chargé de ramener, et désigne Bran.",
+   "quote": "je ne suis pas celui qu'on vous a chargé de ramener"
+  },
+  {
+   "subject": "hodor",
+   "type": "événement",
+   "text": "Hodor jette une ardoise dans le puits, ce qui effraie Bran.",
+   "quote": "Hodor venait de jeter l'ardoise par-dessus bord."
+  },
+  {
+   "subject": "ete",
+   "type": "statut",
+   "text": "Été a la patte blessée par une flèche, que Meera lui retire en le soignant de plantes.",
+   "quote": "Meera l'y délivra de la flèche brisée qu'il traînait depuis la veille"
+  },
+  {
+   "subject": "ete",
+   "type": "événement",
+   "text": "Été renifle la main de Sam et la lèche.",
+   "quote": "Été s'en approcha à pas feutrés, les flaira, les gratifia d'un coup de langue."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Sam appartient à la Garde de Nuit, chargé de l'intendance et des corbeaux de lord Mormont.",
+   "quote": "C'est moi qui soignais les corbeaux de lord Mormont."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Sam dit avoir perdu les corbeaux au Poing, puis le chemin du Mur.",
+   "quote": "Je les ai perdus au Poing, toutefois. Par ma seule faute."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "relation",
+   "text": "Sam décrit Jon comme son meilleur ami, parti en reconnaissance dans les Crocgivre avec Qhorin Mimain, dont il n'est pas revenu.",
+   "quote": "Il était le meilleur ami que j'aie jamais eu, mais il est parti en reconnaissance dans les Crocgivre avec Qhorin Mimain"
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "événement",
+   "text": "Sam récite les mots de la Garde de Nuit à la porte du puits, qui l'autorise à passer.",
+   "quote": "Je suis l'épée dans les ténèbres, dit Samwell Tarly."
+  },
+  {
+   "subject": "samwell-tarly",
+   "type": "statut",
+   "text": "Sam dit avoir été guidé par Mains-froides vers des gens du château, sans savoir qu'il les rencontrerait en haut des marches.",
+   "quote": "Il a dit qu'il y aurait des gens, haleta-t-il."
+  },
+  {
+   "subject": "vere",
+   "type": "statut",
+   "text": "Vère se nomme ainsi à cause de la primevère et vient de chez Craster.",
+   "quote": "Vère, dit-elle. À cause de la primevère."
+  },
+  {
+   "subject": "vere",
+   "type": "événement",
+   "text": "Vère reste dans les cuisines près du feu, où elle allaite son enfant, pendant que Sam guide les autres.",
+   "quote": "Vère s'était cependant installée près du feu pour donner le sein."
+  },
+  {
+   "subject": "enfant-de-vere",
+   "type": "trait",
+   "text": "Vère porte un nouveau-né qu'elle berce pour le faire taire.",
+   "quote": "cherchait à faire taire le nouveau-né qu'elle tenait entre ses bras"
+  },
+  {
+   "subject": "cavalier-a-l-orignac",
+   "type": "événement",
+   "text": "Mains-froides les a sauvés des morts avec ses corbeaux et les a portés tous les trois sur son orignac.",
+   "quote": "il nous a sauvés des morts, lui et ses corbeaux, et il nous a tous les trois pris jusqu'ici en croupe sur son orignac"
+  },
+  {
+   "subject": "cavalier-a-l-orignac",
+   "type": "trait",
+   "text": "Mains-froides est vêtu de noir, très pâle, les mains glacées ; Vère précise que ce nom est celui que Sam et elle lui ont donné.",
+   "quote": "Il était tout vêtu de noir, comme un frère de la Garde, mais il était aussi pâle qu'une créature"
+  },
+  {
+   "subject": "cavalier-a-l-orignac",
+   "type": "statut",
+   "text": "Mains-froides ne peut franchir le Mur, où seraient ourdis de très anciens sortilèges.",
+   "quote": "Lui ne peut pas passer au-delà du Mur."
+  },
+  {
+   "subject": "cavalier-a-l-orignac",
+   "type": "rumeur",
+   "text": "Selon Vère, Mains-froides a dit que Sam n'était pas le bon, celui qu'on avait envoyé chercher.",
+   "quote": "Il a dit que Sam était pas le bon"
+  },
+  {
+   "subject": "cavalier-a-l-orignac",
+   "type": "rumeur",
+   "text": "Selon Sam, Mains-froides a dit que seule la porte Noire, ouverte par un frère juré de la Garde, permet de passer.",
+   "quote": "Il n'y a qu'un homme de la Garde de Nuit qui puisse l'ouvrir, il a dit."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Selon Sam, Jon disait que les enfants Stark avaient chacun un loup.",
+   "quote": "Jon le disait bien, que vous aviez tous un loup chacun."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Bran se donne Robb pour modèle de courage.",
+   "quote": "je dois me montrer aussi courageux que Robb"
+  },
+  {
+   "subject": "fantome",
+   "type": "relation",
+   "text": "Sam connaît Fantôme, le loup de Jon.",
+   "quote": "Je connais Fantôme."
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "statut",
+   "text": "Benjen Stark a répondu à Bran que la Garde avait abandonné Fort Nox deux siècles plus tôt, sans dire si les contes étaient vrais.",
+   "quote": "Nous avons abandonné Fort Nox il y a deux cents ans"
+  },
+  {
+   "subject": "mestre-luwin",
+   "type": "trait",
+   "text": "Mestre Luwin disait de ne pas croire tout entiers les contes de Vieille Nan.",
+   "quote": "Mestre Luwin le disait toujours, les contes de Vieille Nan, il ne fallait pas les gober tout entiers."
+  },
+  {
+   "subject": "craster",
+   "type": "trait",
+   "text": "Craster racontait à ses femmes des histoires sur les châteaux.",
+   "quote": "Craster nous racontait des tas d'histoires sur les châteaux"
+  },
+  {
+   "subject": "roi-de-la-nuit",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, le roi de la Nuit régna treize ans à Fort Nox avec une reine pâle ; on effaça son nom après sa chute.",
+   "quote": "Treize années dura le règne du roi de la Nuit et de son cadavre de reine"
+  },
+  {
+   "subject": "roi-de-la-nuit",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, il était un Stark de Winterfell, frère de celui qui le renversa.",
+   "quote": "Il était un Stark, le propre frère de celui qui le renversa."
+  },
+  {
+   "subject": "joramun",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, le Stark de Winterfell et le Joramun sauvageon s'allièrent pour libérer la Garde du roi de la Nuit.",
+   "quote": "le Stark de Winterfell et le Joramun sauvageon ne se liguent afin d'affranchir la Garde de sa tutelle"
+  },
+  {
+   "subject": "hache-en-folie",
+   "type": "rumeur",
+   "text": "Selon les contes de Vieille Nan, Hache-en-folie a massacré ses frères dans le noir à Fort Nox.",
+   "quote": "Hache-en-folie avait une fois arpenté ces cours et hanté ces tours et massacré ses frères dans le noir."
+  },
+  {
+   "subject": "rat-coq",
+   "type": "rumeur",
+   "text": "Selon Vieille Nan, le Rat Coq servit au roi andal la tourte faite de son fils et fut changé en rat blanc par les dieux.",
+   "quote": "C'était ici que le Rat Coq avait servi au roi andal sa tourte de prince au lard"
+  },
+  {
+   "subject": "lord-ryswell",
+   "type": "rumeur",
+   "text": "Selon le conte, lord Ryswell fit emprisonner puis renvoya à Fort Nox les déserteurs, dont son fils.",
+   "quote": "lord Ryswell les mit au cachot puis les renvoya à Fort Nox"
+  },
+  {
+   "subject": "alysanne",
+   "type": "événement",
+   "text": "La reine Alysanne suggéra de remplacer Fort Nox par un château plus petit, Noirlac.",
+   "quote": "La bonne Reine Alysanne avait suggéré à la Garde de le remplacer par un château de moindres dimensions"
+  },
+  {
+   "subject": "jaehaerys-le-conciliateur",
+   "type": "événement",
+   "text": "Le Vieux Roi envoya des bâtisseurs construire Noirlac.",
+   "quote": "bâti par les gens que le Vieux Roi avait spécialement dépêchés au nord"
+  },
+  {
+   "subject": "corneille-a-trois-yeux",
+   "type": "statut",
+   "text": "Bran se rendait au Mur pour trouver la corneille à trois yeux ; Sam n'est pas elle.",
+   "quote": "dénicher la corneille à trois yeux"
+  }
+ ],
+ "houses": [
+  {
+   "id": "stark",
+   "fact": "Selon Vieille Nan, le roi de la Nuit était un Stark de Winterfell.",
+   "quote": "Il était un Stark de Winterfell"
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Jojen a eu un rêve vert annonçant Fort Nox et la porte du Mur.",
+   "quote": "Il avait eu un rêve vert, à ce qu'il disait, et ses rêves verts ne mentaient pas."
+  },
+  {
+   "text": "Bran évite de penser à un rêve fait par Été, dont le texte interrompu mentionne Robb et Vent Gris.",
+   "quote": "et Robb et Vent Gris seraient encore en…"
+  }
+ ],
+ "reader_inferences": [],
+ "identity_links": []
+}

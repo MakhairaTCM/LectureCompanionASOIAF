@@ -1,0 +1,603 @@
+{
+ "id": "B3C55",
+ "book": 3,
+ "chapter": 55,
+ "pov": "Jon",
+ "pov_label": "Jon",
+ "summary_short": "À Châteaunoir, Jon, la jambe encore blessée, défend la tour du Roi avec l'arc face à l'assaut des Thenns de Styr. La barricade tombe, puis Donal Noye fait incendier l'escalier du Mur, et Jon retrouve Ygrid gravement blessée.",
+ "summary": "Au réveil, la fumée de La Mole annonce l'approche des Thenns de Styr. Jon, encore boiteux, est posté sur la terrasse de la tour du Roi avec l'arc, aux côtés de Sourd-Dick Follard et de Satin, parmi des sentinelles épouvantails de paille voulues par mestre Aemon. Donal Noye a fait bâtir une barricade en demi-lune autour de la porte et du pied de l'escalier du Mur, et mestre Aemon a envoyé des corbeaux à quatre rois et à de nombreux seigneurs, sans espoir de secours le jour même. L'attaque survient de nuit : Jon et Satin tirent sur les assaillants, mais Sourd-Dick tombe de la tour, atteint par une flèche. Les Thenns incendient plusieurs bâtiments, enfoncent la porte de la tour du Roi, et Jon et Satin les repoussent à l'épée et à l'huile bouillante. La barricade cède, les villageois fuient et les frères noirs sont submergés ou refluent vers l'escalier. Noye sonne du cor, et Jon et d'autres archers enflamment l'escalier dont les marches ont été arrosées d'huile. Le feu et l'effondrement de la glace piègent les Thenns, et Jon a de Styr sa dernière image à ce moment. Jon descend à la recherche d'Ygrid et la trouve blessée d'une flèche, puis lui parle de la grotte.",
+ "locations": [
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Dès l'instant où il avait pour la première fois posé les yeux sur Châteaunoir"
+  },
+  {
+   "place_id": "tour-du-roi-chateaunoir",
+   "name": "la tour du Roi",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "De la terrasse de la tour du Roi, Jon Snow"
+  },
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Le Mur larmoyait sous le ciel d'un bleu dur"
+  },
+  {
+   "place_id": "moleville",
+   "name": "La Mole",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "La Mole brûlait."
+  },
+  {
+   "place_id": "route-royale-du-nord",
+   "name": "la route Royale",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "la route Royale courait en lacet vers le sud"
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Dans les Crocgivre, oui. Simple fraîcheur d'automne, ici."
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "grimpaient-ils volontiers chacun dans une tour de Winterfell"
+  },
+  {
+   "place_id": "villevieille",
+   "name": "Villevieille",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusques et y compris à destination de Villevieille et de la Citadelle"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, blessé à la jambe, archer sur la tour du Roi"
+  },
+  {
+   "id": "satin",
+   "name": "Satin",
+   "present": true,
+   "role": "jeune frère de Villevieille, arbalétrier"
+  },
+  {
+   "id": "sourd-dick-follard",
+   "name": "Sourd-Dick Follard",
+   "present": true,
+   "role": "frère arbalétrier, sourd"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donal Noye",
+   "present": true,
+   "role": "armurier manchot, dirige la défense"
+  },
+  {
+   "id": "owen-ballot",
+   "name": "Owen Ballot",
+   "present": true,
+   "role": "simple d'esprit, apporte les vivres"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "Styr",
+   "present": true,
+   "role": "Magnar de Thenn, chef de l'assaut"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": true,
+   "role": "femme du peuple libre, aimée de Jon"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": false,
+   "role": "mestre de Châteaunoir, a envoyé les corbeaux"
+  },
+  {
+   "id": "clydas",
+   "name": "Clydas",
+   "present": false,
+   "role": "assistant de mestre Aemon"
+  },
+  {
+   "id": "hobb-trois-doigts",
+   "name": "Hobb Trois-Doigts",
+   "present": false,
+   "role": "cuisinier, réfugié sur le Mur"
+  },
+  {
+   "id": "bowen-marsh",
+   "name": "Bowen Marsh",
+   "present": false,
+   "role": "a laissé une garnison de vieux et de bleus"
+  },
+  {
+   "id": "septon-celladar",
+   "name": "septon Cellador",
+   "present": true,
+   "role": "septon, prie avec les défenseurs"
+  },
+  {
+   "id": "rast",
+   "name": "Rast",
+   "present": true,
+   "role": "frère hostile à Jon, tué sur la barricade"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "frère aidant les villageois à monter"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": true,
+   "role": "frère aidant un vieil homme"
+  },
+  {
+   "id": "muids",
+   "name": "Muids",
+   "present": true,
+   "role": "frère âgé et lent"
+  },
+  {
+   "id": "botte-en-rab",
+   "name": "Botte-en-rab",
+   "present": true,
+   "role": "frère à la jambe de bois"
+  },
+  {
+   "id": "aise",
+   "name": "Aisé",
+   "present": true,
+   "role": "frère demi-fou"
+  },
+  {
+   "id": "sacre-dornien",
+   "name": "Sacré Dornien",
+   "present": true,
+   "role": "frère tué dans la déroute"
+  },
+  {
+   "id": "henly-junior",
+   "name": "Henly Junior",
+   "present": true,
+   "role": "vieux frère mort au combat"
+  },
+  {
+   "id": "henly-senior",
+   "name": "Henly Senior",
+   "present": true,
+   "role": "frère octogénaire mourant au combat"
+  },
+  {
+   "id": "mully",
+   "name": "Mully",
+   "present": true,
+   "role": "archer du toit du Quartier Flint"
+  },
+  {
+   "id": "gros-cloque",
+   "name": "Gros Cloque",
+   "present": true,
+   "role": "sauvageon blessé"
+  },
+  {
+   "id": "quort",
+   "name": "Quort",
+   "present": false,
+   "role": "adolescent retrouvé mort"
+  },
+  {
+   "id": "su-bleu-ciel",
+   "name": "Su Bleu Ciel",
+   "present": true,
+   "role": "femme de La Mole sur l'escalier"
+  },
+  {
+   "id": "lady-meliana",
+   "name": "lady Meliana",
+   "present": true,
+   "role": "femme de La Mole sur l'escalier"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Oncle Ben",
+   "present": false,
+   "role": "souvenir de Jon, explique l'indéfendabilité de Châteaunoir"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "souvenirs de ses conseils à Jon"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "souvenir d'enfance de Jon"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon Greyjoy",
+   "present": false,
+   "role": "souvenir de Jon sur l'archerie"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert Baratheon",
+   "present": false,
+   "role": "roi mort, que croit vivant Owen"
+  },
+  {
+   "id": "mormont",
+   "name": "Jeor Mormont",
+   "present": false,
+   "role": "lord Commandant actuel"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance",
+   "present": false,
+   "role": "chef des sauvageons, distingué de Styr"
+  },
+  {
+   "id": "fantome",
+   "name": "Fantôme",
+   "present": false,
+   "role": "loup de Jon, absent"
+  },
+  {
+   "id": "othell-yarwick",
+   "name": "Othell Yarwyck",
+   "present": false,
+   "role": "bâtisseur, évoqué"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Jon souffre encore de sa blessure à la cuisse et marche avec une béquille, mais se bat à l'arc et à l'épée.",
+   "quote": "pour peu qu'il portât son poids sur sa jambe blessée"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Jon tue un Thenn qui monte par la trappe de la tour du Roi avec Grand-Griffe, puis verse avec Satin un chaudron d'huile bouillante sur les suivants.",
+   "quote": "dégaina Grand-Griffe et l'enfouit dans la première tête qu'il vit émerger du colimaçon"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Jon tire des flèches incendiaires sur les caisses entassées sous l'escalier du Mur, à l'appel du cor de Noye.",
+   "quote": "Pas Styr. Les marches."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Jon est regardé par plusieurs frères comme un tourne-casaque.",
+   "quote": "Ils continuent de me prendre pour un tourne-casaque."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Rast garde rancune à Jon pour sa menace de le faire égorger par Fantôme s'il continuait de martyriser Samwell Tarly.",
+   "quote": "Tout ça pour l'avoir un jour menacé de le faire égorger par Fantôme"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Jon retrouve Ygrid blessée, lui promet de la soigner et évoque avec elle la grotte.",
+   "quote": "Il trouva Ygrid étendue dans une flaque de vieille neige"
+  },
+  {
+   "subject": "satin",
+   "type": "trait",
+   "text": "Satin est un jeune frère de dix-huit ans de son propre dire, beau comme une fille, venu d'un bordel de Villevieille où il a grandi.",
+   "quote": "le nom lui était resté du bordel qui l'avait vu naître et où il avait grandi"
+  },
+  {
+   "subject": "satin",
+   "type": "événement",
+   "text": "Satin abat un assaillant d'un carreau et dit avoir peur avant l'attaque.",
+   "quote": "J'en ai eu un ! s'exclama le garçon d'une voix enrouée."
+  },
+  {
+   "subject": "sourd-dick-follard",
+   "type": "trait",
+   "text": "Sourd-Dick Follard est sourd mais lit sur les lèvres s'il y a assez de lumière.",
+   "quote": "Non seulement Dick savait très bien lire sur vos lèvres"
+  },
+  {
+   "subject": "sourd-dick-follard",
+   "type": "événement",
+   "text": "Sourd-Dick Follard rate son tir sur l'homme à la torche, est atteint par une flèche et tombe de la tour.",
+   "quote": "Sans émettre le moindre son, Follard bascula dans le vide, tête la première."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "trait",
+   "text": "Donal Noye a une voix de commandement qui porte, comparée par Jon à celle d'un seigneur.",
+   "quote": "Il a une voix de seigneur"
+  },
+  {
+   "subject": "donal-noye",
+   "type": "événement",
+   "text": "Donal Noye organise la défense autour de la porte et de l'escalier, avec une barricade en demi-lune, et fait arroser d'huile les marches du Mur.",
+   "quote": "Donal Noye les en avait arrosées toutes depuis le neuvième jusqu'au septième palier."
+  },
+  {
+   "subject": "donal-noye",
+   "type": "événement",
+   "text": "Donal Noye sonne du cor depuis le neuvième palier avant que Jon ne mette le feu à l'escalier.",
+   "quote": "du neuvième palier sur lequel, à quelque deux cents pieds au-dessus du sol, se tenait Donal Noye"
+  },
+  {
+   "subject": "owen-ballot",
+   "type": "trait",
+   "text": "Owen Ballot, travailleur et adroit du bois, a l'esprit dérangé depuis qu'il est tombé sur la tête étant petit.",
+   "quote": "l'avait si fâcheusement laissé choir sur le ciboulot quand il était tout mioche"
+  },
+  {
+   "subject": "owen-ballot",
+   "type": "statut",
+   "text": "Owen doit tirer ses carreaux depuis le troisième palier de l'escalier.",
+   "quote": "Je dois monter au troisième et tirer mes carreaux sur les sauvageons"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Owen croit que le roi Robert viendra aider Châteaunoir, alors qu'il est mort.",
+   "quote": "Il ne servait à rien de lui dire que Robert Baratheon était mort."
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "événement",
+   "text": "Mestre Aemon a envoyé des corbeaux à quatre rois, à Villevieille, à la Citadelle et à une cinquantaine de seigneurs, deux oiseaux pour chaque seigneur du Nord.",
+   "quote": "mais pas à un seul roi, à quatre"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "trait",
+   "text": "Mestre Aemon a inventé les sentinelles épouvantails pour faire croire à une garnison nombreuse.",
+   "quote": "les soldats de paille étaient une invention de mestre Aemon"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "statut",
+   "text": "Mestre Aemon et Clydas sont hissés dans la cage au sommet du Mur avant l'assaut.",
+   "quote": "Clydas et mestre Aemon se firent treuiller dans la cage au faîte du Mur"
+  },
+  {
+   "subject": "clydas",
+   "type": "relation",
+   "text": "Clydas aide Jon à s'habiller et doit assister mestre Aemon pour les blessés.",
+   "quote": "Il avait encore dû se faire aider par Clydas, ce matin"
+  },
+  {
+   "subject": "hobb-trois-doigts",
+   "type": "statut",
+   "text": "Hobb Trois-Doigts et ses aides de La Mole se trouvent en sécurité au sommet du Mur pendant l'incendie.",
+   "quote": "Hobb Trois-Doigts et ses lieutenants de La Mole se trouvaient certes en sécurité au sommet du Mur"
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "statut",
+   "text": "Bowen Marsh n'a laissé à Châteaunoir que des vieux, des infirmes et des bleus.",
+   "quote": "Bowen Marsh n'avait laissé là que des vieux, des infirmes et des bleus"
+  },
+  {
+   "subject": "septon-celladar",
+   "type": "événement",
+   "text": "Le septon Cellador mène une prière des défenseurs de la barricade et invoque le Guerrier.",
+   "quote": "Septon Cellador entraîna dans une prière les défenseurs de la barricade"
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "événement",
+   "text": "Styr, qui avait perdu l'espoir de surprendre Châteaunoir, monte sur la barricade sans heaume et sourit devant sa victoire.",
+   "quote": "chauve, essorillé, le fils de pute, il souriait"
+  },
+  {
+   "subject": "styr-le-magnar",
+   "type": "événement",
+   "text": "Jon a de Styr sa dernière image au moment où l'incendie et l'effondrement de la glace emportent les Thenns de l'escalier.",
+   "quote": "sa dernière image de Styr, Magnar de Thenn"
+  },
+  {
+   "subject": "ygrid",
+   "type": "statut",
+   "text": "Ygrid, couchée dans la neige, a une flèche à plumes blanches de canard dans la poitrine et dit à Jon qu'il n'y connaît rien, puis expire ; sa mort n'est pas énoncée.",
+   "quote": "La flèche était noire, vit Jon, mais elle était empennée de plumes blanches de canard."
+  },
+  {
+   "subject": "ygrid",
+   "type": "trait",
+   "text": "Ygrid voulait voir un vrai château avant de mourir.",
+   "quote": "Je voulais voir un vrai château, avant… avant de…"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "relation",
+   "text": "Les gens de Mance sont distingués des Thenns du Magnar.",
+   "quote": "Des gens de Mance et non du Magnar."
+  },
+  {
+   "subject": "rast",
+   "type": "événement",
+   "text": "Rast est tué sur la barricade par une pique.",
+   "quote": "remonter si violemment sa pique à travers les tripes de Rast qu'il le souleva en l'air"
+  },
+  {
+   "subject": "grenn",
+   "type": "événement",
+   "text": "Grenn porte un petit garçon dans l'escalier.",
+   "quote": "Grenn portait dans ses bras un petit garçon"
+  },
+  {
+   "subject": "pyp",
+   "type": "événement",
+   "text": "Pyp soutient un vieil homme dans l'escalier.",
+   "quote": "Pyp prêtait l'appui de son épaule à un vieil homme"
+  },
+  {
+   "subject": "muids",
+   "type": "événement",
+   "text": "Muids échappe à un Thenn grâce au carreau de Satin et monte l'escalier à quatre pattes.",
+   "quote": "Muids touchait au but et commençait à grimper les marches à quatre pattes"
+  },
+  {
+   "subject": "aise",
+   "type": "trait",
+   "text": "Aisé est un demi-fou qui se prend pour la réincarnation de Florian le Fol.",
+   "quote": "ce demi-fou d'Aisé qui se prenait pour la réincarnation de Florian le Fol"
+  },
+  {
+   "subject": "aise",
+   "type": "événement",
+   "text": "Aisé reçoit une hache de bronze sous le genou.",
+   "quote": "Une hache de bronze l'atteignit juste en dessous du genou"
+  },
+  {
+   "subject": "botte-en-rab",
+   "type": "trait",
+   "text": "Botte-en-rab marche sur une jambe de bois.",
+   "quote": "Botte-en-rab, sautillant vivement sur sa quille de bois sculptée"
+  },
+  {
+   "subject": "sacre-dornien",
+   "type": "événement",
+   "text": "Sacré Dornien est tué d'une pique dans le dos pendant la déroute.",
+   "quote": "Sacré Dornien glissa, s'étala à plat ventre, et un sauvageon lui planta sa pique entre les épaules."
+  },
+  {
+   "subject": "henly-junior",
+   "type": "événement",
+   "text": "Henly Junior est mort et Henly Senior est en train de mourir.",
+   "quote": "Henly Junior était mort, et, cerné d'ennemis, Henly Senior était en train de mourir."
+  },
+  {
+   "subject": "henly-senior",
+   "type": "événement",
+   "text": "Henly Senior, cerné d'ennemis, est en train de mourir.",
+   "quote": "cerné d'ennemis, Henly Senior était en train de mourir"
+  },
+  {
+   "subject": "mully",
+   "type": "événement",
+   "text": "Mully blesse Gros Cloque à la jambe d'une flèche.",
+   "quote": "le vieux Mully, du haut du toit du Quartier Flint, ficha une flèche à la jambe"
+  },
+  {
+   "subject": "gros-cloque",
+   "type": "statut",
+   "text": "Gros Cloque est blessé à la jambe, très affaibli par le sang perdu, mais vivant.",
+   "quote": "Il trouva Gros Cloque extrêmement faible, en raison de tout le sang qu'il avait perdu, mais encore en vie."
+  },
+  {
+   "subject": "quort",
+   "type": "statut",
+   "text": "Jon trouve Quort mort.",
+   "quote": "Jon trouva Quort mort et Pouces-en-pierre moribond."
+  },
+  {
+   "subject": "su-bleu-ciel",
+   "type": "statut",
+   "text": "Su Bleu Ciel regarde vers le sud, sur un palier de l'escalier du Mur.",
+   "quote": "Su Bleu Ciel et lady Meliana"
+  },
+  {
+   "subject": "lady-meliana",
+   "type": "trait",
+   "text": "Lady Meliana n'est pas du tout une lady, selon ses amies.",
+   "quote": "qui n'était pas du tout lady, ses amies étaient unanimes"
+  },
+  {
+   "subject": "benjen-stark",
+   "type": "trait",
+   "text": "Oncle Ben expliquait que Châteaunoir, sans remparts, ne peut pas être défendu.",
+   "quote": "Il ne peut l'être, avait reconnu Oncle Ben."
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Eddard Stark disait qu'un homme qui fuit est vulnérable au combat.",
+   "quote": "Jamais un homme n'est si vulnérable sur le champ de bataille que lorsqu'il fuit"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "relation",
+   "text": "Enfants, Jon et Robb grimpaient chacun dans une tour de Winterfell pour se crier des choses.",
+   "quote": "Robb et lui-même grimpaient-ils volontiers chacun dans une tour de Winterfell"
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "trait",
+   "text": "Jon se souvient de Theon comme d'un meilleur archer que lui, qui vantait la plume d'oie grise.",
+   "quote": "Sans être jamais arrivé à la cheville de Theon comme archer"
+  },
+  {
+   "subject": "mormont",
+   "type": "statut",
+   "text": "Jeor Mormont est le 997e lord Commandant de la Garde de Nuit.",
+   "quote": "Avant Jeor Mormont, la Garde de Nuit a eu neuf cent quatre-vingt-seize lords Commandants"
+  },
+  {
+   "subject": "fantome",
+   "type": "statut",
+   "text": "Jon se demande où se trouve Fantôme.",
+   "quote": "Il se demanda où pouvait bien rôder Fantôme, à cette heure-ci."
+  },
+  {
+   "subject": "othell-yarwick",
+   "type": "statut",
+   "text": "Othell Yarwyck affirme que la Lance délabrée est la plus haute tour du château.",
+   "quote": "à en croire Othell Yarwyck"
+  }
+ ],
+ "houses": [
+  {
+   "id": "hightower",
+   "fact": "Le lord Commandant Runcel Hightower essaya de léguer la Garde à son fils bâtard.",
+   "quote": "Le lord Commandant Runcel Hightower essaya de la léguer à son fils bâtard."
+  },
+  {
+   "id": "flint",
+   "fact": "Le lord Commandant Rodrik Flint rumina de se faire roi-d'au-delà-du-Mur.",
+   "quote": "Le lord Commandant Rodrik Flint rumina de se faire roi-d'au-delà-du-Mur."
+  },
+  {
+   "id": "alluve",
+   "fact": "Tristan d'Alluve figure parmi les lords Commandants qui oublièrent leur serment.",
+   "quote": "Tristan d'Alluve, Marq Rankenfell le Fol, Robin Hill"
+  }
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}

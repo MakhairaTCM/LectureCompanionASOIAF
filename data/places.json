@@ -2364,5 +2364,115 @@
   "map": "Oldstones",
   "region": "conflans",
   "kind": "chateau"
+ },
+ "village-sauvageon-du-barral": {
+  "name": "Le village sauvageon au barral",
+  "lonlat": [
+   16.0,
+   36.8
+  ],
+  "r": 0.8,
+  "region": "au-dela-du-mur",
+  "kind": "zone"
+ },
+ "herpivoie": {
+  "name": "Herpivoie",
+  "lonlat": [
+   16.9,
+   9.5
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "ville"
+ },
+ "rive-nord-du-trident": {
+  "name": "La rive nord du Trident",
+  "lonlat": [
+   17.1,
+   10.4
+  ],
+  "r": 0.5,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "reine-couronne": {
+  "name": "Reine-Couronne",
+  "map": "Queenscrown",
+  "region": "don-brandon",
+  "kind": "zone"
+ },
+ "camp-de-robb-aux-jumeaux": {
+  "name": "Le camp de Robb devant les Jumeaux",
+  "lonlat": [
+   13.5,
+   14.0
+  ],
+  "r": 0.3,
+  "region": "conflans",
+  "kind": "camp"
+ },
+ "grande-salle-des-jumeaux": {
+  "name": "La grande salle des Jumeaux",
+  "map": "The Twins",
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "tour-mervouivre": {
+  "name": "La tour Mervouivre",
+  "lonlat": [
+   24.4,
+   7.07
+  ],
+  "r": 0.03,
+  "region": "terres-couronne",
+  "kind": "edifice"
+ },
+ "tour-du-roi-chateaunoir": {
+  "name": "La tour du Roi (Châteaunoir)",
+  "map": "Castle Black",
+  "region": "don-brandon",
+  "kind": "edifice"
+ },
+ "fort-nox": {
+  "name": "Fort Nox",
+  "map": "Nightfort",
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "puits-de-fort-nox": {
+  "name": "Le puits de Fort Nox",
+  "map": "Nightfort",
+  "region": "don-brandon",
+  "kind": "souterrain"
+ },
+ "noirlac": {
+  "name": "Noirlac",
+  "map": "Deep Lake",
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "porte-reine": {
+  "name": "Porte Reine",
+  "map": "Queensgate",
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "glaciere": {
+  "name": "Glacière",
+  "map": "Icemark",
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "meereen": {
+  "name": "Meereen",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "camp-devant-meereen": {
+  "name": "Le camp devant Meereen",
+  "map": "Meereen",
+  "region": "essos",
+  "kind": "zone"
  }
 }

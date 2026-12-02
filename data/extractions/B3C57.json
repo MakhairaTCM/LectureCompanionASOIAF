@@ -1,0 +1,645 @@
+{
+ "id": "B3C57",
+ "book": 3,
+ "chapter": 57,
+ "pov": "Daenerys",
+ "pov_label": "Daenerys",
+ "summary_short": "Devant Meereen, Belwas tue le champion de la ville, puis le conseil de guerre cherche en vain comment prendre la cité. Mero attaque Daenerys, Arstan la sauve, puis Jorah révèle qu'il est Barristan Selmy, et elle chasse les deux hommes en apprenant que Jorah l'a espionnée.",
+ "summary": "Devant Meereen, Daenerys voit le champion de la ville, Oznak zo Pahl, défier ses assiégeants. Elle envoie Belwas le Fort, qui le tue en combat singulier et reçoit une blessure légère. Au conseil, Jorah, Brun Ben Prünh, Ver Gris et Daario examinent les murailles solides, le manque de bois, les vivres presque épuisées et les maladies du camp. Jorah conseille de renoncer à Meereen et de marcher vers l'ouest, mais elle refuse d'abandonner ses affranchis. Brun Ben suggère d'entrer par les égouts, ce qu'elle ne tranche pas. Elle songe à Daario et à Jorah, puis part chevaucher à travers les camps. Parmi les affranchis, Mero, rasé et méconnaissable, la jette à bas de sa selle, et Arstan le tue à coups de bâton. Jorah reconnaît alors en Arstan Barristan Selmy, qui avoue avoir caché son nom et déclare qu'un informateur de Varys la surveille. Jorah admet avoir été cet informateur au début, contre la promesse de rentrer chez lui. Daenerys, furieuse, les chasse tous les deux.",
+ "locations": [
+  {
+   "place_id": "meereen",
+   "name": "Meereen",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Meereen était aussi grande qu'Astapor et Yunkaï réunis."
+  },
+  {
+   "place_id": "camp-devant-meereen",
+   "name": "le camp devant Meereen",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Le bosquet d'oliviers calcinés dans lequel avait été dressé son pavillon se trouvait au bord de la mer"
+  },
+  {
+   "place_id": "baie-des-serfs",
+   "name": "la baie des Serfs",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "aventurée dans la baie des Serfs à l'embouchure de la brunâtre et langoureuse Skahazadhan"
+  },
+  {
+   "place_id": "astapor",
+   "name": "Astapor",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Vous avez fait halte à Astapor pour vous acheter une armée"
+  },
+  {
+   "place_id": "yunkai",
+   "name": "Yunkaï",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Depuis Yunkaï, les effectifs de son ost"
+  },
+  {
+   "place_id": "desert-rouge",
+   "name": "le désert rouge",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Le sillage de cadavres qu'avait laissé la traversée du désert rouge"
+  },
+  {
+   "place_id": "mer-dothrak",
+   "name": "la mer Dothrak",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "Ensemble, nous avons traversé la mer Dothrak"
+  },
+  {
+   "place_id": "pentos",
+   "name": "Pentos",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "marchez vers l'ouest, à destination de Pentos"
+  },
+  {
+   "place_id": "qarth",
+   "name": "Qarth",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "À Qarth, lorsque vous m'avez demandé mon nom, j'ai répondu qu'on m'appelait Arstan."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Je servirais peut-être encore à Port-Réal"
+  },
+  {
+   "place_id": "trident",
+   "name": "le Trident",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "j'ai combattu Robert au Trident, moi"
+  },
+  {
+   "place_id": "valyria",
+   "name": "Valyria",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Dans l'ancienne Valyria d'avant le Fléau"
+  }
+ ],
+ "movement": null,
+ "characters": [
+  {
+   "id": "daenerys-targaryen",
+   "name": "Daenerys",
+   "present": true,
+   "role": "POV, reine assiégeant Meereen"
+  },
+  {
+   "id": "daario-naharis",
+   "name": "Daario Naharis",
+   "present": true,
+   "role": "capitaine des Corbeaux Tornade"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "ser Jorah",
+   "present": true,
+   "role": "conseiller de Daenerys"
+  },
+  {
+   "id": "arstan-barbe-blanche",
+   "name": "Arstan Barbe-Blanche",
+   "present": true,
+   "role": "vieil écuyer, sauve Daenerys"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "Barristan Selmy",
+   "present": true,
+   "role": "nom dévoilé d'Arstan"
+  },
+  {
+   "id": "brun-ben-prunh",
+   "name": "Brun Ben Prünh",
+   "present": true,
+   "role": "nouveau commandant des Puînés"
+  },
+  {
+   "id": "belwas-le-fort",
+   "name": "Belwas le Fort",
+   "present": true,
+   "role": "eunuque, champion de Daenerys"
+  },
+  {
+   "id": "oznak-zo-pahl",
+   "name": "Oznak zo Pahl",
+   "present": true,
+   "role": "champion de Meereen, tué en combat"
+  },
+  {
+   "id": "ver-gris",
+   "name": "Ver Gris",
+   "present": true,
+   "role": "officier des Immaculés"
+  },
+  {
+   "id": "aggo",
+   "name": "Aggo",
+   "present": true,
+   "role": "sang-coureur"
+  },
+  {
+   "id": "jhogo",
+   "name": "Jhogo",
+   "present": true,
+   "role": "sang-coureur"
+  },
+  {
+   "id": "rakharo",
+   "name": "Rakharo",
+   "present": true,
+   "role": "sang-coureur"
+  },
+  {
+   "id": "irri",
+   "name": "Irri",
+   "present": true,
+   "role": "camérière dothrakie"
+  },
+  {
+   "id": "jhiqui",
+   "name": "Jhiqui",
+   "present": true,
+   "role": "camérière dothrakie"
+  },
+  {
+   "id": "missandei",
+   "name": "Missandei",
+   "present": true,
+   "role": "secrétaire affranchie"
+  },
+  {
+   "id": "mero-le-batard-du-titan",
+   "name": "Mero, le Bâtard du Titan",
+   "present": true,
+   "role": "ancien chef des Puînés, rôde parmi les affranchis"
+  },
+  {
+   "id": "viserion",
+   "name": "Viserion",
+   "present": true,
+   "role": "dragon de Daenerys"
+  },
+  {
+   "id": "drogon",
+   "name": "Drogon",
+   "present": true,
+   "role": "dragon de Daenerys"
+  },
+  {
+   "id": "rhaegal",
+   "name": "Rhaegal",
+   "present": true,
+   "role": "dragon de Daenerys"
+  },
+  {
+   "id": "groleo",
+   "name": "capitaine Groleo",
+   "present": false,
+   "role": "capitaine des bateaux, évoqué"
+  },
+  {
+   "id": "scarb",
+   "name": "Scarb",
+   "present": false,
+   "role": "homme dont le foie fut arraché, évoqué par Brun Ben"
+  },
+  {
+   "id": "prendahl-na-ghezn",
+   "name": "Prendahl na Ghezn",
+   "present": false,
+   "role": "ancien capitaine, évoqué"
+  },
+  {
+   "id": "sollir-le-chauve",
+   "name": "Sollir le Chauve",
+   "present": false,
+   "role": "ancien capitaine, évoqué"
+  },
+  {
+   "id": "illyrio-mopatis",
+   "name": "maître Illyrio",
+   "present": false,
+   "role": "propriétaire des trois bateaux"
+  },
+  {
+   "id": "khal-drogo",
+   "name": "Khal Drogo",
+   "present": false,
+   "role": "époux défunt évoqué"
+  },
+  {
+   "id": "varys",
+   "name": "lord Varys",
+   "present": false,
+   "role": "cité par Barristan et Jorah"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "l'Usurpateur, évoqué"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "cité par Barristan"
+  },
+  {
+   "id": "gerold-hightower",
+   "name": "le Taureau Blanc",
+   "present": false,
+   "role": "cité par Barristan"
+  },
+  {
+   "id": "nonmourants",
+   "name": "les Nonmourants",
+   "present": false,
+   "role": "rappelés par Daenerys"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Daenerys dirige plus de quatre-vingt mille personnes, dont moins d'un quart de soldats.",
+   "quote": "les effectifs de son ost se montaient à plus de quatre-vingt mille, mais avec là-dedans moins d'un quart de soldats"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle fait laisser en place les enfants cloués sur les bornes de la route, qu'elle a comptés au nombre de cent soixante-trois.",
+   "quote": "elle en avait dénombré cent soixante-trois"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Elle refuse de renoncer à Meereen, malgré le conseil de Jorah, et de laisser ses affranchis mourir d'épuisement.",
+   "quote": "Non, dit-elle. Je ne ferai pas mourir mon peuple d'épuisement."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "trait",
+   "text": "Daenerys est attirée par Daario et s'en méfie.",
+   "quote": "Elle ne se surprenait que trop, lors des conseils avec ses capitaines, à lorgner le Tyroshi à la dérobée"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys est jetée à bas de sa selle par Mero parmi les affranchis, puis protégée par Arstan.",
+   "quote": "Te voilà donc, perfide truie… ! dit l'homme"
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "statut",
+   "text": "Daenerys veut faire chevalier Arstan.",
+   "quote": "Mon bon plaisir est qu'Arstan soit fait chevalier, ser Jorah."
+  },
+  {
+   "subject": "daenerys-targaryen",
+   "type": "événement",
+   "text": "Daenerys chasse Jorah et Barristan en les menaçant de ses dragons.",
+   "quote": "Dehors, avant que mes dragons ne vous rôtissent tous les deux."
+  },
+  {
+   "subject": "daario-naharis",
+   "type": "trait",
+   "text": "Daario s'est efforcé d'épargner à Daenerys la vue des enfants cloués, mais elle a insisté pour les voir.",
+   "quote": "Daario avait ordonné de retirer de là les gosses suppliciés"
+  },
+  {
+   "subject": "daario-naharis",
+   "type": "statut",
+   "text": "Daario est nécessaire à Daenerys pour tenir les Corbeaux Tornade.",
+   "quote": "Sans le flamboyant Tyroshi, elle ne disposerait d'aucune prise sur les Corbeaux Tornade"
+  },
+  {
+   "subject": "daario-naharis",
+   "type": "relation",
+   "text": "Daario a apporté chaque soir à Daenerys une fleur ou un brin de plante de Yunkaï à Meereen.",
+   "quote": "il lui avait apporté une fleur ou quelque brin de plante"
+  },
+  {
+   "subject": "daario-naharis",
+   "type": "trait",
+   "text": "Daario est dangereux et cruel, selon Daenerys, qui se rappelle qu'il lui a offert les têtes de ses anciens capitaines.",
+   "quote": "le soir-même, il faisait de leurs têtes un présent"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Jorah conseille d'abandonner Meereen et de marcher vers l'ouest, vers Pentos.",
+   "quote": "Je dis donc, laissez cette ville tranquille."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Jorah reconnaît Arstan comme étant un chevalier célèbre dans les Sept Couronnes.",
+   "quote": "Mais il n'est personne dans les Sept Couronnes qui n'ait connu Barristan le Hardi."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "événement",
+   "text": "Jorah avoue avoir surveillé Daenerys pour Varys, au début, contre la promesse de rentrer chez lui.",
+   "quote": "Varys prétendait… que je pourrais rentrer chez moi."
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "rumeur",
+   "text": "Selon Barristan, Jorah combattait dans le camp adverse à la bataille du Trident.",
+   "quote": "vous vous trouviez bien dans l'autre camp, lors de cette bataille, si je ne m'abuse"
+  },
+  {
+   "subject": "jorah-mormont",
+   "type": "statut",
+   "text": "Jorah avait promis une récompense pour la tête de Mero.",
+   "quote": "J'ai offert une récompense pour sa tête"
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "événement",
+   "text": "Arstan tue Mero à coups de bâton alors que Mero s'attaquait à Daenerys.",
+   "quote": "avant d'assener l'autre extrémité du bâton sur la tempe de son adversaire"
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "statut",
+   "text": "Arstan dit avoir été écuyer de lord Swann dans sa jeunesse et avoir servi Belwas à la demande de maître Illyrio.",
+   "quote": "Je le fus de lord Swann durant ma jeunesse"
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "trait",
+   "text": "Arstan admet que le nom donné à Qarth n'est pas son véritable nom.",
+   "quote": "Mais ce n'est pas mon véritable nom."
+  },
+  {
+   "subject": "arstan-barbe-blanche",
+   "type": "événement",
+   "text": "Arstan jure fidélité à Daenerys et non à l'Usurpateur.",
+   "quote": "Le vôtre, si vous voulez bien de moi."
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Barristan Selmy était lord Commandant de la garde Royale et trahit la maison Targaryen pour servir Robert.",
+   "quote": "se tient agenouillé ser Barristan Selmy, lord Commandant de la garde Royale"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "événement",
+   "text": "Barristan raconte avoir été congédié du Trône de Fer, puis visé par des sbires, ce qui l'a décidé à chercher son roi véritable.",
+   "quote": "ne m'avait signifié mon congé"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "statut",
+   "text": "Barristan a combattu Robert au Trident avant d'accepter son pardon.",
+   "quote": "j'ai combattu Robert au Trident, moi"
+  },
+  {
+   "subject": "barristan-selmy",
+   "type": "rumeur",
+   "text": "Selon Barristan, un informateur de Varys est placé auprès de Daenerys depuis son mariage avec Drogo.",
+   "quote": "il se trouva un mouchard placé à vos côtés pour vendre vos secrets"
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "statut",
+   "text": "Brun Ben Prünh est le nouveau commandant des Puînés, choisi par le vote de ses pairs mercenaires.",
+   "quote": "en sa qualité de nouveau commandant des Puînés"
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "événement",
+   "text": "Brun Ben propose d'entrer par les grands égouts qui se jettent dans la Skahazadhan.",
+   "quote": "Les grands égouts de briques qui déversent directement dans la Skahazadhan les immondices de la cité"
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "relation",
+   "text": "Brun Ben a jadis servi comme garde du corps l'oncle d'Oznak, avant d'entrer chez les Puînés.",
+   "quote": "J'ai servi de garde du corps à son oncle, autrefois, avant d'entrer dans les Puînés."
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "événement",
+   "text": "Brun Ben dit s'être évadé de Meereen par les égouts quand Scarb a perdu sa tête.",
+   "quote": "C'est comme ça que je me suis évadé de Meereen, quand Scarb a eu perdu sa tête."
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "rumeur",
+   "text": "Brun Ben prétend avoir du sang de dragon par un ancêtre ayant épousé une princesse dragon, sans pouvoir préciser l'époque.",
+   "quote": "Je m'ai moi aussi ma goutte de sang de dragon, vous savez ?"
+  },
+  {
+   "subject": "brun-ben-prunh",
+   "type": "statut",
+   "text": "Brun Ben refuse de redescendre lui-même dans les égouts.",
+   "quote": "Ben Prühn y redescendra pas, dans leurs égouts, ça non"
+  },
+  {
+   "subject": "belwas-le-fort",
+   "type": "événement",
+   "text": "Belwas tue Oznak zo Pahl en combat singulier devant Meereen.",
+   "quote": "en trois coups formidables, écourta le héros d'une bonne tête"
+  },
+  {
+   "subject": "belwas-le-fort",
+   "type": "statut",
+   "text": "Belwas est blessé sous les seins et laisse un affranchi de Yunkaï le soigner sur ordre de Daenerys.",
+   "quote": "Belwas avait la poitrine en sang d'une estafilade sous les seins"
+  },
+  {
+   "subject": "belwas-le-fort",
+   "type": "trait",
+   "text": "Belwas dit se laisser toujours entailler une fois par son adversaire avant de le tuer.",
+   "quote": "Je me laisse toujours entailler une fois par mon adversaire avant de le tuer."
+  },
+  {
+   "subject": "belwas-le-fort",
+   "type": "statut",
+   "text": "Belwas s'est battu comme esclave dans les arènes de Meereen.",
+   "quote": "Belwas le Fort s'est battu comme esclave aux arènes d'ici."
+  },
+  {
+   "subject": "oznak-zo-pahl",
+   "type": "événement",
+   "text": "Oznak zo Pahl se présente aux assiégeants et les défie en combat singulier.",
+   "quote": "mettant au défi les assiégeants d'envoyer un champion l'affronter en combat singulier"
+  },
+  {
+   "subject": "oznak-zo-pahl",
+   "type": "relation",
+   "text": "Oznak a pour oncle le plus riche homme de Meereen et pour père le commandant du Guet, selon Brun Ben.",
+   "quote": "son oncle est le plus gros richard de Meereen, et que son père commande le Guet"
+  },
+  {
+   "subject": "scarb",
+   "type": "événement",
+   "text": "Selon Brun Ben, Oznak a fait arracher le foie de Scarb pour avoir regardé une dame.",
+   "quote": "un certain Scarb, que cet Oznak-là y a fait arracher le foie"
+  },
+  {
+   "subject": "mero-le-batard-du-titan",
+   "type": "statut",
+   "text": "Mero s'était rasé et mêlé aux affranchis depuis Yunkaï pour guetter sa vengeance, selon Daenerys.",
+   "quote": "Il s'était rasé, tondu et, noyé dans la foule de nos affranchis, il guettait l'occasion de se venger."
+  },
+  {
+   "subject": "mero-le-batard-du-titan",
+   "type": "événement",
+   "text": "Mero est tué par Arstan.",
+   "quote": "Arstan l'a tué."
+  },
+  {
+   "subject": "ver-gris",
+   "type": "trait",
+   "text": "Ver Gris dit que les Immaculés ne sentent pas les brûlures comme les hommes, mais que l'huile bouillante peut aveugler et tuer.",
+   "quote": "Ceux-là ne sentent pas les brûlures comme les hommes, mais ce genre d'huile aveugle et tue"
+  },
+  {
+   "subject": "ver-gris",
+   "type": "statut",
+   "text": "Ver Gris propose que les Immaculés attaquent les portes avec des béliers.",
+   "quote": "Donnez à ceux-là des béliers, et nous abattrons ces portes ou bien nous mourrons en nous y efforçant."
+  },
+  {
+   "subject": "groleo",
+   "type": "statut",
+   "text": "Jorah suggère d'envoyer le capitaine Groleo examiner les murs qui donnent sur la rivière.",
+   "quote": "Il sera bon que le capitaine Groleo aille examiner d'un peu près les murs qui donnent sur la rivière"
+  },
+  {
+   "subject": "missandei",
+   "type": "événement",
+   "text": "Missandei est envoyée chercher un affranchi de Yunkaï réputé guérisseur pour soigner Belwas.",
+   "quote": "Elle expédia Missandei à la recherche d'un affranchi de Yunkaï réputé pour ses talents de guérisseur"
+  },
+  {
+   "subject": "jhiqui",
+   "type": "trait",
+   "text": "Jhiqui plaisante avec Belwas sur ses cheveux absents.",
+   "quote": "Nous vous tresserions volontiers les cheveux pour y suspendre une clochette, Belwas le Fort, fit Jhiqui"
+  },
+  {
+   "subject": "irri",
+   "type": "statut",
+   "text": "Irri et Jhiqui servent le vin pendant le conseil.",
+   "quote": "Irri et Jhiqui remplissaient les coupes."
+  },
+  {
+   "subject": "aggo",
+   "type": "statut",
+   "text": "Aggo, Jhogo et Rakharo sont jeunes, éclaireurs et garants de la cohésion du khalasar.",
+   "quote": "Aggo, Jhogo et Rakharo avaient leur jeune âge contre eux"
+  },
+  {
+   "subject": "jhogo",
+   "type": "trait",
+   "text": "Jhogo juge vaincus ceux qui se cachent derrière de grands murs.",
+   "quote": "Couards qui courent à l'abri de grands murs se cacher, eux c'est, les vaincus"
+  },
+  {
+   "subject": "rakharo",
+   "type": "trait",
+   "text": "Rakharo trouve Belwas gras et bouché lorsqu'on l'envoie combattre.",
+   "quote": "Pourquoi celui-là, Khaleesi ? demanda Rakharo d'un ton rogue."
+  },
+  {
+   "subject": "viserion",
+   "type": "événement",
+   "text": "Viserion se pose sur la tête de Brun Ben en passant.",
+   "quote": "lui atterrissant gauchement d'un seul pied sur la tête"
+  },
+  {
+   "subject": "rhaegal",
+   "type": "événement",
+   "text": "Rhaegal crache une flamme quand Daenerys se met en colère.",
+   "quote": "Rhaegal, se démanchant le col, vomit un jet de flammes"
+  },
+  {
+   "subject": "drogon",
+   "type": "événement",
+   "text": "Drogon bat des ailes et piaille devant la fureur de Daenerys.",
+   "quote": "Les noires ailes de Drogon flagellèrent l'air"
+  },
+  {
+   "subject": "illyrio-mopatis",
+   "type": "statut",
+   "text": "Les trois bateaux de Daenerys appartiennent en réalité à maître Illyrio.",
+   "quote": "En vérité, tous trois appartenaient à maître Illyrio, pas du tout à elle"
+  },
+  {
+   "subject": "khal-drogo",
+   "type": "statut",
+   "text": "Khal Drogo est mort d'une blessure.",
+   "quote": "une blessure analogue lui ayant fait perdre Khal Drogo"
+  },
+  {
+   "subject": "varys",
+   "type": "rumeur",
+   "text": "Selon Barristan, Varys a fait des rapports durant des années sur Viserys.",
+   "quote": "Lord Varys a fait des rapports des années durant sur les moindres faits et gestes de Viserys."
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "statut",
+   "text": "Robert Baratheon a pardonné à Barristan, qui l'a servi dans sa Garde et son Conseil.",
+   "quote": "J'avais accepté le pardon de Robert, oui."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Barristan a servi dans la Garde avec le Régicide.",
+   "quote": "Servi, en compagnie du Régicide et d'autres presque aussi mauvais"
+  },
+  {
+   "subject": "gerold-hightower",
+   "type": "statut",
+   "text": "Le Taureau Blanc a drapé en personne Barristan de son manteau blanc.",
+   "quote": "dont le Taureau Blanc m'avait en personne drapé les épaules"
+  }
+ ],
+ "houses": [
+  {
+   "id": "swann",
+   "fact": "Arstan dit avoir été écuyer de lord Swann dans sa jeunesse.",
+   "quote": "Je le fus de lord Swann durant ma jeunesse"
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Les Nonmourants avaient prévenu Daenerys qu'elle serait trahie encore deux fois, une fois par cupidité et une fois par amour.",
+   "quote": "Les Nonmourants l'avaient prévenue qu'elle serait encore trahie deux fois, l'une par cupidité, l'autre par amour."
+  }
+ ],
+ "reader_inferences": [],
+ "identity_links": [
+  {
+   "from": "arstan-barbe-blanche",
+   "to": "barristan-selmy",
+   "text": "Le texte établit que le vieil écuyer Arstan Barbe-Blanche est ser Barristan Selmy.",
+   "quote": "se tient agenouillé ser Barristan Selmy, lord Commandant de la garde Royale"
+  }
+ ]
+}
