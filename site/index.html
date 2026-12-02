@@ -3,49 +3,145 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Compagnon du Trône de fer</title>
+<title>Compagnon du Trône de fer — Atlas interactif sans spoiler</title>
+<meta name="description" content="Carte interactive et compagnon de lecture de A Song of Ice and Fire, chapitre par chapitre, sans spoiler : parcours des personnages, batailles, zones et maisons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya:ital,wght@0,400;0,600;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Alegreya:ital,wght@0,400;0,500;0,600;1,400&family=Alegreya+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="bar">
-  <h1>Compagnon <span>du Trône de fer</span></h1>
-  <nav class="nav" aria-label="Choix du chapitre">
-    <button id="prev" class="btn icon" aria-label="Chapitre précédent">‹</button>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-crest" viewBox="0 0 28 28" aria-hidden="true">
+      <path d="M14 2L24 6.5V14.5C24 20.5 19.5 24.5 14 26.5C8.5 24.5 4 20.5 4 14.5V6.5L14 2Z" fill="#2c1d13" stroke="#d4a84f" stroke-width="1.6"/>
+      <path d="M14 6.5L16.2 12L21 12.6L17.3 15.8L18.4 20.8L14 18.2L9.6 20.8L10.7 15.8L7 12.6L11.8 12Z" fill="#d4a84f"/>
+    </svg>
+    <h1>Compagnon <span>du Trône de fer</span></h1>
+  </div>
+
+  <nav class="chapter-nav" aria-label="Choix du chapitre">
+    <button id="prev" class="btn icon" title="Chapitre précédent (←)" aria-label="Chapitre précédent">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
     <select id="book" aria-label="Livre"></select>
     <select id="chap" aria-label="Chapitre"></select>
-    <button id="next" class="btn icon" aria-label="Chapitre suivant">›</button>
+    <button id="next" class="btn icon" title="Chapitre suivant (→)" aria-label="Chapitre suivant">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
   </nav>
-  <button id="optBtn" class="btn" aria-expanded="false" aria-controls="opts">Options</button>
+
+  <div class="topbar-actions">
+    <span id="lockBadge" class="lock-badge" hidden title="Verrou anti-spoiler actif"></span>
+    <button id="optBtn" class="btn" aria-expanded="false" aria-controls="opts">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16.2 12.2a1.3 1.3 0 00.26 1.43l.05.05a1.58 1.58 0 11-2.23 2.23l-.05-.05a1.3 1.3 0 00-1.43-.26 1.3 1.3 0 00-.79 1.19v.14a1.58 1.58 0 11-3.16 0v-.07a1.3 1.3 0 00-.85-1.19 1.3 1.3 0 00-1.43.26l-.05.05a1.58 1.58 0 11-2.23-2.23l.05-.05a1.3 1.3 0 00.26-1.43 1.3 1.3 0 00-1.19-.79h-.14a1.58 1.58 0 110-3.16h.07a1.3 1.3 0 001.19-.85 1.3 1.3 0 00-.26-1.43l-.05-.05a1.58 1.58 0 112.23-2.23l.05.05a1.3 1.3 0 001.43.26h.06a1.3 1.3 0 00.79-1.19v-.14a1.58 1.58 0 113.16 0v.07a1.3 1.3 0 00.79 1.19 1.3 1.3 0 001.43-.26l.05-.05a1.58 1.58 0 112.23 2.23l-.05.05a1.3 1.3 0 00-.26 1.43v.06a1.3 1.3 0 001.19.79h.14a1.58 1.58 0 110 3.16h-.07a1.3 1.3 0 00-1.19.79z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      <span>Options</span>
+    </button>
+  </div>
+
   <div id="opts" class="opts" hidden>
-    <label class="opt"><input type="checkbox" id="optOmens" checked> Présages et prophéties</label>
-    <label class="opt"><input type="checkbox" id="optInf"> Déductions du lecteur</label>
-    <p class="hint">Les déductions relient des indices que le texte ne relie pas encore. Masquées par défaut.</p>
-    <label class="opt col" for="optMax">Dernier chapitre lu
-      <select id="optMax"></select></label>
-    <p class="hint">Les chapitres suivants sont verrouillés dans le sélecteur.</p>
+    <div class="opts-section">
+      <h4>Lecture &amp; spoilers</h4>
+      <label class="opt"><input type="checkbox" id="optOmens" checked> Présages et prophéties</label>
+      <label class="opt"><input type="checkbox" id="optInf"> Déductions du lecteur</label>
+      <p class="hint">Relie des indices que le texte n'explicite pas encore. Masquées par défaut.</p>
+      <label class="opt col" for="optMax">Dernier chapitre lu (verrou)
+        <select id="optMax"></select>
+      </label>
+      <p class="hint">Les chapitres suivants sont verrouillés dans le sélecteur.</p>
+    </div>
+    <div class="opts-section">
+      <h4>Affichage de la carte</h4>
+      <label class="opt"><input type="checkbox" id="optRoute" checked> Parcours permanent du personnage</label>
+      <label class="opt"><input type="checkbox" id="optBattles" checked> Marqueurs de batailles (épées)</label>
+      <label class="opt"><input type="checkbox" id="optZones" checked> Zones géographiques interactives</label>
+      <label class="opt"><input type="checkbox" id="optRegions" checked> Coloration politique des maisons</label>
+      <label class="opt"><input type="checkbox" id="optClusters" checked> Regroupement par clusters</label>
+    </div>
   </div>
 </header>
 
 <main class="app">
-  <section class="mapwrap" aria-label="Carte">
+  <section class="mapwrap" aria-label="Carte interactive de Westeros et d'Essos">
     <svg id="map" role="img" aria-label="Carte de Westeros et d'Essos"></svg>
-    <div id="tip" class="tip" hidden></div>
-    <div class="zoom">
-      <button id="zin" class="btn icon" aria-label="Zoomer">+</button>
-      <button id="zout" class="btn icon" aria-label="Dézoomer">−</button>
-      <button id="zfit" class="btn icon" aria-label="Recentrer sur le chapitre">◎</button>
+
+    <!-- Barre flottante de couches & suivi de personnage -->
+    <div class="map-hud-top">
+      <div class="map-pill-group" role="toolbar" aria-label="Couches de la carte">
+        <button id="togRoute" class="pill active" title="Afficher / masquer le parcours du personnage">
+          <span class="pill-dot route-dot"></span>Parcours
+        </button>
+        <button id="togBattles" class="pill active" title="Afficher / masquer les batailles">
+          <span class="pill-ico">⚔</span>Batailles <em id="battleCount">0</em>
+        </button>
+        <button id="togZones" class="pill active" title="Afficher / masquer les zones">
+          <span class="pill-ico">◌</span>Zones
+        </button>
+        <button id="togRegions" class="pill active" title="Afficher / masquer la coloration politique">
+          <span class="pill-ico">⚑</span>Maisons
+        </button>
+      </div>
+
+      <div class="tracker-bar" id="trackerBar">
+        <label class="sr-only" for="trackSelect">Suivre un personnage</label>
+        <select id="trackSelect" class="tracker-select" title="Choisir un personnage dont afficher tout le parcours"></select>
+        <button id="trackReset" class="tracker-clear" hidden title="Revenir au POV du chapitre">×</button>
+      </div>
     </div>
-    <p id="loading" class="loading">Chargement de la carte…</p>
+
+    <!-- Position actuelle du chapitre -->
+    <button id="posBadge" class="pos-badge" hidden title="Centrer la carte sur la position actuelle">
+      <span class="pos-pulse"></span>
+      <span class="pos-text">
+        <small id="posPov">Position actuelle</small>
+        <strong id="posPlace">—</strong>
+      </span>
+    </button>
+
+    <!-- Infobulle -->
+    <div id="tip" class="tip" hidden></div>
+
+    <!-- Contrôles de zoom & légende -->
+    <div class="map-hud-bottom-right">
+      <div id="legendPop" class="legend-pop" hidden>
+        <h4>Légende de l'atlas</h4>
+        <ul class="legend-list">
+          <li><svg viewBox="-12 -14 24 26" width="18" height="18"><use href="#icon-capital"/></svg> Capitale</li>
+          <li><svg viewBox="-12 -12 24 24" width="18" height="18"><use href="#icon-city"/></svg> Grande cité / Ville</li>
+          <li><svg viewBox="-12 -12 24 24" width="18" height="18"><use href="#icon-castle"/></svg> Château / Forteresse</li>
+          <li><svg viewBox="-12 -12 24 24" width="18" height="18"><use href="#shield" fill="#7b93ad" stroke="#f6efdf" stroke-width="1.5"/></svg> Siège de Maison connue</li>
+          <li><svg viewBox="-12 -12 24 24" width="18" height="18"><use href="#icon-battle"/></svg> Bataille / Affrontement</li>
+          <li><span class="leg-swatch leg-cluster">5</span> Cluster de lieux (cliquer pour zoomer)</li>
+          <li><span class="leg-line leg-hist"></span> Parcours précédent</li>
+          <li><span class="leg-line leg-recent"></span> Déplacement le plus récent</li>
+          <li><span class="leg-swatch leg-zone"></span> Zone géographique cliquable</li>
+        </ul>
+      </div>
+      <div class="zoom-stack">
+        <button id="legendBtn" class="btn icon" title="Légende de la carte" aria-label="Légende" aria-expanded="false">?</button>
+        <button id="zin" class="btn icon" title="Zoomer" aria-label="Zoomer">+</button>
+        <button id="zout" class="btn icon" title="Dézoomer" aria-label="Dézoomer">−</button>
+        <button id="zfit" class="btn icon" title="Recentrer sur le chapitre" aria-label="Recentrer sur le chapitre">◎</button>
+        <button id="zworld" class="btn icon" title="Vue du monde connu (Westeros &amp; Essos)" aria-label="Vue globale">
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><ellipse cx="10" cy="10" rx="3.4" ry="7.2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.2 10h13.6M4.8 6.5h10.4M4.8 13.5h10.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Déploiement de la carte de Westeros et d'Essos…</p>
+    </div>
   </section>
 
-  <aside class="panel">
+  <aside class="panel" aria-label="Chroniques et fiches">
     <div class="tabs" role="tablist">
       <button role="tab" class="tab" data-t="chap" aria-selected="true">Chapitre</button>
-      <button role="tab" class="tab" data-t="pers" aria-selected="false">Personnages</button>
+      <button role="tab" class="tab" data-t="lieu" aria-selected="false">Lieu</button>
+      <button role="tab" class="tab" data-t="pers" aria-selected="false">Persos</button>
       <button role="tab" class="tab" data-t="mais" aria-selected="false">Maisons</button>
-      <button role="tab" class="tab" data-t="evt" aria-selected="false">Événements</button>
+      <button role="tab" class="tab" data-t="evt" aria-selected="false">Chronique</button>
     </div>
     <div id="pane" class="pane" tabindex="0"></div>
     <footer class="credit" id="credit"></footer>
