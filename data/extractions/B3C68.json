@@ -1,0 +1,721 @@
+{
+ "id": "B3C68",
+ "book": 3,
+ "chapter": 68,
+ "pov": "Sansa",
+ "pov_label": "Sansa",
+ "summary_short": "Sansa débarque avec Petyr sur la côte des Doigts. Il lui donne une fausse identité de bâtarde, lui explique comment Joffrey a été tué, puis épouse Lysa Arryn.",
+ "summary": "La galère arrive en vue des Doigts, et Petyr annonce à Sansa qu'ils débarquent dans sa demeure ancestrale, car le navire repart pour Braavos. Il lui apprend que Winterfell est tombé et qu'il va épouser Lysa Arryn. Il la présente comme sa fille naturelle, Elayne Stone, et lui fait apprendre une histoire de naissance à Goëville. Il lui montre ensuite qu'Oswell est le père des trois Potaunoir, qu'il a placés à Port-Réal. Sans nommer le coupable, il lui explique comment il a manoeuvré les Tyrell et laisse entendre que quelqu'un l'a prévenue sur sa résille d'argent. Après huit jours, Lysa arrive avec une petite escorte et exige un mariage immédiat, célébré le soir même. Pendant la fête, le chanteur Marillion tente d'abuser de Sansa, et Lothor Brune l'en empêche. Le lendemain, Lysa interroge Sansa, veut lui noircir les cheveux et lui propose d'épouser son fils Robert.",
+ "locations": [
+  {
+   "place_id": "manoir-des-doigts",
+   "name": "la tour de Petyr aux Doigts",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Ma demeure ancestrale. Elle n'a pas de nom, je crains."
+  },
+  {
+   "place_id": "quatre-doigts",
+   "name": "les Doigts",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Les Doigts passaient pour une région sinistre"
+  },
+  {
+   "place_id": "braavos",
+   "name": "Braavos",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Le Roi va maintenant mettre cap à l'est pour gagner Braavos."
+  },
+  {
+   "place_id": "blancport",
+   "name": "Blancport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusqu'à notre appareillage pour Blancport"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Winterfell a été pris, brûlé, saccagé."
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "sire d'Harrenhal, ça sonne assez agréablement"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "Les Eyrié",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Nous partirons pour Les Eyrié dès cet après-midi."
+  },
+  {
+   "place_id": "goeville",
+   "name": "Goëville",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Nous nous connûmes à Goëville alors que j'avais la responsabilité du port."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "À Port-Réal, il y a deux sortes de gens."
+  },
+  {
+   "place_id": "hautjardin",
+   "name": "Hautjardin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Lorsque j'allai à Hautjardin marchander la main de Margaery"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "les Frey l'avaient assassinée aux Jumeaux"
+  },
+  {
+   "place_id": "val-d-arryn",
+   "name": "le Val d'Arryn",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Et le Val d'Arryn était beau, toutes les chansons le disaient."
+  }
+ ],
+ "movement": {
+  "character": "sansa-stark",
+  "from": null,
+  "to": "manoir-des-doigts",
+  "note": "Elle débarque en barque avec Petyr, puis y reste huit jours."
+ },
+ "characters": [
+  {
+   "id": "sansa-stark",
+   "name": "Sansa, dite Elayne Stone",
+   "present": true,
+   "role": "POV"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "lord Petyr, Littlefinger",
+   "present": true,
+   "role": "organise la fuite, épouse Lysa"
+  },
+  {
+   "id": "lothor-brune",
+   "name": "ser Lothor Brune",
+   "present": true,
+   "role": "homme de Petyr, protège Sansa"
+  },
+  {
+   "id": "oswell",
+   "name": "Oswell",
+   "present": true,
+   "role": "vieux marin, père des Potaunoir"
+  },
+  {
+   "id": "grisel",
+   "name": "Grisel",
+   "present": true,
+   "role": "nourrice de Petyr, gouverneur du château"
+  },
+  {
+   "id": "umfred",
+   "name": "Umfred",
+   "present": true,
+   "role": "intendant"
+  },
+  {
+   "id": "bryen",
+   "name": "Bryen",
+   "present": true,
+   "role": "capitaine des gardes"
+  },
+  {
+   "id": "kella",
+   "name": "Kella",
+   "present": true,
+   "role": "bergère de Petyr"
+  },
+  {
+   "id": "lysa",
+   "name": "lady Lysa Arryn",
+   "present": true,
+   "role": "dame des Eyrié, épouse Petyr"
+  },
+  {
+   "id": "marillion",
+   "name": "Marillion",
+   "present": true,
+   "role": "chanteur de Lysa"
+  },
+  {
+   "id": "dontos",
+   "name": "ser Dontos",
+   "present": false,
+   "role": "a fait sortir Sansa du château"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": false,
+   "role": "mari de Sansa, évoqué"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "roi mort"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "lady Catelyn",
+   "present": false,
+   "role": "morte, évoquée"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "mort aux Jumeaux, évoqué"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "père de Sansa, évoqué"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "évoquée"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "informateur évoqué"
+  },
+  {
+   "id": "lancel",
+   "name": "ser Lancel",
+   "present": false,
+   "role": "a recruté les Potaunoir"
+  },
+  {
+   "id": "bronn",
+   "name": "Bronn",
+   "present": false,
+   "role": "recruteur pour Tyrion"
+  },
+  {
+   "id": "osmund-potaunoir",
+   "name": "ser Osmund",
+   "present": false,
+   "role": "fils d'Oswell, Garde royale"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "margaery-tyrell",
+   "name": "Margaery",
+   "present": false,
+   "role": "évoquée"
+  },
+  {
+   "id": "olenna",
+   "name": "lady Olenna",
+   "present": false,
+   "role": "grand-mère de Margaery"
+  },
+  {
+   "id": "willos-tyrell",
+   "name": "Willos Tyrell",
+   "present": false,
+   "role": "petit-fils d'Olenna évoqué"
+  },
+  {
+   "id": "mace-tyrell",
+   "name": "lord Tyrell",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "tommen-baratheon",
+   "name": "Tommen",
+   "present": false,
+   "role": "futur époux de Margaery selon Petyr"
+  },
+  {
+   "id": "robert-arryn",
+   "name": "lord Robert",
+   "present": false,
+   "role": "fils de Lysa, huit ans"
+  },
+  {
+   "id": "jon-arryn",
+   "name": "Jon Arryn",
+   "present": false,
+   "role": "premier mari de Lysa, mort"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "Hoster Tully",
+   "present": false,
+   "role": "père de Lysa, évoqué"
+  },
+  {
+   "id": "yohn-royce",
+   "name": "Yohn Royce",
+   "present": false,
+   "role": "seigneur du Val évoqué"
+  },
+  {
+   "id": "nestor-royce",
+   "name": "Nestor Royce",
+   "present": false,
+   "role": "seigneur du Val évoqué"
+  },
+  {
+   "id": "vardis-egen",
+   "name": "ser Vardis Egen",
+   "present": false,
+   "role": "tué par le reître de Tyrion"
+  },
+  {
+   "id": "le-silure",
+   "name": "le Silure",
+   "present": false,
+   "role": "oncle de Lysa, chevalier de la Porte"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "le Limier",
+   "present": false,
+   "role": "évoqué en souvenir"
+  },
+  {
+   "id": "septa-mordane",
+   "name": "septa Mordane",
+   "present": false,
+   "role": "évoquée"
+  },
+  {
+   "id": "serwyn-bouclier-miroir",
+   "name": "Serwyn au Bouclier-miroir",
+   "present": false,
+   "role": "héros des chansons"
+  },
+  {
+   "id": "ryam-redwyne",
+   "name": "Ryam Redwyne",
+   "present": false,
+   "role": "héros des chansons"
+  },
+  {
+   "id": "prince-chevalier-dragon",
+   "name": "le prince Aemon Chevalier-Dragon",
+   "present": false,
+   "role": "héros des chansons"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle a été malade tout le voyage, de peur, de fièvre et de mal de mer.",
+   "quote": "Mais elle avait été malade pendant presque tout le voyage"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle est présentée aux gens de Lysa comme Elayne Stone, fille naturelle de Petyr.",
+   "quote": "Aussi vous présenterons-nous aux gens de Lysa comme ma fille naturelle."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "trait",
+   "text": "Elle s'exerce à mentir plus aisément.",
+   "quote": "Mais mentir lui était moins ardu, désormais."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Elle pense d'abord que Dontos a empoisonné Joffrey.",
+   "quote": "c'était forcément Dontos, l'assassin"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Elle se dit toujours vierge, Tyrion ne l'ayant pas touchée.",
+   "quote": "Je suis toujours vierge."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle repousse Marillion, qui lui impose ses avances.",
+   "quote": "Lâchez-moi. Vous vous oubliez."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "événement",
+   "text": "Elle rêve de Joffrey, qui devient Robb, puis de sa nuit de noces avec Tyrion.",
+   "quote": "il s'agissait de Robb"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "relation",
+   "text": "Elle se rappelle que le Limier lui disait que les chiens flairent le mensonge.",
+   "quote": "Les chiens flairent infailliblement le mensonge"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il emmène Sansa dans sa tour des Doigts plutôt qu'à Winterfell, la galère repartant pour Braavos.",
+   "quote": "Le Roi va maintenant mettre cap à l'est pour gagner Braavos."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Il est sire d'Harrenhal, après avoir été seigneur de Crottebique et maître de Fort-Cafard.",
+   "quote": "sire d'Harrenhal, ça sonne assez agréablement"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il annonce qu'il doit épouser lady Lysa.",
+   "quote": "Lady Lysa et moi devons nous marier."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Il dit à Sansa que Winterfell a été pris, brûlé et saccagé et que ses proches y sont morts.",
+   "quote": "Et ceux que vous y connaissiez, ceux que vous aimiez sont morts."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Il dit que le Mur est assailli.",
+   "quote": "Le Mur lui-même est assailli."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il invente pour Sansa l'identité d'Elayne Stone, fille d'une dame de Braavos morte en couches.",
+   "quote": "Elle mourut en vous mettant au monde et vous confia à la Foi."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Il déclare que tout le monde veut quelque chose et qu'il suffit de le savoir pour pousser les gens.",
+   "quote": "Tout le monde veut quelque chose, Elayne."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Il conseille d'avoir toujours les mains nettes.",
+   "quote": "Mains nettes, Sansa."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Il affirme que le rôle de Dontos était seulement de faire sortir Sansa et de lui faire porter sa résille d'argent.",
+   "quote": "le rôle de Dontos consistait en tout et pour tout à vous conduire hors du château"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il a fait envoyer à Port-Réal les trois fils d'Oswell quand il a su que Bronn recrutait des lames.",
+   "quote": "c'est sur mon ordre à moi qu'Oswell expédia ses fils à Port-Réal"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Il dit avoir semé l'idée d'entrée de ser Loras dans la Garde auprès de Mace Tyrell.",
+   "quote": "C'est également moi qui semai l'idée de ser Loras atouré de blanc."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Il prédit que Margaery épousera Tommen.",
+   "quote": "Margaery épousera Tommen."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Il laisse entendre que quelqu'un a rajusté la résille de Sansa lors du banquet, sans nommer ce quelqu'un.",
+   "quote": "quelqu'un vous aura dit que votre résille était de travers avant de vous la rajuster"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "rumeur",
+   "text": "Il dit avoir sondé Olenna à Hautjardin sur le caractère de Joffrey tout en le vantant.",
+   "quote": "Je le portai bien sûr aux nues"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Il est nommé futur lord Protecteur du Val selon Lysa.",
+   "quote": "Je vais le faire lord Protecteur du Val."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "statut",
+   "text": "Il hérite d'une tour sans nom aux Doigts, avec un maigre troupeau de moutons.",
+   "quote": "Trois plus vingt, m'sire."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "événement",
+   "text": "Il décide de quitter les Doigts pour les Eyrié le lendemain.",
+   "quote": "Nous partirons pour Les Eyrié dès cet après-midi."
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Il dit à Sansa que Tyrion a donné sa première épouse aux gardes de son père.",
+   "quote": "il la donna aux gardes de son père"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "trait",
+   "text": "Il se dit né pour n'hériter que de caillasse et d'excréments de mouton.",
+   "quote": "un garçon né pour n'hériter que de caillasse et d'excréments de mouton"
+  },
+  {
+   "subject": "petyr-baelish",
+   "type": "relation",
+   "text": "Il dit que son grand-père était né à Braavos et avait pris le chef du Titan pour emblème.",
+   "quote": "c'est le chef du Titan qu'il prit pour emblème"
+  },
+  {
+   "subject": "oswell",
+   "type": "statut",
+   "text": "Il est le père des trois Potaunoir.",
+   "quote": "m'dame, elle a rencontré mes trois fils"
+  },
+  {
+   "subject": "lothor-brune",
+   "type": "statut",
+   "text": "Il a été fait chevalier après la bataille de la Néra.",
+   "quote": "il s'était vu conférer la chevalerie en récompense de sa bravoure à la bataille de la Néra"
+  },
+  {
+   "subject": "lothor-brune",
+   "type": "événement",
+   "text": "Il chasse Marillion de Sansa, sur ordre de Petyr.",
+   "quote": "Lord Petyr m'a chargé de veiller sur vous."
+  },
+  {
+   "subject": "grisel",
+   "type": "statut",
+   "text": "Ancienne nourrice de Petyr, gouverneur du château.",
+   "quote": "Grisel, mon ancienne nourrice, à présent gouverneur du château."
+  },
+  {
+   "subject": "umfred",
+   "type": "statut",
+   "text": "Intendant de Petyr.",
+   "quote": "Umfred, mon intendant."
+  },
+  {
+   "subject": "bryen",
+   "type": "statut",
+   "text": "Nommé capitaine des gardes, il tient les factions seul avec les chiens.",
+   "quote": "Moi et les chiens, c'est nous qu'on monte toutes les factions."
+  },
+  {
+   "subject": "kella",
+   "type": "statut",
+   "text": "Elle garde le troupeau de Petyr et a plusieurs enfants.",
+   "quote": "Kella prend soin de mes vastes troupeaux."
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Elle exige d'épouser Petyr sur-le-champ, aux Doigts, et ils prononcent leurs vœux dans l'heure.",
+   "quote": "Ils prononcèrent donc leurs vœux dans l'heure"
+  },
+  {
+   "subject": "lysa",
+   "type": "statut",
+   "text": "Elle se dit dame des Eyrié et a tenu le Val hors de la guerre.",
+   "quote": "J'ai maintenu le Val en dehors de la guerre."
+  },
+  {
+   "subject": "lysa",
+   "type": "trait",
+   "text": "Elle paraît dix ans de plus que son âge, boursouflée et fardée.",
+   "quote": "cette femme-là en paraissait dix de plus"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Elle dit avoir été harcelée par Yohn Royce, Hunter, Corbray et Nestor Royce qui voulaient l'épouser.",
+   "quote": "tous voulant m'épouser et prendre mon fils pour pupille"
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Elle apprend l'identité de Sansa et veut lui noircir les cheveux.",
+   "quote": "Nous vous noircirons les cheveux avant de vous ramener aux Eyrié"
+  },
+  {
+   "subject": "lysa",
+   "type": "événement",
+   "text": "Elle propose de marier Sansa à son fils Robert, en secret, après la mort de Tyrion.",
+   "quote": "Que diriez-vous d'épouser votre cousin, lord Robert ?"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Elle dit que tous ses enfants sont morts sauf Robert et que Jon Arryn n'a voulu que les épées de son père.",
+   "quote": "Tous mes bébés moururent, excepté Robert"
+  },
+  {
+   "subject": "lysa",
+   "type": "relation",
+   "text": "Elle déteste Tyrion et regrette de ne pas l'avoir tué quand il était en son pouvoir.",
+   "quote": "J'aurais dû le tuer quand il était en mon pouvoir"
+  },
+  {
+   "subject": "lysa",
+   "type": "rumeur",
+   "text": "Elle approuve le poison comme arme de mère protégeant ses enfants.",
+   "quote": "Un homme vous dira que le poison, c'est déshonorant"
+  },
+  {
+   "subject": "lysa",
+   "type": "statut",
+   "text": "Elle en veut à Catelyn d'avoir amené Tyrion et pris le Silure.",
+   "quote": "Elle m'a aussi pris notre oncle, en partant."
+  },
+  {
+   "subject": "jon-arryn",
+   "type": "statut",
+   "text": "Mort, premier mari de Lysa, il a confié des fonctions à Petyr et en a fait le grand argentier.",
+   "quote": "et par le faire grand argentier"
+  },
+  {
+   "subject": "marillion",
+   "type": "événement",
+   "text": "Ivre, il tente d'abuser de Sansa qu'il croit bâtarde et la menace de ses chansons.",
+   "quote": "Que ton père ose m'outrager, et, d'un couplet, je l'anéantis."
+  },
+  {
+   "subject": "marillion",
+   "type": "statut",
+   "text": "Chanteur de Lysa et favori de lord Robert.",
+   "quote": "je suis le favori de lord Robert, son fils"
+  },
+  {
+   "subject": "robert-arryn",
+   "type": "statut",
+   "text": "Il a huit ans, de mauvais yeux, et il n'est pas robuste.",
+   "quote": "Il est âgé de huit ans. Et pas très robuste."
+  },
+  {
+   "subject": "olenna",
+   "type": "trait",
+   "text": "Selon Petyr, c'est une vieille mégère, moins fragile qu'elle ne l'affecte.",
+   "quote": "Une vieille mégère de la pire espèce"
+  },
+  {
+   "subject": "olenna",
+   "type": "rumeur",
+   "text": "Selon Petyr, elle avait compris que Mace Tyrell pouvait faire d'un autre roi son gendre.",
+   "quote": "mais ce roi n'était pas forcément Joffrey"
+  },
+  {
+   "subject": "olenna",
+   "type": "relation",
+   "text": "Elle souhaitait emmener Sansa à Hautjardin pour la marier à son petit-fils.",
+   "quote": "Elle souhaitait m'emmener à Haut-jardin pour me faire épouser son petit-fils"
+  },
+  {
+   "subject": "willos-tyrell",
+   "type": "trait",
+   "text": "Petyr le juge bon, pieux et mortellement ennuyeux.",
+   "quote": "Le bon, le pieux, l'adorable Willos Tyrell"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "trait",
+   "text": "Selon Petyr, elle croit être rusée mais elle est prévisible de bout en bout.",
+   "quote": "elle est à la vérité prévisible de bout en bout"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "événement",
+   "text": "Elle a chargé ser Lancel d'embaucher des reîtres après le licenciement de ses gardes.",
+   "quote": "la reine chargea ser Lancel d'embaucher des reîtres"
+  },
+  {
+   "subject": "lancel",
+   "type": "événement",
+   "text": "Il a trouvé les Potaunoir pour la reine.",
+   "quote": "Lancel lui dénicha les Potaunoir"
+  },
+  {
+   "subject": "bronn",
+   "type": "statut",
+   "text": "Il recrutait des lames pour Tyrion.",
+   "quote": "il les avait à sa solde par l'intermédiaire de son précieux Bronn"
+  },
+  {
+   "subject": "osmund-potaunoir",
+   "type": "trait",
+   "text": "Selon Petyr, il est devenu moins fiable depuis son entrée dans la garde Royale.",
+   "quote": "Osmund notamment, qui est devenu moins fiable que jamais"
+  },
+  {
+   "subject": "tyrion-lannister",
+   "type": "rumeur",
+   "text": "Sansa affirme devant Petyr que Tyrion n'a rien fait.",
+   "quote": "Il n'a rien fait, dit-elle à Littlefinger"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Sansa a appris par Tyrion que Catelyn est morte aux Jumeaux avec Robb.",
+   "quote": "les Frey l'avaient assassinée aux Jumeaux, ainsi que Robb"
+  },
+  {
+   "subject": "eddard-stark",
+   "type": "trait",
+   "text": "Courageux, honnête et loyal, mais joueur pitoyable selon Petyr.",
+   "quote": "mais un joueur tout à fait pitoyable"
+  },
+  {
+   "subject": "dontos",
+   "type": "trait",
+   "text": "Selon Petyr, c'était une outre de pinard à pattes, impropre aux grandes tâches.",
+   "quote": "une outre de pinard à pattes"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Sansa se souvient de sa voix rauque et de sa maxime sur les menteurs.",
+   "quote": "Il n'y a que des menteurs, ici"
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [],
+ "reader_inferences": []
+}

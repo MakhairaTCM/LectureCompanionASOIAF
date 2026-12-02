@@ -42,6 +42,9 @@ for f in files:
         if x["region"] not in geo_regions: err(f"région inconnue : {x['region']}")
     for l in e.get("locations", []):
         if l["place_id"] not in places: wrn(f"lieu sans coordonnées dans data/places.json : {l['place_id']}")
+    mv = e.get("movement") or {}
+    for k in ("from", "to"):
+        if mv.get(k) and mv[k] not in places: wrn(f"movement.{k} absent de data/places.json : {mv[k]}")
     for r in e.get("reader_inferences", []):
         for ev in r.get("evidence", []):
             if order.get(ev, 1e9) > order[cid]: err(f"déduction appuyée sur un chapitre futur : {ev}")

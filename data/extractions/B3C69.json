@@ -1,0 +1,626 @@
+{
+ "id": "B3C69",
+ "book": 3,
+ "chapter": 69,
+ "pov": "Jon",
+ "pov_label": "Jon",
+ "summary_short": "Jon repousse avec ses barils de glace la tortue de Mance au Mur. Réveillé la nuit, il est jugé par Janos Slynt et ser Alliser Thorne, qui l'accusent de parjure et de trahison, et il étrangle presque Thorne.",
+ "summary": "Les haches des sauvageons résonnent jour et nuit et Jon, épuisé, tient le sommet du Mur avec une poignée d'hommes. Il apprend qu'une victoire de Bowen Marsh aux Gorges a coûté plus de cent frères et que les gens de La Mole ont fui. Les sauvageons avancent une grande tortue de bois recouverte de peaux contre la porte. Les flèches enflammées et les scorpions échouent, mais Jon la fait écraser par des barils de gravier gelé jetés du haut du Mur. Il s'endort ensuite à la tour du Roi. Des hommes de Fort Levant l'arrachent de son lit et le mènent devant Janos Slynt, qui se dit commandant de Châteaunoir. Slynt et ser Alliser Thorne l'accusent de parjure, de couardise et de désertion. Jon admet avoir couché avec Ygrid et avoir tué Qhorin sur ordre de celui-ci, ce que Clinquefrac confirme dans les termes d'un accusateur. Mestre Aemon plaide pour lui en vain, Slynt le condamne à une cellule de glace, et Jon saisit Thorne à la gorge avant d'être arraché.",
+ "locations": [
+  {
+   "place_id": "le-mur",
+   "name": "le Mur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "dans l'abri chauffé tout en haut du Mur"
+  },
+  {
+   "place_id": "tour-du-roi-chateaunoir",
+   "name": "la tour du Roi",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Même à l'intérieur de la tour du Roi l'assourdissait l'incessant boucan"
+  },
+  {
+   "place_id": "loggia-du-vieil-ours",
+   "name": "l'ancienne loggia du Vieil Ours",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "l'ancienne loggia du Vieil Ours"
+  },
+  {
+   "place_id": "camp-sauvageon-devant-le-mur",
+   "name": "les camps des sauvageons",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "les camps sauvageons s'agitaient"
+  },
+  {
+   "place_id": "chateaunoir",
+   "name": "Châteaunoir",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Châteaunoir avait été abandonné aux mains de mestre Aemon"
+  },
+  {
+   "place_id": "tunnel-de-la-porte-du-mur",
+   "name": "la porte du Mur",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "qu'elle n'ait ouvert la brèche à la porte"
+  },
+  {
+   "place_id": "tour-ombreuse",
+   "name": "Tour Ombreuse",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "jusqu'à Tour Ombreuse"
+  },
+  {
+   "place_id": "gorges-pres-de-tour-ombreuse",
+   "name": "les Gorges",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "jusque dans les ténèbres des Gorges"
+  },
+  {
+   "place_id": "moleville",
+   "name": "La Mole",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "conjurer les gens de La Mole de venir garnir le Mur"
+  },
+  {
+   "place_id": "fort-levant",
+   "name": "Fort Levant",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Avant que le Vieil Ours ne l'expédie à Fort Levant."
+  },
+  {
+   "place_id": "poing-des-premiers-hommes",
+   "name": "le Poing des Premiers Hommes",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "tu as abandonné tes frères à la mort sur le Poing des Premiers Hommes"
+  },
+  {
+   "place_id": "col-museux",
+   "name": "le col Museux",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "pour une mission de reconnaissance au col Museux"
+  },
+  {
+   "place_id": "crocgivre",
+   "name": "les Crocgivre",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "dans les Crocgivre"
+  }
+ ],
+ "movement": {
+  "character": "jon-snow",
+  "from": "le-mur",
+  "to": "loggia-du-vieil-ours",
+  "note": "Il descend dormir à la tour du Roi, puis est conduit à la loggia."
+ },
+ "characters": [
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": true,
+   "role": "POV, défenseur du Mur"
+  },
+  {
+   "id": "owen-ballot",
+   "name": "Owen Ballot",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "pyp",
+   "name": "Pyp",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "grenn",
+   "name": "Grenn",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "satin",
+   "name": "Satin",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "muids",
+   "name": "Muids",
+   "present": true,
+   "role": "sonneur de cor"
+  },
+  {
+   "id": "tocard",
+   "name": "Tocard",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "mully",
+   "name": "Mully",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "botte-en-rab",
+   "name": "Botte-en-rab",
+   "present": true,
+   "role": "frère blessé"
+  },
+  {
+   "id": "tim-le-begue",
+   "name": "Tim le Bébègue",
+   "present": true,
+   "role": "frère de la Garde"
+  },
+  {
+   "id": "hobb-trois-doigts",
+   "name": "Hobb",
+   "present": true,
+   "role": "cuisinier"
+  },
+  {
+   "id": "mestre-aemon",
+   "name": "mestre Aemon",
+   "present": true,
+   "role": "défend Jon"
+  },
+  {
+   "id": "wynton-stout",
+   "name": "ser Wynton Stout",
+   "present": true,
+   "role": "chevalier de Châteaunoir"
+  },
+  {
+   "id": "septon-celladar",
+   "name": "septon Cellador",
+   "present": true,
+   "role": "accuse Jon"
+  },
+  {
+   "id": "alliser-thorne",
+   "name": "ser Alliser Thorne",
+   "present": true,
+   "role": "accusateur de Jon"
+  },
+  {
+   "id": "janos-slynt",
+   "name": "Janos Slynt",
+   "present": true,
+   "role": "se dit commandant de Châteaunoir"
+  },
+  {
+   "id": "glendon",
+   "name": "ser Glendon",
+   "present": true,
+   "role": "homme de Fort Levant"
+  },
+  {
+   "id": "clinquefrac",
+   "name": "Clinquefrac",
+   "present": true,
+   "role": "prisonnier sauvageon, témoin"
+  },
+  {
+   "id": "mance-rayder",
+   "name": "Mance Rayder",
+   "present": false,
+   "role": "roi-d'au-delà-du-Mur"
+  },
+  {
+   "id": "della",
+   "name": "Della",
+   "present": false,
+   "role": "épouse de Mance"
+  },
+  {
+   "id": "val",
+   "name": "Val",
+   "present": false,
+   "role": "sœur de Della"
+  },
+  {
+   "id": "tormund",
+   "name": "Tormund Fléau-d'Ogres",
+   "present": false,
+   "role": "chef sauvageon"
+  },
+  {
+   "id": "varamyr-sixpeaux",
+   "name": "Varamyr Sixpeaux",
+   "present": false,
+   "role": "homme-bête"
+  },
+  {
+   "id": "eddison-tallett",
+   "name": "Edd-la-Douleur",
+   "present": false,
+   "role": "sentinelle de paille"
+  },
+  {
+   "id": "othell-yarwick",
+   "name": "Othell Yarwick",
+   "present": false,
+   "role": "sentinelle de paille"
+  },
+  {
+   "id": "tumberjon",
+   "name": "Tumberjon",
+   "present": false,
+   "role": "sentinelle de paille"
+  },
+  {
+   "id": "watt-de-lonlac",
+   "name": "Watt de Lonlac",
+   "present": false,
+   "role": "sentinelle de paille"
+  },
+  {
+   "id": "alyn-le-rouge",
+   "name": "Alyn le Rouge",
+   "present": false,
+   "role": "frère mort, évoqué"
+  },
+  {
+   "id": "bowen-marsh",
+   "name": "Bowen Marsh",
+   "present": false,
+   "role": "commandant en campagne"
+  },
+  {
+   "id": "denys-mallister",
+   "name": "ser Denys Mallister",
+   "present": false,
+   "role": "commandant de Tour Ombreuse"
+  },
+  {
+   "id": "ser-endrew-torth",
+   "name": "ser Endrew Torth",
+   "present": false,
+   "role": "frère tué"
+  },
+  {
+   "id": "aladale-wynch",
+   "name": "ser Aladale Wynch",
+   "present": false,
+   "role": "frère tué"
+  },
+  {
+   "id": "mestre-mullin",
+   "name": "mestre Mullin",
+   "present": false,
+   "role": "soigne Marsh"
+  },
+  {
+   "id": "zei",
+   "name": "Zei",
+   "present": false,
+   "role": "disparue"
+  },
+  {
+   "id": "le-chassieux",
+   "name": "le Chassieux",
+   "present": false,
+   "role": "chef sauvageon vaincu"
+  },
+  {
+   "id": "cotter-pyke",
+   "name": "Cotter Pyke",
+   "present": false,
+   "role": "commandant de Fort Levant"
+  },
+  {
+   "id": "donal-noye",
+   "name": "Donal Noye",
+   "present": false,
+   "role": "défenseur mort"
+  },
+  {
+   "id": "qhorin",
+   "name": "Qhorin Mimain",
+   "present": false,
+   "role": "tué, évoqué"
+  },
+  {
+   "id": "styr-le-magnar",
+   "name": "le Magnar",
+   "present": false,
+   "role": "évoqué"
+  },
+  {
+   "id": "ygrid",
+   "name": "Ygrid",
+   "present": false,
+   "role": "morte, évoquée"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "lord Eddard",
+   "present": false,
+   "role": "père de Jon"
+  },
+  {
+   "id": "benjen-stark",
+   "name": "Benjen Stark",
+   "present": false,
+   "role": "oncle de Jon, évoqué"
+  },
+  {
+   "id": "mormont",
+   "name": "lord Mormont",
+   "present": false,
+   "role": "ancien lord Commandant"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "roi Robert",
+   "present": false,
+   "role": "évoqué"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jon-snow",
+   "type": "trait",
+   "text": "Il dort à peine et rêve de combats.",
+   "quote": "il rêvait de combats ; se réveillait-il, il était en train de se battre"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il commande la défense du sommet du Mur et marche avec une béquille.",
+   "quote": "attrapa sa béquille et sortit affronter cette journée de plus"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il fait jeter des barils de gravier gelé sur la tortue des sauvageons.",
+   "quote": "Ils en avaient aligné quatre à l'aplomb du tunnel"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il envoie Zei chercher les gens de La Mole ; elle ne revient pas.",
+   "quote": "Elle n'en était jamais revenue."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il est arrêté de nuit par des hommes de Fort Levant.",
+   "quote": "Jon Snow, lança le plus grand d'un ton brusque, enfile tes bottes et viens avec nous."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il est accusé de parjure, de couardise et de désertion.",
+   "quote": "Tu es inculpé de parjure, de couardise et de désertion, Jon Snow."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il admet avoir couché avec Ygrid et avoir rompu ses vœux avec une femme.",
+   "quote": "J'ai rompu mes vœux avec une femme."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "rumeur",
+   "text": "Il affirme que Qhorin lui avait ordonné de rallier les sauvageons et de leur obéir, jusqu'à le tuer.",
+   "quote": "Il savait qu'on me forcerait à le tuer."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "événement",
+   "text": "Il saisit ser Alliser à la gorge et le soulève de terre.",
+   "quote": "empoigna le chevalier à la gorge avec une telle férocité qu'il le souleva de terre"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "relation",
+   "text": "Il refuse qu'on traite son père de traître.",
+   "quote": "Mon père est mort assassiné."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il porte une main brûlée, blessure reçue en défendant Mormont.",
+   "quote": "Je me suis brûlé la main pour défendre lord Mormont contre une créature."
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Il a prononcé ses vœux devant un arbre-cœur au-delà du Mur, selon septon Cellador.",
+   "quote": "pour aller le faire au-delà du Mur, devant un de leurs arbres-cœurs"
+  },
+  {
+   "subject": "owen-ballot",
+   "type": "trait",
+   "text": "Il rêve que le roi Robert arrive avec ses forces.",
+   "quote": "J'ai fait le rêve que le roi était arrivé"
+  },
+  {
+   "subject": "pyp",
+   "type": "trait",
+   "text": "Il plaisante chaque matin sur le déjeuner de flèches et a baptisé les épouvantails du nom des frères disparus.",
+   "quote": "Et voilà notre déjeuner de flèches !"
+  },
+  {
+   "subject": "grenn",
+   "type": "trait",
+   "text": "Il a grandi, ne s'est plus coupé les cheveux et paraît à bout de forces.",
+   "quote": "Mais il paraissait à bout de forces"
+  },
+  {
+   "subject": "alyn-le-rouge",
+   "type": "statut",
+   "text": "Il a été tué trois jours plus tôt d'une flèche et son cadavre gît au pied du Mur.",
+   "quote": "Trois jours plus tôt, la jambe d'Alyn le Rouge des Roseraies"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "statut",
+   "text": "Sa tente est faite de peaux d'ours des neiges ; il reste invisible ce matin.",
+   "quote": "la vaste tente blanche de Mance Rayder"
+  },
+  {
+   "subject": "mance-rayder",
+   "type": "événement",
+   "text": "Il fait construire une tortue à huit roues et des mantelets recouverts de peaux crues.",
+   "quote": "elle avait huit roues gigantesques"
+  },
+  {
+   "subject": "della",
+   "type": "statut",
+   "text": "Elle est très enceinte et l'enfant doit venir incessamment.",
+   "quote": "L'enfant devrait venir incessamment"
+  },
+  {
+   "subject": "tormund",
+   "type": "événement",
+   "text": "Il surveille la tortue avec deux de ses fils.",
+   "quote": "Tormund Fléau-d'Ogres et deux de ses fils près de la tortue"
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "événement",
+   "text": "Il a poursuivi les sauvageons jusqu'aux Gorges et vaincu le Chassieux au pont des Crânes, au prix d'une centaine de frères.",
+   "quote": "Plus d'une centaine de frères tués"
+  },
+  {
+   "subject": "bowen-marsh",
+   "type": "statut",
+   "text": "Il a été grièvement blessé et ramené à Tour Ombreuse, soigné par mestre Mullin.",
+   "quote": "grièvement blessé lui-même que la Vieille Pomme granate avait été ramené à Tour Ombreuse"
+  },
+  {
+   "subject": "denys-mallister",
+   "type": "événement",
+   "text": "Il a envoyé un corbeau annonçant la bataille des Gorges.",
+   "quote": "Et un corbeau lâché par ser Denys Mallister leur était arrivé de l'ouest"
+  },
+  {
+   "subject": "cotter-pyke",
+   "type": "événement",
+   "text": "Il a envoyé des secours de Fort Levant.",
+   "quote": "Cotter Pyke nous a envoyé des secours."
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "statut",
+   "text": "Il se dit lord d'Harrenhal et commandant de Châteaunoir jusqu'au retour de Marsh.",
+   "quote": "Je suis Janos Slynt, lord d'Harrenhal et commandant ici"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "événement",
+   "text": "Il condamne Jon à une cellule de glace.",
+   "quote": "emmenez-moi ce tourne-casaque dans une cellule de glace"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "trait",
+   "text": "Il exige qu'on lui donne du « messire » et du « ser » à Thorne.",
+   "quote": "Tu vas me faire le plaisir de donner du ser à ser Alliser"
+  },
+  {
+   "subject": "janos-slynt",
+   "type": "relation",
+   "text": "Il déclare que le père de Jon est mort traître.",
+   "quote": "Ton père est mort traître."
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "relation",
+   "text": "Il l'accuse d'avoir assassiné Qhorin comme les tourne-casaques ont assassiné lord Mormont.",
+   "quote": "Il a assassiné Qhorin, exactement de la même façon que ses copains tourne-casaque ont assassiné lord Mormont"
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "rumeur",
+   "text": "Il insinue que Benjen Stark pourrait être sous la tente de Mance.",
+   "quote": "Benjen Stark pourrait fort y tremper lui-même"
+  },
+  {
+   "subject": "alliser-thorne",
+   "type": "statut",
+   "text": "Ancien maître d'armes de Châteaunoir envoyé à Fort Levant par le Vieil Ours.",
+   "quote": "il était maître d'armes à Châteaunoir"
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "événement",
+   "text": "Prisonnier, il témoigne que Jon a tué Qhorin dans les Crocgivre.",
+   "quote": "le dégonflé qu'a tué le Mimain"
+  },
+  {
+   "subject": "clinquefrac",
+   "type": "statut",
+   "text": "Il est enchaîné, battu et privé de dents.",
+   "quote": "on lui avait fait sauter la plupart des dents de devant"
+  },
+  {
+   "subject": "qhorin",
+   "type": "événement",
+   "text": "Selon Clinquefrac, le loup de Jon l'a mis en pièces puis Jon a coupé le cou de Qhorin.",
+   "quote": "çui-là y a coupé le cou"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "événement",
+   "text": "Il plaide pour Jon, affirmant qu'il a tenu le Mur après la mort de Donal Noye.",
+   "quote": "N'eût été lui, c'est Mance Rayder que vous auriez trouvé installé ici même"
+  },
+  {
+   "subject": "mestre-aemon",
+   "type": "statut",
+   "text": "Il avait déjà examiné les explications de Jon avec Donal Noye.",
+   "quote": "ses explications nous ont pleinement satisfaits"
+  },
+  {
+   "subject": "septon-celladar",
+   "type": "trait",
+   "text": "Il est à demi saoul comme à l'ordinaire.",
+   "quote": "Septon Cellador était à demi saoul, comme à l'ordinaire"
+  },
+  {
+   "subject": "donal-noye",
+   "type": "statut",
+   "text": "Il est mort, et Jon a pris en main le Mur.",
+   "quote": "lorsque fut tué Donal Noye"
+  },
+  {
+   "subject": "zei",
+   "type": "statut",
+   "text": "Elle a disparu après avoir été envoyée à La Mole.",
+   "quote": "Elle n'en était jamais revenue."
+  },
+  {
+   "subject": "ygrid",
+   "type": "statut",
+   "text": "Morte, Jon porte encore son deuil.",
+   "quote": "Son deuil d'Ygrid était trop récent"
+  },
+  {
+   "subject": "glendon",
+   "type": "statut",
+   "text": "Homme de Fort Levant, il fait entrer Clinquefrac.",
+   "quote": "Ser Glendon, commanda-t-il, introduisez l'autre prisonnier."
+  }
+ ],
+ "houses": [],
+ "control": [],
+ "omens": [],
+ "reader_inferences": []
+}
