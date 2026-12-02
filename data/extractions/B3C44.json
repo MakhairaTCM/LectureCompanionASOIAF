@@ -1,0 +1,615 @@
+{
+ "id": "B3C44",
+ "book": 3,
+ "chapter": 44,
+ "pov": "Jaime",
+ "pov_label": "Jaime",
+ "summary_short": "Jaime quitte Harrenhal avec Qyburn et une escorte, fait un cauchemar peuplé de spectres de la Garde royale, puis rebrousse chemin pour sauver Brienne, jetée dans une fosse à l'ours par les Pitres Sanglants. Il obtient sa libération contre une rançon.",
+ "summary": "Jaime quitte Harrenhal sous l'escorte de Walton Jarret-d'acier, avec Qyburn pour veiller sur son moignon. Bolton part de son côté, et Jaime porte l'écu délaissé de la maison Lothston pour passer inaperçu. En chemin, il se souvient de son investiture dans la Garde et de la manière dont le roi Aerys l'a pris pour blesser son père. Qyburn lui apprend que Selwyn Étoile-du-soir offre trois cents dragons pour Brienne et que Varshé Hèvre l'a fait examiner. La nuit, Jaime fait un cauchemar où ses anciens frères de la Garde et Rhaegar lui reprochent le meurtre du roi. Au réveil, il force Jarret-d'acier à rebrousser chemin en le menaçant et en lui promettant de l'or. À Harrenhal, ils trouvent Brienne seule dans une fosse, armée d'une épée de tournoi, face à un ours. Jaime saute dans la fosse, et les arbalétriers de l'escorte abattent la bête. Hèvre, menacé par l'escorte, accepte de les laisser partir contre rançon. Jaime dit à Brienne qu'il est revenu parce qu'il a rêvé d'elle.",
+ "locations": [
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Jaime n'aspirait à rien tant qu'à voir des lieues et des lieues rejeter loin derrière Harrenhal"
+  },
+  {
+   "place_id": "moulin-abandonne-pres-du-lac-d-harrenhal",
+   "name": "un moulin désert près du lac",
+   "role": "passage",
+   "precision": "zone",
+   "quote": "comme on dépassait un moulin désert près du lac"
+  },
+  {
+   "place_id": "village-incendie-pres-du-lac-d-harrenhal",
+   "name": "un village incendié",
+   "role": "passage",
+   "precision": "zone",
+   "quote": "Leur itinéraire les amena à traverser un village incendié."
+  },
+  {
+   "place_id": "camp-dans-les-bois-de-chenes-pres-d-harrenhal",
+   "name": "un camp sous les chênes et les ormes",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "des sous-bois de chênes et d'ormes"
+  },
+  {
+   "place_id": "fosse-a-l-ours-d-harrenhal",
+   "name": "la fosse à l'ours d'Harrenhal",
+   "role": "principal",
+   "precision": "exacte",
+   "note": "dans la cour aux Laves",
+   "quote": "Ils l'avaient flanquée dans la fosse à l'ours."
+  },
+  {
+   "place_id": "cour-aux-laves",
+   "name": "la cour aux Laves",
+   "role": "passage",
+   "precision": "exacte",
+   "quote": "enfila la cour aux Laves"
+  },
+  {
+   "place_id": "tour-des-spectres",
+   "name": "la tour des Spectres",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "derrière la tour des Spectres"
+  },
+  {
+   "place_id": "tour-plaintive",
+   "name": "la tour Plaintive",
+   "role": "passage",
+   "precision": "exacte",
+   "quote": "contourna la tour Plaintive"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "rêve",
+   "precision": "exacte",
+   "quote": "Que diable venez-vous faire à Castral Roc ?"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Au Donjon Rouge, une femme, une vraie, se languissait de lui."
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "jusqu'à Port-Réal"
+  },
+  {
+   "place_id": "gue-des-rubis",
+   "name": "le gué des Rubis",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Même au gué des rubis"
+  },
+  {
+   "place_id": "trident",
+   "name": "le Trident",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Le Trident est en crue"
+  }
+ ],
+ "movement": {
+  "character": "jaime-lannister",
+  "from": "harrenhal",
+  "to": "harrenhal",
+  "note": "Jaime part vers le sud avec son escorte puis revient à Harrenhal le lendemain."
+ },
+ "characters": [
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "POV, manchot, en route vers Port-Réal"
+  },
+  {
+   "id": "qyburn",
+   "name": "Qyburn",
+   "present": true,
+   "role": "ancien mestre qui soigne Jaime"
+  },
+  {
+   "id": "walton-pelote-d-acier",
+   "name": "Walton Jarret-d'acier",
+   "present": true,
+   "role": "capitaine de l'escorte de Bolton"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": true,
+   "role": "sire de Fort-Terreur, part au nord-est"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "captive, jetée dans la fosse à l'ours"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "Varshé Hèvre",
+   "present": true,
+   "role": "sire d'Harrenhal, chef des Pitres Sanglants"
+  },
+  {
+   "id": "rorge",
+   "name": "Rorge",
+   "present": true,
+   "role": "Pitre Sanglant"
+  },
+  {
+   "id": "zollo",
+   "name": "Zollo",
+   "present": true,
+   "role": "Pitre Sanglant, au fouet"
+  },
+  {
+   "id": "pyg",
+   "name": "Pyg",
+   "present": true,
+   "role": "Pitre Sanglant"
+  },
+  {
+   "id": "timeon",
+   "name": "Timeon",
+   "present": true,
+   "role": "Pitre Sanglant"
+  },
+  {
+   "id": "le-louf",
+   "name": "le Louf",
+   "present": true,
+   "role": "Pitre Sanglant"
+  },
+  {
+   "id": "trois-orteils",
+   "name": "Trois-Orteils",
+   "present": true,
+   "role": "Pitre Sanglant"
+  },
+  {
+   "id": "nage",
+   "name": "Nage",
+   "present": true,
+   "role": "porte-bannière de l'escorte"
+  },
+  {
+   "id": "pia",
+   "name": "Pia",
+   "present": false,
+   "role": "femme envoyée à Jaime pendant la nuit"
+  },
+  {
+   "id": "pitres-sanglants",
+   "name": "les Pitres Sanglants",
+   "present": true,
+   "role": "mercenaires qui tiennent Harrenhal"
+  },
+  {
+   "id": "braves-compaings",
+   "name": "les Braves Compaings",
+   "present": true,
+   "role": "compagnie mercenaire"
+  },
+  {
+   "id": "aenys-frey",
+   "name": "ser Aenys Frey",
+   "present": false,
+   "role": "parti trois jours plus tôt vers la route Royale"
+  },
+  {
+   "id": "selwyn-etoile-du-soir",
+   "name": "Selwyn Étoile-du-soir",
+   "present": false,
+   "role": "père de Brienne, offre une rançon"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Jaime"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "sœur de Jaime, songe de Jaime"
+  },
+  {
+   "id": "joffrey",
+   "name": "Joffrey",
+   "present": false,
+   "role": "fils de Cersei, doit se marier"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "roi qui a pris Jaime dans sa Garde"
+  },
+  {
+   "id": "gerold-hightower",
+   "name": "ser Gerold Hightower",
+   "present": false,
+   "role": "le Taureau Blanc"
+  },
+  {
+   "id": "oswell-whent",
+   "name": "Oswell Whent",
+   "present": false,
+   "role": "ancien frère de la Garde"
+  },
+  {
+   "id": "jon-darry",
+   "name": "Jon Darry",
+   "present": false,
+   "role": "ancien frère de la Garde"
+  },
+  {
+   "id": "lewyn-martell",
+   "name": "Lewyn Martell",
+   "present": false,
+   "role": "prince de Dorne, ancien frère de la Garde"
+  },
+  {
+   "id": "arthur-dayne",
+   "name": "ser Arthur Dayne",
+   "present": false,
+   "role": "l'Épée du Matin"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "prince de Peyredragon"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "mort, apparaît à Jaime en rêve"
+  },
+  {
+   "id": "tytos-lannister",
+   "name": "lord Tytos",
+   "present": false,
+   "role": "père de Tywin, évoqué"
+  },
+  {
+   "id": "lady-tarbeck",
+   "name": "lady Tarbeck",
+   "present": false,
+   "role": "dame qui a capturé trois Lannister"
+  },
+  {
+   "id": "lord-tarbeck",
+   "name": "lord Tarbeck",
+   "present": false,
+   "role": "banneret rétif de lord Tytos"
+  },
+  {
+   "id": "stafford-lannister",
+   "name": "Stafford Lannister",
+   "present": false,
+   "role": "capturé jadis par lady Tarbeck"
+  },
+  {
+   "id": "marwyn",
+   "name": "Marwyn",
+   "present": false,
+   "role": "archimestre qui comprenait Qyburn"
+  },
+  {
+   "id": "ours-d-harrenhal",
+   "name": "l'ours",
+   "present": true,
+   "role": "bête de la fosse"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Son moignon cicatrise sans danger ; il ne rêve que de rentrer à Port-Réal auprès de Cersei.",
+   "quote": "Qyburn prétendait que le bras ne courait plus aucun danger."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il porte une vieille armure et un écu de la maison Lothston, sans lion Lannister ni neige de la Garde, afin de n'être personne.",
+   "quote": "la grande chauve-souris noire sur champ or et argent de la maison Lothston"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il a prononcé ses vœux de Garde royale à Harrenhal au tournoi de lord Whent.",
+   "quote": "Il se revit prononcer ses vœux devant le pavillon royal"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il comprend que le roi Aerys l'a choisi pour blesser son père, non pour sa valeur, et lui a ordonné de revenir à Port-Réal.",
+   "quote": "Aerys ne l'avait choisi qu'afin d'ulcérer son père"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il ne se fait aucune illusion sur la valeur que son père lui accorde sans sa main d'épée.",
+   "quote": "Que vaut un homme d'épée, sans sa main d'épée ?"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Il ressent encore ses doigts fantômes ; le matin est le pire moment.",
+   "quote": "Dans ses rêves, Jaime était un homme entier"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Après un cauchemar de spectres, il fait rebrousser chemin à l'escorte en menaçant Jarret-d'acier de mentir à Tywin et en lui promettant de l'or.",
+   "quote": "Je pourrais aller jusqu'à dire que c'est sur un ordre exprès de Bolton"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il saute dans la fosse à l'ours pour protéger Brienne, puis promet une rançon à Varshé Hèvre.",
+   "quote": "Plaquant sa main valide sur le marbre du garde-corps, il sauta par-dessus dans l'arène"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "relation",
+   "text": "Il dit à Brienne qu'il est revenu pour elle parce qu'il a rêvé d'elle.",
+   "quote": "J'ai rêvé de vous"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il a une dette d'honneur et affirme qu'un Lannister paie toujours ses dettes.",
+   "quote": "Un Lannister paie toujours ses dettes."
+  },
+  {
+   "subject": "qyburn",
+   "type": "statut",
+   "text": "Il accompagne Jaime à Port-Réal, espérant que lord Tywin lui fera rendre sa chaîne par la Citadelle.",
+   "quote": "Son plus cher espoir est qu'en témoignage de gratitude votre père obligera la Citadelle à lui restituer sa chaîne."
+  },
+  {
+   "subject": "qyburn",
+   "type": "trait",
+   "text": "Il croit que quelque chose de l'âme subsiste après la mort, ce que les archimestres n'appréciaient pas, sauf Marwyn.",
+   "quote": "forcément quelque chose de nos âmes doit subsister quand nous quittons cette vie"
+  },
+  {
+   "subject": "qyburn",
+   "type": "événement",
+   "text": "Il a envoyé une femme à Jaime pour l'exercice et examine les femmes pour lord Varshé.",
+   "quote": "Pia est des plus habiles"
+  },
+  {
+   "subject": "qyburn",
+   "type": "événement",
+   "text": "Il révèle que lord Selwyn offre trois cents dragons pour sa fille et qu'il a averti Varshé qu'il n'y a pas de saphirs à Torth.",
+   "quote": "L'Étoile du Soir offre trois cents dragons"
+  },
+  {
+   "subject": "walton-pelote-d-acier",
+   "type": "trait",
+   "text": "Soldat simple et brutal, il évite la route Royale par prudence et obéit aux ordres de Bolton.",
+   "quote": "M'sire a dit de vous rapporter sain et sauf à votre seigneur père"
+  },
+  {
+   "subject": "walton-pelote-d-acier",
+   "type": "statut",
+   "text": "Il commande deux cents hommes d'escorte venus du Nord et révère mal les dieux du Sud.",
+   "quote": "Des dieux sudiers"
+  },
+  {
+   "subject": "walton-pelote-d-acier",
+   "type": "événement",
+   "text": "Il cède à la promesse d'or de Jaime et revient à Harrenhal ; il ordonne à ses arbalétriers de tirer sur l'ours.",
+   "quote": "On prend la fillette."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Il part d'Harrenhal pour la route Royale au nord-est ; il laisse le château à Varshé Hèvre.",
+   "quote": "Bolton entendait lui emboîter le pas dès à présent."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Il a fait examiner la virginité de Brienne par Qyburn et confie Brienne aux Pitres Sanglants.",
+   "quote": "Lord Bolton a dit que la fillette est à eux"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle est jetée dans la fosse à l'ours avec une épée de tournoi émoussée, en robe de satin rose.",
+   "quote": "Tu lui as donné une épée de tournoi."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Elle est encore vierge, ce qu'elle confirme à Jaime.",
+   "quote": "Son avenante bouille s'empourpra. « Oui."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "événement",
+   "text": "Elle blesse Varshé en lui tranchant l'oreille, selon lui, et est sauvée par Jaime.",
+   "quote": "Ta çirène m'a trançé l'oreille."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "statut",
+   "text": "Sire d'Harrenhal, il est convaincu que lord Selwyn tente de le flouer ; il a perdu une oreille à cause de Brienne.",
+   "quote": "Il est convaincu que l'Étoile du Soir cherche à le flouer."
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "trait",
+   "text": "Qohorik zézayant qui apprécie les spectacles sanglants et fait combattre Brienne contre un ours.",
+   "quote": "Fous m'afez tué mon ourç"
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "événement",
+   "text": "Il accepte la rançon de Jaime pour Brienne et les laisse partir, malgré Rorge.",
+   "quote": "Z'ai çoizi la mizéricorde."
+  },
+  {
+   "subject": "rorge",
+   "type": "trait",
+   "text": "Il répond à Jaime par une insulte et veut la mort de Jaime et Brienne.",
+   "quote": "Va te faire foutre, estropié"
+  },
+  {
+   "subject": "zollo",
+   "type": "statut",
+   "text": "Il déroule son fouet quand l'escorte menace les Pitres.",
+   "quote": "Zollo déroulait son fouet."
+  },
+  {
+   "subject": "pitres-sanglants",
+   "type": "statut",
+   "text": "Ils tiennent Harrenhal et croient encore Jaime et son escorte alliés ; l'escorte de Walton, plus nombreuse et sobre, les domine.",
+   "quote": "les Braves Compaings les prenaient encore pour des alliés"
+  },
+  {
+   "subject": "ours-d-harrenhal",
+   "type": "trait",
+   "text": "Ours de huit pieds de haut, méfiant des armes ; tué par des carreaux d'arbalète.",
+   "quote": "L'ours avait huit pieds de haut."
+  },
+  {
+   "subject": "pia",
+   "type": "événement",
+   "text": "Jeune femme envoyée la nuit par Qyburn, qui avoue avoir fantasmé sur Jaime depuis le tournoi de Whent ; Jaime la renvoie.",
+   "quote": "J'étais qu'une môme quand t'es venu au tournoi de lord Whent"
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "trait",
+   "text": "Il a viré à l'aigre le soir de l'investiture de Jaime et lui a ordonné de rentrer à Port-Réal veiller sur la reine et le prince Viserys.",
+   "quote": "Il est à moi, dorénavant, pas à Tywin."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "trait",
+   "text": "Il n'a jamais cédé aux sentiments ; enfant, il aurait conseillé de rendre lord Tarbeck en trois morceaux.",
+   "quote": "Tywin suggéra à son père d'obliger l'épouse en lui retournant son précieux sire en trois morceaux"
+  },
+  {
+   "subject": "tytos-lannister",
+   "type": "trait",
+   "text": "Seigneur plus gracieux que son fils, il fit incarcérer lord Tarbeck puis céda à lady Tarbeck.",
+   "quote": "lord Tytos était un lion d'un genre plus gracieux"
+  },
+  {
+   "subject": "lady-tarbeck",
+   "type": "événement",
+   "text": "Elle a capturé trois Lannister dont Stafford pour obtenir la libération de son mari.",
+   "quote": "lady Tarbeck avait riposté par la capture de trois Lannister"
+  },
+  {
+   "subject": "stafford-lannister",
+   "type": "statut",
+   "text": "Il fut capturé par lady Tarbeck ; sa sœur était promise à Tywin.",
+   "quote": "du petit Stafford, notamment, dont la sœur était promise à son cousin Tywin"
+  },
+  {
+   "subject": "gerold-hightower",
+   "type": "événement",
+   "text": "Il s'est offert à remplacer Jaime à Port-Réal pour lui laisser le tournoi, et a relevé Jaime à son investiture.",
+   "quote": "Quand ser Gerold Hightower le releva"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "statut",
+   "text": "Prince de Peyredragon et héritier du Trône de Fer ; il apparaît à Jaime en rêve, accusant Jaime d'avoir négligé sa femme et ses enfants.",
+   "quote": "légitime héritier du Trône de Fer"
+  },
+  {
+   "subject": "lewyn-martell",
+   "type": "statut",
+   "text": "Prince de Dorne, ancien frère de la Garde royale selon le texte.",
+   "quote": "Lewyn Martell, prince de Dorne"
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "statut",
+   "text": "L'Épée du Matin, ancien frère de la Garde, apparaît dans le rêve de Jaime.",
+   "quote": "Nous avons tous fait des serments"
+  },
+  {
+   "subject": "jon-darry",
+   "type": "statut",
+   "text": "Ancien frère de Jaime dans la Garde, il apparaît dans le rêve.",
+   "quote": "Il était ton roi"
+  },
+  {
+   "subject": "oswell-whent",
+   "type": "statut",
+   "text": "Ancien frère de Jaime dans la Garde, il apparaît dans le rêve.",
+   "quote": "Tu avais juré d'assurer sa sécurité"
+  },
+  {
+   "subject": "selwyn-etoile-du-soir",
+   "type": "événement",
+   "text": "Il répond à la demande de rançon en offrant trois cents dragons pour sa fille saine et sauve.",
+   "quote": "trois cents dragons"
+  },
+  {
+   "subject": "nage",
+   "type": "trait",
+   "text": "Petit homme replet du Nord qui porte la bannière aux sept étoiles.",
+   "quote": "un certain Nage, marchait devant Jarret-d'acier"
+  }
+ ],
+ "houses": [
+  {
+   "id": "lothston",
+   "fact": "Prédécesseurs des Whent à Harrenhal, leur lignée est éteinte depuis longtemps ; leur emblème est une chauve-souris noire sur champ or et argent.",
+   "quote": "Prédécesseurs des Whent à Harrenhal",
+   "seat": "harrenhal"
+  },
+  {
+   "id": "tarbeck",
+   "fact": "Lady Tarbeck a capturé des Lannister pour libérer son époux, banneret de lord Tytos.",
+   "quote": "lady Tarbeck avait riposté par la capture de trois Lannister"
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "Dans son rêve, Jaime descend dans les cavernes de Castral Roc, où des spectres de la Garde royale et de Rhaegar le condamnent, tandis que l'épée de Brienne reste allumée.",
+   "quote": "Il se ressouvint d'Eddard Stark remontant à cheval tout du long la salle du trône d'Aerys"
+  }
+ ],
+ "reader_inferences": [
+  {
+   "text": "Les Pitres Sanglants et les Braves Compaings semblent désigner la même compagnie à Harrenhal.",
+   "subjects": [
+    "pitres-sanglants",
+    "braves-compaings"
+   ],
+   "evidence": [
+    "B3C44"
+   ],
+   "note": "Le texte parle indifféremment des Braves Compaings regroupés dans la cour et des Pitres à craindre."
+  }
+ ],
+ "identity_links": []
+}

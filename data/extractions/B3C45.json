@@ -1,0 +1,742 @@
+{
+ "id": "B3C45",
+ "book": 3,
+ "chapter": 45,
+ "pov": "Catelyn",
+ "pov_label": "Catelyn",
+ "summary_short": "L'armée de Robb marche sous la pluie vers les Jumeaux pour le mariage d'Edmure. À Vieilles-Pierres, Robb veut faire de Jon son héritier, Catelyn s'y oppose. Une nouvelle de la mort de Balon Greyjoy lui inspire un plan contre Moat Cailin, et il envoie Catelyn à Salvemer.",
+ "summary": "Après avoir pris congé de sa jeune reine, Robb conduit son armée vers les Jumeaux, où Edmure doit épouser une fille de lord Walder. Catelyn laisse Jeyne à Vivesaigues et regrette de ne plus avoir le Silure auprès d'eux. Edmure s'inquiète de l'allure de sa future épouse, et Catelyn le reprend rudement avant de s'en repentir. L'armée traverse le Bois-aux-Murmures, puis contourne la Bleufurque en crue, les ponts étant emportés. À Vieilles-Pierres, Robb déclare à sa mère qu'il veut désigner Jon pour héritier, ce qu'elle refuse. Lord Jason Mallister amène un capitaine marchand qui annonce la mort de Balon Greyjoy et l'arrivée d'Euron sur le trône de Grès. Robb en tire un plan de campagne contre Moat Cailin en trois corps d'armée, avec l'aide des paludiers d'Howland Reed. Il décide que Catelyn ira vivre à Salvemer après le mariage, contre son gré, puis fait sceller par ses seigneurs un document sur sa succession.",
+ "locations": [
+  {
+   "place_id": "vieilles-pierres",
+   "name": "Vieilles-Pierres",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "Ils atteignirent Vieilles-Pierres au bout de huit nouvelles journées de pluie battante"
+  },
+  {
+   "place_id": "bois-aux-murmures",
+   "name": "le Bois-aux-Murmures",
+   "role": "passage",
+   "precision": "zone",
+   "quote": "Le bon plaisir des dieux voulut que l'itinéraire suivi traversât le Bois-aux-Murmures"
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "détaché une douzaine d'hommes pour la reconduire à Vivesaigues"
+  },
+  {
+   "place_id": "culbute",
+   "name": "la Culbute",
+   "role": "passage",
+   "precision": "exacte",
+   "quote": "à une heure au-delà de la Culbute"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "Les Jumeaux",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Roslin virevolte aux quatre coins des Jumeaux"
+  },
+  {
+   "place_id": "salvemer",
+   "name": "Salvemer",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Après le mariage, vous vous rendrez à Salvemer"
+  },
+  {
+   "place_id": "moat-cailin",
+   "name": "Moat Cailin",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Moat Cailin est la clef."
+  },
+  {
+   "place_id": "le-neck",
+   "name": "le Neck",
+   "role": "mentionné",
+   "precision": "zone",
+   "quote": "Il existe au travers du Neck des voies qui ne figurent sur aucune carte"
+  },
+  {
+   "place_id": "griseaux",
+   "name": "Griseaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "remonter le Neck jusqu'à Griseaux"
+  },
+  {
+   "place_id": "pyk",
+   "name": "Pyk",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le château de Pyk est bâti sur un promontoire"
+  },
+  {
+   "place_id": "lordsport",
+   "name": "Lordsport",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Mon dernier port d'escale avant Salvemer, ç'a été Lordsport, à Pyk."
+  },
+  {
+   "place_id": "motte-la-foret",
+   "name": "Motte-la-Forêt",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Qui tient Motte-la-Forêt, la garce"
+  },
+  {
+   "place_id": "winterfell",
+   "name": "Winterfell",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "un château plein de fantômes"
+  },
+  {
+   "place_id": "moulin-de-pierre",
+   "name": "Moulin-de-pierre",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "comme au Moulin-de-pierre juste avant que ne retentissent les cors"
+  }
+ ],
+ "movement": {
+  "character": "catelyn-stark",
+  "from": "vivesaigues",
+  "to": "vieilles-pierres",
+  "note": "L'armée de Robb quitte Vivesaigues et remonte la Bleufurque vers les Jumeaux."
+ },
+ "characters": [
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": true,
+   "role": "POV, mère de Robb"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": true,
+   "role": "roi du Nord"
+  },
+  {
+   "id": "vent-gris",
+   "name": "Vent Gris",
+   "present": true,
+   "role": "loup-garou de Robb"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure",
+   "present": true,
+   "role": "seigneur de Vivesaigues, futur époux de Roslin"
+  },
+  {
+   "id": "lothar-frey",
+   "name": "Lothar Frey le Boiteux",
+   "present": true,
+   "role": "émissaire de lord Walder"
+  },
+  {
+   "id": "raynald-westerling",
+   "name": "ser Raynald Ouestrelin",
+   "present": true,
+   "role": "porte-bannière, beau-frère de Robb"
+  },
+  {
+   "id": "lord-omble",
+   "name": "le Lard-Jon",
+   "present": true,
+   "role": "commande l'avant-garde"
+  },
+  {
+   "id": "galbart-glover",
+   "name": "Galbart Glover",
+   "present": true,
+   "role": "chef des éclaireurs"
+  },
+  {
+   "id": "wendel-manderly",
+   "name": "ser Wendel Manderly",
+   "present": true,
+   "role": "garde le train des bagages"
+  },
+  {
+   "id": "robin-flint",
+   "name": "Robin Flint",
+   "present": true,
+   "role": "commande l'arrière-garde"
+  },
+  {
+   "id": "maege-mormont",
+   "name": "lady Maege Mormont",
+   "present": true,
+   "role": "dame de l'île aux Ours"
+  },
+  {
+   "id": "dacey-mormont",
+   "name": "Dacey Mormont",
+   "present": true,
+   "role": "fille de Maege, guerrière"
+  },
+  {
+   "id": "marq-piper",
+   "name": "ser Marq Piper",
+   "present": true,
+   "role": "compagnon d'Edmure"
+  },
+  {
+   "id": "lymond-bonru",
+   "name": "Lymond Bonru",
+   "present": true,
+   "role": "compagnon d'Edmure"
+  },
+  {
+   "id": "patrek-mallister",
+   "name": "Patrek Mallister",
+   "present": true,
+   "role": "compagnon d'Edmure"
+  },
+  {
+   "id": "jeunes-vance",
+   "name": "les jeunes Vance",
+   "present": true,
+   "role": "compagnons d'Edmure"
+  },
+  {
+   "id": "jason-mallister",
+   "name": "lord Jason Mallister",
+   "present": true,
+   "role": "sire de Salvemer"
+  },
+  {
+   "id": "capitaine-du-myraham",
+   "name": "le capitaine du Myraham",
+   "present": true,
+   "role": "capitaine marchand venu de Pyk"
+  },
+  {
+   "id": "jeyne-westerling",
+   "name": "Jeyne",
+   "present": false,
+   "role": "reine, restée à Vivesaigues"
+  },
+  {
+   "id": "roslin-frey",
+   "name": "Roslin",
+   "present": false,
+   "role": "fille de lord Walder, fiancée d'Edmure"
+  },
+  {
+   "id": "walder-frey",
+   "name": "lord Walder",
+   "present": false,
+   "role": "sire du Pont"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "le Silure",
+   "present": false,
+   "role": "gouverneur des Marches du Midi"
+  },
+  {
+   "id": "martyn-lannister",
+   "name": "Martyn Lannister",
+   "present": false,
+   "role": "prisonnier échangé"
+  },
+  {
+   "id": "rolph-lepicier",
+   "name": "ser Rolph Lépicier",
+   "present": false,
+   "role": "oncle de Jeyne, envoyé à la Dent d'Or"
+  },
+  {
+   "id": "rollam-westerling",
+   "name": "Rollam",
+   "present": false,
+   "role": "écuyer resté à Vivesaigues"
+  },
+  {
+   "id": "eleyna-westerling",
+   "name": "Eleyna",
+   "present": false,
+   "role": "sœur cadette de Jeyne, restée à Vivesaigues"
+  },
+  {
+   "id": "olyvar-frey",
+   "name": "Olyvar Frey",
+   "present": false,
+   "role": "ancien écuyer du roi"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": false,
+   "role": "doit rejoindre Robb aux Jumeaux"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Ned",
+   "present": false,
+   "role": "père de Robb, mort"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon",
+   "present": false,
+   "role": "frère aîné de Ned, mort"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon",
+   "present": false,
+   "role": "frère bâtard de Robb, frère de la Garde de Nuit"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "sœur de Robb, mariée à Tyrion"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "sœur de Robb, disparue"
+  },
+  {
+   "id": "bran-stark",
+   "name": "Bran",
+   "present": false,
+   "role": "frère de Robb, mort selon lui"
+  },
+  {
+   "id": "rickon-stark",
+   "name": "Rickon",
+   "present": false,
+   "role": "frère de Robb, mort selon lui"
+  },
+  {
+   "id": "theon-greyjoy",
+   "name": "Theon",
+   "present": false,
+   "role": "ancien pupille de Ned"
+  },
+  {
+   "id": "balon-greyjoy",
+   "name": "Balon Greyjoy",
+   "present": false,
+   "role": "roi des îles de Fer, mort selon le capitaine"
+  },
+  {
+   "id": "euron-greyjoy",
+   "name": "Euron Greyjoy",
+   "present": false,
+   "role": "frère de Balon, revenu à Pyk"
+  },
+  {
+   "id": "victarion-greyjoy",
+   "name": "Victarion",
+   "present": false,
+   "role": "commande la flotte de Fer à Moat Cailin"
+  },
+  {
+   "id": "asha",
+   "name": "la nièce de Balon",
+   "present": false,
+   "role": "tient Motte-la-Forêt"
+  },
+  {
+   "id": "botley-barbilles",
+   "name": "lord Botley",
+   "present": false,
+   "role": "noyé par Euron"
+  },
+  {
+   "id": "howland-reed",
+   "name": "Howland Reed",
+   "present": false,
+   "role": "seigneur des paludiers"
+  },
+  {
+   "id": "tristifer-iv",
+   "name": "Tristifer IV",
+   "present": false,
+   "role": "ancien roi des Rivières et des Collines, enterré à Vieilles-Pierres"
+  },
+  {
+   "id": "petyr-baelish",
+   "name": "Petyr",
+   "present": false,
+   "role": "compagnon d'enfance de Catelyn"
+  },
+  {
+   "id": "jorah-mormont",
+   "name": "Jorah Mormont",
+   "present": false,
+   "role": "neveu de Maege"
+  },
+  {
+   "id": "lynce",
+   "name": "Lynce Hightower",
+   "present": false,
+   "role": "seconde épouse de Jorah"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "a consenti à un échange de captifs"
+  },
+  {
+   "id": "aegon-iv",
+   "name": "Aegon IV",
+   "present": false,
+   "role": "ancien roi qui légitima ses bâtards"
+  },
+  {
+   "id": "barristan-selmy",
+   "name": "ser Barristan Selmy",
+   "present": false,
+   "role": "ancien lord commandant de la Garde royale"
+  },
+  {
+   "id": "boros",
+   "name": "ser Boros Blount",
+   "present": false,
+   "role": "chevalier dépouillé du manteau blanc"
+  },
+  {
+   "id": "jaime-lannister",
+   "name": "le Régicide",
+   "present": false,
+   "role": "libéré par Catelyn"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": false,
+   "role": "chargée de ramener les filles de Catelyn"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Elle chevauche avec l'armée de Robb ; elle a persuadé Robb de laisser Jeyne à Vivesaigues, pour ne pas froisser lord Walder.",
+   "quote": "C'était sur ses instances à elle que Jeyne restait à Vivesaigues"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "trait",
+   "text": "Elle regrette sa vivacité envers Edmure et songe qu'elle fut jadis déçue de voir Eddard Stark, moins avenant que son frère Brandon.",
+   "quote": "Je me suis toujours montrée trop sévère à l'endroit d'Edmure"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Elle se sent seule, déplore la perte de ses fils et filles, et compte sur Brienne pour lui ramener ses filles.",
+   "quote": "Ramenez-moi mes filles, Brienne."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Elle s'oppose à ce que Robb désigne Jon héritier ; Robb la tient pour injuste lorsqu'elle compare Jon à Theon.",
+   "quote": "Je ne puis, dit-elle."
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "événement",
+   "text": "Robb décide qu'elle ira vivre à Salvemer sous la garde de lord Mallister après le mariage ; elle y voit une captivité.",
+   "quote": "Une prisonnière, voilà ce que vous voudriez faire de moi"
+  },
+  {
+   "subject": "catelyn-stark",
+   "type": "statut",
+   "text": "Elle a déjà campé à Vieilles-Pierres enfant avec son père, avec Petyr, et joué à être Jenny avec des fleurs dans les cheveux.",
+   "quote": "Elle avait joué à être Jenny, ce jour-là"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il a créé pour le Silure la dignité de gouverneur des Marches du Midi, afin qu'il tienne le Trident.",
+   "quote": "Robb était allé jusqu'à créer spécialement pour lui la dignité de gouverneur des Marches du Midi."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "relation",
+   "text": "Il s'est tendu avec sa mère après leur dispute, évite sa compagnie et dort peu.",
+   "quote": "Robb fut partout et nulle part"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "trait",
+   "text": "Il est têtu, a un loup-garou toujours proche, et se montre fin stratège ; il garde ses desseins pour lui.",
+   "quote": "Un roi sage garde ses desseins pour soi"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il confie à Catelyn qu'il veut désigner Jon comme héritier, jugeant Sansa et son mari Tyrion indignes et Arya morte.",
+   "quote": "Jon est l'unique frère qui me demeure."
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il considère Bran et Rickon comme morts et Arya comme perdue, et dit que Sansa serait tuée sitôt un enfant né de Tyrion.",
+   "quote": "Arya nous a quittés, comme Bran et Rickon"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il expose son plan contre Moat Cailin : trois corps d'armée, dont un invisible qui passera par le Neck avec les guides d'Howland Reed ; l'assaut aura lieu le jour de l'An du nouveau siècle.",
+   "quote": "Nous tomberons sur Moat Cailin par trois côtés le jour de l'An du nouveau siècle"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il envoie Maege et Galbart par bateau jusqu'à Griseaux porter des lettres, certaines falsifiées, à ses vassaux et à Howland Reed.",
+   "quote": "chacun des ordres qu'elles contiendront sera falsifié"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "événement",
+   "text": "Il fait apposer aux nobles leurs sceaux sur un document relatif à sa succession.",
+   "quote": "d'apposer vos sceaux sur le document que voici"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "statut",
+   "text": "Il dit avoir envoyé ser Rolph à la Dent d'Or avec Martyn Lannister en échange de captifs ; lord Tywin a consenti.",
+   "quote": "le jour où était arrivé le consentement de lord Tywin à un échange de captifs"
+  },
+  {
+   "subject": "edmure",
+   "type": "relation",
+   "text": "Il craint que les filles de lord Walder soient laides et se vexe des remarques de Catelyn.",
+   "quote": "Vous ne pensez quand même pas que toutes les filles de lord Walder ont la même binette que lui"
+  },
+  {
+   "subject": "edmure",
+   "type": "trait",
+   "text": "Il plaisante à demi sur son anxiété à l'idée de se marier, comparant son état à celui d'avant une bataille.",
+   "quote": "À peu près comme au Moulin-de-pierre juste avant que ne retentissent les cors"
+  },
+  {
+   "subject": "lothar-frey",
+   "type": "trait",
+   "text": "Boiteux jovial, il décrit la joie de Roslin à devenir lady Tully.",
+   "quote": "lady Roslin Tully"
+  },
+  {
+   "subject": "raynald-westerling",
+   "type": "statut",
+   "text": "Seul des six Ouestrelin à rester auprès de Robb, porte-bannière royal et beau-frère de Robb.",
+   "quote": "son beau-frère et porte-bannière royal"
+  },
+  {
+   "subject": "rolph-lepicier",
+   "type": "événement",
+   "text": "Robb l'a envoyé remettre Martyn Lannister à la Dent d'Or.",
+   "quote": "remettre à la Dent d'Or le petit Martyn Lannister"
+  },
+  {
+   "subject": "jeyne-westerling",
+   "type": "statut",
+   "text": "Reine de Robb, laissée à Vivesaigues avec une escorte et placée sous la garde du Silure ; elle supplie Robb de l'emmener.",
+   "quote": "venue le conjurer de l'emmener"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "statut",
+   "text": "Gouverneur des Marches du Midi, il garde Vivesaigues et le Trident auprès de la reine Jeyne.",
+   "quote": "avec le Silure pour la protéger"
+  },
+  {
+   "subject": "lord-omble",
+   "type": "statut",
+   "text": "Il commande l'avant-garde de l'armée et lors du plan mènera l'assaut de Moat Cailin.",
+   "quote": "Le Lard-Jon menait l'avant-garde."
+  },
+  {
+   "subject": "galbart-glover",
+   "type": "statut",
+   "text": "Il succède au Silure à la tête des éclaireurs et patrouilles ; il échappe à la noyade en tentant de franchir la Bleufurque.",
+   "quote": "Glover n'avait dû lui-même son salut qu'à l'escalade d'un rocher"
+  },
+  {
+   "subject": "galbart-glover",
+   "type": "événement",
+   "text": "Il doit remonter le Neck en bateau jusqu'à Griseaux avec Maege.",
+   "quote": "Lady Maege montera l'un d'eux, Galbart l'autre."
+  },
+  {
+   "subject": "maege-mormont",
+   "type": "trait",
+   "text": "Courtaude, trapue, vêtue de maille avec l'ours noir de sa maison, elle se dit habituée à se défendre sur l'île aux Ours.",
+   "quote": "Il a bien fallu que nous le soyons."
+  },
+  {
+   "subject": "maege-mormont",
+   "type": "statut",
+   "text": "Elle est la tante de Jorah, qui avait ramené Lynce Hightower d'un tournoi.",
+   "quote": "Mon neveu Jorah nous en avait ramené une"
+  },
+  {
+   "subject": "dacey-mormont",
+   "type": "trait",
+   "text": "Grande et svelte, guerrière, elle a combattu à chaque bataille de Robb.",
+   "quote": "Chaque bataille m'a vue combattre aux côtés du Jeune Loup"
+  },
+  {
+   "subject": "dacey-mormont",
+   "type": "trait",
+   "text": "Elle adore la sculpture d'une femme couverte d'une peau d'ours qui orne leur porte.",
+   "quote": "une femme couverte d'une peau d'ours"
+  },
+  {
+   "subject": "lynce",
+   "type": "statut",
+   "text": "Seconde épouse de Jorah, jeune, très belle, malheureuse dans le Nord, Hightower de Villevieille.",
+   "quote": "pour une Hightower de Villevieille, le Nord n'était pas vivable"
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "trait",
+   "text": "Sire de Salvemer, bel homme grand et mince, aux cheveux mêlés de blanc et aux yeux gris-bleu.",
+   "quote": "ardentes prunelles gris-bleu"
+  },
+  {
+   "subject": "jason-mallister",
+   "type": "statut",
+   "text": "Il dispose d'une demi-douzaine de boutres et de deux galères de combat, et accueillera Catelyn à Salvemer.",
+   "quote": "Une demi-douzaine de boutres et deux galères de combat."
+  },
+  {
+   "subject": "capitaine-du-myraham",
+   "type": "trait",
+   "text": "Capitaine miteux de Villevieille, nerveux, au langage populaire, retenu six mois à Lordsport.",
+   "quote": "Les Fer-nés m'ont retenu là-bas plus d'une demi-année"
+  },
+  {
+   "subject": "capitaine-du-myraham",
+   "type": "événement",
+   "text": "Il rapporte la mort de Balon Greyjoy et le retour d'Euron sur le trône de Grès.",
+   "quote": "il est allé droit dans Pyk poser son cul sur le trône de Grès"
+  },
+  {
+   "subject": "balon-greyjoy",
+   "type": "rumeur",
+   "text": "Selon un capitaine marchand, il est mort dans une tempête, son pont de pierre s'étant brisé sous le vent, et son corps fut rejeté par la mer deux jours plus tard.",
+   "quote": "le vieux roi Balon traversait un de ces machins qu'ils ont comme ponts"
+  },
+  {
+   "subject": "euron-greyjoy",
+   "type": "rumeur",
+   "text": "Selon le capitaine, Euron le Choucas est revenu à Lordsport avec des voiles noires, une coque rouge et un équipage de muets, a pris le trône de Grès et noyé lord Botley qui s'y opposait.",
+   "quote": "Des voiles noires, une coque rouge et un équipage de muets."
+  },
+  {
+   "subject": "victarion-greyjoy",
+   "type": "statut",
+   "text": "Il commande la flotte de Fer et se trouve à Moat Cailin avec le noyau des forces Greyjoy.",
+   "quote": "c'est Victarion qui commande la flotte de Fer"
+  },
+  {
+   "subject": "asha",
+   "type": "statut",
+   "text": "Elle tient Motte-la-Forêt ainsi que la femme et l'enfant de Robett, selon Galbart.",
+   "quote": "Qui tient Motte-la-Forêt, la garce, et la femme et l'enfant de Robett."
+  },
+  {
+   "subject": "tristifer-iv",
+   "type": "trait",
+   "text": "Roi des Rivières et des Collines, surnommé la Masse de Justice, il livra cent batailles et en gagna quatre-vingt-dix-neuf selon les chanteurs ; mort contre sept rois andals.",
+   "quote": "La Masse de Justice, on le surnommait."
+  },
+  {
+   "subject": "tristifer-iv",
+   "type": "statut",
+   "text": "Son héritier Tristifer V lui a failli ; avec lui s'éteignit la maison d'Alluve.",
+   "quote": "Avec Tristifer V s'éteignit la maison d'Alluve"
+  },
+  {
+   "subject": "jon-snow",
+   "type": "statut",
+   "text": "Frère de la Garde de Nuit sous serment de ne prendre ni femme ni terres ; Catelyn le tient pour un Snow, non un Stark.",
+   "quote": "Un Snow n'est pas un Stark."
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "statut",
+   "text": "Selon Robb, elle est l'héritière légale de Winterfell et son mari est Tyrion Lannister.",
+   "quote": "À elle et à son seigneur de mari."
+  },
+  {
+   "subject": "theon-greyjoy",
+   "type": "événement",
+   "text": "Catelyn mentionne qu'il ne devait jamais toucher à Bran et Rickon, ce qu'il a pourtant fait.",
+   "quote": "Comme jamais Theon Greyjoy ne devait toucher à Bran et Rickon ?"
+  },
+  {
+   "subject": "howland-reed",
+   "type": "statut",
+   "text": "Seigneur des paludiers du Neck, dont Robb estime le mérite et dont il attend des guides.",
+   "quote": "Mon père prisait on ne peut plus le mérite d'Howland Reed."
+  },
+  {
+   "subject": "marq-piper",
+   "type": "trait",
+   "text": "Il plaisante grossièrement sur les filles de Walder pour se moquer d'Edmure.",
+   "quote": "pour quelle raison cette vieille canaille te donnerait-il une des mignonnes"
+  },
+  {
+   "subject": "walder-frey",
+   "type": "trait",
+   "text": "Irascible, soupçonneux, rancunier, d'après Catelyn ; Robb craint qu'il prenne leur retard pour un affront.",
+   "quote": "Il a la mémoire longue et la langue acérée"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Il doit servir d'arrière-garde dans le plan de Robb.",
+   "quote": "Je confierai l'arrière-garde à Roose Bolton"
+  },
+  {
+   "subject": "aegon-iv",
+   "type": "trait",
+   "text": "Il légitima tous ses bâtards sur son lit de mort, ce qui causa des guerres.",
+   "quote": "Aegon IV légitima tous ses bâtards sur son lit de mort."
+  }
+ ],
+ "houses": [
+  {
+   "id": "mormont",
+   "fact": "Armes : un ours noir ; la sculpture de leur porte est une femme couverte d'une peau d'ours.",
+   "quote": "l'ours noir de la maison Mormont",
+   "seat": "ile-aux-ours"
+  },
+  {
+   "id": "alluve",
+   "fact": "Maison qui régna sur le Conflans pendant un millier d'années avant les Andals ; éteinte avec Tristifer V.",
+   "quote": "qui régnait sur le Conflans depuis un millier d'années lorsque survinrent les Andals"
+  },
+  {
+   "id": "mallister",
+   "fact": "Lord Jason Mallister tient Salvemer.",
+   "quote": "le sire de Salvemer",
+   "seat": "salvemer"
+  }
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [],
+ "identity_links": []
+}

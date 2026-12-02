@@ -1,0 +1,697 @@
+{
+ "id": "B3C43",
+ "book": 3,
+ "chapter": 43,
+ "pov": "Arya",
+ "pov_label": "Arya",
+ "summary_short": "Arya retrouve Noblecœur, où une vieille naine annonce des morts et des noces aux Jumeaux. Elle apprend de l'écuyer de la bande qui il est, puis une vision de Thoros annonce l'attaque de Vivesaigues. Elle s'enfuit sous l'orage et tombe aux mains de Sandor Clegane.",
+ "summary": "La bande de lord Béric campe au sommet de Noblecœur, où Thoros raconte comment il est devenu prêtre rouge. Pendant la nuit, une vieille naine aux yeux rouges vient réclamer du vin et une chanson contre des nouvelles. Elle annonce la mort d'un roi et de lord Hoster Tully, puis refuse l'espoir d'Arya et lui dit de chercher sa mère aux Jumeaux, où va avoir lieu un mariage. Le lendemain, sous la pluie, Arya parle avec Ned, l'écuyer de lord Béric, qui se révèle être Edric Dayne et le frère de lait de Jon Snow, dont la nourrice s'appelait Wylla. Il évoque aussi la tante Ashara, que d'autres disent liée à Eddard Stark, ce qui met Arya en colère ; Gendry et Harwin interviennent. La bande s'abrite dans un village incendié jadis par lord Hoster. Là, Thoros voit dans les flammes une mer de Lannister autour de Vivesaigues et prédit un siège proche. Lord Béric décide de gagner La Glandée pour s'informer avant d'agir. Arya, hors d'elle, s'enfuit sous l'orage et est rattrapée par Sandor Clegane, qui l'emporte de force.",
+ "locations": [
+  {
+   "place_id": "noblecoeur",
+   "name": "Noblecœur",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "C'était à Noblecœur que les ramenaient finalement leurs courses."
+  },
+  {
+   "place_id": "village-incendie-par-hoster-tully",
+   "name": "un village abandonné au nord de Noblecœur",
+   "role": "principal",
+   "precision": "zone",
+   "quote": "Le village se trouvait tout juste où Coche avait garanti qu'on le trouverait."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "Nous l'emmenons à Vivesaigues, auprès de sa mère."
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "Les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "allez la chercher aux Jumeaux, plutôt"
+  },
+  {
+   "place_id": "la-glandee",
+   "name": "La Glandée",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "La Glandée n'est pas loin."
+  },
+  {
+   "place_id": "meteores",
+   "name": "Les Météores",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "le sire des Météores"
+  },
+  {
+   "place_id": "lestival",
+   "name": "Lestival",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "La douleur, à Lestival, j'en ai eu mon soûl"
+  },
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Elle a rencontré votre père et ses frères à Harrenhal"
+  },
+  {
+   "place_id": "gue-cabot",
+   "name": "Gué-Cabot",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Je me trouvais au Gué-Cabot."
+  },
+  {
+   "place_id": "porte-sanglante",
+   "name": "La Porte Sanglante",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "à la Porte Sanglante, avec rien que ma harpe"
+  },
+  {
+   "place_id": "pierremoutier",
+   "name": "Pierremoûtier",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "retourner à Pierremoûtier sonner les stupides cloches de cette fille"
+  },
+  {
+   "place_id": "port-real",
+   "name": "Port-Réal",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "finit-on par m'expédier à Port-Réal"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "en haut de leur Castral Roc"
+  },
+  {
+   "place_id": "les-eyrie",
+   "name": "Les Eyrié",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Je n'ai pas remis les pieds aux Eyrié depuis"
+  },
+  {
+   "place_id": "tour-sabrecaux",
+   "name": "la Sabrecaux",
+   "role": "souvenir",
+   "precision": "exacte",
+   "note": "tour d'où Ashara se serait jetée dans la mer",
+   "quote": "du haut de la Sabrecaux"
+  }
+ ],
+ "movement": {
+  "character": "arya-stark",
+  "from": "noblecoeur",
+  "to": "village-incendie-par-hoster-tully",
+  "note": "La bande descend de Noblecœur et chevauche une demi-journée vers le nord sous la pluie."
+ },
+ "characters": [
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": true,
+   "role": "POV, prisonnière-otage de la bande"
+  },
+  {
+   "id": "beric",
+   "name": "lord Béric",
+   "present": true,
+   "role": "chef de la bande, seigneur la Foudre"
+  },
+  {
+   "id": "thoros-de-myr",
+   "name": "Thoros de Myr",
+   "present": true,
+   "role": "prêtre rouge"
+  },
+  {
+   "id": "lim-limonbure",
+   "name": "Lim Limonbure",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "tom-sept-cordes",
+   "name": "Tom Sept-cordes",
+   "present": true,
+   "role": "chanteur de la bande"
+  },
+  {
+   "id": "gendry",
+   "name": "Gendry",
+   "present": true,
+   "role": "apprenti armurier compagnon d'Arya"
+  },
+  {
+   "id": "ned-l-ecuyer",
+   "name": "Ned",
+   "present": true,
+   "role": "écuyer de lord Béric, se révèle Edric Dayne"
+  },
+  {
+   "id": "anguy",
+   "name": "Anguy l'Archer",
+   "present": true,
+   "role": "archer de la bande"
+  },
+  {
+   "id": "harwin",
+   "name": "Harwin",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "coche",
+   "name": "Coche",
+   "present": true,
+   "role": "archer, natif de la région"
+  },
+  {
+   "id": "merrit-de-lunebourg",
+   "name": "Merrit de Lunebourg",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "watty-le-meunier",
+   "name": "Watty le Meunier",
+   "present": true,
+   "role": "archer de la bande, malade"
+  },
+  {
+   "id": "mudge",
+   "name": "Mudge",
+   "present": true,
+   "role": "membre de la bande, malade"
+  },
+  {
+   "id": "jack-bonne-chance",
+   "name": "Jack-bonne-chance",
+   "present": true,
+   "role": "membre de la bande"
+  },
+  {
+   "id": "vieille-femme-blanche",
+   "name": "la naine",
+   "present": true,
+   "role": "vieille naine aux yeux rouges, visiteuse de Noblecœur"
+  },
+  {
+   "id": "sandor-clegane",
+   "name": "Sandor Clegane",
+   "present": true,
+   "role": "le Limier, rattrape Arya"
+  },
+  {
+   "id": "jon-snow",
+   "name": "Jon Snow",
+   "present": false,
+   "role": "frère bâtard d'Arya, à la Garde de Nuit"
+  },
+  {
+   "id": "wylla",
+   "name": "Wylla",
+   "present": false,
+   "role": "nourrice de Ned, mère de Jon selon lui"
+  },
+  {
+   "id": "ashara-dayne",
+   "name": "lady Ashara Dayne",
+   "present": false,
+   "role": "tante de Ned, morte"
+  },
+  {
+   "id": "arthur-dayne",
+   "name": "ser Arthur Dayne",
+   "present": false,
+   "role": "l'Épée du Matin, mort"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "père d'Arya, mort"
+  },
+  {
+   "id": "catelyn-stark",
+   "name": "Catelyn",
+   "present": false,
+   "role": "mère d'Arya"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "frère d'Arya, roi du Nord"
+  },
+  {
+   "id": "hoster-tully",
+   "name": "lord Hoster Tully",
+   "present": false,
+   "role": "seigneur de Vivesaigues, mort selon la naine"
+  },
+  {
+   "id": "brynden-tully",
+   "name": "ser Brynden Tully",
+   "present": false,
+   "role": "le Silure, oncle de Catelyn"
+  },
+  {
+   "id": "tobho-mott",
+   "name": "Tobho Mott",
+   "present": false,
+   "role": "maître armurier"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "roi défunt"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "ancien roi"
+  },
+  {
+   "id": "kevan-lannister",
+   "name": "Kevan Lannister",
+   "present": false,
+   "role": "tombé de cheval lors d'une mêlée"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "sœur d'Arya"
+  },
+  {
+   "id": "loras-tyrell",
+   "name": "ser Loras Tyrell",
+   "present": false,
+   "role": "a donné une rose à Sansa"
+  },
+  {
+   "id": "jeyne-poole",
+   "name": "Jeyne Poole",
+   "present": false,
+   "role": "amie de Sansa"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "ser Gregor Clegane",
+   "present": false,
+   "role": "la Montagne"
+  },
+  {
+   "id": "polliver",
+   "name": "Polliver",
+   "present": false,
+   "role": "homme de ser Gregor"
+  },
+  {
+   "id": "dunsen",
+   "name": "Dunsen",
+   "present": false,
+   "role": "homme de ser Gregor"
+  },
+  {
+   "id": "raff-tout-miel",
+   "name": "Raff Tout-miel",
+   "present": false,
+   "role": "homme de ser Gregor"
+  },
+  {
+   "id": "titilleur",
+   "name": "Titilleur",
+   "present": false,
+   "role": "homme de ser Gregor"
+  },
+  {
+   "id": "brandon-stark",
+   "name": "Brandon Stark",
+   "present": false,
+   "role": "frère aîné d'Eddard, mort"
+  },
+  {
+   "id": "lysa",
+   "name": "Lysa",
+   "present": false,
+   "role": "sœur de Catelyn"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle est toujours captive de la bande de lord Béric, qui doit la mener à Vivesaigues, et elle désire retrouver sa mère et Robb.",
+   "quote": "Nous l'emmenons à Vivesaigues, auprès de sa mère."
+  },
+  {
+   "subject": "arya-stark",
+   "type": "trait",
+   "text": "Elle regrette de n'avoir pas su qui était Ned, s'excuse auprès de lui, mais s'indigne qu'on prétende que son père a aimé une autre femme.",
+   "quote": "Mon père avait de l'honneur"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle apprend que Jon a une mère nommée Wylla et décide de s'en souvenir pour le lui dire.",
+   "quote": "Il fallait à tout prix qu'elle se rappelle, Wylla"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "événement",
+   "text": "Elle s'enfuit de l'abri, hors d'elle d'apprendre que Vivesaigues va être attaqué, et est capturée par Sandor Clegane.",
+   "quote": "Il n'eut besoin que d'une main pour l'arracher de terre"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "statut",
+   "text": "Elle dit avoir tué un garçon à huit ans et se rappelle ses morts, du garçon d'écurie aux hommes de ser Amory.",
+   "quote": "J'en avais huit quand j'ai tué un gars"
+  },
+  {
+   "subject": "arya-stark",
+   "type": "relation",
+   "text": "Elle pense qu'elle se serait mieux débrouillée sans Gendry et Tourte-chaude, et que la bande n'a jamais été sa meute.",
+   "quote": "Ils n'ont jamais été ma meute."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "trait",
+   "text": "Dernier-né de huit, il fut confié au Temple Rouge par son père, avait le don des langues et voyait des choses dans les flammes.",
+   "quote": "Comme j'étais le dernier-né de huit, mon père me fourgua au Temple Rouge"
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "statut",
+   "text": "Envoyé à Port-Réal pour convertir le roi Aerys, il fut en revanche apprécié du roi Robert, qui riait de ses mêlées à l'épée de feu.",
+   "quote": "En revanche, le roi Robert m'avait à la bonne."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "trait",
+   "text": "Il se dit un prêtre médiocre, buveur, que son ancien fournisseur d'épées jugeait mauvais.",
+   "quote": "Je n'étais pas un très saint prêtre."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "événement",
+   "text": "Il voit dans les flammes Vivesaigues entourée d'une mer de Lannister et annonce un siège prochain ; il n'y voit ni Robb ni Catelyn.",
+   "quote": "Les Lannister assiégeront Vivesaigues sous peu."
+  },
+  {
+   "subject": "thoros-de-myr",
+   "type": "relation",
+   "text": "Il appelle lord Béric son ami et le touche avec familiarité.",
+   "quote": "Béric. Doux ami."
+  },
+  {
+   "subject": "beric",
+   "type": "trait",
+   "text": "Il dit que le feu consume tout et qu'il ne reste rien ensuite ; il s'adresse à Thoros d'un ton qui le fait taire, et mentionne le chiffre six.",
+   "quote": "Six fois, Thoros ? Six fois, c'est trop."
+  },
+  {
+   "subject": "beric",
+   "type": "statut",
+   "text": "Il refuse d'être capturé vivant, veut connaître l'emplacement des armées avant d'agir et décide de se rendre à La Glandée.",
+   "quote": "Je n'entends pas me laisser capturer"
+  },
+  {
+   "subject": "beric",
+   "type": "relation",
+   "text": "Il est fiancé à la tante de Ned, lady Allyria selon lui, et avait pris Ned pour page à ses fiançailles.",
+   "quote": "Il m'a pris pour page lorsqu'il s'est fiancé avec ma tante."
+  },
+  {
+   "subject": "beric",
+   "type": "événement",
+   "text": "Au Gué-Cabot, il est tombé dans la rivière avec une lance au travers du corps ; Ned l'a tiré de l'eau.",
+   "quote": "Comme il avait une lance au travers du corps"
+  },
+  {
+   "subject": "lim-limonbure",
+   "type": "trait",
+   "text": "Il porte un grand manteau jaune, a le nez cassé, et se méfie d'Arya ; il voudrait la livrer à Vivesaigues pour l'or.",
+   "quote": "on sera putain débarrassés d'elle une fois pour toutes"
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "trait",
+   "text": "Il chante la chanson de Jenny pour la naine, a un souvenir amer des Tully et de la Porte Sanglante, et ne chantera plus Le Roi sans vaillance.",
+   "quote": "jamais plus je ne chanterai Le Roi sans vaillance"
+  },
+  {
+   "subject": "tom-sept-cordes",
+   "type": "événement",
+   "text": "Lysa Tully l'avait lancé sur la grand-route ; il fut dépouillé de tout avant d'arriver à la Porte Sanglante.",
+   "quote": "C'est leur Lysa qui m'avait lancé sur la grand-route"
+  },
+  {
+   "subject": "ned-l-ecuyer",
+   "type": "trait",
+   "text": "Il a douze ans, de grands yeux d'un bleu presque violet et des cheveux blond cendré ; il est timide, poli et aimable avec Arya.",
+   "quote": "Je n'ai que douze ans."
+  },
+  {
+   "subject": "ned-l-ecuyer",
+   "type": "statut",
+   "text": "Écuyer de lord Béric depuis dix ans, page depuis sept ; il se dit sire des Météores et neveu de ser Arthur Dayne.",
+   "quote": "Je suis Edric Dayne"
+  },
+  {
+   "subject": "ned-l-ecuyer",
+   "type": "relation",
+   "text": "Il est le frère de lait de Jon Snow, tous deux nourris par Wylla, la nourrice de Ned.",
+   "quote": "Il est mon frère de lait."
+  },
+  {
+   "subject": "ned-l-ecuyer",
+   "type": "rumeur",
+   "text": "Selon Ned, qui tient cela de sa tante Allyria, Eddard Stark et lady Ashara Dayne s'étaient épris à Harrenhal.",
+   "quote": "votre père et lady Ashara s'étaient épris l'un de l'autre"
+  },
+  {
+   "subject": "ned-l-ecuyer",
+   "type": "événement",
+   "text": "Il a vu Eddard Stark au tournoi de la Main et Sansa y reçut une rose de ser Loras.",
+   "quote": "Ser Loras Tyrell lui donna une rose."
+  },
+  {
+   "subject": "ned-l-ecuyer",
+   "type": "statut",
+   "text": "Il est malade de froid sous la pluie, avec la fièvre.",
+   "quote": "oscillait entre grelotte et fébrilité"
+  },
+  {
+   "subject": "wylla",
+   "type": "statut",
+   "text": "Selon Ned, elle est la mère de Jon Snow et fut sa nourrice, au service de sa maison bien avant sa naissance.",
+   "quote": "La mère de Jon Snow."
+  },
+  {
+   "subject": "ashara-dayne",
+   "type": "statut",
+   "text": "Elle est morte en se jetant dans la mer du haut de la Sabrecaux, avant la naissance de Ned, le cœur brisé.",
+   "quote": "Elle avait le cœur brisé."
+  },
+  {
+   "subject": "ashara-dayne",
+   "type": "trait",
+   "text": "Elle est la sœur du père de Ned et de ser Arthur Dayne ; elle a rencontré Eddard Stark et ses frères à Harrenhal l'année du printemps fallacieux.",
+   "quote": "Lady Ashara était ma tante."
+  },
+  {
+   "subject": "arthur-dayne",
+   "type": "statut",
+   "text": "Surnommé l'Épée du Matin, frère cadet du père de Ned, mort avant sa sœur.",
+   "quote": "Mon père était le frère aîné de ser Arthur."
+  },
+  {
+   "subject": "gendry",
+   "type": "trait",
+   "text": "Il ignore le nom de son père, que sa mère lui reprochait en lui disant qu'il lui apprendrait à vivre ; il est sceptique envers Thoros.",
+   "quote": "Je sais même pas le nom de mon père."
+  },
+  {
+   "subject": "gendry",
+   "type": "relation",
+   "text": "Il n'aime pas Ned et se montre hostile envers les nobles ; il provoque Arya sur son père et reçoit une pomme sur la pommette.",
+   "quote": "Quel genre t'es de gente dame pour lancer comme ça des pommes à la tête des gens ?"
+  },
+  {
+   "subject": "gendry",
+   "type": "statut",
+   "text": "Il a été apprenti chez maître Tobho Mott, rue de l'Acier.",
+   "quote": "J'étais placé en apprentissage chez le maître armurier Tobho Mott, rue de l'Acier."
+  },
+  {
+   "subject": "tobho-mott",
+   "type": "statut",
+   "text": "Armurier à Port-Réal qui vendait ses épées à Thoros deux fois leur prix.",
+   "quote": "C'est à lui que vous achetiez vos épées."
+  },
+  {
+   "subject": "harwin",
+   "type": "trait",
+   "text": "Il a entendu l'histoire d'Ashara à Winterfell dans sa jeunesse ; il la juge sans fondement, et estime qu'elle ne déshonorerait pas Eddard, qui n'était alors engagé envers personne.",
+   "quote": "Je la crois dépourvue du moindre fondement."
+  },
+  {
+   "subject": "harwin",
+   "type": "événement",
+   "text": "Il court après Arya, la ramène à la bande et lui demande de ne pas parler de cette histoire à sa mère.",
+   "quote": "n'en touchez mot à votre mère quand nous atteindrons Vivesaigues"
+  },
+  {
+   "subject": "coche",
+   "type": "statut",
+   "text": "Il est né près du village abandonné et connaît son histoire.",
+   "quote": "Coche était né dans le coin."
+  },
+  {
+   "subject": "anguy",
+   "type": "trait",
+   "text": "Il est marchien et sourit en disant que les Dorniens sont célèbres pour leurs mensonges.",
+   "quote": "Ils sont célèbres pour cela."
+  },
+  {
+   "subject": "watty-le-meunier",
+   "type": "statut",
+   "text": "Il est malade et vomit son déjeuner.",
+   "quote": "Watty ne put garder son déjeuner"
+  },
+  {
+   "subject": "vieille-femme-blanche",
+   "type": "trait",
+   "text": "Naine aux cheveux blancs qui n'a plus qu'une dent, aux yeux rouges, appuyée sur une canne crochue, qui dit hanter la colline et avoir souffert à Lestival.",
+   "quote": "Il ne lui restait qu'une seule dent."
+  },
+  {
+   "subject": "vieille-femme-blanche",
+   "type": "événement",
+   "text": "Elle annonce la mort d'un roi et celle de lord Hoster Tully, dit que le silure tient les rivières, et que des noces auront lieu aux Jumeaux.",
+   "quote": "Le silure tient les rivières, à présent."
+  },
+  {
+   "subject": "vieille-femme-blanche",
+   "type": "relation",
+   "text": "Elle reconnaît Arya et la rejette avec terreur ; lord Béric la paie avec une gourde de vin et une chanson de Tom.",
+   "quote": "Tu peux pas te cacher de moi, petite."
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "événement",
+   "text": "Il rattrape Arya sous la pluie et l'emmène de force vers sa monture.",
+   "quote": "À moi que tu reviens"
+  },
+  {
+   "subject": "sandor-clegane",
+   "type": "trait",
+   "text": "Il a un rire grinçant comme du fer sous la pierre et arbore les trois chiens noirs sur champ jaune, comme son frère.",
+   "quote": "Le rire de Sandor Clegane était aussi grinçant que le fer sous la pierre."
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "événement",
+   "text": "Après avoir rallié Robert, il a attaqué et incendié le village de lord Bonru, fidèle au roi, et fait la paix avec son fils après le Trident.",
+   "quote": "lord Tully lui fondit dessus, fer et torche au poing"
+  },
+  {
+   "subject": "hoster-tully",
+   "type": "rumeur",
+   "text": "Selon la naine, il est mort.",
+   "quote": "lord Hoster Tully, il est mort aussi"
+  },
+  {
+   "subject": "brynden-tully",
+   "type": "relation",
+   "text": "Frère du grand-père d'Arya, il serait capable de reconnaître sa petite-nièce ; Arya ne l'a jamais vu.",
+   "quote": "Ser Brynden Tully, qu'on appelle aussi le Silure ?"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "statut",
+   "text": "Arya compte parmi ses hommes Polliver, Dunsen, Raff Tout-miel et Titilleur, qu'elle souhaite voir pendus.",
+   "quote": "appartenaient à ser Gregor Clegane"
+  },
+  {
+   "subject": "kevan-lannister",
+   "type": "événement",
+   "text": "Son cheval l'a jeté à terre lors d'une mêlée où Thoros portait une épée de feu.",
+   "quote": "le cheval de Kevan Lannister se cabra"
+  },
+  {
+   "subject": "robert-baratheon",
+   "type": "trait",
+   "text": "Il a ri à en risquer l'apoplexie devant la chute de Kevan Lannister.",
+   "quote": "Sa Majesté fut prise d'un tel fou rire"
+  },
+  {
+   "subject": "robb-stark",
+   "type": "rumeur",
+   "text": "Selon Thoros, il est peut-être parti de Vivesaigues avec Catelyn, vers les Jumeaux.",
+   "quote": "Ton frère est peut-être parti"
+  }
+ ],
+ "houses": [
+  {
+   "id": "clegane",
+   "fact": "Les armes sont trois chiens noirs sur champ jaune, portées par Sandor et par ser Gregor.",
+   "quote": "trois chiens noirs sur champ jaune"
+  },
+  {
+   "id": "tully",
+   "fact": "Selon Tom, les Tully sont des aigres soupçonneux qui ne portent pas chance.",
+   "quote": "Ces Tully n'étant qu'une clique d'aigres soupçonneux"
+  },
+  {
+   "id": "dayne",
+   "fact": "Maison dont le seigneur est Edric Dayne, sire des Météores.",
+   "quote": "le sire des Météores",
+   "seat": "meteores"
+  }
+ ],
+ "control": [],
+ "omens": [
+  {
+   "text": "La naine rêve d'un loup hurlant sous la pluie, de tambours, de cors et de clochettes, d'une fille aux serpents violets et d'une fille tuant un géant dans un château de neige.",
+   "quote": "J'ai rêvé d'un loup qui hurlait sous la pluie"
+  },
+  {
+   "text": "La naine parle d'un roi mort, de lord Hoster mort, et d'une chèvre sur le trône face à un énorme chien.",
+   "quote": "la chèvre trône toute seule, fiévreuse"
+  },
+  {
+   "text": "Thoros voit Vivesaigues comme une île au milieu d'une mer de feu faite de lions.",
+   "quote": "Telle une île au milieu d'une mer de feu."
+  }
+ ],
+ "reader_inferences": [],
+ "identity_links": [
+  {
+   "from": "ned-l-ecuyer",
+   "to": "edric-dayne",
+   "text": "L'écuyer Ned de lord Béric se nomme Edric Dayne, sire des Météores.",
+   "quote": "Je suis Edric Dayne"
+  }
+ ]
+}

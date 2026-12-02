@@ -2210,5 +2210,159 @@
   "r": 0.02,
   "region": "terres-couronne",
   "kind": "edifice"
+ },
+ "colline-creuse": {
+  "name": "La colline creuse",
+  "map": "Hollow Hill",
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "pince-isle": {
+  "name": "Pince-Isle",
+  "lonlat": [
+   23.6,
+   7.5
+  ],
+  "r": 0.4,
+  "region": "terres-couronne",
+  "kind": "chateau"
+ },
+ "bains-d-harrenhal": {
+  "name": "Les bains d'Harrenhal",
+  "lonlat": [
+   16.9,
+   8.38
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "rive-sud-de-la-nera": {
+  "name": "La route Royale au sud de la Néra",
+  "lonlat": [
+   19.0,
+   3.5
+  ],
+  "r": 0.3,
+  "region": "terres-couronne",
+  "kind": "zone"
+ },
+ "septistere-des-freres-bruns": {
+  "name": "Le septistère des frères bruns",
+  "lonlat": [
+   14.0,
+   6.9
+  ],
+  "r": 0.6,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "havrenoir": {
+  "name": "Havrenoir",
+  "map": "Blackhaven",
+  "region": "terres-orage",
+  "kind": "chateau"
+ },
+ "fortin-du-lac-neufdon": {
+  "name": "Reine-Couronne, fortin du lac (Neufdon)",
+  "lonlat": [
+   14.8,
+   30.0
+  ],
+  "r": 0.6,
+  "region": "nouveau-don",
+  "kind": "chateau"
+ },
+ "griposte": {
+  "name": "Griposte",
+  "lonlat": [
+   14.4,
+   35.05
+  ],
+  "r": 0.2,
+  "region": "don-brandon",
+  "kind": "chateau"
+ },
+ "yunkai": {
+  "name": "Yunkaï",
+  "map": "Yunkai",
+  "region": "essos",
+  "kind": "ville"
+ },
+ "camp-devant-yunkai": {
+  "name": "Le camp devant Yunkaï",
+  "lonlat": [
+   65.6,
+   -11.9
+  ],
+  "r": 0.4,
+  "region": "essos",
+  "kind": "zone"
+ },
+ "village-incendie-par-hoster-tully": {
+  "name": "Village abandonné (incendié jadis par Hoster Tully)",
+  "lonlat": [
+   14.6,
+   9.0
+  ],
+  "r": 0.5,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "tour-sabrecaux": {
+  "name": "La Sabrecaux (tour)",
+  "lonlat": [
+   11.4,
+   -8.2
+  ],
+  "r": 0.5,
+  "region": "dorne",
+  "kind": "edifice"
+ },
+ "moulin-abandonne-pres-du-lac-d-harrenhal": {
+  "name": "Moulin abandonné près du lac (Harrenhal)",
+  "lonlat": [
+   16.8,
+   7.9
+  ],
+  "r": 0.2,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "village-incendie-pres-du-lac-d-harrenhal": {
+  "name": "Village incendié près du lac (Harrenhal)",
+  "lonlat": [
+   16.5,
+   7.0
+  ],
+  "r": 0.4,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "camp-dans-les-bois-de-chenes-pres-d-harrenhal": {
+  "name": "Camp sous les chênes (route du sud d'Harrenhal)",
+  "lonlat": [
+   16.2,
+   6.5
+  ],
+  "r": 0.5,
+  "region": "conflans",
+  "kind": "zone"
+ },
+ "fosse-a-l-ours-d-harrenhal": {
+  "name": "Fosse à l'ours d'Harrenhal",
+  "lonlat": [
+   16.9,
+   8.38
+  ],
+  "r": 0.02,
+  "region": "conflans",
+  "kind": "edifice"
+ },
+ "vieilles-pierres": {
+  "name": "Vieilles-Pierres",
+  "map": "Oldstones",
+  "region": "conflans",
+  "kind": "chateau"
  }
 }

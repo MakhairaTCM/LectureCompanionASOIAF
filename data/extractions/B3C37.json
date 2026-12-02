@@ -1,0 +1,659 @@
+{
+ "id": "B3C37",
+ "book": 3,
+ "chapter": 37,
+ "pov": "Jaime",
+ "pov_label": "Jaime",
+ "summary_short": "À Harrenhal, Jaime se baigne avec Brienne et lui raconte comment il a tué le roi Aerys, avant de souper avec Roose Bolton. Bolton lui annonce que Sansa a épousé Tyrion, que Robb s'est marié ailleurs, et qu'il compte renvoyer Jaime à Port-Réal.",
+ "summary": "Jaime, manchot et encore affaibli, est mené aux bains d'Harrenhal où Brienne se lave déjà. Il l'insulte, s'excuse, puis lui raconte comment le roi Aerys avait fait cacher du grégeois dans Port-Réal et comment il a tué son pyromant favori puis le roi, avant de traquer les autres pyromants. Il perd connaissance dans le bain et Brienne l'extirpe de l'eau, puis mestre Qyburn le soigne. Jaime et Brienne, vêtus de neuf, sont conduits au souper de Roose Bolton, qui tient Harrenhal. Bolton lui apprend que le roi Robb s'est marié à une Ouestrelin de Falaise, qu'Edmure Tully doit épouser Roslin Frey, et que les Karstark et Edmure ont mis sa tête à prix. Il explique que Varshé Hèvre, chef des Braves Compaings, lui a tranché la main pour éviter d'être livré à lord Tywin, et il souhaite que Jaime le disculpe auprès de son père. Il promet de le renvoyer à Port-Réal sous l'escorte de Walton, son capitaine. Brienne apprend alors que Sansa a épousé Tyrion, et Bolton laisse entendre que son propre sort reste incertain.",
+ "locations": [
+  {
+   "place_id": "harrenhal",
+   "name": "Harrenhal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "les bains d'Harrenhal étaient encombrés de grandes cuves en pierre"
+  },
+  {
+   "place_id": "bains-d-harrenhal",
+   "name": "les bains d'Harrenhal",
+   "role": "principal",
+   "precision": "exacte",
+   "quote": "les bains d'Harrenhal étaient encombrés de grandes cuves en pierre"
+  },
+  {
+   "place_id": "tour-buche-du-roi",
+   "name": "le Bûcher-du-Roi",
+   "role": "destination",
+   "precision": "exacte",
+   "quote": "au Bûcher-du-Roi, répondit Qyburn"
+  },
+  {
+   "place_id": "donjon-rouge",
+   "name": "le Donjon Rouge",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "alors que m'incombait la défense du Donjon Rouge"
+  },
+  {
+   "place_id": "culpucier",
+   "name": "Culpucier",
+   "role": "souvenir",
+   "precision": "zone",
+   "quote": "les taudis de Culpucier"
+  },
+  {
+   "place_id": "pierremoutier",
+   "name": "Pierremoûtier",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "filèrent sur Pierremoûtier rallier tout ce qu'ils pourraient de griffons"
+  },
+  {
+   "place_id": "trident",
+   "name": "le Trident",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Rhaegar affronta Robert au Trident"
+  },
+  {
+   "place_id": "peyredragon",
+   "name": "Peyredragon",
+   "role": "souvenir",
+   "precision": "exacte",
+   "quote": "Aerys embarqua la reine et le prince Viserys pour Peyredragon"
+  },
+  {
+   "place_id": "castral-roc",
+   "name": "Castral Roc",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Castral Roc ne dépêcha pas un seul corbeau"
+  },
+  {
+   "place_id": "nera",
+   "name": "la Néra",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Savez-vous que mon frère a embrasé la Néra ?"
+  },
+  {
+   "place_id": "les-jumeaux",
+   "name": "les Jumeaux",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "lors de mon séjour aux Jumeaux"
+  },
+  {
+   "place_id": "karhold",
+   "name": "Karhold",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "tous les gens de Karhold qui se trouvaient encore avec moi"
+  },
+  {
+   "place_id": "sombreval",
+   "name": "Sombreval",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Glover et Tallhart ont eu beau se faire tailler en pièces à Sombreval"
+  },
+  {
+   "place_id": "falaise",
+   "name": "Falaise",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "À une Ouestrelin de Falaise."
+  },
+  {
+   "place_id": "vivesaigues",
+   "name": "Vivesaigues",
+   "role": "mentionné",
+   "precision": "exacte",
+   "quote": "Et à Vivesaigues aussi, semble-t-il."
+  }
+ ],
+ "movement": {
+  "character": "jaime-lannister",
+  "from": "bains-d-harrenhal",
+  "to": "tour-buche-du-roi",
+  "note": "Jaime est conduit des bains à un souper chez lord Bolton, que Qyburn situe au Bûcher-du-Roi."
+ },
+ "characters": [
+  {
+   "id": "jaime-lannister",
+   "name": "Jaime",
+   "present": true,
+   "role": "POV, captif à Harrenhal"
+  },
+  {
+   "id": "brienne-de-torth",
+   "name": "Brienne",
+   "present": true,
+   "role": "captive, escorte de Jaime"
+  },
+  {
+   "id": "roose-bolton",
+   "name": "Roose Bolton",
+   "present": true,
+   "role": "sire de Fort-Terreur, tient Harrenhal"
+  },
+  {
+   "id": "qyburn",
+   "name": "Qyburn",
+   "present": true,
+   "role": "ancien mestre qui soigne Jaime"
+  },
+  {
+   "id": "elmar-frey",
+   "name": "Elmar",
+   "present": true,
+   "role": "échanson de Bolton"
+  },
+  {
+   "id": "varshe-hevre",
+   "name": "lord Varshé Hèvre",
+   "present": false,
+   "role": "chef des Braves Compaings, a tranché la main de Jaime"
+  },
+  {
+   "id": "walton-pelote-d-acier",
+   "name": "Walton Jarret-d'acier",
+   "present": false,
+   "role": "capitaine de Bolton, futur escorte"
+  },
+  {
+   "id": "aerys-targaryen",
+   "name": "Aerys",
+   "present": false,
+   "role": "ancien roi tué par Jaime"
+  },
+  {
+   "id": "rossart",
+   "name": "lord Rossart",
+   "present": false,
+   "role": "pyromant favori d'Aerys, tué par Jaime"
+  },
+  {
+   "id": "lord-chelsted",
+   "name": "lord Chelsted",
+   "present": false,
+   "role": "ancienne Main d'Aerys, brûlé vif"
+  },
+  {
+   "id": "belis",
+   "name": "Belis",
+   "present": false,
+   "role": "pyromant tué par Jaime"
+  },
+  {
+   "id": "garigus",
+   "name": "Garigus",
+   "present": false,
+   "role": "pyromant tué par Jaime"
+  },
+  {
+   "id": "lewyn-martell",
+   "name": "Lewyn Martell",
+   "present": false,
+   "role": "chef des Dorniens envoyé par Aerys"
+  },
+  {
+   "id": "rhaegar",
+   "name": "Rhaegar",
+   "present": false,
+   "role": "prince, tué au Trident selon le récit de Jaime"
+  },
+  {
+   "id": "elia-de-dorne",
+   "name": "la princesse Elia",
+   "present": false,
+   "role": "retenue en otage par Aerys"
+  },
+  {
+   "id": "tywin-lannister",
+   "name": "lord Tywin",
+   "present": false,
+   "role": "père de Jaime"
+  },
+  {
+   "id": "mestre-pycelle",
+   "name": "Pycelle",
+   "present": false,
+   "role": "mestre qui a convaincu Aerys d'ouvrir les portes"
+  },
+  {
+   "id": "varys",
+   "name": "Varys",
+   "present": false,
+   "role": "informateur d'Aerys"
+  },
+  {
+   "id": "robert-baratheon",
+   "name": "Robert",
+   "present": false,
+   "role": "ancien roi, défunt"
+  },
+  {
+   "id": "eddard-stark",
+   "name": "Eddard Stark",
+   "present": false,
+   "role": "seigneur de Winterfell, exécuté"
+  },
+  {
+   "id": "cersei-lannister",
+   "name": "Cersei",
+   "present": false,
+   "role": "sœur de Jaime"
+  },
+  {
+   "id": "robb-stark",
+   "name": "Robb",
+   "present": false,
+   "role": "roi du Nord"
+  },
+  {
+   "id": "jeyne-westerling",
+   "name": "Jeyne",
+   "present": false,
+   "role": "nouvelle épouse de Robb selon Bolton"
+  },
+  {
+   "id": "edmure",
+   "name": "Edmure Tully",
+   "present": false,
+   "role": "doit épouser Roslin Frey"
+  },
+  {
+   "id": "sansa-stark",
+   "name": "Sansa",
+   "present": false,
+   "role": "mariée à Tyrion selon Bolton"
+  },
+  {
+   "id": "arya-stark",
+   "name": "Arya",
+   "present": false,
+   "role": "dite retrouvée par Bolton"
+  },
+  {
+   "id": "tyrion-lannister",
+   "name": "Tyrion",
+   "present": false,
+   "role": "le nain, époux de Sansa"
+  },
+  {
+   "id": "lady-walda",
+   "name": "lady Walda Frey",
+   "present": false,
+   "role": "épouse de Bolton"
+  },
+  {
+   "id": "harrion-karstark",
+   "name": "Harrion Karstark",
+   "present": false,
+   "role": "ancien captif d'Harrenhal"
+  },
+  {
+   "id": "alys-karstark",
+   "name": "Alys",
+   "present": false,
+   "role": "fille de lord Rickard"
+  },
+  {
+   "id": "rickard-karstark",
+   "name": "lord Karstark",
+   "present": false,
+   "role": "offre la main de sa fille pour la tête de Jaime"
+  },
+  {
+   "id": "beric",
+   "name": "Dondarrion",
+   "present": false,
+   "role": "chef de brigands, le seigneur la Foudre"
+  },
+  {
+   "id": "gregor-clegane",
+   "name": "la Montagne",
+   "present": false,
+   "role": "égorge les traînards"
+  }
+ ],
+ "facts": [
+  {
+   "subject": "jaime-lannister",
+   "type": "trait",
+   "text": "Manchot, il peine à se dévêtir, à tenir un gobelet ou à couper sa viande ; la fièvre et le poison l'ont affaibli, son œil droit reste gonflé malgré les sangsues de Qyburn.",
+   "quote": "Manchot comme il l'était, à peine pouvait-il se dénouer les chausses."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il attribue la perte de sa main à lord Varshé, qu'il appelle « la chèvre ».",
+   "quote": "Votre chèvre m'a tranché la main."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il insulte Brienne dans le bain, puis s'excuse en parlant d'une amertume d'estropié et reconnaît qu'elle l'a protégé aussi bien qu'un homme.",
+   "quote": "Je viens de dire une vilenie"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il raconte à Brienne son récit de la chute d'Aerys : le roi avait fait cacher du grégeois sous Port-Réal ; Jaime a tué Rossart puis Aerys avant de traquer les autres pyromants.",
+   "quote": "j'abattis Aerys avant qu'il ne pût dépêcher quelqu'un d'autre auprès des pyromants"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "statut",
+   "text": "Il dit n'avoir jamais révélé ces faits à cause du serment de la Garde de garder les secrets du roi.",
+   "quote": "Les chevaliers de la Garde s'engagent par serment à garder les secrets du roi."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "rumeur",
+   "text": "Selon Jaime, Eddard Stark ne l'aurait pas écouté et l'aurait jugé coupable d'un seul regard.",
+   "quote": "Un seul coup d'œil sur moi lui suffisait pour me juger coupable."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il perd connaissance en voulant sortir du bain ; Brienne le rattrape et appelle les gardes.",
+   "quote": "l'entendit-il appeler"
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il apprend le mariage de Sansa avec son frère, sans le laisser paraître.",
+   "quote": "Sansa Stark, voilà qui devrait amener Tyrion à sourire."
+  },
+  {
+   "subject": "jaime-lannister",
+   "type": "événement",
+   "text": "Il accepte de dire à son père que Bolton l'a sauvé et lui promet d'écrire en ce sens s'il pouvait écrire.",
+   "quote": "Renvoyez-moi à Cersei, messire, et je chanterai des chansons suaves"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "trait",
+   "text": "Elle est couverte d'ecchymoses, massive et forte, mais plus délicate qu'on ne le croirait ; la seule robe qui lui va est une robe de satin rose trop étroite, qui la rend ridicule.",
+   "quote": "mais elle était forte, et plus délicate qu'il ne l'aurait cru"
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle dit servir lady Stark et avoir pour mission de ramener ses filles.",
+   "quote": "Je sers lady Stark."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "statut",
+   "text": "Elle est certaine que le roi Robb avait juré d'épouser une Frey et ne manquerait pas à sa foi.",
+   "quote": "Le roi Robb avait juré d'épouser une Frey."
+  },
+  {
+   "subject": "brienne-de-torth",
+   "type": "événement",
+   "text": "Elle apprend avec stupeur que Sansa a épousé Tyrion Lannister.",
+   "quote": "Épousé ? fit-elle, suffoquée."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "trait",
+   "text": "Il a les yeux plus pâles que la pierre et la voix plus sourde qu'une araignée ; il mange des prunes avec des dents aiguës.",
+   "quote": "plus pâles que la pierre et plus impénétrables que le lait"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Il tient Harrenhal et en a fait le prix de Varshé Hèvre ; il doit bientôt partir pour assister au mariage d'Edmure.",
+   "quote": "C'était son prix, convint-il."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "relation",
+   "text": "Il a épousé lady Walda Frey, dite Walda la Grosse, lors de son séjour aux Jumeaux ; lord Frey doit doter sa fille selon son poids d'argent.",
+   "quote": "J'ai épousé lady Walda Frey lors de mon séjour aux Jumeaux."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Selon Bolton, Edmure Tully offre mille dragons d'or pour Jaime, et lord Karstark promet la main de sa fille à qui lui apportera sa tête.",
+   "quote": "Edmure Tully offre mille dragons d'or"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Selon Bolton, le roi Robb est marié à une Ouestrelin de Falaise, Jeyne, et lord Walder a rompu les fiançailles d'Elmar avec Arya Stark.",
+   "quote": "Sa Majesté le roi Robb est déjà marié."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Selon Bolton, Arya a disparu quelque temps puis a été retrouvée ; il compte la renvoyer dans le Nord.",
+   "quote": "on a fini par la retrouver"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Selon Bolton, Varshé a mutilé Jaime pour éliminer sa menace, fournir un témoin à Tywin et diminuer sa valeur ; il demande à Jaime de ne pas l'en tenir responsable.",
+   "quote": "En vous mutilant, il visait un triple but"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "statut",
+   "text": "Il dit servir le roi du Nord, que d'aucuns appellent désormais le roi qui perdit le Nord, et qui n'a jamais voulu rendre Jaime aux Lannister.",
+   "quote": "Ou le roi qui perdit le Nord, comme d'aucuns le nomment à présent."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Il accuse Brienne de trahison si elle a aidé Jaime à s'évader, et promet de renvoyer Jaime à Port-Réal sous escorte dès que Qyburn l'autorisera.",
+   "quote": "Vous partirez dès que Qyburn vous déclarera suffisamment revigoré"
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "événement",
+   "text": "Il laisse entendre qu'il ne frustrera pas lord Varshé de ses deux proies, ce qui laisse planer le doute sur le sort de Brienne.",
+   "quote": "Il serait abusif à moi de frustrer lord Varshé de ses deux proies."
+  },
+  {
+   "subject": "roose-bolton",
+   "type": "rumeur",
+   "text": "Selon Bolton, des bandes de Karstark, des Darry sans seigneur, des loups, la Montagne et les brigands du seigneur la Foudre parcourent le Conflans.",
+   "quote": "Dondarrion vous pendrait de grand cœur"
+  },
+  {
+   "subject": "qyburn",
+   "type": "statut",
+   "text": "Ancien mestre dont on a retiré la chaîne, il soigne Jaime à l'aide de sangsues et d'un tonique de réglisse, de vinaigre, de miel et de girofle.",
+   "quote": "on lui a retiré sa chaîne"
+  },
+  {
+   "subject": "elmar-frey",
+   "type": "relation",
+   "text": "Échanson de Bolton, il devait épouser Arya Stark ; le mariage a été rompu.",
+   "quote": "Il devait épouser Arya Stark"
+  },
+  {
+   "subject": "varshe-hevre",
+   "type": "rumeur",
+   "text": "Selon Bolton, Varshé n'a quitté les Lannister que parce qu'il lui a offert Harrenhal ; il comptait épouser Alys Karstark pour échapper à lord Tywin.",
+   "quote": "Lord Varshé n'a laissé tomber la maison Lannister que parce que je lui ai offert Harrenhal"
+  },
+  {
+   "subject": "walton-pelote-d-acier",
+   "type": "statut",
+   "text": "Capitaine de Bolton, surnommé Jarret-d'acier, chargé d'escorter Jaime à Port-Réal.",
+   "quote": "Walton, mon capitaine. Alias Jarret-d'acier."
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "événement",
+   "text": "Selon le récit de Jaime, il refuse de se rendre et ordonne à Jaime de lui apporter la tête de son père s'il n'est pas traître.",
+   "quote": "Apportez-moi la tête de votre père, si vous n'êtes un traître"
+  },
+  {
+   "subject": "aerys-targaryen",
+   "type": "rumeur",
+   "text": "Selon Jaime, Aerys comptait brûler Port-Réal et s'imaginait renaître en dragon par le feu.",
+   "quote": "il s'imaginait que le feu allait le métamorphoser"
+  },
+  {
+   "subject": "rossart",
+   "type": "événement",
+   "text": "Pyromant favori d'Aerys, il reçoit la chaîne de la Main après la mort de lord Chelsted ; Jaime le tue en premier alors qu'il fuyait déguisé.",
+   "quote": "Rossart filait vers une poterne, accoutré en homme d'armes des plus ordinaires"
+  },
+  {
+   "subject": "lord-chelsted",
+   "type": "événement",
+   "text": "Dernière Main d'Aerys avant Rossart, il tente de dissuader le roi, jette sa chaîne et est brûlé vif.",
+   "quote": "Cela lui valut d'être brûlé vif"
+  },
+  {
+   "subject": "belis",
+   "type": "événement",
+   "text": "Pyromant qui offre de l'or à Jaime avant de mourir.",
+   "quote": "Belis m'offrit de l'or, Garigus me supplia en chialant de l'épargner."
+  },
+  {
+   "subject": "garigus",
+   "type": "événement",
+   "text": "Pyromant qui supplie Jaime de l'épargner.",
+   "quote": "Belis m'offrit de l'or, Garigus me supplia en chialant de l'épargner."
+  },
+  {
+   "subject": "lewyn-martell",
+   "type": "événement",
+   "text": "Aerys lui rappelle qu'il tient Elia, puis l'envoie diriger dix mille Dorniens.",
+   "quote": "l'expédia prendre la tête des dix mille Dorniens"
+  },
+  {
+   "subject": "rhaegar",
+   "type": "événement",
+   "text": "Il revient du sud et convainc Aerys de faire appel à lord Tywin, puis affronte Robert au Trident.",
+   "quote": "le prince Rhaegar revint du sud et convainquit son père"
+  },
+  {
+   "subject": "elia-de-dorne",
+   "type": "événement",
+   "text": "Aerys lui interdit de partir pour Peyredragon avec la reine, la gardant en otage avec le petit Aegon.",
+   "quote": "La princesse Elia les aurait volontiers accompagnés, mais il le lui interdit."
+  },
+  {
+   "subject": "tywin-lannister",
+   "type": "statut",
+   "text": "Rancunier envers Aerys, il n'a pris aucune part à la guerre avant le Trident, puis est arrivé le premier à Port-Réal et a été admis par Aerys.",
+   "quote": "fermement résolu à placer la maison Lannister dans le camp des vainqueurs"
+  },
+  {
+   "subject": "mestre-pycelle",
+   "type": "événement",
+   "text": "Il a convaincu Aerys que lord Tywin venait prendre sa défense, ce qui a fait ouvrir les portes de Port-Réal.",
+   "quote": "Convaincu par Pycelle que son gouverneur de l'Ouest"
+  },
+  {
+   "subject": "varys",
+   "type": "trait",
+   "text": "Il signalait à Aerys les traîtres qu'il risquait d'oublier ; Aerys gardait Jaime près de lui pour que Varys le surveille.",
+   "quote": "Varys ne rata pas une occasion de lui signaler ceux qu'il risquait d'omettre"
+  },
+  {
+   "subject": "cersei-lannister",
+   "type": "rumeur",
+   "text": "Selon Bolton, Cersei a fait raccourcir Eddard Stark.",
+   "quote": "comme votre sœur a fait Eddard Stark"
+  },
+  {
+   "subject": "sansa-stark",
+   "type": "rumeur",
+   "text": "Selon Bolton, Sansa a épousé Tyrion Lannister.",
+   "quote": "Lady Sansa ayant épousé le nain"
+  },
+  {
+   "subject": "jeyne-westerling",
+   "type": "trait",
+   "text": "Fille de lord Gawen ; sa maison est ancienne, mais plus altière que puissante, et banneret de Castral Roc selon Bolton.",
+   "quote": "Maison ancienne que les Ouestrelin, mais plus altière que puissante."
+  },
+  {
+   "subject": "edmure",
+   "type": "statut",
+   "text": "Selon Bolton, il s'est engagé à épouser lady Roslin Frey ; Bolton doit assister à la cérémonie.",
+   "quote": "Edmure Tully s'est engagé à épouser lady Roslin Frey"
+  },
+  {
+   "subject": "lady-walda",
+   "type": "relation",
+   "text": "Épouse de Roose Bolton, surnommée Walda la Grosse.",
+   "quote": "Walda la Grosse."
+  },
+  {
+   "subject": "harrion-karstark",
+   "type": "statut",
+   "text": "Détenu à Harrenhal, Bolton l'a libéré avec Glover et espère qu'il a survécu à Sombreval.",
+   "quote": "Harrion Karstark était détenu ici quand nous avons pris le château"
+  },
+  {
+   "subject": "alys-karstark",
+   "type": "relation",
+   "text": "Fille de lord Rickard, dernière de sa lignée si Harrion est mort ; Varshé comptait l'épouser.",
+   "quote": "ne subsisterait plus de la progéniture de lord Rickard que la chère Alys"
+  },
+  {
+   "subject": "rickard-karstark",
+   "type": "rumeur",
+   "text": "Selon Bolton, il promet la main de sa fille à qui apportera la tête de Jaime.",
+   "quote": "Il promet la main de sa fille à qui lui apportera votre tête."
+  },
+  {
+   "subject": "beric",
+   "type": "rumeur",
+   "text": "Selon Bolton, ses brigands rôdent dans le Conflans et le pendraient volontiers avec Brienne.",
+   "quote": "Dondarrion vous pendrait de grand cœur"
+  },
+  {
+   "subject": "gregor-clegane",
+   "type": "rumeur",
+   "text": "Selon Bolton, la Montagne égorge les traînards de l'armée de Sombreval.",
+   "quote": "la Montagne égorge les traînards"
+  }
+ ],
+ "houses": [
+  {
+   "id": "bolton",
+   "fact": "Roose Bolton est le sire de Fort-Terreur ; il tient Harrenhal.",
+   "quote": "le sire de Fort-Terreur",
+   "seat": "fort-terreur"
+  },
+  {
+   "id": "westerling",
+   "fact": "Selon Bolton, Jeyne, épouse de Robb, est une Ouestrelin de Falaise ; sa maison est ancienne, mais plus altière que puissante.",
+   "quote": "Ouestrelin de Falaise",
+   "seat": "falaise"
+  },
+  {
+   "id": "tarbeck",
+   "fact": "Bolton cite les Tarbeck et les Reyne comme exemples du traitement que lord Tywin inflige à la trahison ; Jaime observe qu'il n'en reste plus.",
+   "quote": "Il n'y a plus de Tarbeck ni de Reyne"
+  }
+ ],
+ "control": [],
+ "omens": [],
+ "reader_inferences": [
+  {
+   "text": "Bolton dit à Jaime qu'il souhaite l'envoyer à Port-Réal et lui demande de le disculper : il semble ménager son avenir si les Lannister l'emportent, tout en disant servir Robb.",
+   "subjects": [
+    "roose-bolton",
+    "jaime-lannister"
+   ],
+   "evidence": [
+    "B3C37"
+   ],
+   "note": "Le texte lui fait dire qu'une victoire Stark est de moins en moins probable."
+  }
+ ],
+ "identity_links": []
+}
