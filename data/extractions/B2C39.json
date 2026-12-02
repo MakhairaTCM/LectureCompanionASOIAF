@@ -740,5 +740,14 @@
    "text": "Edric Storm est le bâtard de Robert.",
    "quote": "D’Edric Storm, intervint Brienne. Le bâtard de Robert."
   }
+ ],
+ "deaths": [
+  {
+   "id": "stevron-frey",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Mort à Croixbœuf selon Edmure, par message.",
+   "quote": "le vieux ser Stevron est mort à Croixbœuf, paraît-il"
+  }
  ]
 }

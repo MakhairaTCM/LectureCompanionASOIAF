@@ -569,5 +569,35 @@
    "text": "Bran et Rickon sont frères.",
    "quote": "les gamins du meunier en avaient eu la taille et la carnation"
   }
+ ],
+ "deaths": [
+  {
+   "id": "farlen",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Farlen est décapité par Theon, qui l'accusait des meurtres.",
+   "quote": "Et il lui fallut s’y reprendre à trois fois pour entamer les os et les muscles"
+  },
+  {
+   "id": "gelmarr",
+   "how": "mort accidentelle",
+   "certain": true,
+   "text": "Gelmarr s'est rompu le cou en tombant dans un escalier.",
+   "quote": "Gelmarr le Hargneux s’était rompu le col en trébuchant dans un escalier"
+  },
+  {
+   "id": "ginyr-nez-rouge",
+   "how": "noyé",
+   "certain": true,
+   "text": "Gynir Nez-rouge est retrouvé noyé dans le puits.",
+   "quote": "où flottait, dûment noyé, son maître"
+  },
+  {
+   "id": "meunier-et-siens",
+   "how": "tué",
+   "certain": true,
+   "text": "La femme du meunier est tuée à coup de hache et ses garçons sont décapités, corps exposés puis brûlés.",
+   "quote": "Gelmarr l’avait étendue d’un seul coup de hache"
+  }
  ]
 }

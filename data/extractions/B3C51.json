@@ -837,5 +837,63 @@
    "text": "Dacey est la fille aînée de lady Maege.",
    "quote": "Celle-ci avait entraîné ses autres filles dans son équipée"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robb-stark",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Touché par des carreaux puis tué d'un coup d'épée au cœur.",
+   "quote": "Il lui plongea son épée au travers du cœur puis se débina."
+  },
+  {
+   "id": "aegon-tintinnabul",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Catelyn quand Robb est tué.",
+   "quote": "Si Robb avait manqué à sa parole, sa mère tint la sienne."
+  },
+  {
+   "id": "dacey-mormont",
+   "how": "tuée",
+   "certain": true,
+   "text": "Tuée par ser Ryman d'un coup de hache.",
+   "quote": "Ser Ryman enfouit le fer de sa hache dans le ventre de Dacey."
+  },
+  {
+   "id": "wendel-manderly",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué d'un carreau d'arbalète.",
+   "quote": "Un carreau pénétra dans sa bouche ouverte et lui ressortit par la nuque."
+  },
+  {
+   "id": "lucas-nerbosc",
+   "how": "tué",
+   "certain": true,
+   "text": "Tombe sous les coups de ser Hosteen Frey.",
+   "quote": "Elle vit Lucas Nerbosc tomber sous les coups de ser Hosteen Frey."
+  },
+  {
+   "id": "p-tit-jon-omble",
+   "how": "décapité",
+   "certain": true,
+   "text": "Décapité à coups de hache.",
+   "quote": "trancher la tête au P'tit-Jon en deux coups de hache"
+  },
+  {
+   "id": "owen-norroit",
+   "how": "abattu",
+   "certain": true,
+   "text": "Abattu par les arbalétriers.",
+   "quote": "Elle vit les arbalétriers descendre Owen Norroit, Donnel Locke et une demi-douzaine d'autres."
+  },
+  {
+   "id": "donnel-locke",
+   "how": "abattu",
+   "certain": true,
+   "text": "Abattu par les arbalétriers.",
+   "quote": "Elle vit les arbalétriers descendre Owen Norroit, Donnel Locke et une demi-douzaine d'autres."
+  }
  ]
 }

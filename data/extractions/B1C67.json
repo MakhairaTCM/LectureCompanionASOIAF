@@ -344,5 +344,21 @@
    "text": "Robb est le frère de Sansa.",
    "quote": "je compte lever une armée et aller tuer votre frère de ma propre main"
   }
+ ],
+ "deaths": [
+  {
+   "id": "septa-mordane",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Septa Mordane a été exécutée pour trahison.",
+   "quote": "Pour trahison."
+  },
+  {
+   "id": "eddard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Joffrey dit avoir accordé à Eddard une mort propre.",
+   "quote": "je lui ai accordé une mort propre"
+  }
  ]
 }

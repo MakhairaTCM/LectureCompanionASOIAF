@@ -750,5 +750,56 @@
    "text": "Le fils de Mance est son fils nouveau-né.",
    "quote": "le petit prince"
   }
+ ],
+ "deaths": [
+  {
+   "id": "harma-la-truffe",
+   "how": "morte au combat",
+   "certain": true,
+   "text": "Morte dans la bataille.",
+   "quote": "Harma la Truffe incluse."
+  },
+  {
+   "id": "donal-noye",
+   "how": "mort",
+   "certain": true,
+   "text": "Donal Noye est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "id": "rast",
+   "how": "mort",
+   "certain": true,
+   "text": "Rast est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "id": "sourd-dick-follard",
+   "how": "mort",
+   "certain": true,
+   "text": "Sourd-Dick est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "id": "alyn-le-rouge",
+   "how": "mort",
+   "certain": true,
+   "text": "Alyn le Rouge est mort.",
+   "quote": "Donal Noye était mort, tout comme étaient morts Rast, Sourd-Dick, Alyn le Rouge et tant d'autres encore"
+  },
+  {
+   "id": "watt-de-lonlac",
+   "how": "tué à la hache",
+   "certain": true,
+   "text": "Mort d'une hache dans le crâne au pont des Crânes.",
+   "quote": "Il était déjà mort, avec cette hache en plein crâne."
+  },
+  {
+   "id": "ser-endrew-torth",
+   "how": "mort",
+   "certain": true,
+   "text": "Ser Endrew est mort.",
+   "quote": "Ser Endrew étant mort et ser Alliser s'en fichant éperdument"
+  }
  ]
 }

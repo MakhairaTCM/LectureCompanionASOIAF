@@ -601,5 +601,35 @@
    "text": "Campanule se dit fille du roi Robert.",
    "quote": "Paraît que le roi Robert a baisé ma mère quand y se cachait ici"
   }
+ ],
+ "deaths": [
+  {
+   "id": "obese-en-cage",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué d'une flèche par Anguy.",
+   "quote": "L'obèse tressaillit quand le trait se ficha dans son triple menton"
+  },
+  {
+   "id": "ser-wilbert",
+   "how": "tué",
+   "certain": false,
+   "text": "Dit mort depuis un an, tué par les lions.",
+   "quote": "Ses fils sont tous partis avec le Jeune Loup."
+  },
+  {
+   "id": "myles-mouton",
+   "how": "tué",
+   "certain": false,
+   "text": "Dit tué par Robert pendant la bataille.",
+   "quote": "Notamment Myles Mouton, chevalier célèbre et ancien écuyer du prince Rhaegar."
+  },
+  {
+   "id": "denys-arryn",
+   "how": "tué",
+   "certain": false,
+   "text": "Aurait été tué par Connington pendant la bataille.",
+   "quote": "tua les délices du Val, ser Denys Arryn"
+  }
  ]
 }

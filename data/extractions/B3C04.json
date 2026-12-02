@@ -698,5 +698,21 @@
    "text": "Le mariage de Joffrey et Margaery est fixé au jour du nouvel an.",
    "quote": "Joffrey et Margaery se marieront le jour même du nouvel an"
   }
+ ],
+ "deaths": [
+  {
+   "id": "mandon-moore",
+   "how": "noyé",
+   "certain": true,
+   "text": "Ser Mandon Moore est mort noyé, Tyrion en est sûr.",
+   "quote": "Je sais qu'il est foutrement bien noyé."
+  },
+  {
+   "id": "jacelyn-predeaux",
+   "how": "tué",
+   "certain": false,
+   "text": "Main-de-fer a reçu une flèche dans la gorge puis a été massacré, selon ce qui est rapporté.",
+   "quote": "on lui a fiché une flèche en travers du gosier"
+  }
  ]
 }

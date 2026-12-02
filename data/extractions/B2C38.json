@@ -376,5 +376,14 @@
    "text": "Robb est le frère d'Arya.",
    "quote": "Lord Tywin, pourquoi n’ai-je pas indiqué lord Tywin ?"
   }
+ ],
+ "deaths": [
+  {
+   "id": "weese",
+   "how": "tué",
+   "certain": true,
+   "text": "Weese est retrouvé mort, la gorge ouverte.",
+   "quote": "le gosier réduit à une bouillie rouge, Weese ouvrait de grands yeux aveugles"
+  }
  ]
 }

@@ -951,5 +951,28 @@
    "text": "Tywin est le père de Tyrion.",
    "quote": "Mon père m’a dit jadis qu’un seigneur ne laissait jamais son cœur se mettre en travers de ses ambitions"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Jon Arryn a été assassiné.",
+   "quote": "Si je lui donnais le véritable meurtrier de Jon Arryn"
+  },
+  {
+   "id": "elia-de-dorne",
+   "how": "tuée",
+   "certain": true,
+   "text": "La princesse Elia est morte de la main de Gregor Clegane.",
+   "quote": "l’enfant puis la mère étaient morts de la main de Gregor Clegane"
+  },
+  {
+   "id": "fils-de-rhaegar",
+   "how": "tué",
+   "certain": true,
+   "text": "Le nourrisson est mort de la main de Gregor Clegane.",
+   "quote": "l’enfant puis la mère étaient morts de la main de Gregor Clegane"
+  }
  ]
 }

@@ -420,5 +420,21 @@
    "quote": "les murs de Winterfell n’ouïrent prononcer le nom d’Ashara Dayne"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort de Jon Arryn tenue pour acquise ; la cause (assassinat) n'est qu'alléguée.",
+   "quote": "John Arryn est mort assassiné."
+  },
+  {
+   "id": "arthur-dayne",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Selon des ragots de soldats, mort en combat singulier contre Ned.",
+   "quote": "ser Arthur Dayne, l’Epée du Matin, le plus redoutable des sept chevaliers"
+  }
+ ]
 }

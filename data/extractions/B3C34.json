@@ -428,5 +428,21 @@
   }
  ],
  "identity_links": [],
- "kinship": []
+ "kinship": [],
+ "deaths": [
+  {
+   "id": "mycah",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par le Limier, qui l'avoue.",
+   "quote": "Je l'ai rattrapé et, du haut de ma selle, fendu en deux, et j'ai ri."
+  },
+  {
+   "id": "eddard-stark",
+   "how": "décapité",
+   "certain": true,
+   "text": "Décapité, le Limier y ayant assisté.",
+   "quote": "Je l'ai rattrapé et, du haut de ma selle, fendu en deux, et j'ai ri."
+  }
+ ]
 }

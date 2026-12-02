@@ -552,5 +552,42 @@
    "text": "Lady Walda est l'épouse de Roose Bolton.",
    "quote": "pour remplacer votre bien-aimé Domeric et gouverner après vous Fort-Terreur"
   }
+ ],
+ "deaths": [
+  {
+   "id": "tothmure",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Le mestre Tothmure a été exécuté à la hache pour les oiseaux envoyés.",
+   "quote": "Tothmure avait tâté de la hache pour les oiseaux dépêchés à Castral Roc et à Port-Réal"
+  },
+  {
+   "id": "garde-de-la-poterne",
+   "how": "tué",
+   "certain": true,
+   "text": "Arya tue le garde de la poterne.",
+   "quote": "Il m’a chargée de remettre à chacun de ses gardes une pièce d’argent"
+  },
+  {
+   "id": "matrone-harra",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Harra a été exécutée.",
+   "quote": "Les Lannister viennent ! Gare à toi quand ils seront là !"
+  },
+  {
+   "id": "bran-stark",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Bran serait mort, selon une conversation surprise par Arya.",
+   "quote": "Ce n’est pas vrai, cela ne peut être, c’est une fable Lannister."
+  },
+  {
+   "id": "rickon-stark",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Rickon serait mort, selon une conversation surprise par Arya.",
+   "quote": "Ce n’est pas vrai, cela ne peut être, c’est une fable Lannister."
+  }
  ]
 }

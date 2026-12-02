@@ -553,5 +553,21 @@
    "text": "Sansa est l'épouse de Tyrion.",
    "quote": "où se trouve mon innocente vierge d'épouse"
   }
+ ],
+ "deaths": [
+  {
+   "id": "tywin-lannister",
+   "how": "mort",
+   "certain": true,
+   "text": "Meurt sur le siège de la garde-robe.",
+   "quote": "la mort venait de lui relâcher les boyaux"
+  },
+  {
+   "id": "joffrey",
+   "how": "tué (empoisonnement)",
+   "certain": true,
+   "text": "Tyrion dit l'avoir tué.",
+   "quote": "Oui, j'ai tué ton ignoble fils."
+  }
  ]
 }

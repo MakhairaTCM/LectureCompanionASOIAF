@@ -302,5 +302,14 @@
    "quote": "vous avez cinq enfants légitimes : trois garçons, deux files"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "deserteur-b1c01",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Déserteur décapité par Eddard sous les yeux de Bran.",
+   "quote": "Le gel l’avait privé de ses deux oreilles et d’un doigt."
+  }
+ ]
 }

@@ -768,5 +768,28 @@
    "text": "Khal Drogo est l'époux défunt de Daenerys.",
    "quote": "C’est de Drogo, le soleil étoilé de ma vie, que j’ai faim"
   }
+ ],
+ "deaths": [
+  {
+   "id": "rhaegar",
+   "how": "tué",
+   "certain": true,
+   "text": "Le cadavre de Rhaegar a été foulé par le cheval de Robert.",
+   "quote": "Robert l’Usurpateur n’eut qu’à faire fouler son cadavre par son cheval pour dérober le Trône de Fer"
+  },
+  {
+   "id": "khal-drogo",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "La mort de Khal Drogo est acquise pour Daenerys.",
+   "quote": "le baiser de Jorah n’en avait pas moins réveillé quelque chose en elle, quelque chose d’assoupi depuis la mort de Khal Drogo"
+  },
+  {
+   "id": "aerys-targaryen",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Aerys a été assassiné par le Régicide.",
+   "quote": "De ces mêmes grands seigneurs qui laissèrent assassiner mon père par le Régicide avant de s’aplatir devant Robert l’Usurpateur ?"
+  }
  ]
 }

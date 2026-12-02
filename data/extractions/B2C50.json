@@ -529,5 +529,28 @@
    "text": "Lord Howland est le père de Meera.",
    "quote": "Il lui faudra toutefois s’abstenir aussi longtemps que vous tiendrez ses héritiers."
   }
+ ],
+ "deaths": [
+  {
+   "id": "drennan",
+   "how": "égorgé",
+   "certain": true,
+   "text": "Drennan est retrouvé mort, la gorge ouverte.",
+   "quote": "Il avait la gorge ouverte d’une oreille à l’autre."
+  },
+  {
+   "id": "loucheur",
+   "how": "tué",
+   "certain": true,
+   "text": "Loucheur est retrouvé mort dans la douve, éventré.",
+   "quote": "Loucheur flottait à plat ventre dans la douve"
+  },
+  {
+   "id": "chayle",
+   "how": "noyé",
+   "certain": false,
+   "text": "Le septon Chayle est précipité dans le puits, sa mort n'est pas décrite.",
+   "quote": "avant qu’on ne le précipite dans le puits"
+  }
  ]
 }

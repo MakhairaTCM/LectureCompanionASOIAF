@@ -517,5 +517,14 @@
    "text": "Cersei est la sœur de Tyrion.",
    "quote": "Les Potaunoir fournissent des rapports fréquents à votre exquise sœur."
   }
+ ],
+ "deaths": [
+  {
+   "id": "mandon-moore",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Ser Mandon Moore est mort, selon Varys.",
+   "quote": "C'est bien lord Arryn qui l'amena à Port-Réal, et c'est bien Robert qui lui donna le manteau blanc"
+  }
  ]
 }

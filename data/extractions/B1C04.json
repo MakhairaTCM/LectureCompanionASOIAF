@@ -584,5 +584,42 @@
    "text": "Lysa a fui avec son fils.",
    "quote": "elle s’est enfuie comme une voleuse, en pleine nuit"
   }
+ ],
+ "deaths": [
+  {
+   "id": "lyanna-stark",
+   "how": "mort de maladie",
+   "certain": true,
+   "text": "Morte de fièvre à seize ans, Ned étant à son chevet.",
+   "quote": "Elle souhaitait revenir chez elle, ici, près de Père et près de Brandon."
+  },
+  {
+   "id": "brandon-stark",
+   "how": "supplicié",
+   "certain": true,
+   "text": "Mort quelques jours avant son mariage avec Catelyn.",
+   "quote": "quelques jours à peine avant son mariage avec Catelyn Tully de Vivesaigues"
+  },
+  {
+   "id": "rhaegar",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Robert au gué du Trident.",
+   "quote": "jusqu’au moment où Robert ajusta un coup foudroyant qui pulvérisa le dragon"
+  },
+  {
+   "id": "jon-arryn",
+   "how": "mort de maladie",
+   "certain": true,
+   "text": "Mort deux semaines après le tournoi, d'un mal aux entrailles.",
+   "quote": "Et il s’éteignait deux semaines après."
+  },
+  {
+   "id": "richard-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Père de Ned, enterré dans la crypte.",
+   "quote": "avait contraint Richard d’assister au supplice"
+  }
  ]
 }

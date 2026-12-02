@@ -600,5 +600,28 @@
    "text": "L'Étoile-du-Soir est le père de Brienne.",
    "quote": "Elle a aimé Renly Baratheon dès la seconde où il lui apparut"
   }
+ ],
+ "deaths": [
+  {
+   "id": "renly",
+   "how": "tué",
+   "certain": true,
+   "text": "Renly est mort, tenu pour acquis par le récit ; Stannis en est hanté.",
+   "quote": "Il est hanté, depuis la mort de lord Renly, par d’effroyables cauchemars."
+  },
+  {
+   "id": "emmon-cuy",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Ser Emmon Cuy serait mort en jurant que Brienne avait tué Renly, selon lord Bryce.",
+   "quote": "Ser Emmon Cuy n’a cessé d’en jurer jusqu’à son dernier souffle."
+  },
+  {
+   "id": "cressen",
+   "how": "empoisonné",
+   "certain": false,
+   "text": "Selon Mélisandre, mestre Cressen s'est empoisonné de sa propre main.",
+   "quote": "Votre mestre s’est empoisonné de sa propre main."
+  }
  ]
 }

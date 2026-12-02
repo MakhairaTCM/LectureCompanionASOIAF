@@ -685,5 +685,21 @@
    "quote": "Le mariage devait avoir lieu à midi dans le Grand Septuaire de Baelor, à l'autre bout de la ville."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "robb-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Sa mort est tenue pour acquise par Tyrion et Sansa.",
+   "quote": "Vous ne m'avez jamais demandé de quelle manière était mort Robb, ou votre mère."
+  },
+  {
+   "id": "bran-stark",
+   "how": "assassiné",
+   "certain": false,
+   "text": "Selon Sansa, assassiné par Theon Greyjoy.",
+   "quote": "Et Theon Greyjoy l'a assassiné, mais ça, c'est plus tard que ça s'est passé."
+  }
+ ]
 }

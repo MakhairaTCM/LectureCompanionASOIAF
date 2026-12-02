@@ -488,5 +488,35 @@
    "text": "Joffrey est le fils de la reine Cersei.",
    "quote": "Ned avait dû découvrir la chose, comme Arryn avant lui."
   }
+ ],
+ "deaths": [
+  {
+   "id": "renly",
+   "how": "tué",
+   "certain": true,
+   "text": "Renly est tué sous sa tente, la gorge ouverte.",
+   "quote": "« Froid », dit Renly d’une petite voix stupide"
+  },
+  {
+   "id": "eddard-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Catelyn n'était pas auprès de Ned à sa mort.",
+   "quote": "J’ai perdu mes filles, Robb ne veut pas de moi"
+  },
+  {
+   "id": "gawen-wylde",
+   "how": "mort",
+   "certain": true,
+   "text": "Ser Gawen est mort dans sa cellule.",
+   "quote": "Trop peu pour ser Gawen, qui mourut dans sa cellule."
+  },
+  {
+   "id": "minisa-tully",
+   "how": "morte en couches",
+   "certain": true,
+   "text": "Lady Minisa Tully est morte en couches.",
+   "quote": "Lady Minisa Tully, morte en couches du second fils qu’elle donnait à lord Hoster."
+  }
  ]
 }

@@ -411,5 +411,14 @@
    "text": "Eddard Stark est le père d'Arya.",
    "quote": "Arya Stark de Winterfell."
   }
+ ],
+ "deaths": [
+  {
+   "id": "vieux-pat",
+   "how": "mort de cause inconnue",
+   "certain": true,
+   "text": "Vieux Pat est mort, enterré par Tom Sept-cordes.",
+   "quote": "J'ai enterré Vieux Pat de mes propres mains"
+  }
  ]
 }

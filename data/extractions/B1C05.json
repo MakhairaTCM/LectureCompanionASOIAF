@@ -362,5 +362,14 @@
    "text": "Jaime est le jumeau de la reine Cersei.",
    "quote": "Jumeau de la reine Cersei, ser Jaime – le Lion –"
   }
+ ],
+ "deaths": [
+  {
+   "id": "daeren-targaryen",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort à dix-huit ans, mort ancienne connue.",
+   "quote": "Sans compter qu’il mourut à dix-huit ans."
+  }
  ]
 }

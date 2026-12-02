@@ -711,5 +711,28 @@
    "text": "Jaime est le frère de Cersei.",
    "quote": "les fruits abominables des relations incestueuses de Cersei Lannister et de son frère Jaime le Régicide"
   }
+ ],
+ "deaths": [
+  {
+   "id": "steffon-baratheon",
+   "how": "noyé",
+   "certain": true,
+   "text": "Lord Steffon est mort noyé avec sa femme.",
+   "quote": "Des dieux assez monstrueux pour noyer mes père et mère"
+  },
+  {
+   "id": "cressen",
+   "how": "mort",
+   "certain": true,
+   "text": "Cressen est mort lors d'un banquet.",
+   "quote": "Il avait vu le mestre verser quelque chose dans la coupe, à la dérobée."
+  },
+  {
+   "id": "hubard-rambton",
+   "how": "tué",
+   "certain": true,
+   "text": "Ser Hubard Rambton a succombé en défendant le septuaire.",
+   "quote": "ser Hubard Rambton vint, lui, défendre ses dieux avec ses trois fils"
+  }
  ]
 }

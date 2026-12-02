@@ -366,5 +366,28 @@
    "text": "Eddard Stark est le père de Jon Snow, bâtard de Winterfell.",
    "quote": "Qui était-il, maintenant, quoi ?"
   }
+ ],
+ "deaths": [
+  {
+   "id": "quorin-halfhand",
+   "how": "tué en duel",
+   "certain": true,
+   "text": "Jon tue Qhorin en duel et les sauvageons le brûlent sur place.",
+   "quote": "Ils brûlèrent Qhorin Mimain à l’endroit même où il était tombé"
+  },
+  {
+   "id": "ebben",
+   "how": "tué",
+   "certain": true,
+   "text": "Ebben est tué et les sauvageons montrent sa tête.",
+   "quote": "Ebben reçut l’ordre de repartir au triple galop vers l’est"
+  },
+  {
+   "id": "aigle",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Ygrid, l'aigle a été tué par Jon au col.",
+   "quote": "’l était homme, avant que tu le tues."
+  }
  ]
 }

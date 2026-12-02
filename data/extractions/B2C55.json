@@ -635,5 +635,35 @@
    "text": "Brandon était le fiancé de Catelyn.",
    "quote": "il apprit, pour Lyanna, et se dérouta sur Port-Réal"
   }
+ ],
+ "deaths": [
+  {
+   "id": "richard-stark",
+   "how": "brûlé vif",
+   "certain": true,
+   "text": "Lord Rickard a été brûlé vif dans la salle du Trône, selon le récit de Jaime.",
+   "quote": "Lord Rickard réclama un duel judiciaire, et le roi le lui accorda."
+  },
+  {
+   "id": "brandon-stark",
+   "how": "étranglé (mort en tentant de sauver son père)",
+   "certain": true,
+   "text": "Brandon s'est tué en tentant de sauver son père, selon le récit de Jaime.",
+   "quote": "Tu as prêté serment de garder le roi, pas de le juger."
+  },
+  {
+   "id": "stafford-lannister",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Ser Stafford passe pour mort à Croixbœuf, simple on-dit.",
+   "quote": "Vivants, tous trois."
+  },
+  {
+   "id": "renly",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Catelyn tient Renly pour mort, assassiné devant Accalmie.",
+   "quote": "Renly est mort, assassiné par lui devant Accalmie, grâce à des maléfices auxquels je ne comprends rien."
+  }
  ]
 }

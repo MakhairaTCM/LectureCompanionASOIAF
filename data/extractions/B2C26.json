@@ -376,5 +376,21 @@
  "omens": [],
  "reader_inferences": [],
  "identity_links": [],
- "kinship": []
+ "kinship": [],
+ "deaths": [
+  {
+   "id": "lommy-mains-vertes",
+   "how": "tué",
+   "certain": true,
+   "text": "Lommy est tué d'un coup de lance dans la gorge.",
+   "quote": "Raff Tout-miel d’avoir planté sa lance dans la gorge de Lommy"
+  },
+  {
+   "id": "harren-le-noir",
+   "how": "brûlé",
+   "certain": true,
+   "text": "Harren le Noir a été rôti avec ses fils par les dragons d'Aegon.",
+   "quote": "il n’avait pas fallu moins que les dragons d’Aegon pour rôtir néanmoins Harren et ses fils dans leurs énormes remparts de pierre"
+  }
+ ]
 }

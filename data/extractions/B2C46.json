@@ -565,5 +565,21 @@
    "text": "Le Bâtard de Fort-Terreur a épousé la veuve de Corbois.",
    "quote": "La veuv’ au Corbois, m’sire."
   }
+ ],
+ "deaths": [
+  {
+   "id": "mikken",
+   "how": "tué",
+   "certain": true,
+   "text": "Mikken est tué d'un coup de pique par un Fer-né.",
+   "quote": "Le fer de la pique lui cloua la nuque, la transperça, ressortit par la gorge"
+  },
+  {
+   "id": "panse-a-biere",
+   "how": "tué",
+   "certain": false,
+   "text": "Panse-à-bière aurait été tué dans l'échauguette, selon ce qu'on rapporte.",
+   "quote": "Panse-à-bière était dans l’échauguette, ils l’y ont surpris et tué."
+  }
  ]
 }

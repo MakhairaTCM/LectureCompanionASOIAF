@@ -389,5 +389,14 @@
    "text": "Asha est la fille de lord Balon.",
    "quote": "messire ton père ne te connaît pas"
   }
+ ],
+ "deaths": [
+  {
+   "id": "todric",
+   "how": "tué",
+   "certain": true,
+   "text": "Todric est abattu par Theon puis achevé par Botley.",
+   "quote": "la flèche lui creva la panse"
+  }
  ]
 }

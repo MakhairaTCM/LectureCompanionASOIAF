@@ -457,5 +457,21 @@
    "quote": "Les mestres consultés parlaient de « mal trembleur »."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "chiggen",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort pendant la traversée des montagnes ; son haubert a été récupéré sur son cadavre.",
+   "quote": "la poitrine protégée par le haubert de mailles récupéré sur le cadavre de Chiggen"
+  },
+  {
+   "id": "jon-arryn",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort tenue pour acquise ; on soupçonne tout bas un assassinat.",
+   "quote": "On n’ose pas dire, ouvertement du moins, que Jon est mort assassiné, mais l’ombre du soupçon ne cesse de s’étendre."
+  }
+ ]
 }

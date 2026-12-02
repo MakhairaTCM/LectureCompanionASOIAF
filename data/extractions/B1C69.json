@@ -589,5 +589,14 @@
    "text": "Renly est le cadet de Stannis.",
    "quote": "il revendique la couronne, maintenant."
   }
+ ],
+ "deaths": [
+  {
+   "id": "lord-brax",
+   "how": "noyé",
+   "certain": false,
+   "text": "Lord Brax se serait noyé en franchissant la rivière sur un radeau.",
+   "quote": "Lord Brax portait plate et maille quand s’est retourné son radeau."
+  }
  ]
 }

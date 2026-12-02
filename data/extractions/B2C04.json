@@ -484,5 +484,14 @@
    "text": "Sansa est la sœur de Bran.",
    "quote": "Je les déteste !"
   }
+ ],
+ "deaths": [
+  {
+   "id": "gros-tom",
+   "how": "mort",
+   "certain": true,
+   "text": "Le Gros Tom a péri avec Eddard à Port-Réal.",
+   "quote": "Tom Aussi, fils du Gros Tom qui avait péri avec Père à Port-Réal"
+  }
  ]
 }

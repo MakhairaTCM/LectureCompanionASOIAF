@@ -450,5 +450,28 @@
    "text": "Selon Ned, la mère de son bâtard s'appelait Wylla.",
    "quote": "Elle se nommait Wylla, répondit Ned d’un ton froidement poli."
   }
+ ],
+ "deaths": [
+  {
+   "id": "aerys-targaryen",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Jaime dans la salle du trône.",
+   "quote": "La façon dont périt ton père était inqualifiable."
+  },
+  {
+   "id": "richard-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Le père de Ned est mort sur ordre d'Aerys.",
+   "quote": "La façon dont périt ton père était inqualifiable."
+  },
+  {
+   "id": "lyanna-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Sa mort est tenue pour acquise.",
+   "quote": "Lui-même disant « meurtre » et Robert « guerre »."
+  }
  ]
 }

@@ -533,5 +533,21 @@
    "text": "Dickon est le frère cadet de Sam.",
    "quote": "Je ne veux pas de toi dans les parages de mon fils."
   }
+ ],
+ "deaths": [
+  {
+   "id": "p-tit-paul",
+   "how": "mort, revenu en cadavre puis détruit",
+   "certain": true,
+   "text": "Vu mourir par Sam, il revient en cadavre et est détruit par le feu.",
+   "quote": "Tu m'as porté, quand je n'arrivais pas à faire un pas de plus"
+  },
+  {
+   "id": "bannen",
+   "how": "mort",
+   "certain": true,
+   "text": "Bannen est mort.",
+   "quote": "Seulement, Bannen était mort"
+  }
  ]
 }

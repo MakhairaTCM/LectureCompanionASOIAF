@@ -274,5 +274,21 @@
    "quote": "les supplications de la princesse Elia de Dorne"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "rhaegar",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon les récits de Viserys, mort face à l'Usurpateur au Trident.",
+   "quote": "l’affrontement de leur frère Rhaegar avec l’Usurpateur dans les eaux sanglantes du Trident"
+  },
+  {
+   "id": "willem-darry",
+   "how": "mort",
+   "certain": true,
+   "text": "Sa mort est tenue pour acquise ; les biens des enfants ont ensuite été volés.",
+   "quote": "les mena sains et saufs jusqu’à la côte de Braavos"
+  }
+ ]
 }

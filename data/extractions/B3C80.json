@@ -750,5 +750,35 @@
    "text": "Myranda est la fille de lord Nestor Royce.",
    "quote": "c'était Myranda, sa fille, qui le suppléait comme gouverneur du château"
   }
+ ],
+ "deaths": [
+  {
+   "id": "lysa",
+   "how": "chute par la porte de la Lune",
+   "certain": true,
+   "text": "Tombe dans le vide, Petyr accuse Marillion de l'avoir assassinée.",
+   "quote": "voilà qu'elle n'était plus là"
+  },
+  {
+   "id": "hoster-tully",
+   "how": "mort",
+   "certain": true,
+   "text": "Petyr dit que lord Hoster est mort.",
+   "quote": "Lord Hoster est mort, et son vieux mestre aussi."
+  },
+  {
+   "id": "lord-hunter",
+   "how": "mort brusquement",
+   "certain": true,
+   "text": "Mort si brusquement que ses fils accusent leur frère.",
+   "quote": "le vieux lord Hunter était mort de façon si brusque"
+  },
+  {
+   "id": "jon-arryn",
+   "how": "assassiné (accusation de Lysa)",
+   "certain": true,
+   "text": "Mort, Lysa accuse les Lannister de l'avoir assassiné.",
+   "quote": "j'ai écrit à Catelyn pour accuser les Lannister d'avoir assassiné mon seigneur époux"
+  }
  ]
 }

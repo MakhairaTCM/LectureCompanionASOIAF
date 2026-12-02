@@ -377,5 +377,35 @@
    "text": "Dickon est le frère de Sam.",
    "quote": "peu tenté d'avoir pareille crevure pour héritier"
   }
+ ],
+ "deaths": [
+  {
+   "id": "les-autres",
+   "how": "tué",
+   "certain": true,
+   "text": "L'Autre meurt sous le poignard de verredragon de Sam.",
+   "quote": "ils se mirent à fumer"
+  },
+  {
+   "id": "p-tit-paul",
+   "how": "tué",
+   "certain": true,
+   "text": "P'tit Paul est tué par l'Autre.",
+   "quote": "ils se mirent à fumer"
+  },
+  {
+   "id": "maslyn",
+   "how": "tué",
+   "certain": true,
+   "text": "Maslyn a été tué par une créature qui lui a presque arraché la tête.",
+   "quote": "lui avait quasiment arraché la tête"
+  },
+  {
+   "id": "thoren-petibois",
+   "how": "tué",
+   "certain": true,
+   "text": "Thoren est attaqué par l'ours, qui lui prend la tête.",
+   "quote": "Et puis l'ours s'empara de la sienne."
+  }
  ]
 }

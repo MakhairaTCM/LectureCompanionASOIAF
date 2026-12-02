@@ -605,5 +605,14 @@
    "text": "Tywin ordonne à Tyrion d'épouser Sansa Stark.",
    "quote": "Tu vas épouser Sansa Stark, Tyrion."
   }
+ ],
+ "deaths": [
+  {
+   "id": "helman-tallhart",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "La mort de ser Helman Tallhart est seulement signalée.",
+   "quote": "On signale la mort de ser Helman Tallhart et d'un millier d'autres."
+  }
  ]
 }

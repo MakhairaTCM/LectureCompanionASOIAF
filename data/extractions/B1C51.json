@@ -376,5 +376,14 @@
    "text": "Arya est la sœur de Sansa.",
    "quote": "Il allait me ramener à Winterfell et me marier à je ne sais quel obscur chevalier."
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort de blessure",
+   "certain": true,
+   "text": "Sansa comprend à la sonnerie des cloches que le roi est mort.",
+   "quote": "Le roi est mort."
+  }
  ]
 }

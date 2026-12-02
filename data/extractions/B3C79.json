@@ -808,5 +808,28 @@
    "text": "Le fils de Mance est son fils.",
    "quote": "il nous serait possible de l'adopter comme pupille, à Winterfell, et celui de Vère également"
   }
+ ],
+ "deaths": [
+  {
+   "id": "ygrid",
+   "how": "morte",
+   "certain": true,
+   "text": "Morte à Châteaunoir.",
+   "quote": "l'endroit qui avait vu mourir Ygrid avec ce sourire affligé"
+  },
+  {
+   "id": "donal-noye",
+   "how": "mort dans le tunnel",
+   "certain": true,
+   "text": "Mort dans le tunnel de la porte.",
+   "quote": "l'empoignade et la mort de Donal Noye et de Mag le Puissant"
+  },
+  {
+   "id": "mag-le-puissant",
+   "how": "mort dans le tunnel",
+   "certain": true,
+   "text": "Mort dans le tunnel de la porte.",
+   "quote": "l'empoignade et la mort de Donal Noye et de Mag le Puissant"
+  }
  ]
 }

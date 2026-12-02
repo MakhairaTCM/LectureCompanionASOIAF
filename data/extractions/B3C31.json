@@ -551,5 +551,14 @@
    "text": "Ser Hosteen est fils de lord Walder.",
    "quote": "Pour votre neveu, ser Cleos"
   }
+ ],
+ "deaths": [
+  {
+   "id": "rickard-karstark",
+   "how": "exécuté",
+   "certain": false,
+   "text": "Selon Bolton, exécuté par le roi Robb pour meurtre et félonie.",
+   "quote": "Le roi Robb nous l'a raccourci d'une tête pour meurtre et pour félonie."
+  }
  ]
 }

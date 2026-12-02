@@ -1060,5 +1060,28 @@
    "text": "Selon les chevaliers de Cley, le Régicide est le père de Joffrey.",
    "quote": "Avec le Régicide pour père, allez vous étonner de sa déloyauté."
   }
+ ],
+ "deaths": [
+  {
+   "id": "lord-corbois",
+   "how": "mort",
+   "certain": true,
+   "text": "Feu lord Harys Corbois laisse un bâtard.",
+   "quote": "la propre sœur de feu lord Harys"
+  },
+  {
+   "id": "domeric-bolton",
+   "how": "mort",
+   "certain": true,
+   "text": "Domeric Bolton est mort.",
+   "quote": "la mort du jeune Domeric l’ayant privé d’héritier"
+  },
+  {
+   "id": "jory-cassel",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Jory Cassel a été assassiné.",
+   "quote": "seul Jory parvint à l’âge d’homme"
+  }
  ]
 }

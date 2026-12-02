@@ -643,5 +643,21 @@
    "text": "Tyrion a épousé à treize ans la fille d'un métayer.",
    "quote": "A treize ans, j’ai épousé la fille d’un métayer."
   }
+ ],
+ "deaths": [
+  {
+   "id": "ser-cortnay",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Varys annonce la mort de ser Cortnay Penrose, personne ne voit le corps.",
+   "quote": "Le matin même de sa mort, Penrose avait défié lord Stannis en combat singulier."
+  },
+  {
+   "id": "renly",
+   "how": "assassiné",
+   "certain": true,
+   "text": "L'assassinat de Renly est tenu pour acquis.",
+   "quote": "l’assassinat non moins opportun que mystérieux de lord Renly"
+  }
  ]
 }

@@ -409,5 +409,35 @@
    "quote": "Sansa se contente de prier"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "rhaegar",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Robert d'un coup de masse.",
+   "quote": "j’ai eu beau l’achever en lui enfonçant ma masse, au travers de sa maudite armure noire, dans son maudit cœur noir"
+  },
+  {
+   "id": "lyanna-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Morte ; Robert dit que Rhaegar l'a dans la mort.",
+   "quote": "j’ai eu beau l’achever en lui enfonçant ma masse, au travers de sa maudite armure noire, dans son maudit cœur noir"
+  },
+  {
+   "id": "tregar",
+   "how": "mort de blessure",
+   "certain": true,
+   "text": "Mort de la blessure reçue de Ned.",
+   "quote": "Tregar a succombé ce matin à la blessure reçue de la main de lord Stark."
+  },
+  {
+   "id": "martyn-cassel",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Mort et enterré dans le sud lors du combat de la tour.",
+   "quote": "Le fier Martyn Cassel, père de Jory"
+  }
+ ]
 }

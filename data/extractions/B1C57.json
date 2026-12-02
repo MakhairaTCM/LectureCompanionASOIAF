@@ -769,5 +769,14 @@
    "text": "Robert est le fils de Lysa Arryn.",
    "quote": "Lady Lysa Arryn et son fils, lord Robert."
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Décès brutal évoqué en conseil.",
+   "quote": "le décès brutal de notre bien-aimé Robert"
+  }
  ]
 }

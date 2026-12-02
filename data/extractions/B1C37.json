@@ -397,5 +397,28 @@
   }
  ],
  "kinship": [],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "stiv",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué d'une flèche par Theon.",
+   "quote": "Seul demeurait désormais le grand chauve, Stiv."
+  },
+  {
+   "id": "hali",
+   "how": "tué",
+   "certain": true,
+   "text": "Tuée par Eté.",
+   "quote": "lorsqu’Eté se réattabla devant le cadavre de Hali"
+  },
+  {
+   "id": "jory-cassel",
+   "how": "tué",
+   "certain": false,
+   "text": "Annoncé mort par message d'Alyn, assassiné par le Régicide.",
+   "quote": "Jory Cassel est mort. Et Wyl, et Heward aussi. Assassinés par le Régicide."
+  }
+ ]
 }

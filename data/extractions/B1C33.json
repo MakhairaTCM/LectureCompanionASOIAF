@@ -360,5 +360,14 @@
    "quote": "Nous aurions dû faire tuer Viserys et sa sœur voilà des années, mais Sa Majesté mon frère a commis la faute d’écouter Jon Arryn."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort de Jon Arryn tenue pour acquise ; Ned le croit assassiné.",
+   "quote": "Stannis détenait sans le moindre doute les clefs du secret que Jon avait payé de sa vie."
+  }
+ ]
 }

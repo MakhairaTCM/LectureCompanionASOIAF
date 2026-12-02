@@ -376,5 +376,14 @@
    "text": "Alalaya est la fille de Chataya.",
    "quote": "comme Marei est en train de nous apprendre à lire"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "tué",
+   "certain": true,
+   "text": "Robert a été tué, avec la part de Lancel.",
+   "quote": "la part pitoyable qu’il avait prise au meurtre de Robert"
+  }
  ]
 }

@@ -297,5 +297,14 @@
  "omens": [],
  "reader_inferences": [],
  "kinship": [],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort tenue pour acquise ; Lysa accuse Tyrion de l'avoir assassiné.",
+   "quote": "Je te présente Tyrion le Lutin, de la maison Lannister, qui a assassiné ton père."
+  }
+ ]
 }

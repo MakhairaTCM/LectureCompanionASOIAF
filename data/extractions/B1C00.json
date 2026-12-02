@@ -171,5 +171,14 @@
  "reader_inferences": [],
  "control": [],
  "kinship": [],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "waymar-royce",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par les Autres après que son épée s'est brisée.",
+   "quote": "l’acier se rompit, la longue épée vola en mille menus morceaux"
+  }
+ ]
 }

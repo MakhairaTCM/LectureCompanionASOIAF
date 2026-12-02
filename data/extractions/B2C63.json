@@ -404,5 +404,14 @@
    "text": "Viserys est le frère de Daenerys.",
    "quote": "Je descends de Rhaenys et d’Aegon par leur fils Aenys et leur petit-fils Jaehaerys."
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "Arstan annonce que Robert l'Usurpateur est mort, fait tenu pour acquis.",
+   "quote": "Robert l’Usurpateur est mort, et le royaume saigne."
+  }
  ]
 }

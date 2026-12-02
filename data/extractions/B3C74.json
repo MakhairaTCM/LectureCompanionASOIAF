@@ -549,5 +549,35 @@
    "text": "Gregor est le frère de Sandor.",
    "quote": "nous pourrons gagner le Val par mer"
   }
+ ],
+ "deaths": [
+  {
+   "id": "polliver",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Sandor dans l'auberge.",
+   "quote": "La lame avait pris Polliver en pleine gueule"
+  },
+  {
+   "id": "titilleur",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Arya, frappé dans le dos.",
+   "quote": "la main de Titilleur qui, d'un moulinet fulgurant, lançait un éclair d'argent"
+  },
+  {
+   "id": "joffrey",
+   "how": "mort (empoisonnement affirmé)",
+   "certain": false,
+   "text": "Polliver annonce que le roi est mort.",
+   "quote": "Le roi Joffrey est mort, tu sais, ajouta-t-il."
+  },
+  {
+   "id": "mycah",
+   "how": "tué",
+   "certain": true,
+   "text": "Sandor avoue l'avoir tué.",
+   "quote": "J'ai tué ton garçon boucher."
+  }
  ]
 }

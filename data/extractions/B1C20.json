@@ -383,5 +383,21 @@
    "quote": "Sansa accablait sa sœur de reproches et lui répétait que Lady était morte à la place de Nymeria."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "brandon-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort depuis quatorze ans.",
+   "quote": "votre frère se délite dans sa tombe glacée depuis quatorze ans"
+  },
+  {
+   "id": "fils-de-rhaegar",
+   "how": "tué",
+   "certain": true,
+   "text": "Ned se souvient de son petit cadavre.",
+   "quote": "Il revit le cadavre minuscule du fils de Rhaegar, sa tête en bouillie"
+  }
+ ]
 }

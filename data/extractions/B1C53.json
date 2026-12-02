@@ -679,5 +679,28 @@
    "text": "L'oncle Brandon est le fils du vieux lord Rickard.",
    "quote": "Tout comme Grand-Père, le vieux lord Rickard, et l’oncle Brandon, son fils, et deux cents de ses meilleurs hommes."
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort annoncée par la lettre de Sansa.",
+   "quote": "Le roi Robert n’est plus."
+  },
+  {
+   "id": "lady",
+   "how": "tué",
+   "certain": true,
+   "text": "Ses restes sont enterrés à Winterfell.",
+   "quote": "les restes de Lady"
+  },
+  {
+   "id": "tyrion-lannister",
+   "how": "tué",
+   "certain": false,
+   "text": "Rumeur selon laquelle Catelyn l'aurait tué et pendu à Vivesaigues.",
+   "quote": "Mère avait trucidé le Lutin et pendu son cadavre aux murs de Vivesaigues"
+  }
  ]
 }

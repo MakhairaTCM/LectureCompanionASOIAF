@@ -398,5 +398,14 @@
    "text": "Selon Lommy, Gendry serait un bâtard de lord Stark.",
    "quote": "Parierais que c’ ’t un bâtard de c’ traître"
   }
+ ],
+ "deaths": [
+  {
+   "id": "femme-manchote",
+   "how": "blessure",
+   "certain": true,
+   "text": "La femme manchote meurt à l'aube.",
+   "quote": "La femme mourut à l’aube."
+  }
  ]
 }

@@ -48,6 +48,9 @@ for f in files:
     for r in e.get("reader_inferences", []):
         for ev in r.get("evidence", []):
             if order.get(ev, 1e9) > order[cid]: err(f"déduction appuyée sur un chapitre futur : {ev}")
+    for d in e.get("deaths", []):
+        if d.get("id") not in ids: err(f"deaths.id absent de characters : {d.get('id')}")
+        if norm(d.get("quote", "")) not in text: err("deaths sans citation du chapitre")
     for l in e.get("kinship", []):
         if l.get("rel") not in {"parent", "conjoint", "fiance", "fratrie"}: err(f"kinship.rel inconnue : {l.get('rel')}")
         if norm(l.get("quote", "")) not in text: err("kinship sans citation du chapitre")

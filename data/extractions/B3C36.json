@@ -521,5 +521,21 @@
    "text": "Selon ser Axell, il remplacerait son frère Alester comme Main.",
    "quote": "jamais je n'ai commis aucune espèce de trahison"
   }
+ ],
+ "deaths": [
+  {
+   "id": "renly",
+   "how": "mort",
+   "certain": true,
+   "text": "La mort de Renly est tenue pour acquise.",
+   "quote": "Elle ne m'a pas quitté un instant."
+  },
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Robert est mort, Stannis soupçonne un assassinat.",
+   "quote": "Il se peut qu'elle l'ait également assassiné, tout comme elle a assassiné Jon Arryn et Ned Stark."
+  }
  ]
 }

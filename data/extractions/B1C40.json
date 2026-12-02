@@ -399,5 +399,28 @@
    "quote": "Elle a refusé à Baelish ce qu’elle a accordé à Stark, son promis"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "vardis-egen",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Bronn lors du duel judiciaire.",
+   "quote": "Quelques spasmes, et ser Vardis Egen s’immobilisa."
+  },
+  {
+   "id": "jon-arryn",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort tenue pour acquise ; Lysa accuse Tyrion de l'avoir empoisonné.",
+   "quote": "Puisqu’il a empoisonné la Main du Roi et fait de mon pauvre bébé un orphelin, qu’il paye, à présent !"
+  },
+  {
+   "id": "alyssa-arryn",
+   "how": "mort",
+   "certain": false,
+   "text": "Morte selon la légende, condamnée à pleurer sans trêve.",
+   "quote": "Alyssa Arryn s’était, à sa mort, retrouvée condamnée par les dieux à pleurer sans trêve"
+  }
+ ]
 }

@@ -308,5 +308,42 @@
    "text": "Devan est un fils de Davos.",
    "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
   }
+ ],
+ "deaths": [
+  {
+   "id": "dale",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "Davos pleure la mort de son fils Dale.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "id": "blurd",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "Davos pleure la mort de son fils Blurd.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "id": "maric",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "Davos pleure la mort de son fils Maric.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "id": "matthos",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "Davos pleure la mort de son fils Matthos.",
+   "quote": "Mes fils sont morts, Dale et Blurd, Maric et Matthos, Devan aussi, peut-être."
+  },
+  {
+   "id": "cressen",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Davos, Mélisandre a tué le vieux mestre Cressen.",
+   "quote": "quand elle a tué le vieux mestre Cressen"
+  }
  ]
 }

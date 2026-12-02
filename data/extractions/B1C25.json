@@ -438,5 +438,14 @@
    "quote": "La graine est vigoureuse."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "mort de maladie",
+   "certain": true,
+   "text": "Mort subite, d'une maladie selon Pycelle ; Ned suggère un empoisonnement.",
+   "quote": "La mort de lord Jon ne fut pas plus bizarre qu’aucune autre."
+  }
+ ]
 }

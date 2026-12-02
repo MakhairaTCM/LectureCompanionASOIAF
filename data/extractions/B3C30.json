@@ -338,5 +338,14 @@
    "text": "Eddard est le père de Jon.",
    "quote": "Un rempart ne tire sa force que de la force de ses défenseurs."
   }
+ ],
+ "deaths": [
+  {
+   "id": "jarl",
+   "how": "mort dans une chute",
+   "certain": true,
+   "text": "Mort dans la chute d'un pan de glace, retrouvé empalé sur une branche.",
+   "quote": "On retrouva Jarl dans un arbre, empalé sur une branche déchiquetée."
+  }
  ]
 }

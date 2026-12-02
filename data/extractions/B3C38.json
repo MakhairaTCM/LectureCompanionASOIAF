@@ -583,5 +583,21 @@
    "text": "Géry est le benjamin des fils de lord Tytos.",
    "quote": "Gérion, le benjamin des quatre fils de lord Tytos Lannister"
   }
+ ],
+ "deaths": [
+  {
+   "id": "lady-joanna",
+   "how": "morte en couches",
+   "certain": true,
+   "text": "Morte en donnant le jour à Tyrion.",
+   "quote": "Comme Mère était morte en lui donnant le jour"
+  },
+  {
+   "id": "oncle-gery",
+   "how": "mort",
+   "certain": false,
+   "text": "Probablement mort au-delà des mers.",
+   "quote": "Gérion, le benjamin des quatre fils de lord Tytos Lannister"
+  }
  ]
 }

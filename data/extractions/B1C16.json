@@ -285,5 +285,21 @@
    "quote": "Aie au moins le courage de le faire de tes propres mains."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "lady",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Tuée par Ned avec Glace sur exigence de la reine.",
+   "quote": "Lady était la plus menue de la portée, la plus jolie, la plus gracieuse et la plus docile."
+  },
+  {
+   "id": "mycah",
+   "how": "tué",
+   "certain": true,
+   "text": "Abattu par le Limier alors qu'il fuyait, corps rapporté.",
+   "quote": "Un coup formidable l’avait quasiment partagé en deux depuis l’épaule jusqu’à la ceinture."
+  }
+ ]
 }

@@ -922,5 +922,28 @@
    "text": "Khal Drogo est le mari mort de Daenerys.",
    "quote": "venus au monde par la mort de son mari, de son fils avorté"
   }
+ ],
+ "deaths": [
+  {
+   "id": "doreah",
+   "how": "mort de maladie",
+   "certain": true,
+   "text": "Doreah meurt de fièvre pendant la marche.",
+   "quote": "Doreah, minée par la fièvre, ne cessait d’empirer."
+  },
+  {
+   "id": "premiere-epouse-de-jorah",
+   "how": "mort en couches",
+   "certain": true,
+   "text": "La première épouse de Jorah est morte après trois fausses couches.",
+   "quote": "Trois fausses couches la privèrent de me donner un héritier"
+  },
+  {
+   "id": "khal-drogo",
+   "how": "mort",
+   "certain": true,
+   "text": "Drogo est mort sans avoir coupé sa chevelure.",
+   "quote": "mort sans avoir jamais coupé sa chevelure"
+  }
  ]
 }

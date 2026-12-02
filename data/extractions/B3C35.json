@@ -649,5 +649,28 @@
    "text": "Jaime est le frère de Tyrion.",
    "quote": "Il avait juré de la rendre contre son frère"
   }
+ ],
+ "deaths": [
+  {
+   "id": "hoster-tully",
+   "how": "mort de maladie",
+   "certain": true,
+   "text": "Mort après une longue consomption, confié à la rivière.",
+   "quote": "Les Tully tiraient leurs forces de la rivière"
+  },
+  {
+   "id": "ser-rodrik",
+   "how": "tué",
+   "certain": false,
+   "text": "Dit tué lors de la bataille de Winterfell, selon une lettre.",
+   "quote": "Votre gouverneur a été tué."
+  },
+  {
+   "id": "ramsay",
+   "how": "mort",
+   "certain": false,
+   "text": "Dit mort en pleutre, selon des rapports contradictoires.",
+   "quote": "Ramsay a péri en pleutre. Enfin, c'est ce qu'on m'a dit."
+  }
  ]
 }

@@ -728,5 +728,28 @@
    "text": "Edmure s'est engagé à épouser Roslin Frey.",
    "quote": "Edmure Tully s'est engagé à épouser lady Roslin Frey"
   }
+ ],
+ "deaths": [
+  {
+   "id": "aerys-targaryen",
+   "how": "tué",
+   "certain": true,
+   "text": "Abattu par Jaime.",
+   "quote": "j'abattis Aerys avant qu'il ne pût dépêcher quelqu'un d'autre auprès des pyromants"
+  },
+  {
+   "id": "rossart",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Jaime alors qu'il fuyait déguisé.",
+   "quote": "Rossart filait vers une poterne, accoutré en homme d'armes des plus ordinaires"
+  },
+  {
+   "id": "lord-chelsted",
+   "how": "brûlé vif",
+   "certain": true,
+   "text": "Brûlé vif sur ordre d'Aerys.",
+   "quote": "Cela lui valut d'être brûlé vif"
+  }
  ]
 }

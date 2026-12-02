@@ -628,5 +628,35 @@
    "text": "Elia de Dorne est la mère du dauphin Aegon.",
    "quote": "C’est lui qui, selon certains témoins, avait fracassé contre un mur la tête du dauphin, Aegon Targaryen"
   }
+ ],
+ "deaths": [
+  {
+   "id": "hugh-du-val",
+   "how": "tué",
+   "certain": true,
+   "text": "Chevalier tué par ser Gregor au tournoi, ancien écuyer de Jon Arryn.",
+   "quote": "Il avait été l’écuyer de Jon Arryn pendant quatre ans, poursuivait Selmy."
+  },
+  {
+   "id": "fils-de-rhaegar",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon certains témoins, tué par Gregor Clegane.",
+   "quote": "C’est lui qui, selon certains témoins, avait fracassé contre un mur la tête du dauphin, Aegon Targaryen"
+  },
+  {
+   "id": "elia-de-dorne",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon des chuchotements, violée et tuée par Gregor Clegane.",
+   "quote": "C’est lui qui, selon certains témoins, avait fracassé contre un mur la tête du dauphin, Aegon Targaryen"
+  },
+  {
+   "id": "jon-arryn",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort de Jon Arryn tenue pour acquise ; la cause (assassinat) n'est qu'alléguée.",
+   "quote": "D’un poison qu’on appelle les larmes de Lys."
+  }
  ]
 }

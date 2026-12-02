@@ -327,5 +327,21 @@
    "quote": "Elle ne trahirait pas Jon. Même avec Père."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "mycah",
+   "how": "tué",
+   "certain": true,
+   "text": "Mort de Mycah, imputée au Limier.",
+   "quote": "Ce meurtre n’est imputable qu’au Limier, à lui seul et à l’horrible femme qu’il sert."
+  },
+  {
+   "id": "lyanna-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Morte jeune.",
+   "quote": "Oui, belle. Belle et opiniâtre et morte dans la fleur de l’âge."
+  }
+ ]
 }

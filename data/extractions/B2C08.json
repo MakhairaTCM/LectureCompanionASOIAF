@@ -431,5 +431,14 @@
    "text": "Horas et Hobber Redwyne sont frères.",
    "quote": "Ser Horas et ser Hobber Redwyne ont soudoyé un garde pour déguerpir par une porte dérobée"
   }
+ ],
+ "deaths": [
+  {
+   "id": "eddard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Slynt revendique l'ordre contre lord Stark, exécuté.",
+   "quote": "J’ai donné l’ordre, et je le referais. Lord Stark était un traître."
+  }
  ]
 }

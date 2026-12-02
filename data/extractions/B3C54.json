@@ -722,5 +722,42 @@
    "text": "Marya est l'épouse de Davos.",
    "quote": "vers le sud où l'attendaient Marya et les deux petits derniers"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robb-stark",
+   "how": "tué",
+   "certain": true,
+   "text": "Sa mort est tenue pour acquise par Stannis, qui l'attribue à Walder Frey.",
+   "quote": "Cette belle ouvrage porte plutôt la signature de Walder Frey que celle d'un dieu."
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "tuée",
+   "certain": false,
+   "text": "Selon Sladhor Saan, tuée puis jetée nue dans la rivière.",
+   "quote": "Dame la mère a été tuée, elle aussi, puis jetée nue dans la rivière."
+  },
+  {
+   "id": "aerion",
+   "how": "mort après avoir bu du grégeois",
+   "certain": true,
+   "text": "Mort dans les hurlements après avoir bu du grégeois.",
+   "quote": "Aerion le Flamboyant se gorgea de grégeois pour opérer sa métamorphose"
+  },
+  {
+   "id": "cressen",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort après son conflit avec Mélisandre.",
+   "quote": "Jusqu'à ce qu'il entre en collision avec Mélisandre et finisse par en mourir."
+  },
+  {
+   "id": "roro-uhoris",
+   "how": "décapité",
+   "certain": true,
+   "text": "Décapité à Fort Levant pour trafic d'armes.",
+   "quote": "le Bâtard avait payé ce crime de sa tête, en plus de sa cargaison"
+  }
  ]
 }

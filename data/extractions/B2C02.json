@@ -663,5 +663,21 @@
    "text": "Bran est le frère de Sansa.",
    "quote": "Ma loyauté est tout acquise à mon bien-aimé Joffrey."
   }
+ ],
+ "deaths": [
+  {
+   "id": "viserys-targaryen",
+   "how": "mort",
+   "certain": false,
+   "text": "Selon Joffrey, Viserys serait mort couronné d'or fondu.",
+   "quote": "Mère dit que les Dothrakis l’ont finalement couronné. D’or en fusion."
+  },
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Robert est mort, tué par un sanglier selon Joffrey.",
+   "quote": "Oui, c’est très triste, un sanglier l’a tué."
+  }
  ]
 }

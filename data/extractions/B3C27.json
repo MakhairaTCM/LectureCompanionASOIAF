@@ -412,5 +412,21 @@
    "text": "Rhaegar est le frère de Daenerys.",
    "quote": "épargnez les enfants de moins de douze ans, et brisez les chaînes de chaque esclave que vous croiserez."
   }
+ ],
+ "deaths": [
+  {
+   "id": "grazdan-le-vieux",
+   "how": "tué",
+   "certain": true,
+   "text": "Abattu d'une flèche, il meurt en rampant.",
+   "quote": "Les Immaculés ne daignèrent pas même baisser les yeux pour le regarder crever."
+  },
+  {
+   "id": "eroeh",
+   "how": "tué",
+   "certain": true,
+   "text": "Tuée par Mago après avoir été reprise.",
+   "quote": "cela n'empêcha pas Mago de la reprendre"
+  }
  ]
 }

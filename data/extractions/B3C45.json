@@ -852,5 +852,49 @@
    "text": "Lynce Hightower est la seconde épouse de Jorah.",
    "quote": "pour une Hightower de Villevieille, le Nord n'était pas vivable"
   }
+ ],
+ "deaths": [
+  {
+   "id": "balon-greyjoy",
+   "how": "mort dans une tempête",
+   "certain": false,
+   "text": "Selon un capitaine marchand, mort dans une tempête, le pont de pierre brisé.",
+   "quote": "le vieux roi Balon traversait un de ces machins qu'ils ont comme ponts"
+  },
+  {
+   "id": "lord-botley",
+   "how": "noyé",
+   "certain": false,
+   "text": "Selon le capitaine, noyé par Euron.",
+   "quote": "Des voiles noires, une coque rouge et un équipage de muets."
+  },
+  {
+   "id": "bran-stark",
+   "how": "mort",
+   "certain": false,
+   "text": "Robb le considère comme mort.",
+   "quote": "Arya nous a quittés, comme Bran et Rickon"
+  },
+  {
+   "id": "rickon-stark",
+   "how": "mort",
+   "certain": false,
+   "text": "Robb le considère comme mort.",
+   "quote": "Arya nous a quittés, comme Bran et Rickon"
+  },
+  {
+   "id": "tristifer-iv",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Mort contre sept rois andals.",
+   "quote": "La Masse de Justice, on le surnommait."
+  },
+  {
+   "id": "aegon-iv",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort sur son lit de mort après avoir légitimé ses bâtards.",
+   "quote": "Aegon IV légitima tous ses bâtards sur son lit de mort."
+  }
  ]
 }

@@ -470,5 +470,14 @@
    "quote": "il s'assura de la chose en ouvrant la pauvre bête d'un coup de couteau"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "guncer-solverre",
+   "how": "brûlé sur le bûcher",
+   "certain": true,
+   "text": "Mort sur le bûcher de Mélisandre.",
+   "quote": "lord Guncer Solverre avait eu jusqu'à sa mort sur le bûcher de Mélisandre un vassal exemplaire"
+  }
+ ]
 }

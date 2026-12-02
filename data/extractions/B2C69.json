@@ -446,5 +446,56 @@
    "text": "Jojen est le frère de Meera.",
    "quote": "Notre chemin va vers le nord"
   }
+ ],
+ "deaths": [
+  {
+   "id": "cley-cerwyn",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Selon Luwin, le petit Cerwyn est mort.",
+   "quote": "Mort, le petit Cerwyn."
+  },
+  {
+   "id": "ser-rodrik",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Selon Luwin, ser Rodrik est mort.",
+   "quote": "Et ser Rodrik, Leobald Tallhart, lady Corbois..., morts, tous."
+  },
+  {
+   "id": "leobald-tallhart",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Selon Luwin, Leobald Tallhart est mort.",
+   "quote": "Et ser Rodrik, Leobald Tallhart, lady Corbois..., morts, tous."
+  },
+  {
+   "id": "donella-corbois",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Selon Luwin, lady Corbois est morte.",
+   "quote": "Et ser Rodrik, Leobald Tallhart, lady Corbois..., morts, tous."
+  },
+  {
+   "id": "mikken",
+   "how": "tué",
+   "certain": true,
+   "text": "Mikken est mort, les Fer-nés tiennent l'armurerie.",
+   "quote": "une fois Mikken mort et les Fer-nés maîtres de l’armurerie"
+  },
+  {
+   "id": "tym-la-grele",
+   "how": "tué à la hache",
+   "certain": true,
+   "text": "Tym-la-Grêle est mort dans la cour, défiguré d'un coup de hache.",
+   "quote": "En dépit du coup de hache qui l’avait défiguré, Bran reconnut quelque part Tym-la-Grêle."
+  },
+  {
+   "id": "lorren-le-noir",
+   "how": "tué au combat",
+   "certain": true,
+   "text": "Lorren le Noir est mort dans la cour, taillé en pièces.",
+   "quote": "En a pris plus d’un dans la mort, lui."
+  }
  ]
 }

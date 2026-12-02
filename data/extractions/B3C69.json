@@ -646,5 +646,49 @@
    "quote": "L'enfant devrait venir incessamment"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "alyn-le-rouge",
+   "how": "tué d'une flèche",
+   "certain": true,
+   "text": "Tué trois jours plus tôt, son cadavre gît au pied du Mur.",
+   "quote": "Trois jours plus tôt, la jambe d'Alyn le Rouge des Roseraies"
+  },
+  {
+   "id": "donal-noye",
+   "how": "tué",
+   "certain": true,
+   "text": "Mort, Jon a pris en main le Mur.",
+   "quote": "lorsque fut tué Donal Noye"
+  },
+  {
+   "id": "ygrid",
+   "how": "morte",
+   "certain": true,
+   "text": "Morte, Jon porte son deuil.",
+   "quote": "Son deuil d'Ygrid était trop récent"
+  },
+  {
+   "id": "quorin-halfhand",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Jon dans les Crocgivre.",
+   "quote": "le dégonflé qu'a tué le Mimain"
+  },
+  {
+   "id": "mormont",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Assassiné par les tourne-casaques.",
+   "quote": "Il a assassiné Qhorin, exactement de la même façon que ses copains tourne-casaque ont assassiné lord Mormont"
+  },
+  {
+   "id": "eddard-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort en traître selon Slynt.",
+   "quote": "Ton père est mort traître."
+  }
+ ]
 }

@@ -663,5 +663,14 @@
    "text": "Robb est le frère d'Arya.",
    "quote": "N’empêche que les anciens dieux l’avaient abandonné."
   }
+ ],
+ "deaths": [
+  {
+   "id": "gardes-de-la-tour-de-la-veuve",
+   "how": "tué",
+   "certain": true,
+   "text": "Les huit gardes sont massacrés par Rorge, Mordeur et Jaqen.",
+   "quote": "Huit gardes, compta Arya."
+  }
  ]
 }

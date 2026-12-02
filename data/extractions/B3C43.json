@@ -759,5 +759,28 @@
    "text": "Lysa est la sœur de Catelyn.",
    "quote": "Nous l'emmenons à Vivesaigues, auprès de sa mère."
   }
+ ],
+ "deaths": [
+  {
+   "id": "ashara-dayne",
+   "how": "suicide en se jetant à la mer",
+   "certain": true,
+   "text": "Morte en se jetant dans la mer du haut de la Sabrecaux.",
+   "quote": "Elle avait le cœur brisé."
+  },
+  {
+   "id": "arthur-dayne",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort avant sa sœur.",
+   "quote": "Mon père était le frère aîné de ser Arthur."
+  },
+  {
+   "id": "hoster-tully",
+   "how": "mort",
+   "certain": false,
+   "text": "Selon la naine, il est mort.",
+   "quote": "lord Hoster Tully, il est mort aussi"
+  }
  ]
 }

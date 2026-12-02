@@ -482,5 +482,28 @@
    "quote": "aucune réponse n’était arrivée"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "benjen-stark",
+   "how": "mort",
+   "certain": false,
+   "text": "Yoren pense qu'il doit être mort ; Robb refuse de le croire.",
+   "quote": "Beaucoup trop, reprit Yoren. Il doit être mort."
+  },
+  {
+   "id": "brandon-stark-nourrisson",
+   "how": "mort de maladie",
+   "certain": true,
+   "text": "Mort à trois ans d'un refroidissement, selon Vieille Nan.",
+   "quote": "le nourrisson mourut, à trois ans, d’un refroidissement d’été"
+  },
+  {
+   "id": "brandon-stark",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Assassiné par le roi dément bien avant la naissance de Bran.",
+   "quote": "l’oncle assassiné, bien avant sa propre naissance, par le roi dément"
+  }
+ ]
 }

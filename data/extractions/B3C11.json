@@ -606,5 +606,35 @@
    "text": "Tywin projetait de marier Jaime à Lysa Tully.",
    "quote": "projetant de le marier à Lysa Tully"
   }
+ ],
+ "deaths": [
+  {
+   "id": "aerys-targaryen",
+   "how": "tué",
+   "certain": true,
+   "text": "Jaime a tué le roi Aerys d'un revers en travers de la gorge.",
+   "quote": "Et il suffit d'un simple revers en travers de gorge pour que tout s'achève."
+  },
+  {
+   "id": "rossart",
+   "how": "tué",
+   "certain": true,
+   "text": "Rossart a été tué par Jaime.",
+   "quote": "Main de quinze jours, rien de plus qu'une nouvelle fantaisie folle du roi fou"
+  },
+  {
+   "id": "harlan-grandison",
+   "how": "mort de vieillesse",
+   "certain": true,
+   "text": "Ser Harlan Grandison est mort de vieillesse.",
+   "quote": "dont les armoiries étaient un lion dormant"
+  },
+  {
+   "id": "renly",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Brienne, Renly a été tué par une ombre, ce que Jaime n'a pas vu.",
+   "quote": "Lady Catelyn était présente, au moment du meurtre de Sa Majesté, elle a vu. C'était une ombre."
+  }
  ]
 }

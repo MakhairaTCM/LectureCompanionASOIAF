@@ -344,5 +344,14 @@
    "text": "Jon est le demi-frère d'Arya.",
    "quote": "Aiguille, elle la tenait de Jon Snow."
   }
+ ],
+ "deaths": [
+  {
+   "id": "eddard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Eddard a été exécuté par ser Ilyn avec Glace.",
+   "quote": "après que ser Ilyn, la Justice du roi, l’avait utilisée pour perpétrer le meurtre"
+  }
  ]
 }

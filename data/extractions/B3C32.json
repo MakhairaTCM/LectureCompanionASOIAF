@@ -648,5 +648,14 @@
    "text": "Tywin parle de Cersei comme de la sœur de Tyrion.",
    "quote": "À en croire Varys, elle a prétendu que ta sœur était trop vieille"
   }
+ ],
+ "deaths": [
+  {
+   "id": "renly",
+   "how": "mort",
+   "certain": true,
+   "text": "Tywin tient Renly pour mort.",
+   "quote": "Il n'y a qu'un roi, à Westeros."
+  }
  ]
 }

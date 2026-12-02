@@ -731,5 +731,21 @@
    "text": "Sansa est promise à Joffrey.",
    "quote": "L’aînée est encore promise à Joffrey."
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "tué",
+   "certain": true,
+   "text": "Ned se reproche de l'avoir laissé tuer.",
+   "quote": "Je t’ai menti, je t’ai caché la vérité. Je les ai laissés te tuer."
+  },
+  {
+   "id": "elia-de-dorne",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Varys, les Martell ruminent le meurtre d'Elia.",
+   "quote": "dépassant sa femme, Elia Martell, princesse de Dorne"
+  }
  ]
 }

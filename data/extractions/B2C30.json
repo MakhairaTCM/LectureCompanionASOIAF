@@ -434,5 +434,21 @@
    "text": "Robb est le frère d'Arya.",
    "quote": "comment le retrouverait-elle pour le tuer ?"
   }
+ ],
+ "deaths": [
+  {
+   "id": "lord-cerwyn",
+   "how": "mort de blessures",
+   "certain": true,
+   "text": "Lord Cerwyn succombe à ses blessures.",
+   "quote": "lord Cerwyn avait succombé"
+  },
+  {
+   "id": "chiswyck",
+   "how": "mort",
+   "certain": true,
+   "text": "Chiswyck est trouvé mort, le cou rompu.",
+   "quote": "s’est rompu le col"
+  }
  ]
 }

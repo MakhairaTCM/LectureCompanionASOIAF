@@ -389,5 +389,14 @@
    "text": "Robb est le frère d'Arya.",
    "quote": "Parce que Vivesaigues appartient à mon grand-père et que Robb, mon frère, y sera"
   }
+ ],
+ "deaths": [
+  {
+   "id": "sentinelle-de-la-poterne",
+   "how": "égorgé",
+   "certain": true,
+   "text": "Arya égorge la sentinelle de la poterne arrière.",
+   "quote": "égorgé la sentinelle de la poterne arrière en faisant mine de lui offrir la piécette en fer donnée par Jaqen H'ghar"
+  }
  ]
 }

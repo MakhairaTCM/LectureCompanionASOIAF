@@ -460,5 +460,14 @@
    "text": "Cersei dit que son mari l'avait déjà frappée.",
    "quote": "Une ou deux fois, dit-elle en s’écartant un peu."
   }
+ ],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "tué",
+   "certain": true,
+   "text": "Ned comprend la vérité sur la mort de Jon Arryn.",
+   "quote": "La voilà, l’épée qui tua Jon Arryn, comprit-il alors"
+  }
  ]
 }

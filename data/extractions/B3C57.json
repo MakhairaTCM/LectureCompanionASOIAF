@@ -651,5 +651,28 @@
    "text": "Khal Drogo est l'époux défunt de Daenerys.",
    "quote": "Mon bon plaisir est qu'Arstan soit fait chevalier, ser Jorah."
   }
+ ],
+ "deaths": [
+  {
+   "id": "mero-le-batard-du-titan",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Arstan à coups de bâton.",
+   "quote": "Arstan l'a tué."
+  },
+  {
+   "id": "oznak-zo-pahl",
+   "how": "tué en combat singulier",
+   "certain": true,
+   "text": "Décapité par Belwas devant Meereen.",
+   "quote": "en trois coups formidables, écourta le héros d'une bonne tête"
+  },
+  {
+   "id": "khal-drogo",
+   "how": "mort de blessure",
+   "certain": true,
+   "text": "Khal Drogo est mort d'une blessure.",
+   "quote": "une blessure analogue lui ayant fait perdre Khal Drogo"
+  }
  ]
 }

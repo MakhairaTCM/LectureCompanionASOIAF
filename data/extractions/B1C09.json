@@ -324,5 +324,14 @@
    "quote": "Je vais le dire à Mère !"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "brandon-stark",
+   "how": "assassiné",
+   "certain": false,
+   "text": "Selon Jaime, compté parmi les otages assassinés par Targaryen.",
+   "quote": "L’un des otages assassinés par Targaryen."
+  }
+ ]
 }

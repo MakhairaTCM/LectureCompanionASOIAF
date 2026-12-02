@@ -564,5 +564,21 @@
    "text": "Robert est le fils de Lysa Arryn.",
    "quote": "jamais elle ne se séparera de lui"
   }
+ ],
+ "deaths": [
+  {
+   "id": "steffon-baratheon",
+   "how": "noyé",
+   "certain": true,
+   "text": "Lord Steffon a péri dans le naufrage de sa galère.",
+   "quote": "sombra, juste en vue d’Accalmie, Fière-à-Vent, la galère à deux mâts de lord Baratheon"
+  },
+  {
+   "id": "beric",
+   "how": "mort",
+   "certain": false,
+   "text": "Béric Dondarrion est porté disparu, certains le disent mort.",
+   "quote": "Béric Dondarrion est porté disparu, d’aucuns le prétendent mort"
+  }
  ]
 }

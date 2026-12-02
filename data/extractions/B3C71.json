@@ -698,5 +698,14 @@
    "text": "Rhaego est le fils de Daenerys.",
    "quote": "Rhaego, son fils, y avait péri."
   }
+ ],
+ "deaths": [
+  {
+   "id": "marchand-de-vins",
+   "how": "traîné derrière un cheval",
+   "certain": true,
+   "text": "Traîné derrière le cheval de Daenerys jusqu'à sa mort.",
+   "quote": "traîné le marchand de vin derrière son cheval jusqu'à ce qu'il ne subsiste plus rien de lui"
+  }
  ]
 }

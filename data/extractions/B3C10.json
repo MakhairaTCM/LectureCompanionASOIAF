@@ -578,5 +578,56 @@
    "text": "Devan est un fils de Davos.",
    "quote": "votre petit Devan se trouvait parmi ceux que nous avons rembarqués à la fin"
   }
+ ],
+ "deaths": [
+  {
+   "id": "cressen",
+   "how": "empoisonné",
+   "certain": true,
+   "text": "Cressen est mort après avoir partagé la coupe empoisonnée, Davos s'en souvient.",
+   "quote": "c'était le mestre qui était mort, pas la prêtresse rouge"
+  },
+  {
+   "id": "renly",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Davos, Mélisandre a tué Renly.",
+   "quote": "C'est Mélisandre qui a tué Cressen et lord Renly et ce brave de Cortnay Penrose"
+  },
+  {
+   "id": "guncer-solverre",
+   "how": "brûlé",
+   "certain": false,
+   "text": "Selon Sladhor Saan, lord Solverre a été brûlé vif.",
+   "quote": "Tout juste, et les a brûlés tout comme elle vous brûlera."
+  },
+  {
+   "id": "fils-de-hubard-rambton",
+   "how": "brûlés",
+   "certain": false,
+   "text": "Selon Sladhor Saan, les fils d'Hubard Rambton ont été brûlés.",
+   "quote": "Tout juste, et les a brûlés tout comme elle vous brûlera."
+  },
+  {
+   "id": "lord-chytterling",
+   "how": "brûlé",
+   "certain": false,
+   "text": "Selon l'archer, lord Chytterling a brûlé sur la Néra.",
+   "quote": "Çui-là, connu. Brûlé sur la Néra."
+  },
+  {
+   "id": "will-crochete",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Selon l'archer, Will Crocheté est mort.",
+   "quote": "Mort et mort"
+  },
+  {
+   "id": "hal-le-verrat",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Selon l'archer, Hal le Verrat est mort.",
+   "quote": "Mort et mort"
+  }
  ]
 }

@@ -584,5 +584,14 @@
    "text": "Jaime est le frère de Tyrion.",
    "quote": "J’apporte une lettre de mon père, lord Tywin Lannister, Main du roi."
   }
+ ],
+ "deaths": [
+  {
+   "id": "eddard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Eddard a été exécuté sur décision de Joffrey.",
+   "quote": "Il avait pour consigne de faire grâce à Stark en lui permettant de prendre le noir."
+  }
  ]
 }

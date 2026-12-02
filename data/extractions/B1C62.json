@@ -652,5 +652,28 @@
    "text": "Jaime est le frère de Tyrion.",
    "quote": "Oui, Jaime était un meneur-né, les hommes le suivaient d’enthousiasme"
   }
+ ],
+ "deaths": [
+  {
+   "id": "lord-corbois",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "La mort de lord Corbois est annoncée.",
+   "quote": "Lord Corbois est mort"
+  },
+  {
+   "id": "conn",
+   "how": "tué",
+   "certain": true,
+   "text": "Conn, fils de Coratt, est tué d'un coup à la poitrine.",
+   "quote": "Ils ont tué Conn, fils de Coratt."
+  },
+  {
+   "id": "spadassin-du-nord",
+   "how": "tué",
+   "certain": true,
+   "text": "Il est tué d'un coup de hache par Tyrion.",
+   "quote": "et l’autre obtempéra"
+  }
  ]
 }

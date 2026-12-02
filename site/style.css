@@ -1095,3 +1095,9 @@ select:focus-visible, .btn:focus-visible, .tab:focus-visible, input:focus-visibl
   .kin-head h2 { font-size: 19px; }
 }
 .kin-node.guest rect:first-of-type { fill: #231811; stroke-dasharray: 4 3; }
+.kin-node.dead rect:first-of-type { fill: #1a1310; }
+.kin-node.dead .kin-name { fill: #b8a98f; }
+.kin-node.dead .kin-sub, .kin-node.dead-unsure .kin-sub { fill: #e08a7a; }
+.kin-node.died-now rect:first-of-type { stroke: #e8584a; stroke-width: 2.2; }
+.kin-legend .lg-dead { color: #e08a7a; font-weight: 700; }
+.kin-deadline { color: #e08a7a; padding: 8px 12px 0; }

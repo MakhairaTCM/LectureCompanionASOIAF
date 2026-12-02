@@ -409,5 +409,14 @@
    "text": "Arya s'excuse auprès de son père.",
    "quote": "Je suis désolée, Père. J’ai eu tort"
   }
+ ],
+ "deaths": [
+  {
+   "id": "lady",
+   "how": "tué",
+   "certain": true,
+   "text": "Sansa se souvient que Lady est morte.",
+   "quote": "la mort recouvra Lady"
+  }
  ]
 }

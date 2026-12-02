@@ -629,5 +629,28 @@
    "text": "Robb est le frère d'Arya.",
    "quote": "je me fais fort au moins de te renvoyer saine et sauve dans les bras de ta mère"
   }
+ ],
+ "deaths": [
+  {
+   "id": "septon-utt",
+   "how": "pendu",
+   "certain": true,
+   "text": "Jugé puis pendu à un orme.",
+   "quote": "Septon Utt ne fut pas long à pendre sous un grand orme"
+  },
+  {
+   "id": "kyle",
+   "how": "tué au combat",
+   "certain": true,
+   "text": "Tué d'un coup de lance à l'estomac pendant l'assaut.",
+   "quote": "Kyle encochait fébrilement une nouvelle flèche quand un homme vêtu de maille noire lui jeta une lance dans l'estomac."
+  },
+  {
+   "id": "yoren",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué avant d'avoir pu ramener Arya chez elle.",
+   "quote": "Yoren aussi lui avait promis de la ramener chez elle, au lieu de quoi il s'était fait tuer."
+  }
  ]
 }

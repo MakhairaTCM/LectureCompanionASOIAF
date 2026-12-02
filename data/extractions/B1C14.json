@@ -354,5 +354,14 @@
    "quote": "Vous n’avez pas quitté cette pièce depuis l’accident de Bran."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "assassin-b1c14",
+   "how": "tué",
+   "certain": true,
+   "text": "Égorgé par le loup de Bran après sa tentative d'assassinat.",
+   "quote": "le loup lui bondit à la gorge"
+  }
+ ]
 }

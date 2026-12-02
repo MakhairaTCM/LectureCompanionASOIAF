@@ -702,5 +702,28 @@
    "quote": "persuadé d'avoir Robert Baratheon pour père"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "joffrey",
+   "how": "mort",
+   "certain": true,
+   "text": "Joffrey est mort, persuadé d'avoir Robert pour père.",
+   "quote": "persuadé d'avoir Robert Baratheon pour père"
+  },
+  {
+   "id": "renly",
+   "how": "assassiné",
+   "certain": true,
+   "text": "La mort de Renly est tenue pour acquise, son meurtre est discuté.",
+   "quote": "Lady Brienne, je vous accuse du meurtre de lord Renly Baratheon."
+  },
+  {
+   "id": "emmon-cuy",
+   "how": "mort",
+   "certain": false,
+   "text": "Selon Loras, mort en jurant que Brienne avait tué Renly.",
+   "quote": "Emmon Cuy a juré que si, dans son dernier souffle."
+  }
+ ]
 }

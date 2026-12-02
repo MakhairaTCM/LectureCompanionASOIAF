@@ -479,5 +479,14 @@
    "text": "Lyanna était promise à Robert.",
    "quote": "On l’avait promise à Robert, mais le prince Rhaegar la ravit de vive force et la viola."
   }
+ ],
+ "deaths": [
+  {
+   "id": "richard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Lord Rickard est mort décapité par le roi Aerys.",
+   "quote": "lord Rickard, qui périt décapité par le roi Aerys le Fol"
+  }
  ]
 }

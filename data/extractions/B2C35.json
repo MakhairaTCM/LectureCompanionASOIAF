@@ -495,5 +495,35 @@
    "text": "Le bâtard Bolton a épousé de force lady Corbois.",
    "quote": "Après l’avoir épousée, le bâtard l’avait enfermée dans une tour et laissée mourir de faim."
   }
+ ],
+ "deaths": [
+  {
+   "id": "stafford-lannister",
+   "how": "tué",
+   "certain": false,
+   "text": "Tué à Croixbœuf selon la lettre de Robb.",
+   "quote": "Non. Ser Stafford Lannister. Qui a été tué durant le combat."
+  },
+  {
+   "id": "stevron-frey",
+   "how": "mort de blessures",
+   "certain": false,
+   "text": "Stevron Frey a succombé trois jours après Croixbœuf, selon son neveu.",
+   "quote": "il y a succombé trois jours plus tard durant son sommeil"
+  },
+  {
+   "id": "batard-de-bolton",
+   "how": "tué",
+   "certain": true,
+   "text": "Le bâtard de Bolton est criblé de flèches par les hommes de ser Rodrik.",
+   "quote": "criblé de flèches alors qu’il tentait de s’enfuir"
+  },
+  {
+   "id": "donella-corbois",
+   "how": "morte de faim",
+   "certain": true,
+   "text": "Lady Donella est morte de faim, enfermée dans une tour.",
+   "quote": "Après l’avoir épousée, le bâtard l’avait enfermée dans une tour et laissée mourir de faim."
+  }
  ]
 }

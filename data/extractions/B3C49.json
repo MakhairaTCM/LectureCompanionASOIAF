@@ -966,5 +966,28 @@
    "text": "Edmure est le fiancé de Roslin Frey.",
    "quote": "Désormais lord Tully, il va me falloir me fourrer cela dans la tête."
   }
+ ],
+ "deaths": [
+  {
+   "id": "ser-rodrik",
+   "how": "mort lors de la prise de Winterfell",
+   "certain": false,
+   "text": "Selon lord Bolton, il a péri lors de la prise de Winterfell.",
+   "quote": "Ser Rodrik ne fut pas le seul brave à périr."
+  },
+  {
+   "id": "cley-cerwyn",
+   "how": "mort",
+   "certain": false,
+   "text": "Selon lord Bolton, il est mort.",
+   "quote": "Cley Cerwyn et Leobald Tallhart sont morts également."
+  },
+  {
+   "id": "leobald-tallhart",
+   "how": "tué par les Fer-nés",
+   "certain": false,
+   "text": "Selon lord Bolton, il est mort, tué par les Fer-nés.",
+   "quote": "Cley Cerwyn et Leobald Tallhart sont morts également."
+  }
  ]
 }

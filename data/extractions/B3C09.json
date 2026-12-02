@@ -419,5 +419,21 @@
   }
  ],
  "identity_links": [],
- "kinship": []
+ "kinship": [],
+ "deaths": [
+  {
+   "id": "mestre-luwin",
+   "how": "mort de ses blessures",
+   "certain": true,
+   "text": "Mestre Luwin est mort après avoir annoncé les pertes.",
+   "quote": "Tombés, Moat Cailin et Motte-la-Forêt, morts, l'héritier Cerwyn et le gouverneur de Quart-Torrhen."
+  },
+  {
+   "id": "cley-cerwyn",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "Luwin a annoncé la mort de Cley Cerwyn.",
+   "quote": "mestre Luwin leur avait annoncé la mort de Cley Cerwyn."
+  }
+ ]
 }

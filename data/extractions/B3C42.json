@@ -560,5 +560,21 @@
    "text": "La princesse Elia est l'épouse de Rhaegar.",
    "quote": "Il était né dans le deuil, ma reine"
   }
+ ],
+ "deaths": [
+  {
+   "id": "prendahl-na-ghezn",
+   "how": "décapité",
+   "certain": true,
+   "text": "Décapité par Daario.",
+   "quote": "Prendahl na Ghezn était un Ghiscari trapu à large face"
+  },
+  {
+   "id": "sollir-le-chauve",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Daario.",
+   "quote": "Une cicatrice en zigzag marquait la joue pâle de Sollir le Chauve, natif de Qarth."
+  }
  ]
 }

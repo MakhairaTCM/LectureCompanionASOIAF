@@ -803,5 +803,21 @@
    "text": "Arya est la sœur de Robb.",
    "quote": "En premier lieu, la reine doit relâcher mes sœurs"
   }
+ ],
+ "deaths": [
+  {
+   "id": "hendry-bracken",
+   "how": "tué",
+   "certain": false,
+   "text": "Hendry Bracken a été tué lors des combats.",
+   "quote": "Jonos Bracken a été blessé lors des combats dans les ruines de son château, et son neveu Hendry tué."
+  },
+  {
+   "id": "harren-le-noir",
+   "how": "brûlé",
+   "certain": true,
+   "text": "Harren le Noir a péri dans le feu des dragons d'Aegon.",
+   "quote": "édifiée trois siècles auparavant sur les bords de l’Œildieu par le roi Harren le Noir"
+  }
  ]
 }

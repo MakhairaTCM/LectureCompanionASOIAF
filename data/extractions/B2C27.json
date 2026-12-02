@@ -394,5 +394,28 @@
    "text": "Rhaegar est le frère mort de Daenerys.",
    "quote": "Je n’ai certes que quinze ans..., mais je suis aussi vieille que les sorcières du dosh khaleen"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Daenerys apprend la mort du roi Robert.",
+   "quote": "Eventré par un sanglier monstrueux lors d’une chasse dans le Bois-du-Roi"
+  },
+  {
+   "id": "viserys-targaryen",
+   "how": "tué",
+   "certain": true,
+   "text": "Viserys est mort, couronné d'or en fusion par Drogo.",
+   "quote": "Couronné d’or en fusion par Khal Drogo, mon seigneur et maître."
+  },
+  {
+   "id": "khal-drogo",
+   "how": "mort",
+   "certain": true,
+   "text": "Khal Drogo n'est plus de ce monde.",
+   "quote": "S’il avait vécu, le soleil étoilé de ses jours aurait mené le khalasar par-delà les flots vénéneux"
+  }
  ]
 }

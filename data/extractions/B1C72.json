@@ -296,5 +296,28 @@
    "text": "Viserys est le frère de Daenerys.",
    "quote": "Mon frère est mort. Je suis son héritière, l’ultime descendante du sang Targaryen."
   }
+ ],
+ "deaths": [
+  {
+   "id": "khal-drogo",
+   "how": "mort",
+   "certain": true,
+   "text": "Le corps de Drogo est placé sur le bûcher.",
+   "quote": "Jhogo et Aggo s’en chargèrent, la précédant sous l’œil muet des Dothrakis"
+  },
+  {
+   "id": "mirri-maz-duur",
+   "how": "brûlée vive",
+   "certain": true,
+   "text": "Mirri Maz Duur est brûlée vive sur le bûcher.",
+   "quote": "Tu ne m’entendras pas crier, prévint la maegi"
+  },
+  {
+   "id": "khal-ogo",
+   "how": "tué",
+   "certain": true,
+   "text": "Khal Ogo a été tué par l'arakh de Drogo.",
+   "quote": "l ’arakh qui avait tué Khal Ogo et son fils, un arc formidable en os de dragon"
+  }
  ]
 }

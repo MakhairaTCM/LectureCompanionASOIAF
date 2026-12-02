@@ -841,5 +841,49 @@
    "text": "La mère de Mace Tyrell.",
    "quote": "avait qualifié Ellaria Sand de"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robb-stark",
+   "how": "tué",
+   "certain": true,
+   "text": "Sa mort, organisée avec Walder Frey, est annoncée à Tywin et tenue pour acquise.",
+   "quote": "Cette partie-là se jouait sans toi."
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "tuée",
+   "certain": false,
+   "text": "Selon Tywin, elle aurait été tuée aussi.",
+   "quote": "Tuée aussi, je dirais."
+  },
+  {
+   "id": "amory-lorch",
+   "how": "déchiqueté par un ours",
+   "certain": true,
+   "text": "Mort, déchiqueté par un ours sur ordre de Varshé Hèvre.",
+   "quote": "Varshé Hèvre a fait déchiqueter ser Amory par un ours après la chute d'Harrenhal."
+  },
+  {
+   "id": "rhaenys",
+   "how": "tuée",
+   "certain": true,
+   "text": "Trouvée cachée puis tuée, son corps a été apporté à Tywin.",
+   "quote": "Il l'avait découverte cachée sous le lit de son père"
+  },
+  {
+   "id": "elia-de-dorne",
+   "how": "tuée",
+   "certain": true,
+   "text": "Tuée dans la nursery avec le nouveau-né.",
+   "quote": "La princesse Elia et le nouveau-né se trouvaient dans la nursery, un étage plus bas."
+  },
+  {
+   "id": "fils-de-rhaegar",
+   "how": "tué",
+   "certain": true,
+   "text": "Le nouveau-né a été tué dans la nursery.",
+   "quote": "La princesse Elia et le nouveau-né se trouvaient dans la nursery, un étage plus bas."
+  }
  ]
 }

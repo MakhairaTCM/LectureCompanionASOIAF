@@ -333,5 +333,14 @@
    "quote": "Le jour où je rentrerai dans mon royaume, tu me paieras ça, salope !"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "rhaegar",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Tombé au Trident, selon ser Jorah.",
+   "quote": "En voyant Rhaegar tomber, beaucoup lâchèrent leurs armes"
+  }
+ ]
 }

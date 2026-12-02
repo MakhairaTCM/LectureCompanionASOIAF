@@ -635,5 +635,28 @@
    "text": "Val est la sœur de Della.",
    "quote": "ses cheveux de miel noués en une natte épaisse"
   }
+ ],
+ "deaths": [
+  {
+   "id": "ygrid",
+   "how": "morte au combat",
+   "certain": true,
+   "text": "Morte en brave lors de l'assaut d'un château.",
+   "quote": "Tu es morte en brave, au combat, lors de l'assaut d'un château ennemi."
+  },
+  {
+   "id": "mag-le-puissant",
+   "how": "tué par Donal Noye",
+   "certain": true,
+   "text": "Mort sous l'épée de Donal Noye.",
+   "quote": "Il est mort sous l'épée d'un brave appelé Donal Noye."
+  },
+  {
+   "id": "harma-la-truffe",
+   "how": "tuée au combat",
+   "certain": true,
+   "text": "Tuée dans la déroute, sa tête au bout d'une pique.",
+   "quote": "la tête d'Harma s'agitait au bout d'une pique"
+  }
  ]
 }

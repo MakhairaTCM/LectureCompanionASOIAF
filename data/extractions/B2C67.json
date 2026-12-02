@@ -318,5 +318,14 @@
    "text": "Lord Tywin est le père de Tyrion.",
    "quote": "La Main du roi s’est installée dans vos anciens appartements."
   }
+ ],
+ "deaths": [
+  {
+   "id": "mandon-moore",
+   "how": "noyé",
+   "certain": false,
+   "text": "Selon Pod, ser Mandon est noyé, personne n'a vu le corps.",
+   "quote": "Noyé."
+  }
  ]
 }

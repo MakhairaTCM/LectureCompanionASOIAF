@@ -443,5 +443,21 @@
    "quote": "Gendry, répondit-il, mais comme s’il n’en était pas tout à fait certain."
   }
  ],
- "kinship": []
+ "kinship": [],
+ "deaths": [
+  {
+   "id": "praed",
+   "how": "mort de maladie",
+   "certain": true,
+   "text": "Praed meurt dans son sommeil, de sa toux.",
+   "quote": "Lorsque, au matin, Praed ne se réveilla pas, elle comprit"
+  },
+  {
+   "id": "syrio-forel",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Arya pense que Syrio est mort en la défendant.",
+   "quote": "Arya ne les laisserait pas mourir pour elle comme Syrio."
+  }
+ ]
 }

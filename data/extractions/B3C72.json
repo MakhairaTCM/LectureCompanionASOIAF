@@ -970,5 +970,28 @@
    "text": "Ramsay doit épouser la jeune fille qui se dit Arya Stark.",
    "quote": "Je suis Arya Stark"
   }
+ ],
+ "deaths": [
+  {
+   "id": "oberyn-martell",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort, son corps a été renvoyé à Dorne.",
+   "quote": "La mort du prince Oberyn va nous valoir bien assez d'ennuis avec Lancehélion"
+  },
+  {
+   "id": "joffrey",
+   "how": "mort (empoisonnement affirmé)",
+   "certain": true,
+   "text": "La mort de Joffrey est tenue pour acquise.",
+   "quote": "Pas Myrcella. Joffrey."
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "morte",
+   "certain": true,
+   "text": "Catelyn est morte.",
+   "quote": "Catelyn Stark semblait convaincue que j'avais soudoyé je ne sais quel sbire"
+  }
  ]
 }

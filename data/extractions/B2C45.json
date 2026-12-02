@@ -813,5 +813,49 @@
    "text": "Ramsay est le bâtard de Roose Bolton.",
    "quote": "Il annonçait avoir, conformément aux ordres, franchi le Trident pour marcher sur Harrenhal."
   }
+ ],
+ "deaths": [
+  {
+   "id": "brandon-stark",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Brandon Stark a été assassiné, mort ancienne connue de tous.",
+   "quote": "lorsque, après le meurtre de Brandon, je me vis enjoindre d’épouser son frère"
+  },
+  {
+   "id": "ser-cortnay",
+   "how": "mort (non précisé)",
+   "certain": false,
+   "text": "La mort de ser Cortnay Penrose est rapportée par une lettre de lord de La Nouë.",
+   "quote": "lord de La Nouë, gouverneur d’Accalmie, s’intitulait-il"
+  },
+  {
+   "id": "ashara-dayne",
+   "how": "mort ancienne",
+   "certain": true,
+   "text": "Ashara Dayne est morte depuis longtemps.",
+   "quote": "Si Jon était bien, comme d’aucuns le chuchotaient, son rejeton, Ashara Dayne des Météores était morte depuis longtemps"
+  },
+  {
+   "id": "batard-de-bolton",
+   "how": "tué",
+   "certain": false,
+   "text": "Le bâtard de Roose Bolton a été abattu par ser Rodrik, selon la lettre de Roose.",
+   "quote": "abattu par ser Rodrik Cassel"
+  },
+  {
+   "id": "lord-lefford",
+   "how": "noyé",
+   "certain": false,
+   "text": "Lord Lefford s'est noyé en tentant de passer, selon le compte rendu de la bataille.",
+   "quote": "Noyé, lord Lefford"
+  },
+  {
+   "id": "eddard-stark",
+   "how": "tué",
+   "certain": true,
+   "text": "Le meurtre de Ned est tenu pour acquis.",
+   "quote": "Il n’a pris aucune part au meurtre de Ned, en tout cas."
+  }
  ]
 }

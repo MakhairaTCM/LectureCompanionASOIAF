@@ -317,5 +317,14 @@
   }
  ],
  "identity_links": [],
- "kinship": []
+ "kinship": [],
+ "deaths": [
+  {
+   "id": "pyat-pree",
+   "how": "tué",
+   "certain": true,
+   "text": "Pyat Pree est abattu par Rakharo après avoir tiré un poignard.",
+   "quote": "Pyat Pree tombait sous les coups de Rakharo"
+  }
+ ]
 }

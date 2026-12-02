@@ -603,5 +603,14 @@
    "quote": "Ramène au château ma fiancée, et veille à ce qu’il ne lui arrive rien"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "chevalier-du-val-b1c29",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par ser Gregor d'un coup de lance à la gorge lors du tournoi.",
+   "quote": "sa lance atteignit avec tant de violence un jeune chevalier du Val sous le gorgeret qu’elle lui trancha le gosier"
+  }
+ ]
 }

@@ -622,5 +622,42 @@
    "text": "La reine Selyse est l'épouse de Stannis.",
    "quote": "Il a pour reine ma propre nièce"
   }
+ ],
+ "deaths": [
+  {
+   "id": "guncer-solverre",
+   "how": "brûlé",
+   "certain": true,
+   "text": "Lord Solverre a péri sur le bûcher.",
+   "quote": "il a suffi à R’hllor d’appesantir sa main sur lui pour qu’il brûle et que ses prières se changent en cris"
+  },
+  {
+   "id": "fils-de-hubard-rambton",
+   "how": "brûlés",
+   "certain": true,
+   "text": "Les fils de ser Hubard Rambton ont péri sur un bûcher.",
+   "quote": "celle des fils de ser Hubard Rambton ; tous avaient péri sur un bûcher"
+  },
+  {
+   "id": "imry-florent",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Ser Imry est mort sur la Fureur, qui a brûlé et sombré.",
+   "quote": "C’était précisément le ser Imry Florent qui les avait aveuglément fourrés à toutes rames dans la Néra"
+  },
+  {
+   "id": "maric",
+   "how": "brûlé",
+   "certain": true,
+   "text": "Maric a péri sur la Fureur, brûlée et coulée corps et biens.",
+   "quote": "Mon fils Marie était maître de nage de votre neveu."
+  },
+  {
+   "id": "monford-velaryon",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Selon lord Alester, Monford Velaryon a péri avec son bateau.",
+   "quote": "Monford Velaryon a péri avec son bateau"
+  }
  ]
 }

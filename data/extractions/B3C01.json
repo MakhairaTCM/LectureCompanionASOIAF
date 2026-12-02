@@ -477,5 +477,14 @@
    "text": "Lord Walder Frey est le père de ser Emmon.",
    "quote": "ser Emmon avait, lui, choisi le camp de sa femme contre son père."
   }
+ ],
+ "deaths": [
+  {
+   "id": "servantes-de-l-auberge",
+   "how": "pendues",
+   "certain": true,
+   "text": "Les servantes d'auberge ont été pendues, corps vus par les voyageurs.",
+   "quote": "Lord Jonos a pu donner l'ordre de les tuer."
+  }
  ]
 }

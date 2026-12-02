@@ -471,5 +471,35 @@
   }
  ],
  "kinship": [],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "ygrid",
+   "how": "tuée, brûlée par Jon",
+   "certain": true,
+   "text": "Morte, Jon l'a brûlée de ses mains.",
+   "quote": "Ygrid, il l'avait brûlée de ses propres mains, comme elle aurait désiré l'être"
+  },
+  {
+   "id": "donal-noye",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué dans le tunnel, l'échine rompue par le géant.",
+   "quote": "Le géant lui a rompu l'échine."
+  },
+  {
+   "id": "pat-le-tavele",
+   "how": "décapité",
+   "certain": true,
+   "text": "Décapité par le géant dans le tunnel.",
+   "quote": "dévisser la tête à Pat le Tavelé"
+  },
+  {
+   "id": "mag-le-puissant",
+   "how": "tué",
+   "certain": true,
+   "text": "Mort dans le tunnel, l'épée de Noye dans la gorge.",
+   "quote": "C'était Mag le Puissant. Le roi des géants."
+  }
+ ]
 }

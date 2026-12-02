@@ -507,5 +507,28 @@
    "text": "Mormont parle de son fils.",
    "quote": "Sans elle, jamais il n’aurait seulement songé à vendre ces braconniers."
   }
+ ],
+ "deaths": [
+  {
+   "id": "jafer-flowers",
+   "how": "tué",
+   "certain": true,
+   "text": "Retrouvé mort d'un coup de hache au cou.",
+   "quote": "Coup de hache."
+  },
+  {
+   "id": "othor",
+   "how": "mort",
+   "certain": true,
+   "text": "Retrouvé mort, plaies noires et yeux bleus.",
+   "quote": "l’Othor, avant, l’avait l’s yeux bleus"
+  },
+  {
+   "id": "robert-baratheon",
+   "how": "mort de blessure",
+   "certain": true,
+   "text": "Mort apprise par la lettre lue par Clydas.",
+   "quote": "Le roi est mort », chuchota Pyp."
+  }
  ]
 }

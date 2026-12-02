@@ -590,5 +590,14 @@
    "text": "Walder Rivers est un bâtard de lord Walder Frey.",
    "quote": "cette espèce de Walder Rivers"
   }
+ ],
+ "deaths": [
+  {
+   "id": "bessa",
+   "how": "tuée",
+   "certain": true,
+   "text": "Bessa a été tuée par Chett après s'être moquée de lui.",
+   "quote": "Toi ? Plutôt que je me farcirais les sangsues de ton père !"
+  }
  ]
 }

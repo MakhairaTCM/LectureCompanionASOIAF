@@ -322,5 +322,21 @@
  ],
  "reader_inferences": [],
  "identity_links": [],
- "kinship": []
+ "kinship": [],
+ "deaths": [
+  {
+   "id": "jafer-flowers",
+   "how": "mort",
+   "certain": true,
+   "text": "Jafer Flowers est mort et revenu.",
+   "quote": "Comme l’ont fait Jafer Flowers et Othor."
+  },
+  {
+   "id": "othor",
+   "how": "mort",
+   "certain": true,
+   "text": "Othor est mort et revenu.",
+   "quote": "Comme l’ont fait Jafer Flowers et Othor."
+  }
+ ]
 }

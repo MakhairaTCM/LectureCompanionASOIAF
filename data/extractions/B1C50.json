@@ -265,5 +265,35 @@
    "text": "Jon est le frère d'Arya.",
    "quote": "tout bonnement Jon, barbouillé de farine"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jeune-palefrenier",
+   "how": "tué",
+   "certain": true,
+   "text": "Transpercé par Arya avec Aiguille.",
+   "quote": "Avec une force hystérique, elle frappa d’estoc, de bas en haut."
+  },
+  {
+   "id": "desmond",
+   "how": "tué",
+   "certain": true,
+   "text": "Arya le retrouve mort aux écuries.",
+   "quote": "Couché sur le dos, il fixait le plafond d’un regard aveugle"
+  },
+  {
+   "id": "syrio-forel",
+   "how": "tué",
+   "certain": false,
+   "text": "Arya pense que ser Meryn l'a probablement tué.",
+   "quote": "le chevalier blanc l’avait probablement tué"
+  },
+  {
+   "id": "eddard-stark",
+   "how": "mort",
+   "certain": false,
+   "text": "Un palefrenier affirme que lord Eddard est mort.",
+   "quote": "Ton père ? ’l est mort"
+  }
  ]
 }

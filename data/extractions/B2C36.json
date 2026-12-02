@@ -465,5 +465,28 @@
    "text": "Sansa est la fiancée de Joffrey.",
    "quote": "Fais tes ouvertures, alors"
   }
+ ],
+ "deaths": [
+  {
+   "id": "renly",
+   "how": "tué",
+   "certain": true,
+   "text": "Renly est mort, tué selon des versions diverses.",
+   "quote": "A en croire un palefrenier, Renly a été tué par l’un de ses propres gardes arc-en-ciel."
+  },
+  {
+   "id": "emmon-cuy",
+   "how": "tué",
+   "certain": false,
+   "text": "On dit que Loras l'a tué.",
+   "quote": "il a tué trois des gardes arc-en-ciel, notamment Emmon Cuy et Robar Royce"
+  },
+  {
+   "id": "robar-royce",
+   "how": "tué",
+   "certain": false,
+   "text": "On dit que Loras l'a tué.",
+   "quote": "il a tué trois des gardes arc-en-ciel, notamment Emmon Cuy et Robar Royce"
+  }
  ]
 }

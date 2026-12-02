@@ -746,5 +746,35 @@
    "text": "Joffrey est le fils de l'Usurpateur.",
    "quote": "Mais son fils lui a succédé."
   }
+ ],
+ "deaths": [
+  {
+   "id": "viserys-targaryen",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "La mort de Viserys est évoquée par Daenerys comme un fait acquis.",
+   "quote": "Belwas prétend qu'il a pleuré, quand il a appris la mort de mon frère."
+  },
+  {
+   "id": "mirri-maz-duur",
+   "how": "brûlée",
+   "certain": true,
+   "text": "Mirri Maz Duur a péri sur le bûcher.",
+   "quote": "Mirri Maz Duur fut la première."
+  },
+  {
+   "id": "robert-baratheon",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "Daenerys tient Robert pour mort.",
+   "quote": "L'Usurpateur n'avait-il pas promis terres et seigneurie à qui la tuerait ?"
+  },
+  {
+   "id": "balerion",
+   "how": "mort (non précisé)",
+   "certain": true,
+   "text": "Balerion est mort, il avait deux cents ans.",
+   "quote": "Il était d'une taille si formidable qu'il pouvait gober un aurochs entier."
+  }
  ]
 }

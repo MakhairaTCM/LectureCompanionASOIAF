@@ -448,5 +448,14 @@
    "text": "Le Jeune Loup est le frère d'Arya.",
    "quote": "Toute envie de baignade lui avait passé."
   }
+ ],
+ "deaths": [
+  {
+   "id": "lommy-mains-vertes",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Raff Tout-miel, selon Arya qui y était.",
+   "quote": "Le village près du lac où ils nous ont capturés, Gendry, moi et Tourte-chaude."
+  }
  ]
 }

@@ -48,6 +48,7 @@ function nameScore(n) {
   const core = n.replace(TITLE_RE, '');
   let sc = isProperName(core) ? 2 : 0;
   if ((core.match(/\b[A-ZÀ-Ö][\wà-ÿ'’-]+/g) || []).length >= 2) sc += 1;
+  if (typeof C !== 'undefined' && C?.houses) { const low = core.toLowerCase(); for (const h in C.houses) if (h.length > 3 && low.endsWith(' ' + h)) { sc += 1; break; } }
   return sc;
 }
 function betterName(cur, cand) {
@@ -221,6 +222,7 @@ function know(idx) {
     battlesByPlace: new Map(),
     trailsRaw: new Map(),
     kin: [],
+    deaths: new Map(),
     last: null,
     currentPovId: null,
     currentPovPlace: null
@@ -381,6 +383,12 @@ function know(idx) {
       list.push(b);
     }
 
+    const dths = e.deaths || [];
+    for (let j = 0; j < dths.length; j++) { const d = dths[j]; if (!R.deaths.has(d.id) || (d.certain && !R.deaths.get(d.id).certain)) R.deaths.set(d.id, { ...d, ch }); }
+    for (let j = 0; j < chars.length; j++) {
+      const d = R.deaths.get(chars[j].id);
+      if (d && !d.certain && chars[j].present && d.ch.i < ch.i && !dths.some(x => x.id === chars[j].id)) R.deaths.delete(chars[j].id);
+    }
     const kins = e.kinship || [];
     for (let j = 0; j < kins.length; j++) R.kin.push({ ...kins[j], ch });
 
@@ -401,6 +409,11 @@ function know(idx) {
     return cur;
   };
   R.resolveId = resolveId;
+  if (R.links.size && R.deaths.size) {
+    const dm = new Map();
+    for (const [id, d] of R.deaths) { const c = resolveId(id); if (!dm.has(c) || (d.certain && !dm.get(c).certain)) dm.set(c, d); }
+    R.deaths = dm;
+  }
 
   for (const [from, l] of R.links) {
     const target = resolveId(l.to);
@@ -1878,6 +1891,8 @@ function renderLieu(ch) {
 }
 
 function renderCharBody(c, ch) {
+  const dth = K.deaths?.get(c.id);
+  const deadLine = dth ? `<p class="aka kin-deadline">${dth.certain ? '† Mort' : '† Mort annoncée, non confirmée'} : ${esc(dth.text || '')} ${chBtn(dth.ch)}</p>` : '';
   const aka = [...c.names].filter(n => n !== c.name);
   const stops = K.trails.get(c.id) || [];
   const activeTrail = getActiveTrailCharId();
@@ -1885,7 +1900,7 @@ function renderCharBody(c, ch) {
   const inf = state.inf && c.inf.length ? `<div class="note inf" style="margin:8px 12px">${c.inf.map(r => esc(r.text)).join('<br>')}</div>` : '';
   const lastStop = stops[stops.length - 1];
 
-  return `<div class="card-actions">
+  return `${deadLine}<div class="card-actions">
       ${stops.length >= 1 ? `<button class="btn small ${isTracked ? 'active-route' : 'primary'}" data-track="${esc(c.id)}">${isTracked ? 'Parcours affiché ✓' : `Tracer le parcours (${stops.length} étape${stops.length > 1 ? 's' : ''})`}</button>` : ''}
       ${lastStop ? `<button class="btn small" data-inspect-place="${esc(lastStop.place)}">Dernier lieu : ${esc(C.places[lastStop.place]?.name || '')}</button>` : ''}
     </div>
@@ -2099,14 +2114,15 @@ function computeFamilies() {
 }
 
 function layoutFamily(fam) {
-  const parents = new Map(), meta = new Map(), spouse = [], sib = [];
+  const core = fam.core;
+  const parents = new Map(), meta = new Map(), sib = [], spouseLinks = [];
   const P = id => { if (!parents.has(id)) parents.set(id, new Set()); return parents.get(id); };
   for (const l of fam.links) {
     if (l.rel === 'parent') { P(l.b).add(l.a); meta.set(`${l.a}>${l.b}`, l); }
     else if (l.rel === 'fratrie') sib.push(l);
-    else spouse.push(l);
+    else spouseLinks.push(l);
   }
-  // une fratrie partage ses parents connus (sauf demi) ; sans parent connu, un parent invisible la regroupe
+  // fratries : mêmes parents (sauf demi) ; sans parent connu, un parent invisible les regroupe
   const su = new Map(), sf = x => { while (su.get(x) !== x) x = su.get(x); return x; };
   for (const l of sib) { for (const x of [l.a, l.b]) if (!su.has(x)) su.set(x, x); if (l.note !== 'demi') su.set(sf(l.a), sf(l.b)); }
   const groups = new Map();
@@ -2118,32 +2134,64 @@ function layoutFamily(fam) {
     if (!shared.size) { const ph = `∅${r}`; phantoms.add(ph); shared.add(ph); }
     grp.forEach(x => shared.forEach(p => P(x).add(p)));
   }
-  // demi-frère ou demi-sœur sans parent connu : on le rattache au seul parent connu de l'autre
   for (const l of sib) {
     if (l.note !== 'demi') continue;
     const pa = parents.get(l.a), pb = parents.get(l.b);
     if (!(pa?.size) && pb?.size === 1) P(l.a).add([...pb][0]);
     else if (!(pb?.size) && pa?.size === 1) P(l.b).add([...pa][0]);
   }
-  const people = new Set([...fam.members, ...phantoms]);
-  // unités : un couple (ou plus) ou une personne seule
-  const uu = new Map([...people].map(p => [p, p])), uf = x => { while (uu.get(x) !== x) x = uu.get(x); return x; };
-  for (const s of spouse) uu.set(uf(s.a), uf(s.b));
+  // enfant légitime dont un seul parent est connu : on le place sous le couple de ce parent (conjoint unique)
+  const conj = new Map();
+  for (const l of spouseLinks) if (l.rel === 'conjoint' && !l.rumeur) { (conj.get(l.a) || conj.set(l.a, []).get(l.a)).push(l.b); (conj.get(l.b) || conj.set(l.b, []).get(l.b)).push(l.a); }
+  for (const [c, ps] of parents) {
+    if (ps.size !== 1) continue;
+    const p = [...ps][0], m = meta.get(`${p}>${c}`);
+    if (m && (m.rumeur || /b[âa]tard/i.test(m.note || ''))) continue;
+    if (conj.get(p)?.length === 1) ps.add(conj.get(p)[0]);
+  }
+  // nœuds : chaque membre de la maison une fois ; un conjoint d'une autre maison est dessiné à côté de CHAQUE partenaire
+  const nodes = new Map();                     // instance -> personne
+  const isCore = p => core.has(p) || phantoms.has(p);
+  for (const p of core) nodes.set(p, p);
+  for (const p of phantoms) nodes.set(p, p);
+  const inst = (person, partner) => { const k = `${person}@${partner}`; nodes.set(k, person); return k; };
+  const uu = new Map(), uf = x => { if (!uu.has(x)) uu.set(x, x); while (uu.get(x) !== x) x = uu.get(x); return x; };
+  for (const n of nodes.keys()) uf(n);
+  const coreSpouseCount = new Map();
+  for (const l of spouseLinks) if (l.rel === 'conjoint' && core.has(l.a) && core.has(l.b)) for (const x of [l.a, l.b]) coreSpouseCount.set(x, (coreSpouseCount.get(x) || 0) + 1);
+  const couples = [];
+  for (const l of spouseLinks) {
+    if (core.has(l.a) && core.has(l.b)) {
+      if (l.rel === 'conjoint' && (coreSpouseCount.get(l.a) || 0) <= 1 && (coreSpouseCount.get(l.b) || 0) <= 1) uu.set(uf(l.a), uf(l.b));
+      couples.push({ x: l.a, y: l.b, l });
+    } else {
+      const c = core.has(l.a) ? l.a : l.b, g = c === l.a ? l.b : l.a;
+      const k = inst(g, c); uu.set(uf(k), uf(c));
+      couples.push({ x: c, y: k, l });
+    }
+  }
+  // parent d'une autre maison sans lien de couple : posé à côté du parent de la maison
+  const instOfParent = (q, child) => {
+    if (nodes.has(q) && nodes.get(q) === q) return q;
+    const coreParent = [...(parents.get(child) || [])].find(p => core.has(p));
+    if (coreParent) { const k = `${q}@${coreParent}`; if (!nodes.has(k)) { nodes.set(k, q); uu.set(uf(k), uf(coreParent)); } return k; }
+    const k = `${q}@${child}`; if (!nodes.has(k)) { nodes.set(k, q); uf(k); } return k;
+  };
+  const kidParents = new Map();
+  for (const [c, ps] of parents) if (isCore(c)) kidParents.set(c, [...ps].map(q => instOfParent(q, c)));
   const units = new Map();
-  for (const p of people) { const r = uf(p); if (!units.has(r)) units.set(r, { id: r, members: [], kids: [], parentUnit: null }); units.get(r).members.push(p); }
-  const unitOf = p => units.get(uf(p));
-  // rattachement d'une unité à celle des parents de son membre « de sang »
+  for (const n of nodes.keys()) { const r = uf(n); if (!units.has(r)) units.set(r, { id: r, members: [], kids: [], parentUnit: null }); units.get(r).members.push(n); }
+  const unitOf = n => units.get(uf(n));
   for (const u of units.values()) {
-    const blood = u.members.filter(m => parents.get(m)?.size).sort((a, b) => (fam.core.has(b) ? 1 : 0) - (fam.core.has(a) ? 1 : 0))[0];
+    const blood = u.members.filter(m => isCore(m) && kidParents.get(m)?.length)[0];
     if (!blood) continue;
-    const pu = unitOf([...parents.get(blood)][0]);
+    const pu = unitOf(kidParents.get(blood).find(i => isCore(nodes.get(i))) || kidParents.get(blood)[0]);
     if (pu && pu !== u) { u.parentUnit = pu; u.blood = blood; pu.kids.push(u); }
   }
-  // casse les cycles éventuels
-  for (const u of units.values()) { let p = u.parentUnit, g = 0; while (p && g++ < 50) { if (p === u) { u.parentUnit.kids = u.parentUnit.kids.filter(k => k !== u); u.parentUnit = null; break; } p = p.parentUnit; } }
-  const W = p => (phantoms.has(p) ? 0 : KIN_W);
+  for (const u of units.values()) { let p = u.parentUnit, g = 0; while (p && g++ < 60) { if (p === u) { u.parentUnit.kids = u.parentUnit.kids.filter(k => k !== u); u.parentUnit = null; break; } p = p.parentUnit; } }
+  const W = n => (phantoms.has(n) ? 0 : KIN_W);
   const ownW = u => u.members.reduce((s, m) => s + W(m), 0) + Math.max(0, u.members.filter(m => !phantoms.has(m)).length - 1) * KIN_COUPLE;
-  const first = u => Math.min(...u.members.map(m => K.chars.get(m)?.first?.i ?? 1e9));
+  const first = u => Math.min(...u.members.map(m => K.chars.get(nodes.get(m))?.first?.i ?? 1e9));
   const width = u => (u._w ??= Math.max(ownW(u), u.kids.sort((a, b) => first(a) - first(b)).reduce((s, k) => s + width(k), 0) + Math.max(0, u.kids.length - 1) * KIN_GAP));
   const X = new Map(), D = new Map();
   let maxDepth = 0;
@@ -2152,54 +2200,52 @@ function layoutFamily(fam) {
     const w = width(u);
     let cx = left;
     for (const k of u.kids) { place(k, cx, depth + 1); cx += width(k) + KIN_GAP; }
-    // le membre de sang à gauche, les conjoints à droite
-    const ms = [...u.members].sort((a, b) => (a === u.blood ? -1 : b === u.blood ? 1 : (fam.core.has(b) ? 1 : 0) - (fam.core.has(a) ? 1 : 0)));
+    // membre de sang au centre-gauche, ses conjoints à droite
+    const ms = [...u.members].sort((a, b) => (a === u.blood ? -1 : b === u.blood ? 1 : (isCore(b) ? 1 : 0) - (isCore(a) ? 1 : 0)));
     let x = left + (w - ownW(u)) / 2;
     for (const m of ms) { X.set(m, x + W(m) / 2); D.set(m, depth); x += W(m) + (phantoms.has(m) ? 0 : KIN_COUPLE); }
   };
   const roots = [...units.values()].filter(u => !u.parentUnit).sort((a, b) => width(b) - width(a));
   let left = 30;
   for (const r of roots) { place(r, left, 0); left += width(r) + KIN_GAP * 2; }
-  return { units, parents, meta, spouse, phantoms, X, D, unitOf, width: left, height: 60 + (maxDepth + 1) * KIN_ROW };
+  return { units, nodes, kidParents, meta, couples, phantoms, X, D, width: left, height: 60 + (maxDepth + 1) * KIN_ROW };
 }
 
 function renderTreeSvg(fam) {
   const L = layoutFamily(fam), now = state.i;
-  const Y = p => 30 + L.D.get(p) * KIN_ROW;
+  const Y = n => 30 + L.D.get(n) * KIN_ROW;
+  const deaths = K.deaths || new Map();
   let edges = '', nodes = '';
-  for (const s of L.spouse) {
-    const [a, b] = L.X.get(s.a) < L.X.get(s.b) ? [s.a, s.b] : [s.b, s.a];
-    const cls = `kin-couple${s.rel === 'fiance' ? ' fiance' : ''}${s.rumeur ? ' rumeur' : ''}${s.ch.i === now ? ' fresh' : ''}`;
-    edges += `<path class="${cls}" d="M${L.X.get(a) + KIN_W / 2},${Y(a) + KIN_H / 2}H${L.X.get(b) - KIN_W / 2}"><title>${esc(s.text || '')} (${esc(s.ch.label)})${s.rumeur ? ' · rumeur' : ''}</title></path>`;
+  for (const { x, y, l } of L.couples) {
+    if (!L.X.has(x) || !L.X.has(y)) continue;
+    if (L.D.get(x) !== L.D.get(y) || Math.abs(L.X.get(x) - L.X.get(y)) > KIN_W * 3) continue;
+    const [a, b] = L.X.get(x) < L.X.get(y) ? [x, y] : [y, x];
+    const cls = `kin-couple${l.rel === 'fiance' ? ' fiance' : ''}${l.rumeur ? ' rumeur' : ''}${l.ch.i === now ? ' fresh' : ''}`;
+    const yy = Y(a) + KIN_H / 2;
+    edges += `<path class="${cls}" d="M${L.X.get(a) + KIN_W / 2},${yy}${Y(a) === Y(b) ? `H${L.X.get(b) - KIN_W / 2}` : `L${L.X.get(b)},${Y(b)}`}"><title>${esc(l.text || '')} (${esc(l.ch.label)})${l.rumeur ? ' · rumeur' : ''}</title></path>`;
   }
   for (const u of L.units.values()) {
-    if (!u.kids.length) continue;
-    const vis = u.members.filter(m => !L.phantoms.has(m));
-    const top = Y(u.members[0]);
-    const kidsBlood = u.kids.map(k => k.blood);
-    const midY = Y(kidsBlood[0]) - 26;
-    let sx, sy;
-    if (!vis.length) { sx = null; }
-    else {
-      // départ : milieu du couple si l'enfant est rattaché à deux parents du couple, sinon sous le parent
-      const xs = vis.map(m => L.X.get(m));
-      sx = xs.reduce((a, b) => a + b, 0) / xs.length;
-      sy = top + (vis.length > 1 ? KIN_H / 2 : KIN_H);
-      edges += `<path class="kin-stem" d="M${sx},${sy}V${midY}"/>`;
-    }
-    const kx = kidsBlood.map(k => L.X.get(k));
-    const lo = Math.min(...kx, sx ?? Infinity), hi = Math.max(...kx, sx ?? -Infinity);
-    edges += `<path class="kin-stem" d="M${lo},${midY}H${hi}"/>`;
-    for (const k of kidsBlood) {
-      const ms = [...(L.parents.get(k) || [])].map(p => L.meta.get(`${p}>${k}`)).filter(Boolean);
+    for (const k of u.kids) {
+      const b = k.blood, ps = (L.kidParents.get(b) || []).filter(i => L.X.has(i) && L.units.get([...L.units.keys()].find(r => L.units.get(r).members.includes(i))) === u);
+      const vis = ps.filter(i => !L.phantoms.has(L.nodes.get(i)));
+      const busY = Y(b) - 26;
+      if (vis.length) {
+        const sx = vis.reduce((s, i) => s + L.X.get(i), 0) / vis.length;
+        const sy = Y(vis[0]) + (vis.length > 1 ? KIN_H / 2 : KIN_H);
+        edges += `<path class="kin-stem" d="M${sx},${sy}V${busY}H${L.X.get(b)}"/>`;
+      } else if (ps.length) {
+        const sx = L.X.get(ps[0]);
+        edges += `<path class="kin-stem" d="M${sx},${busY}H${L.X.get(b)}"/>`;
+      }
+      const ms = [...(parents_of(L, b))].map(p => L.meta.get(`${p}>${b}`)).filter(Boolean);
       const dashed = ms.some(m => m.rumeur || /b[âa]tard/i.test(m.note || ''));
       const fresh = ms.some(m => m.ch.i === now);
       const tip = ms.map(m => `${m.text || ''} (${m.ch.label})${m.rumeur ? ' · rumeur' : ''}`).join('\n') || 'Frères et sœurs';
-      edges += `<path class="kin-child${dashed ? ' rumeur' : ''}${fresh ? ' fresh' : ''}" d="M${L.X.get(k)},${midY}V${Y(k)}"><title>${esc(tip)}</title></path>`;
+      edges += `<path class="kin-child${dashed ? ' rumeur' : ''}${fresh ? ' fresh' : ''}" d="M${L.X.get(b)},${busY}V${Y(b)}"><title>${esc(tip)}</title></path>`;
     }
   }
-  for (const id of fam.members) {
-    if (!L.X.has(id)) continue;
+  for (const [n, id] of L.nodes) {
+    if (L.phantoms.has(id) || !L.X.has(n)) continue;
     const c = K.chars.get(id);
     const h = kinGraph().house.get(id);
     const col = h ? houseCfg(h).color : '#8b7355';
@@ -2207,16 +2253,20 @@ function renderTreeSvg(fam) {
     const short = name.length > 22 ? name.slice(0, 21) + '…' : name;
     const fresh = fam.links.some(l => (l.a === id || l.b === id) && l.ch.i === now);
     const guest = !fam.core.has(id);
-    nodes += `<g class="kin-node${fresh ? ' fresh' : ''}${c?.isPov ? ' pov' : ''}${guest ? ' guest' : ''}" data-kin-char="${esc(id)}" transform="translate(${L.X.get(id) - KIN_W / 2},${Y(id)})">
-      <title>${esc(name)}${c ? ` · depuis ${esc(c.first.label)}` : ''}${guest && h ? ` · ${esc(houseCfg(h).name)}` : ''}</title>
+    const dead = deaths.get(id);
+    const sub = dead ? `${dead.certain ? '†' : '† ?'} ${dead.ch.label}` : guest && h ? houseCfg(h).name : c ? 'depuis ' + c.first.label : '';
+    const tipDead = dead ? ` · ${dead.certain ? 'mort' : 'mort annoncée, non confirmée'} (${dead.ch.label}) : ${dead.text || ''}` : '';
+    nodes += `<g class="kin-node${fresh ? ' fresh' : ''}${c?.isPov ? ' pov' : ''}${guest ? ' guest' : ''}${dead ? (dead.certain ? ' dead' : ' dead-unsure') : ''}${dead && dead.ch.i === now ? ' died-now' : ''}" data-kin-char="${esc(id)}" transform="translate(${L.X.get(n) - KIN_W / 2},${Y(n)})">
+      <title>${esc(name)}${c ? ` · depuis ${esc(c.first.label)}` : ''}${guest && h ? ` · ${esc(houseCfg(h).name)}` : ''}${esc(tipDead)}</title>
       <rect width="${KIN_W}" height="${KIN_H}" rx="7"/>
       <rect class="kin-band" width="6" height="${KIN_H}" rx="3" fill="${esc(col)}"/>
       <text x="14" y="19" class="kin-name">${esc(short)}</text>
-      <text x="14" y="34" class="kin-sub">${guest && h ? esc(houseCfg(h).name) : c ? 'depuis ' + esc(c.first.label) : ''}</text>
+      <text x="14" y="34" class="kin-sub">${esc(sub)}</text>
     </g>`;
   }
   return `<svg class="kin-svg"><g class="kin-zoom">${edges}${nodes}</g></svg>`;
 }
+const parents_of = (L, b) => (L.kidParents.get(b) || []).map(i => L.nodes.get(i));
 
 function openTree(key) {
   const fam = computeFamilies().find(f => f.key === key);
@@ -2247,7 +2297,7 @@ function openTree(key) {
       <select class="kin-pick" aria-label="Choisir une famille">${fams.slice(0, 80).map(f => `<option value="${esc(f.key)}" ${f.key === key ? 'selected' : ''}>${esc(f.label)} (${f.core.size})</option>`).join('')}</select>
       <button class="btn" data-kin-close aria-label="Fermer l'arbre">Fermer</button>
     </div>
-    <div class="kin-legend"><span><i class="lg-parent"></i>parent</span><span><i class="lg-couple"></i>marié</span><span><i class="lg-fiance"></i>promis</span><span><i class="lg-rumeur"></i>bâtard ou rumeur</span><span><i class="lg-fresh"></i>appris dans ce chapitre</span></div>
+    <div class="kin-legend"><span><i class="lg-parent"></i>parent</span><span><i class="lg-couple"></i>marié</span><span><i class="lg-fiance"></i>promis</span><span><i class="lg-rumeur"></i>bâtard ou rumeur</span><span><i class="lg-fresh"></i>appris dans ce chapitre</span><span><b class="lg-dead">†</b>mort (chapitre)</span><span><b class="lg-dead">† ?</b>mort annoncée, non confirmée</span></div>
     <div class="kin-stage">${renderTreeSvg(fam)}</div>`;
   ov.querySelector('.kin-pick').onchange = ev => openTree(ev.target.value);
   ov.hidden = false;

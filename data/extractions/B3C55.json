@@ -600,5 +600,49 @@
  "omens": [],
  "reader_inferences": [],
  "identity_links": [],
- "kinship": []
+ "kinship": [],
+ "deaths": [
+  {
+   "id": "ygrid",
+   "how": "tuée d'une flèche",
+   "certain": true,
+   "text": "Une flèche dans la poitrine, elle expire.",
+   "quote": "La flèche était noire, vit Jon, mais elle était empennée de plumes blanches de canard."
+  },
+  {
+   "id": "rast",
+   "how": "tué au combat",
+   "certain": true,
+   "text": "Tué sur la barricade par une pique.",
+   "quote": "remonter si violemment sa pique à travers les tripes de Rast qu'il le souleva en l'air"
+  },
+  {
+   "id": "sacre-dornien",
+   "how": "tué au combat",
+   "certain": true,
+   "text": "Tué d'une pique dans le dos pendant la déroute.",
+   "quote": "Sacré Dornien glissa, s'étala à plat ventre, et un sauvageon lui planta sa pique entre les épaules."
+  },
+  {
+   "id": "henly-junior",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Henly Junior est mort.",
+   "quote": "Henly Junior était mort, et, cerné d'ennemis, Henly Senior était en train de mourir."
+  },
+  {
+   "id": "quort",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Jon le trouve mort.",
+   "quote": "Jon trouva Quort mort et Pouces-en-pierre moribond."
+  },
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Robert Baratheon est mort.",
+   "quote": "Il ne servait à rien de lui dire que Robert Baratheon était mort."
+  }
+ ]
 }

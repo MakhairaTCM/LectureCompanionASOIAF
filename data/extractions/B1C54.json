@@ -597,5 +597,14 @@
    "text": "Viserys est le frère de Daenerys.",
    "quote": "Ne commettez pas l’erreur de votre frère."
   }
+ ],
+ "deaths": [
+  {
+   "id": "viserys-targaryen",
+   "how": "mort",
+   "certain": true,
+   "text": "Viserys est mort.",
+   "quote": "Mais Viserys était mort, à présent"
+  }
  ]
 }

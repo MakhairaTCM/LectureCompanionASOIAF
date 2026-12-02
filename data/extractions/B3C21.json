@@ -255,5 +255,14 @@
    "text": "Cersei est la sœur de Jaime.",
    "quote": "En éventant l'inceste aux quatre coins des Sept Couronnes"
   }
+ ],
+ "deaths": [
+  {
+   "id": "cleos-frey",
+   "how": "tué à la flèche",
+   "certain": true,
+   "text": "Ser Cleos meurt dans une embuscade d'archers.",
+   "quote": "Une flèche avait eu beau l'atteindre à la poitrine"
+  }
  ]
 }

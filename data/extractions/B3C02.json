@@ -535,5 +535,28 @@
    "text": "Sansa est la fille de Catelyn.",
    "quote": "Elle me l'a juré sur son épée."
   }
+ ],
+ "deaths": [
+  {
+   "id": "eddard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Catelyn pleure Ned, mort connue de tous.",
+   "quote": "son Bran si tendre et son petit Rickon, assassinés de la main même de Theon Greyjoy"
+  },
+  {
+   "id": "bran-stark",
+   "how": "assassiné",
+   "certain": false,
+   "text": "Catelyn croit Bran assassiné par Theon Greyjoy.",
+   "quote": "son Bran si tendre et son petit Rickon, assassinés de la main même de Theon Greyjoy"
+  },
+  {
+   "id": "rickon-stark",
+   "how": "assassiné",
+   "certain": false,
+   "text": "Catelyn croit Rickon assassiné par Theon Greyjoy.",
+   "quote": "son Bran si tendre et son petit Rickon, assassinés de la main même de Theon Greyjoy"
+  }
  ]
 }

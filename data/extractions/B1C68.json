@@ -328,5 +328,21 @@
    "text": "Rhaego est le fils de Drogo.",
    "quote": "Il n’a pas vécu, Khaleesi."
   }
+ ],
+ "deaths": [
+  {
+   "id": "eroeh",
+   "how": "égorgée",
+   "certain": true,
+   "text": "Eroeh est morte violée et égorgée.",
+   "quote": "Ils en ont usé à leur guise puis l’ont égorgée."
+  },
+  {
+   "id": "rhaego",
+   "how": "mort",
+   "certain": true,
+   "text": "Le fils de Daenerys est mort, elle tient Jorah pour responsable.",
+   "quote": "Son fils, ser Jorah l’avait tué, Daenerys le savait."
+  }
  ]
 }

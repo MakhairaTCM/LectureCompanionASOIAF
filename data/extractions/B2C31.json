@@ -549,5 +549,14 @@
    "text": "Joffrey est le fils de Cersei.",
    "quote": "Cersei et son fils tiennent Port-Réal"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Jon Arryn est mort, empoisonné selon Stannis.",
+   "quote": "j’ai informé Jon Arryn de mes soupçons"
+  }
  ]
 }

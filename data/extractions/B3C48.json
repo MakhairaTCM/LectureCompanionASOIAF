@@ -598,5 +598,42 @@
    "text": "Rickon est le frère de Jon.",
    "quote": "Theon Greyjoy a fait mettre à mort tes frères."
   }
+ ],
+ "deaths": [
+  {
+   "id": "mormont",
+   "how": "assassiné",
+   "certain": false,
+   "text": "Mestre Aemon annonce qu'il a été assassiné chez Craster par ses frères jurés.",
+   "quote": "le lord Commandant Mormont est mort assassiné chez Craster, de la main même de ses frères jurés"
+  },
+  {
+   "id": "quorin-halfhand",
+   "how": "mort",
+   "certain": true,
+   "text": "Qhorin Mimain est mort.",
+   "quote": "Qhorin Mimain et ser Jaremy Rikker étaient morts tous deux"
+  },
+  {
+   "id": "jaremy-rykker",
+   "how": "mort",
+   "certain": true,
+   "text": "Ser Jaremy Rikker est mort.",
+   "quote": "Qhorin Mimain et ser Jaremy Rikker étaient morts tous deux"
+  },
+  {
+   "id": "bran-stark",
+   "how": "mis à mort",
+   "certain": false,
+   "text": "Selon mestre Aemon, Theon l'a fait mettre à mort.",
+   "quote": "Theon Greyjoy a fait mettre à mort tes frères."
+  },
+  {
+   "id": "rickon-stark",
+   "how": "mis à mort",
+   "certain": false,
+   "text": "Selon mestre Aemon, Theon l'a fait mettre à mort.",
+   "quote": "Theon Greyjoy a fait mettre à mort tes frères."
+  }
  ]
 }

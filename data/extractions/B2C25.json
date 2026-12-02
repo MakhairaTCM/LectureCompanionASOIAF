@@ -656,5 +656,14 @@
    "text": "Renly et le roi Robert sont frères.",
    "quote": "Renly tramait d’amener à la Cour la damoiselle de Hautjardin pour qu’elle séduise son frère"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "empoisonné",
+   "certain": true,
+   "text": "Pycelle avoue l'empoisonnement de lord Arryn.",
+   "quote": "La reine exigeait que lord Arryn meure"
+  }
  ]
 }

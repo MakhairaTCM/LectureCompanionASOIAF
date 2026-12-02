@@ -433,5 +433,21 @@
    "quote": "comme lady Tanda fait avec Lollys"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "robb-stark",
+   "how": "tué, décapité",
+   "certain": true,
+   "text": "Son cadavre décapité porte la tête de loup-garou couronnée par les Frey.",
+   "quote": "la couronne plantée par les Frey sur la tête du loup-garou cousue sur la dépouille décapitée de Robb Stark"
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "tuée",
+   "certain": true,
+   "text": "Son cadavre a été dénudé puis jeté dans la Verfurque.",
+   "quote": "ni que l'on avait dénudé le cadavre de sa mère avant de le jeter dans la Verfurque"
+  }
+ ]
 }

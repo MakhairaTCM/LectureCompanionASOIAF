@@ -770,5 +770,28 @@
    "quote": "alors qu'elle allait à Garlan comme un gant"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "aerys-targaryen",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Jaime au pied du trône de fer lors du Sac de Port-Réal.",
+   "quote": "Tué, lors du Sac de Port-Réal, Sa Majesté Aerys II au pied du trône de fer."
+  },
+  {
+   "id": "chevalier-badin",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par ser Arthur Dayne.",
+   "quote": "Dans ce cas, vous l'aurez, ser"
+  },
+  {
+   "id": "robert-stone",
+   "how": "mort",
+   "certain": false,
+   "text": "Dit mort depuis par ser Osmund.",
+   "quote": "Ser Robert… Stone. Qu'est mort, maintenant, messire."
+  }
+ ]
 }

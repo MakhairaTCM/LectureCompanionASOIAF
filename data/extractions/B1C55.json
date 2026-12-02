@@ -751,5 +751,28 @@
    "text": "Lord Wyman a envoyé ses fils, dont Wendel, avec quinze cents hommes.",
    "quote": "lord Wyman était demeuré en arrière pour assurer la défense de Blancport"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort subite de Robert.",
+   "quote": "La mort subite de Robert et la chute de Ned"
+  },
+  {
+   "id": "raymun-darry",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Selon Robb, mort dans le combat.",
+   "quote": "mais ser Raymun y a péri"
+  },
+  {
+   "id": "lord-vance",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Robb, tué au col.",
+   "quote": "Lord Vance a été tué."
+  }
  ]
 }

@@ -476,5 +476,21 @@
    "text": "Eddard Stark est le père de Sansa.",
    "quote": "il a fait décapiter mon père"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robar-royce",
+   "how": "tué",
+   "certain": true,
+   "text": "Loras avoue avoir tué Robar à Accalmie.",
+   "quote": "Robar, je l'ai tué à Accalmie, madame."
+  },
+  {
+   "id": "eddard-stark",
+   "how": "décapité",
+   "certain": true,
+   "text": "Ned a été décapité sur ordre de Joffrey, mort connue de tous.",
+   "quote": "il a fait décapiter mon père"
+  }
  ]
 }

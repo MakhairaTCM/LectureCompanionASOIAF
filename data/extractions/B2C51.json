@@ -362,5 +362,21 @@
    "text": "Robb est le frère de Jon.",
    "quote": "Mon père était lord Eddard Stark de Winterfell."
   }
+ ],
+ "deaths": [
+  {
+   "id": "guetteurs-sauvageons",
+   "how": "tué",
+   "certain": true,
+   "text": "Deux des guetteurs sont tués, l'un par Jon, l'autre par Vipre, puis jetés dans le gouffre.",
+   "quote": "le chargea sur son épaule maigre, le porta jusqu’au bord du vide et, d’un grognement, l’y jeta"
+  },
+  {
+   "id": "bael-le-barde",
+   "how": "tué",
+   "certain": false,
+   "text": "Baël aurait été tué au Gué Gelé par son fils, selon le récit d'Ygrid.",
+   "quote": "Baël ne voulut pas verser le sang de son propre fils"
+  }
  ]
 }

@@ -401,5 +401,35 @@
    "text": "Arya est la fille d'Eddard.",
    "quote": "Le seul héritier légitime de Robert est lord Stannis."
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort de blessure",
+   "certain": true,
+   "text": "Mort annoncée au Conseil par le Grand Mestre.",
+   "quote": "le roi Robert n’est plus"
+  },
+  {
+   "id": "tomard",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par un manteau d'or d'un coup de lance dans le dos.",
+   "quote": "Avant que sa lame n’eût touché terre, Gros Tom était mort."
+  },
+  {
+   "id": "varly",
+   "how": "tué",
+   "certain": true,
+   "text": "Gorge tranchée par Janos Slynt.",
+   "quote": "Janos Slynt en personne avait déjà tranché la gorge de Varly."
+  },
+  {
+   "id": "cayn",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par le Limier.",
+   "quote": "le Limier se jeta sur lui"
+  }
  ]
 }

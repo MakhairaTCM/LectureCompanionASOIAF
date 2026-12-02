@@ -624,5 +624,49 @@
    "text": "Nella est une femme de Craster.",
    "quote": "des dix-neuf femmes que possédait Craster"
   }
+ ],
+ "deaths": [
+  {
+   "id": "craster",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Surin d'un coup à la gorge.",
+   "quote": "lui ouvrait la gorge d'une oreille à l'autre"
+  },
+  {
+   "id": "mormont",
+   "how": "poignardé",
+   "certain": true,
+   "text": "Poignardé par Ollo le Manchot, il meurt dans les bras de Sam.",
+   "quote": "ses yeux grands ouverts fixaient le vide, et ses lèvres ne bougeaient plus"
+  },
+  {
+   "id": "bannen",
+   "how": "mort de blessures et de froid",
+   "certain": true,
+   "text": "Mort de ses blessures et du froid, son corps est brûlé.",
+   "quote": "On brûla le corps du patrouilleur au crépuscule"
+  },
+  {
+   "id": "garth-de-villevieille",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par le Garth de Verpassé pendant la confusion.",
+   "quote": "Que le Garth de Verpassé avait tué le Garth de Villevieille"
+  },
+  {
+   "id": "rolli-de-sortonne",
+   "how": "mort dans une chute",
+   "certain": true,
+   "text": "Mort en tombant du grenier.",
+   "quote": "Rolli de Sortonne s'était rompu le col en tombant du grenier"
+  },
+  {
+   "id": "bernarr-le-brun",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort sur le Poing.",
+   "quote": "Bernarr-le-brun avait péri sur le Poing"
+  }
  ]
 }

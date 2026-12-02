@@ -389,5 +389,28 @@
    "quote": "Petyr Baelish m’a aimée, jadis. Il n’était qu’un gamin."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "kurleket",
+   "how": "tué",
+   "certain": true,
+   "text": "Homme de Bracken tué pendant l'attaque des clans.",
+   "quote": "Kurleket, un grand diable de godiche gras, quasi tondu, à groin de porc, au service, lui, de lord Jonos Bracken"
+  },
+  {
+   "id": "mohor",
+   "how": "tué",
+   "certain": true,
+   "text": "Homme d'armes de Bracken tué pendant l'attaque.",
+   "quote": "Eux-mêmes ne déploraient que trois morts ; deux des hommes d’armes de lord Bracken"
+  },
+  {
+   "id": "jyck",
+   "how": "tué",
+   "certain": true,
+   "text": "Abattu par-derrière en chargeant sans armure.",
+   "quote": "Jyck fut abattu par-derrière alors qu’il taillait des croupières à l’homme qu’il affrontait"
+  }
+ ]
 }

@@ -759,5 +759,56 @@
    "text": "Ser Tytos est le fils de Jared.",
    "quote": "ser Tytos, le fils à Jared"
   }
+ ],
+ "deaths": [
+  {
+   "id": "merrett-frey",
+   "how": "pendu",
+   "certain": true,
+   "text": "Pendu à une branche du bois sacré.",
+   "quote": "Ses pieds quittèrent le sol, le chanvre s'incrusta profond, profond, dans la chair tendre, sous son menton."
+  },
+  {
+   "id": "petyr-boutonneux",
+   "how": "pendu",
+   "certain": true,
+   "text": "Pendu au chêne, déjà mort à l'arrivée de Merrett.",
+   "quote": "Petyr Boutonneux se balançait à la branche maîtresse d'un chêne"
+  },
+  {
+   "id": "stevron-frey",
+   "how": "mort à la guerre",
+   "certain": true,
+   "text": "Mort pendant la campagne avec le Jeune Loup.",
+   "quote": "Stevron était mort au cours de sa campagne avec le Jeune Loup dans l'ouest"
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "tuée",
+   "certain": true,
+   "text": "Morte, son cadavre jeté nu à la rivière.",
+   "quote": "Elle était déjà morte depuis un jour et une nuit quand on l'a mise à poil pour jeter son cadavre dans la rivière."
+  },
+  {
+   "id": "juery-bonru",
+   "how": "mort",
+   "certain": true,
+   "text": "Cité parmi les morts du camp.",
+   "quote": "ser Juéry Bonru, le mari à Kyra"
+  },
+  {
+   "id": "tytos-fils-de-jared",
+   "how": "mort",
+   "certain": true,
+   "text": "Cité parmi les morts du camp.",
+   "quote": "ser Tytos, le fils à Jared"
+  },
+  {
+   "id": "tristifer-iv",
+   "how": "mort",
+   "certain": true,
+   "text": "Roi enterré sous le tombeau, la Masse de Justice.",
+   "quote": "La Masse de Justice, on l'appelait."
+  }
  ]
 }

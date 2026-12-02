@@ -510,5 +510,28 @@
    "text": "Harwin est le fils de Hullen.",
    "quote": "Hullen, l’ancien maître d’écuries, mort, son fils, Harwin"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jory-cassel",
+   "how": "mort",
+   "certain": true,
+   "text": "Jory est mort selon Bran.",
+   "quote": "Mort, Jory, morts, Gros Tom et Porther et Alyn et Desmond"
+  },
+  {
+   "id": "hullen",
+   "how": "mort",
+   "certain": false,
+   "text": "Selon Bran, Hullen est mort.",
+   "quote": "Hullen, l’ancien maître d’écuries, mort, son fils, Harwin"
+  },
+  {
+   "id": "septa-mordane",
+   "how": "mort",
+   "certain": true,
+   "text": "Septa Mordane est morte.",
+   "quote": "septa Mordane et Vayon Poole"
+  }
  ]
 }

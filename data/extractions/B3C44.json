@@ -641,5 +641,14 @@
    "text": "Lord Tytos est le père de Tywin.",
    "quote": "lord Tytos était un lion d'un genre plus gracieux"
   }
+ ],
+ "deaths": [
+  {
+   "id": "ours-d-harrenhal",
+   "how": "tué",
+   "certain": true,
+   "text": "L'ours est tué par des carreaux d'arbalète.",
+   "quote": "L'ours avait huit pieds de haut."
+  }
  ]
 }

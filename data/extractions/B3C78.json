@@ -829,5 +829,14 @@
    "text": "Lord Randyll est le père de Sam.",
    "quote": "Il battit mon frère, à Cendregué, jadis."
   }
+ ],
+ "deaths": [
+  {
+   "id": "lord-cafferen",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par lord Randyll, sa tête envoyée à Aerys.",
+   "quote": "Il tua lord Cafferen avec cette grande épée valyrienne qu'il possède et dépêcha sa tête à Aerys."
+  }
  ]
 }

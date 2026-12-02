@@ -452,5 +452,42 @@
    "text": "Jeyne est l'épouse de Robb.",
    "quote": "Elle me concocte un bouillon de lait, d'herbes et de bière"
   }
+ ],
+ "deaths": [
+  {
+   "id": "willem-lannister",
+   "how": "tué",
+   "certain": true,
+   "text": "Willem Lannister a été tué dans sa cellule, désarmé.",
+   "quote": "Ils dormaient dans leur lit, nus et désarmés"
+  },
+  {
+   "id": "tion-frey",
+   "how": "tué",
+   "certain": true,
+   "text": "Tion Frey a été tué dans sa cellule par des hommes de Karstark.",
+   "quote": "Il vous fallait être huit pour tuer deux écuyers désarmés."
+  },
+  {
+   "id": "delp",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Delp a été assassiné par les hommes de Karstark.",
+   "quote": "Ils ont également assassiné deux de mes hommes pour s'introduire dans la tour."
+  },
+  {
+   "id": "elbois",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Elbois a été assassiné par les hommes de Karstark.",
+   "quote": "Ils ont également assassiné deux de mes hommes pour s'introduire dans la tour."
+  },
+  {
+   "id": "rickard-karstark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Lord Karstark est décapité par Robb dans le bois sacré.",
+   "quote": "il lui en fallut trois pour séparer la tête du tronc"
+  }
  ]
 }

@@ -596,5 +596,28 @@
    "text": "Osney est le frère d'Osmund Potaunoir.",
    "quote": "ser Osmund Potaunoir et ses non moins ragoûtants de frères Osfryd et Osney"
   }
+ ],
+ "deaths": [
+  {
+   "id": "aron-santagar",
+   "how": "mort",
+   "certain": true,
+   "text": "Ser Aron Santagar est retrouvé mort dans le caniveau.",
+   "quote": "On avait retrouvé ser Aron Santagar dans le caniveau"
+  },
+  {
+   "id": "preston-verchamps",
+   "how": "tué",
+   "certain": true,
+   "text": "Ser Preston est retrouvé tué, poignardé et haché.",
+   "quote": "On était passé cent fois devant le cadavre de ser Preston sans le remarquer"
+  },
+  {
+   "id": "tygett-lannister",
+   "how": "mort",
+   "certain": true,
+   "text": "Tygett Lannister est défunt.",
+   "quote": "Le fils de feu mon oncle Tygett."
+  }
  ]
 }

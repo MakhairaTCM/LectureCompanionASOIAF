@@ -741,5 +741,28 @@
    "text": "Rhaegar a épousé Elia de Dorne.",
    "quote": "le prince Rhaegar épousa non pas Cersei Lannister, de Castral Roc, mais Elia de Dorne"
   }
+ ],
+ "deaths": [
+  {
+   "id": "garcon-d-ecurie",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Gregor d'un coup d'épée devant les spectateurs.",
+   "quote": "l'estramaçon le lui trancha à mi-chemin du coude et de l'épaule"
+  },
+  {
+   "id": "elia-de-dorne",
+   "how": "tuée",
+   "certain": true,
+   "text": "Gregor avoue l'avoir violée et tuée.",
+   "quote": "Je l'ai tuée piaulant pour sa portée."
+  },
+  {
+   "id": "joffrey",
+   "how": "mort",
+   "certain": true,
+   "text": "La mort de Joffrey est tenue pour acquise.",
+   "quote": "La mort de Joffrey, j'en suis innocent."
+  }
  ]
 }

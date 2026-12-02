@@ -344,5 +344,14 @@
    "text": "Lord Eddard est le père de Jon.",
    "quote": "Il ne se cramponnait plus si farouchement à l'espoir de jamais revoir Benjen Stark vivant."
   }
+ ],
+ "deaths": [
+  {
+   "id": "alfyn-freux-buteur",
+   "how": "tué",
+   "certain": true,
+   "text": "Alfyn Freux-buteur a été tué par Qhorin.",
+   "quote": "Lui ne tracassera plus le royaume"
+  }
  ]
 }

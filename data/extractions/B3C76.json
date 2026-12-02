@@ -612,5 +612,49 @@
    "text": "Val est la sœur de Della.",
    "quote": "Della est morte."
   }
+ ],
+ "deaths": [
+  {
+   "id": "donal-noye",
+   "how": "tué au combat",
+   "certain": true,
+   "text": "Mort dans le tunnel en combattant le roi des géants, selon Jon.",
+   "quote": "Noye m'avait forgé ma première épée"
+  },
+  {
+   "id": "della",
+   "how": "morte",
+   "certain": true,
+   "text": "Della est morte.",
+   "quote": "Della est morte."
+  },
+  {
+   "id": "balon-greyjoy",
+   "how": "mort",
+   "certain": true,
+   "text": "Balon Greyjoy est mort.",
+   "quote": "Les Fer-nés s'entre-déchirent depuis la mort de Balon Greyjoy"
+  },
+  {
+   "id": "mormont",
+   "how": "tué",
+   "certain": true,
+   "text": "Lord Mormont est mort, trop confiant selon Stannis.",
+   "quote": "Ton lord Mormont avait la confiance trop facile."
+  },
+  {
+   "id": "eddard-stark",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Mort, Cersei l'aurait fait assassiner selon Stannis.",
+   "quote": "Mon frère l'a appris de Cersei Lannister."
+  },
+  {
+   "id": "quorin-halfhand",
+   "how": "tué par Jon",
+   "certain": true,
+   "text": "Qhorin savait que Jon devrait le tuer.",
+   "quote": "Il savait qu'ils m'obligeraient à le tuer pour faire mes preuves"
+  }
  ]
 }

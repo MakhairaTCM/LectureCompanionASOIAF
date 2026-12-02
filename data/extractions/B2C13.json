@@ -472,5 +472,14 @@
    "text": "Eddard Stark est le père supposé de Jon.",
    "quote": "Grand-Griffe, l’épée bâtarde offerte par Mormont en gage de gratitude"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jaremy-rykker",
+   "how": "tué",
+   "certain": true,
+   "text": "Ser Jaremy est tombé contre le mort-vivant.",
+   "quote": "Les dépouilles du chevalier tombé contre le mort-vivant"
+  }
  ]
 }

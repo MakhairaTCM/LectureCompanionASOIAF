@@ -553,5 +553,21 @@
    "text": "Rhaego est le fils de Drogo.",
    "quote": "C’est mon fils, l’étalon qui montera le monde, qui l’embrase de son propre feu."
   }
+ ],
+ "deaths": [
+  {
+   "id": "khal-ogo",
+   "how": "tué",
+   "certain": true,
+   "text": "Khal Ogo a été tué par Drogo.",
+   "quote": "Le khalasar d’Ogo assiégeait déjà la ville"
+  },
+  {
+   "id": "fogo",
+   "how": "tué",
+   "certain": true,
+   "text": "Fogo a été tué par Drogo après son père.",
+   "quote": "puis khal après que je le tue"
+  }
  ]
 }

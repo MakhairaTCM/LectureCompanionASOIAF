@@ -731,5 +731,28 @@
    "text": "Aegon est le frère de mestre Aemon.",
    "quote": "mon frère Aegon lui succéda à ma place"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jafer-flowers",
+   "how": "tué",
+   "certain": true,
+   "text": "Jafer Flowers est déchiqueté par une douzaine d'épées après avoir tué cinq hommes.",
+   "quote": "non sans qu’il eût d’abord assassiné cinq hommes"
+  },
+  {
+   "id": "jaremy-rykker",
+   "how": "tué",
+   "certain": true,
+   "text": "Ser Jaremy Rykker a été tué par Jafer Flowers.",
+   "quote": "ser Jaremy Rykker qui venait de le raccourcir et s’en croyait quitte"
+  },
+  {
+   "id": "othor",
+   "how": "cadavre détruit",
+   "certain": true,
+   "text": "Le cadavre d'Othor a été détruit par Jon.",
+   "quote": "il avait également détruit le cadavre meurtrier d’Othor"
+  }
  ]
 }

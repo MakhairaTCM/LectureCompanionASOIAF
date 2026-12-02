@@ -739,5 +739,14 @@
    "text": "Ser Rolph est le frère de lady Sibylle.",
    "quote": "Il était gouverneur de Falaise quand nous nous en sommes emparés."
   }
+ ],
+ "deaths": [
+  {
+   "id": "stevron-frey",
+   "how": "mort au service de Robb",
+   "certain": true,
+   "text": "Ser Stevron est mort au service de Robb.",
+   "quote": "Ser Stevron est mort pour moi"
+  }
  ]
 }

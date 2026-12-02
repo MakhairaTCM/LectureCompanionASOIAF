@@ -356,5 +356,28 @@
    "quote": "tuez-lui ses hommes."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "jory-cassel",
+   "how": "tué",
+   "certain": true,
+   "text": "Abattu par les hommes de Jaime ; Ned le tient inanimé dans ses bras.",
+   "quote": "berçant dans ses bras Jory Cassel inanimé"
+  },
+  {
+   "id": "lyanna-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Morte ; Ned a fait des promesses sur son lit de mort.",
+   "quote": "les promesses arrachées par Lyanna sur son lit de mort"
+  },
+  {
+   "id": "jon-arryn",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Mort tenue pour acquise ; Ned parle de son assassinat.",
+   "quote": "Cela ne suffirait pas à expliquer son assassinat."
+  }
+ ]
 }

@@ -588,5 +588,28 @@
    "text": "Dacey est la fille aînée de lady Maege.",
    "quote": "future dame de l’Ile-aux-Ours"
   }
+ ],
+ "deaths": [
+  {
+   "id": "eddard-karstark",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Eddard Karstark est mort, la nuque percée par l'épée de Jaime.",
+   "quote": "Son épée, il l’a égarée dans la nuque d’Eddard Karstark"
+  },
+  {
+   "id": "torrhen-karstark",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Torrhen Karstark est mort en défendant Robb, la main tranchée.",
+   "quote": "tranché la main de Torrhen"
+  },
+  {
+   "id": "daryn-corbois",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Daryn Corbois est mort en défendant Robb, le crâne fendu.",
+   "quote": "fendu le crâne à Daryn Corbois"
+  }
  ]
 }

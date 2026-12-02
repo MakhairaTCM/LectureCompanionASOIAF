@@ -469,5 +469,28 @@
    "text": "Le Limier est le frère de la Montagne.",
    "quote": "Celui-là appartient au frère du Limier"
   }
+ ],
+ "deaths": [
+  {
+   "id": "yoren",
+   "how": "tué",
+   "certain": true,
+   "text": "Yoren est retrouvé mort, le crâne fendu par une hache.",
+   "quote": "le coup de hache qui l’avait tué lui eût fendu le crâne en deux"
+  },
+  {
+   "id": "kurz",
+   "how": "mort de blessure",
+   "certain": true,
+   "text": "Kurz meurt d'une blessure infectée à l'épaule.",
+   "quote": "une flèche lui avait transpercé l’épaule alors qu’il retirait l’échelle de la tour"
+  },
+  {
+   "id": "lommy-mains-vertes",
+   "how": "tué",
+   "certain": true,
+   "text": "Lommy est tué d'un coup de lance dans la gorge.",
+   "quote": "lui ficha dans la gorge sans même lui laisser le loisir de se rendre une fois de plus"
+  }
  ]
 }

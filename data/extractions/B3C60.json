@@ -1087,5 +1087,14 @@
    "quote": "Il ne fallut pas moins de deux membres de la Garde pour lui dénouer les doigts"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "joffrey",
+   "how": "mort (empoisonnement affirmé par Cersei)",
+   "certain": true,
+   "text": "Il meurt devant la salle entière.",
+   "quote": "la dépouille mortelle de Sa Majesté Joffrey Baratheon glisse, inerte et flasque, au sol"
+  }
+ ]
 }

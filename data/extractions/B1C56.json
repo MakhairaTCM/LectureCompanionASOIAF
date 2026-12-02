@@ -755,5 +755,21 @@
    "text": "Jaime est le frère de Tyrion.",
    "quote": "le torturait le sentiment global et détaillé de ses tares et de sa difformité"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Tywin annonce la mort de Robert.",
+   "quote": "Robert Baratheon est mort, l’avisa son père."
+  },
+  {
+   "id": "morrec",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué, selon Tyrion qui était présent.",
+   "quote": "Morrec et Jyck ont été tués."
+  }
  ]
 }

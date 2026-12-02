@@ -955,5 +955,28 @@
    "text": "Le maître de La Glandée est l'époux de lady Petibois.",
    "quote": "dame son épouse et Tom Sept-cordes étaient de vieux amis, et des liens plus tendres, prétendit Anguy, les avaient même unis jadis"
   }
+ ],
+ "deaths": [
+  {
+   "id": "ser-maynard",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon le vieux chevalier, il a tué ser Maynard après avoir été blessé six fois.",
+   "quote": "Six fois qu’il m’a blessé avant que je le tue"
+  },
+  {
+   "id": "beric",
+   "how": "pendu",
+   "certain": false,
+   "text": "Selon le mestre, les Lannister auraient pendu lord Béric, ce que d'autres contestent.",
+   "quote": "Les Lannister avaient attrapé lord Béric près de l’Œildieu. Il a été pendu."
+  },
+  {
+   "id": "fils-de-lady-petibois",
+   "how": "mort de maladie ou d'accident",
+   "certain": true,
+   "text": "Le fils de lady Petibois est mort à sept ans.",
+   "quote": "Il est mort quand il avait sept ans."
+  }
  ]
 }

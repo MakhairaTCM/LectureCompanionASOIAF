@@ -450,5 +450,35 @@
    "text": "Rhaegar est le frère de Daenerys.",
    "quote": "Rhaegar, son frère, n’était-il pas mort pour la femme qu’il aimait ?"
   }
+ ],
+ "deaths": [
+  {
+   "id": "qotho",
+   "how": "tué",
+   "certain": true,
+   "text": "Qotho meurt sous les coups de Jorah.",
+   "quote": "Quaro hoqueta, stupide, recula, libérant l’ arakh."
+  },
+  {
+   "id": "haggo",
+   "how": "tué",
+   "certain": true,
+   "text": "Haggo est tué par Rakharo.",
+   "quote": "lui fendit le crâne jusqu’aux yeux"
+  },
+  {
+   "id": "cohollo",
+   "how": "tué",
+   "certain": true,
+   "text": "Cohollo est tué d'une flèche par Aggo.",
+   "quote": "Une flèche d’Aggo venait de lui percer l’aisselle, les poumons, le cœur."
+  },
+  {
+   "id": "rhaegar",
+   "how": "mort",
+   "certain": true,
+   "text": "La mort de Rhaegar est tenue pour acquise par Daenerys.",
+   "quote": "Rhaegar, son frère, n’était-il pas mort pour la femme qu’il aimait ?"
+  }
  ]
 }

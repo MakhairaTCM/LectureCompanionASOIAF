@@ -432,5 +432,14 @@
    "quote": "Sans rien savoir d’elle, puisque Père n’en parlait jamais, Jon le pensait dur comme fer."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "rhaegar",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué au gué du Trident par une masse d'armes.",
+   "quote": "On lui attribuait la masse d’armes fatale à Rhaegar, dans le gué du Trident."
+  }
+ ]
 }

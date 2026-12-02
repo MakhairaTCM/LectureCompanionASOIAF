@@ -792,5 +792,28 @@
    "quote": "Margaery épousera Tommen."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort, premier mari de Lysa.",
+   "quote": "et par le faire grand argentier"
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "assassinée",
+   "certain": true,
+   "text": "Assassinée aux Jumeaux par les Frey avec Robb.",
+   "quote": "les Frey l'avaient assassinée aux Jumeaux, ainsi que Robb"
+  },
+  {
+   "id": "robb-stark",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Assassiné aux Jumeaux par les Frey avec Catelyn.",
+   "quote": "les Frey l'avaient assassinée aux Jumeaux, ainsi que Robb"
+  }
+ ]
 }

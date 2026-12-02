@@ -476,5 +476,21 @@
    "text": "Margaery est l'ancienne épouse de Renly.",
    "quote": "Margaery Tyrell se trouve encore à Hautjardin"
   }
+ ],
+ "deaths": [
+  {
+   "id": "bryce-caron",
+   "how": "tué en combat singulier",
+   "certain": true,
+   "text": "Lord Bryce Caron a été tué en combat singulier par ser Philip Pièdre.",
+   "quote": "ser Philip Pièdre, en tuant en combat singulier lord Bryce Caron"
+  },
+  {
+   "id": "chevalier-du-coeur-ardent",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Le chevalier prisonnier est transpercé par l'épée de ser Meryn.",
+   "quote": "l’épée de ser Meryn lui perça la poitrine"
+  }
  ]
 }

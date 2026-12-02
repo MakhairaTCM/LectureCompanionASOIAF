@@ -401,5 +401,42 @@
    "text": "Harwin est le fils de Hullen.",
    "quote": "Il disait toujours qu'il mourrait dans une écurie"
   }
+ ],
+ "deaths": [
+  {
+   "id": "raymun-darry",
+   "how": "tué",
+   "certain": true,
+   "text": "Raymun Darry est tué au Gué-Cabot, le bras tranché.",
+   "quote": "il lui a tranché le bras à hauteur du coude"
+  },
+  {
+   "id": "ser-gladden",
+   "how": "mort au combat",
+   "certain": true,
+   "text": "Ser Gladden Wylde a péri au Gué-Cabot.",
+   "quote": "Gladden Wylde a également péri là"
+  },
+  {
+   "id": "lord-lothar",
+   "how": "noyé",
+   "certain": true,
+   "text": "Lord Mallery s'est noyé au Gué-Cabot.",
+   "quote": "lord Mallery qui, jeté à bas de sa monture, s'est noyé"
+  },
+  {
+   "id": "jory-cassel",
+   "how": "tué",
+   "certain": true,
+   "text": "Jory a été assassiné lors de l'attaque contre Eddard.",
+   "quote": "Et assassiné Jory."
+  },
+  {
+   "id": "beric",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon les bruits de Harrenhal, lord Béric aurait été tué plusieurs fois.",
+   "quote": "Lord Béric tué par Varshé Hèvre et, avant, par ser Amory Lorch"
+  }
  ]
 }

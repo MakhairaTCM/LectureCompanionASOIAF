@@ -439,5 +439,14 @@
    "quote": "Pauvre Margaery, deux fois mariée, deux fois veuve."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "dontos",
+   "how": "abattu à l'arbalète",
+   "certain": true,
+   "text": "Abattu d'un carreau en pleine poitrine depuis la galère.",
+   "quote": "Un carreau prit Dontos en pleine poitrine"
+  }
+ ]
 }

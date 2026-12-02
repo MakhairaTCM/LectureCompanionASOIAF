@@ -482,5 +482,35 @@
    "text": "Beth est la fille de ser Rodrik.",
    "quote": "Laissez-moi prendre la place de ma fille."
   }
+ ],
+ "deaths": [
+  {
+   "id": "mestre-luwin",
+   "how": "tué",
+   "certain": true,
+   "text": "Mestre Luwin reçoit une pique entre les épaules pendant le sac de Winterfell.",
+   "quote": "un chevalier monté lui planter une pique entre les épaules"
+  },
+  {
+   "id": "ser-rodrik",
+   "how": "tué",
+   "certain": true,
+   "text": "Ser Rodrik est tué par les hommes de Fort-Terreur, son corps jeté devant les portes.",
+   "quote": "Le vieux gouverneur, dit Lorren le Noir."
+  },
+  {
+   "id": "cley-cerwyn",
+   "how": "tué à la flèche",
+   "certain": true,
+   "text": "Cley Cerwyn est tué d'une flèche dans l'œil.",
+   "quote": "Une flèche avait crevé l’œil du jeune lord"
+  },
+  {
+   "id": "leobald-tallhart",
+   "how": "tué",
+   "certain": true,
+   "text": "Leobald Tallhart est tué, son corps jeté devant les portes.",
+   "quote": "Ainsi que Leobald Tallhart et Cley Cerwyn."
+  }
  ]
 }

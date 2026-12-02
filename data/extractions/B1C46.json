@@ -350,5 +350,14 @@
    "text": "Fogo est le fils de Khal Ogo.",
    "quote": "Khal Ogo et son fils, le khalakka Fogo"
   }
+ ],
+ "deaths": [
+  {
+   "id": "rhaegar",
+   "how": "mort",
+   "certain": true,
+   "text": "Mort, selon Daenerys, qui le dit précédé dans la tombe avec leur père.",
+   "quote": "Ma mère est morte en me donnant le jour"
+  }
  ]
 }

@@ -382,5 +382,14 @@
    "text": "Maegor est le fils d'Aegon.",
    "quote": "achevé par son fils Maegor le Cruel"
   }
+ ],
+ "deaths": [
+  {
+   "id": "brandon-stark",
+   "how": "assassiné",
+   "certain": true,
+   "text": "Fiancé de Catelyn, assassiné ; Ned l'a épousée à sa place.",
+   "quote": "Quand on annonça que j’épouserais Brandon Stark, il prétendit lui disputer ma main en duel."
+  }
  ]
 }

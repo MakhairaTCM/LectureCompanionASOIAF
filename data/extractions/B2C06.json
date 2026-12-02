@@ -623,5 +623,21 @@
    "text": "Aegon est le frère cadet d'Aemon.",
    "quote": "Aegon, cinquième du nom, Aegon l’Invraisemblable"
   }
+ ],
+ "deaths": [
+  {
+   "id": "jaremy-rykker",
+   "how": "mort",
+   "certain": true,
+   "text": "Ser Jaremy est mort.",
+   "quote": "la mort de ser Jaremy"
+  },
+  {
+   "id": "aerion",
+   "how": "mort",
+   "certain": true,
+   "text": "Aerion est mort après avoir bu du feu grégeois.",
+   "quote": "il descendit toute une bouteille de feu grégeois"
+  }
  ]
 }

@@ -414,5 +414,21 @@
    "text": "Horas et Hobber Redwyne sont jumeaux.",
    "quote": "qui les appelaient messers Horreur et Baveux"
   }
+ ],
+ "deaths": [
+  {
+   "id": "eddard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Eddard est décapité sur ordre du roi Joffrey.",
+   "quote": "les manteaux d’or plaquèrent violemment lord Eddard le ventre contre le marbre, le buste dans le vide, vers l’extérieur."
+  },
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "La mort du roi Robert est certaine, ses circonstances sont discutées.",
+   "quote": "Toutes les versions s’accordaient au moins sur ce point : la mort du roi Robert."
+  }
  ]
 }

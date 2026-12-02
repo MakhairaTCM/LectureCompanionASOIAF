@@ -608,5 +608,35 @@
    "text": "Sansa est la sœur d'Arya.",
    "quote": "à une certaine Arya Stark, fille de la Main du roi, pas à l’orphelin Arry"
   }
+ ],
+ "deaths": [
+  {
+   "id": "koss",
+   "how": "tué",
+   "certain": true,
+   "text": "Koss est tué après s'être rendu.",
+   "quote": "elle vit les autres le tuer quand il se leva"
+  },
+  {
+   "id": "woth",
+   "how": "tué",
+   "certain": true,
+   "text": "Woth est tué d'un coup de lance dans la gorge.",
+   "quote": "c’est son voisin, Woth, qu’elle atteignit en pleine gorge"
+  },
+  {
+   "id": "dobber",
+   "how": "tué",
+   "certain": true,
+   "text": "Dobber meurt d'un coup de couteau au ventre.",
+   "quote": "Dobber, un couteau dans le ventre, ne se relèverait pas non plus"
+  },
+  {
+   "id": "qyle",
+   "how": "tué",
+   "certain": true,
+   "text": "Qyle est tué d'un coup de plommée.",
+   "quote": "Qyle demander merci à un chevalier"
+  }
  ]
 }

@@ -404,5 +404,14 @@
    "quote": "eu égard à l’aversion que se vouaient Ned et la famille de la reine"
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "jon-arryn",
+   "how": "mort de maladie",
+   "certain": false,
+   "text": "Sa mort est annoncée par une lettre de Robert.",
+   "quote": "Navrée, mon amour, Jon Arryn est mort."
+  }
+ ]
 }

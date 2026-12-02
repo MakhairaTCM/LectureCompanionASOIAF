@@ -775,5 +775,49 @@
    "text": "Patrek est le fils de lord Jason.",
    "quote": "ce barbon de lord Jason s’était empressé de prendre à part son héritier"
   }
+ ],
+ "deaths": [
+  {
+   "id": "robert-baratheon",
+   "how": "mort",
+   "certain": true,
+   "text": "Balon dit Robert mort.",
+   "quote": "Je m’étais juré de vivre assez pour les voir au tombeau"
+  },
+  {
+   "id": "eddard-stark",
+   "how": "mort",
+   "certain": true,
+   "text": "Balon dit Stark mort.",
+   "quote": "Je m’étais juré de vivre assez pour les voir au tombeau"
+  },
+  {
+   "id": "sylas-aigrebec",
+   "how": "mort",
+   "certain": true,
+   "text": "Sylas Aigrebec est mort depuis cinq ans.",
+   "quote": "Mort y a cinq ans, m’sire."
+  },
+  {
+   "id": "mestre-qalen",
+   "how": "mort",
+   "certain": true,
+   "text": "Le mestre Qalen est mort, enterré par la mer.",
+   "quote": "Il dort dans la mer."
+  },
+  {
+   "id": "rodrik-greyjoy",
+   "how": "tué",
+   "certain": true,
+   "text": "Rodrik Greyjoy a été tué par lord Jason Mallister.",
+   "quote": "Lord Jason avait tué Rodrik Greyjoy sous les murs du château"
+  },
+  {
+   "id": "moron-greyjoy",
+   "how": "écrasé",
+   "certain": true,
+   "text": "Moron Greyjoy est mort écrasé lors de l'effondrement d'une tour.",
+   "quote": "Moron avait péri écrasé lors de l’effondrement de la tour du sud"
+  }
  ]
 }

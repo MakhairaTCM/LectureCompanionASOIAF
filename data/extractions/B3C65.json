@@ -426,5 +426,21 @@
    "quote": "Nous devrions retourner aux Jumeaux récupérer ma mère."
   }
  ],
- "identity_links": []
+ "identity_links": [],
+ "deaths": [
+  {
+   "id": "archer-de-marq-piper",
+   "how": "tué",
+   "certain": true,
+   "text": "Poignardé au cœur par le Limier.",
+   "quote": "Presque tendrement, le Limier lui poussa son poignard dans la poitrine"
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "morte",
+   "certain": false,
+   "text": "Arya la sait morte pour l'avoir vue en songe.",
+   "quote": "Je sais qu'elle est morte. Je l'ai vue en songe."
+  }
+ ]
 }

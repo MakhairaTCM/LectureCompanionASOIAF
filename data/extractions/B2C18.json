@@ -480,5 +480,21 @@
    "text": "Eddard est le père de Sansa.",
    "quote": "Elle avait plus volontiers sacrifié aux dieux de sa mère qu’à ceux de son père."
   }
+ ],
+ "deaths": [
+  {
+   "id": "lady",
+   "how": "tuée",
+   "certain": true,
+   "text": "La louve de Sansa est morte, tuée par Eddard.",
+   "quote": "elle était morte, Père l’avait tuée, par la faute d’Arya"
+  },
+  {
+   "id": "eddard-stark",
+   "how": "exécuté",
+   "certain": true,
+   "text": "Dontos dit avoir laissé assassiner lord Eddard.",
+   "quote": "je le leur ai lâchement laissé assassiner"
+  }
  ]
 }

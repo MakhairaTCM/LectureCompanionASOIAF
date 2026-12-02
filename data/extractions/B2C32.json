@@ -511,5 +511,42 @@
    "text": "Lord Tywin est le père de Tyrion.",
    "quote": "Une bataille n’est pas la guerre, et mon seigneur de père n’est assurément pas mon Stafford d’oncle."
   }
+ ],
+ "deaths": [
+  {
+   "id": "stafford-lannister",
+   "how": "tué",
+   "certain": false,
+   "text": "Ser Stafford Lannister aurait été tué par la lance de lord Karstark.",
+   "quote": "quand la lance de lord Karstark lui a transpercé la poitrine"
+  },
+  {
+   "id": "ser-rubert-brax",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Mort à Croixbœuf.",
+   "quote": "Ont également péri ser Rubert Brax et ser Lymond Vikair"
+  },
+  {
+   "id": "ser-lymond-vikair",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Mort à Croixbœuf.",
+   "quote": "Ont également péri ser Rubert Brax et ser Lymond Vikair"
+  },
+  {
+   "id": "lord-crakehall",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Mort à Croixbœuf.",
+   "quote": "lord Crakehall et lord Jast"
+  },
+  {
+   "id": "lord-jast",
+   "how": "mort au combat",
+   "certain": false,
+   "text": "Mort à Croixbœuf.",
+   "quote": "lord Crakehall et lord Jast"
+  }
  ]
 }

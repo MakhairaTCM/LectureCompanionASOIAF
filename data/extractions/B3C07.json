@@ -462,5 +462,14 @@
    "text": "Val est la sœur de Della.",
    "quote": "Cette belle est sa sœur, Val."
   }
+ ],
+ "deaths": [
+  {
+   "id": "orell",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Clinquefrac, Jon et son loup ont tué Orell.",
+   "quote": "Plus Orell, aussi, précisa Clinquefrac."
+  }
  ]
 }

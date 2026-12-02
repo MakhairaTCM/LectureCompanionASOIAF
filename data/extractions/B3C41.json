@@ -541,5 +541,35 @@
    "text": "Jon est le bâtard de lord Eddard.",
    "quote": "Bâtard, parjure et tourne-casaque"
   }
+ ],
+ "deaths": [
+  {
+   "id": "sabraque",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Jon lors de sa fuite.",
+   "quote": "vit la face de Sabraque se dissoudre en un bain de sang"
+  },
+  {
+   "id": "del",
+   "how": "tué",
+   "certain": true,
+   "text": "Abattu par le loup gris.",
+   "quote": "il vit distinctement le loup juché sur le torse de Del"
+  },
+  {
+   "id": "vieux-du-village",
+   "how": "égorgé",
+   "certain": true,
+   "text": "Pillé puis égorgé sans un cri.",
+   "quote": "La mort elle-même n'arracha pas un cri au captif."
+  },
+  {
+   "id": "orell",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Jon, au coin du feu.",
+   "quote": "Orell aussi était peinard au coin du feu. T'as pas tardé à le tuer."
+  }
  ]
 }

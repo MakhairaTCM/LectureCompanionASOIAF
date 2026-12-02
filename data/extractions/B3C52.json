@@ -222,5 +222,35 @@
    "text": "Catelyn est la mère d'Arya.",
    "quote": "Pas pour son frère, désormais, ni même pour sa mère, mais pour elle-même."
   }
+ ],
+ "deaths": [
+  {
+   "id": "cavalier-frey-a-la-hache",
+   "how": "tué",
+   "certain": true,
+   "text": "Tué par Clegane.",
+   "quote": "D'un seul revers, Clegane trancha la longe d'Étranger et sauta sur son dos."
+  },
+  {
+   "id": "deux-autres-cavaliers-frey",
+   "how": "tués",
+   "certain": true,
+   "text": "Tués par Clegane.",
+   "quote": "D'un seul revers, Clegane trancha la longe d'Étranger et sauta sur son dos."
+  },
+  {
+   "id": "robb-stark",
+   "how": "tué",
+   "certain": false,
+   "text": "Selon Clegane, Robb est mort puisque ses hommes sont massacrés.",
+   "quote": "Tu te figures qu'ils massacreraient ses hommes et le laisseraient en vie ?"
+  },
+  {
+   "id": "catelyn-stark",
+   "how": "tuée",
+   "certain": false,
+   "text": "Selon Clegane, seul son cadavre pourrait être embrassé.",
+   "quote": "Ta mère, peut-être que Frey te permettra d'en embrasser le cadavre."
+  }
  ]
 }
