@@ -53,6 +53,7 @@ Tu connais peut-être la saga. **Fais comme si tu ne la connaissais pas.** Le co
 Pour chaque `place_id` absent de `data/places.json`, ajoute une entrée :
 - si le lieu existe dans `data/raw/got_locations.geojson` (noms anglais), `"map": "<nom anglais>"` ;
 - sinon `"lonlat": [lon, lat]` approximatif (même repère que le geojson) et, si le texte reste vague, `"r"` en degrés pour une zone.
+Pour un lieu situé à l'intérieur d'un château ou d'une ville déjà connu (salle, tour, quartier, cour…), donne plutôt `"parent": "<place_id du château ou de la ville>"` : il sera dessiné sur son parent.
 Donne `"region"` (id de la liste ci-dessus) et `"kind"` (chateau, ville, zone, ile…). Le nom affiché reste le nom français du texte.
 
 ## Après l'écriture
