@@ -75,6 +75,7 @@ const state = {
   showZones: store.get('showZones', true),
   showRegions: store.get('showRegions', true),
   useClusters: store.get('useClusters', true),
+  animMap: store.get('animMap', true),
   trackedChar: null,      // id canonique d'un personnage épinglé (null = POV courant auto)
   inspect: null,          // { type: 'place'|'region'|'cluster', id, ids, title, focusBattle }
   evtMode: 'all',         // 'all' | 'battles'
@@ -96,6 +97,7 @@ let renderedBattleClusters = new Map();
 let lastRenderedTrailKey = null;
 
 // État Canvas & Hit-test régional
+let seaCanvas, seaCtx;
 let mapCanvas, mapCtx, seaGradObj = null;
 let canvasCssW = 900, canvasCssH = 600, canvasDpr = 1;
 let wrapRect = { left: 0, top: 0, width: 900, height: 600 };
@@ -103,6 +105,15 @@ let baseCanvas = null, baseCtx = null, lastBaseSig = '';
 let spriteAtlas = null, spriteMeta = null;
 let geoPaths = null, hitCtx = null;
 let idleCrispTimer = 0;
+
+// Animation marine (vagues portulan sur #seaCanvas) & routage maritime
+const reducedMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+let seaRaf = 0, lastSeaFrame = 0, seaPausedTime = 0;
+const waveBuckets = [[], [], []];
+const MARITIME_NOTE_RE = /\b(par mer|navigu|bateau|navire|gal[èe]re|voile|embarqu|flotte|drakkar|vaisseau)\b/i;
+const SEA_CELL = 24;
+let seaNav = null;
+const seaRouteCache = new Map();
 
 // Cache LRU pour know(idx)
 const knowCache = new Map();
@@ -134,7 +145,14 @@ function precompileExtractions() {
     if (!e || e._compiled) continue;
 
     const chLocs = e.locations || [];
-    const principalLoc = e.movement?.to || chLocs.find(l => l.role === 'principal')?.place_id || chLocs[0]?.place_id || null;
+    const movTo = e.movement?.to;
+    const movToLoc = movTo ? chLocs.find(l => l.place_id === movTo) : null;
+    const movToReached = Boolean(movTo && C.places[movTo] && (!movToLoc || movToLoc.role === 'principal'));
+    const principalLoc = (movToReached ? movTo : null)
+      || chLocs.find(l => l.role === 'principal' && C.places[l.place_id])?.place_id
+      || (movTo && C.places[movTo] ? movTo : null)
+      || chLocs.find(l => C.places[l.place_id])?.place_id
+      || null;
 
     let addedPlace = false;
     const chLocLow = [];
@@ -571,8 +589,10 @@ function buildSpriteAtlas() {
 }
 
 function initGeoCanvas() {
+  seaCanvas = $('#seaCanvas');
+  seaCtx = seaCanvas.getContext('2d', { alpha: false });
   mapCanvas = $('#mapCanvas');
-  mapCtx = mapCanvas.getContext('2d', { alpha: false });
+  mapCtx = mapCanvas.getContext('2d', { alpha: true });
 
   const hitCanvas = document.createElement('canvas');
   hitCanvas.width = 1;
@@ -615,7 +635,68 @@ function initGeoCanvas() {
   };
 
   buildSpriteAtlas();
+  buildSeaNavGrid();
   resizeMapCanvas();
+}
+
+function buildSeaNavGrid() {
+  if (!geoPaths || !G) return;
+  const w = Math.ceil(G.width / SEA_CELL);
+  const h = Math.ceil(G.height / SEA_CELL);
+  const c = document.createElement('canvas');
+  c.width = w;
+  c.height = h;
+  const ctx = c.getContext('2d');
+  ctx.scale(1 / SEA_CELL, 1 / SEA_CELL);
+  ctx.fillStyle = '#000';
+  ctx.fill(geoPaths.land);
+
+  const data = ctx.getImageData(0, 0, w, h).data;
+  const n = w * h;
+  const grid = new Uint8Array(n);
+  for (let i = 0; i < n; i++) {
+    grid[i] = data[i * 4 + 3] > 60 ? 1 : 0;
+  }
+
+  const coast = new Uint8Array(n);
+  for (let y = 0; y < h; y++) {
+    for (let x = 0; x < w; x++) {
+      const idx = y * w + x;
+      if (grid[idx] !== 0) continue;
+      let nearLand = 0;
+      for (let dy = -1; dy <= 1 && !nearLand; dy++) {
+        const ny = y + dy;
+        if (ny < 0 || ny >= h) continue;
+        for (let dx = -1; dx <= 1; dx++) {
+          const nx = x + dx;
+          if (nx >= 0 && nx < w && grid[ny * w + nx]) { nearLand = 1; break; }
+        }
+      }
+      coast[idx] = nearLand;
+    }
+  }
+
+  const comp = new Int32Array(n);
+  const queue = new Int32Array(n);
+  let cid = 0;
+  for (let i = 0; i < n; i++) {
+    if (!grid[i] || comp[i]) continue;
+    cid++;
+    comp[i] = cid;
+    let head = 0, tail = 0;
+    queue[tail++] = i;
+    while (head < tail) {
+      const cur = queue[head++];
+      const cx = cur % w, cy = (cur - cx) / w;
+      if (cx > 0 && grid[cur - 1] && !comp[cur - 1]) { comp[cur - 1] = cid; queue[tail++] = cur - 1; }
+      if (cx + 1 < w && grid[cur + 1] && !comp[cur + 1]) { comp[cur + 1] = cid; queue[tail++] = cur + 1; }
+      if (cy > 0 && grid[cur - w] && !comp[cur - w]) { comp[cur - w] = cid; queue[tail++] = cur - w; }
+      if (cy + 1 < h && grid[cur + w] && !comp[cur + w]) { comp[cur + w] = cid; queue[tail++] = cur + w; }
+    }
+  }
+
+  seaNav = { w, h, cell: SEA_CELL, grid, coast, comp };
+  seaRouteCache.clear();
 }
 
 function resizeMapCanvas() {
@@ -626,9 +707,13 @@ function resizeMapCanvas() {
   canvasDpr = Math.min(window.devicePixelRatio || 1, 1.5);
   mapCanvas.width = Math.round(canvasCssW * canvasDpr);
   mapCanvas.height = Math.round(canvasCssH * canvasDpr);
+  if (seaCanvas) {
+    seaCanvas.width = mapCanvas.width;
+    seaCanvas.height = mapCanvas.height;
+  }
 
   const r = Math.max(canvasCssW, canvasCssH) * 0.72;
-  const grad = mapCtx.createRadialGradient(
+  const grad = (seaCtx || mapCtx).createRadialGradient(
     canvasCssW * 0.42, canvasCssH * 0.45, 0,
     canvasCssW * 0.42, canvasCssH * 0.45, r
   );
@@ -773,32 +858,206 @@ function ensureBaseCanvas() {
   baseCtx.restore();
 }
 
+function waveHash(gx, gy, seed) {
+  let h = Math.imul(gx | 0, 374761393) ^ Math.imul(gy | 0, 668265263) ^ Math.imul(seed | 0, 1442695041);
+  h = Math.imul(h ^ (h >>> 13), 1274126177);
+  return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
+}
+
+function emitScallopRow(ctx, x, y, hw, ah, count) {
+  const w = (hw * 2) / count;
+  const x0 = x - hw;
+  ctx.moveTo(x0, y);
+  for (let i = 0; i < count; i++) {
+    const sx = x0 + i * w;
+    ctx.quadraticCurveTo(sx + w * 0.5, y + ah, sx + w, y);
+  }
+}
+
+function emitScallop(ctx, x, y, hw, ah, variant) {
+  emitScallopRow(ctx, x, y, hw, ah, 3);
+  if (variant === 2) emitScallopRow(ctx, x + hw * 0.08, y + 5.2, hw * 0.62, ah * 0.78, 2);
+}
+
+function renderSeaCanvas(nowMs) {
+  if (!seaCtx) return;
+  const { x: tx, y: ty, k } = curTransform;
+  const t = (nowMs || 0) * 0.001;
+
+  seaCtx.setTransform(canvasDpr, 0, 0, canvasDpr, 0, 0);
+  seaCtx.fillStyle = seaGradObj || '#4e7889';
+  seaCtx.fillRect(0, 0, canvasCssW, canvasCssH);
+
+  // Reflets lents de houle diagonale
+  for (let i = 0; i < 3; i++) {
+    const cx = canvasCssW * (0.18 + i * 0.32) + Math.sin(t * 0.18 + i * 2.1) * (canvasCssW * 0.08);
+    const w = canvasCssW * 0.24;
+    seaCtx.fillStyle = 'rgba(196, 228, 235, 0.028)';
+    seaCtx.beginPath();
+    seaCtx.moveTo(cx - w * 0.5, 0);
+    seaCtx.lineTo(cx + w * 0.5, 0);
+    seaCtx.lineTo(cx + w * 0.15, canvasCssH);
+    seaCtx.lineTo(cx - w * 0.85, canvasCssH);
+    seaCtx.closePath();
+    seaCtx.fill();
+  }
+
+  // Graticule léger en espace écran (coût quasi nul)
+  const stepG = 240 * k;
+  if (stepG >= 24) {
+    seaCtx.beginPath();
+    const ox = ((tx % stepG) + stepG) % stepG;
+    const oy = ((ty % stepG) + stepG) % stepG;
+    for (let x = ox; x < canvasCssW; x += stepG) {
+      seaCtx.moveTo(x, 0);
+      seaCtx.lineTo(x, canvasCssH);
+    }
+    for (let y = oy; y < canvasCssH; y += stepG) {
+      seaCtx.moveTo(0, y);
+      seaCtx.lineTo(canvasCssW, y);
+    }
+    seaCtx.strokeStyle = 'rgba(255, 255, 255, 0.045)';
+    seaCtx.lineWidth = 1;
+    seaCtx.stroke();
+  }
+
+  // Vaguelettes cartographiques médiévales en 2 octaves (fondu fluide au zoom)
+  const targetScreen = Math.max(86, Math.min(120, Math.hypot(canvasCssW, canvasCssH) / 13.5));
+  const ideal = Math.max(28, targetScreen / Math.max(k, 0.12));
+  const oct = Math.log2(ideal);
+  const level = Math.floor(oct);
+  const frac = oct - level;
+
+  waveBuckets[0].length = 0;
+  waveBuckets[1].length = 0;
+  waveBuckets[2].length = 0;
+
+  for (let o = 0; o < 2; o++) {
+    const weight = o === 0 ? 1 - frac : frac;
+    if (weight < 0.08) continue;
+    const step = Math.pow(2, level + o);
+    const vx0 = -tx / k - step;
+    const vy0 = -ty / k - step;
+    const vx1 = (canvasCssW - tx) / k + step;
+    const vy1 = (canvasCssH - ty) / k + step;
+    const gx0 = Math.floor(vx0 / step);
+    const gx1 = Math.ceil(vx1 / step);
+    const gy0 = Math.floor(vy0 / step);
+    const gy1 = Math.ceil(vy1 / step);
+    const seed = (level + o) * 131 + 17;
+    const octaveScale = 0.86 + 0.14 * weight;
+
+    for (let gy = gy0; gy <= gy1; gy++) {
+      for (let gx = gx0; gx <= gx1; gx++) {
+        const h0 = waveHash(gx, gy, seed);
+        if (h0 < 0.34) continue;
+        const h1 = waveHash(gx, gy, seed + 1);
+        const h2 = waveHash(gx, gy, seed + 2);
+        const h3 = waveHash(gx, gy, seed + 3);
+        const h4 = waveHash(gx, gy, seed + 4);
+        const h5 = waveHash(gx, gy, seed + 5);
+
+        const wx = (gx + 0.16 + h0 * 0.68) * step;
+        const wy = (gy + 0.16 + h1 * 0.68) * step;
+        const phi = h2 * Math.PI * 2;
+        const spd = 0.55 + h3 * 0.45;
+        const variant = h4 > 0.54 ? 2 : 1;
+        const hw = (11.5 + h5 * 6.5) * octaveScale;
+        const ah = 2.6 + h5 * 1.35;
+
+        const dx = Math.sin(t * spd + phi) * 6.5;
+        const dy = Math.cos(t * spd * 1.2 + phi * 1.3) * 1.8;
+        const sx = wx * k + tx + dx;
+        const sy = wy * k + ty + dy;
+        if (sx < -30 || sx > canvasCssW + 30 || sy < -20 || sy > canvasCssH + 20) continue;
+
+        const pulse = 0.24 + 0.76 * (0.5 + 0.5 * Math.sin(t * (0.65 + h3 * 0.45) + phi));
+        const alpha = pulse * weight;
+        const bIdx = alpha < 0.38 ? 0 : (alpha < 0.68 ? 1 : 2);
+        waveBuckets[bIdx].push(sx, sy, hw, ah, variant);
+      }
+    }
+  }
+
+  seaCtx.lineCap = 'round';
+  seaCtx.lineJoin = 'round';
+
+  // Creux d'ombre sous les vaguelettes moyennes et lumineuses
+  if (waveBuckets[1].length || waveBuckets[2].length) {
+    seaCtx.beginPath();
+    for (let b = 1; b <= 2; b++) {
+      const arr = waveBuckets[b];
+      for (let i = 0; i < arr.length; i += 5) {
+        emitScallop(seaCtx, arr[i], arr[i + 1] + 1.35, arr[i + 2], arr[i + 3], arr[i + 4]);
+      }
+    }
+    seaCtx.strokeStyle = 'rgba(18, 42, 54, 0.24)';
+    seaCtx.lineWidth = 1.5;
+    seaCtx.stroke();
+  }
+
+  // Crêtes en 3 passes d'opacité
+  const crestColors = ['rgba(226, 241, 244, 0.11)', 'rgba(226, 241, 244, 0.21)', 'rgba(226, 241, 244, 0.33)'];
+  const crestWidths = [1.15, 1.25, 1.35];
+  for (let b = 0; b < 3; b++) {
+    const arr = waveBuckets[b];
+    if (!arr.length) continue;
+    seaCtx.beginPath();
+    for (let i = 0; i < arr.length; i += 5) {
+      emitScallop(seaCtx, arr[i], arr[i + 1], arr[i + 2], arr[i + 3], arr[i + 4]);
+    }
+    seaCtx.strokeStyle = crestColors[b];
+    seaCtx.lineWidth = crestWidths[b];
+    seaCtx.stroke();
+  }
+
+  // Éclat d'écume sur les crêtes les plus vives
+  const bright = waveBuckets[2];
+  if (bright.length) {
+    seaCtx.beginPath();
+    for (let i = 0; i < bright.length; i += 5) {
+      const x = bright[i], y = bright[i + 1], ah = bright[i + 3];
+      seaCtx.moveTo(x - 2.5, y + ah * 0.55);
+      seaCtx.quadraticCurveTo(x, y + ah * 0.9, x + 2.5, y + ah * 0.55);
+    }
+    seaCtx.strokeStyle = 'rgba(246, 253, 254, 0.38)';
+    seaCtx.lineWidth = 1.1;
+    seaCtx.stroke();
+  }
+}
+
+function shouldAnimateSea() {
+  return Boolean(seaCtx && state.animMap && !document.hidden && !state.treeKey && !(reducedMotionMq && reducedMotionMq.matches));
+}
+
+function seaAnimTick(ts) {
+  seaRaf = 0;
+  if (!shouldAnimateSea()) return;
+  if (ts - lastSeaFrame >= 40) {
+    lastSeaFrame = ts;
+    seaPausedTime = ts;
+    renderSeaCanvas(ts);
+  }
+  seaRaf = requestAnimationFrame(seaAnimTick);
+}
+
+function syncSeaAnim() {
+  const disabled = !state.animMap || Boolean(reducedMotionMq && reducedMotionMq.matches);
+  document.body.classList.toggle('no-anim', disabled);
+  if (shouldAnimateSea()) {
+    if (!seaRaf) seaRaf = requestAnimationFrame(seaAnimTick);
+  } else {
+    if (seaRaf) { cancelAnimationFrame(seaRaf); seaRaf = 0; }
+    renderSeaCanvas(seaPausedTime);
+  }
+}
+
 function renderMapCanvas(highDetail = false) {
   if (!mapCtx || !geoPaths) return;
   const { x: tx, y: ty, k } = curTransform;
 
   mapCtx.setTransform(canvasDpr, 0, 0, canvasDpr, 0, 0);
-  mapCtx.fillStyle = seaGradObj || '#4e7889';
-  mapCtx.fillRect(0, 0, canvasCssW, canvasCssH);
-
-  // Graticule léger en espace écran (coût quasi nul)
-  const step = 240 * k;
-  if (step >= 24) {
-    mapCtx.beginPath();
-    const ox = ((tx % step) + step) % step;
-    const oy = ((ty % step) + step) % step;
-    for (let x = ox; x < canvasCssW; x += step) {
-      mapCtx.moveTo(x, 0);
-      mapCtx.lineTo(x, canvasCssH);
-    }
-    for (let y = oy; y < canvasCssH; y += step) {
-      mapCtx.moveTo(0, y);
-      mapCtx.lineTo(canvasCssW, y);
-    }
-    mapCtx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
-    mapCtx.lineWidth = 1;
-    mapCtx.stroke();
-  }
+  mapCtx.clearRect(0, 0, canvasCssW, canvasCssH);
 
   ensureBaseCanvas();
   mapCtx.setTransform(canvasDpr * k, 0, 0, canvasDpr * k, canvasDpr * tx, canvasDpr * ty);
@@ -898,6 +1157,12 @@ function drawMap() {
     <marker id="arr-recent" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0.5 1L9 5L0.5 9Z" fill="#e03131"/>
     </marker>
+    <marker id="arr-sea" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1.5L8.5 5L1 8.5Z" fill="#74d4e8"/>
+    </marker>
+    <marker id="arr-sea-recent" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0.5 1L9 5L0.5 9Z" fill="#3cc8e8"/>
+    </marker>
   </defs>`;
 
   const labels = G.regions.filter(r => !['nouveau-don', 'don-brandon'].includes(r.id)).map(r => {
@@ -915,8 +1180,10 @@ function drawMap() {
   const compass = `<g transform="translate(${cx},${cy})" opacity=".35" pointer-events="none">
     <circle r="72" fill="none" stroke="#f5ecd7" stroke-width="1.5"/>
     <circle r="62" fill="none" stroke="#f5ecd7" stroke-width=".8" stroke-dasharray="4 4"/>
-    <path d="M0-80L11-11L80 0L11 11L0 80L-11 11L-80 0L-11-11Z" fill="#f5ecd7"/>
-    <path d="M0-80L11-11L0 0Z M80 0L11 11L0 0Z M0 80L-11 11L0 0Z M-80 0L-11-11L0 0Z" fill="#2c4b59"/>
+    <g class="compass-needle">
+      <path d="M0-80L11-11L80 0L11 11L0 80L-11 11L-80 0L-11-11Z" fill="#f5ecd7"/>
+      <path d="M0-80L11-11L0 0Z M80 0L11 11L0 0Z M0 80L-11 11L0 0Z M-80 0L-11-11L0 0Z" fill="#2c4b59"/>
+    </g>
     <text y="-88" text-anchor="middle" font-family="Cinzel,serif" font-weight="700" font-size="22" fill="#f5ecd7">N</text>
   </g>`;
 
@@ -938,6 +1205,10 @@ function drawMap() {
     curTransform = ev.transform;
     root.attr('transform', ev.transform);
 
+    const now = performance.now();
+    lastSeaFrame = now;
+    seaPausedTime = now;
+    renderSeaCanvas(now);
     renderMapCanvas(false);
     if (idleCrispTimer) clearTimeout(idleCrispTimer);
     if (ev.transform.k > 0.85) {
@@ -969,11 +1240,13 @@ function drawMap() {
   if (typeof ResizeObserver !== 'undefined') {
     new ResizeObserver(() => {
       resizeMapCanvas();
+      renderSeaCanvas(seaPausedTime);
       renderMapCanvas(kScale > 0.85);
     }).observe($('.mapwrap'));
   } else {
     window.addEventListener('resize', () => {
       resizeMapCanvas();
+      renderSeaCanvas(seaPausedTime);
       renderMapCanvas(kScale > 0.85);
     });
   }
@@ -1288,6 +1561,243 @@ function fillTrackerSelect() {
   resetBtn.hidden = !pinned;
 }
 
+/* ---------- Routage maritime A* sur la grille océanique ---------- */
+function isPointInSea(x, y) {
+  if (!seaNav) return false;
+  const gx = Math.floor(x / SEA_CELL), gy = Math.floor(y / SEA_CELL);
+  if (gx < 0 || gx >= seaNav.w || gy < 0 || gy >= seaNav.h) return true;
+  return seaNav.grid[gy * seaNav.w + gx] === 0;
+}
+
+function getLandComp(x, y) {
+  if (!seaNav) return 0;
+  const gx0 = Math.max(0, Math.min(seaNav.w - 1, Math.floor(x / SEA_CELL)));
+  const gy0 = Math.max(0, Math.min(seaNav.h - 1, Math.floor(y / SEA_CELL)));
+  const direct = seaNav.comp[gy0 * seaNav.w + gx0];
+  if (direct) return direct;
+  for (let dy = -1; dy <= 1; dy++) {
+    const ny = gy0 + dy;
+    if (ny < 0 || ny >= seaNav.h) continue;
+    for (let dx = -1; dx <= 1; dx++) {
+      const nx = gx0 + dx;
+      if (nx >= 0 && nx < seaNav.w && seaNav.comp[ny * seaNav.w + nx]) {
+        return seaNav.comp[ny * seaNav.w + nx];
+      }
+    }
+  }
+  return 0;
+}
+
+function findNearestSeaCell(x, y, maxR = 4) {
+  if (!seaNav) return null;
+  const { w, h, grid } = seaNav;
+  const gx0 = Math.max(0, Math.min(w - 1, Math.floor(x / SEA_CELL)));
+  const gy0 = Math.max(0, Math.min(h - 1, Math.floor(y / SEA_CELL)));
+  let best = null, bd = Infinity;
+  for (let r = 0; r <= maxR; r++) {
+    for (let dy = -r; dy <= r; dy++) {
+      const ny = gy0 + dy;
+      if (ny < 0 || ny >= h) continue;
+      for (let dx = -r; dx <= r; dx++) {
+        if (Math.abs(dx) !== r && Math.abs(dy) !== r) continue;
+        const nx = gx0 + dx;
+        if (nx < 0 || nx >= w || grid[ny * w + nx] !== 0) continue;
+        const wx = (nx + 0.5) * SEA_CELL - x;
+        const wy = (ny + 0.5) * SEA_CELL - y;
+        const d = wx * wx + wy * wy;
+        if (d < bd) { bd = d; best = { gx: nx, gy: ny }; }
+      }
+    }
+    if (best) return best;
+  }
+  return null;
+}
+
+function isMaritimeSegment(stA, stB, a, b) {
+  if (!seaNav || Math.hypot(b.x - a.x, b.y - a.y) < 42) return false;
+  const sA = findNearestSeaCell(a.x, a.y, 4);
+  const sB = findNearestSeaCell(b.x, b.y, 4);
+  if (!sA || !sB) return false;
+
+  if (a.kind === 'mer' || b.kind === 'mer' || isPointInSea(a.x, a.y) || isPointInSea(b.x, b.y)) {
+    return true;
+  }
+  const cA = getLandComp(a.x, a.y);
+  const cB = getLandComp(b.x, b.y);
+  if (cA && cB && cA !== cB) return true;
+
+  const noteB = C.extractions[stB.firstCh?.id]?.movement?.note || '';
+  if (MARITIME_NOTE_RE.test(noteB)) return true;
+  if (stA.lastCh && stA.lastCh.i === stB.firstCh?.i) {
+    const noteA = C.extractions[stA.lastCh.id]?.movement?.note || '';
+    if (MARITIME_NOTE_RE.test(noteA)) return true;
+  }
+  return false;
+}
+
+function hasSeaLOS(x0, y0, x1, y1) {
+  const { w, h, grid } = seaNav;
+  const dx = x1 - x0, dy = y1 - y0;
+  const steps = Math.max(1, Math.ceil(Math.hypot(dx, dy) / 0.45));
+  for (let i = 1; i < steps; i++) {
+    const t = i / steps;
+    const gx = Math.floor(x0 + dx * t + 0.5);
+    const gy = Math.floor(y0 + dy * t + 0.5);
+    if (gx < 0 || gx >= w || gy < 0 || gy >= h || grid[gy * w + gx] !== 0) return false;
+  }
+  return true;
+}
+
+const SEA_DIRS = [
+  [-1, 0, 1], [1, 0, 1], [0, -1, 1], [0, 1, 1],
+  [-1, -1, 1.4142], [1, -1, 1.4142], [-1, 1, 1.4142], [1, 1, 1.4142]
+];
+
+function computeSeaRoutePath(placeA, placeB, a, b) {
+  const key = `${placeA}|${placeB}`;
+  if (seaRouteCache.has(key)) return seaRouteCache.get(key);
+
+  const s = findNearestSeaCell(a.x, a.y, 5);
+  const t = findNearestSeaCell(b.x, b.y, 5);
+  if (!s || !t) { seaRouteCache.set(key, null); return null; }
+
+  const { w, h, grid, coast } = seaNav;
+  const n = w * h;
+  const startIdx = s.gy * w + s.gx;
+  const targetIdx = t.gy * w + t.gx;
+
+  const gScore = new Float32Array(n);
+  gScore.fill(1e9);
+  const cameFrom = new Int32Array(n);
+  cameFrom.fill(-1);
+  const closed = new Uint8Array(n);
+
+  const heapNode = new Int32Array(n);
+  const heapF = new Float32Array(n);
+  let heapLen = 0;
+
+  const pushHeap = (idx, f) => {
+    let i = heapLen++;
+    heapNode[i] = idx;
+    heapF[i] = f;
+    while (i > 0) {
+      const p = (i - 1) >> 1;
+      if (heapF[p] <= heapF[i]) break;
+      const tn = heapNode[p], tf = heapF[p];
+      heapNode[p] = heapNode[i]; heapF[p] = heapF[i];
+      heapNode[i] = tn; heapF[i] = tf;
+      i = p;
+    }
+  };
+  const popHeap = () => {
+    const top = heapNode[0];
+    heapLen--;
+    if (heapLen > 0) {
+      heapNode[0] = heapNode[heapLen];
+      heapF[0] = heapF[heapLen];
+      let i = 0;
+      while (true) {
+        const l = i * 2 + 1, r = l + 1;
+        let sm = i;
+        if (l < heapLen && heapF[l] < heapF[sm]) sm = l;
+        if (r < heapLen && heapF[r] < heapF[sm]) sm = r;
+        if (sm === i) break;
+        const tn = heapNode[i], tf = heapF[i];
+        heapNode[i] = heapNode[sm]; heapF[i] = heapF[sm];
+        heapNode[sm] = tn; heapF[sm] = tf;
+        i = sm;
+      }
+    }
+    return top;
+  };
+
+  gScore[startIdx] = 0;
+  pushHeap(startIdx, Math.hypot(t.gx - s.gx, t.gy - s.gy));
+
+  let found = false;
+  let iters = 0;
+  while (heapLen > 0 && iters++ < 18000) {
+    const cur = popHeap();
+    if (cur === targetIdx) { found = true; break; }
+    if (closed[cur]) continue;
+    closed[cur] = 1;
+
+    const ux = cur % w, uy = (cur - ux) / w;
+    const gCur = gScore[cur];
+    for (let d = 0; d < 8; d++) {
+      const dx = SEA_DIRS[d][0], dy = SEA_DIRS[d][1];
+      const nx = ux + dx, ny = uy + dy;
+      if (nx < 0 || nx >= w || ny < 0 || ny >= h) continue;
+      const nIdx = ny * w + nx;
+      if (closed[nIdx] || grid[nIdx] !== 0) continue;
+      if (dx && dy && (grid[uy * w + nx] || grid[ny * w + ux])) continue;
+      const ng = gCur + SEA_DIRS[d][2] + (coast[nIdx] ? 0.65 : 0);
+      if (ng < gScore[nIdx]) {
+        gScore[nIdx] = ng;
+        cameFrom[nIdx] = cur;
+        pushHeap(nIdx, ng + Math.hypot(nx - t.gx, ny - t.gy));
+      }
+    }
+  }
+
+  if (!found) { seaRouteCache.set(key, null); return null; }
+
+  const rawCells = [];
+  let c = targetIdx;
+  while (c !== -1) {
+    const cx = c % w, cy = (c - cx) / w;
+    rawCells.push([cx, cy]);
+    if (c === startIdx) break;
+    c = cameFrom[c];
+  }
+  rawCells.reverse();
+
+  // Simplification par ligne de vue maritime (string-pulling)
+  const pulled = [rawCells[0]];
+  let anchor = 0;
+  while (anchor < rawCells.length - 1) {
+    let bestJ = anchor + 1;
+    for (let j = rawCells.length - 1; j > anchor + 1; j--) {
+      if (hasSeaLOS(rawCells[anchor][0], rawCells[anchor][1], rawCells[j][0], rawCells[j][1])) {
+        bestJ = j;
+        break;
+      }
+    }
+    pulled.push(rawCells[bestJ]);
+    anchor = bestJ;
+  }
+
+  const pts = [[a.x, a.y]];
+  for (let i = 0; i < pulled.length; i++) {
+    const wx = (pulled[i][0] + 0.5) * SEA_CELL;
+    const wy = (pulled[i][1] + 0.5) * SEA_CELL;
+    const prev = pts[pts.length - 1];
+    if (Math.hypot(wx - prev[0], wy - prev[1]) >= 14) pts.push([wx, wy]);
+  }
+  const last = pts[pts.length - 1];
+  if (Math.hypot(b.x - last[0], b.y - last[1]) < 14 && pts.length > 1) {
+    pts[pts.length - 1] = [b.x, b.y];
+  } else {
+    pts.push([b.x, b.y]);
+  }
+
+  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+  for (let k = 0; k < pts.length - 1; k++) {
+    const p0 = pts[Math.max(0, k - 1)];
+    const p1 = pts[k];
+    const p2 = pts[k + 1];
+    const p3 = pts[Math.min(pts.length - 1, k + 2)];
+    const c1x = p1[0] + (p2[0] - p0[0]) / 8;
+    const c1y = p1[1] + (p2[1] - p0[1]) / 8;
+    const c2x = p2[0] - (p3[0] - p1[0]) / 8;
+    const c2y = p2[1] - (p3[1] - p1[1]) / 8;
+    d += `C${c1x.toFixed(1)},${c1y.toFixed(1)} ${c2x.toFixed(1)},${c2y.toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
+  }
+
+  seaRouteCache.set(key, d);
+  return d;
+}
+
 /* ---------- Couche Parcours permanent du personnage ---------- */
 function renderTrailLayer(refreshCache = true) {
   const layer = root.select('#layer-trail');
@@ -1319,17 +1829,20 @@ function renderTrailLayer(refreshCache = true) {
   let html = '';
   const n = stops.length;
   for (let i = 0; i < n - 1; i++) {
-    const a = C.places[stops[i].place];
-    const b = C.places[stops[i + 1].place];
+    const stA = stops[i], stB = stops[i + 1];
+    const a = C.places[stA.place];
+    const b = C.places[stB.place];
     if (!a || !b || (a.x === b.x && a.y === b.y)) continue;
-    const d = segCurve(a, b, i);
+    const isSea = isMaritimeSegment(stA, stB, a, b);
+    const d = (isSea && computeSeaRoutePath(stA.place, stB.place, a, b)) || segCurve(a, b, i);
+    const seaCls = isSea ? ' is-sea' : '';
     const isRecent = i === n - 2;
     if (isRecent) {
-      html += `<path class="trail-halo" stroke-width="7.5" d="${d}"/>`;
-      html += `<path id="trail-recent-seg" class="trail-recent" d="${d}" marker-end="url(#arr-recent)"/>`;
+      html += `<path class="trail-halo${seaCls}" stroke-width="7.5" d="${d}"/>`;
+      html += `<path id="trail-recent-seg" class="trail-recent${seaCls}" d="${d}" marker-end="url(#${isSea ? 'arr-sea-recent' : 'arr-recent'})"/>`;
     } else {
-      html += `<path class="trail-halo" stroke-width="5" d="${d}"/>`;
-      html += `<path class="trail-hist" d="${d}" marker-end="url(#arr-hist)"/>`;
+      html += `<path class="trail-halo${seaCls}" stroke-width="5" d="${d}"/>`;
+      html += `<path class="trail-hist${seaCls}" d="${d}" marker-end="url(#${isSea ? 'arr-sea' : 'arr-hist'})"/>`;
     }
   }
 
@@ -1682,15 +2195,27 @@ const chBtn = ch => `<button class="ch-link" data-goto="${ch.i}" title="Aller à
 const factLi = (f, cur) => `<li title="${esc(f.quote ? '« ' + f.quote + ' »' : '')}"><span class="tag ${esc(f.type)}">${esc(f.type)}</span>${esc(f.text)} ${f.ch.id !== cur.id ? chBtn(f.ch) : ''}</li>`;
 
 function renderChap(ch, e) {
-  let h = `<p class="where">${esc(bookLine(ch))} · ${esc(C.books[ch.book].source)}</p><h2>${esc(ch.label)}</h2>`;
+  const chBattles = e ? K.battles.filter(b => b.ch.id === ch.id) : [];
+  const mainPlace = K.currentPovPlace && C.places[K.currentPovPlace] ? C.places[K.currentPovPlace] : null;
+  let h = `<div class="chap-header">
+    <p class="where">${esc(bookLine(ch))} · ${esc(C.books[ch.book].source)}</p>
+    <h2>${esc(ch.label)}</h2>`;
+  if (e) {
+    const omensCount = state.omens && e.omens?.length ? e.omens.length : 0;
+    h += `<div class="chap-meta">
+      ${mainPlace ? `<button class="badge kind" style="cursor:pointer" data-inspect-place="${esc(K.currentPovPlace)}">⚑ ${esc(mainPlace.name)}</button>` : ''}
+      ${chBattles.length ? `<span class="badge battle">⚔ ${chBattles.length} affrontement${chBattles.length > 1 ? 's' : ''}</span>` : ''}
+      ${omensCount ? `<span class="badge">✧ ${omensCount} présage${omensCount > 1 ? 's' : ''}</span>` : ''}
+    </div>`;
+  }
+  h += `</div><div class="ornament" aria-hidden="true"><span>❖</span></div>`;
   if (!e) {
     h += `<p class="empty">Ce chapitre n'est pas encore analysé.</p>`;
     if (K.last) h += `<p>La carte et les chroniques montrent ce qu'on sait jusqu'à <b>${esc(K.last.label)}</b> (livre ${K.last.book}), sans rien au-delà.</p>`;
     return h;
   }
-  h += `<p class="lead">${esc(e.summary_short)}</p><p>${esc(e.summary)}</p>`;
+  h += `<p class="lead">${esc(e.summary_short)}</p><p class="chap-body">${esc(e.summary)}</p>`;
 
-  const chBattles = K.battles.filter(b => b.ch.id === ch.id);
   if (chBattles.length) {
     h += `<h3>⚔ Affrontements dans ce chapitre</h3>` + chBattles.map(b =>
       `<div class="battle-card">
@@ -1932,8 +2457,11 @@ function renderPersGroups(ch, e) {
   const cardShell = c => {
     const stopsLen = K.trails.get(c.id)?.length || 0;
     const isOpen = state.focusChar === c.id || state.openChars.has(c.id);
+    const dead = K.deaths?.get(c.id);
+    const povTag = c.isPov ? '<span class="pov-star" title="Personnage POV">★</span>' : '';
+    const deadTag = dead ? `<span class="dead-mark" title="${dead.certain ? 'Décédé' : 'Mort annoncée'}">${dead.certain ? '†' : '†?'}</span>` : '';
     return `<details class="card" data-id="${esc(c.id)}" data-char-card="${esc(c.id)}" ${isOpen ? 'open data-loaded="1"' : ''}>
-      <summary><b>${esc(c.name)}</b><span class="meta-r">${stopsLen > 1 ? `${stopsLen} ét. · ` : ''}depuis ${esc(c.first.label)}</span></summary>
+      <summary>${povTag}<b>${esc(c.name)}</b>${deadTag}<span class="meta-r">${stopsLen > 1 ? `${stopsLen} ét. · ` : ''}depuis ${esc(c.first.label)}</span></summary>
       ${isOpen ? renderCharBody(c, ch) : ''}
     </details>`;
   };
@@ -2301,6 +2829,7 @@ function openTree(key) {
     <div class="kin-stage">${renderTreeSvg(fam)}</div>`;
   ov.querySelector('.kin-pick').onchange = ev => openTree(ev.target.value);
   ov.hidden = false;
+  syncSeaAnim();
   const svg = d3.select(ov.querySelector('.kin-svg'));
   const stage = ov.querySelector('.kin-stage');
   svg.attr('width', stage.clientWidth).attr('height', stage.clientHeight).attr('viewBox', null);
@@ -2316,6 +2845,7 @@ function closeTree() {
   state.treeKey = null;
   const ov = $('#treeOverlay');
   if (ov) ov.hidden = true;
+  syncSeaAnim();
 }
 
 function renderTreesSection() {
@@ -2369,12 +2899,18 @@ const locked = c => state.max !== null && c.i > state.max;
 function fillSelectors() {
   const ch = C.chapters[state.i];
   const books = [...new Set(C.chapters.map(c => c.book))];
+  const bookChaps = C.chapters.filter(c => c.book === ch.book);
   $('#book').innerHTML = books.map(b => `<option value="${b}" ${b === ch.book ? 'selected' : ''}>${b}. ${esc(C.books[b].title)}</option>`).join('');
-  $('#chap').innerHTML = C.chapters.filter(c => c.book === ch.book).map(c =>
+  $('#chap').innerHTML = bookChaps.map(c =>
     `<option value="${c.i}" ${c.i === ch.i ? 'selected' : ''} ${locked(c) ? 'disabled' : ''}>${c.n}. ${esc(c.label)}${C.extractions[c.id] ? '' : ' (non analysé)'}${locked(c) ? ' 🔒' : ''}</option>`
   ).join('');
   $('#prev').disabled = state.i === 0;
   $('#next').disabled = state.i >= C.chapters.length - 1 || locked(C.chapters[state.i + 1]);
+
+  const posInBook = Math.max(0, bookChaps.findIndex(c => c.i === ch.i));
+  const pct = bookChaps.length > 1 ? ((posInBook + 1) / bookChaps.length) * 100 : 100;
+  const prog = $('#chapProgressFill');
+  if (prog) prog.style.width = pct.toFixed(1) + '%';
 
   const badge = $('#lockBadge');
   if (state.max !== null && C.chapters[state.max]) {
@@ -2382,6 +2918,15 @@ function fillSelectors() {
     badge.hidden = false;
   } else {
     badge.hidden = true;
+  }
+
+  const lockBtn = $('#lockHereBtn');
+  if (lockBtn) {
+    const isHere = state.max === state.i;
+    lockBtn.classList.toggle('is-locked', isHere);
+    lockBtn.setAttribute('aria-pressed', isHere);
+    const lbl = lockBtn.querySelector('span');
+    if (lbl) lbl.textContent = isHere ? 'Déverrouiller' : 'Verrouiller ici';
   }
 }
 
@@ -2401,6 +2946,8 @@ function syncLayerButtons() {
   $('#optZones').checked = state.showZones;
   $('#optRegions').checked = state.showRegions;
   $('#optClusters').checked = state.useClusters;
+  const optAnim = $('#optAnim');
+  if (optAnim) optAnim.checked = state.animMap;
   $('#trackerBar').style.opacity = state.showRoute ? '1' : '.48';
 }
 
@@ -2463,6 +3010,14 @@ function init() {
   $('#optZones').onchange = ev => setLayer('showZones', ev.target.checked);
   $('#optRegions').onchange = ev => setLayer('showRegions', ev.target.checked, true);
   $('#optClusters').onchange = ev => setLayer('useClusters', ev.target.checked);
+  const optAnim = $('#optAnim');
+  if (optAnim) {
+    optAnim.onchange = ev => {
+      state.animMap = ev.target.checked;
+      store.set('animMap', state.animMap);
+      syncSeaAnim();
+    };
+  }
 
   $('#trackSelect').onchange = ev => {
     const val = ev.target.value || null;
@@ -2580,6 +3135,48 @@ function init() {
     }
   };
 
+  // Sceau rapide de verrouillage anti-spoiler + fermoir et largeur du grimoire
+  const appShell = $('#appShell');
+  const pToggle = $('#panelToggle');
+  const pWide = $('#panelWide');
+  const syncShellLayout = () => {
+    if (!appShell) return;
+    const collapsed = Boolean(store.get('panelCollapsed', false));
+    const wide = Boolean(store.get('panelWide', false));
+    appShell.classList.toggle('panel-collapsed', collapsed);
+    appShell.classList.toggle('panel-wide', wide && !collapsed);
+    if (pToggle) pToggle.setAttribute('aria-expanded', !collapsed);
+    if (pWide) pWide.setAttribute('aria-pressed', wide);
+  };
+  syncShellLayout();
+
+  const togglePanelCollapsed = () => {
+    const next = !store.get('panelCollapsed', false);
+    store.set('panelCollapsed', next);
+    syncShellLayout();
+    setTimeout(() => { resizeMapCanvas(); renderSeaCanvas(seaPausedTime); renderMapCanvas(kScale > 0.85); }, 230);
+  };
+  if (pToggle) pToggle.onclick = togglePanelCollapsed;
+  if (pWide) {
+    pWide.onclick = () => {
+      const next = !store.get('panelWide', false);
+      store.set('panelWide', next);
+      store.set('panelCollapsed', false);
+      syncShellLayout();
+      setTimeout(() => { resizeMapCanvas(); renderSeaCanvas(seaPausedTime); renderMapCanvas(kScale > 0.85); }, 230);
+    };
+  }
+
+  const lockHereBtn = $('#lockHereBtn');
+  if (lockHereBtn) {
+    lockHereBtn.onclick = () => {
+      state.max = state.max === state.i ? null : state.i;
+      store.set('max', state.max);
+      $('#optMax').value = state.max === null ? '' : String(state.max);
+      go(state.i, false);
+    };
+  }
+
   // Popover Options & Légende
   const ob = $('#optBtn'), op = $('#opts');
   const lb = $('#legendBtn'), lp = $('#legendPop');
@@ -2594,6 +3191,7 @@ function init() {
     if (ev.target.matches('input,select')) return;
     if (ev.key === 'ArrowLeft') go(state.i - 1);
     if (ev.key === 'ArrowRight' && !$('#next').disabled) go(state.i + 1);
+    if ((ev.key === 'g' || ev.key === 'G') && !ev.ctrlKey && !ev.metaKey && !ev.altKey) togglePanelCollapsed();
   });
 
   $('#optOmens').checked = state.omens;
@@ -2607,7 +3205,13 @@ function init() {
     if (c && c.i !== state.i) go(c.i);
   });
 
+  document.addEventListener('visibilitychange', syncSeaAnim);
+  if (reducedMotionMq && reducedMotionMq.addEventListener) {
+    reducedMotionMq.addEventListener('change', syncSeaAnim);
+  }
+
   go(fromHash ? fromHash.i : store.get('last', 0));
+  syncSeaAnim();
 }
 
 Promise.all([fetch('data/geo.json').then(r => r.json()), fetch('data/companion.json').then(r => r.json())])
