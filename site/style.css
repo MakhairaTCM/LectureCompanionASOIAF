@@ -1439,18 +1439,84 @@ select:focus-visible, .btn:focus-visible, .tab:focus-visible, input:focus-visibl
   .brand-sub { display: none; }
 }
 
+.hud-toggle, .sheet-handle { display: none; }
+
+/* ---------- Téléphone : carte plein écran, panneau en tiroir ---------- */
 @media (max-width: 760px) {
-  body { overflow: auto; height: auto; }
-  .app, .app.panel-wide, .app.panel-collapsed { display: flex; flex-direction: column; }
-  .app.panel-collapsed .panel { opacity: 1; pointer-events: auto; border-left-width: 0; overflow: visible; }
-  .mapwrap { height: 52svh; min-height: 340px; flex: none; }
-  .panel { border-left: 0; border-top: 2px solid var(--edge); }
-  .panel-clasp, .panel-wide-btn { display: none; }
-  .pane { overflow: visible; }
-  .topbar h1 { font-size: 16.5px; }
-  .chapter-nav { flex-basis: 100%; order: 3; }
-  #book { flex: 1 1 100%; }
-  .pos-badge { max-width: calc(100% - 70px); }
+  :root { --topbar-h: 58px; --sheet-peek: 168px; }
+  html, body { height: 100%; }
+  body { height: 100dvh; overflow: hidden; }
+
+  /* Barre du haut sur une seule ligne */
+  .topbar { flex-wrap: nowrap; gap: 6px; padding: 7px 8px 8px; padding-top: max(7px, env(safe-area-inset-top)); min-height: var(--topbar-h); }
+  .brand-titles, .brand-sub, #lockHereBtn, .lock-badge { display: none !important; }
+  .brand-crest { width: 30px; height: 30px; }
+  .chapter-nav { flex: 1 1 auto; max-width: none; order: 0; padding: 3px; gap: 4px; min-width: 0; }
+  .chapter-nav .btn.icon { width: 36px; min-width: 36px; min-height: 40px; }
+  .chapter-nav select { min-height: 40px; padding: 6px 8px; font-size: 15px; text-overflow: ellipsis; }
+  #book { flex: 0 0 64px; width: 64px; padding-left: 10px; padding-right: 4px; font-weight: 700; }
+  #chap { flex: 1 1 auto; min-width: 0; }
+  .topbar-actions { margin-left: 0; gap: 0; }
+  #optBtn { width: 42px; min-height: 42px; padding: 0; justify-content: center; }
+  #optBtn span { display: none; }
+  .opts { left: 8px; right: 8px; width: auto; max-height: calc(100dvh - var(--topbar-h) - 24px); overflow-y: auto; }
+
+  /* Carte sur toute la hauteur restante */
+  .app, .app.panel-wide, .app.panel-collapsed { display: block; position: relative; flex: 1; min-height: 0; }
+  .mapwrap { position: absolute; inset: 0; height: auto; min-height: 0; }
+  .panel-clasp, .panel-wide-btn { display: none !important; }
+
+  /* Couches repliées derrière un bouton */
+  .hud-toggle { display: inline-flex; position: absolute; top: 10px; left: 10px; z-index: 14; gap: 6px; align-items: center;
+    min-height: 40px; padding: 0 12px; background: linear-gradient(180deg, rgba(36, 24, 16, .95), rgba(21, 14, 10, .96)); border-color: var(--gilt-dim);
+    color: var(--gilt-bright); box-shadow: 0 4px 12px rgba(0, 0, 0, .5); }
+  .hud-toggle[aria-expanded="true"] { border-color: var(--gilt); }
+  .map-hud-top { display: none; top: 58px; left: 10px; right: 10px; flex-direction: column; align-items: stretch; gap: 6px; }
+  .mapwrap.hud-open .map-hud-top { display: flex; }
+  .map-pill-group { flex-wrap: wrap; justify-content: flex-start; }
+  .pill { min-height: 36px; }
+  .tracker-bar { width: 100%; }
+  .tracker-select { flex: 1; min-width: 0; min-height: 38px; font-size: 15px; }
+
+  /* Position du chapitre : petite étiquette en haut à droite */
+  .pos-badge { top: 10px; bottom: auto; left: auto; right: 10px; max-width: calc(100% - 140px); padding: 5px 10px 5px 9px; gap: 8px; border-left-width: 3px; }
+  .pos-badge small { display: none; }
+  .pos-badge strong { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+  .pos-text { min-width: 0; }
+
+  /* Boutons de carte : au-dessus du tiroir, sans +/− (le pincement suffit) */
+  .map-hud-bottom-right { right: 10px; bottom: calc(var(--sheet-h, var(--sheet-peek)) + 10px); transition: bottom .25s ease; }
+  #zin, #zout { display: none; }
+  .zoom-stack .btn.icon { width: 42px; min-height: 42px; }
+  .legend-pop { max-width: calc(100vw - 80px); max-height: 50dvh; overflow-y: auto; }
+
+  /* Panneau en tiroir qu'on tire vers le haut */
+  .panel { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; height: var(--sheet-h, var(--sheet-peek));
+    border-left: 0; border-top: 1px solid var(--gilt-dim); border-radius: 14px 14px 0 0;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, .6), inset 0 1px 0 rgba(235, 208, 139, .14);
+    transition: height .25s ease; padding-bottom: env(safe-area-inset-bottom); overflow: hidden; }
+  .panel.dragging, .panel.dragging ~ * { transition: none; }
+  .app.panel-collapsed .panel { opacity: 1; pointer-events: auto; overflow: hidden; }
+  .sheet-handle { display: flex; justify-content: center; align-items: center; flex: none; width: 100%; height: 22px; border: 0; padding: 0;
+    background: transparent; cursor: grab; touch-action: none; }
+  .sheet-handle span { width: 44px; height: 5px; border-radius: 3px; background: var(--gilt-dim); }
+  .panel-bar { flex: none; touch-action: none; }
+  .tab { min-height: 48px; }
+  .pane { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 24px; }
+  .credit { display: none; }
+
+  /* Arbre généalogique en plein écran */
+  .kin-overlay { position: fixed; inset: 0; z-index: 60; padding-top: env(safe-area-inset-top); }
+  .kin-head { padding: 10px 12px 8px; gap: 8px; }
+  .kin-head > div { flex: 1 1 100%; }
+  .kin-head h2 { font-size: 19px; }
+  .kin-pick { flex: 1 1 auto; max-width: none; min-height: 40px; }
+  .kin-legend { gap: 4px 12px; padding: 6px 12px; font-size: 12px; }
+}
+
+@media (max-width: 380px) {
+  #book { flex-basis: 58px; width: 58px; }
+  .chapter-nav .btn.icon { width: 32px; min-width: 32px; }
 }
 
 /* ---------- Arbres généalogiques (Salle de la Citadelle) ---------- */

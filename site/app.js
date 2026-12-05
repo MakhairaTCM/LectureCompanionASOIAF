@@ -1461,13 +1461,25 @@ function drawMap() {
   $('#credit').textContent = G.attribution;
 }
 
-function fitBox(pts, dur = 600, maxK = 1.6) {
+function fitBox(pts, dur = 600, maxK = 1.6, anchor = null) {
   const svg = d3.select('#map');
-  const W = canvasCssW || 900, H = canvasCssH || 600;
-  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), pad = 75;
+  const mapEl = document.querySelector('.mapwrap');
+  const W = mapEl?.clientWidth || canvasCssW || 900, H = mapEl?.clientHeight || canvasCssH || 600;
+  const phone = matchMedia('(max-width: 760px)').matches;
+  // sur téléphone : marges pour les étiquettes, les boutons du haut et le tiroir du panneau
+  const top = phone ? 64 : 0, bottom = phone ? (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--sheet-h')) || 168) : 0;
+  const padX = phone ? 90 : 75, padY = phone ? 46 : 75;
+  const vH = Math.max(160, H - top - bottom);
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
-  const k = Math.max(0.2, Math.min(maxK, (W - pad * 2) / Math.max(x1 - x0, 60), (H - pad * 2) / Math.max(y1 - y0, 60)));
-  const t = d3.zoomIdentity.translate(W / 2 - k * (x0 + x1) / 2, H / 2 - k * (y0 + y1) / 2).scale(k);
+  let k = Math.max(0.2, Math.min(maxK, (W - padX * 2) / Math.max(x1 - x0, 60), (vH - padY * 2) / Math.max(y1 - y0, 60)));
+  let cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  // téléphone : si tout ne tient pas lisiblement, on centre sur la position du POV
+  if (phone && anchor && (k * (x1 - x0) > W - padX || k * (y1 - y0) > vH - padY)) {
+    k = Math.max(k, 0.32);
+    [cx, cy] = anchor;
+  }
+  const t = d3.zoomIdentity.translate(W / 2 - k * cx, top + vH / 2 - k * cy).scale(k);
   (dur ? svg.transition().duration(dur).ease(d3.easeCubicOut) : svg).call(zoom.transform, t);
 }
 
@@ -1487,7 +1499,8 @@ function flyTo(ids, maxK = 2.0) {
     const r = isTrueZone(p) ? Math.min(p.r, 180) : 55;
     pts.push([p.x - r, p.y - r], [p.x + r, p.y + r]);
   }
-  if (pts.length) fitBox(pts, 580, maxK);
+  const a = K.currentPovPlace && ids.includes(K.currentPovPlace) ? C.places[K.currentPovPlace] : null;
+  if (pts.length) fitBox(pts, 580, maxK, a ? [a.x, a.y] : null);
 }
 
 function focusChapter() {
@@ -2807,7 +2820,7 @@ function openTree(key) {
     ov.className = 'kin-overlay';
     ov.setAttribute('role', 'dialog');
     ov.setAttribute('aria-modal', 'true');
-    $('.mapwrap').appendChild(ov);
+    (matchMedia('(max-width: 760px)').matches ? document.body : $('.mapwrap')).appendChild(ov);
     document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && state.treeKey) closeTree(); });
     ov.addEventListener('click', ev => {
       if (ev.target.closest('[data-kin-close]')) { closeTree(); return; }
@@ -2817,6 +2830,8 @@ function openTree(key) {
       if (n) { state.focusChar = n.dataset.kinChar; state.tab = 'pers'; renderPane(); }
     });
   }
+  const wantParent = matchMedia('(max-width: 760px)').matches ? document.body : $('.mapwrap');
+  if (ov.parentNode !== wantParent) wantParent.appendChild(ov);
   const fams = computeFamilies();
   const ch = C.chapters[state.i];
   ov.innerHTML = `<div class="kin-head">
@@ -2837,7 +2852,8 @@ function openTree(key) {
   const zb = d3.zoom().scaleExtent([0.2, 2.5]).on('zoom', ev => g.attr('transform', ev.transform));
   svg.call(zb);
   const bb = g.node().getBBox();
-  const k = Math.min(1.1, (stage.clientWidth - 40) / bb.width, (stage.clientHeight - 40) / bb.height);
+  const fitK = Math.min(1.1, (stage.clientWidth - 40) / bb.width, (stage.clientHeight - 40) / bb.height);
+  const k = matchMedia('(max-width: 760px)').matches ? Math.max(fitK, 0.62) : fitK;
   svg.call(zb.transform, d3.zoomIdentity.translate((stage.clientWidth - bb.width * k) / 2 - bb.x * k, 20 - bb.y * k).scale(k));
 }
 
@@ -2900,9 +2916,10 @@ function fillSelectors() {
   const ch = C.chapters[state.i];
   const books = [...new Set(C.chapters.map(c => c.book))];
   const bookChaps = C.chapters.filter(c => c.book === ch.book);
-  $('#book').innerHTML = books.map(b => `<option value="${b}" ${b === ch.book ? 'selected' : ''}>${b}. ${esc(C.books[b].title)}</option>`).join('');
+  const shortBook = matchMedia('(max-width: 760px)').matches;
+  $('#book').innerHTML = books.map(b => `<option value="${b}" ${b === ch.book ? 'selected' : ''}>${shortBook ? `L${b}` : `${b}. ${esc(C.books[b].title)}`}</option>`).join('');
   $('#chap').innerHTML = bookChaps.map(c =>
-    `<option value="${c.i}" ${c.i === ch.i ? 'selected' : ''} ${locked(c) ? 'disabled' : ''}>${c.n}. ${esc(c.label)}${C.extractions[c.id] ? '' : ' (non analysé)'}${locked(c) ? ' 🔒' : ''}</option>`
+    `<option value="${c.i}" ${c.i === ch.i ? 'selected' : ''} ${locked(c) ? 'disabled' : ''}>${shortBook ? '' : `${c.n}. `}${esc(c.label)}${C.extractions[c.id] ? '' : ' (non analysé)'}${locked(c) ? ' 🔒' : ''}</option>`
   ).join('');
   $('#prev').disabled = state.i === 0;
   $('#next').disabled = state.i >= C.chapters.length - 1 || locked(C.chapters[state.i + 1]);
@@ -3166,6 +3183,73 @@ function init() {
       setTimeout(() => { resizeMapCanvas(); renderSeaCanvas(seaPausedTime); renderMapCanvas(kScale > 0.85); }, 230);
     };
   }
+
+  /* ---------- Téléphone : tiroir du panneau et couches repliées ---------- */
+  const mqPhone = matchMedia('(max-width: 760px)');
+  const panelEl = document.querySelector('.panel');
+  const handle = $('#sheetHandle');
+  const SHEET = ['peek', 'half', 'full'];
+  const sheetPx = st => {
+    const top = document.querySelector('.topbar')?.offsetHeight || 58;
+    const vh = window.innerHeight;
+    return st === 'full' ? vh - top - 6 : st === 'half' ? Math.round(vh * 0.52) : Math.min(168, Math.round(vh * 0.24));
+  };
+  let sheetState = 'peek';
+  const setSheet = (st, px) => {
+    if (!mqPhone.matches) { document.documentElement.style.removeProperty('--sheet-h'); return; }
+    sheetState = st || sheetState;
+    const h = px ?? sheetPx(sheetState);
+    document.documentElement.style.setProperty('--sheet-h', h + 'px');
+    handle?.setAttribute('aria-expanded', sheetState !== 'peek');
+  };
+  if (handle && panelEl) {
+    let y0 = null, h0 = 0, moved = false;
+    const start = ev => { if (!mqPhone.matches) return; y0 = ev.clientY; h0 = panelEl.offsetHeight; moved = false; panelEl.classList.add('dragging'); handle.setPointerCapture?.(ev.pointerId); };
+    const move = ev => {
+      if (y0 === null) return;
+      const dy = y0 - ev.clientY;
+      if (Math.abs(dy) > 6) moved = true;
+      const h = Math.max(110, Math.min(sheetPx('full'), h0 + dy));
+      document.documentElement.style.setProperty('--sheet-h', h + 'px');
+    };
+    const end = () => {
+      if (y0 === null) return;
+      panelEl.classList.remove('dragging');
+      const h = panelEl.offsetHeight;
+      y0 = null;
+      if (!moved) { setSheet(SHEET[(SHEET.indexOf(sheetState) + 1) % SHEET.length]); return; }
+      const best = SHEET.map(st => [st, Math.abs(sheetPx(st) - h)]).sort((a, b) => a[1] - b[1])[0][0];
+      setSheet(best);
+    };
+    handle.addEventListener('pointerdown', start);
+    handle.addEventListener('pointermove', move);
+    handle.addEventListener('pointerup', end);
+    handle.addEventListener('pointercancel', end);
+    // la barre d'onglets sert aussi de poignée quand on la fait glisser
+    const bar = panelEl.querySelector('.panel-bar');
+    if (bar) {
+      let by = null;
+      bar.addEventListener('touchstart', ev => { by = ev.touches[0].clientY; }, { passive: true });
+      bar.addEventListener('touchend', ev => {
+        if (by === null || !mqPhone.matches) return;
+        const dy = by - ev.changedTouches[0].clientY; by = null;
+        if (dy > 40) setSheet(sheetState === 'peek' ? 'half' : 'full');
+        else if (dy < -40) setSheet(sheetState === 'full' ? 'half' : 'peek');
+      }, { passive: true });
+    }
+  }
+  // un onglet touché en mode réduit ouvre le tiroir ; centrer un lieu le referme pour voir la carte
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => { if (mqPhone.matches && sheetState === 'peek') setSheet('half'); }));
+  $('#pane').addEventListener('click', ev => { if (mqPhone.matches && ev.target.closest('[data-fly],[data-place]')) setSheet('peek'); }, true);
+  const hudBtn = $('#hudToggle');
+  if (hudBtn) hudBtn.onclick = () => {
+    const open = document.querySelector('.mapwrap').classList.toggle('hud-open');
+    hudBtn.setAttribute('aria-expanded', open);
+  };
+  const onPhoneChange = () => { setSheet(mqPhone.matches ? 'peek' : null); fillSelectors(); setTimeout(() => { resizeMapCanvas(); renderSeaCanvas(seaPausedTime); renderMapCanvas(kScale > 0.85); }, 60); };
+  mqPhone.addEventListener?.('change', onPhoneChange);
+  window.addEventListener('resize', () => { if (mqPhone.matches) setSheet(); });
+  setSheet('peek');
 
   const lockHereBtn = $('#lockHereBtn');
   if (lockHereBtn) {

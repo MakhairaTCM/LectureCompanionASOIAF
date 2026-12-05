@@ -91,8 +91,14 @@
       <i class="mc tl"></i><i class="mc tr"></i><i class="mc bl"></i><i class="mc br"></i>
     </div>
 
+    <!-- Téléphone : bouton qui ouvre les couches -->
+    <button id="hudToggle" class="btn hud-toggle" aria-expanded="false" aria-controls="mapHud">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3l7 3.5-7 3.5-7-3.5zM3 10l7 3.5 7-3.5M3 13.5l7 3.5 7-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <span>Calques</span>
+    </button>
+
     <!-- Barre flottante de couches & suivi de personnage -->
-    <div class="map-hud-top">
+    <div class="map-hud-top" id="mapHud">
       <div class="map-pill-group" role="toolbar" aria-label="Couches de la carte">
         <button id="togRoute" class="pill active" title="Afficher / masquer le parcours du personnage">
           <span class="pill-dot route-dot"></span>Parcours
@@ -167,6 +173,7 @@
   </section>
 
   <aside class="panel" aria-label="Chroniques et fiches">
+    <button id="sheetHandle" class="sheet-handle" aria-label="Agrandir ou réduire le panneau" aria-expanded="false"><span></span></button>
     <div class="panel-bar">
       <div class="tabs" role="tablist">
         <button role="tab" class="tab" data-t="chap" aria-selected="true">
